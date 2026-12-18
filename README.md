@@ -6,10 +6,14 @@
 
 ## [人物定装图册 · 查看全部人物](docs/portraits.md)
 
-| Z01 · 珠晶｜封面服装 | B02-Z · 珠晶｜Q 版 | B02-K · 供麒｜Q 版 |
-|:---:|:---:|:---:|
-| <a href="https://www.shinchosha.co.jp/12kokuki/img/log/20130905_2.png"><img src="https://www.shinchosha.co.jp/12kokuki/img/log/20130905_2.png" alt="图南之翼封面" width="195"></a> | <a href="https://item-shopping.c.yimg.jp/i/n/kdmbz_p157631"><img src="https://item-shopping.c.yimg.jp/i/n/kdmbz_p157631" alt="珠晶商品参考" width="165"></a> | <a href="https://item-shopping.c.yimg.jp/i/n/kdmbz_p157632"><img src="https://item-shopping.c.yimg.jp/i/n/kdmbz_p157632" alt="供麒商品参考" width="165"></a> |
-| [新潮社原页](https://www.shinchosha.co.jp/12kokuki/log/53.html) | [珠晶来源](https://store.shopping.yahoo.co.jp/kdmbz/p157631.html) | [供麒来源](https://store.shopping.yahoo.co.jp/kdmbz/p157632.html) |
+**[珠晶和供麒的动画镜头、全身视图与补色记录](docs/animation-first.md)**
+
+两人同版三视图均待核。下图为《图南之翼》出版参考，未计入动画镜头。
+
+| Z01 · 珠晶动态封面 | Z01-B · 同一封面的书装 |
+|:---:|:---:|
+| <a href="https://www.shinchosha.co.jp/12kokuki/img/log/20130905_2.png"><img src="https://www.shinchosha.co.jp/12kokuki/img/log/20130905_2.png" width="235" alt="珠晶封面画"></a> | <a href="https://www.shinchosha.co.jp/12kokuki/img/common/book/124059/pc_book.png"><img src="https://www.shinchosha.co.jp/12kokuki/img/common/book/124059/pc_book.png" width="168" alt="图南之翼书装"></a> |
+| [新潮社发布页](https://www.shinchosha.co.jp/12kokuki/log/53.html) | [书籍页](https://www.shinchosha.co.jp/12kokuki/series/7.html) |
 
 [按编号查图](data/portrait-index.csv) · [角色头像](docs/portraits.md#人物头像) · [待核对的原画](docs/portraits.md#待验图清单)
 

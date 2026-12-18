@@ -4,12 +4,20 @@
 
 ## 图南之翼
 
-| Z01 · 珠晶｜封面服装 | B02-Z · 珠晶｜Q 版 | B02-K · 供麒｜Q 版 |
-|:---:|:---:|:---:|
-| <a href="https://www.shinchosha.co.jp/12kokuki/img/log/20130905_2.png"><img src="https://www.shinchosha.co.jp/12kokuki/img/log/20130905_2.png" alt="图南之翼封面" width="195"></a> | <a href="https://item-shopping.c.yimg.jp/i/n/kdmbz_p157631"><img src="https://item-shopping.c.yimg.jp/i/n/kdmbz_p157631" alt="珠晶商品参考" width="165"></a> | <a href="https://item-shopping.c.yimg.jp/i/n/kdmbz_p157632"><img src="https://item-shopping.c.yimg.jp/i/n/kdmbz_p157632" alt="供麒商品参考" width="165"></a> |
-| [新潮社原页](https://www.shinchosha.co.jp/12kokuki/log/53.html) | [珠晶来源](https://store.shopping.yahoo.co.jp/kdmbz/p157631.html) | [供麒来源](https://store.shopping.yahoo.co.jp/kdmbz/p157632.html) |
+**[先查动画镜头及三视图进度](animation-first.md)**。目前未取得两人同版正侧背，以下仅作原著补充。
 
-图片从来源站加载，点图看原图。若 GitHub 未显示，请点下方来源页。封面是动态构图，立牌为夸张比例，均不能当作标准站姿或动画三视图。
+| Z01 · 珠晶动态封面 | Z01-B · 同一封面的书装 |
+|:---:|:---:|
+| <a href="https://www.shinchosha.co.jp/12kokuki/img/log/20130905_2.png"><img src="https://www.shinchosha.co.jp/12kokuki/img/log/20130905_2.png" width="235" alt="珠晶封面画"></a> | <a href="https://www.shinchosha.co.jp/12kokuki/img/common/book/124059/pc_book.png"><img src="https://www.shinchosha.co.jp/12kokuki/img/common/book/124059/pc_book.png" width="168" alt="图南之翼书装"></a> |
+| [新潮社发布页](https://www.shinchosha.co.jp/12kokuki/log/53.html) | [书籍页](https://www.shinchosha.co.jp/12kokuki/series/7.html) |
+
+[Z10 · 《图南之翼》单品照片](https://cdn.suruga-ya.jp/database/pics_webp/game/560430396.jpg.webp) · [商品出处](https://www.suruga-ya.jp/product/detail/560430396)。仅核对出版图案的展示方式，不计新视角。
+
+![Z02 试配色](../assets/tonan-provisional.svg)
+
+[可导入的试配色板](../assets/tonan-provisional.gpl) · 尚未完成原图上色。
+
+下表中的 B02 仅保留历史索引。图片从来源站加载，点图看原图。若 GitHub 未显示，请点下方来源页。封面是动态构图，立牌为夸张比例，均不能当作标准站姿或动画三视图。
 
 |编号|人物及版本|可辨认的造型信息|尚需确认|
 |---|---|---|---|
