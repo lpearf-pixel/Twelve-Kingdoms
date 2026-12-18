@@ -4,13 +4,21 @@
 
 以小野不由美的原著为叙事依据，承接已播动画，保留传统二维手绘质感。世界资料库用于核对历史、人物和制度，不让模型自行续写历史。
 
+## [动画截图 · 按人物看图](docs/stills.md)
+
+[珠晶](docs/stills.md#珠晶) · [供麒](docs/stills.md#供麒) · [中岛阳子](docs/stills.md#中岛阳子) · [六太](docs/stills.md#六太) · [大木铃](docs/stills.md#大木铃) · [清秀](docs/stills.md#清秀) · [祥琼](docs/stills.md#祥琼)
+
+|珠晶 · 28 集 18:47|供麒与珠晶 · 27 集 04:40|阳子 · 40 集 04:14|
+|---|---|---|
+|![珠晶](assets/stills/ep28/18-47.jpg)|![供麒与珠晶](assets/stills/ep27/04-40.jpg)|![阳子在最左侧](assets/stills/ep40/04-14.jpg)|
+
 ## [人物定装图册 · 查看全部人物](docs/portraits.md)
 
 **[珠晶和供麒的动画镜头、全身视图与补色记录](docs/animation-first.md)**
 
 [正片索引与宫装色板](docs/tv-frames.md) · [镜头 CSV](data/tv-frames.csv)
 
-第 27 集 04:36 看供麒站姿远景，第 28 集 18:37 看供麒跪姿和袍摆，18:47–18:48 看珠晶腰结与裙层。
+第 27 集 04:36 看供麒站姿远景，第 28 集 18:40 看珠晶后腰和供麒披巾，18:47–18:48 看珠晶腰结与裙层。
 
 ![电视版宫装目测参考色](assets/tv-palace.svg)
 

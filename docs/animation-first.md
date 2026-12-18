@@ -1,5 +1,7 @@
 # 珠晶与供麒 · 全身定装核对
 
+[**按人物查看正片截图**](stills.md) · [镜头数据](../data/tv-frames.csv)
+
 2026-12-18　[服装图册](portraits.md#图南之翼) · [原著分册查页](tonan.md) · [逐条证据](../data/tonan-evidence.csv)
 
 ## 先核动画
@@ -10,7 +12,7 @@
 |---|---|---|---|
 |TV27|[第 27 集 · 祥琼入恭国宫廷](https://tv.apple.com/jp/episode/%E9%A2%A8%E3%81%AE%E4%B8%87%E9%87%8C-%E9%BB%8E%E6%98%8E%E3%81%AE%E7%A9%BA--%E4%BA%94%E7%AB%A0/umc.cmc.1lnom9to1gpxs02mjkotr2zzp?showId=umc.cmc.2dietkwrdddpedk32ar757bd5)|从祥琼开始为供王工作处查起，找头饰至鞋底均在画内的站姿|正片抽查 04:36、05:22|
 |TV28|[第 28 集 · 御库事件前后](https://www.hulu.jp/watch/60740290)|分别查转身、袍摆和腰带走向。两人的出镜情况逐镜记录|正片抽查 17:49 至 18:48 间若干镜头|
-|TV26 / TV40|[电视版分集目录](https://animestore.docomo.ne.jp/animestore/ci_pc?workId=11296)|补查供王，不能直接判定供麒同框|预览抽查，待核目标|
+|TV26 / TV40|[电视版分集目录](https://animestore.docomo.ne.jp/animestore/ci_pc?workId=11296)|补查供王，不能直接判定供麒同框|26 集查预览，40 集查正片，目标待核|
 
 检索号不当作图号。全身要求头顶至脚底可见，侧面应接近 90°。三张图须同角色、同阶段、同套服装。头像、商品和同图不同印刷版本不累计。
 
