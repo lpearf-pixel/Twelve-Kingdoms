@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1120" viewBox="0 0 1600 1120">
+<title>人物设定校对底板 · 空白四视图</title>
+<rect width="1600" height="1120" fill="#faf9f5"/>
+<g font-family="Noto Sans CJK SC, sans-serif" fill="#243e48">
+<text x="50" y="62" font-size="32" font-weight="bold">人物设定校对　/　MODEL SHEET</text>
+<text x="780" y="58" font-size="20">角色 _____________　时期 / 服装 ______________　来源 __________________</text>
+<g id="views" font-size="20" text-anchor="middle">
+<text x="245" y="125">正面  FRONT</text><rect x="65" y="149" width="360" height="610" fill="white" stroke="#cbd6d6"/><path d="M245 150v608" stroke="#aebfca" stroke-dasharray="6 6"/>
+<text x="615" y="125">四分之三  3/4</text><rect x="435" y="149" width="360" height="610" fill="white" stroke="#cbd6d6"/><path d="M615 150v608" stroke="#aebfca" stroke-dasharray="6 6"/>
+<text x="985" y="125">侧面  PROFILE</text><rect x="805" y="149" width="360" height="610" fill="white" stroke="#cbd6d6"/><path d="M985 150v608" stroke="#aebfca" stroke-dasharray="6 6"/>
+<text x="1355" y="125">背面  BACK</text><rect x="1175" y="149" width="360" height="610" fill="white" stroke="#cbd6d6"/><path d="M1355 150v608" stroke="#aebfca" stroke-dasharray="6 6"/>
+</g>
+<g id="guides" stroke="#71a0a4" stroke-width="1"><path id="guide0" d="M50 177h1500" /><path id="guide1" d="M50 224h1500" stroke-dasharray="8 5"/><path id="guide2" d="M50 288h1500" stroke-dasharray="8 5"/><path id="guide3" d="M50 412h1500" stroke-dasharray="8 5"/><path id="guide4" d="M50 727h1500" /></g>
+<text x="65" y="813" font-size="22">表情差异　/　EXPRESSIONS</text><text x="1155" y="813" font-size="22">色样　/　PALETTE</text>
+<rect x="65" y="836" width="200" height="184" stroke="#cbd6d6" fill="white"/><text x="165" y="1054" font-size="18" text-anchor="middle">平静</text><rect x="280" y="836" width="200" height="184" stroke="#cbd6d6" fill="white"/><text x="380" y="1054" font-size="18" text-anchor="middle">喜悦</text><rect x="495" y="836" width="200" height="184" stroke="#cbd6d6" fill="white"/><text x="595" y="1054" font-size="18" text-anchor="middle">愤怒</text><rect x="710" y="836" width="200" height="184" stroke="#cbd6d6" fill="white"/><text x="810" y="1054" font-size="18" text-anchor="middle">悲伤</text><rect x="925" y="836" width="200" height="184" stroke="#cbd6d6" fill="white"/><text x="1025" y="1054" font-size="18" text-anchor="middle">惊讶</text>
+<rect x="1155" y="836" width="87" height="87" stroke="#cbd6d6" fill="white"/><rect x="1252" y="836" width="87" height="87" stroke="#cbd6d6" fill="white"/><rect x="1349" y="836" width="87" height="87" stroke="#cbd6d6" fill="white"/><rect x="1446" y="836" width="87" height="87" stroke="#cbd6d6" fill="white"/><rect x="1155" y="933" width="87" height="87" stroke="#cbd6d6" fill="white"/><rect x="1252" y="933" width="87" height="87" stroke="#cbd6d6" fill="white"/><rect x="1349" y="933" width="87" height="87" stroke="#cbd6d6" fill="white"/><rect x="1446" y="933" width="87" height="87" stroke="#cbd6d6" fill="white"/>
+<text x="1155" y="1054" font-size="17">版本 __________　校对 __________</text>
+</g></svg>
