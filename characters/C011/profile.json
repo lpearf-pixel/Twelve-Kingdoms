@@ -1,0 +1,78 @@
+{
+  "schema": 1,
+  "id": "C011",
+  "name": "夕晖",
+  "aliases": [
+    "夕暉"
+  ],
+  "group": "庆国及庆国相关人物",
+  "role": "虎啸之弟",
+  "focus": "兄弟同框比例",
+  "variants": [],
+  "frames": [
+    {
+      "id": "M34-09",
+      "episode": 34,
+      "time": "14:56",
+      "source": "https://tubitv.com/tv-shows/556898/s01-e34-a-great-distance-in-the-wind-the-sky-at-dawn-pt-11",
+      "view": "右侧面",
+      "notes": "中间黑发，浅蓝发带与淡黄领巾。可见侧脸和领结",
+      "variant": null,
+      "path": "assets/stills/ep34/14-56.jpg",
+      "url": "https://raw.githubusercontent.com/lpearf-pixel/Twelve-Kingdoms/main/assets/stills/ep34/14-56.jpg",
+      "sha256": "9dfece294e47e17f5f256702eea8e8c30146dd97175244866adc9251781a6ed7"
+    },
+    {
+      "id": "M34-08",
+      "episode": 34,
+      "time": "15:00",
+      "source": "https://tubitv.com/tv-shows/556898/s01-e34-a-great-distance-in-the-wind-the-sky-at-dawn-pt-11",
+      "view": "右侧局部",
+      "notes": "浅蓝布包发髻，两条飘带下垂。鼻下出画",
+      "variant": null,
+      "path": "assets/stills/ep34/15-00.jpg",
+      "url": "https://raw.githubusercontent.com/lpearf-pixel/Twelve-Kingdoms/main/assets/stills/ep34/15-00.jpg",
+      "sha256": "f495b326a4f54eaf82c71c215438f1982014b323be04068e301c8f375feda118"
+    }
+  ],
+  "colors": [
+    {
+      "part": "发带",
+      "hex": "#A1BACE",
+      "xy": [
+        167,
+        193
+      ],
+      "frame": "M34-09"
+    }
+  ],
+  "publications": [],
+  "relations": [
+    {
+      "subject": "C010",
+      "object": "C011",
+      "subject_name": "虎啸",
+      "object_name": "夕晖",
+      "relation": "兄长",
+      "period": "家族",
+      "source": "待逐章复核 · 项目工作表",
+      "url": "https://raw.githubusercontent.com/lpearf-pixel/Twelve-Kingdoms/main/data/characters.csv",
+      "evidence": "provisional"
+    }
+  ],
+  "candidate_episodes": [
+    30,
+    32,
+    33,
+    34,
+    35,
+    36,
+    37,
+    38,
+    39
+  ],
+  "artbook_pages": "76",
+  "turnaround": "未核齐",
+  "missing": "正面、背面及足部",
+  "production_ready": false
+}

@@ -1,0 +1,164 @@
+{
+  "schema": 1,
+  "id": "C030",
+  "name": "尚隆",
+  "aliases": [
+    "延王尚隆",
+    "小松尚隆"
+  ],
+  "group": "雁国",
+  "role": "延王，小松尚隆",
+  "focus": "蓬莱时期与雁国服装分开",
+  "variants": [
+    {
+      "id": "early",
+      "title": "雁国往事",
+      "note": "约早于阳子故事五百年。回忆发生时间与讲述时间分别记录。",
+      "frame_ids": [
+        "TV41-25",
+        "TV41-27",
+        "TV41-31"
+      ]
+    }
+  ],
+  "frames": [
+    {
+      "id": "TV41-25",
+      "episode": 41,
+      "time": "21:06",
+      "source": "https://tubitv.com/tv-shows/556905/s01-e41-sea-god-of-the-east-azure-sea-of-the-west-pt-1",
+      "view": "偏正面",
+      "notes": "右侧红绳束发，白色高领和金色领边",
+      "variant": "early",
+      "path": "assets/stills/ep41/21-06.jpg",
+      "url": "https://raw.githubusercontent.com/lpearf-pixel/Twelve-Kingdoms/main/assets/stills/ep41/21-06.jpg",
+      "sha256": "0b849d3bef70607207816996856c23902bc9893c34d766a2840e38a92ea6d671"
+    },
+    {
+      "id": "TV41-27",
+      "episode": 41,
+      "time": "21:16",
+      "source": "https://tubitv.com/tv-shows/556905/s01-e41-sea-god-of-the-east-azure-sea-of-the-west-pt-1",
+      "view": "左向站姿",
+      "notes": "左起第二，深色长袍和长马尾，脚出画",
+      "variant": "early",
+      "path": "assets/stills/ep41/21-16.jpg",
+      "url": "https://raw.githubusercontent.com/lpearf-pixel/Twelve-Kingdoms/main/assets/stills/ep41/21-16.jpg",
+      "sha256": "95441347c3159342e04ec59171524e3bf37f0cba23b31f11534ae78b21bd4fe2"
+    },
+    {
+      "id": "TV41-31",
+      "episode": 41,
+      "time": "21:48",
+      "source": "https://tubitv.com/tv-shows/556905/s01-e41-sea-god-of-the-east-azure-sea-of-the-west-pt-1",
+      "view": "斜背上身",
+      "notes": "后脑红色系绳与金色回纹领边，发尾出画",
+      "variant": "early",
+      "path": "assets/stills/ep41/21-48.jpg",
+      "url": "https://raw.githubusercontent.com/lpearf-pixel/Twelve-Kingdoms/main/assets/stills/ep41/21-48.jpg",
+      "sha256": "a93c1ee7fd466f94fd3bc3bdae924fe0c963729a873ee55242c96d4ed433ff21"
+    }
+  ],
+  "colors": [],
+  "publications": [
+    {
+      "id": "P09",
+      "work": "東の海神 西の滄海",
+      "type": "头像",
+      "notes": "发束后收、斜侧",
+      "source": "https://www.shinchosha.co.jp/12kokuki/series/4.html",
+      "image": "https://www.shinchosha.co.jp/12kokuki/img/common/chara/chara_thumb_6.jpg",
+      "status": "已查看",
+      "date": "2026-12-18"
+    },
+    {
+      "id": "BOOK4",
+      "work": "东之海神 西之沧海",
+      "type": "卷封",
+      "notes": "作品整体用色，仅作篇章参考，不认定画中每个人的身份",
+      "source": "https://www.shinchosha.co.jp/12kokuki/series/4.html",
+      "image": "https://www.shinchosha.co.jp/12kokuki/img/common/book/124055/pc_book.png",
+      "status": "外链"
+    }
+  ],
+  "relations": [
+    {
+      "subject": "C031",
+      "object": "C030",
+      "subject_name": "六太",
+      "object_name": "尚隆",
+      "relation": "选王",
+      "period": "雁国往事",
+      "source": "东之海神 西之沧海",
+      "url": "https://www.shinchosha.co.jp/12kokuki/series/4.html",
+      "evidence": "publisher_synopsis"
+    },
+    {
+      "subject": "C036",
+      "object": "C030",
+      "subject_name": "斡由",
+      "object_name": "尚隆",
+      "relation": "起兵反叛",
+      "period": "元州之乱",
+      "source": "东之海神 西之沧海",
+      "url": "https://www.shinchosha.co.jp/12kokuki/series/4.html",
+      "evidence": "publisher_synopsis"
+    },
+    {
+      "subject": "C032",
+      "object": "C030",
+      "subject_name": "朱衡",
+      "object_name": "尚隆",
+      "relation": "文官",
+      "period": "雁国",
+      "source": "待逐章复核 · 项目工作表",
+      "url": "https://raw.githubusercontent.com/lpearf-pixel/Twelve-Kingdoms/main/data/characters.csv",
+      "evidence": "provisional"
+    },
+    {
+      "subject": "C033",
+      "object": "C030",
+      "subject_name": "帷湍",
+      "object_name": "尚隆",
+      "relation": "臣属",
+      "period": "雁国",
+      "source": "待逐章复核 · 项目工作表",
+      "url": "https://raw.githubusercontent.com/lpearf-pixel/Twelve-Kingdoms/main/data/characters.csv",
+      "evidence": "provisional"
+    },
+    {
+      "subject": "C034",
+      "object": "C030",
+      "subject_name": "成笙",
+      "object_name": "尚隆",
+      "relation": "武官",
+      "period": "雁国",
+      "source": "待逐章复核 · 项目工作表",
+      "url": "https://raw.githubusercontent.com/lpearf-pixel/Twelve-Kingdoms/main/data/characters.csv",
+      "evidence": "provisional"
+    }
+  ],
+  "candidate_episodes": [
+    3,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    20,
+    21,
+    24,
+    39,
+    40,
+    41,
+    42,
+    43,
+    44,
+    45
+  ],
+  "artbook_pages": "宫中34、35，蓬莱88",
+  "turnaround": "未核齐",
+  "missing": "同装全身正侧背核验",
+  "production_ready": false
+}

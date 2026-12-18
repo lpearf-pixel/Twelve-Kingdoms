@@ -31,4 +31,4 @@
 
 ## 下一处应核对的镜头
 
-大阪清单把两人都标为第 26 集初登场。[26 集配音表](https://www.mau2.com/anime/juunikokuki/ep/26)列供王，未见供麒署名，不能排除无台词出镜。[27 集](https://www.mau2.com/anime/juunikokuki/ep/27)和[28 集](https://www.mau2.com/anime/juunikokuki/ep/28)均列两人，优先查这两集。尚未查验正片，未填写时间码。找到可用画面时记录片源版本、起止秒、视角、是否裁脚及服装时期，不跨版本拼接。
+大阪清单把两人都标为第 26 集初登场。[26 集配音表](https://www.mau2.com/anime/juunikokuki/ep/26)列供王，未见供麒署名，不能排除无台词出镜。[27 集](https://www.mau2.com/anime/juunikokuki/ep/27)和[28 集](https://www.mau2.com/anime/juunikokuki/ep/28)均列两人，优先查这两集。第 27、28 集已有[珠晶](../characters/C017/)与[供麒](../characters/C018/)带时间码的截图，第 26 集仍待核。找到可用画面时记录片源版本、起止秒、视角、是否裁脚及服装时期，不跨版本拼接。

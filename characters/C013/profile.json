@@ -1,0 +1,30 @@
+{
+  "schema": 1,
+  "id": "C013",
+  "name": "桂桂",
+  "aliases": [],
+  "group": "庆国及庆国相关人物",
+  "role": "里家人物",
+  "focus": "儿童比例",
+  "variants": [],
+  "frames": [],
+  "colors": [],
+  "publications": [],
+  "relations": [],
+  "candidate_episodes": [
+    15,
+    20,
+    24,
+    28,
+    29,
+    30,
+    32,
+    33,
+    34,
+    39
+  ],
+  "artbook_pages": "",
+  "turnaround": "未核齐",
+  "missing": "首张可辨认正片图",
+  "production_ready": false
+}

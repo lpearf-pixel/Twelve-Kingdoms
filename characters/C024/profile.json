@@ -1,0 +1,76 @@
+{
+  "schema": 1,
+  "id": "C024",
+  "name": "白汕子",
+  "aliases": [
+    "白仙子"
+  ],
+  "group": "戴国与蓬山",
+  "role": "泰麒的女怪",
+  "focus": "白发、兽身、四足与尾部",
+  "variants": [],
+  "frames": [
+    {
+      "id": "TV18-08",
+      "episode": 18,
+      "time": "04:04",
+      "source": "https://tubitv.com/tv-shows/556882/s01-e18-sea-of-the-wind-shore-of-the-labyrinth-pt-4",
+      "view": "斜正面",
+      "notes": "左侧白色长发，左下可见豹纹兽身，四足未入画",
+      "variant": null,
+      "path": "assets/stills/ep18/04-04.jpg",
+      "url": "https://raw.githubusercontent.com/lpearf-pixel/Twelve-Kingdoms/main/assets/stills/ep18/04-04.jpg",
+      "sha256": "2587aa7ceff0d762b8f8bb16c0f5aec8759f897723d55f9380a48e1436057874"
+    },
+    {
+      "id": "TV18-10",
+      "episode": 18,
+      "time": "11:45",
+      "source": "https://tubitv.com/tv-shows/556882/s01-e18-sea-of-the-wind-shore-of-the-labyrinth-pt-4",
+      "view": "俯身近景",
+      "notes": "左侧白发和青绿眼睛，前景遮面",
+      "variant": null,
+      "path": "assets/stills/ep18/11-45.jpg",
+      "url": "https://raw.githubusercontent.com/lpearf-pixel/Twelve-Kingdoms/main/assets/stills/ep18/11-45.jpg",
+      "sha256": "9e798fb821cb6376779a68360cf9ce1500bfbf2b3e864392cb6b76b50b07528e"
+    }
+  ],
+  "colors": [],
+  "publications": [
+    {
+      "id": "P08",
+      "work": "風の海 迷宮の岸",
+      "type": "头像",
+      "notes": "侧脸与发丝",
+      "source": "https://www.shinchosha.co.jp/12kokuki/series/3.html",
+      "image": "https://www.shinchosha.co.jp/12kokuki/img/common/chara/chara_thumb_13.jpg",
+      "status": "已查看",
+      "date": "2026-12-18"
+    }
+  ],
+  "relations": [
+    {
+      "subject": "C024",
+      "object": "C021",
+      "subject_name": "白汕子",
+      "object_name": "泰麒",
+      "relation": "女怪照护",
+      "period": "蓬山幼年",
+      "source": "风之海 迷宫之岸",
+      "url": "https://www.shinchosha.co.jp/12kokuki/series/3.html",
+      "evidence": "publisher_synopsis"
+    }
+  ],
+  "candidate_episodes": [
+    15,
+    16,
+    17,
+    18,
+    19,
+    21
+  ],
+  "artbook_pages": "",
+  "turnaround": "未核齐",
+  "missing": "同装全身正侧背核验",
+  "production_ready": false
+}

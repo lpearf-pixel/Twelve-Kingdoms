@@ -1,0 +1,111 @@
+{
+  "schema": 1,
+  "id": "C023",
+  "name": "李斋",
+  "aliases": [
+    "李斎"
+  ],
+  "group": "戴国与蓬山",
+  "role": "戴国将军",
+  "focus": "升山装、骑装与铠甲",
+  "variants": [
+    {
+      "id": "candidate",
+      "title": "升山",
+      "note": "与后来赴庆的身体状况分开。",
+      "frame_ids": [
+        "TV18-16"
+      ]
+    },
+    {
+      "id": "appeal",
+      "title": "赴庆求援",
+      "note": "寻求景王帮助。",
+      "frame_ids": []
+    },
+    {
+      "id": "return",
+      "title": "回戴",
+      "note": "与泰麒寻王。",
+      "frame_ids": []
+    }
+  ],
+  "frames": [
+    {
+      "id": "TV18-16",
+      "episode": 18,
+      "time": "20:05",
+      "source": "https://tubitv.com/tv-shows/556882/s01-e18-sea-of-the-wind-shore-of-the-labyrinth-pt-4",
+      "view": "正面至腰",
+      "notes": "红棕长发，青领紫衣、金色扣饰与深红腰带",
+      "variant": "candidate",
+      "path": "assets/stills/ep18/20-05.jpg",
+      "url": "https://raw.githubusercontent.com/lpearf-pixel/Twelve-Kingdoms/main/assets/stills/ep18/20-05.jpg",
+      "sha256": "cd3238834d9dd643f2f9bf5f87749ee7f296ecaab0fcdad7d4d6037bf283dfcb"
+    }
+  ],
+  "colors": [],
+  "publications": [
+    {
+      "id": "P19",
+      "work": "黄昏の岸 暁の天",
+      "type": "头像",
+      "notes": "面部朝向与发际线",
+      "source": "https://www.shinchosha.co.jp/12kokuki/series/9.html",
+      "image": "https://www.shinchosha.co.jp/12kokuki/img/common/chara/chara_thumb_19.jpg",
+      "status": "已查看",
+      "date": "2026-12-18"
+    },
+    {
+      "id": "P23",
+      "work": "白銀の墟 玄の月",
+      "type": "头像",
+      "notes": "侧脸与发丝",
+      "source": "https://www.shinchosha.co.jp/12kokuki/series/10.html",
+      "image": "https://www.shinchosha.co.jp/12kokuki/img/common/chara/chara_thumb_26.jpg",
+      "status": "已查看",
+      "date": "2026-12-18"
+    },
+    {
+      "id": "BOOK9",
+      "work": "黄昏之岸 晓之天",
+      "type": "卷封",
+      "notes": "作品整体用色，仅作篇章参考，不认定画中每个人的身份",
+      "source": "https://www.shinchosha.co.jp/12kokuki/series/9.html",
+      "image": "https://www.shinchosha.co.jp/12kokuki/img/common/book/124061/pc_book.png",
+      "status": "外链"
+    }
+  ],
+  "relations": [
+    {
+      "subject": "C023",
+      "object": "C001",
+      "subject_name": "李斋",
+      "object_name": "中岛阳子",
+      "relation": "赴庆求援",
+      "period": "戴王失踪约六年后",
+      "source": "黄昏之岸 晓之天",
+      "url": "https://www.shinchosha.co.jp/12kokuki/series/9.html",
+      "evidence": "publisher_synopsis"
+    },
+    {
+      "subject": "C023",
+      "object": "C021",
+      "subject_name": "李斋",
+      "object_name": "泰麒",
+      "relation": "同行寻找骁宗",
+      "period": "回戴",
+      "source": "白银之墟 玄之月",
+      "url": "https://www.shinchosha.co.jp/12kokuki/series/10.html",
+      "evidence": "publisher_synopsis"
+    }
+  ],
+  "candidate_episodes": [
+    18,
+    19
+  ],
+  "artbook_pages": "66、67",
+  "turnaround": "未核齐",
+  "missing": "同装全身正侧背核验",
+  "production_ready": false
+}

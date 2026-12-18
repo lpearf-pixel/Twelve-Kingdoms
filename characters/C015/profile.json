@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "C015",
+  "name": "呀峰",
+  "aliases": [],
+  "group": "庆国及庆国相关人物",
+  "role": "和州侯",
+  "focus": "官服",
+  "variants": [],
+  "frames": [],
+  "colors": [],
+  "publications": [],
+  "relations": [],
+  "candidate_episodes": [
+    24,
+    33
+  ],
+  "artbook_pages": "",
+  "turnaround": "未核齐",
+  "missing": "首张可辨认正片图",
+  "production_ready": false
+}

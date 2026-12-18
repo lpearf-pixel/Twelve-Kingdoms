@@ -1,0 +1,305 @@
+{
+  "schema": 1,
+  "id": "C001",
+  "name": "中岛阳子",
+  "aliases": [
+    "阳子",
+    "中嶋陽子",
+    "陽子",
+    "景王阳子",
+    "中島陽子"
+  ],
+  "group": "庆国及庆国相关人物",
+  "role": "景王，蓬莱出身",
+  "focus": "校服、行旅装、朝服分开",
+  "variants": [
+    {
+      "id": "school",
+      "title": "蓬莱 · 学生",
+      "note": "只见突然来访者，尚未理解王位。",
+      "frame_ids": [
+        "Y0101"
+      ]
+    },
+    {
+      "id": "journey",
+      "title": "渡海后 · 行旅",
+      "note": "与景麒失散后先求自保，遇乐俊后重新学习信任。",
+      "frame_ids": []
+    },
+    {
+      "id": "street",
+      "title": "庆国 · 束发",
+      "note": "已即位，观察民间。不能由此推断旁人知道她的身份。",
+      "frame_ids": [
+        "M30-06"
+      ]
+    },
+    {
+      "id": "court",
+      "title": "庆国 · 冠服",
+      "note": "黑金冠和白袖仅见局部。不得回填学生期。",
+      "frame_ids": [
+        "Y4001"
+      ]
+    }
+  ],
+  "frames": [
+    {
+      "id": "M30-06",
+      "episode": 30,
+      "time": "19:04",
+      "source": "https://tubitv.com/tv-shows/556894/s01-e30-a-great-distance-in-the-wind-the-sky-at-dawn-pt-8",
+      "view": "束发近景",
+      "notes": "红发挽髻，深绿束带，额发分束，前景手部遮挡",
+      "variant": "street",
+      "path": "assets/stills/ep30/19-04.jpg",
+      "url": "https://raw.githubusercontent.com/lpearf-pixel/Twelve-Kingdoms/main/assets/stills/ep30/19-04.jpg",
+      "sha256": "85dc0fb3597f61f0221bad230794ef582b8ee583e96e4b207ba3a0463d23c7e9"
+    },
+    {
+      "id": "Y0101",
+      "episode": 1,
+      "time": "19:02",
+      "source": "https://tubitv.com/tv-shows/556865/s01-e01-shadow-of-the-moon-sea-of-the-shadow-pt-1",
+      "view": "仰视右侧",
+      "notes": "中央棕红长发，侧脸及额发可辨，雨夜偏色。左侧短发是杉本，右侧为景麒。衣装不可判。",
+      "variant": "school",
+      "path": "assets/stills/ep01/19-02.jpg",
+      "url": "https://raw.githubusercontent.com/lpearf-pixel/Twelve-Kingdoms/main/assets/stills/ep01/19-02.jpg",
+      "sha256": "19d0dc5d894d6a923d54c462d8034c88e96eed85cfbcc854ccacf533c4e7b3fe"
+    },
+    {
+      "id": "Y4001",
+      "episode": 40,
+      "time": "04:14",
+      "source": "https://tubitv.com/tv-shows/556904/s01-e40-ally-of-the-moon",
+      "view": "右向侧坐",
+      "notes": "画面最左，黑金冠、红发、垂饰和白袖可见。画边截去后脑部分",
+      "variant": "court",
+      "path": "assets/stills/ep40/04-14.jpg",
+      "url": "https://raw.githubusercontent.com/lpearf-pixel/Twelve-Kingdoms/main/assets/stills/ep40/04-14.jpg",
+      "sha256": "6a07d01ffafd3eb2effe7749942e66a6d0db7b59a38d331470d6957f9cdbb768"
+    }
+  ],
+  "colors": [
+    {
+      "part": "红发",
+      "hex": "#543138",
+      "xy": [
+        218,
+        100
+      ],
+      "frame": "M30-06"
+    },
+    {
+      "part": "发带",
+      "hex": "#46473A",
+      "xy": [
+        204,
+        56
+      ],
+      "frame": "M30-06"
+    }
+  ],
+  "publications": [
+    {
+      "id": "P03",
+      "work": "月の影 影の海",
+      "type": "头像",
+      "notes": "短发、浅色领口",
+      "source": "https://www.shinchosha.co.jp/12kokuki/series/2.html",
+      "image": "https://www.shinchosha.co.jp/12kokuki/img/common/chara/chara_thumb_20.jpg",
+      "status": "已查看",
+      "date": "2026-12-18"
+    },
+    {
+      "id": "P11",
+      "work": "風の万里 黎明の空",
+      "type": "头像",
+      "notes": "长发、眉眼特写",
+      "source": "https://www.shinchosha.co.jp/12kokuki/series/5.html",
+      "image": "https://www.shinchosha.co.jp/12kokuki/img/common/chara/chara_thumb_14.jpg",
+      "status": "已查看",
+      "date": "2026-12-18"
+    },
+    {
+      "id": "P20",
+      "work": "黄昏の岸 暁の天",
+      "type": "头像",
+      "notes": "长发、眉眼特写",
+      "source": "https://www.shinchosha.co.jp/12kokuki/series/9.html",
+      "image": "https://www.shinchosha.co.jp/12kokuki/img/common/chara/chara_thumb_14.jpg",
+      "status": "已查看",
+      "date": "2026-12-18"
+    },
+    {
+      "id": "BOOK2",
+      "work": "月之影 影之海",
+      "type": "卷封",
+      "notes": "作品整体用色，仅作篇章参考，不认定画中每个人的身份",
+      "source": "https://www.shinchosha.co.jp/12kokuki/series/2.html",
+      "image": "https://www.shinchosha.co.jp/12kokuki/img/common/book/124052/pc_book.png",
+      "status": "外链"
+    },
+    {
+      "id": "BOOK5",
+      "work": "风之万里 黎明之空",
+      "type": "卷封",
+      "notes": "作品整体用色，仅作篇章参考，不认定画中每个人的身份",
+      "source": "https://www.shinchosha.co.jp/12kokuki/series/5.html",
+      "image": "https://www.shinchosha.co.jp/12kokuki/img/common/book/124056/pc_book.png",
+      "status": "外链"
+    }
+  ],
+  "relations": [
+    {
+      "subject": "C002",
+      "object": "C001",
+      "subject_name": "景麒",
+      "object_name": "中岛阳子",
+      "relation": "选定并立誓效忠",
+      "period": "蓬莱初遇",
+      "source": "月之影 影之海",
+      "url": "https://www.shinchosha.co.jp/12kokuki/series/2.html",
+      "evidence": "publisher_synopsis"
+    },
+    {
+      "subject": "C003",
+      "object": "C001",
+      "subject_name": "乐俊",
+      "object_name": "中岛阳子",
+      "relation": "救助并同行",
+      "period": "巧国遇险后",
+      "source": "月之影 影之海",
+      "url": "https://www.shinchosha.co.jp/12kokuki/series/2.html",
+      "evidence": "publisher_synopsis"
+    },
+    {
+      "subject": "C001",
+      "object": "C003",
+      "subject_name": "中岛阳子",
+      "object_name": "乐俊",
+      "relation": "友人通信",
+      "period": "即位后",
+      "source": "华胥之幽梦",
+      "url": "https://www.shinchosha.co.jp/12kokuki/series/8.html",
+      "evidence": "publisher_synopsis"
+    },
+    {
+      "subject": "C004",
+      "object": "C001",
+      "subject_name": "大木铃",
+      "object_name": "中岛阳子",
+      "relation": "希望求见",
+      "period": "脱离役使后，尚非相识",
+      "source": "风之万里 黎明之空",
+      "url": "https://www.shinchosha.co.jp/12kokuki/series/5.html",
+      "evidence": "publisher_synopsis"
+    },
+    {
+      "subject": "C005",
+      "object": "C001",
+      "subject_name": "祥琼",
+      "object_name": "中岛阳子",
+      "relation": "视对方为自己失去地位的对照",
+      "period": "失位后，单向看法",
+      "source": "风之万里 黎明之空",
+      "url": "https://www.shinchosha.co.jp/12kokuki/series/5.html",
+      "evidence": "publisher_synopsis"
+    },
+    {
+      "subject": "C023",
+      "object": "C001",
+      "subject_name": "李斋",
+      "object_name": "中岛阳子",
+      "relation": "赴庆求援",
+      "period": "戴王失踪约六年后",
+      "source": "黄昏之岸 晓之天",
+      "url": "https://www.shinchosha.co.jp/12kokuki/series/9.html",
+      "evidence": "publisher_synopsis"
+    },
+    {
+      "subject": "C038",
+      "object": "C001",
+      "subject_name": "杉本优香",
+      "object_name": "中岛阳子",
+      "relation": "同学，被卷入渡海",
+      "period": "电视版第2集",
+      "source": "TV 限定 · Tubi",
+      "url": "https://tubitv.com/tv-shows/556866/s01-e02-shadow-of-the-moon-sea-of-the-shadow-pt-2",
+      "evidence": "tv"
+    },
+    {
+      "subject": "C039",
+      "object": "C001",
+      "subject_name": "浅野郁也",
+      "object_name": "中岛阳子",
+      "relation": "同学，被卷入渡海",
+      "period": "电视版第2集",
+      "source": "TV 限定 · Tubi",
+      "url": "https://tubitv.com/tv-shows/556866/s01-e02-shadow-of-the-moon-sea-of-the-shadow-pt-2",
+      "evidence": "tv"
+    },
+    {
+      "subject": "C007",
+      "object": "C001",
+      "subject_name": "远甫",
+      "object_name": "中岛阳子",
+      "relation": "教导",
+      "period": "庆国",
+      "source": "待逐章复核 · 项目工作表",
+      "url": "https://raw.githubusercontent.com/lpearf-pixel/Twelve-Kingdoms/main/data/characters.csv",
+      "evidence": "provisional"
+    }
+  ],
+  "candidate_episodes": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    32,
+    33,
+    34,
+    35,
+    36,
+    37,
+    38,
+    39,
+    40,
+    41,
+    42,
+    43,
+    44,
+    45
+  ],
+  "artbook_pages": "校服29、30ab，袍31，武装45",
+  "turnaround": "未核齐",
+  "missing": "同装全身正侧背核验",
+  "production_ready": false
+}

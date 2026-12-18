@@ -1,0 +1,123 @@
+{
+  "schema": 1,
+  "id": "C003",
+  "name": "乐俊",
+  "aliases": [
+    "楽俊"
+  ],
+  "group": "庆国及庆国相关人物",
+  "role": "巧国出身的半兽，阳子的旅伴",
+  "focus": "鼠形、人形分别补全身",
+  "variants": [
+    {
+      "id": "rat",
+      "title": "巧国 · 鼠形",
+      "note": "救助阳子时有自己的求学与仕途目标。",
+      "frame_ids": [
+        "TV06-07"
+      ]
+    },
+    {
+      "id": "human",
+      "title": "人形",
+      "note": "人形身高待核。",
+      "frame_ids": []
+    }
+  ],
+  "frames": [
+    {
+      "id": "TV06-07",
+      "episode": 6,
+      "time": "05:39",
+      "source": "https://tubitv.com/tv-shows/556870/s01-e06-shadow-of-the-moon-sea-of-the-shadow-pt-6",
+      "view": "鼠形仰头",
+      "notes": "灰色背毛、米白口鼻和粉灰耳内，右耳外缘出画。人形另查",
+      "variant": "rat",
+      "path": "assets/stills/ep06/05-39.jpg",
+      "url": "https://raw.githubusercontent.com/lpearf-pixel/Twelve-Kingdoms/main/assets/stills/ep06/05-39.jpg",
+      "sha256": "ce55cb28802001e27626dc485ada0bce6b15ecfaf992f6f897be70701465de50"
+    }
+  ],
+  "colors": [
+    {
+      "part": "额毛",
+      "hex": "#908F8D",
+      "xy": [
+        189,
+        128
+      ],
+      "frame": "TV06-07"
+    },
+    {
+      "part": "口鼻",
+      "hex": "#D9C6B8",
+      "xy": [
+        175,
+        169
+      ],
+      "frame": "TV06-07"
+    }
+  ],
+  "publications": [
+    {
+      "id": "P05",
+      "work": "月の影 影の海",
+      "type": "头像",
+      "notes": "鼠形、圆耳与长须",
+      "source": "https://www.shinchosha.co.jp/12kokuki/series/2.html",
+      "image": "https://www.shinchosha.co.jp/12kokuki/img/common/chara/chara_thumb_22.jpg",
+      "status": "已查看",
+      "date": "2026-12-18"
+    }
+  ],
+  "relations": [
+    {
+      "subject": "C003",
+      "object": "C001",
+      "subject_name": "乐俊",
+      "object_name": "中岛阳子",
+      "relation": "救助并同行",
+      "period": "巧国遇险后",
+      "source": "月之影 影之海",
+      "url": "https://www.shinchosha.co.jp/12kokuki/series/2.html",
+      "evidence": "publisher_synopsis"
+    },
+    {
+      "subject": "C001",
+      "object": "C003",
+      "subject_name": "中岛阳子",
+      "object_name": "乐俊",
+      "relation": "友人通信",
+      "period": "即位后",
+      "source": "华胥之幽梦",
+      "url": "https://www.shinchosha.co.jp/12kokuki/series/8.html",
+      "evidence": "publisher_synopsis"
+    }
+  ],
+  "candidate_episodes": [
+    6,
+    7,
+    9,
+    10,
+    12,
+    13,
+    14,
+    22,
+    24,
+    28,
+    29,
+    30,
+    31,
+    32,
+    39,
+    40,
+    41,
+    42,
+    43,
+    45
+  ],
+  "artbook_pages": "鼠形50、51，人形52",
+  "turnaround": "未核齐",
+  "missing": "同装全身正侧背核验",
+  "production_ready": false
+}

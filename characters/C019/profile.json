@@ -1,0 +1,44 @@
+{
+  "schema": 1,
+  "id": "C019",
+  "name": "顽丘",
+  "aliases": [
+    "頑丘"
+  ],
+  "group": "恭国与升山",
+  "role": "朱氏，珠晶的升山旅伴",
+  "focus": "黄海旅装",
+  "variants": [],
+  "frames": [],
+  "colors": [],
+  "publications": [
+    {
+      "id": "P15",
+      "work": "図南の翼",
+      "type": "头像",
+      "notes": "头巾、侧脸",
+      "source": "https://www.shinchosha.co.jp/12kokuki/series/7.html",
+      "image": "https://www.shinchosha.co.jp/12kokuki/img/common/chara/chara_thumb_17.jpg",
+      "status": "已查看",
+      "date": "2026-12-18"
+    }
+  ],
+  "relations": [
+    {
+      "subject": "C017",
+      "object": "C019",
+      "subject_name": "珠晶",
+      "object_name": "顽丘",
+      "relation": "雇请护送",
+      "period": "出发升山",
+      "source": "图南之翼",
+      "url": "https://www.shinchosha.co.jp/12kokuki/series/7.html",
+      "evidence": "publisher_synopsis"
+    }
+  ],
+  "candidate_episodes": [],
+  "artbook_pages": "",
+  "turnaround": "未核齐",
+  "missing": "全身出版图与动画出处",
+  "production_ready": false
+}

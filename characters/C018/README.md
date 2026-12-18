@@ -1,0 +1,55 @@
+# 供麒 · C018
+
+[人物目录](../) · [读取 JSON](profile.json) · [画集索引](../../docs/model-sheets.md)
+
+恭国麒麟　｜　恭国与升山　｜　检索名 供麒
+
+**4 张电视画面**　正面、严格侧面、背面与兽形。画集查页 79。待补 清晰站姿与背面。
+
+[升山时期的服装证据与画集页码](../../docs/tonan.md)
+
+![第 27 集 04:40 · 正面站姿](../../assets/stills/ep27/04-40.jpg)
+
+[第 27 集 04:40 · 正面站姿](https://tubitv.com/tv-shows/556891/s01-e27-a-great-distance-in-the-wind-the-sky-at-dawn-pt-5) · K2703 · court　左侧灰青门襟镶白边，五道金扣。桌面挡住下摆
+
+## 剧情阶段与造型判断（含剧透）
+
+**升山故事 · 待核** `ascent`　相遇时形态及领袖鞋履未核。　暂无已归类镜头
+
+**在位 · 人形** `court`　远景可见袍长，近景核白边及金扣。　K2701 / K2703 / K2702 / K2801
+
+**头肩覆布** `covered`　临时织物另列，不能当作袍领。　K2802
+
+**麒麟形** `beast`　待核轮廓。　暂无已归类镜头
+
+## 人物关系与发生时点
+
+- [供麒](../C018/) → [珠晶](../C017/)　恭国麒麟与供王 · 选定之后　[待逐章复核 · 项目工作表](https://raw.githubusercontent.com/lpearf-pixel/Twelve-Kingdoms/main/data/characters.csv)
+
+## 镜头色样
+
+![镜头色值与坐标](colors.svg)
+
+原图左上为原点，5×5 像素中位数。保留环境光偏色，不作官方标准色。
+
+## 其余电视画面
+
+![第 27 集 04:36 · 站姿远景](../../assets/stills/ep27/04-36.jpg)
+
+[第 27 集 04:36 · 站姿远景](https://tubitv.com/tv-shows/556891/s01-e27-a-great-distance-in-the-wind-the-sky-at-dawn-pt-5) · K2701 · court　桌左头脚入画。可看袍长，朝向与鞋形难辨
+
+![第 28 集 17:49 · 左向侧脸](../../assets/stills/ep28/17-49.jpg)
+
+[第 28 集 17:49 · 左向侧脸](https://tubitv.com/tv-shows/556892/s01-e28-a-great-distance-in-the-wind-the-sky-at-dawn-pt-6) · K2801 · court　右侧金发向后梳，脸颊有红痕。下颌出画
+
+![第 28 集 18:40 · 屈膝姿态局部](../../assets/stills/ep28/18-40-kyouki.jpg)
+
+[第 28 集 18:40 · 屈膝姿态局部](https://tubitv.com/tv-shows/556892/s01-e28-a-great-distance-in-the-wind-the-sky-at-dawn-pt-6) · K2802 · covered　青绿色织物搭在头肩。截图仅保留上身，勿当作常服领片
+
+仅定位 · [K2702 第 27 集 05:22](https://tubitv.com/tv-shows/556891/s01-e27-a-great-distance-in-the-wind-the-sky-at-dawn-pt-5)　高领和灰青色门襟沿白细边展开，胸前可见三道金扣，下摆出画
+
+## 出版图与辅助线索 · 外链可能失效
+
+[B02-K 周边 · Q版](https://store.shopping.yahoo.co.jp/kdmbz/p157632.html)　长发和长袍 · [已查看](https://item-shopping.c.yimg.jp/i/n/kdmbz_p157632)
+
+候选集号　27 28

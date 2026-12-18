@@ -1,0 +1,64 @@
+{
+  "schema": 1,
+  "id": "C025",
+  "name": "蓉可",
+  "aliases": [],
+  "group": "戴国与蓬山",
+  "role": "照料泰麒的蓬山女仙",
+  "focus": "双环髻、花饰与披帛",
+  "variants": [],
+  "frames": [
+    {
+      "id": "TV18-11",
+      "episode": 18,
+      "time": "11:45",
+      "source": "https://tubitv.com/tv-shows/556882/s01-e18-sea-of-the-wind-shore-of-the-labyrinth-pt-4",
+      "view": "低头近景",
+      "notes": "右侧双鬓粉花、齐刘海和碧色衣领",
+      "variant": null,
+      "path": "assets/stills/ep18/11-45.jpg",
+      "url": "https://raw.githubusercontent.com/lpearf-pixel/Twelve-Kingdoms/main/assets/stills/ep18/11-45.jpg",
+      "sha256": "9e798fb821cb6376779a68360cf9ce1500bfbf2b3e864392cb6b76b50b07528e"
+    },
+    {
+      "id": "TV18-12",
+      "episode": 18,
+      "time": "16:45",
+      "source": "https://tubitv.com/tv-shows/556882/s01-e18-sea-of-the-wind-shore-of-the-labyrinth-pt-4",
+      "view": "正面",
+      "notes": "中间双环髻，浅青宽袖配白色披帛。下摆有遮挡",
+      "variant": null,
+      "path": "assets/stills/ep18/16-45.jpg",
+      "url": "https://raw.githubusercontent.com/lpearf-pixel/Twelve-Kingdoms/main/assets/stills/ep18/16-45.jpg",
+      "sha256": "81f87398c54582ec70c27b5f54b86f27b1c657f3da1158550de6b5b9cc147ce7"
+    }
+  ],
+  "colors": [],
+  "publications": [],
+  "relations": [
+    {
+      "subject": "C025",
+      "object": "C021",
+      "subject_name": "蓉可",
+      "object_name": "泰麒",
+      "relation": "照料",
+      "period": "蓬山",
+      "source": "待逐章复核 · 项目工作表",
+      "url": "https://raw.githubusercontent.com/lpearf-pixel/Twelve-Kingdoms/main/data/characters.csv",
+      "evidence": "provisional"
+    }
+  ],
+  "candidate_episodes": [
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21
+  ],
+  "artbook_pages": "",
+  "turnaround": "未核齐",
+  "missing": "同装全身正侧背核验",
+  "production_ready": false
+}

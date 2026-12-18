@@ -1,0 +1,63 @@
+{
+  "schema": 1,
+  "id": "C039",
+  "name": "浅野郁也",
+  "aliases": [],
+  "group": "蓬莱",
+  "role": "阳子的同学",
+  "focus": "校服和旅装",
+  "variants": [],
+  "frames": [
+    {
+      "id": "TV01-04",
+      "episode": 1,
+      "time": "18:13",
+      "source": "https://tubitv.com/tv-shows/556865/s01-e01-shadow-of-the-moon-sea-of-the-shadow-pt-1",
+      "view": "坐姿全身",
+      "notes": "中间向后支撑，外套敞开，双脚可见。远景",
+      "variant": null,
+      "path": "assets/stills/ep01/18-13.jpg",
+      "url": "https://raw.githubusercontent.com/lpearf-pixel/Twelve-Kingdoms/main/assets/stills/ep01/18-13.jpg",
+      "sha256": "91b8b8bf5313d10807f9230b0415aae2967154d5d77475bb10914e69e3e47c1e"
+    }
+  ],
+  "colors": [],
+  "publications": [],
+  "relations": [
+    {
+      "subject": "C039",
+      "object": "C001",
+      "subject_name": "浅野郁也",
+      "object_name": "中岛阳子",
+      "relation": "同学，被卷入渡海",
+      "period": "电视版第2集",
+      "source": "TV 限定 · Tubi",
+      "url": "https://tubitv.com/tv-shows/556866/s01-e02-shadow-of-the-moon-sea-of-the-shadow-pt-2",
+      "evidence": "tv"
+    }
+  ],
+  "candidate_episodes": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    14,
+    27,
+    28,
+    29,
+    30,
+    31,
+    32,
+    33,
+    34,
+    35,
+    36,
+    37,
+    38
+  ],
+  "artbook_pages": "48、49",
+  "turnaround": "未核齐",
+  "missing": "同装全身正侧背核验",
+  "production_ready": false
+}

@@ -1,0 +1,44 @@
+{
+  "schema": 1,
+  "id": "C029",
+  "name": "阿选",
+  "aliases": [
+    "阿選"
+  ],
+  "group": "戴国与蓬山",
+  "role": "戴国将领",
+  "focus": "军装，优先查出版资料",
+  "variants": [],
+  "frames": [],
+  "colors": [],
+  "publications": [
+    {
+      "id": "P24",
+      "work": "白銀の墟 玄の月",
+      "type": "头像",
+      "notes": "眉眼与面部阴影",
+      "source": "https://www.shinchosha.co.jp/12kokuki/series/10.html",
+      "image": "https://www.shinchosha.co.jp/12kokuki/img/common/chara/chara_thumb_27.jpg",
+      "status": "已查看",
+      "date": "2026-12-18"
+    }
+  ],
+  "relations": [
+    {
+      "subject": "C029",
+      "object": "C022",
+      "subject_name": "阿选",
+      "object_name": "骁宗",
+      "relation": "同为将领，处于竞争关系",
+      "period": "戴国",
+      "source": "白银之墟 玄之月",
+      "url": "https://www.shinchosha.co.jp/12kokuki/series/10.html",
+      "evidence": "publisher_synopsis"
+    }
+  ],
+  "candidate_episodes": [],
+  "artbook_pages": "",
+  "turnaround": "未核齐",
+  "missing": "全身出版图与动画出处",
+  "production_ready": false
+}

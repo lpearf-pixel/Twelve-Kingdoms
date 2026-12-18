@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "C037",
+  "name": "骊媚",
+  "aliases": [
+    "驪媚"
+  ],
+  "group": "雁国",
+  "role": "雁国女性角色",
+  "focus": "发饰与额饰",
+  "variants": [],
+  "frames": [],
+  "colors": [],
+  "publications": [],
+  "relations": [],
+  "candidate_episodes": [
+    11,
+    41,
+    42
+  ],
+  "artbook_pages": "",
+  "turnaround": "未核齐",
+  "missing": "首张可辨认正片图",
+  "production_ready": false
+}

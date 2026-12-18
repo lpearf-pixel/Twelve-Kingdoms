@@ -1,0 +1,83 @@
+# 珠晶 · C017
+
+[人物目录](../) · [读取 JSON](profile.json) · [画集索引](../../docs/model-sheets.md)
+
+供王　｜　恭国与升山　｜　检索名 供王、供王珠晶
+
+**6 张电视画面**　宫装正侧背与升山服分开。画集查页 78。待补 严格侧身及正背足部。
+
+[升山时期的服装证据与画集页码](../../docs/tonan.md)
+
+![第 28 集 18:47 · 偏正面站姿](../../assets/stills/ep28/18-47.jpg)
+
+[第 28 集 18:47 · 偏正面站姿](https://tubitv.com/tv-shows/556892/s01-e28-a-great-distance-in-the-wind-the-sky-at-dawn-pt-6) · Z2805 · court　冠至粉紫裙下缘。金色腰结与双环垂带清楚，鞋被前景挡住
+
+## 剧情阶段与造型判断（含剧透）
+
+**升山 · 十二岁** `ascent`　恭国久无王，主动雇请顽丘。此时只知自己的目标，不能预知选王结果。浅色宽袖、深色纹层、红飘带及靴见 Z01。　暂无已归类镜头
+
+**在位 · 宫装** `court`　金冠和环绳辨认头部，正腰金结和背后双带须对照。袖口与裙身不能套给升山期。　Z2704 / Z2701 / Z2703 / Z2702 / Z2801 / Z2802 / Z2803 / Z2806 / Z2804 / Z2805
+
+## 人物关系与发生时点
+
+- [珠晶](../C017/) → [顽丘](../C019/)　雇请护送 · 出发升山　[图南之翼](https://www.shinchosha.co.jp/12kokuki/series/7.html)
+
+- [利广](../C020/) → [珠晶](../C017/)　旅途相助 · 黄海重逢　[图南之翼](https://www.shinchosha.co.jp/12kokuki/series/7.html)
+
+- [供麒](../C018/) → [珠晶](../C017/)　恭国麒麟与供王 · 选定之后　[待逐章复核 · 项目工作表](https://raw.githubusercontent.com/lpearf-pixel/Twelve-Kingdoms/main/data/characters.csv)
+
+## 镜头色样
+
+![镜头色值与坐标](colors.svg)
+
+原图左上为原点，5×5 像素中位数。保留环境光偏色，不作官方标准色。
+
+## 其余电视画面
+
+![第 27 集 03:49 · 斜正面说话](../../assets/stills/ep27/03-49.jpg)
+
+[第 27 集 03:49 · 斜正面说话](https://tubitv.com/tv-shows/556891/s01-e27-a-great-distance-in-the-wind-the-sky-at-dawn-pt-5) · Z2704 · court　金冠、红绳环和耳坠可见，观察立领和肩部层次
+
+![第 27 集 04:36 · 远景坐姿](../../assets/stills/ep27/04-36.jpg)
+
+[第 27 集 04:36 · 远景坐姿](https://tubitv.com/tv-shows/556891/s01-e27-a-great-distance-in-the-wind-the-sky-at-dawn-pt-5) · Z2701 · court　桌右坐姿，衣裙部分遮挡
+
+![第 27 集 04:40 · 左向托腮](../../assets/stills/ep27/04-40.jpg)
+
+[第 27 集 04:40 · 左向托腮](https://tubitv.com/tv-shows/556891/s01-e27-a-great-distance-in-the-wind-the-sky-at-dawn-pt-5) · Z2703 · court　右侧坐姿。看发髻、耳坠、白袖口和胸前绿坠
+
+![第 28 集 17:49 · 近正面抬手](../../assets/stills/ep28/17-49.jpg)
+
+[第 28 集 17:49 · 近正面抬手](https://tubitv.com/tv-shows/556892/s01-e28-a-great-distance-in-the-wind-the-sky-at-dawn-pt-6) · Z2801 · court　左侧冠饰、额发和颈圈可见，裁至领口
+
+![第 28 集 18:40 · 背面站姿](../../assets/stills/ep28/18-40-shushou.jpg)
+
+[第 28 集 18:40 · 背面站姿](https://tubitv.com/tv-shows/556892/s01-e28-a-great-distance-in-the-wind-the-sky-at-dawn-pt-6) · Z2806 · court　深灰背片镶白边，红色肩穗下接浅黄绿袖。腰后两对细带穿金环，头顶和脚出画
+
+仅定位 · [Z2702 第 27 集 05:22](https://tubitv.com/tv-shows/556891/s01-e27-a-great-distance-in-the-wind-the-sky-at-dawn-pt-5)　淡黄绿袖身与白袖口，手指伸至供麒身前
+
+仅定位 · [Z2802 第 28 集 17:53](https://tubitv.com/tv-shows/556892/s01-e28-a-great-distance-in-the-wind-the-sky-at-dawn-pt-6)　淡紫粉立领镶白边，中央圆形扣饰，红色环绳垂穗
+
+仅定位 · [Z2803 第 28 集 18:10](https://tubitv.com/tv-shows/556892/s01-e28-a-great-distance-in-the-wind-the-sky-at-dawn-pt-6)　画面左下可见发髻后方的红绳结、两条垂穗与白领，腰背不全
+
+仅定位 · [Z2804 第 28 集 18:43](https://tubitv.com/tv-shows/556892/s01-e28-a-great-distance-in-the-wind-the-sky-at-dawn-pt-6)　左缘粉紫裙层下露出白色长褶层，结合下一站姿辨认，足部不可见
+
+## 出版图与辅助线索 · 外链可能失效
+
+![図南の翼 头像](https://www.shinchosha.co.jp/12kokuki/img/common/chara/chara_thumb_23.jpg)
+
+[P14 図南の翼 · 头像](https://www.shinchosha.co.jp/12kokuki/series/7.html)　额前发束与发饰 · [已查看](https://www.shinchosha.co.jp/12kokuki/img/common/chara/chara_thumb_23.jpg)
+
+![图南之翼 封面](https://www.shinchosha.co.jp/12kokuki/img/log/20130905_2.png)
+
+[Z01 图南之翼 · 封面](https://www.shinchosha.co.jp/12kokuki/log/53.html)　动态全身 · [已查看](https://www.shinchosha.co.jp/12kokuki/img/log/20130905_2.png)
+
+[Z02 图南之翼 · 局部](https://www.shinchosha.co.jp/12kokuki/log/56.html)　发饰和领口 · [此前可见本次未加载](https://www.shinchosha.co.jp/12kokuki/img/log/20131018_2.png)
+
+[B02-Z 周边 · Q版](https://store.shopping.yahoo.co.jp/kdmbz/p157631.html)　扇与衣袖 · [已查看](https://item-shopping.c.yimg.jp/i/n/kdmbz_p157631)
+
+[Z01-B 图南之翼 · 出版封面](https://www.shinchosha.co.jp/12kokuki/series/7.html)　同图书装不新增视角 · [出版参考](https://www.shinchosha.co.jp/12kokuki/img/common/book/124059/pc_book.png)
+
+[Z10 图南之翼 · 周边商品照片](https://www.suruga-ya.jp/product/detail/560430396)　辅助线索不计视角 · [仅核对商品图链接](https://cdn.suruga-ya.jp/database/pics_webp/game/560430396.jpg.webp)
+
+候选集号　26 27 28 40

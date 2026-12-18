@@ -1,0 +1,60 @@
+{
+  "schema": 1,
+  "id": "C009",
+  "name": "桓魋",
+  "aliases": [],
+  "group": "庆国及庆国相关人物",
+  "role": "庆国将领",
+  "focus": "人形、兽形与军装",
+  "variants": [],
+  "frames": [
+    {
+      "id": "M40-12",
+      "episode": 40,
+      "time": "10:56",
+      "source": "https://tubitv.com/tv-shows/556904/s01-e40-ally-of-the-moon",
+      "view": "左侧面",
+      "notes": "黑发束起，额前尖发束，耳廓和下颌清楚。冠顶裁切",
+      "variant": null,
+      "path": "assets/stills/ep40/10-56.jpg",
+      "url": "https://raw.githubusercontent.com/lpearf-pixel/Twelve-Kingdoms/main/assets/stills/ep40/10-56.jpg",
+      "sha256": "fb362720bec00ca21aad1392518d5534b868c539fc05a24ebd8af9074b1b03a3"
+    }
+  ],
+  "colors": [
+    {
+      "part": "头发",
+      "hex": "#212121",
+      "xy": [
+        655,
+        84
+      ],
+      "frame": "M40-12"
+    },
+    {
+      "part": "肤色",
+      "hex": "#DAB9A6",
+      "xy": [
+        459,
+        217
+      ],
+      "frame": "M40-12"
+    }
+  ],
+  "publications": [],
+  "relations": [],
+  "candidate_episodes": [
+    33,
+    34,
+    35,
+    36,
+    37,
+    38,
+    39,
+    40
+  ],
+  "artbook_pages": "75",
+  "turnaround": "未核齐",
+  "missing": "同装全身正侧背核验",
+  "production_ready": false
+}

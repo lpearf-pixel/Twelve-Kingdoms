@@ -1,0 +1,84 @@
+{
+  "schema": 1,
+  "id": "C034",
+  "name": "成笙",
+  "aliases": [],
+  "group": "雁国",
+  "role": "雁国武官",
+  "focus": "披肩、铠甲和护腿",
+  "variants": [],
+  "frames": [
+    {
+      "id": "TV41-19",
+      "episode": 41,
+      "time": "03:49",
+      "source": "https://tubitv.com/tv-shows/556905/s01-e41-sea-god-of-the-east-azure-sea-of-the-west-pt-1",
+      "view": "偏正面全身",
+      "notes": "右侧抱臂，赭黄披肩、深蓝护甲、护腿和靴子均可见。远景",
+      "variant": null,
+      "path": "assets/stills/ep41/03-49.jpg",
+      "url": "https://raw.githubusercontent.com/lpearf-pixel/Twelve-Kingdoms/main/assets/stills/ep41/03-49.jpg",
+      "sha256": "92024e8a1639c80b1af4a4f53ef0aba7a5b23c205a63a4137fba1b0d393bb104"
+    },
+    {
+      "id": "TV41-22",
+      "episode": 41,
+      "time": "06:16",
+      "source": "https://tubitv.com/tv-shows/556905/s01-e41-sea-god-of-the-east-azure-sea-of-the-west-pt-1",
+      "view": "正面低头",
+      "notes": "右侧黑金小冠，赭黄披肩",
+      "variant": null,
+      "path": "assets/stills/ep41/06-16.jpg",
+      "url": "https://raw.githubusercontent.com/lpearf-pixel/Twelve-Kingdoms/main/assets/stills/ep41/06-16.jpg",
+      "sha256": "10459dd222a217e134420ba72c4edb4aa0f91856faf795d3d491b6a2503ac72e"
+    },
+    {
+      "id": "TV41-26",
+      "episode": 41,
+      "time": "21:06",
+      "source": "https://tubitv.com/tv-shows/556905/s01-e41-sea-god-of-the-east-azure-sea-of-the-west-pt-1",
+      "view": "背面头部",
+      "notes": "左侧束髻和黑金小冠，后颈可见绿领",
+      "variant": null,
+      "path": "assets/stills/ep41/21-06.jpg",
+      "url": "https://raw.githubusercontent.com/lpearf-pixel/Twelve-Kingdoms/main/assets/stills/ep41/21-06.jpg",
+      "sha256": "0b849d3bef70607207816996856c23902bc9893c34d766a2840e38a92ea6d671"
+    },
+    {
+      "id": "TV41-28",
+      "episode": 41,
+      "time": "21:16",
+      "source": "https://tubitv.com/tv-shows/556905/s01-e41-sea-god-of-the-east-azure-sea-of-the-west-pt-1",
+      "view": "背面至腰",
+      "notes": "左侧赭黄披肩后缘呈尖角，腰下裁切",
+      "variant": null,
+      "path": "assets/stills/ep41/21-16.jpg",
+      "url": "https://raw.githubusercontent.com/lpearf-pixel/Twelve-Kingdoms/main/assets/stills/ep41/21-16.jpg",
+      "sha256": "95441347c3159342e04ec59171524e3bf37f0cba23b31f11534ae78b21bd4fe2"
+    }
+  ],
+  "colors": [],
+  "publications": [],
+  "relations": [
+    {
+      "subject": "C034",
+      "object": "C030",
+      "subject_name": "成笙",
+      "object_name": "尚隆",
+      "relation": "武官",
+      "period": "雁国",
+      "source": "待逐章复核 · 项目工作表",
+      "url": "https://raw.githubusercontent.com/lpearf-pixel/Twelve-Kingdoms/main/data/characters.csv",
+      "evidence": "provisional"
+    }
+  ],
+  "candidate_episodes": [
+    41,
+    42,
+    44
+  ],
+  "artbook_pages": "94",
+  "turnaround": "未核齐",
+  "missing": "近距离侧面与背面",
+  "production_ready": false
+}

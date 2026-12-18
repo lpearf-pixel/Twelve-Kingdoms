@@ -1,0 +1,36 @@
+{
+  "schema": 1,
+  "id": "C036",
+  "name": "斡由",
+  "aliases": [],
+  "group": "雁国",
+  "role": "元州人物",
+  "focus": "官服与冠饰",
+  "variants": [],
+  "frames": [],
+  "colors": [],
+  "publications": [],
+  "relations": [
+    {
+      "subject": "C036",
+      "object": "C030",
+      "subject_name": "斡由",
+      "object_name": "尚隆",
+      "relation": "起兵反叛",
+      "period": "元州之乱",
+      "source": "东之海神 西之沧海",
+      "url": "https://www.shinchosha.co.jp/12kokuki/series/4.html",
+      "evidence": "publisher_synopsis"
+    }
+  ],
+  "candidate_episodes": [
+    41,
+    42,
+    43,
+    44
+  ],
+  "artbook_pages": "92",
+  "turnaround": "未核齐",
+  "missing": "首张可辨认正片图",
+  "production_ready": false
+}

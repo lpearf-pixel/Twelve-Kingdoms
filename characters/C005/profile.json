@@ -1,0 +1,102 @@
+{
+  "schema": 1,
+  "id": "C005",
+  "name": "祥琼",
+  "aliases": [
+    "祥瓊"
+  ],
+  "group": "庆国及庆国相关人物",
+  "role": "芳国公主，后失去身份",
+  "focus": "公主装、恭国服役装和旅装分开",
+  "variants": [
+    {
+      "id": "princess",
+      "title": "芳国公主",
+      "note": "宫中生活限制了她对民间的了解。",
+      "frame_ids": []
+    },
+    {
+      "id": "kyou",
+      "title": "失位后 · 恭国",
+      "note": "关注身份落差。侧面神情不能单独证明动机。",
+      "frame_ids": [
+        "X2701"
+      ]
+    }
+  ],
+  "frames": [
+    {
+      "id": "X2701",
+      "episode": 27,
+      "time": "03:00",
+      "source": "https://tubitv.com/tv-shows/556891/s01-e27-a-great-distance-in-the-wind-the-sky-at-dawn-pt-5",
+      "view": "右向低头",
+      "notes": "侧脸近特写。眉眼下压、露齿，适合核对表情",
+      "variant": "kyou",
+      "path": "assets/stills/ep27/03-00.jpg",
+      "url": "https://raw.githubusercontent.com/lpearf-pixel/Twelve-Kingdoms/main/assets/stills/ep27/03-00.jpg",
+      "sha256": "5c9261123956d41a3389eceb53bab8bb4e9b4e11ee0844e83a31c3d696531e65"
+    }
+  ],
+  "colors": [],
+  "publications": [
+    {
+      "id": "P13",
+      "work": "風の万里 黎明の空",
+      "type": "头像",
+      "notes": "卷发、发饰",
+      "source": "https://www.shinchosha.co.jp/12kokuki/series/5.html",
+      "image": "https://www.shinchosha.co.jp/12kokuki/img/common/chara/chara_thumb_16.jpg",
+      "status": "已查看",
+      "date": "2026-12-18"
+    }
+  ],
+  "relations": [
+    {
+      "subject": "C005",
+      "object": "C001",
+      "subject_name": "祥琼",
+      "object_name": "中岛阳子",
+      "relation": "视对方为自己失去地位的对照",
+      "period": "失位后，单向看法",
+      "source": "风之万里 黎明之空",
+      "url": "https://www.shinchosha.co.jp/12kokuki/series/5.html",
+      "evidence": "publisher_synopsis"
+    },
+    {
+      "subject": "C042",
+      "object": "C005",
+      "subject_name": "仲鞑",
+      "object_name": "祥琼",
+      "relation": "父女",
+      "period": "芳国",
+      "source": "待逐章复核 · 项目工作表",
+      "url": "https://raw.githubusercontent.com/lpearf-pixel/Twelve-Kingdoms/main/data/characters.csv",
+      "evidence": "provisional"
+    }
+  ],
+  "candidate_episodes": [
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31,
+    32,
+    33,
+    34,
+    35,
+    36,
+    37,
+    38,
+    39,
+    40
+  ],
+  "artbook_pages": "十六岁72，王宫73",
+  "turnaround": "未核齐",
+  "missing": "同装全身正侧背核验",
+  "production_ready": false
+}

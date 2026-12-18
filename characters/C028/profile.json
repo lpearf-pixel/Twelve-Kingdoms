@@ -1,0 +1,36 @@
+{
+  "schema": 1,
+  "id": "C028",
+  "name": "傲滥",
+  "aliases": [
+    "傲濫"
+  ],
+  "group": "戴国与蓬山",
+  "role": "泰麒的使令",
+  "focus": "兽身轮廓",
+  "variants": [],
+  "frames": [],
+  "colors": [],
+  "publications": [],
+  "relations": [
+    {
+      "subject": "C028",
+      "object": "C021",
+      "subject_name": "傲滥",
+      "object_name": "泰麒",
+      "relation": "使令",
+      "period": "收服后",
+      "source": "待逐章复核 · 项目工作表",
+      "url": "https://raw.githubusercontent.com/lpearf-pixel/Twelve-Kingdoms/main/data/characters.csv",
+      "evidence": "provisional"
+    }
+  ],
+  "candidate_episodes": [
+    19,
+    21
+  ],
+  "artbook_pages": "",
+  "turnaround": "未核齐",
+  "missing": "首张可辨认正片图",
+  "production_ready": false
+}

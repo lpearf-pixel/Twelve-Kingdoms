@@ -1,0 +1,34 @@
+{
+  "schema": 1,
+  "id": "C051",
+  "name": "芥瑚",
+  "aliases": [],
+  "group": "其他国家与使令",
+  "role": "景麒的女怪",
+  "focus": "兽形与面部",
+  "variants": [],
+  "frames": [],
+  "colors": [],
+  "publications": [],
+  "relations": [
+    {
+      "subject": "C051",
+      "object": "C002",
+      "subject_name": "芥瑚",
+      "object_name": "景麒",
+      "relation": "女怪",
+      "period": "庆国",
+      "source": "待逐章复核 · 项目工作表",
+      "url": "https://raw.githubusercontent.com/lpearf-pixel/Twelve-Kingdoms/main/data/characters.csv",
+      "evidence": "provisional"
+    }
+  ],
+  "candidate_episodes": [
+    1,
+    2
+  ],
+  "artbook_pages": "40",
+  "turnaround": "未核齐",
+  "missing": "首张可辨认正片图",
+  "production_ready": false
+}

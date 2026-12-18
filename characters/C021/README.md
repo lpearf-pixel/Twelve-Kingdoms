@@ -1,0 +1,81 @@
+# 泰麒 · C021
+
+[人物目录](../) · [读取 JSON](profile.json) · [画集索引](../../docs/model-sheets.md)
+
+戴国麒麟　｜　戴国与蓬山　｜　检索名 高里要
+
+**3 张电视画面**　蓬莱学生、蓬山幼年和麒麟形态分别建档。画集查页 高里要60、61，幼年62、63。待补 同装全身正侧背核验。
+
+![第 18 集 04:04 · 幼年正面](../../assets/stills/ep18/04-04.jpg)
+
+[第 18 集 04:04 · 幼年正面](https://tubitv.com/tv-shows/556882/s01-e18-sea-of-the-wind-shore-of-the-labyrinth-pt-4) · TV18-09 · child　右侧黑发、灰白交领和金色双扣，前景遮住腰部
+
+## 剧情阶段与造型判断（含剧透）
+
+**蓬山 · 幼年** `child`　害怕骁宗的威势，尚不理解选王的感受。　TV18-09 / TV18-14 / TV18-15
+
+**蓬莱 · 高里要** `student`　校内事件按广濑能观察到的线索记录。　暂无已归类镜头
+
+**回戴 · 寻王** `return`　与李斋追寻骁宗，去向尚待查明。　暂无已归类镜头
+
+**麒麟形** `beast`　勿将幼年人形当作兽形。　暂无已归类镜头
+
+## 人物关系与发生时点
+
+- [白汕子](../C024/) → [泰麒](../C021/)　女怪照护 · 蓬山幼年　[风之海 迷宫之岸](https://www.shinchosha.co.jp/12kokuki/series/3.html)
+
+- [泰麒](../C021/) → [骁宗](../C022/)　面对威势而畏惧 · 升山相见　[风之海 迷宫之岸](https://www.shinchosha.co.jp/12kokuki/series/3.html)
+
+- [泰麒](../C021/) → [骁宗](../C022/)　寻找失踪的王 · 重返戴国　[白银之墟 玄之月](https://www.shinchosha.co.jp/12kokuki/series/10.html)
+
+- [李斋](../C023/) → [泰麒](../C021/)　同行寻找骁宗 · 回戴　[白银之墟 玄之月](https://www.shinchosha.co.jp/12kokuki/series/10.html)
+
+- [广濑](../C040/) → [泰麒](../C021/)　教育实习生保护学生高里要 · 蓬莱校园　[魔性之子](https://www.shinchosha.co.jp/12kokuki/series/1.html)
+
+- [蓉可](../C025/) → [泰麒](../C021/)　照料 · 蓬山　[待逐章复核 · 项目工作表](https://raw.githubusercontent.com/lpearf-pixel/Twelve-Kingdoms/main/data/characters.csv)
+
+- [傲滥](../C028/) → [泰麒](../C021/)　使令 · 收服后　[待逐章复核 · 项目工作表](https://raw.githubusercontent.com/lpearf-pixel/Twelve-Kingdoms/main/data/characters.csv)
+
+## 镜头色样
+
+![镜头色值与坐标](colors.svg)
+
+原图左上为原点，5×5 像素中位数。保留环境光偏色，不作官方标准色。
+
+## 其余电视画面
+
+![第 18 集 18:45 · 幼年背面](../../assets/stills/ep18/18-45.jpg)
+
+[第 18 集 18:45 · 幼年背面](https://tubitv.com/tv-shows/556882/s01-e18-sea-of-the-wind-shore-of-the-labyrinth-pt-4) · TV18-14 · child　黑发下露出金色圆徽，深色袖口有细金边。腰以下出画
+
+![第 18 集 19:16 · 幼年偏正面](../../assets/stills/ep18/19-16.jpg)
+
+[第 18 集 19:16 · 幼年偏正面](https://tubitv.com/tv-shows/556882/s01-e18-sea-of-the-wind-shore-of-the-labyrinth-pt-4) · TV18-15 · child　黑发中分，眼睛和嘴角可作微笑参考
+
+## 出版图与辅助线索 · 外链可能失效
+
+![魔性の子 头像](https://www.shinchosha.co.jp/12kokuki/img/common/chara/chara_thumb_10.jpg)
+
+[P01 魔性の子 · 头像](https://www.shinchosha.co.jp/12kokuki/series/1.html)　额发与下垂视线 · [已查看](https://www.shinchosha.co.jp/12kokuki/img/common/chara/chara_thumb_10.jpg)
+
+![風の海 迷宮の岸 头像](https://www.shinchosha.co.jp/12kokuki/img/common/chara/chara_thumb_12.jpg)
+
+[P06 風の海 迷宮の岸 · 头像](https://www.shinchosha.co.jp/12kokuki/series/3.html)　深色短发、幼年 · [已查看](https://www.shinchosha.co.jp/12kokuki/img/common/chara/chara_thumb_12.jpg)
+
+![黄昏の岸 暁の天 头像](https://www.shinchosha.co.jp/12kokuki/img/common/chara/chara_thumb_12.jpg)
+
+[P18 黄昏の岸 暁の天 · 头像](https://www.shinchosha.co.jp/12kokuki/series/9.html)　深色短发、幼年 · [已查看](https://www.shinchosha.co.jp/12kokuki/img/common/chara/chara_thumb_12.jpg)
+
+![白銀の墟 玄の月 头像](https://www.shinchosha.co.jp/12kokuki/img/common/chara/chara_thumb_24.jpg)
+
+[P21 白銀の墟 玄の月 · 头像](https://www.shinchosha.co.jp/12kokuki/series/10.html)　深色长发、青年 · [已查看](https://www.shinchosha.co.jp/12kokuki/img/common/chara/chara_thumb_24.jpg)
+
+![风之海 迷宫之岸 卷封](https://www.shinchosha.co.jp/12kokuki/img/common/book/124054/pc_book.png)
+
+[BOOK3 风之海 迷宫之岸 · 卷封](https://www.shinchosha.co.jp/12kokuki/series/3.html)　作品整体用色，仅作篇章参考，不认定画中每个人的身份 · [外链](https://www.shinchosha.co.jp/12kokuki/img/common/book/124054/pc_book.png)
+
+![白银之墟 玄之月 卷封](https://www.shinchosha.co.jp/12kokuki/img/common/book/124062/pc_book.png)
+
+[BOOK10 白银之墟 玄之月 · 卷封](https://www.shinchosha.co.jp/12kokuki/series/10.html)　作品整体用色，仅作篇章参考，不认定画中每个人的身份 · [外链](https://www.shinchosha.co.jp/12kokuki/img/common/book/124062/pc_book.png)
+
+候选集号　13 15 16 17 18 19 20 21

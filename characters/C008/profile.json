@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "C008",
+  "name": "浩瀚",
+  "aliases": [],
+  "group": "庆国及庆国相关人物",
+  "role": "庆国官员",
+  "focus": "官服冠帽",
+  "variants": [],
+  "frames": [],
+  "colors": [],
+  "publications": [],
+  "relations": [],
+  "candidate_episodes": [
+    39,
+    40
+  ],
+  "artbook_pages": "85",
+  "turnaround": "未核齐",
+  "missing": "首张可辨认正片图",
+  "production_ready": false
+}

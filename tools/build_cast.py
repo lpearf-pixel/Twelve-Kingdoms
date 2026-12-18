@@ -1,0 +1,141 @@
+"""Rebuild the single-character pages from the research tables. Python 3.10+."""
+import csv
+import json
+import hashlib
+import os
+from pathlib import Path
+
+os.chdir(Path(__file__).resolve().parents[1])
+out = Path('characters')
+out.mkdir(exist_ok=True)
+data = json.loads(Path('data/cast.json').read_text())
+ids = data['ids']
+base = 'https://www.shinchosha.co.jp/12kokuki/'
+raw = 'https://raw.githubusercontent.com/lpearf-pixel/Twelve-Kingdoms/main/'
+
+
+def read(name):
+    with open('data/' + name + '.csv', newline='') as file:
+        return list(csv.reader(file))[1:]
+
+
+def save(path, value):
+    path.write_text(json.dumps(value, ensure_ascii=False, indent=2) + '\n')
+
+
+people = read('characters')
+assets = {row[0]: row for row in read('character-assets')}
+assert set(ids) == set(assets) == {r[0] for r in people}
+assert len(set(ids.values())) == len(ids)
+names = {}
+for name, _, alt, *_ in people:
+    for key in [name, ids[name], *alt.split('/'), *data['aliases'].get(name, [])]:
+        if key:
+            assert names.setdefault(key, ids[name]) == ids[name]
+save(out / 'index.json', names)
+frames = {r[0]: r for r in read('tv-frames')}
+for *row, ref in data['extra_frames']:
+    assert row[0] not in frames and row[1:3] == frames[ref][1:3]
+    frames[row[0]] = row + frames[ref][-2:]
+sources = {k: (v, base + 'series/' + k + '.html') for k, v in data['books'].items()}
+sources['TV'] = ('TV 限定 · Tubi', 'https://tubitv.com/tv-shows/556866/s01-e02-shadow-of-the-moon-sea-of-the-shadow-pt-2')
+sources['R'] = ('待逐章复核 · 项目工作表', raw + 'data/characters.csv')
+edges = []
+for a, b, label, period, key in data['edges']:
+    title, url = sources[key]
+    edges.append(dict(subject=ids[a], object=ids[b], subject_name=a, object_name=b,
+                      relation=label, period=period, source=title, url=url,
+                      evidence={'R':'provisional','TV':'tv'}.get(key,'publisher_synopsis')))
+save(out / 'relations.json', edges)
+colors = read('character-colors') + data['extra_colors']
+refs = read('portrait-index')
+table = []
+for name, group, alt, role, focus, episodes, *_ in people:
+    cid = ids[name]
+    folder = out / cid
+    folder.mkdir(exist_ok=True)
+    _, _, hero, _, pages, _, views, gap = assets[name]
+    aliases = [k for k, v in names.items() if v == cid and k not in (name, cid)]
+    links = [e for e in edges if cid in (e['subject'], e['object'])]
+    versions = []
+    assignment = {}
+    for tag, title, keys, note in data['variants'].get(name, []):
+        versions.append(dict(id=tag, title=title, note=note, frame_ids=keys.split()))
+        for key in keys.split():
+            assert frames[key][3] == name and key not in assignment
+            assignment[key] = tag
+    shots = []
+    for f, ep, time, who, pose, detail, source, path in frames.values():
+        if who != name:
+            continue
+        path = path.removeprefix('../')
+        sha = hashlib.sha256(Path(path).read_bytes()).hexdigest() if path else None
+        shots.append(dict(id=f, episode=int(ep), time=time, source=source, view=pose, notes=detail,
+                          variant=assignment.get(f), path=path or None, url=raw+path if path else None, sha256=sha))
+    shots.sort(key=lambda s: (s['id'] != hero, s['episode'], s['time']))
+    palette = []
+    for who, area, color, x, y, key, path in colors:
+        if who == name:
+            assert frames[key][3] == name and frames[key][-1] == path
+            palette.append(dict(part=area, hex=color, xy=[int(x),int(y)], frame=key))
+    pub = [dict(id=k, work=w, type=t, notes=n, source=u, image=img, status=status, date=date)
+           for k, who, w, t, n, u, img, status, date in refs if names.get(who)==cid and k not in frames]
+    covers = {'C001':[2,5], 'C021':[3,10], 'C022':[3,10], 'C023':[9], 'C030':[4], 'C031':[4]}
+    for vol in covers.get(cid, []):
+        title, url = sources[str(vol)]
+        book = {2:52,3:54,4:55,5:56,9:61,10:62}[vol]
+        pub.append(dict(id='BOOK'+str(vol), work=title, type='卷封', notes='作品整体用色，仅作篇章参考，不认定画中每个人的身份',
+                        source=url, image=base+f'img/common/book/1240{book}/pc_book.png',status='外链'))
+    profile = dict(schema=1, id=cid, name=name, aliases=aliases, group=group, role=role, focus=focus,
+                   variants=versions, frames=shots, colors=palette, publications=pub, relations=links,
+                   candidate_episodes=list(map(int,episodes.split())), artbook_pages=pages,
+                   turnaround=views, missing=gap, production_ready=False)
+    save(folder / 'profile.json', profile)
+    actual = [s for s in shots if s['path']]
+    table.append(f'|[{name}]({cid}/) | {role} | {len(actual)} | {len(links)} | {gap} |')
+    md = [f'# {name} · {cid}', '[人物目录](../) · [读取 JSON](profile.json) · [画集索引](../../docs/model-sheets.md)',
+          role + '　｜　' + group + '　｜　检索名 ' + '、'.join(aliases or [name]),
+          f'**{len(actual)} 张电视画面**　{focus}。画集查页 {pages or "待查"}。待补 {gap}。']
+    if cid in ('C017','C018','C019','C020'):
+        md.append('[升山时期的服装证据与画集页码](../../docs/tonan.md)')
+    def show(s):
+        title = f"第 {s['episode']} 集 {s['time']} · {s['view']}"
+        md.append(f"![{title}](../../{s['path']})\n\n[{title}]({s['source']}) · {s['id']} · {s['variant'] or '阶段待核'}　{s['notes']}")
+    if actual:
+        show(actual[0])
+    else:
+        md.append('暂无电视截图。候选集号仅作检索线索。')
+    if versions:
+        md.append('## 剧情阶段与造型判断（含剧透）')
+        for v in versions:
+            md.append(f"**{v['title']}** `{v['id']}`　{v['note']}　{' / '.join(v['frame_ids']) or '暂无已归类镜头'}")
+    if links:
+        md.append('## 人物关系与发生时点')
+        for e in links:
+            a,b = e['subject'],e['object']
+            md.append(f"- [{e['subject_name']}](../{a}/) → [{e['object_name']}](../{b}/)　{e['relation']} · {e['period']}　[{e['source']}]({e['url']})")
+    else:
+        md.append('人物关系待核，空表不代表没有交集。')
+    if palette:
+        svg = [f'<svg xmlns="http://www.w3.org/2000/svg" width="480" height="{len(palette)*36}"><rect width="100%" height="100%" fill="#f5f4ef"/>']
+        for i,c in enumerate(palette):
+            y = i*36
+            svg.append(f'<rect x="6" y="{y+4}" width="82" height="28" fill="{c["hex"]}"/><text x="102" y="{y+24}" font-size="16">{c["part"]}　{c["hex"]}　{c["frame"]}　{c["xy"]}</text>')
+        (folder/'colors.svg').write_text(''.join(svg)+'</svg>\n')
+        md += ['## 镜头色样','![镜头色值与坐标](colors.svg)','原图左上为原点，5×5 像素中位数。保留环境光偏色，不作官方标准色。']
+    if len(actual)>1:
+        md.append('## 其余电视画面')
+        for s in actual[1:]:
+            show(s)
+    for s in shots:
+        if not s['path']:
+            md.append(f"仅定位 · [{s['id']} 第 {s['episode']} 集 {s['time']}]({s['source']})　{s['notes']}")
+    if pub:
+        md.append('## 出版图与辅助线索 · 外链可能失效')
+        for p in pub:
+            if p['id'].startswith(('P','BOOK')) or p['id']=='Z01':
+                md.append(f"![{p['work']} {p['type']}]({p['image']})")
+            md.append(f"[{p['id']} {p['work']} · {p['type']}]({p['source']})　{p['notes']} · [{p['status']}]({p['image']})")
+    md.append('候选集号　' + (episodes or '待查'))
+    (folder/'README.md').write_text('\n\n'.join(md)+'\n')
+(out/'README.md').write_text(Path('tools/cast-guide.md').read_text()+'\n'+'\n'.join(table)+'\n')

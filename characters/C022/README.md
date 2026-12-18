@@ -1,0 +1,49 @@
+# 骁宗 · C022
+
+[人物目录](../) · [读取 JSON](profile.json) · [画集索引](../../docs/model-sheets.md)
+
+戴国升山者，后为泰王　｜　戴国与蓬山　｜　检索名 驍宗、泰王骁宗
+
+**1 张电视画面**　升山服、军装和王服。画集查页 64、65。待补 同装全身正侧背核验。
+
+![第 18 集 11:35 · 正面上身](../../assets/stills/ep18/11-35.jpg)
+
+[第 18 集 11:35 · 正面上身](https://tubitv.com/tv-shows/556882/s01-e18-sea-of-the-wind-shore-of-the-labyrinth-pt-4) · TV18-13 · candidate　白发后束，两侧长鬓。青色内领外罩金边深袍
+
+## 剧情阶段与造型判断（含剧透）
+
+**升山 · 将军** `candidate`　以升山者出场。　TV18-13
+
+**登极后** `king`　即位半年后失踪，失踪不等于死亡。　暂无已归类镜头
+
+## 人物关系与发生时点
+
+- [泰麒](../C021/) → [骁宗](../C022/)　面对威势而畏惧 · 升山相见　[风之海 迷宫之岸](https://www.shinchosha.co.jp/12kokuki/series/3.html)
+
+- [泰麒](../C021/) → [骁宗](../C022/)　寻找失踪的王 · 重返戴国　[白银之墟 玄之月](https://www.shinchosha.co.jp/12kokuki/series/10.html)
+
+- [阿选](../C029/) → [骁宗](../C022/)　同为将领，处于竞争关系 · 戴国　[白银之墟 玄之月](https://www.shinchosha.co.jp/12kokuki/series/10.html)
+
+## 出版图与辅助线索 · 外链可能失效
+
+![風の海 迷宮の岸 头像](https://www.shinchosha.co.jp/12kokuki/img/common/chara/chara_thumb_5.jpg)
+
+[P07 風の海 迷宮の岸 · 头像](https://www.shinchosha.co.jp/12kokuki/series/3.html)　浅发、额间发束 · [已查看](https://www.shinchosha.co.jp/12kokuki/img/common/chara/chara_thumb_5.jpg)
+
+![黄昏の岸 暁の天 头像](https://www.shinchosha.co.jp/12kokuki/img/common/chara/chara_thumb_5.jpg)
+
+[P17 黄昏の岸 暁の天 · 头像](https://www.shinchosha.co.jp/12kokuki/series/9.html)　浅发、额间发束 · [已查看](https://www.shinchosha.co.jp/12kokuki/img/common/chara/chara_thumb_5.jpg)
+
+![白銀の墟 玄の月 头像](https://www.shinchosha.co.jp/12kokuki/img/common/chara/chara_thumb_25.jpg)
+
+[P22 白銀の墟 玄の月 · 头像](https://www.shinchosha.co.jp/12kokuki/series/10.html)　散发、垂眼 · [已查看](https://www.shinchosha.co.jp/12kokuki/img/common/chara/chara_thumb_25.jpg)
+
+![风之海 迷宫之岸 卷封](https://www.shinchosha.co.jp/12kokuki/img/common/book/124054/pc_book.png)
+
+[BOOK3 风之海 迷宫之岸 · 卷封](https://www.shinchosha.co.jp/12kokuki/series/3.html)　作品整体用色，仅作篇章参考，不认定画中每个人的身份 · [外链](https://www.shinchosha.co.jp/12kokuki/img/common/book/124054/pc_book.png)
+
+![白银之墟 玄之月 卷封](https://www.shinchosha.co.jp/12kokuki/img/common/book/124062/pc_book.png)
+
+[BOOK10 白银之墟 玄之月 · 卷封](https://www.shinchosha.co.jp/12kokuki/series/10.html)　作品整体用色，仅作篇章参考，不认定画中每个人的身份 · [外链](https://www.shinchosha.co.jp/12kokuki/img/common/book/124062/pc_book.png)
+
+候选集号　18 19 20 21

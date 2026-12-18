@@ -1,0 +1,30 @@
+{
+  "schema": 1,
+  "id": "C016",
+  "name": "靖共",
+  "aliases": [],
+  "group": "庆国及庆国相关人物",
+  "role": "庆国官员",
+  "focus": "朝服",
+  "variants": [],
+  "frames": [],
+  "colors": [],
+  "publications": [],
+  "relations": [],
+  "candidate_episodes": [
+    22,
+    23,
+    24,
+    25,
+    26,
+    32,
+    33,
+    36,
+    38,
+    39
+  ],
+  "artbook_pages": "",
+  "turnaround": "未核齐",
+  "missing": "首张可辨认正片图",
+  "production_ready": false
+}

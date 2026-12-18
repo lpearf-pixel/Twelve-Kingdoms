@@ -1,0 +1,49 @@
+# 景麒 · C002
+
+[人物目录](../) · [读取 JSON](profile.json) · [画集索引](../../docs/model-sheets.md)
+
+庆国麒麟　｜　庆国及庆国相关人物　｜　检索名 ケイキ
+
+**3 张电视画面**　人形长袍与麒麟形态分开。画集查页 常服46、32、33，兽形47。待补 同装全身正侧背核验。
+
+![第 1 集 11:52 · 向右站立](../../assets/stills/ep01/11-52.jpg)
+
+[第 1 集 11:52 · 向右站立](https://tubitv.com/tv-shows/556865/s01-e01-shadow-of-the-moon-sea-of-the-shadow-pt-1) · TV01-02 · school　紫黑长衣、白色袖边与腰侧系绳，足部出画
+
+## 剧情阶段与造型判断（含剧透）
+
+**蓬莱 · 人形** `school`　他已认定阳子，阳子尚不了解其来意。　TV01-02 / TV01-01 / TV01-06
+
+**麒麟形** `beast`　人形长发不能代替兽形鬃毛依据。　暂无已归类镜头
+
+## 人物关系与发生时点
+
+- [景麒](../C002/) → [中岛阳子](../C001/)　选定并立誓效忠 · 蓬莱初遇　[月之影 影之海](https://www.shinchosha.co.jp/12kokuki/series/2.html)
+
+- [班渠](../C050/) → [景麒](../C002/)　使令 · 庆国　[待逐章复核 · 项目工作表](https://raw.githubusercontent.com/lpearf-pixel/Twelve-Kingdoms/main/data/characters.csv)
+
+- [芥瑚](../C051/) → [景麒](../C002/)　女怪 · 庆国　[待逐章复核 · 项目工作表](https://raw.githubusercontent.com/lpearf-pixel/Twelve-Kingdoms/main/data/characters.csv)
+
+## 镜头色样
+
+![镜头色值与坐标](colors.svg)
+
+原图左上为原点，5×5 像素中位数。保留环境光偏色，不作官方标准色。
+
+## 其余电视画面
+
+![第 1 集 12:24 · 侧面屈膝](../../assets/stills/ep01/12-24.jpg)
+
+[第 1 集 12:24 · 侧面屈膝](https://tubitv.com/tv-shows/556865/s01-e01-shadow-of-the-moon-sea-of-the-shadow-pt-1) · TV01-01 · school　蓬莱教室。浅金长发盖住大半背部，膝下裁切
+
+![第 1 集 19:02 · 偏正面](../../assets/stills/ep01/19-02.jpg)
+
+[第 1 集 19:02 · 偏正面](https://tubitv.com/tv-shows/556865/s01-e01-shadow-of-the-moon-sea-of-the-shadow-pt-1) · TV01-06 · school　右侧长发垂胸，白边斜襟。雨中光线偏暗
+
+## 出版图与辅助线索 · 外链可能失效
+
+![月の影 影の海 头像](https://www.shinchosha.co.jp/12kokuki/img/common/chara/chara_thumb_21.jpg)
+
+[P04 月の影 影の海 · 头像](https://www.shinchosha.co.jp/12kokuki/series/2.html)　浅色长发、侧转 · [已查看](https://www.shinchosha.co.jp/12kokuki/img/common/chara/chara_thumb_21.jpg)
+
+候选集号　1 2

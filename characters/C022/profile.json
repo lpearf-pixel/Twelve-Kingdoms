@@ -1,0 +1,138 @@
+{
+  "schema": 1,
+  "id": "C022",
+  "name": "骁宗",
+  "aliases": [
+    "驍宗",
+    "泰王骁宗"
+  ],
+  "group": "戴国与蓬山",
+  "role": "戴国升山者，后为泰王",
+  "focus": "升山服、军装和王服",
+  "variants": [
+    {
+      "id": "candidate",
+      "title": "升山 · 将军",
+      "note": "以升山者出场。",
+      "frame_ids": [
+        "TV18-13"
+      ]
+    },
+    {
+      "id": "king",
+      "title": "登极后",
+      "note": "即位半年后失踪，失踪不等于死亡。",
+      "frame_ids": []
+    }
+  ],
+  "frames": [
+    {
+      "id": "TV18-13",
+      "episode": 18,
+      "time": "11:35",
+      "source": "https://tubitv.com/tv-shows/556882/s01-e18-sea-of-the-wind-shore-of-the-labyrinth-pt-4",
+      "view": "正面上身",
+      "notes": "白发后束，两侧长鬓。青色内领外罩金边深袍",
+      "variant": "candidate",
+      "path": "assets/stills/ep18/11-35.jpg",
+      "url": "https://raw.githubusercontent.com/lpearf-pixel/Twelve-Kingdoms/main/assets/stills/ep18/11-35.jpg",
+      "sha256": "b4f104526d65110241f7745abe6453dc54cc19d4d8cc2cadef463bc508bcec49"
+    }
+  ],
+  "colors": [],
+  "publications": [
+    {
+      "id": "P07",
+      "work": "風の海 迷宮の岸",
+      "type": "头像",
+      "notes": "浅发、额间发束",
+      "source": "https://www.shinchosha.co.jp/12kokuki/series/3.html",
+      "image": "https://www.shinchosha.co.jp/12kokuki/img/common/chara/chara_thumb_5.jpg",
+      "status": "已查看",
+      "date": "2026-12-18"
+    },
+    {
+      "id": "P17",
+      "work": "黄昏の岸 暁の天",
+      "type": "头像",
+      "notes": "浅发、额间发束",
+      "source": "https://www.shinchosha.co.jp/12kokuki/series/9.html",
+      "image": "https://www.shinchosha.co.jp/12kokuki/img/common/chara/chara_thumb_5.jpg",
+      "status": "已查看",
+      "date": "2026-12-18"
+    },
+    {
+      "id": "P22",
+      "work": "白銀の墟 玄の月",
+      "type": "头像",
+      "notes": "散发、垂眼",
+      "source": "https://www.shinchosha.co.jp/12kokuki/series/10.html",
+      "image": "https://www.shinchosha.co.jp/12kokuki/img/common/chara/chara_thumb_25.jpg",
+      "status": "已查看",
+      "date": "2026-12-18"
+    },
+    {
+      "id": "BOOK3",
+      "work": "风之海 迷宫之岸",
+      "type": "卷封",
+      "notes": "作品整体用色，仅作篇章参考，不认定画中每个人的身份",
+      "source": "https://www.shinchosha.co.jp/12kokuki/series/3.html",
+      "image": "https://www.shinchosha.co.jp/12kokuki/img/common/book/124054/pc_book.png",
+      "status": "外链"
+    },
+    {
+      "id": "BOOK10",
+      "work": "白银之墟 玄之月",
+      "type": "卷封",
+      "notes": "作品整体用色，仅作篇章参考，不认定画中每个人的身份",
+      "source": "https://www.shinchosha.co.jp/12kokuki/series/10.html",
+      "image": "https://www.shinchosha.co.jp/12kokuki/img/common/book/124062/pc_book.png",
+      "status": "外链"
+    }
+  ],
+  "relations": [
+    {
+      "subject": "C021",
+      "object": "C022",
+      "subject_name": "泰麒",
+      "object_name": "骁宗",
+      "relation": "面对威势而畏惧",
+      "period": "升山相见",
+      "source": "风之海 迷宫之岸",
+      "url": "https://www.shinchosha.co.jp/12kokuki/series/3.html",
+      "evidence": "publisher_synopsis"
+    },
+    {
+      "subject": "C021",
+      "object": "C022",
+      "subject_name": "泰麒",
+      "object_name": "骁宗",
+      "relation": "寻找失踪的王",
+      "period": "重返戴国",
+      "source": "白银之墟 玄之月",
+      "url": "https://www.shinchosha.co.jp/12kokuki/series/10.html",
+      "evidence": "publisher_synopsis"
+    },
+    {
+      "subject": "C029",
+      "object": "C022",
+      "subject_name": "阿选",
+      "object_name": "骁宗",
+      "relation": "同为将领，处于竞争关系",
+      "period": "戴国",
+      "source": "白银之墟 玄之月",
+      "url": "https://www.shinchosha.co.jp/12kokuki/series/10.html",
+      "evidence": "publisher_synopsis"
+    }
+  ],
+  "candidate_episodes": [
+    18,
+    19,
+    20,
+    21
+  ],
+  "artbook_pages": "64、65",
+  "turnaround": "未核齐",
+  "missing": "同装全身正侧背核验",
+  "production_ready": false
+}

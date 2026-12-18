@@ -1,0 +1,41 @@
+# 李斋 · C023
+
+[人物目录](../) · [读取 JSON](profile.json) · [画集索引](../../docs/model-sheets.md)
+
+戴国将军　｜　戴国与蓬山　｜　检索名 李斎
+
+**1 张电视画面**　升山装、骑装与铠甲。画集查页 66、67。待补 同装全身正侧背核验。
+
+![第 18 集 20:05 · 正面至腰](../../assets/stills/ep18/20-05.jpg)
+
+[第 18 集 20:05 · 正面至腰](https://tubitv.com/tv-shows/556882/s01-e18-sea-of-the-wind-shore-of-the-labyrinth-pt-4) · TV18-16 · candidate　红棕长发，青领紫衣、金色扣饰与深红腰带
+
+## 剧情阶段与造型判断（含剧透）
+
+**升山** `candidate`　与后来赴庆的身体状况分开。　TV18-16
+
+**赴庆求援** `appeal`　寻求景王帮助。　暂无已归类镜头
+
+**回戴** `return`　与泰麒寻王。　暂无已归类镜头
+
+## 人物关系与发生时点
+
+- [李斋](../C023/) → [中岛阳子](../C001/)　赴庆求援 · 戴王失踪约六年后　[黄昏之岸 晓之天](https://www.shinchosha.co.jp/12kokuki/series/9.html)
+
+- [李斋](../C023/) → [泰麒](../C021/)　同行寻找骁宗 · 回戴　[白银之墟 玄之月](https://www.shinchosha.co.jp/12kokuki/series/10.html)
+
+## 出版图与辅助线索 · 外链可能失效
+
+![黄昏の岸 暁の天 头像](https://www.shinchosha.co.jp/12kokuki/img/common/chara/chara_thumb_19.jpg)
+
+[P19 黄昏の岸 暁の天 · 头像](https://www.shinchosha.co.jp/12kokuki/series/9.html)　面部朝向与发际线 · [已查看](https://www.shinchosha.co.jp/12kokuki/img/common/chara/chara_thumb_19.jpg)
+
+![白銀の墟 玄の月 头像](https://www.shinchosha.co.jp/12kokuki/img/common/chara/chara_thumb_26.jpg)
+
+[P23 白銀の墟 玄の月 · 头像](https://www.shinchosha.co.jp/12kokuki/series/10.html)　侧脸与发丝 · [已查看](https://www.shinchosha.co.jp/12kokuki/img/common/chara/chara_thumb_26.jpg)
+
+![黄昏之岸 晓之天 卷封](https://www.shinchosha.co.jp/12kokuki/img/common/book/124061/pc_book.png)
+
+[BOOK9 黄昏之岸 晓之天 · 卷封](https://www.shinchosha.co.jp/12kokuki/series/9.html)　作品整体用色，仅作篇章参考，不认定画中每个人的身份 · [外链](https://www.shinchosha.co.jp/12kokuki/img/common/book/124061/pc_book.png)
+
+候选集号　18 19

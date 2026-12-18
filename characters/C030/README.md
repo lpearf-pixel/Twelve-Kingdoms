@@ -1,0 +1,49 @@
+# 尚隆 · C030
+
+[人物目录](../) · [读取 JSON](profile.json) · [画集索引](../../docs/model-sheets.md)
+
+延王，小松尚隆　｜　雁国　｜　检索名 延王尚隆、小松尚隆
+
+**3 张电视画面**　蓬莱时期与雁国服装分开。画集查页 宫中34、35，蓬莱88。待补 同装全身正侧背核验。
+
+![第 41 集 21:06 · 偏正面](../../assets/stills/ep41/21-06.jpg)
+
+[第 41 集 21:06 · 偏正面](https://tubitv.com/tv-shows/556905/s01-e41-sea-god-of-the-east-azure-sea-of-the-west-pt-1) · TV41-25 · early　右侧红绳束发，白色高领和金色领边
+
+## 剧情阶段与造型判断（含剧透）
+
+**雁国往事** `early`　约早于阳子故事五百年。回忆发生时间与讲述时间分别记录。　TV41-25 / TV41-27 / TV41-31
+
+## 人物关系与发生时点
+
+- [六太](../C031/) → [尚隆](../C030/)　选王 · 雁国往事　[东之海神 西之沧海](https://www.shinchosha.co.jp/12kokuki/series/4.html)
+
+- [斡由](../C036/) → [尚隆](../C030/)　起兵反叛 · 元州之乱　[东之海神 西之沧海](https://www.shinchosha.co.jp/12kokuki/series/4.html)
+
+- [朱衡](../C032/) → [尚隆](../C030/)　文官 · 雁国　[待逐章复核 · 项目工作表](https://raw.githubusercontent.com/lpearf-pixel/Twelve-Kingdoms/main/data/characters.csv)
+
+- [帷湍](../C033/) → [尚隆](../C030/)　臣属 · 雁国　[待逐章复核 · 项目工作表](https://raw.githubusercontent.com/lpearf-pixel/Twelve-Kingdoms/main/data/characters.csv)
+
+- [成笙](../C034/) → [尚隆](../C030/)　武官 · 雁国　[待逐章复核 · 项目工作表](https://raw.githubusercontent.com/lpearf-pixel/Twelve-Kingdoms/main/data/characters.csv)
+
+## 其余电视画面
+
+![第 41 集 21:16 · 左向站姿](../../assets/stills/ep41/21-16.jpg)
+
+[第 41 集 21:16 · 左向站姿](https://tubitv.com/tv-shows/556905/s01-e41-sea-god-of-the-east-azure-sea-of-the-west-pt-1) · TV41-27 · early　左起第二，深色长袍和长马尾，脚出画
+
+![第 41 集 21:48 · 斜背上身](../../assets/stills/ep41/21-48.jpg)
+
+[第 41 集 21:48 · 斜背上身](https://tubitv.com/tv-shows/556905/s01-e41-sea-god-of-the-east-azure-sea-of-the-west-pt-1) · TV41-31 · early　后脑红色系绳与金色回纹领边，发尾出画
+
+## 出版图与辅助线索 · 外链可能失效
+
+![東の海神 西の滄海 头像](https://www.shinchosha.co.jp/12kokuki/img/common/chara/chara_thumb_6.jpg)
+
+[P09 東の海神 西の滄海 · 头像](https://www.shinchosha.co.jp/12kokuki/series/4.html)　发束后收、斜侧 · [已查看](https://www.shinchosha.co.jp/12kokuki/img/common/chara/chara_thumb_6.jpg)
+
+![东之海神 西之沧海 卷封](https://www.shinchosha.co.jp/12kokuki/img/common/book/124055/pc_book.png)
+
+[BOOK4 东之海神 西之沧海 · 卷封](https://www.shinchosha.co.jp/12kokuki/series/4.html)　作品整体用色，仅作篇章参考，不认定画中每个人的身份 · [外链](https://www.shinchosha.co.jp/12kokuki/img/common/book/124055/pc_book.png)
+
+候选集号　3 9 10 11 12 13 14 20 21 24 39 40 41 42 43 44 45

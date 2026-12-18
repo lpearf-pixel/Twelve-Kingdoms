@@ -1,0 +1,29 @@
+# 虎啸 · C010
+
+[人物目录](../) · [读取 JSON](profile.json) · [画集索引](../../docs/model-sheets.md)
+
+夕晖之兄　｜　庆国及庆国相关人物　｜　检索名 虎嘯
+
+**2 张电视画面**　旅店与起事时期。画集查页 77。待补 完整正脸与全身。
+
+![第 34 集 14:56 · 上身局部](../../assets/stills/ep34/14-56.jpg)
+
+[第 34 集 14:56 · 上身局部](https://tubitv.com/tv-shows/556898/s01-e34-a-great-distance-in-the-wind-the-sky-at-dawn-pt-11) · M34-10 · 阶段待核　后方裸臂、橄榄褐无袖衣、浅黄领巾。脸部和下身出画
+
+## 人物关系与发生时点
+
+- [虎啸](../C010/) → [夕晖](../C011/)　兄长 · 家族　[待逐章复核 · 项目工作表](https://raw.githubusercontent.com/lpearf-pixel/Twelve-Kingdoms/main/data/characters.csv)
+
+## 镜头色样
+
+![镜头色值与坐标](colors.svg)
+
+原图左上为原点，5×5 像素中位数。保留环境光偏色，不作官方标准色。
+
+## 其余电视画面
+
+![第 34 集 15:12 · 后颈与肩背](../../assets/stills/ep34/15-12.jpg)
+
+[第 34 集 15:12 · 后颈与肩背](https://tubitv.com/tv-shows/556898/s01-e34-a-great-distance-in-the-wind-the-sky-at-dawn-pt-11) · M34-11 · 阶段待核　后脑白色系带垂至颈后，浅黄领巾横跨肩背
+
+候选集号　30 32 33 34 35 36 37 38 39

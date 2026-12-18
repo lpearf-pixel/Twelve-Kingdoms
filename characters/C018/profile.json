@@ -1,0 +1,166 @@
+{
+  "schema": 1,
+  "id": "C018",
+  "name": "供麒",
+  "aliases": [],
+  "group": "恭国与升山",
+  "role": "恭国麒麟",
+  "focus": "正面、严格侧面、背面与兽形",
+  "variants": [
+    {
+      "id": "ascent",
+      "title": "升山故事 · 待核",
+      "note": "相遇时形态及领袖鞋履未核。",
+      "frame_ids": []
+    },
+    {
+      "id": "court",
+      "title": "在位 · 人形",
+      "note": "远景可见袍长，近景核白边及金扣。",
+      "frame_ids": [
+        "K2701",
+        "K2703",
+        "K2702",
+        "K2801"
+      ]
+    },
+    {
+      "id": "covered",
+      "title": "头肩覆布",
+      "note": "临时织物另列，不能当作袍领。",
+      "frame_ids": [
+        "K2802"
+      ]
+    },
+    {
+      "id": "beast",
+      "title": "麒麟形",
+      "note": "待核轮廓。",
+      "frame_ids": []
+    }
+  ],
+  "frames": [
+    {
+      "id": "K2703",
+      "episode": 27,
+      "time": "04:40",
+      "source": "https://tubitv.com/tv-shows/556891/s01-e27-a-great-distance-in-the-wind-the-sky-at-dawn-pt-5",
+      "view": "正面站姿",
+      "notes": "左侧灰青门襟镶白边，五道金扣。桌面挡住下摆",
+      "variant": "court",
+      "path": "assets/stills/ep27/04-40.jpg",
+      "url": "https://raw.githubusercontent.com/lpearf-pixel/Twelve-Kingdoms/main/assets/stills/ep27/04-40.jpg",
+      "sha256": "52aa6e1283a5b9be4215c36a35a5afd8986817cb1ea6239878941b3d6ea09e2f"
+    },
+    {
+      "id": "K2701",
+      "episode": 27,
+      "time": "04:36",
+      "source": "https://tubitv.com/tv-shows/556891/s01-e27-a-great-distance-in-the-wind-the-sky-at-dawn-pt-5",
+      "view": "站姿远景",
+      "notes": "桌左头脚入画。可看袍长，朝向与鞋形难辨",
+      "variant": "court",
+      "path": "assets/stills/ep27/04-36.jpg",
+      "url": "https://raw.githubusercontent.com/lpearf-pixel/Twelve-Kingdoms/main/assets/stills/ep27/04-36.jpg",
+      "sha256": "451d50599ff79ced75f8758734480fa4f69f33530080021c8f32822d55e3f15a"
+    },
+    {
+      "id": "K2702",
+      "episode": 27,
+      "time": "05:22",
+      "source": "https://tubitv.com/tv-shows/556891/s01-e27-a-great-distance-in-the-wind-the-sky-at-dawn-pt-5",
+      "view": "正面局部",
+      "notes": "高领和灰青色门襟沿白细边展开，胸前可见三道金扣，下摆出画",
+      "variant": "court",
+      "path": null,
+      "url": null,
+      "sha256": null
+    },
+    {
+      "id": "K2801",
+      "episode": 28,
+      "time": "17:49",
+      "source": "https://tubitv.com/tv-shows/556892/s01-e28-a-great-distance-in-the-wind-the-sky-at-dawn-pt-6",
+      "view": "左向侧脸",
+      "notes": "右侧金发向后梳，脸颊有红痕。下颌出画",
+      "variant": "court",
+      "path": "assets/stills/ep28/17-49.jpg",
+      "url": "https://raw.githubusercontent.com/lpearf-pixel/Twelve-Kingdoms/main/assets/stills/ep28/17-49.jpg",
+      "sha256": "9360aead369a19f0316dc41990bb1591969965b3990c92bee27a302bd0d347f5"
+    },
+    {
+      "id": "K2802",
+      "episode": 28,
+      "time": "18:40",
+      "source": "https://tubitv.com/tv-shows/556892/s01-e28-a-great-distance-in-the-wind-the-sky-at-dawn-pt-6",
+      "view": "屈膝姿态局部",
+      "notes": "青绿色织物搭在头肩。截图仅保留上身，勿当作常服领片",
+      "variant": "covered",
+      "path": "assets/stills/ep28/18-40-kyouki.jpg",
+      "url": "https://raw.githubusercontent.com/lpearf-pixel/Twelve-Kingdoms/main/assets/stills/ep28/18-40-kyouki.jpg",
+      "sha256": "c3acee0765d56b14a6495067ea7ce5738c03e4f32420bb125b23fba80a407124"
+    }
+  ],
+  "colors": [
+    {
+      "part": "袍身",
+      "hex": "#4B4A55",
+      "xy": [
+        115,
+        235
+      ],
+      "frame": "K2703"
+    },
+    {
+      "part": "门襟",
+      "hex": "#6C7C7C",
+      "xy": [
+        149,
+        312
+      ],
+      "frame": "K2703"
+    },
+    {
+      "part": "发束",
+      "hex": "#B0885C",
+      "xy": [
+        154,
+        110
+      ],
+      "frame": "K2703"
+    }
+  ],
+  "publications": [
+    {
+      "id": "B02-K",
+      "work": "周边",
+      "type": "Q版",
+      "notes": "长发和长袍",
+      "source": "https://store.shopping.yahoo.co.jp/kdmbz/p157632.html",
+      "image": "https://item-shopping.c.yimg.jp/i/n/kdmbz_p157632",
+      "status": "已查看",
+      "date": "2026-12-18"
+    }
+  ],
+  "relations": [
+    {
+      "subject": "C018",
+      "object": "C017",
+      "subject_name": "供麒",
+      "object_name": "珠晶",
+      "relation": "恭国麒麟与供王",
+      "period": "选定之后",
+      "source": "待逐章复核 · 项目工作表",
+      "url": "https://raw.githubusercontent.com/lpearf-pixel/Twelve-Kingdoms/main/data/characters.csv",
+      "evidence": "provisional"
+    }
+  ],
+  "candidate_episodes": [
+    27,
+    28
+  ],
+  "artbook_pages": "79",
+  "turnaround": "未核齐",
+  "missing": "清晰站姿与背面",
+  "production_ready": false
+}

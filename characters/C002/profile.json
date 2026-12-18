@@ -1,0 +1,142 @@
+{
+  "schema": 1,
+  "id": "C002",
+  "name": "景麒",
+  "aliases": [
+    "ケイキ"
+  ],
+  "group": "庆国及庆国相关人物",
+  "role": "庆国麒麟",
+  "focus": "人形长袍与麒麟形态分开",
+  "variants": [
+    {
+      "id": "school",
+      "title": "蓬莱 · 人形",
+      "note": "他已认定阳子，阳子尚不了解其来意。",
+      "frame_ids": [
+        "TV01-02",
+        "TV01-01",
+        "TV01-06"
+      ]
+    },
+    {
+      "id": "beast",
+      "title": "麒麟形",
+      "note": "人形长发不能代替兽形鬃毛依据。",
+      "frame_ids": []
+    }
+  ],
+  "frames": [
+    {
+      "id": "TV01-02",
+      "episode": 1,
+      "time": "11:52",
+      "source": "https://tubitv.com/tv-shows/556865/s01-e01-shadow-of-the-moon-sea-of-the-shadow-pt-1",
+      "view": "向右站立",
+      "notes": "紫黑长衣、白色袖边与腰侧系绳，足部出画",
+      "variant": "school",
+      "path": "assets/stills/ep01/11-52.jpg",
+      "url": "https://raw.githubusercontent.com/lpearf-pixel/Twelve-Kingdoms/main/assets/stills/ep01/11-52.jpg",
+      "sha256": "99b6da4d14a489687f5f7aadae65c8ec775214bcbffd3e3e13e500b971677e02"
+    },
+    {
+      "id": "TV01-01",
+      "episode": 1,
+      "time": "12:24",
+      "source": "https://tubitv.com/tv-shows/556865/s01-e01-shadow-of-the-moon-sea-of-the-shadow-pt-1",
+      "view": "侧面屈膝",
+      "notes": "蓬莱教室。浅金长发盖住大半背部，膝下裁切",
+      "variant": "school",
+      "path": "assets/stills/ep01/12-24.jpg",
+      "url": "https://raw.githubusercontent.com/lpearf-pixel/Twelve-Kingdoms/main/assets/stills/ep01/12-24.jpg",
+      "sha256": "84f14d115e75013cfc97f4d393cebd4a887edf5f7eba4e856055e54479479394"
+    },
+    {
+      "id": "TV01-06",
+      "episode": 1,
+      "time": "19:02",
+      "source": "https://tubitv.com/tv-shows/556865/s01-e01-shadow-of-the-moon-sea-of-the-shadow-pt-1",
+      "view": "偏正面",
+      "notes": "右侧长发垂胸，白边斜襟。雨中光线偏暗",
+      "variant": "school",
+      "path": "assets/stills/ep01/19-02.jpg",
+      "url": "https://raw.githubusercontent.com/lpearf-pixel/Twelve-Kingdoms/main/assets/stills/ep01/19-02.jpg",
+      "sha256": "19d0dc5d894d6a923d54c462d8034c88e96eed85cfbcc854ccacf533c4e7b3fe"
+    }
+  ],
+  "colors": [
+    {
+      "part": "逆光发束",
+      "hex": "#68685E",
+      "xy": [
+        196,
+        263
+      ],
+      "frame": "TV01-02"
+    },
+    {
+      "part": "暗部衣袖",
+      "hex": "#0A0A0A",
+      "xy": [
+        281,
+        253
+      ],
+      "frame": "TV01-02"
+    }
+  ],
+  "publications": [
+    {
+      "id": "P04",
+      "work": "月の影 影の海",
+      "type": "头像",
+      "notes": "浅色长发、侧转",
+      "source": "https://www.shinchosha.co.jp/12kokuki/series/2.html",
+      "image": "https://www.shinchosha.co.jp/12kokuki/img/common/chara/chara_thumb_21.jpg",
+      "status": "已查看",
+      "date": "2026-12-18"
+    }
+  ],
+  "relations": [
+    {
+      "subject": "C002",
+      "object": "C001",
+      "subject_name": "景麒",
+      "object_name": "中岛阳子",
+      "relation": "选定并立誓效忠",
+      "period": "蓬莱初遇",
+      "source": "月之影 影之海",
+      "url": "https://www.shinchosha.co.jp/12kokuki/series/2.html",
+      "evidence": "publisher_synopsis"
+    },
+    {
+      "subject": "C050",
+      "object": "C002",
+      "subject_name": "班渠",
+      "object_name": "景麒",
+      "relation": "使令",
+      "period": "庆国",
+      "source": "待逐章复核 · 项目工作表",
+      "url": "https://raw.githubusercontent.com/lpearf-pixel/Twelve-Kingdoms/main/data/characters.csv",
+      "evidence": "provisional"
+    },
+    {
+      "subject": "C051",
+      "object": "C002",
+      "subject_name": "芥瑚",
+      "object_name": "景麒",
+      "relation": "女怪",
+      "period": "庆国",
+      "source": "待逐章复核 · 项目工作表",
+      "url": "https://raw.githubusercontent.com/lpearf-pixel/Twelve-Kingdoms/main/data/characters.csv",
+      "evidence": "provisional"
+    }
+  ],
+  "candidate_episodes": [
+    1,
+    2
+  ],
+  "artbook_pages": "常服46、32、33，兽形47",
+  "turnaround": "未核齐",
+  "missing": "同装全身正侧背核验",
+  "production_ready": false
+}

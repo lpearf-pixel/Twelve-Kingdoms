@@ -1,0 +1,78 @@
+{
+  "schema": 1,
+  "id": "C041",
+  "name": "月溪",
+  "aliases": [
+    "月渓"
+  ],
+  "group": "其他国家与使令",
+  "role": "芳国人物",
+  "focus": "军装与朝服",
+  "variants": [],
+  "frames": [
+    {
+      "id": "M40-14",
+      "episode": 40,
+      "time": "11:57",
+      "source": "https://tubitv.com/tv-shows/556904/s01-e40-ally-of-the-moon",
+      "view": "转身全身",
+      "notes": "左侧人物回头，发髻至鞋履入画，披风近地。远景斜向",
+      "variant": null,
+      "path": "assets/stills/ep40/11-57.jpg",
+      "url": "https://raw.githubusercontent.com/lpearf-pixel/Twelve-Kingdoms/main/assets/stills/ep40/11-57.jpg",
+      "sha256": "aaad9190f0e3c652fa711a15aa91232169d7a0a5072e68e80731705f990f70bb"
+    },
+    {
+      "id": "M40-13",
+      "episode": 40,
+      "time": "11:40",
+      "source": "https://tubitv.com/tv-shows/556904/s01-e40-ally-of-the-moon",
+      "view": "右侧站姿",
+      "notes": "灰黑披风、浅绿袍、深色束带和白色前幅。脚部出画",
+      "variant": null,
+      "path": "assets/stills/ep40/11-40.jpg",
+      "url": "https://raw.githubusercontent.com/lpearf-pixel/Twelve-Kingdoms/main/assets/stills/ep40/11-40.jpg",
+      "sha256": "a17644c7b9a8c6c3118a9e3d445ad471263d14f1c0b3d7222f2ec9ba482abe8e"
+    }
+  ],
+  "colors": [
+    {
+      "part": "披风",
+      "hex": "#2F3032",
+      "xy": [
+        86,
+        202
+      ],
+      "frame": "M40-13"
+    },
+    {
+      "part": "袍身",
+      "hex": "#839B81",
+      "xy": [
+        159,
+        248
+      ],
+      "frame": "M40-13"
+    },
+    {
+      "part": "腰带",
+      "hex": "#363328",
+      "xy": [
+        148,
+        331
+      ],
+      "frame": "M40-13"
+    }
+  ],
+  "publications": [],
+  "relations": [],
+  "candidate_episodes": [
+    23,
+    26,
+    40
+  ],
+  "artbook_pages": "84",
+  "turnaround": "未核齐",
+  "missing": "正面与背面站姿",
+  "production_ready": false
+}

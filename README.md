@@ -1,8 +1,18 @@
 # 十二国记｜原著与动画补完研究
 
-2026-12-18 · 非官方研究档案 · G0 资料盘点
+2026-12-19 · 非官方研究档案
 
 以小野不由美的原著为叙事依据，承接已播动画，保留传统二维手绘质感。世界资料库用于核对历史、人物和制度，不让模型自行续写历史。
+
+## [按人物查看彩色档案与关系](characters/)
+
+|[中岛阳子](characters/C001/) · 第 30 集|[珠晶](characters/C017/) · 第 28 集|[供麒](characters/C018/) · 第 27 集左侧|
+|---|---|---|
+|[![阳子](assets/stills/ep30/19-04.jpg)](characters/C001/)|[![珠晶](assets/stills/ep28/18-47.jpg)](characters/C017/)|[![供麒](assets/stills/ep27/04-40.jpg)](characters/C018/)|
+
+[景麒](characters/C002/) · [乐俊](characters/C003/) · [铃](characters/C004/) · [祥琼](characters/C005/) · [泰麒](characters/C021/) · [骁宗](characters/C022/) · [李斋](characters/C023/) · [尚隆](characters/C030/) · [六太](characters/C031/)
+
+[姓名查询](characters/index.json) · [关系表](characters/relations.json) · [单人数据示例](characters/C001/profile.json)。个人页包含同框补注和新增取色，旧表按原始采集记录计数。
 
 ## [人物模型资产总览](docs/character-assets.md)
 

@@ -1,0 +1,304 @@
+{
+  "schema": 1,
+  "id": "C017",
+  "name": "珠晶",
+  "aliases": [
+    "供王",
+    "供王珠晶"
+  ],
+  "group": "恭国与升山",
+  "role": "供王",
+  "focus": "宫装正侧背与升山服分开",
+  "variants": [
+    {
+      "id": "ascent",
+      "title": "升山 · 十二岁",
+      "note": "恭国久无王，主动雇请顽丘。此时只知自己的目标，不能预知选王结果。浅色宽袖、深色纹层、红飘带及靴见 Z01。",
+      "frame_ids": []
+    },
+    {
+      "id": "court",
+      "title": "在位 · 宫装",
+      "note": "金冠和环绳辨认头部，正腰金结和背后双带须对照。袖口与裙身不能套给升山期。",
+      "frame_ids": [
+        "Z2704",
+        "Z2701",
+        "Z2703",
+        "Z2702",
+        "Z2801",
+        "Z2802",
+        "Z2803",
+        "Z2806",
+        "Z2804",
+        "Z2805"
+      ]
+    }
+  ],
+  "frames": [
+    {
+      "id": "Z2805",
+      "episode": 28,
+      "time": "18:47",
+      "source": "https://tubitv.com/tv-shows/556892/s01-e28-a-great-distance-in-the-wind-the-sky-at-dawn-pt-6",
+      "view": "偏正面站姿",
+      "notes": "冠至粉紫裙下缘。金色腰结与双环垂带清楚，鞋被前景挡住",
+      "variant": "court",
+      "path": "assets/stills/ep28/18-47.jpg",
+      "url": "https://raw.githubusercontent.com/lpearf-pixel/Twelve-Kingdoms/main/assets/stills/ep28/18-47.jpg",
+      "sha256": "30aad4b699db7ebdcefb6c43f3924cd620b011cf81b7157b3f5d53ba952c72cf"
+    },
+    {
+      "id": "Z2704",
+      "episode": 27,
+      "time": "03:49",
+      "source": "https://tubitv.com/tv-shows/556891/s01-e27-a-great-distance-in-the-wind-the-sky-at-dawn-pt-5",
+      "view": "斜正面说话",
+      "notes": "金冠、红绳环和耳坠可见，观察立领和肩部层次",
+      "variant": "court",
+      "path": "assets/stills/ep27/03-49.jpg",
+      "url": "https://raw.githubusercontent.com/lpearf-pixel/Twelve-Kingdoms/main/assets/stills/ep27/03-49.jpg",
+      "sha256": "17d3cf27a6ba9381e7220b6d4fe4c88ddf8981d9161f02c6b8837c5ad6f35106"
+    },
+    {
+      "id": "Z2701",
+      "episode": 27,
+      "time": "04:36",
+      "source": "https://tubitv.com/tv-shows/556891/s01-e27-a-great-distance-in-the-wind-the-sky-at-dawn-pt-5",
+      "view": "远景坐姿",
+      "notes": "桌右坐姿，衣裙部分遮挡",
+      "variant": "court",
+      "path": "assets/stills/ep27/04-36.jpg",
+      "url": "https://raw.githubusercontent.com/lpearf-pixel/Twelve-Kingdoms/main/assets/stills/ep27/04-36.jpg",
+      "sha256": "451d50599ff79ced75f8758734480fa4f69f33530080021c8f32822d55e3f15a"
+    },
+    {
+      "id": "Z2703",
+      "episode": 27,
+      "time": "04:40",
+      "source": "https://tubitv.com/tv-shows/556891/s01-e27-a-great-distance-in-the-wind-the-sky-at-dawn-pt-5",
+      "view": "左向托腮",
+      "notes": "右侧坐姿。看发髻、耳坠、白袖口和胸前绿坠",
+      "variant": "court",
+      "path": "assets/stills/ep27/04-40.jpg",
+      "url": "https://raw.githubusercontent.com/lpearf-pixel/Twelve-Kingdoms/main/assets/stills/ep27/04-40.jpg",
+      "sha256": "52aa6e1283a5b9be4215c36a35a5afd8986817cb1ea6239878941b3d6ea09e2f"
+    },
+    {
+      "id": "Z2702",
+      "episode": 27,
+      "time": "05:22",
+      "source": "https://tubitv.com/tv-shows/556891/s01-e27-a-great-distance-in-the-wind-the-sky-at-dawn-pt-5",
+      "view": "伸手局部",
+      "notes": "淡黄绿袖身与白袖口，手指伸至供麒身前",
+      "variant": "court",
+      "path": null,
+      "url": null,
+      "sha256": null
+    },
+    {
+      "id": "Z2801",
+      "episode": 28,
+      "time": "17:49",
+      "source": "https://tubitv.com/tv-shows/556892/s01-e28-a-great-distance-in-the-wind-the-sky-at-dawn-pt-6",
+      "view": "近正面抬手",
+      "notes": "左侧冠饰、额发和颈圈可见，裁至领口",
+      "variant": "court",
+      "path": "assets/stills/ep28/17-49.jpg",
+      "url": "https://raw.githubusercontent.com/lpearf-pixel/Twelve-Kingdoms/main/assets/stills/ep28/17-49.jpg",
+      "sha256": "9360aead369a19f0316dc41990bb1591969965b3990c92bee27a302bd0d347f5"
+    },
+    {
+      "id": "Z2802",
+      "episode": 28,
+      "time": "17:53",
+      "source": "https://tubitv.com/tv-shows/556892/s01-e28-a-great-distance-in-the-wind-the-sky-at-dawn-pt-6",
+      "view": "领口特写",
+      "notes": "淡紫粉立领镶白边，中央圆形扣饰，红色环绳垂穗",
+      "variant": "court",
+      "path": null,
+      "url": null,
+      "sha256": null
+    },
+    {
+      "id": "Z2803",
+      "episode": 28,
+      "time": "18:10",
+      "source": "https://tubitv.com/tv-shows/556892/s01-e28-a-great-distance-in-the-wind-the-sky-at-dawn-pt-6",
+      "view": "俯拍斜背",
+      "notes": "画面左下可见发髻后方的红绳结、两条垂穗与白领，腰背不全",
+      "variant": "court",
+      "path": null,
+      "url": null,
+      "sha256": null
+    },
+    {
+      "id": "Z2806",
+      "episode": 28,
+      "time": "18:40",
+      "source": "https://tubitv.com/tv-shows/556892/s01-e28-a-great-distance-in-the-wind-the-sky-at-dawn-pt-6",
+      "view": "背面站姿",
+      "notes": "深灰背片镶白边，红色肩穗下接浅黄绿袖。腰后两对细带穿金环，头顶和脚出画",
+      "variant": "court",
+      "path": "assets/stills/ep28/18-40-shushou.jpg",
+      "url": "https://raw.githubusercontent.com/lpearf-pixel/Twelve-Kingdoms/main/assets/stills/ep28/18-40-shushou.jpg",
+      "sha256": "3466da8ad1f0a66a4e4fd2263046e8d344c32b3cfb7b0342c99865812dbf6110"
+    },
+    {
+      "id": "Z2804",
+      "episode": 28,
+      "time": "18:43",
+      "source": "https://tubitv.com/tv-shows/556892/s01-e28-a-great-distance-in-the-wind-the-sky-at-dawn-pt-6",
+      "view": "下摆局部",
+      "notes": "左缘粉紫裙层下露出白色长褶层，结合下一站姿辨认，足部不可见",
+      "variant": "court",
+      "path": null,
+      "url": null,
+      "sha256": null
+    }
+  ],
+  "colors": [
+    {
+      "part": "浅色袖",
+      "hex": "#DCE5CA",
+      "xy": [
+        161,
+        263
+      ],
+      "frame": "Z2805"
+    },
+    {
+      "part": "腰结",
+      "hex": "#BDAD79",
+      "xy": [
+        274,
+        252
+      ],
+      "frame": "Z2805"
+    },
+    {
+      "part": "裙身",
+      "hex": "#C5A1BD",
+      "xy": [
+        273,
+        361
+      ],
+      "frame": "Z2805"
+    },
+    {
+      "part": "外层",
+      "hex": "#49484D",
+      "xy": [
+        223,
+        197
+      ],
+      "frame": "Z2805"
+    }
+  ],
+  "publications": [
+    {
+      "id": "P14",
+      "work": "図南の翼",
+      "type": "头像",
+      "notes": "额前发束与发饰",
+      "source": "https://www.shinchosha.co.jp/12kokuki/series/7.html",
+      "image": "https://www.shinchosha.co.jp/12kokuki/img/common/chara/chara_thumb_23.jpg",
+      "status": "已查看",
+      "date": "2026-12-18"
+    },
+    {
+      "id": "Z01",
+      "work": "图南之翼",
+      "type": "封面",
+      "notes": "动态全身",
+      "source": "https://www.shinchosha.co.jp/12kokuki/log/53.html",
+      "image": "https://www.shinchosha.co.jp/12kokuki/img/log/20130905_2.png",
+      "status": "已查看",
+      "date": "2026-12-18"
+    },
+    {
+      "id": "Z02",
+      "work": "图南之翼",
+      "type": "局部",
+      "notes": "发饰和领口",
+      "source": "https://www.shinchosha.co.jp/12kokuki/log/56.html",
+      "image": "https://www.shinchosha.co.jp/12kokuki/img/log/20131018_2.png",
+      "status": "此前可见本次未加载",
+      "date": "2026-12-18"
+    },
+    {
+      "id": "B02-Z",
+      "work": "周边",
+      "type": "Q版",
+      "notes": "扇与衣袖",
+      "source": "https://store.shopping.yahoo.co.jp/kdmbz/p157631.html",
+      "image": "https://item-shopping.c.yimg.jp/i/n/kdmbz_p157631",
+      "status": "已查看",
+      "date": "2026-12-18"
+    },
+    {
+      "id": "Z01-B",
+      "work": "图南之翼",
+      "type": "出版封面",
+      "notes": "同图书装不新增视角",
+      "source": "https://www.shinchosha.co.jp/12kokuki/series/7.html",
+      "image": "https://www.shinchosha.co.jp/12kokuki/img/common/book/124059/pc_book.png",
+      "status": "出版参考",
+      "date": "2026-12-18"
+    },
+    {
+      "id": "Z10",
+      "work": "图南之翼",
+      "type": "周边商品照片",
+      "notes": "辅助线索不计视角",
+      "source": "https://www.suruga-ya.jp/product/detail/560430396",
+      "image": "https://cdn.suruga-ya.jp/database/pics_webp/game/560430396.jpg.webp",
+      "status": "仅核对商品图链接",
+      "date": "2026-12-18"
+    }
+  ],
+  "relations": [
+    {
+      "subject": "C017",
+      "object": "C019",
+      "subject_name": "珠晶",
+      "object_name": "顽丘",
+      "relation": "雇请护送",
+      "period": "出发升山",
+      "source": "图南之翼",
+      "url": "https://www.shinchosha.co.jp/12kokuki/series/7.html",
+      "evidence": "publisher_synopsis"
+    },
+    {
+      "subject": "C020",
+      "object": "C017",
+      "subject_name": "利广",
+      "object_name": "珠晶",
+      "relation": "旅途相助",
+      "period": "黄海重逢",
+      "source": "图南之翼",
+      "url": "https://www.shinchosha.co.jp/12kokuki/series/7.html",
+      "evidence": "publisher_synopsis"
+    },
+    {
+      "subject": "C018",
+      "object": "C017",
+      "subject_name": "供麒",
+      "object_name": "珠晶",
+      "relation": "恭国麒麟与供王",
+      "period": "选定之后",
+      "source": "待逐章复核 · 项目工作表",
+      "url": "https://raw.githubusercontent.com/lpearf-pixel/Twelve-Kingdoms/main/data/characters.csv",
+      "evidence": "provisional"
+    }
+  ],
+  "candidate_episodes": [
+    26,
+    27,
+    28,
+    40
+  ],
+  "artbook_pages": "78",
+  "turnaround": "未核齐",
+  "missing": "严格侧身及正背足部",
+  "production_ready": false
+}

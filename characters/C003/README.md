@@ -1,0 +1,37 @@
+# 乐俊 · C003
+
+[人物目录](../) · [读取 JSON](profile.json) · [画集索引](../../docs/model-sheets.md)
+
+巧国出身的半兽，阳子的旅伴　｜　庆国及庆国相关人物　｜　检索名 楽俊
+
+**1 张电视画面**　鼠形、人形分别补全身。画集查页 鼠形50、51，人形52。待补 同装全身正侧背核验。
+
+![第 6 集 05:39 · 鼠形仰头](../../assets/stills/ep06/05-39.jpg)
+
+[第 6 集 05:39 · 鼠形仰头](https://tubitv.com/tv-shows/556870/s01-e06-shadow-of-the-moon-sea-of-the-shadow-pt-6) · TV06-07 · rat　灰色背毛、米白口鼻和粉灰耳内，右耳外缘出画。人形另查
+
+## 剧情阶段与造型判断（含剧透）
+
+**巧国 · 鼠形** `rat`　救助阳子时有自己的求学与仕途目标。　TV06-07
+
+**人形** `human`　人形身高待核。　暂无已归类镜头
+
+## 人物关系与发生时点
+
+- [乐俊](../C003/) → [中岛阳子](../C001/)　救助并同行 · 巧国遇险后　[月之影 影之海](https://www.shinchosha.co.jp/12kokuki/series/2.html)
+
+- [中岛阳子](../C001/) → [乐俊](../C003/)　友人通信 · 即位后　[华胥之幽梦](https://www.shinchosha.co.jp/12kokuki/series/8.html)
+
+## 镜头色样
+
+![镜头色值与坐标](colors.svg)
+
+原图左上为原点，5×5 像素中位数。保留环境光偏色，不作官方标准色。
+
+## 出版图与辅助线索 · 外链可能失效
+
+![月の影 影の海 头像](https://www.shinchosha.co.jp/12kokuki/img/common/chara/chara_thumb_22.jpg)
+
+[P05 月の影 影の海 · 头像](https://www.shinchosha.co.jp/12kokuki/series/2.html)　鼠形、圆耳与长须 · [已查看](https://www.shinchosha.co.jp/12kokuki/img/common/chara/chara_thumb_22.jpg)
+
+候选集号　6 7 9 10 12 13 14 22 24 28 29 30 31 32 39 40 41 42 43 45

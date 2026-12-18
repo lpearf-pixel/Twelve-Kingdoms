@@ -1,0 +1,29 @@
+{
+  "schema": 1,
+  "id": "C014",
+  "name": "升纮",
+  "aliases": [
+    "昇紘"
+  ],
+  "group": "庆国及庆国相关人物",
+  "role": "止水乡长",
+  "focus": "官服与车驾",
+  "variants": [],
+  "frames": [],
+  "colors": [],
+  "publications": [],
+  "relations": [],
+  "candidate_episodes": [
+    30,
+    31,
+    32,
+    33,
+    34,
+    36,
+    37
+  ],
+  "artbook_pages": "初稿86，修改87",
+  "turnaround": "未核齐",
+  "missing": "首张可辨认正片图",
+  "production_ready": false
+}

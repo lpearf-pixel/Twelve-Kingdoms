@@ -1,0 +1,91 @@
+{
+  "schema": 1,
+  "id": "C044",
+  "name": "梨耀",
+  "aliases": [
+    "翠微君梨耀"
+  ],
+  "group": "其他国家与使令",
+  "role": "翠微君",
+  "focus": "发饰和常服",
+  "variants": [],
+  "frames": [
+    {
+      "id": "M27-03",
+      "episode": 27,
+      "time": "09:41",
+      "source": "https://tubitv.com/tv-shows/556891/s01-e27-a-great-distance-in-the-wind-the-sky-at-dawn-pt-5",
+      "view": "偏正面",
+      "notes": "高髻两侧有深粉花饰，双金簪横穿，耳环下垂长坠。高髻上缘出画",
+      "variant": null,
+      "path": "assets/stills/ep27/09-41.jpg",
+      "url": "https://raw.githubusercontent.com/lpearf-pixel/Twelve-Kingdoms/main/assets/stills/ep27/09-41.jpg",
+      "sha256": "c071133b249a9ae7f503894e71f0895320178514949be7b65ce91c56b180b92f"
+    },
+    {
+      "id": "M27-04",
+      "episode": 27,
+      "time": "08:51",
+      "source": "https://tubitv.com/tv-shows/556891/s01-e27-a-great-distance-in-the-wind-the-sky-at-dawn-pt-5",
+      "view": "低眉俯视",
+      "notes": "细眉与眼尾上挑，低头时耳饰靠近颈侧",
+      "variant": null,
+      "path": "assets/stills/ep27/08-51.jpg",
+      "url": "https://raw.githubusercontent.com/lpearf-pixel/Twelve-Kingdoms/main/assets/stills/ep27/08-51.jpg",
+      "sha256": "e511fcf21136465d47b86ec093d169cde1b08578abebb13a4de3c779a279cc89"
+    }
+  ],
+  "colors": [
+    {
+      "part": "发髻",
+      "hex": "#455770",
+      "xy": [
+        293,
+        70
+      ],
+      "frame": "M27-03"
+    },
+    {
+      "part": "花饰",
+      "hex": "#AF647B",
+      "xy": [
+        183,
+        130
+      ],
+      "frame": "M27-03"
+    },
+    {
+      "part": "金簪",
+      "hex": "#D9D175",
+      "xy": [
+        97,
+        205
+      ],
+      "frame": "M27-03"
+    }
+  ],
+  "publications": [],
+  "relations": [
+    {
+      "subject": "C044",
+      "object": "C004",
+      "subject_name": "梨耀",
+      "object_name": "大木铃",
+      "relation": "役使",
+      "period": "离开前",
+      "source": "待逐章复核 · 项目工作表",
+      "url": "https://raw.githubusercontent.com/lpearf-pixel/Twelve-Kingdoms/main/data/characters.csv",
+      "evidence": "provisional"
+    }
+  ],
+  "candidate_episodes": [
+    23,
+    24,
+    25,
+    27
+  ],
+  "artbook_pages": "98",
+  "turnaround": "未核齐",
+  "missing": "同装全身正侧背核验",
+  "production_ready": false
+}

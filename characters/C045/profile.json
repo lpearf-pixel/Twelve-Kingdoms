@@ -1,0 +1,87 @@
+{
+  "schema": 1,
+  "id": "C045",
+  "name": "采王",
+  "aliases": [],
+  "group": "其他国家与使令",
+  "role": "才国之王",
+  "focus": "朝服",
+  "variants": [],
+  "frames": [
+    {
+      "id": "M27-02",
+      "episode": 27,
+      "time": "10:39",
+      "source": "https://tubitv.com/tv-shows/556891/s01-e27-a-great-distance-in-the-wind-the-sky-at-dawn-pt-5",
+      "view": "正面至领口",
+      "notes": "金簪、灰发、垂珠、蓝灰领边和金色滚边。可与低眉表情对照",
+      "variant": null,
+      "path": "assets/stills/ep27/10-39.jpg",
+      "url": "https://raw.githubusercontent.com/lpearf-pixel/Twelve-Kingdoms/main/assets/stills/ep27/10-39.jpg",
+      "sha256": "7e54b612959a7f81733a9b0c54952369df8fe57f33226bb0a3ce5750cac0ef8a"
+    },
+    {
+      "id": "M27-01",
+      "episode": 27,
+      "time": "08:56",
+      "source": "https://tubitv.com/tv-shows/556891/s01-e27-a-great-distance-in-the-wind-the-sky-at-dawn-pt-5",
+      "view": "正面特写",
+      "notes": "灰发后梳，双排青绿耳坠。眼睑下垂，嘴微张",
+      "variant": null,
+      "path": "assets/stills/ep27/08-56.jpg",
+      "url": "https://raw.githubusercontent.com/lpearf-pixel/Twelve-Kingdoms/main/assets/stills/ep27/08-56.jpg",
+      "sha256": "8d264888c34717783cbe4c59f96983d118df9a1ca6e0b03b4c5cd1afe162d3eb"
+    }
+  ],
+  "colors": [
+    {
+      "part": "头发",
+      "hex": "#898387",
+      "xy": [
+        470,
+        45
+      ],
+      "frame": "M27-02"
+    },
+    {
+      "part": "耳坠",
+      "hex": "#1A4D44",
+      "xy": [
+        533,
+        245
+      ],
+      "frame": "M27-02"
+    },
+    {
+      "part": "外衣",
+      "hex": "#8494A7",
+      "xy": [
+        385,
+        296
+      ],
+      "frame": "M27-02"
+    }
+  ],
+  "publications": [],
+  "relations": [
+    {
+      "subject": "C046",
+      "object": "C045",
+      "subject_name": "采麒",
+      "object_name": "采王",
+      "relation": "麒麟与王",
+      "period": "才国",
+      "source": "待逐章复核 · 项目工作表",
+      "url": "https://raw.githubusercontent.com/lpearf-pixel/Twelve-Kingdoms/main/data/characters.csv",
+      "evidence": "provisional"
+    }
+  ],
+  "candidate_episodes": [
+    26,
+    27
+  ],
+  "artbook_pages": "80",
+  "turnaround": "未核齐",
+  "missing": "同装全身正侧背核验",
+  "production_ready": false
+}

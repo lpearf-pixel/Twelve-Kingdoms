@@ -1,0 +1,31 @@
+{
+  "schema": 1,
+  "id": "C012",
+  "name": "兰玉",
+  "aliases": [
+    "蘭玉"
+  ],
+  "group": "庆国及庆国相关人物",
+  "role": "里家人物",
+  "focus": "里家日常衣着",
+  "variants": [],
+  "frames": [],
+  "colors": [],
+  "publications": [],
+  "relations": [],
+  "candidate_episodes": [
+    15,
+    20,
+    24,
+    28,
+    29,
+    30,
+    32,
+    33,
+    34
+  ],
+  "artbook_pages": "",
+  "turnaround": "未核齐",
+  "missing": "首张可辨认正片图",
+  "production_ready": false
+}

@@ -1,0 +1,31 @@
+# 仲鞑 · C042
+
+[人物目录](../) · [读取 JSON](profile.json) · [画集索引](../../docs/model-sheets.md)
+
+芳国前王　｜　其他国家与使令　｜　检索名 峯王仲韃
+
+**2 张电视画面**　王服。画集查页 待查。待补 日常光线的侧背面。
+
+![第 40 集 13:49 · 朝服远景](../../assets/stills/ep40/13-49.jpg)
+
+[第 40 集 13:49 · 朝服远景](https://tubitv.com/tv-shows/556904/s01-e40-ally-of-the-moon) · M40-15 · 阶段待核　画面右上。冠至袍摆可见，伸臂宽袖，逆光回忆镜头不宜定色
+
+## 人物关系与发生时点
+
+- [仲鞑](../C042/) → [祥琼](../C005/)　父女 · 芳国　[待逐章复核 · 项目工作表](https://raw.githubusercontent.com/lpearf-pixel/Twelve-Kingdoms/main/data/characters.csv)
+
+- [峰麟](../C043/) → [仲鞑](../C042/)　麒麟与王 · 芳国　[待逐章复核 · 项目工作表](https://raw.githubusercontent.com/lpearf-pixel/Twelve-Kingdoms/main/data/characters.csv)
+
+## 镜头色样
+
+![镜头色值与坐标](colors.svg)
+
+原图左上为原点，5×5 像素中位数。保留环境光偏色，不作官方标准色。
+
+## 其余电视画面
+
+![第 40 集 13:47 · 正面特写](../../assets/stills/ep40/13-47.jpg)
+
+[第 40 集 13:47 · 正面特写](https://tubitv.com/tv-shows/556904/s01-e40-ally-of-the-moon) · M40-16 · 阶段待核　金色高冠、浓眉与连鬓胡须。回忆画面，冠顶被截
+
+候选集号　23 25 40

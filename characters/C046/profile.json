@@ -1,0 +1,36 @@
+{
+  "schema": 1,
+  "id": "C046",
+  "name": "采麒",
+  "aliases": [
+    "采麟",
+    "揺籃"
+  ],
+  "group": "其他国家与使令",
+  "role": "才国麒麟，画集索引作采麟",
+  "focus": "人形和兽形",
+  "variants": [],
+  "frames": [],
+  "colors": [],
+  "publications": [],
+  "relations": [
+    {
+      "subject": "C046",
+      "object": "C045",
+      "subject_name": "采麒",
+      "object_name": "采王",
+      "relation": "麒麟与王",
+      "period": "才国",
+      "source": "待逐章复核 · 项目工作表",
+      "url": "https://raw.githubusercontent.com/lpearf-pixel/Twelve-Kingdoms/main/data/characters.csv",
+      "evidence": "provisional"
+    }
+  ],
+  "candidate_episodes": [
+    27
+  ],
+  "artbook_pages": "81",
+  "turnaround": "未核齐",
+  "missing": "首张可辨认正片图",
+  "production_ready": false
+}

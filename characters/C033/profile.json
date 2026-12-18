@@ -1,0 +1,74 @@
+{
+  "schema": 1,
+  "id": "C033",
+  "name": "帷湍",
+  "aliases": [
+    "惟湍"
+  ],
+  "group": "雁国",
+  "role": "雁国官员",
+  "focus": "低冠、垂绳和胡须",
+  "variants": [],
+  "frames": [
+    {
+      "id": "TV41-18",
+      "episode": 41,
+      "time": "03:49",
+      "source": "https://tubitv.com/tv-shows/556905/s01-e41-sea-god-of-the-east-azure-sea-of-the-west-pt-1",
+      "view": "右向站姿",
+      "notes": "中间灰紫外袍、浅绿内层与白褶下摆，鞋被衣摆挡住",
+      "variant": null,
+      "path": "assets/stills/ep41/03-49.jpg",
+      "url": "https://raw.githubusercontent.com/lpearf-pixel/Twelve-Kingdoms/main/assets/stills/ep41/03-49.jpg",
+      "sha256": "92024e8a1639c80b1af4a4f53ef0aba7a5b23c205a63a4137fba1b0d393bb104"
+    },
+    {
+      "id": "TV41-21",
+      "episode": 41,
+      "time": "06:16",
+      "source": "https://tubitv.com/tv-shows/556905/s01-e41-sea-god-of-the-east-azure-sea-of-the-west-pt-1",
+      "view": "右向侧脸",
+      "notes": "中间短须，低冠两侧垂红绳",
+      "variant": null,
+      "path": "assets/stills/ep41/06-16.jpg",
+      "url": "https://raw.githubusercontent.com/lpearf-pixel/Twelve-Kingdoms/main/assets/stills/ep41/06-16.jpg",
+      "sha256": "10459dd222a217e134420ba72c4edb4aa0f91856faf795d3d491b6a2503ac72e"
+    },
+    {
+      "id": "TV41-30",
+      "episode": 41,
+      "time": "21:16",
+      "source": "https://tubitv.com/tv-shows/556905/s01-e41-sea-god-of-the-east-azure-sea-of-the-west-pt-1",
+      "view": "左向侧身",
+      "notes": "最右，灰紫外袍和白袖缘",
+      "variant": null,
+      "path": "assets/stills/ep41/21-16.jpg",
+      "url": "https://raw.githubusercontent.com/lpearf-pixel/Twelve-Kingdoms/main/assets/stills/ep41/21-16.jpg",
+      "sha256": "95441347c3159342e04ec59171524e3bf37f0cba23b31f11534ae78b21bd4fe2"
+    }
+  ],
+  "colors": [],
+  "publications": [],
+  "relations": [
+    {
+      "subject": "C033",
+      "object": "C030",
+      "subject_name": "帷湍",
+      "object_name": "尚隆",
+      "relation": "臣属",
+      "period": "雁国",
+      "source": "待逐章复核 · 项目工作表",
+      "url": "https://raw.githubusercontent.com/lpearf-pixel/Twelve-Kingdoms/main/data/characters.csv",
+      "evidence": "provisional"
+    }
+  ],
+  "candidate_episodes": [
+    41,
+    42,
+    44
+  ],
+  "artbook_pages": "93",
+  "turnaround": "未核齐",
+  "missing": "同装全身正侧背核验",
+  "production_ready": false
+}

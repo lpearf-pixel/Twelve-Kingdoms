@@ -1,0 +1,92 @@
+{
+  "schema": 1,
+  "id": "C042",
+  "name": "仲鞑",
+  "aliases": [
+    "峯王仲韃"
+  ],
+  "group": "其他国家与使令",
+  "role": "芳国前王",
+  "focus": "王服",
+  "variants": [],
+  "frames": [
+    {
+      "id": "M40-15",
+      "episode": 40,
+      "time": "13:49",
+      "source": "https://tubitv.com/tv-shows/556904/s01-e40-ally-of-the-moon",
+      "view": "朝服远景",
+      "notes": "画面右上。冠至袍摆可见，伸臂宽袖，逆光回忆镜头不宜定色",
+      "variant": null,
+      "path": "assets/stills/ep40/13-49.jpg",
+      "url": "https://raw.githubusercontent.com/lpearf-pixel/Twelve-Kingdoms/main/assets/stills/ep40/13-49.jpg",
+      "sha256": "24a00475567d9e65d4f38c3f4b3ac89faaa1f96512cc6362ec5e8087b3968804"
+    },
+    {
+      "id": "M40-16",
+      "episode": 40,
+      "time": "13:47",
+      "source": "https://tubitv.com/tv-shows/556904/s01-e40-ally-of-the-moon",
+      "view": "正面特写",
+      "notes": "金色高冠、浓眉与连鬓胡须。回忆画面，冠顶被截",
+      "variant": null,
+      "path": "assets/stills/ep40/13-47.jpg",
+      "url": "https://raw.githubusercontent.com/lpearf-pixel/Twelve-Kingdoms/main/assets/stills/ep40/13-47.jpg",
+      "sha256": "608ce2d13f3b32a933bb7ca039216a6ee7a443c5dfc900cd15c7ee2db2076528"
+    }
+  ],
+  "colors": [
+    {
+      "part": "王冠",
+      "hex": "#AC9F75",
+      "xy": [
+        340,
+        75
+      ],
+      "frame": "M40-16"
+    },
+    {
+      "part": "胡须",
+      "hex": "#4B4545",
+      "xy": [
+        355,
+        302
+      ],
+      "frame": "M40-16"
+    }
+  ],
+  "publications": [],
+  "relations": [
+    {
+      "subject": "C042",
+      "object": "C005",
+      "subject_name": "仲鞑",
+      "object_name": "祥琼",
+      "relation": "父女",
+      "period": "芳国",
+      "source": "待逐章复核 · 项目工作表",
+      "url": "https://raw.githubusercontent.com/lpearf-pixel/Twelve-Kingdoms/main/data/characters.csv",
+      "evidence": "provisional"
+    },
+    {
+      "subject": "C043",
+      "object": "C042",
+      "subject_name": "峰麟",
+      "object_name": "仲鞑",
+      "relation": "麒麟与王",
+      "period": "芳国",
+      "source": "待逐章复核 · 项目工作表",
+      "url": "https://raw.githubusercontent.com/lpearf-pixel/Twelve-Kingdoms/main/data/characters.csv",
+      "evidence": "provisional"
+    }
+  ],
+  "candidate_episodes": [
+    23,
+    25,
+    40
+  ],
+  "artbook_pages": "",
+  "turnaround": "未核齐",
+  "missing": "日常光线的侧背面",
+  "production_ready": false
+}

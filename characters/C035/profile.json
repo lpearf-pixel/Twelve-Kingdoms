@@ -1,0 +1,80 @@
+{
+  "schema": 1,
+  "id": "C035",
+  "name": "更夜",
+  "aliases": [
+    "幼少の更夜"
+  ],
+  "group": "雁国",
+  "role": "与六太相识的少年",
+  "focus": "幼年与青年分开",
+  "variants": [
+    {
+      "id": "child",
+      "title": "幼年",
+      "note": "肩结披布。",
+      "frame_ids": [
+        "TV41-23"
+      ]
+    },
+    {
+      "id": "youth",
+      "title": "青年",
+      "note": "束发，灰褐外衣。",
+      "frame_ids": [
+        "TV41-24"
+      ]
+    }
+  ],
+  "frames": [
+    {
+      "id": "TV41-23",
+      "episode": 41,
+      "time": "09:16",
+      "source": "https://tubitv.com/tv-shows/556905/s01-e41-sea-god-of-the-east-azure-sea-of-the-west-pt-1",
+      "view": "幼年右侧面",
+      "notes": "月下与妖魔同行。短发，浅色披布在肩头打结",
+      "variant": "child",
+      "path": "assets/stills/ep41/09-16.jpg",
+      "url": "https://raw.githubusercontent.com/lpearf-pixel/Twelve-Kingdoms/main/assets/stills/ep41/09-16.jpg",
+      "sha256": "6664a15265cead5ecc20d8fa781282f69b59740be29a2079f4fd211de0bfa8eb"
+    },
+    {
+      "id": "TV41-24",
+      "episode": 41,
+      "time": "14:04",
+      "source": "https://tubitv.com/tv-shows/556905/s01-e41-sea-god-of-the-east-azure-sea-of-the-west-pt-1",
+      "view": "青年左侧面",
+      "notes": "深青发束起，额前碎发，灰褐外衣。与幼年分开使用",
+      "variant": "youth",
+      "path": "assets/stills/ep41/14-04.jpg",
+      "url": "https://raw.githubusercontent.com/lpearf-pixel/Twelve-Kingdoms/main/assets/stills/ep41/14-04.jpg",
+      "sha256": "f1f8d38f21498b63a24994d56fad91fd76e5d1654e3e648d0703900d8ea85ff0"
+    }
+  ],
+  "colors": [],
+  "publications": [],
+  "relations": [
+    {
+      "subject": "C035",
+      "object": "C031",
+      "subject_name": "更夜",
+      "object_name": "六太",
+      "relation": "少年时相识",
+      "period": "雁国往事",
+      "source": "待逐章复核 · 项目工作表",
+      "url": "https://raw.githubusercontent.com/lpearf-pixel/Twelve-Kingdoms/main/data/characters.csv",
+      "evidence": "provisional"
+    }
+  ],
+  "candidate_episodes": [
+    41,
+    42,
+    43,
+    44
+  ],
+  "artbook_pages": "幼年91，犬狼神君68、69",
+  "turnaround": "未核齐",
+  "missing": "同装全身正侧背核验",
+  "production_ready": false
+}

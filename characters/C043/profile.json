@@ -1,0 +1,35 @@
+{
+  "schema": 1,
+  "id": "C043",
+  "name": "峰麟",
+  "aliases": [
+    "峯麟"
+  ],
+  "group": "其他国家与使令",
+  "role": "芳国麒麟",
+  "focus": "人形和兽形",
+  "variants": [],
+  "frames": [],
+  "colors": [],
+  "publications": [],
+  "relations": [
+    {
+      "subject": "C043",
+      "object": "C042",
+      "subject_name": "峰麟",
+      "object_name": "仲鞑",
+      "relation": "麒麟与王",
+      "period": "芳国",
+      "source": "待逐章复核 · 项目工作表",
+      "url": "https://raw.githubusercontent.com/lpearf-pixel/Twelve-Kingdoms/main/data/characters.csv",
+      "evidence": "provisional"
+    }
+  ],
+  "candidate_episodes": [
+    23
+  ],
+  "artbook_pages": "",
+  "turnaround": "未核齐",
+  "missing": "首张可辨认正片图",
+  "production_ready": false
+}

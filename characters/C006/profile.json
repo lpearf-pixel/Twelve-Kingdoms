@@ -1,0 +1,48 @@
+{
+  "schema": 1,
+  "id": "C006",
+  "name": "清秀",
+  "aliases": [],
+  "group": "庆国及庆国相关人物",
+  "role": "铃的旅伴",
+  "focus": "马尾、领口与鞋履",
+  "variants": [],
+  "frames": [
+    {
+      "id": "C2801",
+      "episode": 28,
+      "time": "06:18",
+      "source": "https://tubitv.com/tv-shows/556892/s01-e28-a-great-distance-in-the-wind-the-sky-at-dawn-pt-6",
+      "view": "左向侧面",
+      "notes": "前景橙红马尾、灰色束发圈及雀斑清晰，身躯出画",
+      "variant": null,
+      "path": "assets/stills/ep28/06-18.jpg",
+      "url": "https://raw.githubusercontent.com/lpearf-pixel/Twelve-Kingdoms/main/assets/stills/ep28/06-18.jpg",
+      "sha256": "45ea9dee4dcaf5c75fe3c26ad9367629f3cba782ef15d47826afcba486373443"
+    }
+  ],
+  "colors": [],
+  "publications": [],
+  "relations": [
+    {
+      "subject": "C006",
+      "object": "C004",
+      "subject_name": "清秀",
+      "object_name": "大木铃",
+      "relation": "旅伴",
+      "period": "旅途",
+      "source": "待逐章复核 · 项目工作表",
+      "url": "https://raw.githubusercontent.com/lpearf-pixel/Twelve-Kingdoms/main/data/characters.csv",
+      "evidence": "provisional"
+    }
+  ],
+  "candidate_episodes": [
+    28,
+    29,
+    30
+  ],
+  "artbook_pages": "82",
+  "turnaround": "未核齐",
+  "missing": "同装全身正侧背核验",
+  "production_ready": false
+}

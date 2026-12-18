@@ -1,0 +1,29 @@
+{
+  "schema": 1,
+  "id": "C026",
+  "name": "祯卫",
+  "aliases": [
+    "禎衛"
+  ],
+  "group": "戴国与蓬山",
+  "role": "蓬山女仙",
+  "focus": "发髻、衣领与袖型",
+  "variants": [],
+  "frames": [],
+  "colors": [],
+  "publications": [],
+  "relations": [],
+  "candidate_episodes": [
+    11,
+    15,
+    16,
+    17,
+    18,
+    19,
+    21
+  ],
+  "artbook_pages": "70",
+  "turnaround": "未核齐",
+  "missing": "首张可辨认正片图",
+  "production_ready": false
+}

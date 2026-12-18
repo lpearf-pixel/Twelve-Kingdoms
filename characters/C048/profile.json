@@ -1,0 +1,41 @@
+{
+  "schema": 1,
+  "id": "C048",
+  "name": "塙麟",
+  "aliases": [],
+  "group": "其他国家与使令",
+  "role": "巧国麒麟",
+  "focus": "人形和兽形",
+  "variants": [],
+  "frames": [],
+  "colors": [],
+  "publications": [],
+  "relations": [
+    {
+      "subject": "C048",
+      "object": "C047",
+      "subject_name": "塙麟",
+      "object_name": "塙王",
+      "relation": "麒麟与王",
+      "period": "巧国",
+      "source": "待逐章复核 · 项目工作表",
+      "url": "https://raw.githubusercontent.com/lpearf-pixel/Twelve-Kingdoms/main/data/characters.csv",
+      "evidence": "provisional"
+    }
+  ],
+  "candidate_episodes": [
+    3,
+    4,
+    5,
+    6,
+    8,
+    10,
+    12,
+    13,
+    14
+  ],
+  "artbook_pages": "57b",
+  "turnaround": "未核齐",
+  "missing": "首张可辨认正片图",
+  "production_ready": false
+}

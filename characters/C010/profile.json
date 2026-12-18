@@ -1,0 +1,87 @@
+{
+  "schema": 1,
+  "id": "C010",
+  "name": "虎啸",
+  "aliases": [
+    "虎嘯"
+  ],
+  "group": "庆国及庆国相关人物",
+  "role": "夕晖之兄",
+  "focus": "旅店与起事时期",
+  "variants": [],
+  "frames": [
+    {
+      "id": "M34-10",
+      "episode": 34,
+      "time": "14:56",
+      "source": "https://tubitv.com/tv-shows/556898/s01-e34-a-great-distance-in-the-wind-the-sky-at-dawn-pt-11",
+      "view": "上身局部",
+      "notes": "后方裸臂、橄榄褐无袖衣、浅黄领巾。脸部和下身出画",
+      "variant": null,
+      "path": "assets/stills/ep34/14-56.jpg",
+      "url": "https://raw.githubusercontent.com/lpearf-pixel/Twelve-Kingdoms/main/assets/stills/ep34/14-56.jpg",
+      "sha256": "9dfece294e47e17f5f256702eea8e8c30146dd97175244866adc9251781a6ed7"
+    },
+    {
+      "id": "M34-11",
+      "episode": 34,
+      "time": "15:12",
+      "source": "https://tubitv.com/tv-shows/556898/s01-e34-a-great-distance-in-the-wind-the-sky-at-dawn-pt-11",
+      "view": "后颈与肩背",
+      "notes": "后脑白色系带垂至颈后，浅黄领巾横跨肩背",
+      "variant": null,
+      "path": "assets/stills/ep34/15-12.jpg",
+      "url": "https://raw.githubusercontent.com/lpearf-pixel/Twelve-Kingdoms/main/assets/stills/ep34/15-12.jpg",
+      "sha256": "bc120264dd05a47124aca1984766b6eb091d23aabfa2b97b7857197cdda119d7"
+    }
+  ],
+  "colors": [
+    {
+      "part": "领巾",
+      "hex": "#DECB91",
+      "xy": [
+        307,
+        151
+      ],
+      "frame": "M34-10"
+    },
+    {
+      "part": "上衣",
+      "hex": "#4E462F",
+      "xy": [
+        220,
+        121
+      ],
+      "frame": "M34-10"
+    }
+  ],
+  "publications": [],
+  "relations": [
+    {
+      "subject": "C010",
+      "object": "C011",
+      "subject_name": "虎啸",
+      "object_name": "夕晖",
+      "relation": "兄长",
+      "period": "家族",
+      "source": "待逐章复核 · 项目工作表",
+      "url": "https://raw.githubusercontent.com/lpearf-pixel/Twelve-Kingdoms/main/data/characters.csv",
+      "evidence": "provisional"
+    }
+  ],
+  "candidate_episodes": [
+    30,
+    32,
+    33,
+    34,
+    35,
+    36,
+    37,
+    38,
+    39
+  ],
+  "artbook_pages": "77",
+  "turnaround": "未核齐",
+  "missing": "完整正脸与全身",
+  "production_ready": false
+}

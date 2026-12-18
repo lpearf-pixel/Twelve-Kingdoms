@@ -1,0 +1,23 @@
+# 蓉可 · C025
+
+[人物目录](../) · [读取 JSON](profile.json) · [画集索引](../../docs/model-sheets.md)
+
+照料泰麒的蓬山女仙　｜　戴国与蓬山　｜　检索名 蓉可
+
+**2 张电视画面**　双环髻、花饰与披帛。画集查页 待查。待补 同装全身正侧背核验。
+
+![第 18 集 11:45 · 低头近景](../../assets/stills/ep18/11-45.jpg)
+
+[第 18 集 11:45 · 低头近景](https://tubitv.com/tv-shows/556882/s01-e18-sea-of-the-wind-shore-of-the-labyrinth-pt-4) · TV18-11 · 阶段待核　右侧双鬓粉花、齐刘海和碧色衣领
+
+## 人物关系与发生时点
+
+- [蓉可](../C025/) → [泰麒](../C021/)　照料 · 蓬山　[待逐章复核 · 项目工作表](https://raw.githubusercontent.com/lpearf-pixel/Twelve-Kingdoms/main/data/characters.csv)
+
+## 其余电视画面
+
+![第 18 集 16:45 · 正面](../../assets/stills/ep18/16-45.jpg)
+
+[第 18 集 16:45 · 正面](https://tubitv.com/tv-shows/556882/s01-e18-sea-of-the-wind-shore-of-the-labyrinth-pt-4) · TV18-12 · 阶段待核　中间双环髻，浅青宽袖配白色披帛。下摆有遮挡
+
+候选集号　15 16 17 18 19 20 21

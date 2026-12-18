@@ -1,0 +1,44 @@
+{
+  "schema": 1,
+  "id": "C040",
+  "name": "广濑",
+  "aliases": [
+    "広瀬"
+  ],
+  "group": "蓬莱",
+  "role": "《魔性之子》教育实习生",
+  "focus": "先核出版图，勿用其他教师代替",
+  "variants": [],
+  "frames": [],
+  "colors": [],
+  "publications": [
+    {
+      "id": "P02",
+      "work": "魔性の子",
+      "type": "头像",
+      "notes": "眼镜、短发、斜侧",
+      "source": "https://www.shinchosha.co.jp/12kokuki/series/1.html",
+      "image": "https://www.shinchosha.co.jp/12kokuki/img/common/chara/chara_thumb_11.jpg",
+      "status": "已查看",
+      "date": "2026-12-18"
+    }
+  ],
+  "relations": [
+    {
+      "subject": "C040",
+      "object": "C021",
+      "subject_name": "广濑",
+      "object_name": "泰麒",
+      "relation": "教育实习生保护学生高里要",
+      "period": "蓬莱校园",
+      "source": "魔性之子",
+      "url": "https://www.shinchosha.co.jp/12kokuki/series/1.html",
+      "evidence": "publisher_synopsis"
+    }
+  ],
+  "candidate_episodes": [],
+  "artbook_pages": "",
+  "turnaround": "未核齐",
+  "missing": "全身出版图与动画出处",
+  "production_ready": false
+}

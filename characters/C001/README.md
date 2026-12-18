@@ -1,0 +1,81 @@
+# 中岛阳子 · C001
+
+[人物目录](../) · [读取 JSON](profile.json) · [画集索引](../../docs/model-sheets.md)
+
+景王，蓬莱出身　｜　庆国及庆国相关人物　｜　检索名 阳子、中嶋陽子、陽子、景王阳子、中島陽子
+
+**3 张电视画面**　校服、行旅装、朝服分开。画集查页 校服29、30ab，袍31，武装45。待补 同装全身正侧背核验。
+
+![第 30 集 19:04 · 束发近景](../../assets/stills/ep30/19-04.jpg)
+
+[第 30 集 19:04 · 束发近景](https://tubitv.com/tv-shows/556894/s01-e30-a-great-distance-in-the-wind-the-sky-at-dawn-pt-8) · M30-06 · street　红发挽髻，深绿束带，额发分束，前景手部遮挡
+
+## 剧情阶段与造型判断（含剧透）
+
+**蓬莱 · 学生** `school`　只见突然来访者，尚未理解王位。　Y0101
+
+**渡海后 · 行旅** `journey`　与景麒失散后先求自保，遇乐俊后重新学习信任。　暂无已归类镜头
+
+**庆国 · 束发** `street`　已即位，观察民间。不能由此推断旁人知道她的身份。　M30-06
+
+**庆国 · 冠服** `court`　黑金冠和白袖仅见局部。不得回填学生期。　Y4001
+
+## 人物关系与发生时点
+
+- [景麒](../C002/) → [中岛阳子](../C001/)　选定并立誓效忠 · 蓬莱初遇　[月之影 影之海](https://www.shinchosha.co.jp/12kokuki/series/2.html)
+
+- [乐俊](../C003/) → [中岛阳子](../C001/)　救助并同行 · 巧国遇险后　[月之影 影之海](https://www.shinchosha.co.jp/12kokuki/series/2.html)
+
+- [中岛阳子](../C001/) → [乐俊](../C003/)　友人通信 · 即位后　[华胥之幽梦](https://www.shinchosha.co.jp/12kokuki/series/8.html)
+
+- [大木铃](../C004/) → [中岛阳子](../C001/)　希望求见 · 脱离役使后，尚非相识　[风之万里 黎明之空](https://www.shinchosha.co.jp/12kokuki/series/5.html)
+
+- [祥琼](../C005/) → [中岛阳子](../C001/)　视对方为自己失去地位的对照 · 失位后，单向看法　[风之万里 黎明之空](https://www.shinchosha.co.jp/12kokuki/series/5.html)
+
+- [李斋](../C023/) → [中岛阳子](../C001/)　赴庆求援 · 戴王失踪约六年后　[黄昏之岸 晓之天](https://www.shinchosha.co.jp/12kokuki/series/9.html)
+
+- [杉本优香](../C038/) → [中岛阳子](../C001/)　同学，被卷入渡海 · 电视版第2集　[TV 限定 · Tubi](https://tubitv.com/tv-shows/556866/s01-e02-shadow-of-the-moon-sea-of-the-shadow-pt-2)
+
+- [浅野郁也](../C039/) → [中岛阳子](../C001/)　同学，被卷入渡海 · 电视版第2集　[TV 限定 · Tubi](https://tubitv.com/tv-shows/556866/s01-e02-shadow-of-the-moon-sea-of-the-shadow-pt-2)
+
+- [远甫](../C007/) → [中岛阳子](../C001/)　教导 · 庆国　[待逐章复核 · 项目工作表](https://raw.githubusercontent.com/lpearf-pixel/Twelve-Kingdoms/main/data/characters.csv)
+
+## 镜头色样
+
+![镜头色值与坐标](colors.svg)
+
+原图左上为原点，5×5 像素中位数。保留环境光偏色，不作官方标准色。
+
+## 其余电视画面
+
+![第 1 集 19:02 · 仰视右侧](../../assets/stills/ep01/19-02.jpg)
+
+[第 1 集 19:02 · 仰视右侧](https://tubitv.com/tv-shows/556865/s01-e01-shadow-of-the-moon-sea-of-the-shadow-pt-1) · Y0101 · school　中央棕红长发，侧脸及额发可辨，雨夜偏色。左侧短发是杉本，右侧为景麒。衣装不可判。
+
+![第 40 集 04:14 · 右向侧坐](../../assets/stills/ep40/04-14.jpg)
+
+[第 40 集 04:14 · 右向侧坐](https://tubitv.com/tv-shows/556904/s01-e40-ally-of-the-moon) · Y4001 · court　画面最左，黑金冠、红发、垂饰和白袖可见。画边截去后脑部分
+
+## 出版图与辅助线索 · 外链可能失效
+
+![月の影 影の海 头像](https://www.shinchosha.co.jp/12kokuki/img/common/chara/chara_thumb_20.jpg)
+
+[P03 月の影 影の海 · 头像](https://www.shinchosha.co.jp/12kokuki/series/2.html)　短发、浅色领口 · [已查看](https://www.shinchosha.co.jp/12kokuki/img/common/chara/chara_thumb_20.jpg)
+
+![風の万里 黎明の空 头像](https://www.shinchosha.co.jp/12kokuki/img/common/chara/chara_thumb_14.jpg)
+
+[P11 風の万里 黎明の空 · 头像](https://www.shinchosha.co.jp/12kokuki/series/5.html)　长发、眉眼特写 · [已查看](https://www.shinchosha.co.jp/12kokuki/img/common/chara/chara_thumb_14.jpg)
+
+![黄昏の岸 暁の天 头像](https://www.shinchosha.co.jp/12kokuki/img/common/chara/chara_thumb_14.jpg)
+
+[P20 黄昏の岸 暁の天 · 头像](https://www.shinchosha.co.jp/12kokuki/series/9.html)　长发、眉眼特写 · [已查看](https://www.shinchosha.co.jp/12kokuki/img/common/chara/chara_thumb_14.jpg)
+
+![月之影 影之海 卷封](https://www.shinchosha.co.jp/12kokuki/img/common/book/124052/pc_book.png)
+
+[BOOK2 月之影 影之海 · 卷封](https://www.shinchosha.co.jp/12kokuki/series/2.html)　作品整体用色，仅作篇章参考，不认定画中每个人的身份 · [外链](https://www.shinchosha.co.jp/12kokuki/img/common/book/124052/pc_book.png)
+
+![风之万里 黎明之空 卷封](https://www.shinchosha.co.jp/12kokuki/img/common/book/124056/pc_book.png)
+
+[BOOK5 风之万里 黎明之空 · 卷封](https://www.shinchosha.co.jp/12kokuki/series/5.html)　作品整体用色，仅作篇章参考，不认定画中每个人的身份 · [外链](https://www.shinchosha.co.jp/12kokuki/img/common/book/124056/pc_book.png)
+
+候选集号　1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 22 23 24 25 26 27 28 29 30 32 33 34 35 36 37 38 39 40 41 42 43 44 45

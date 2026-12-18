@@ -1,0 +1,44 @@
+{
+  "schema": 1,
+  "id": "C020",
+  "name": "利广",
+  "aliases": [
+    "利広"
+  ],
+  "group": "恭国与升山",
+  "role": "奏国二王子，升山途中相识",
+  "focus": "旅装和随行装备",
+  "variants": [],
+  "frames": [],
+  "colors": [],
+  "publications": [
+    {
+      "id": "P16",
+      "work": "図南の翼",
+      "type": "头像",
+      "notes": "短发、笑容",
+      "source": "https://www.shinchosha.co.jp/12kokuki/series/7.html",
+      "image": "https://www.shinchosha.co.jp/12kokuki/img/common/chara/chara_thumb_18.jpg",
+      "status": "已查看",
+      "date": "2026-12-18"
+    }
+  ],
+  "relations": [
+    {
+      "subject": "C020",
+      "object": "C017",
+      "subject_name": "利广",
+      "object_name": "珠晶",
+      "relation": "旅途相助",
+      "period": "黄海重逢",
+      "source": "图南之翼",
+      "url": "https://www.shinchosha.co.jp/12kokuki/series/7.html",
+      "evidence": "publisher_synopsis"
+    }
+  ],
+  "candidate_episodes": [],
+  "artbook_pages": "",
+  "turnaround": "未核齐",
+  "missing": "全身出版图与动画出处",
+  "production_ready": false
+}

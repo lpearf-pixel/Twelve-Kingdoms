@@ -1,0 +1,41 @@
+{
+  "schema": 1,
+  "id": "C007",
+  "name": "远甫",
+  "aliases": [
+    "遠甫"
+  ],
+  "group": "庆国及庆国相关人物",
+  "role": "阳子的老师",
+  "focus": "常服、侧面与背面",
+  "variants": [],
+  "frames": [],
+  "colors": [],
+  "publications": [],
+  "relations": [
+    {
+      "subject": "C007",
+      "object": "C001",
+      "subject_name": "远甫",
+      "object_name": "中岛阳子",
+      "relation": "教导",
+      "period": "庆国",
+      "source": "待逐章复核 · 项目工作表",
+      "url": "https://raw.githubusercontent.com/lpearf-pixel/Twelve-Kingdoms/main/data/characters.csv",
+      "evidence": "provisional"
+    }
+  ],
+  "candidate_episodes": [
+    24,
+    28,
+    29,
+    32,
+    33,
+    34,
+    39
+  ],
+  "artbook_pages": "83",
+  "turnaround": "未核齐",
+  "missing": "首张可辨认正片图",
+  "production_ready": false
+}

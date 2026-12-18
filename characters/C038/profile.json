@@ -1,0 +1,75 @@
+{
+  "schema": 1,
+  "id": "C038",
+  "name": "杉本优香",
+  "aliases": [
+    "杉本優香"
+  ],
+  "group": "蓬莱",
+  "role": "阳子的同学",
+  "focus": "水手服和异世界装束",
+  "variants": [],
+  "frames": [
+    {
+      "id": "TV01-03",
+      "episode": 1,
+      "time": "18:13",
+      "source": "https://tubitv.com/tv-shows/556865/s01-e01-shadow-of-the-moon-sea-of-the-shadow-pt-1",
+      "view": "俯身全身",
+      "notes": "左侧双手撑膝，深色百褶裙、白袜和黑鞋。雨夜远景，不能作直立比例",
+      "variant": null,
+      "path": "assets/stills/ep01/18-13.jpg",
+      "url": "https://raw.githubusercontent.com/lpearf-pixel/Twelve-Kingdoms/main/assets/stills/ep01/18-13.jpg",
+      "sha256": "91b8b8bf5313d10807f9230b0415aae2967154d5d77475bb10914e69e3e47c1e"
+    },
+    {
+      "id": "TV01-05",
+      "episode": 1,
+      "time": "19:02",
+      "source": "https://tubitv.com/tv-shows/556865/s01-e01-shadow-of-the-moon-sea-of-the-shadow-pt-1",
+      "view": "斜背上身",
+      "notes": "左侧齐颈短发，水手服后领有白线",
+      "variant": null,
+      "path": "assets/stills/ep01/19-02.jpg",
+      "url": "https://raw.githubusercontent.com/lpearf-pixel/Twelve-Kingdoms/main/assets/stills/ep01/19-02.jpg",
+      "sha256": "19d0dc5d894d6a923d54c462d8034c88e96eed85cfbcc854ccacf533c4e7b3fe"
+    }
+  ],
+  "colors": [],
+  "publications": [],
+  "relations": [
+    {
+      "subject": "C038",
+      "object": "C001",
+      "subject_name": "杉本优香",
+      "object_name": "中岛阳子",
+      "relation": "同学，被卷入渡海",
+      "period": "电视版第2集",
+      "source": "TV 限定 · Tubi",
+      "url": "https://tubitv.com/tv-shows/556866/s01-e02-shadow-of-the-moon-sea-of-the-shadow-pt-2",
+      "evidence": "tv"
+    }
+  ],
+  "candidate_episodes": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    12,
+    13,
+    14,
+    15,
+    20,
+    21
+  ],
+  "artbook_pages": "38",
+  "turnaround": "未核齐",
+  "missing": "同装全身正侧背核验",
+  "production_ready": false
+}
