@@ -2,6 +2,13 @@
 
 2026-12-18 · [12 条定位记录](../data/tonan-evidence.csv) · [通用设定表](model-sheets.md)
 
+[打开人物图册](portraits.md) · [按图号查询](../data/portrait-index.csv)
+
+| Z01 · 珠晶｜封面服装 | B02-Z · 珠晶｜Q 版 | B02-K · 供麒｜Q 版 |
+|:---:|:---:|:---:|
+| <a href="https://www.shinchosha.co.jp/12kokuki/img/log/20130905_2.png"><img src="https://www.shinchosha.co.jp/12kokuki/img/log/20130905_2.png" alt="图南之翼封面" width="195"></a> | <a href="https://item-shopping.c.yimg.jp/i/n/kdmbz_p157631"><img src="https://item-shopping.c.yimg.jp/i/n/kdmbz_p157631" alt="珠晶商品参考" width="165"></a> | <a href="https://item-shopping.c.yimg.jp/i/n/kdmbz_p157632"><img src="https://item-shopping.c.yimg.jp/i/n/kdmbz_p157632" alt="供麒商品参考" width="165"></a> |
+| [新潮社原页](https://www.shinchosha.co.jp/12kokuki/log/53.html) | [珠晶来源](https://store.shopping.yahoo.co.jp/kdmbz/p157631.html) | [供麒来源](https://store.shopping.yahoo.co.jp/kdmbz/p157632.html) |
+
 ## 能确认到什么程度
 
 |版本|正面|严格全身侧面|背面|

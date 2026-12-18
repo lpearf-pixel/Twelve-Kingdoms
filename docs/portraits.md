@@ -1,0 +1,102 @@
+# 人物定装与造型参考
+
+[图南之翼](#图南之翼) · [人物头像](#人物头像) · [待验图清单](#待验图清单) · [图片索引 CSV](../data/portrait-index.csv)
+
+## 图南之翼
+
+| Z01 · 珠晶｜封面服装 | B02-Z · 珠晶｜Q 版 | B02-K · 供麒｜Q 版 |
+|:---:|:---:|:---:|
+| <a href="https://www.shinchosha.co.jp/12kokuki/img/log/20130905_2.png"><img src="https://www.shinchosha.co.jp/12kokuki/img/log/20130905_2.png" alt="图南之翼封面" width="195"></a> | <a href="https://item-shopping.c.yimg.jp/i/n/kdmbz_p157631"><img src="https://item-shopping.c.yimg.jp/i/n/kdmbz_p157631" alt="珠晶商品参考" width="165"></a> | <a href="https://item-shopping.c.yimg.jp/i/n/kdmbz_p157632"><img src="https://item-shopping.c.yimg.jp/i/n/kdmbz_p157632" alt="供麒商品参考" width="165"></a> |
+| [新潮社原页](https://www.shinchosha.co.jp/12kokuki/log/53.html) | [珠晶来源](https://store.shopping.yahoo.co.jp/kdmbz/p157631.html) | [供麒来源](https://store.shopping.yahoo.co.jp/kdmbz/p157632.html) |
+
+图片从来源站加载，点图看原图。若 GitHub 未显示，请点下方来源页。封面是动态构图，立牌为夸张比例，均不能当作标准站姿或动画三视图。
+
+|编号|人物及版本|可辨认的造型信息|尚需确认|
+|---|---|---|---|
+|Z01|珠晶 · 小说封面|浅色宽袖、深色花纹衣层、红色长带、靴|后背结法、旅途中是否换装|
+|Z02|珠晶 · [黑白插图发布页](https://www.shinchosha.co.jp/12kokuki/log/56.html) · [原图](https://www.shinchosha.co.jp/12kokuki/img/log/20131018_2.png)|此前可见束发、花饰与领口。本次直链未加载|颜色与下装|
+|B02-Z|珠晶 · 立牌|发饰、浅色袖、深色下摆、手持扇形物|不能从周边推定升山服装|
+|B02-K|供麒 · 立牌|浅金色长发、宽袖长袍、腰部束带|衣背、袖缘纹样、初遇时服装|
+
+[两人的分版本记录与书页定位](tonan.md) · [立牌系列介绍](https://note.com/shincho_shop/n/n9ae528d125b1)
+
+## 人物头像
+
+按新潮社的作品页分组。P 编号对应人物与作品，同图在不同作品中出现时保留各自索引。24 条记录共 21 张不同的头像。仅供比对局部特征。
+
+### [図南の翼](https://www.shinchosha.co.jp/12kokuki/series/7.html)
+
+|索引|人物图|人物|对照部位|
+|---|:---:|---|---|
+|P14|<a href="https://www.shinchosha.co.jp/12kokuki/img/common/chara/chara_thumb_23.jpg"><img src="https://www.shinchosha.co.jp/12kokuki/img/common/chara/chara_thumb_23.jpg" alt="珠晶" width="86"></a>|[珠晶](https://www.shinchosha.co.jp/12kokuki/img/common/chara/chara_thumb_23.jpg)|额前发束与发饰|
+|P15|<a href="https://www.shinchosha.co.jp/12kokuki/img/common/chara/chara_thumb_17.jpg"><img src="https://www.shinchosha.co.jp/12kokuki/img/common/chara/chara_thumb_17.jpg" alt="顽丘" width="86"></a>|[顽丘](https://www.shinchosha.co.jp/12kokuki/img/common/chara/chara_thumb_17.jpg)|头巾、侧脸|
+|P16|<a href="https://www.shinchosha.co.jp/12kokuki/img/common/chara/chara_thumb_18.jpg"><img src="https://www.shinchosha.co.jp/12kokuki/img/common/chara/chara_thumb_18.jpg" alt="利广" width="86"></a>|[利广](https://www.shinchosha.co.jp/12kokuki/img/common/chara/chara_thumb_18.jpg)|短发、笑容|
+
+### [魔性の子](https://www.shinchosha.co.jp/12kokuki/series/1.html)
+
+|索引|人物图|人物|对照部位|
+|---|:---:|---|---|
+|P01|<a href="https://www.shinchosha.co.jp/12kokuki/img/common/chara/chara_thumb_10.jpg"><img src="https://www.shinchosha.co.jp/12kokuki/img/common/chara/chara_thumb_10.jpg" alt="高里要" width="86"></a>|[高里要](https://www.shinchosha.co.jp/12kokuki/img/common/chara/chara_thumb_10.jpg)|额发与下垂视线|
+|P02|<a href="https://www.shinchosha.co.jp/12kokuki/img/common/chara/chara_thumb_11.jpg"><img src="https://www.shinchosha.co.jp/12kokuki/img/common/chara/chara_thumb_11.jpg" alt="广濑" width="86"></a>|[广濑](https://www.shinchosha.co.jp/12kokuki/img/common/chara/chara_thumb_11.jpg)|眼镜、短发、斜侧|
+
+### [月の影 影の海](https://www.shinchosha.co.jp/12kokuki/series/2.html)
+
+|索引|人物图|人物|对照部位|
+|---|:---:|---|---|
+|P03|<a href="https://www.shinchosha.co.jp/12kokuki/img/common/chara/chara_thumb_20.jpg"><img src="https://www.shinchosha.co.jp/12kokuki/img/common/chara/chara_thumb_20.jpg" alt="中岛阳子" width="86"></a>|[中岛阳子](https://www.shinchosha.co.jp/12kokuki/img/common/chara/chara_thumb_20.jpg)|短发、浅色领口|
+|P04|<a href="https://www.shinchosha.co.jp/12kokuki/img/common/chara/chara_thumb_21.jpg"><img src="https://www.shinchosha.co.jp/12kokuki/img/common/chara/chara_thumb_21.jpg" alt="景麒" width="86"></a>|[景麒](https://www.shinchosha.co.jp/12kokuki/img/common/chara/chara_thumb_21.jpg)|浅色长发、侧转|
+|P05|<a href="https://www.shinchosha.co.jp/12kokuki/img/common/chara/chara_thumb_22.jpg"><img src="https://www.shinchosha.co.jp/12kokuki/img/common/chara/chara_thumb_22.jpg" alt="乐俊" width="86"></a>|[乐俊](https://www.shinchosha.co.jp/12kokuki/img/common/chara/chara_thumb_22.jpg)|鼠形、圆耳与长须|
+
+### [風の海 迷宮の岸](https://www.shinchosha.co.jp/12kokuki/series/3.html)
+
+|索引|人物图|人物|对照部位|
+|---|:---:|---|---|
+|P06|<a href="https://www.shinchosha.co.jp/12kokuki/img/common/chara/chara_thumb_12.jpg"><img src="https://www.shinchosha.co.jp/12kokuki/img/common/chara/chara_thumb_12.jpg" alt="泰麒" width="86"></a>|[泰麒](https://www.shinchosha.co.jp/12kokuki/img/common/chara/chara_thumb_12.jpg)|深色短发、幼年|
+|P07|<a href="https://www.shinchosha.co.jp/12kokuki/img/common/chara/chara_thumb_5.jpg"><img src="https://www.shinchosha.co.jp/12kokuki/img/common/chara/chara_thumb_5.jpg" alt="骁宗" width="86"></a>|[骁宗](https://www.shinchosha.co.jp/12kokuki/img/common/chara/chara_thumb_5.jpg)|浅发、额间发束|
+|P08|<a href="https://www.shinchosha.co.jp/12kokuki/img/common/chara/chara_thumb_13.jpg"><img src="https://www.shinchosha.co.jp/12kokuki/img/common/chara/chara_thumb_13.jpg" alt="白汕子" width="86"></a>|[白汕子](https://www.shinchosha.co.jp/12kokuki/img/common/chara/chara_thumb_13.jpg)|侧脸与发丝|
+
+### [東の海神 西の滄海](https://www.shinchosha.co.jp/12kokuki/series/4.html)
+
+|索引|人物图|人物|对照部位|
+|---|:---:|---|---|
+|P09|<a href="https://www.shinchosha.co.jp/12kokuki/img/common/chara/chara_thumb_6.jpg"><img src="https://www.shinchosha.co.jp/12kokuki/img/common/chara/chara_thumb_6.jpg" alt="尚隆" width="86"></a>|[尚隆](https://www.shinchosha.co.jp/12kokuki/img/common/chara/chara_thumb_6.jpg)|发束后收、斜侧|
+|P10|<a href="https://www.shinchosha.co.jp/12kokuki/img/common/chara/chara_thumb_7.jpg"><img src="https://www.shinchosha.co.jp/12kokuki/img/common/chara/chara_thumb_7.jpg" alt="六太" width="86"></a>|[六太](https://www.shinchosha.co.jp/12kokuki/img/common/chara/chara_thumb_7.jpg)|浅色发束与眉眼|
+
+### [風の万里 黎明の空](https://www.shinchosha.co.jp/12kokuki/series/5.html)
+
+|索引|人物图|人物|对照部位|
+|---|:---:|---|---|
+|P11|<a href="https://www.shinchosha.co.jp/12kokuki/img/common/chara/chara_thumb_14.jpg"><img src="https://www.shinchosha.co.jp/12kokuki/img/common/chara/chara_thumb_14.jpg" alt="阳子" width="86"></a>|[阳子](https://www.shinchosha.co.jp/12kokuki/img/common/chara/chara_thumb_14.jpg)|长发、眉眼特写|
+|P12|<a href="https://www.shinchosha.co.jp/12kokuki/img/common/chara/chara_thumb_15.jpg"><img src="https://www.shinchosha.co.jp/12kokuki/img/common/chara/chara_thumb_15.jpg" alt="大木铃" width="86"></a>|[大木铃](https://www.shinchosha.co.jp/12kokuki/img/common/chara/chara_thumb_15.jpg)|额前碎发、低头|
+|P13|<a href="https://www.shinchosha.co.jp/12kokuki/img/common/chara/chara_thumb_16.jpg"><img src="https://www.shinchosha.co.jp/12kokuki/img/common/chara/chara_thumb_16.jpg" alt="祥琼" width="86"></a>|[祥琼](https://www.shinchosha.co.jp/12kokuki/img/common/chara/chara_thumb_16.jpg)|卷发、发饰|
+
+### [黄昏の岸 暁の天](https://www.shinchosha.co.jp/12kokuki/series/9.html)
+
+|索引|人物图|人物|对照部位|
+|---|:---:|---|---|
+|P17|<a href="https://www.shinchosha.co.jp/12kokuki/img/common/chara/chara_thumb_5.jpg"><img src="https://www.shinchosha.co.jp/12kokuki/img/common/chara/chara_thumb_5.jpg" alt="骁宗" width="86"></a>|[骁宗](https://www.shinchosha.co.jp/12kokuki/img/common/chara/chara_thumb_5.jpg)|浅发、额间发束|
+|P18|<a href="https://www.shinchosha.co.jp/12kokuki/img/common/chara/chara_thumb_12.jpg"><img src="https://www.shinchosha.co.jp/12kokuki/img/common/chara/chara_thumb_12.jpg" alt="泰麒" width="86"></a>|[泰麒](https://www.shinchosha.co.jp/12kokuki/img/common/chara/chara_thumb_12.jpg)|深色短发、幼年|
+|P19|<a href="https://www.shinchosha.co.jp/12kokuki/img/common/chara/chara_thumb_19.jpg"><img src="https://www.shinchosha.co.jp/12kokuki/img/common/chara/chara_thumb_19.jpg" alt="李斋" width="86"></a>|[李斋](https://www.shinchosha.co.jp/12kokuki/img/common/chara/chara_thumb_19.jpg)|面部朝向与发际线|
+|P20|<a href="https://www.shinchosha.co.jp/12kokuki/img/common/chara/chara_thumb_14.jpg"><img src="https://www.shinchosha.co.jp/12kokuki/img/common/chara/chara_thumb_14.jpg" alt="阳子" width="86"></a>|[阳子](https://www.shinchosha.co.jp/12kokuki/img/common/chara/chara_thumb_14.jpg)|长发、眉眼特写|
+
+### [白銀の墟 玄の月](https://www.shinchosha.co.jp/12kokuki/series/10.html)
+
+|索引|人物图|人物|对照部位|
+|---|:---:|---|---|
+|P21|<a href="https://www.shinchosha.co.jp/12kokuki/img/common/chara/chara_thumb_24.jpg"><img src="https://www.shinchosha.co.jp/12kokuki/img/common/chara/chara_thumb_24.jpg" alt="泰麒" width="86"></a>|[泰麒](https://www.shinchosha.co.jp/12kokuki/img/common/chara/chara_thumb_24.jpg)|深色长发、青年|
+|P22|<a href="https://www.shinchosha.co.jp/12kokuki/img/common/chara/chara_thumb_25.jpg"><img src="https://www.shinchosha.co.jp/12kokuki/img/common/chara/chara_thumb_25.jpg" alt="骁宗" width="86"></a>|[骁宗](https://www.shinchosha.co.jp/12kokuki/img/common/chara/chara_thumb_25.jpg)|散发、垂眼|
+|P23|<a href="https://www.shinchosha.co.jp/12kokuki/img/common/chara/chara_thumb_26.jpg"><img src="https://www.shinchosha.co.jp/12kokuki/img/common/chara/chara_thumb_26.jpg" alt="李斋" width="86"></a>|[李斋](https://www.shinchosha.co.jp/12kokuki/img/common/chara/chara_thumb_26.jpg)|侧脸与发丝|
+|P24|<a href="https://www.shinchosha.co.jp/12kokuki/img/common/chara/chara_thumb_27.jpg"><img src="https://www.shinchosha.co.jp/12kokuki/img/common/chara/chara_thumb_27.jpg" alt="阿选" width="86"></a>|[阿选](https://www.shinchosha.co.jp/12kokuki/img/common/chara/chara_thumb_27.jpg)|眉眼与面部阴影|
+
+## 待验图清单
+
+|索引|定位|缺口|
+|---|---|---|
+|Z03–Z08|两版《图南之翼》插图|等对应书页核对角度和服装|
+|Z09|动画设定画集 78a、78b|珠晶全身、背面和表情原页|
+|K01|动画设定画集 79a、79b|供麒全身、背面和表情原页|
+|B01|动画设定画集 121|蓝光包装双人图|
+
+[查看逐项来源](../data/tonan-evidence.csv) · [返回首页](../README.md)
+
+2026-12-18 核对。图片权利归原权利人，仓库只保存外链与研究笔记。

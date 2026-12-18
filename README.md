@@ -4,6 +4,15 @@
 
 以小野不由美的原著为叙事依据，承接已播动画，保留传统二维手绘质感。世界资料库用于核对历史、人物和制度，不让模型自行续写历史。
 
+## [人物定装图册 · 查看全部人物](docs/portraits.md)
+
+| Z01 · 珠晶｜封面服装 | B02-Z · 珠晶｜Q 版 | B02-K · 供麒｜Q 版 |
+|:---:|:---:|:---:|
+| <a href="https://www.shinchosha.co.jp/12kokuki/img/log/20130905_2.png"><img src="https://www.shinchosha.co.jp/12kokuki/img/log/20130905_2.png" alt="图南之翼封面" width="195"></a> | <a href="https://item-shopping.c.yimg.jp/i/n/kdmbz_p157631"><img src="https://item-shopping.c.yimg.jp/i/n/kdmbz_p157631" alt="珠晶商品参考" width="165"></a> | <a href="https://item-shopping.c.yimg.jp/i/n/kdmbz_p157632"><img src="https://item-shopping.c.yimg.jp/i/n/kdmbz_p157632" alt="供麒商品参考" width="165"></a> |
+| [新潮社原页](https://www.shinchosha.co.jp/12kokuki/log/53.html) | [珠晶来源](https://store.shopping.yahoo.co.jp/kdmbz/p157631.html) | [供麒来源](https://store.shopping.yahoo.co.jp/kdmbz/p157632.html) |
+
+[按编号查图](data/portrait-index.csv) · [角色头像](docs/portraits.md#人物头像) · [待核对的原画](docs/portraits.md#待验图清单)
+
 **[人物设定与绘画模型](docs/art-library.md)** · [原著与动画入口](docs/art-library.md#原著与动画) · [绘画校对底板](assets/model-sheet.svg)
 
 **[按人物查设定页码、表情数量与服装版本](docs/model-sheets.md)** · [权重文件与校验值](data/model-files.csv)
