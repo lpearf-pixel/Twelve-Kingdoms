@@ -1,0 +1,11 @@
+raw/
+private/
+.env*
+*.mkv
+*.mp4
+*.ass
+*.srt
+*.epub
+*.pdf
+*.zip
+.DS_Store
