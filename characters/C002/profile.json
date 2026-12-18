@@ -16,7 +16,9 @@
       "frame_ids": [
         "TV01-02",
         "TV01-01",
-        "TV01-06"
+        "TV01-06",
+        "J0101",
+        "J0102"
       ]
     },
     {
@@ -40,6 +42,18 @@
       "sha256": "99b6da4d14a489687f5f7aadae65c8ec775214bcbffd3e3e13e500b971677e02"
     },
     {
+      "id": "J0101",
+      "episode": 1,
+      "time": "11:28",
+      "source": "https://tubitv.com/tv-shows/556865/s01-e01-shadow-of-the-moon-sea-of-the-shadow-pt-1",
+      "view": "正面站姿",
+      "notes": "左侧浅金长发垂至胸前，右侧腰绳斜绕。逆光，下摆与足部出画。",
+      "variant": "school",
+      "path": "assets/stills/ep01/11-28.jpg",
+      "url": "https://raw.githubusercontent.com/lpearf-pixel/Twelve-Kingdoms/main/assets/stills/ep01/11-28.jpg",
+      "sha256": "09d28272d48136f1593db5a56bf457050d7f81e6b82a4b7b965c03e4c04ae0d3"
+    },
+    {
       "id": "TV01-01",
       "episode": 1,
       "time": "12:24",
@@ -50,6 +64,18 @@
       "path": "assets/stills/ep01/12-24.jpg",
       "url": "https://raw.githubusercontent.com/lpearf-pixel/Twelve-Kingdoms/main/assets/stills/ep01/12-24.jpg",
       "sha256": "84f14d115e75013cfc97f4d393cebd4a887edf5f7eba4e856055e54479479394"
+    },
+    {
+      "id": "J0102",
+      "episode": 1,
+      "time": "12:49",
+      "source": "https://tubitv.com/tv-shows/556865/s01-e01-shadow-of-the-moon-sea-of-the-shadow-pt-1",
+      "view": "右向侧背",
+      "notes": "左侧长发沿背直垂，袖口双线与结饰可见。下摆被前景桌椅遮挡。",
+      "variant": "school",
+      "path": "assets/stills/ep01/12-49.jpg",
+      "url": "https://raw.githubusercontent.com/lpearf-pixel/Twelve-Kingdoms/main/assets/stills/ep01/12-49.jpg",
+      "sha256": "1a5a3f83471b7faf2ed9020ef74267d3c000d9d8f0f1f3feef66800750188285"
     },
     {
       "id": "TV01-06",
@@ -82,6 +108,24 @@
         253
       ],
       "frame": "TV01-02"
+    },
+    {
+      "part": "受光发束",
+      "hex": "#EAE5CF",
+      "xy": [
+        202,
+        94
+      ],
+      "frame": "J0101"
+    },
+    {
+      "part": "袍身受光面",
+      "hex": "#6C6B7B",
+      "xy": [
+        198,
+        235
+      ],
+      "frame": "J0101"
     }
   ],
   "publications": [

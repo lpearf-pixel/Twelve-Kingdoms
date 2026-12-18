@@ -37,7 +37,7 @@
 |人物与参考图|可见特征与版本|画集页码与待补项|
 |---|---|---|
 |[**珠晶**](stills.md#珠晶)<br>[![珠晶](../assets/stills/ep28/18-47.jpg)](stills.md#珠晶)<br>28 集 18:47|宫装正侧背与升山服分开<br>冠至粉紫裙下缘。金色腰结与双环垂带清楚，鞋被前景挡住|78<br>待补严格侧身及正背足部|
-|[**供麒**](stills.md#供麒)<br>[![供麒](../assets/stills/ep27/04-40.jpg)](stills.md#供麒)<br>27 集 04:40|正面、严格侧面、背面与兽形<br>左侧灰青门襟镶白边，五道金扣。桌面挡住下摆|79<br>待补清晰站姿与背面|
+|[**供麒**](stills.md#供麒)<br>[![供麒](../assets/stills/ep27/04-40.jpg)](stills.md#供麒)<br>27 集 04:40|正面、严格侧面、背面与兽形<br>左侧灰青门襟镶白边，五道金扣。桌面挡住下摆|79<br>[背面 05:42](../assets/stills/ep27/05-42.jpg)，待补严格侧面和正背鞋底|
 |[**顽丘**](stills.md#顽丘)<br>[![顽丘](https://www.shinchosha.co.jp/12kokuki/img/common/chara/chara_thumb_17.jpg)](stills.md#顽丘)<br>出版头像|黄海旅装<br>头巾、侧脸|页码待核<br>待补全身出版图与动画出处|
 |[**利广**](stills.md#利广)<br>[![利广](https://www.shinchosha.co.jp/12kokuki/img/common/chara/chara_thumb_18.jpg)](stills.md#利广)<br>出版头像|旅装和随行装备<br>短发、笑容|页码待核<br>待补全身出版图与动画出处|
 ## 戴国与蓬山

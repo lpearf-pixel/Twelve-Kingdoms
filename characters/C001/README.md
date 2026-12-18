@@ -4,15 +4,15 @@
 
 景王，蓬莱出身　｜　庆国及庆国相关人物　｜　检索名 阳子、中嶋陽子、陽子、景王阳子、中島陽子
 
-**3 张电视画面**　校服、行旅装、朝服分开。画集查页 校服29、30ab，袍31，武装45。待补 同装全身正侧背核验。
+**8 张电视画面**　校服、行旅装、朝服分开。画集查页 校服29、30ab，袍31，武装45。待补 同装全身正侧背核验。
 
-![第 30 集 19:04 · 束发近景](../../assets/stills/ep30/19-04.jpg)
+![第 1 集 12:15 · 正面上身](../../assets/stills/ep01/12-15.jpg)
 
-[第 30 集 19:04 · 束发近景](https://tubitv.com/tv-shows/556894/s01-e30-a-great-distance-in-the-wind-the-sky-at-dawn-pt-8) · M30-06 · street　红发挽髻，深绿束带，额发分束，前景手部遮挡
+[第 1 集 12:15 · 正面上身](https://tubitv.com/tv-shows/556865/s01-e01-shadow-of-the-moon-sea-of-the-shadow-pt-1) · Y0105 · school　画面右侧，深灰水手服白边领、灰色胸结与胸袋清晰。下摆和裙鞋不在画内。
 
 ## 剧情阶段与造型判断（含剧透）
 
-**蓬莱 · 学生** `school`　只见突然来访者，尚未理解王位。　Y0101
+**蓬莱 · 学生** `school`　只见突然来访者，尚未理解王位。　Y0101 / Y0102 / Y0103 / Y0104 / Y0105 / Y0106
 
 **渡海后 · 行旅** `journey`　与景麒失散后先求自保，遇乐俊后重新学习信任。　暂无已归类镜头
 
@@ -48,9 +48,29 @@
 
 ## 其余电视画面
 
+![第 1 集 10:36 · 右侧坐姿](../../assets/stills/ep01/10-36.jpg)
+
+[第 1 集 10:36 · 右侧坐姿](https://tubitv.com/tv-shows/556865/s01-e01-shadow-of-the-moon-sea-of-the-shadow-pt-1) · Y0102 · school　左侧第二人，红发后收，校服长袖至腕。桌面及前排遮挡腰腿。
+
+![第 1 集 11:28 · 斜背回头](../../assets/stills/ep01/11-28.jpg)
+
+[第 1 集 11:28 · 斜背回头](https://tubitv.com/tv-shows/556865/s01-e01-shadow-of-the-moon-sea-of-the-shadow-pt-1) · Y0103 · school　右下红发半束，淡蓝发圈，下层长发披肩。仅见后领一角。
+
+![第 1 集 12:00 · 仰视近景](../../assets/stills/ep01/12-00.jpg)
+
+[第 1 集 12:00 · 仰视近景](https://tubitv.com/tv-shows/556865/s01-e01-shadow-of-the-moon-sea-of-the-shadow-pt-1) · Y0104 · school　眉头抬起，眼向画面左上，嘴微张露齿，面颊有汗。明暗分界穿过鼻梁。
+
+![第 1 集 12:49 · 转头站姿](../../assets/stills/ep01/12-49.jpg)
+
+[第 1 集 12:49 · 转头站姿](https://tubitv.com/tv-shows/556865/s01-e01-shadow-of-the-moon-sea-of-the-shadow-pt-1) · Y0106 · school　中间双手合在胸前，脸转向右侧老师，腰下被桌椅遮挡。
+
 ![第 1 集 19:02 · 仰视右侧](../../assets/stills/ep01/19-02.jpg)
 
 [第 1 集 19:02 · 仰视右侧](https://tubitv.com/tv-shows/556865/s01-e01-shadow-of-the-moon-sea-of-the-shadow-pt-1) · Y0101 · school　中央棕红长发，侧脸及额发可辨，雨夜偏色。左侧短发是杉本，右侧为景麒。衣装不可判。
+
+![第 30 集 19:04 · 束发近景](../../assets/stills/ep30/19-04.jpg)
+
+[第 30 集 19:04 · 束发近景](https://tubitv.com/tv-shows/556894/s01-e30-a-great-distance-in-the-wind-the-sky-at-dawn-pt-8) · M30-06 · street　红发挽髻，深绿束带，额发分束，前景手部遮挡
 
 ![第 40 集 04:14 · 右向侧坐](../../assets/stills/ep40/04-14.jpg)
 

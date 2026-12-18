@@ -4,7 +4,7 @@
 
 供王　｜　恭国与升山　｜　检索名 供王、供王珠晶
 
-**6 张电视画面**　宫装正侧背与升山服分开。画集查页 78。待补 严格侧身及正背足部。
+**11 张电视画面**　宫装正侧背与升山服分开。画集查页 78。待补 严格侧身及正背足部。
 
 [升山时期的服装证据与画集页码](../../docs/tonan.md)
 
@@ -16,7 +16,7 @@
 
 **升山 · 十二岁** `ascent`　恭国久无王，主动雇请顽丘。此时只知自己的目标，不能预知选王结果。浅色宽袖、深色纹层、红飘带及靴见 Z01。　暂无已归类镜头
 
-**在位 · 宫装** `court`　金冠和环绳辨认头部，正腰金结和背后双带须对照。袖口与裙身不能套给升山期。　Z2704 / Z2701 / Z2703 / Z2702 / Z2801 / Z2802 / Z2803 / Z2806 / Z2804 / Z2805
+**在位 · 宫装** `court`　金冠和环绳辨认头部，正腰金结和背后双带须对照。袖口与裙身不能套给升山期。　Z2704 / Z2701 / Z2703 / Z2702 / Z2801 / Z2802 / Z2803 / Z2806 / Z2804 / Z2805 / Z2705 / Z2706 / Z2707 / Z2708 / Z2709
 
 ## 人物关系与发生时点
 
@@ -45,6 +45,26 @@
 ![第 27 集 04:40 · 左向托腮](../../assets/stills/ep27/04-40.jpg)
 
 [第 27 集 04:40 · 左向托腮](https://tubitv.com/tv-shows/556891/s01-e27-a-great-distance-in-the-wind-the-sky-at-dawn-pt-5) · Z2703 · court　右侧坐姿。看发髻、耳坠、白袖口和胸前绿坠
+
+![第 27 集 05:14 · 右向斜侧](../../assets/stills/ep27/05-14.jpg)
+
+[第 27 集 05:14 · 右向斜侧](https://tubitv.com/tv-shows/556891/s01-e27-a-great-distance-in-the-wind-the-sky-at-dawn-pt-5) · Z2705 · court　眼神偏侧，可辨金色花形耳饰、绿珠、环形鬓发和红绳。非严格侧面。
+
+![第 27 集 05:23 · 伸手局部](../../assets/stills/ep27/05-23.jpg)
+
+[第 27 集 05:23 · 伸手局部](https://tubitv.com/tv-shows/556891/s01-e27-a-great-distance-in-the-wind-the-sky-at-dawn-pt-5) · Z2706 · court　右方前景粉红指甲，白色宽袖口叠在浅黄绿袖内。人物主体为供麒。
+
+![第 27 集 05:25 · 正面指向](../../assets/stills/ep27/05-25.jpg)
+
+[第 27 集 05:25 · 正面指向](https://tubitv.com/tv-shows/556891/s01-e27-a-great-distance-in-the-wind-the-sky-at-dawn-pt-5) · Z2707 · court　双眉压低，正面额发、发冠、项链及肩穗。手部近大远小，不能据此推算比例。
+
+![第 27 集 05:36 · 袖缘与垂带](../../assets/stills/ep27/05-36.jpg)
+
+[第 27 集 05:36 · 袖缘与垂带](https://tubitv.com/tv-shows/556891/s01-e27-a-great-distance-in-the-wind-the-sky-at-dawn-pt-5) · Z2708 · court　画面右侧深色衣层镶白边，金环下接棕黄长带，粉紫裙层局部可见。
+
+![第 27 集 05:42 · 正面坐姿](../../assets/stills/ep27/05-42.jpg)
+
+[第 27 集 05:42 · 正面坐姿](https://tubitv.com/tv-shows/556891/s01-e27-a-great-distance-in-the-wind-the-sky-at-dawn-pt-5) · Z2709 · court　右侧石桌后，淡紫外裙与白色褶层叠穿，腰带垂至地面附近，不能推算站姿衣长。
 
 ![第 28 集 17:49 · 近正面抬手](../../assets/stills/ep28/17-49.jpg)
 

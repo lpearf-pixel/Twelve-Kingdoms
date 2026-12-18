@@ -10,6 +10,10 @@
 |---|---|---|
 |[![阳子](assets/stills/ep30/19-04.jpg)](characters/C001/)|[![珠晶](assets/stills/ep28/18-47.jpg)](characters/C017/)|[![供麒](assets/stills/ep27/04-40.jpg)](characters/C018/)|
 
+|阳子 · 校服正面 01 集 12:15|珠晶 · 斜侧 27 集 05:14|供麒 · 背面 27 集 05:42|
+|---|---|---|
+|![校服](assets/stills/ep01/12-15.jpg)|![耳饰](assets/stills/ep27/05-14.jpg)|![背面缺鞋底](assets/stills/ep27/05-42.jpg)|
+
 [景麒](characters/C002/) · [乐俊](characters/C003/) · [铃](characters/C004/) · [祥琼](characters/C005/) · [泰麒](characters/C021/) · [骁宗](characters/C022/) · [李斋](characters/C023/) · [尚隆](characters/C030/) · [六太](characters/C031/)
 
 [姓名查询](characters/index.json) · [关系表](characters/relations.json) · [单人数据示例](characters/C001/profile.json)。个人页包含同框补注和新增取色，旧表按原始采集记录计数。

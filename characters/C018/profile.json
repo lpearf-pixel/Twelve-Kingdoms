@@ -21,7 +21,9 @@
         "K2701",
         "K2703",
         "K2702",
-        "K2801"
+        "K2801",
+        "K2704",
+        "K2705"
       ]
     },
     {
@@ -77,6 +79,30 @@
       "sha256": null
     },
     {
+      "id": "K2704",
+      "episode": 27,
+      "time": "05:23",
+      "source": "https://tubitv.com/tv-shows/556891/s01-e27-a-great-distance-in-the-wind-the-sky-at-dawn-pt-5",
+      "view": "正面上身",
+      "notes": "高领至腰上，灰青门襟沿白边转折，四处扣件可见。前景手属于珠晶。",
+      "variant": "court",
+      "path": "assets/stills/ep27/05-23.jpg",
+      "url": "https://raw.githubusercontent.com/lpearf-pixel/Twelve-Kingdoms/main/assets/stills/ep27/05-23.jpg",
+      "sha256": "6fb1190c01f9d70305f69586f61a2292eb4c78d3caba7fadecf51825e7b38c52"
+    },
+    {
+      "id": "K2705",
+      "episode": 27,
+      "time": "05:42",
+      "source": "https://tubitv.com/tv-shows/556891/s01-e27-a-great-distance-in-the-wind-the-sky-at-dawn-pt-5",
+      "view": "背面站姿",
+      "notes": "左侧金发末端渐深，发尖高于袍摆，宽袖、束脚裤和脚踝可辨。鞋底被截，后领被发遮挡。",
+      "variant": "court",
+      "path": "assets/stills/ep27/05-42.jpg",
+      "url": "https://raw.githubusercontent.com/lpearf-pixel/Twelve-Kingdoms/main/assets/stills/ep27/05-42.jpg",
+      "sha256": "24ab72c82d2a15ec0be08b99d5e966a23566da6012e4cce20218b04d02a70690"
+    },
+    {
       "id": "K2801",
       "episode": 28,
       "time": "17:49",
@@ -128,6 +154,42 @@
         110
       ],
       "frame": "K2703"
+    },
+    {
+      "part": "发束中段",
+      "hex": "#BD9357",
+      "xy": [
+        190,
+        183
+      ],
+      "frame": "K2705"
+    },
+    {
+      "part": "发梢",
+      "hex": "#8F5E4C",
+      "xy": [
+        187,
+        345
+      ],
+      "frame": "K2705"
+    },
+    {
+      "part": "背部袍身",
+      "hex": "#4D4B58",
+      "xy": [
+        273,
+        230
+      ],
+      "frame": "K2705"
+    },
+    {
+      "part": "裤脚",
+      "hex": "#212121",
+      "xy": [
+        248,
+        509
+      ],
+      "frame": "K2705"
     }
   ],
   "publications": [
@@ -161,6 +223,6 @@
   ],
   "artbook_pages": "79",
   "turnaround": "未核齐",
-  "missing": "清晰站姿与背面",
+  "missing": "同装严格侧面及正背鞋底",
   "production_ready": false
 }

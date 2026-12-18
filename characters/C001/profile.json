@@ -18,7 +18,12 @@
       "title": "蓬莱 · 学生",
       "note": "只见突然来访者，尚未理解王位。",
       "frame_ids": [
-        "Y0101"
+        "Y0101",
+        "Y0102",
+        "Y0103",
+        "Y0104",
+        "Y0105",
+        "Y0106"
       ]
     },
     {
@@ -46,16 +51,64 @@
   ],
   "frames": [
     {
-      "id": "M30-06",
-      "episode": 30,
-      "time": "19:04",
-      "source": "https://tubitv.com/tv-shows/556894/s01-e30-a-great-distance-in-the-wind-the-sky-at-dawn-pt-8",
-      "view": "束发近景",
-      "notes": "红发挽髻，深绿束带，额发分束，前景手部遮挡",
-      "variant": "street",
-      "path": "assets/stills/ep30/19-04.jpg",
-      "url": "https://raw.githubusercontent.com/lpearf-pixel/Twelve-Kingdoms/main/assets/stills/ep30/19-04.jpg",
-      "sha256": "85dc0fb3597f61f0221bad230794ef582b8ee583e96e4b207ba3a0463d23c7e9"
+      "id": "Y0105",
+      "episode": 1,
+      "time": "12:15",
+      "source": "https://tubitv.com/tv-shows/556865/s01-e01-shadow-of-the-moon-sea-of-the-shadow-pt-1",
+      "view": "正面上身",
+      "notes": "画面右侧，深灰水手服白边领、灰色胸结与胸袋清晰。下摆和裙鞋不在画内。",
+      "variant": "school",
+      "path": "assets/stills/ep01/12-15.jpg",
+      "url": "https://raw.githubusercontent.com/lpearf-pixel/Twelve-Kingdoms/main/assets/stills/ep01/12-15.jpg",
+      "sha256": "cb09511951559efa7a8c6fe0267b4850ad1224885eb3aedbf22a8daa687d825d"
+    },
+    {
+      "id": "Y0102",
+      "episode": 1,
+      "time": "10:36",
+      "source": "https://tubitv.com/tv-shows/556865/s01-e01-shadow-of-the-moon-sea-of-the-shadow-pt-1",
+      "view": "右侧坐姿",
+      "notes": "左侧第二人，红发后收，校服长袖至腕。桌面及前排遮挡腰腿。",
+      "variant": "school",
+      "path": "assets/stills/ep01/10-36.jpg",
+      "url": "https://raw.githubusercontent.com/lpearf-pixel/Twelve-Kingdoms/main/assets/stills/ep01/10-36.jpg",
+      "sha256": "21694efcadf89d7b916ad1f0a2529d941518181d15043fe5e44be946b14a1189"
+    },
+    {
+      "id": "Y0103",
+      "episode": 1,
+      "time": "11:28",
+      "source": "https://tubitv.com/tv-shows/556865/s01-e01-shadow-of-the-moon-sea-of-the-shadow-pt-1",
+      "view": "斜背回头",
+      "notes": "右下红发半束，淡蓝发圈，下层长发披肩。仅见后领一角。",
+      "variant": "school",
+      "path": "assets/stills/ep01/11-28.jpg",
+      "url": "https://raw.githubusercontent.com/lpearf-pixel/Twelve-Kingdoms/main/assets/stills/ep01/11-28.jpg",
+      "sha256": "09d28272d48136f1593db5a56bf457050d7f81e6b82a4b7b965c03e4c04ae0d3"
+    },
+    {
+      "id": "Y0104",
+      "episode": 1,
+      "time": "12:00",
+      "source": "https://tubitv.com/tv-shows/556865/s01-e01-shadow-of-the-moon-sea-of-the-shadow-pt-1",
+      "view": "仰视近景",
+      "notes": "眉头抬起，眼向画面左上，嘴微张露齿，面颊有汗。明暗分界穿过鼻梁。",
+      "variant": "school",
+      "path": "assets/stills/ep01/12-00.jpg",
+      "url": "https://raw.githubusercontent.com/lpearf-pixel/Twelve-Kingdoms/main/assets/stills/ep01/12-00.jpg",
+      "sha256": "a01265b41e5ed3c4f33111cd10fa4fc7040c2596459e2eb116fedb829cde0fb7"
+    },
+    {
+      "id": "Y0106",
+      "episode": 1,
+      "time": "12:49",
+      "source": "https://tubitv.com/tv-shows/556865/s01-e01-shadow-of-the-moon-sea-of-the-shadow-pt-1",
+      "view": "转头站姿",
+      "notes": "中间双手合在胸前，脸转向右侧老师，腰下被桌椅遮挡。",
+      "variant": "school",
+      "path": "assets/stills/ep01/12-49.jpg",
+      "url": "https://raw.githubusercontent.com/lpearf-pixel/Twelve-Kingdoms/main/assets/stills/ep01/12-49.jpg",
+      "sha256": "1a5a3f83471b7faf2ed9020ef74267d3c000d9d8f0f1f3feef66800750188285"
     },
     {
       "id": "Y0101",
@@ -68,6 +121,18 @@
       "path": "assets/stills/ep01/19-02.jpg",
       "url": "https://raw.githubusercontent.com/lpearf-pixel/Twelve-Kingdoms/main/assets/stills/ep01/19-02.jpg",
       "sha256": "19d0dc5d894d6a923d54c462d8034c88e96eed85cfbcc854ccacf533c4e7b3fe"
+    },
+    {
+      "id": "M30-06",
+      "episode": 30,
+      "time": "19:04",
+      "source": "https://tubitv.com/tv-shows/556894/s01-e30-a-great-distance-in-the-wind-the-sky-at-dawn-pt-8",
+      "view": "束发近景",
+      "notes": "红发挽髻，深绿束带，额发分束，前景手部遮挡",
+      "variant": "street",
+      "path": "assets/stills/ep30/19-04.jpg",
+      "url": "https://raw.githubusercontent.com/lpearf-pixel/Twelve-Kingdoms/main/assets/stills/ep30/19-04.jpg",
+      "sha256": "85dc0fb3597f61f0221bad230794ef582b8ee583e96e4b207ba3a0463d23c7e9"
     },
     {
       "id": "Y4001",
@@ -100,6 +165,51 @@
         56
       ],
       "frame": "M30-06"
+    },
+    {
+      "part": "校服袖阴影",
+      "hex": "#141613",
+      "xy": [
+        636,
+        392
+      ],
+      "frame": "Y0105"
+    },
+    {
+      "part": "胸结",
+      "hex": "#82847F",
+      "xy": [
+        480,
+        438
+      ],
+      "frame": "Y0105"
+    },
+    {
+      "part": "领口白片",
+      "hex": "#EAEAEA",
+      "xy": [
+        487,
+        390
+      ],
+      "frame": "Y0105"
+    },
+    {
+      "part": "校服期红发",
+      "hex": "#814140",
+      "xy": [
+        525,
+        147
+      ],
+      "frame": "Y0105"
+    },
+    {
+      "part": "发圈",
+      "hex": "#9196C6",
+      "xy": [
+        479,
+        402
+      ],
+      "frame": "Y0103"
     }
   ],
   "publications": [

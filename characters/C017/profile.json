@@ -30,7 +30,12 @@
         "Z2803",
         "Z2806",
         "Z2804",
-        "Z2805"
+        "Z2805",
+        "Z2705",
+        "Z2706",
+        "Z2707",
+        "Z2708",
+        "Z2709"
       ]
     }
   ],
@@ -84,6 +89,18 @@
       "sha256": "52aa6e1283a5b9be4215c36a35a5afd8986817cb1ea6239878941b3d6ea09e2f"
     },
     {
+      "id": "Z2705",
+      "episode": 27,
+      "time": "05:14",
+      "source": "https://tubitv.com/tv-shows/556891/s01-e27-a-great-distance-in-the-wind-the-sky-at-dawn-pt-5",
+      "view": "右向斜侧",
+      "notes": "眼神偏侧，可辨金色花形耳饰、绿珠、环形鬓发和红绳。非严格侧面。",
+      "variant": "court",
+      "path": "assets/stills/ep27/05-14.jpg",
+      "url": "https://raw.githubusercontent.com/lpearf-pixel/Twelve-Kingdoms/main/assets/stills/ep27/05-14.jpg",
+      "sha256": "bc1aba5fcd86fa241090ce8fc5afa09f38e023f222d9584461d634c99f81ec3b"
+    },
+    {
       "id": "Z2702",
       "episode": 27,
       "time": "05:22",
@@ -94,6 +111,54 @@
       "path": null,
       "url": null,
       "sha256": null
+    },
+    {
+      "id": "Z2706",
+      "episode": 27,
+      "time": "05:23",
+      "source": "https://tubitv.com/tv-shows/556891/s01-e27-a-great-distance-in-the-wind-the-sky-at-dawn-pt-5",
+      "view": "伸手局部",
+      "notes": "右方前景粉红指甲，白色宽袖口叠在浅黄绿袖内。人物主体为供麒。",
+      "variant": "court",
+      "path": "assets/stills/ep27/05-23.jpg",
+      "url": "https://raw.githubusercontent.com/lpearf-pixel/Twelve-Kingdoms/main/assets/stills/ep27/05-23.jpg",
+      "sha256": "6fb1190c01f9d70305f69586f61a2292eb4c78d3caba7fadecf51825e7b38c52"
+    },
+    {
+      "id": "Z2707",
+      "episode": 27,
+      "time": "05:25",
+      "source": "https://tubitv.com/tv-shows/556891/s01-e27-a-great-distance-in-the-wind-the-sky-at-dawn-pt-5",
+      "view": "正面指向",
+      "notes": "双眉压低，正面额发、发冠、项链及肩穗。手部近大远小，不能据此推算比例。",
+      "variant": "court",
+      "path": "assets/stills/ep27/05-25.jpg",
+      "url": "https://raw.githubusercontent.com/lpearf-pixel/Twelve-Kingdoms/main/assets/stills/ep27/05-25.jpg",
+      "sha256": "452502cf9d299801a0296fff3fdf9b6d69f58dace99345c2afb93050b61dd387"
+    },
+    {
+      "id": "Z2708",
+      "episode": 27,
+      "time": "05:36",
+      "source": "https://tubitv.com/tv-shows/556891/s01-e27-a-great-distance-in-the-wind-the-sky-at-dawn-pt-5",
+      "view": "袖缘与垂带",
+      "notes": "画面右侧深色衣层镶白边，金环下接棕黄长带，粉紫裙层局部可见。",
+      "variant": "court",
+      "path": "assets/stills/ep27/05-36.jpg",
+      "url": "https://raw.githubusercontent.com/lpearf-pixel/Twelve-Kingdoms/main/assets/stills/ep27/05-36.jpg",
+      "sha256": "a3590dd726ca20ba77b3d6581e9f92bd68e6f313ea006cd3713fa498caf16aaf"
+    },
+    {
+      "id": "Z2709",
+      "episode": 27,
+      "time": "05:42",
+      "source": "https://tubitv.com/tv-shows/556891/s01-e27-a-great-distance-in-the-wind-the-sky-at-dawn-pt-5",
+      "view": "正面坐姿",
+      "notes": "右侧石桌后，淡紫外裙与白色褶层叠穿，腰带垂至地面附近，不能推算站姿衣长。",
+      "variant": "court",
+      "path": "assets/stills/ep27/05-42.jpg",
+      "url": "https://raw.githubusercontent.com/lpearf-pixel/Twelve-Kingdoms/main/assets/stills/ep27/05-42.jpg",
+      "sha256": "24ab72c82d2a15ec0be08b99d5e966a23566da6012e4cce20218b04d02a70690"
     },
     {
       "id": "Z2801",
@@ -192,6 +257,42 @@
         197
       ],
       "frame": "Z2805"
+    },
+    {
+      "part": "红绳饰物",
+      "hex": "#BA6673",
+      "xy": [
+        85,
+        270
+      ],
+      "frame": "Z2705"
+    },
+    {
+      "part": "立领紫层",
+      "hex": "#7F6376",
+      "xy": [
+        174,
+        375
+      ],
+      "frame": "Z2705"
+    },
+    {
+      "part": "项链绿珠",
+      "hex": "#186A5E",
+      "xy": [
+        339,
+        326
+      ],
+      "frame": "Z2707"
+    },
+    {
+      "part": "冠饰暗部",
+      "hex": "#6D5835",
+      "xy": [
+        325,
+        47
+      ],
+      "frame": "Z2707"
     }
   ],
   "publications": [
