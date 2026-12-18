@@ -2,7 +2,7 @@
 
 [逐镜看图](stills.md) · [按人物筛选](../data/character-assets.csv) · [取色坐标](../data/character-colors.csv) · [画集查页](model-sheets.md)
 
-51 人中 28 人有正片截图，4 人仅有出版头像，19 人尚待首图。每行的图片链接通往该角色的全部镜头。画集页码据[大阪展清单](https://yamadakawaraban.ninja-web.net/TVanimationTwelveKingdomsCharacterBlueprintList_osaka20240502.pdf)对照，供查阅纸本使用。未取得的页图不计入可用视角。
+51 人中 30 人有正片截图，4 人仅有出版头像，17 人尚待首图。每行的图片链接通往该角色的全部镜头。画集页码据[大阪展清单](https://yamadakawaraban.ninja-web.net/TVanimationTwelveKingdomsCharacterBlueprintList_osaka20240502.pdf)对照，供查阅纸本使用。未取得的页图不计入可用视角。
 
 ![人物色卡](../assets/character-colors.svg)
 
@@ -16,13 +16,13 @@
 
 |人物与参考图|可见特征与版本|画集页码与待补项|
 |---|---|---|
-|[**中岛阳子**](stills.md#中岛阳子)<br>[![中岛阳子](../assets/stills/ep30/19-04.jpg)](stills.md#中岛阳子)<br>30 集 19:04|校服、行旅装、朝服分开<br>红发挽髻，深绿束带，额发分束，前景手部遮挡|校服29、30ab，袍31，武装45<br>待补同装全身正侧背核验|
+|[**中岛阳子**](stills.md#中岛阳子)<br>[![中岛阳子](../assets/stills/ep30/19-04.jpg)](stills.md#中岛阳子)<br>30 集 19:04|校服、[行旅全身](../assets/stills/ep06/21-34.jpg)、[初敕朝服遮足](../assets/stills/ep39/22-56.jpg)分开<br>红发挽髻，深绿束带，额发分束，前景手部遮挡|校服29、30ab，袍31，武装45<br>待补同装全身正侧背核验|
 |[**景麒**](stills.md#景麒)<br>[![景麒](../assets/stills/ep01/11-52.jpg)](stills.md#景麒)<br>1 集 11:52|人形长袍与麒麟形态分开<br>紫黑长衣、白色袖边与腰侧系绳，足部出画|常服46、32、33，兽形47<br>待补同装全身正侧背核验|
 |[**乐俊**](stills.md#乐俊)<br>[![乐俊](../assets/stills/ep06/05-39.jpg)](stills.md#乐俊)<br>6 集 05:39|鼠形、人形分别补全身<br>灰色背毛、米白口鼻和粉灰耳内，右耳外缘出画。人形另查|鼠形50、51，人形52<br>待补同装全身正侧背核验|
 |[**大木铃**](stills.md#大木铃)<br>[![大木铃](../assets/stills/ep34/15-07.jpg)](stills.md#大木铃)<br>34 集 15:07|仙籍时期与旅装分开<br>低束发与银灰发绳，眉心抬起，嘴微张|74<br>待补同装全身正侧背核验|
 |[**祥琼**](stills.md#祥琼)<br>[![祥琼](../assets/stills/ep27/03-00.jpg)](stills.md#祥琼)<br>27 集 03:00|公主装、恭国服役装和旅装分开<br>侧脸近特写。眉眼下压、露齿，适合核对表情|十六岁72，王宫73<br>待补同装全身正侧背核验|
 |[**清秀**](stills.md#清秀)<br>[![清秀](../assets/stills/ep28/06-18.jpg)](stills.md#清秀)<br>28 集 06:18|马尾、领口与鞋履<br>前景橙红马尾、灰色束发圈及雀斑清晰，身躯出画|82<br>待补同装全身正侧背核验|
-|[**远甫**](stills.md#远甫)<br>待截图|常服、侧面与背面<br>优先查第 24、28、29 集|83<br>待补首张可辨认正片图|
+|[**远甫**](stills.md#远甫)<br>[正片](../assets/stills/ep39/21-06.jpg)|常服、侧面与背面<br>第 39 集 21:06|83<br>白髻长须、深色交领、青蓝腰带与白袖口，跪坐遮住脚部。|
 |[**浩瀚**](stills.md#浩瀚)<br>待截图|官服冠帽<br>优先查第 39、40 集|85<br>待补首张可辨认正片图|
 |[**桓魋**](stills.md#桓魋)<br>[![桓魋](../assets/stills/ep40/10-56.jpg)](stills.md#桓魋)<br>40 集 10:56|人形、兽形与军装<br>黑发束起，额前尖发束，耳廓和下颌清楚。冠顶裁切|75<br>待补同装全身正侧背核验|
 |[**虎啸**](stills.md#虎啸)<br>[![虎啸](../assets/stills/ep34/14-56.jpg)](stills.md#虎啸)<br>34 集 14:56|旅店与起事时期<br>后方裸臂、橄榄褐无袖衣、浅黄领巾。脸部和下身出画|77<br>待补完整正脸与全身|
@@ -37,7 +37,7 @@
 |人物与参考图|可见特征与版本|画集页码与待补项|
 |---|---|---|
 |[**珠晶**](stills.md#珠晶)<br>[![珠晶](../assets/stills/ep28/18-47.jpg)](stills.md#珠晶)<br>28 集 18:47|宫装正侧背与升山服分开<br>冠至粉紫裙下缘。金色腰结与双环垂带清楚，鞋被前景挡住|78<br>待补严格侧身及正背足部|
-|[**供麒**](stills.md#供麒)<br>[![供麒](../assets/stills/ep27/04-40.jpg)](stills.md#供麒)<br>27 集 04:40|正面、严格侧面、背面与兽形<br>左侧灰青门襟镶白边，五道金扣。桌面挡住下摆|79<br>[背面 05:42](../assets/stills/ep27/05-42.jpg)，待补严格侧面和正背鞋底|
+|[**供麒**](stills.md#供麒)<br>[![供麒](../assets/stills/ep27/04-40.jpg)](stills.md#供麒)<br>27 集 04:40|正面、严格侧面、背面与兽形<br>左侧灰青门襟镶白边，五道金扣。桌面挡住下摆|79<br>[背面 05:42](../assets/stills/ep27/05-42.jpg)，[俯拍背面含鞋](../assets/stills/ep28/17-36.jpg)，待补严格侧面与清晰正面全身|
 |[**顽丘**](stills.md#顽丘)<br>[![顽丘](https://www.shinchosha.co.jp/12kokuki/img/common/chara/chara_thumb_17.jpg)](stills.md#顽丘)<br>出版头像|黄海旅装<br>头巾、侧脸|页码待核<br>待补全身出版图与动画出处|
 |[**利广**](stills.md#利广)<br>[![利广](https://www.shinchosha.co.jp/12kokuki/img/common/chara/chara_thumb_18.jpg)](stills.md#利广)<br>出版头像|旅装和随行装备<br>短发、笑容|页码待核<br>待补全身出版图与动画出处|
 ## 戴国与蓬山
@@ -51,7 +51,7 @@
 |[**蓉可**](stills.md#蓉可)<br>[![蓉可](../assets/stills/ep18/11-45.jpg)](stills.md#蓉可)<br>18 集 11:45|双环髻、花饰与披帛<br>右侧双鬓粉花、齐刘海和碧色衣领|页码待核<br>待补同装全身正侧背核验|
 |[**祯卫**](stills.md#祯卫)<br>待截图|发髻、衣领与袖型<br>优先查第 11、15、16 集|70<br>待补首张可辨认正片图|
 |[**玉叶**](stills.md#玉叶)<br>待截图|冠饰与礼服<br>优先查第 3、5、7 集|71<br>待补首张可辨认正片图|
-|[**傲滥**](stills.md#傲滥)<br>待截图|兽身轮廓<br>优先查第 19、21 集|页码待核<br>待补首张可辨认正片图|
+|[**傲滥**](stills.md#傲滥)<br>[正片](../assets/stills/ep19/11-01.jpg)|兽身轮廓<br>第 19 集 11:01，待查完整兽身|页码待核<br>泰麒降伏饕餮段，黑暗中一对大红眼与周边小眼。仅作局部参考，不能推断兽身外形。|
 |[**阿选**](stills.md#阿选)<br>[![阿选](https://www.shinchosha.co.jp/12kokuki/img/common/chara/chara_thumb_27.jpg)](stills.md#阿选)<br>出版头像|军装，优先查出版资料<br>眉眼与面部阴影|页码待核<br>待补全身出版图与动画出处|
 ## 雁国
 

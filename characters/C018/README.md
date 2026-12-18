@@ -4,19 +4,19 @@
 
 恭国麒麟　｜　恭国与升山　｜　检索名 供麒
 
-**6 张电视画面**　正面、严格侧面、背面与兽形。画集查页 79。待补 同装严格侧面及正背鞋底。
+**9 张电视画面**　正面、严格侧面、背面与兽形。画集查页 79。待补 同装严格侧面、清晰正面全身与平视背面。
 
 [升山时期的服装证据与画集页码](../../docs/tonan.md)
 
-![第 27 集 04:40 · 正面站姿](../../assets/stills/ep27/04-40.jpg)
+![第 28 集 17:36 · 俯拍背面全身](../../assets/stills/ep28/17-36.jpg)
 
-[第 27 集 04:40 · 正面站姿](https://tubitv.com/tv-shows/556891/s01-e27-a-great-distance-in-the-wind-the-sky-at-dawn-pt-5) · K2703 · court　左侧灰青门襟镶白边，五道金扣。桌面挡住下摆
+[第 28 集 17:36 · 俯拍背面全身](https://tubitv.com/tv-shows/556892/s01-e28-a-great-distance-in-the-wind-the-sky-at-dawn-pt-6) · K2803 · court　左侧金发至发梢、宽袖、深色袍摆和双鞋完整入画。长发遮后领，俯视透视缩短身高。
 
 ## 剧情阶段与造型判断（含剧透）
 
 **升山故事 · 待核** `ascent`　相遇时形态及领袖鞋履未核。　暂无已归类镜头
 
-**在位 · 人形** `court`　远景可见袍长，近景核白边及金扣。　K2701 / K2703 / K2702 / K2801 / K2704 / K2705
+**在位 · 人形** `court`　远景可见袍长，近景核白边及金扣。　K2701 / K2703 / K2702 / K2801 / K2704 / K2705 / K2803 / K2804 / K2805
 
 **头肩覆布** `covered`　临时织物另列，不能当作袍领。　K2802
 
@@ -38,6 +38,10 @@
 
 [第 27 集 04:36 · 站姿远景](https://tubitv.com/tv-shows/556891/s01-e27-a-great-distance-in-the-wind-the-sky-at-dawn-pt-5) · K2701 · court　桌左头脚入画。可看袍长，朝向与鞋形难辨
 
+![第 27 集 04:40 · 正面站姿](../../assets/stills/ep27/04-40.jpg)
+
+[第 27 集 04:40 · 正面站姿](https://tubitv.com/tv-shows/556891/s01-e27-a-great-distance-in-the-wind-the-sky-at-dawn-pt-5) · K2703 · court　左侧灰青门襟镶白边，五道金扣。桌面挡住下摆
+
 ![第 27 集 05:23 · 正面上身](../../assets/stills/ep27/05-23.jpg)
 
 [第 27 集 05:23 · 正面上身](https://tubitv.com/tv-shows/556891/s01-e27-a-great-distance-in-the-wind-the-sky-at-dawn-pt-5) · K2704 · court　高领至腰上，灰青门襟沿白边转折，四处扣件可见。前景手属于珠晶。
@@ -46,9 +50,17 @@
 
 [第 27 集 05:42 · 背面站姿](https://tubitv.com/tv-shows/556891/s01-e27-a-great-distance-in-the-wind-the-sky-at-dawn-pt-5) · K2705 · court　左侧金发末端渐深，发尖高于袍摆，宽袖、束脚裤和脚踝可辨。鞋底被截，后领被发遮挡。
 
+![第 28 集 17:41 · 近正面上身](../../assets/stills/ep28/17-41.jpg)
+
+[第 28 集 17:41 · 近正面上身](https://tubitv.com/tv-shows/556892/s01-e28-a-great-distance-in-the-wind-the-sky-at-dawn-pt-6) · K2804 · court　金发向后分束，眉间微蹙，灰青高领与金色横扣清楚，裁至胸前。
+
 ![第 28 集 17:49 · 左向侧脸](../../assets/stills/ep28/17-49.jpg)
 
 [第 28 集 17:49 · 左向侧脸](https://tubitv.com/tv-shows/556892/s01-e28-a-great-distance-in-the-wind-the-sky-at-dawn-pt-6) · K2801 · court　右侧金发向后梳，脸颊有红痕。下颌出画
+
+![第 28 集 18:13 · 斜正面屈膝](../../assets/stills/ep28/18-13.jpg)
+
+[第 28 集 18:13 · 斜正面屈膝](https://tubitv.com/tv-shows/556892/s01-e28-a-great-distance-in-the-wind-the-sky-at-dawn-pt-6) · K2805 · court　右侧抬头，脸颊红痕、白袖口、门襟扣件与手背可见。非站姿。
 
 ![第 28 集 18:40 · 屈膝姿态局部](../../assets/stills/ep28/18-40-kyouki.jpg)
 

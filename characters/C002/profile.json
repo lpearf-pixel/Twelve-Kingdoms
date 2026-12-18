@@ -26,6 +26,14 @@
       "title": "麒麟形",
       "note": "人形长发不能代替兽形鬃毛依据。",
       "frame_ids": []
+    },
+    {
+      "id": "edict",
+      "title": "初敕 · 人形",
+      "note": "鞋被台阶挡住。",
+      "frame_ids": [
+        "J3901"
+      ]
     }
   ],
   "frames": [
@@ -88,6 +96,18 @@
       "path": "assets/stills/ep01/19-02.jpg",
       "url": "https://raw.githubusercontent.com/lpearf-pixel/Twelve-Kingdoms/main/assets/stills/ep01/19-02.jpg",
       "sha256": "19d0dc5d894d6a923d54c462d8034c88e96eed85cfbcc854ccacf533c4e7b3fe"
+    },
+    {
+      "id": "J3901",
+      "episode": 39,
+      "time": "22:56",
+      "source": "https://tubitv.com/tv-shows/556903/s01-e39-a-great-distance-in-the-wind-the-sky-at-dawn-the-final-chapter",
+      "view": "左向侧身",
+      "notes": "右侧白金长发垂至小腿，黑袍白色袖边与下摆可见，身体前倾，鞋被台阶遮挡。",
+      "variant": "edict",
+      "path": "assets/stills/ep39/22-56.jpg",
+      "url": "https://raw.githubusercontent.com/lpearf-pixel/Twelve-Kingdoms/main/assets/stills/ep39/22-56.jpg",
+      "sha256": "610866f1aae543a996dee40c945cd83cadb47ed5ec2df94314ec9cfcd7fb5aef"
     }
   ],
   "colors": [

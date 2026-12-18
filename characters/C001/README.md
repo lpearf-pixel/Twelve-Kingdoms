@@ -4,21 +4,23 @@
 
 景王，蓬莱出身　｜　庆国及庆国相关人物　｜　检索名 阳子、中嶋陽子、陽子、景王阳子、中島陽子
 
-**8 张电视画面**　校服、行旅装、朝服分开。画集查页 校服29、30ab，袍31，武装45。待补 同装全身正侧背核验。
+**13 张电视画面**　校服、行旅装、朝服分开。画集查页 校服29、30ab，袍31，武装45。待补 行旅装严格侧背、初敕朝服含鞋站姿与侧背。
 
-![第 1 集 12:15 · 正面上身](../../assets/stills/ep01/12-15.jpg)
+![第 6 集 21:34 · 正面全身](../../assets/stills/ep06/21-34.jpg)
 
-[第 1 集 12:15 · 正面上身](https://tubitv.com/tv-shows/556865/s01-e01-shadow-of-the-moon-sea-of-the-shadow-pt-1) · Y0105 · school　画面右侧，深灰水手服白边领、灰色胸结与胸袋清晰。下摆和裙鞋不在画内。
+[第 6 集 21:34 · 正面全身](https://tubitv.com/tv-shows/556870/s01-e06-shadow-of-the-moon-sea-of-the-shadow-pt-6) · Y0601 · journey　右侧头顶至双鞋入画。灰紫上衣、浅色腰片、收脚裤和黑鞋，双手在腹前横持包裹的剑，手臂挡腰。
 
 ## 剧情阶段与造型判断（含剧透）
 
 **蓬莱 · 学生** `school`　只见突然来访者，尚未理解王位。　Y0101 / Y0102 / Y0103 / Y0104 / Y0105 / Y0106
 
-**渡海后 · 行旅** `journey`　与景麒失散后先求自保，遇乐俊后重新学习信任。　暂无已归类镜头
+**渡海后 · 行旅** `journey`　与景麒失散后先求自保，遇乐俊后重新学习信任。　Y0601 / Y0602 / Y0603
 
 **庆国 · 束发** `street`　已即位，观察民间。不能由此推断旁人知道她的身份。　M30-06
 
 **庆国 · 冠服** `court`　黑金冠和白袖仅见局部。不得回填学生期。　Y4001
+
+**庆国 · 初敕朝服** `edict`　第39集金色小发饰与黑金交领，区别第40集黑金冠白袖。　Y3901 / Y3902
 
 ## 人物关系与发生时点
 
@@ -60,6 +62,10 @@
 
 [第 1 集 12:00 · 仰视近景](https://tubitv.com/tv-shows/556865/s01-e01-shadow-of-the-moon-sea-of-the-shadow-pt-1) · Y0104 · school　眉头抬起，眼向画面左上，嘴微张露齿，面颊有汗。明暗分界穿过鼻梁。
 
+![第 1 集 12:15 · 正面上身](../../assets/stills/ep01/12-15.jpg)
+
+[第 1 集 12:15 · 正面上身](https://tubitv.com/tv-shows/556865/s01-e01-shadow-of-the-moon-sea-of-the-shadow-pt-1) · Y0105 · school　画面右侧，深灰水手服白边领、灰色胸结与胸袋清晰。下摆和裙鞋不在画内。
+
 ![第 1 集 12:49 · 转头站姿](../../assets/stills/ep01/12-49.jpg)
 
 [第 1 集 12:49 · 转头站姿](https://tubitv.com/tv-shows/556865/s01-e01-shadow-of-the-moon-sea-of-the-shadow-pt-1) · Y0106 · school　中间双手合在胸前，脸转向右侧老师，腰下被桌椅遮挡。
@@ -68,9 +74,25 @@
 
 [第 1 集 19:02 · 仰视右侧](https://tubitv.com/tv-shows/556865/s01-e01-shadow-of-the-moon-sea-of-the-shadow-pt-1) · Y0101 · school　中央棕红长发，侧脸及额发可辨，雨夜偏色。左侧短发是杉本，右侧为景麒。衣装不可判。
 
+![第 6 集 16:00 · 正面服装细节](../../assets/stills/ep06/16-00.jpg)
+
+[第 6 集 16:00 · 正面服装细节](https://tubitv.com/tv-shows/556870/s01-e06-shadow-of-the-moon-sea-of-the-shadow-pt-6) · Y0602 · journey　包布剑柄露于画面左肩上，细带斜过胸前。翻袖、腰间浅色褶片与正中系结清楚，小腿下段出画。
+
+![第 6 集 22:16 · 右向斜背全身](../../assets/stills/ep06/22-16.jpg)
+
+[第 6 集 22:16 · 右向斜背全身](https://tubitv.com/tv-shows/556870/s01-e06-shadow-of-the-moon-sea-of-the-shadow-pt-6) · Y0603 · journey　画面中间红发人物，束发盖住后颈，腰围后片与鞋入画。人物小，不能当作严格侧面。
+
 ![第 30 集 19:04 · 束发近景](../../assets/stills/ep30/19-04.jpg)
 
 [第 30 集 19:04 · 束发近景](https://tubitv.com/tv-shows/556894/s01-e30-a-great-distance-in-the-wind-the-sky-at-dawn-pt-8) · M30-06 · street　红发挽髻，深绿束带，额发分束，前景手部遮挡
+
+![第 39 集 20:39 · 初敕左侧脸](../../assets/stills/ep39/20-39.jpg)
+
+[第 39 集 20:39 · 初敕左侧脸](https://tubitv.com/tv-shows/556903/s01-e39-a-great-distance-in-the-wind-the-sky-at-dawn-the-final-chapter) · Y3902 · edict　金色发饰、束起的长发、紫色立领和金色斜襟。仅见头肩。
+
+![第 39 集 22:56 · 初敕近正面站姿](../../assets/stills/ep39/22-56.jpg)
+
+[第 39 集 22:56 · 初敕近正面站姿](https://tubitv.com/tv-shows/556903/s01-e39-a-great-distance-in-the-wind-the-sky-at-dawn-the-final-chapter) · Y3901 · edict　左侧从头顶至白色下层可见，黑色外袍金边交领、金腰带、紫袖白袖口、浅紫褶层。台阶遮脚，不能推断鞋型。
 
 ![第 40 集 04:14 · 右向侧坐](../../assets/stills/ep40/04-14.jpg)
 

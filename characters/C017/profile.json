@@ -35,7 +35,9 @@
         "Z2706",
         "Z2707",
         "Z2708",
-        "Z2709"
+        "Z2709",
+        "Z2807",
+        "Z2808"
       ]
     }
   ],
@@ -161,6 +163,18 @@
       "sha256": "24ab72c82d2a15ec0be08b99d5e966a23566da6012e4cce20218b04d02a70690"
     },
     {
+      "id": "Z2807",
+      "episode": 28,
+      "time": "17:36",
+      "source": "https://tubitv.com/tv-shows/556892/s01-e28-a-great-distance-in-the-wind-the-sky-at-dawn-pt-6",
+      "view": "俯拍背面站姿",
+      "notes": "右侧发髻至后裙下缘入画。深背片白边、浅黄绿宽袖、粉紫与白色裙层清楚，鞋被裙遮住。",
+      "variant": "court",
+      "path": "assets/stills/ep28/17-36.jpg",
+      "url": "https://raw.githubusercontent.com/lpearf-pixel/Twelve-Kingdoms/main/assets/stills/ep28/17-36.jpg",
+      "sha256": "5005eb0d1bd4fdefe51ff4d7e46beba99b2ff68040210a70019aa24bfb9fe4cd"
+    },
+    {
       "id": "Z2801",
       "episode": 28,
       "time": "17:49",
@@ -195,6 +209,18 @@
       "path": null,
       "url": null,
       "sha256": null
+    },
+    {
+      "id": "Z2808",
+      "episode": 28,
+      "time": "18:13",
+      "source": "https://tubitv.com/tv-shows/556892/s01-e28-a-great-distance-in-the-wind-the-sky-at-dawn-pt-6",
+      "view": "右向斜背",
+      "notes": "左侧髻后红绳、白领、红色肩穗与浅色宽袖可辨，下半身出画。",
+      "variant": "court",
+      "path": "assets/stills/ep28/18-13.jpg",
+      "url": "https://raw.githubusercontent.com/lpearf-pixel/Twelve-Kingdoms/main/assets/stills/ep28/18-13.jpg",
+      "sha256": "93c9706c8ea9b5bea4fb5a74d1fda33ef3df3f6ff275b05282ef12fe7ff94f56"
     },
     {
       "id": "Z2806",
@@ -293,6 +319,15 @@
         47
       ],
       "frame": "Z2707"
+    },
+    {
+      "part": "肩穗",
+      "hex": "#99525F",
+      "xy": [
+        267,
+        463
+      ],
+      "frame": "Z2808"
     }
   ],
   "publications": [

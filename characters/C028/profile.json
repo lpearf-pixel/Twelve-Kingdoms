@@ -9,8 +9,31 @@
   "role": "泰麒的使令",
   "focus": "兽身轮廓",
   "variants": [],
-  "frames": [],
-  "colors": [],
+  "frames": [
+    {
+      "id": "G1901",
+      "episode": 19,
+      "time": "11:01",
+      "source": "https://tubitv.com/tv-shows/556883/s01-e19-sea-of-the-wind-shore-of-the-labyrinth-pt-5",
+      "view": "暗处眼部",
+      "notes": "泰麒降伏饕餮段，黑暗中一对大红眼与周边小眼。仅作局部参考，不能推断兽身外形。",
+      "variant": null,
+      "path": "assets/stills/ep19/11-01.jpg",
+      "url": "https://raw.githubusercontent.com/lpearf-pixel/Twelve-Kingdoms/main/assets/stills/ep19/11-01.jpg",
+      "sha256": "06f59eb085e7121549f951af62cecef6b121730a813de3133c1349e6325d53b7"
+    }
+  ],
+  "colors": [
+    {
+      "part": "红眼",
+      "hex": "#CD6E70",
+      "xy": [
+        147,
+        182
+      ],
+      "frame": "G1901"
+    }
+  ],
   "publications": [],
   "relations": [
     {
@@ -31,6 +54,6 @@
   ],
   "artbook_pages": "",
   "turnaround": "未核齐",
-  "missing": "首张可辨认正片图",
+  "missing": "完整兽身轮廓",
   "production_ready": false
 }

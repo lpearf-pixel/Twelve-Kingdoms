@@ -9,8 +9,40 @@
   "role": "阳子的老师",
   "focus": "常服、侧面与背面",
   "variants": [],
-  "frames": [],
-  "colors": [],
+  "frames": [
+    {
+      "id": "E3901",
+      "episode": 39,
+      "time": "21:06",
+      "source": "https://tubitv.com/tv-shows/556903/s01-e39-a-great-distance-in-the-wind-the-sky-at-dawn-the-final-chapter",
+      "view": "朝堂跪坐",
+      "notes": "白髻长须、深色交领、青蓝腰带与白袖口，跪坐遮住脚部。",
+      "variant": null,
+      "path": "assets/stills/ep39/21-06.jpg",
+      "url": "https://raw.githubusercontent.com/lpearf-pixel/Twelve-Kingdoms/main/assets/stills/ep39/21-06.jpg",
+      "sha256": "242b8f6df48fb17d0cf054c14a7d9eb664e1b4392e893d191da100ee9a962aba"
+    }
+  ],
+  "colors": [
+    {
+      "part": "长须",
+      "hex": "#CBCDCA",
+      "xy": [
+        128,
+        139
+      ],
+      "frame": "E3901"
+    },
+    {
+      "part": "青蓝下裳",
+      "hex": "#085462",
+      "xy": [
+        157,
+        260
+      ],
+      "frame": "E3901"
+    }
+  ],
   "publications": [],
   "relations": [
     {
@@ -36,6 +68,6 @@
   ],
   "artbook_pages": "83",
   "turnaround": "未核齐",
-  "missing": "首张可辨认正片图",
+  "missing": "同装全身正侧背核验",
   "production_ready": false
 }

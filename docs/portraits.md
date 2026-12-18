@@ -2,6 +2,10 @@
 
 [**按人物查看正片截图及待补人员**](stills.md) · [角色与候选集](../data/characters.csv) · [镜头数据](../data/tv-frames.csv)
 
+|阳子 · 行旅全身 06 集 21:34|阳子 · 初敕朝服 39 集 22:56，遮足|供麒与珠晶 · 背面 28 集 17:36|
+|---|---|---|
+|[![右侧行旅装](../assets/stills/ep06/21-34.jpg)](../characters/C001/)|[![左侧初敕朝服](../assets/stills/ep39/22-56.jpg)](../characters/C001/)|[![左供麒右珠晶](../assets/stills/ep28/17-36.jpg)](tv-frames.md)|
+
 |阳子 · 校服正面 01 集 12:15|珠晶 · 斜侧 27 集 05:14|供麒 · 背面 27 集 05:42|
 |---|---|---|
 |![校服](../assets/stills/ep01/12-15.jpg)|![耳饰](../assets/stills/ep27/05-14.jpg)|![背面缺鞋底](../assets/stills/ep27/05-42.jpg)|

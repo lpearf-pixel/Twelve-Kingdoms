@@ -14,7 +14,8 @@
       "title": "巧国 · 鼠形",
       "note": "救助阳子时有自己的求学与仕途目标。",
       "frame_ids": [
-        "TV06-07"
+        "TV06-07",
+        "R0601"
       ]
     },
     {
@@ -36,6 +37,18 @@
       "path": "assets/stills/ep06/05-39.jpg",
       "url": "https://raw.githubusercontent.com/lpearf-pixel/Twelve-Kingdoms/main/assets/stills/ep06/05-39.jpg",
       "sha256": "ce55cb28802001e27626dc485ada0bce6b15ecfaf992f6f897be70701465de50"
+    },
+    {
+      "id": "R0601",
+      "episode": 6,
+      "time": "21:34",
+      "source": "https://tubitv.com/tv-shows/556870/s01-e06-shadow-of-the-moon-sea-of-the-shadow-pt-6",
+      "view": "鼠形正面全身",
+      "notes": "左侧低头，颈巾、肩带、腹毛、脚爪和横伸的尾巴均可见。",
+      "variant": "rat",
+      "path": "assets/stills/ep06/21-34.jpg",
+      "url": "https://raw.githubusercontent.com/lpearf-pixel/Twelve-Kingdoms/main/assets/stills/ep06/21-34.jpg",
+      "sha256": "32aaaa6550d4dacf962337651de089015a703779850c3067b18cd0fccf69500c"
     }
   ],
   "colors": [

@@ -23,7 +23,10 @@
         "K2702",
         "K2801",
         "K2704",
-        "K2705"
+        "K2705",
+        "K2803",
+        "K2804",
+        "K2805"
       ]
     },
     {
@@ -43,16 +46,16 @@
   ],
   "frames": [
     {
-      "id": "K2703",
-      "episode": 27,
-      "time": "04:40",
-      "source": "https://tubitv.com/tv-shows/556891/s01-e27-a-great-distance-in-the-wind-the-sky-at-dawn-pt-5",
-      "view": "正面站姿",
-      "notes": "左侧灰青门襟镶白边，五道金扣。桌面挡住下摆",
+      "id": "K2803",
+      "episode": 28,
+      "time": "17:36",
+      "source": "https://tubitv.com/tv-shows/556892/s01-e28-a-great-distance-in-the-wind-the-sky-at-dawn-pt-6",
+      "view": "俯拍背面全身",
+      "notes": "左侧金发至发梢、宽袖、深色袍摆和双鞋完整入画。长发遮后领，俯视透视缩短身高。",
       "variant": "court",
-      "path": "assets/stills/ep27/04-40.jpg",
-      "url": "https://raw.githubusercontent.com/lpearf-pixel/Twelve-Kingdoms/main/assets/stills/ep27/04-40.jpg",
-      "sha256": "52aa6e1283a5b9be4215c36a35a5afd8986817cb1ea6239878941b3d6ea09e2f"
+      "path": "assets/stills/ep28/17-36.jpg",
+      "url": "https://raw.githubusercontent.com/lpearf-pixel/Twelve-Kingdoms/main/assets/stills/ep28/17-36.jpg",
+      "sha256": "5005eb0d1bd4fdefe51ff4d7e46beba99b2ff68040210a70019aa24bfb9fe4cd"
     },
     {
       "id": "K2701",
@@ -65,6 +68,18 @@
       "path": "assets/stills/ep27/04-36.jpg",
       "url": "https://raw.githubusercontent.com/lpearf-pixel/Twelve-Kingdoms/main/assets/stills/ep27/04-36.jpg",
       "sha256": "451d50599ff79ced75f8758734480fa4f69f33530080021c8f32822d55e3f15a"
+    },
+    {
+      "id": "K2703",
+      "episode": 27,
+      "time": "04:40",
+      "source": "https://tubitv.com/tv-shows/556891/s01-e27-a-great-distance-in-the-wind-the-sky-at-dawn-pt-5",
+      "view": "正面站姿",
+      "notes": "左侧灰青门襟镶白边，五道金扣。桌面挡住下摆",
+      "variant": "court",
+      "path": "assets/stills/ep27/04-40.jpg",
+      "url": "https://raw.githubusercontent.com/lpearf-pixel/Twelve-Kingdoms/main/assets/stills/ep27/04-40.jpg",
+      "sha256": "52aa6e1283a5b9be4215c36a35a5afd8986817cb1ea6239878941b3d6ea09e2f"
     },
     {
       "id": "K2702",
@@ -103,6 +118,18 @@
       "sha256": "24ab72c82d2a15ec0be08b99d5e966a23566da6012e4cce20218b04d02a70690"
     },
     {
+      "id": "K2804",
+      "episode": 28,
+      "time": "17:41",
+      "source": "https://tubitv.com/tv-shows/556892/s01-e28-a-great-distance-in-the-wind-the-sky-at-dawn-pt-6",
+      "view": "近正面上身",
+      "notes": "金发向后分束，眉间微蹙，灰青高领与金色横扣清楚，裁至胸前。",
+      "variant": "court",
+      "path": "assets/stills/ep28/17-41.jpg",
+      "url": "https://raw.githubusercontent.com/lpearf-pixel/Twelve-Kingdoms/main/assets/stills/ep28/17-41.jpg",
+      "sha256": "67adef55f11ba6fc212a2748c3993cdf538783e80dbd69a2ea0806e80a10f38a"
+    },
+    {
       "id": "K2801",
       "episode": 28,
       "time": "17:49",
@@ -113,6 +140,18 @@
       "path": "assets/stills/ep28/17-49.jpg",
       "url": "https://raw.githubusercontent.com/lpearf-pixel/Twelve-Kingdoms/main/assets/stills/ep28/17-49.jpg",
       "sha256": "9360aead369a19f0316dc41990bb1591969965b3990c92bee27a302bd0d347f5"
+    },
+    {
+      "id": "K2805",
+      "episode": 28,
+      "time": "18:13",
+      "source": "https://tubitv.com/tv-shows/556892/s01-e28-a-great-distance-in-the-wind-the-sky-at-dawn-pt-6",
+      "view": "斜正面屈膝",
+      "notes": "右侧抬头，脸颊红痕、白袖口、门襟扣件与手背可见。非站姿。",
+      "variant": "court",
+      "path": "assets/stills/ep28/18-13.jpg",
+      "url": "https://raw.githubusercontent.com/lpearf-pixel/Twelve-Kingdoms/main/assets/stills/ep28/18-13.jpg",
+      "sha256": "93c9706c8ea9b5bea4fb5a74d1fda33ef3df3f6ff275b05282ef12fe7ff94f56"
     },
     {
       "id": "K2802",
@@ -190,6 +229,15 @@
         509
       ],
       "frame": "K2705"
+    },
+    {
+      "part": "高领",
+      "hex": "#6D7B7C",
+      "xy": [
+        510,
+        380
+      ],
+      "frame": "K2804"
     }
   ],
   "publications": [
@@ -223,6 +271,6 @@
   ],
   "artbook_pages": "79",
   "turnaround": "未核齐",
-  "missing": "同装严格侧面及正背鞋底",
+  "missing": "同装严格侧面、清晰正面全身与平视背面",
   "production_ready": false
 }

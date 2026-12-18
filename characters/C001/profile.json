@@ -30,7 +30,11 @@
       "id": "journey",
       "title": "渡海后 · 行旅",
       "note": "与景麒失散后先求自保，遇乐俊后重新学习信任。",
-      "frame_ids": []
+      "frame_ids": [
+        "Y0601",
+        "Y0602",
+        "Y0603"
+      ]
     },
     {
       "id": "street",
@@ -47,20 +51,29 @@
       "frame_ids": [
         "Y4001"
       ]
+    },
+    {
+      "id": "edict",
+      "title": "庆国 · 初敕朝服",
+      "note": "第39集金色小发饰与黑金交领，区别第40集黑金冠白袖。",
+      "frame_ids": [
+        "Y3901",
+        "Y3902"
+      ]
     }
   ],
   "frames": [
     {
-      "id": "Y0105",
-      "episode": 1,
-      "time": "12:15",
-      "source": "https://tubitv.com/tv-shows/556865/s01-e01-shadow-of-the-moon-sea-of-the-shadow-pt-1",
-      "view": "正面上身",
-      "notes": "画面右侧，深灰水手服白边领、灰色胸结与胸袋清晰。下摆和裙鞋不在画内。",
-      "variant": "school",
-      "path": "assets/stills/ep01/12-15.jpg",
-      "url": "https://raw.githubusercontent.com/lpearf-pixel/Twelve-Kingdoms/main/assets/stills/ep01/12-15.jpg",
-      "sha256": "cb09511951559efa7a8c6fe0267b4850ad1224885eb3aedbf22a8daa687d825d"
+      "id": "Y0601",
+      "episode": 6,
+      "time": "21:34",
+      "source": "https://tubitv.com/tv-shows/556870/s01-e06-shadow-of-the-moon-sea-of-the-shadow-pt-6",
+      "view": "正面全身",
+      "notes": "右侧头顶至双鞋入画。灰紫上衣、浅色腰片、收脚裤和黑鞋，双手在腹前横持包裹的剑，手臂挡腰。",
+      "variant": "journey",
+      "path": "assets/stills/ep06/21-34.jpg",
+      "url": "https://raw.githubusercontent.com/lpearf-pixel/Twelve-Kingdoms/main/assets/stills/ep06/21-34.jpg",
+      "sha256": "32aaaa6550d4dacf962337651de089015a703779850c3067b18cd0fccf69500c"
     },
     {
       "id": "Y0102",
@@ -99,6 +112,18 @@
       "sha256": "a01265b41e5ed3c4f33111cd10fa4fc7040c2596459e2eb116fedb829cde0fb7"
     },
     {
+      "id": "Y0105",
+      "episode": 1,
+      "time": "12:15",
+      "source": "https://tubitv.com/tv-shows/556865/s01-e01-shadow-of-the-moon-sea-of-the-shadow-pt-1",
+      "view": "正面上身",
+      "notes": "画面右侧，深灰水手服白边领、灰色胸结与胸袋清晰。下摆和裙鞋不在画内。",
+      "variant": "school",
+      "path": "assets/stills/ep01/12-15.jpg",
+      "url": "https://raw.githubusercontent.com/lpearf-pixel/Twelve-Kingdoms/main/assets/stills/ep01/12-15.jpg",
+      "sha256": "cb09511951559efa7a8c6fe0267b4850ad1224885eb3aedbf22a8daa687d825d"
+    },
+    {
       "id": "Y0106",
       "episode": 1,
       "time": "12:49",
@@ -123,6 +148,30 @@
       "sha256": "19d0dc5d894d6a923d54c462d8034c88e96eed85cfbcc854ccacf533c4e7b3fe"
     },
     {
+      "id": "Y0602",
+      "episode": 6,
+      "time": "16:00",
+      "source": "https://tubitv.com/tv-shows/556870/s01-e06-shadow-of-the-moon-sea-of-the-shadow-pt-6",
+      "view": "正面服装细节",
+      "notes": "包布剑柄露于画面左肩上，细带斜过胸前。翻袖、腰间浅色褶片与正中系结清楚，小腿下段出画。",
+      "variant": "journey",
+      "path": "assets/stills/ep06/16-00.jpg",
+      "url": "https://raw.githubusercontent.com/lpearf-pixel/Twelve-Kingdoms/main/assets/stills/ep06/16-00.jpg",
+      "sha256": "ce078dcdd38f35a71529dc7b41998770e0e95b41c65e8e0916f151d59d611293"
+    },
+    {
+      "id": "Y0603",
+      "episode": 6,
+      "time": "22:16",
+      "source": "https://tubitv.com/tv-shows/556870/s01-e06-shadow-of-the-moon-sea-of-the-shadow-pt-6",
+      "view": "右向斜背全身",
+      "notes": "画面中间红发人物，束发盖住后颈，腰围后片与鞋入画。人物小，不能当作严格侧面。",
+      "variant": "journey",
+      "path": "assets/stills/ep06/22-16.jpg",
+      "url": "https://raw.githubusercontent.com/lpearf-pixel/Twelve-Kingdoms/main/assets/stills/ep06/22-16.jpg",
+      "sha256": "032fe47ba48f5d88f7d17b5c6fe815fe55c55dd6c0d5eb791f573e829a166162"
+    },
+    {
       "id": "M30-06",
       "episode": 30,
       "time": "19:04",
@@ -133,6 +182,30 @@
       "path": "assets/stills/ep30/19-04.jpg",
       "url": "https://raw.githubusercontent.com/lpearf-pixel/Twelve-Kingdoms/main/assets/stills/ep30/19-04.jpg",
       "sha256": "85dc0fb3597f61f0221bad230794ef582b8ee583e96e4b207ba3a0463d23c7e9"
+    },
+    {
+      "id": "Y3902",
+      "episode": 39,
+      "time": "20:39",
+      "source": "https://tubitv.com/tv-shows/556903/s01-e39-a-great-distance-in-the-wind-the-sky-at-dawn-the-final-chapter",
+      "view": "初敕左侧脸",
+      "notes": "金色发饰、束起的长发、紫色立领和金色斜襟。仅见头肩。",
+      "variant": "edict",
+      "path": "assets/stills/ep39/20-39.jpg",
+      "url": "https://raw.githubusercontent.com/lpearf-pixel/Twelve-Kingdoms/main/assets/stills/ep39/20-39.jpg",
+      "sha256": "4babd0ace1842d5c6ce6f2253083a90cecad949f327c699c392ee144ea082a94"
+    },
+    {
+      "id": "Y3901",
+      "episode": 39,
+      "time": "22:56",
+      "source": "https://tubitv.com/tv-shows/556903/s01-e39-a-great-distance-in-the-wind-the-sky-at-dawn-the-final-chapter",
+      "view": "初敕近正面站姿",
+      "notes": "左侧从头顶至白色下层可见，黑色外袍金边交领、金腰带、紫袖白袖口、浅紫褶层。台阶遮脚，不能推断鞋型。",
+      "variant": "edict",
+      "path": "assets/stills/ep39/22-56.jpg",
+      "url": "https://raw.githubusercontent.com/lpearf-pixel/Twelve-Kingdoms/main/assets/stills/ep39/22-56.jpg",
+      "sha256": "610866f1aae543a996dee40c945cd83cadb47ed5ec2df94314ec9cfcd7fb5aef"
     },
     {
       "id": "Y4001",
@@ -210,6 +283,69 @@
         402
       ],
       "frame": "Y0103"
+    },
+    {
+      "part": "行旅上衣",
+      "hex": "#655C5F",
+      "xy": [
+        208,
+        277
+      ],
+      "frame": "Y0602"
+    },
+    {
+      "part": "浅色腰片",
+      "hex": "#959E99",
+      "xy": [
+        195,
+        389
+      ],
+      "frame": "Y0602"
+    },
+    {
+      "part": "行旅裤",
+      "hex": "#393D41",
+      "xy": [
+        208,
+        469
+      ],
+      "frame": "Y0602"
+    },
+    {
+      "part": "初敕黑袍",
+      "hex": "#33363B",
+      "xy": [
+        90,
+        348
+      ],
+      "frame": "Y3901"
+    },
+    {
+      "part": "初敕紫袖",
+      "hex": "#513A40",
+      "xy": [
+        162,
+        299
+      ],
+      "frame": "Y3901"
+    },
+    {
+      "part": "初敕裙层",
+      "hex": "#C5BEC6",
+      "xy": [
+        83,
+        417
+      ],
+      "frame": "Y3901"
+    },
+    {
+      "part": "初敕红发",
+      "hex": "#632C32",
+      "xy": [
+        574,
+        188
+      ],
+      "frame": "Y3902"
     }
   ],
   "publications": [
@@ -410,6 +546,6 @@
   ],
   "artbook_pages": "校服29、30ab，袍31，武装45",
   "turnaround": "未核齐",
-  "missing": "同装全身正侧背核验",
+  "missing": "行旅装严格侧背、初敕朝服含鞋站姿与侧背",
   "production_ready": false
 }

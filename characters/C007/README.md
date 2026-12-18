@@ -4,12 +4,20 @@
 
 阳子的老师　｜　庆国及庆国相关人物　｜　检索名 遠甫
 
-**0 张电视画面**　常服、侧面与背面。画集查页 83。待补 首张可辨认正片图。
+**1 张电视画面**　常服、侧面与背面。画集查页 83。待补 同装全身正侧背核验。
 
-暂无电视截图。候选集号仅作检索线索。
+![第 39 集 21:06 · 朝堂跪坐](../../assets/stills/ep39/21-06.jpg)
+
+[第 39 集 21:06 · 朝堂跪坐](https://tubitv.com/tv-shows/556903/s01-e39-a-great-distance-in-the-wind-the-sky-at-dawn-the-final-chapter) · E3901 · 阶段待核　白髻长须、深色交领、青蓝腰带与白袖口，跪坐遮住脚部。
 
 ## 人物关系与发生时点
 
 - [远甫](../C007/) → [中岛阳子](../C001/)　教导 · 庆国　[待逐章复核 · 项目工作表](https://raw.githubusercontent.com/lpearf-pixel/Twelve-Kingdoms/main/data/characters.csv)
+
+## 镜头色样
+
+![镜头色值与坐标](colors.svg)
+
+原图左上为原点，5×5 像素中位数。保留环境光偏色，不作官方标准色。
 
 候选集号　24 28 29 32 33 34 39

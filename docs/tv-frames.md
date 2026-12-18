@@ -6,12 +6,19 @@
 
 先看第 27 集 04:36 的廊下远景判断供麒袍长，再看第 28 集 18:40 对照珠晶背带与供麒披巾。珠晶的腰结和两侧垂饰在第 28 集 18:47–18:48 最清楚。下摆被挡的部分可对照 18:43，仍不能推断鞋款。
 
+## 宫装视角对照
+
+|人物|正面参考|侧向参考，缺严格全身|俯拍背面 28 集 17:36|
+|---|---|---|---|
+|[珠晶](../characters/C017/)|![珠晶偏正](../assets/stills/ep28/18-47.jpg)28 集 18:47|![斜侧](../assets/stills/ep27/05-14.jpg)27 集 05:14|![珠晶在右](../assets/stills/ep28/17-36.jpg)右侧，裙遮足|
+|[供麒](../characters/C018/)|![供麒在左](../assets/stills/ep27/04-40.jpg)27 集 04:40 左侧|![侧脸](../assets/stills/ep28/17-49.jpg)28 集 17:49|![供麒在左](../assets/stills/ep28/17-36.jpg)左侧，可见双鞋|
+
 ## 同套站姿三视图
 
 |角色|正面|严格侧面|背面|
 |---|---|---|---|
-|珠晶|Z2805 偏正，缺足|缺|Z2806 背面缺头顶与足，Z2803 斜背|
-|供麒|K2702 局部，K2802 为跪姿|K2801 仅侧脸|K2705 缺鞋底，发遮后领|
+|珠晶|Z2805 偏正，缺足|缺|Z2807 俯拍至裙底，鞋被遮|
+|供麒|K2804 上身，K2805 屈膝|K2801 仅侧脸|K2803 俯拍含鞋，发遮后领|
 
 K2701 虽然全身入画，距离太远，暂不归入具体方向。两人均未集齐同版三视图。这里记录在位时的宫装，不能据此给《图南之翼》升山装定色。
 
@@ -21,6 +28,11 @@ Tubi S01 版，播放器显示全长 25:11。点击集号打开正片，再按�
 
 |编号|集号|分秒|角色|构图|画面核对|
 |---|---|---|---|---|---|
+|[K2803](../assets/stills/ep28/17-36.jpg)|[28](https://tubitv.com/tv-shows/556892/s01-e28-a-great-distance-in-the-wind-the-sky-at-dawn-pt-6)|17:36|供麒|俯拍背面全身|左侧金发至发梢、宽袖、深色袍摆和双鞋完整入画。长发遮后领，俯视透视缩短身高。|
+|[Z2807](../assets/stills/ep28/17-36.jpg)|[28](https://tubitv.com/tv-shows/556892/s01-e28-a-great-distance-in-the-wind-the-sky-at-dawn-pt-6)|17:36|珠晶|俯拍背面站姿|右侧发髻至后裙下缘入画。深背片白边、浅黄绿宽袖、粉紫与白色裙层清楚，鞋被裙遮住。|
+|[K2804](../assets/stills/ep28/17-41.jpg)|[28](https://tubitv.com/tv-shows/556892/s01-e28-a-great-distance-in-the-wind-the-sky-at-dawn-pt-6)|17:41|供麒|近正面上身|金发向后分束，眉间微蹙，灰青高领与金色横扣清楚，裁至胸前。|
+|[K2805](../assets/stills/ep28/18-13.jpg)|[28](https://tubitv.com/tv-shows/556892/s01-e28-a-great-distance-in-the-wind-the-sky-at-dawn-pt-6)|18:13|供麒|斜正面屈膝|右侧抬头，脸颊红痕、白袖口、门襟扣件与手背可见。非站姿。|
+|[Z2808](../assets/stills/ep28/18-13.jpg)|[28](https://tubitv.com/tv-shows/556892/s01-e28-a-great-distance-in-the-wind-the-sky-at-dawn-pt-6)|18:13|珠晶|右向斜背|左侧髻后红绳、白领、红色肩穗与浅色宽袖可辨，下半身出画。|
 |K2701|[27](https://tubitv.com/tv-shows/556891/s01-e27-a-great-distance-in-the-wind-the-sky-at-dawn-pt-5)|04:36|供麒|站姿远景|头脚入画，站在桌左，长袍下露出双足。人物很小，朝向待核|
 |Z2701|[27](https://tubitv.com/tv-shows/556891/s01-e27-a-great-distance-in-the-wind-the-sky-at-dawn-pt-5)|04:36|珠晶|桌边坐姿|桌右，桌案挡住部分衣裙，勿据此计算站立身高|
 |K2702|[27](https://tubitv.com/tv-shows/556891/s01-e27-a-great-distance-in-the-wind-the-sky-at-dawn-pt-5)|05:22|供麒|正面局部|高领和灰青色门襟沿白细边展开，胸前可见三道金扣，下摆出画|

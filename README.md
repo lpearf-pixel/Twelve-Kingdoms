@@ -10,6 +10,10 @@
 |---|---|---|
 |[![阳子](assets/stills/ep30/19-04.jpg)](characters/C001/)|[![珠晶](assets/stills/ep28/18-47.jpg)](characters/C017/)|[![供麒](assets/stills/ep27/04-40.jpg)](characters/C018/)|
 
+|阳子 · 行旅全身 06 集 21:34|阳子 · 初敕朝服 39 集 22:56，遮足|供麒与珠晶 · 背面 28 集 17:36|
+|---|---|---|
+|[![右侧行旅装](assets/stills/ep06/21-34.jpg)](characters/C001/)|[![左侧初敕朝服](assets/stills/ep39/22-56.jpg)](characters/C001/)|[![左供麒右珠晶](assets/stills/ep28/17-36.jpg)](docs/tv-frames.md)|
+
 |阳子 · 校服正面 01 集 12:15|珠晶 · 斜侧 27 集 05:14|供麒 · 背面 27 集 05:42|
 |---|---|---|
 |![校服](assets/stills/ep01/12-15.jpg)|![耳饰](assets/stills/ep27/05-14.jpg)|![背面缺鞋底](assets/stills/ep27/05-42.jpg)|
@@ -20,7 +24,7 @@
 
 ## [人物模型资产总览](docs/character-assets.md)
 
-51 人中 28 人已有电视动画截图。按角色查图、服装、表情、画集页码与实测配色。完整三视图仍待核验。
+51 人中 30 人已有电视动画截图。按角色查图、服装、表情、画集页码与实测配色。完整三视图仍待核验。
 
 ## [按人物查截图与缺图清单](docs/stills.md)
 
@@ -28,9 +32,9 @@
 
 |分组|已收录截图|待补图或核对片源|
 |---|---|---|
-|庆国及庆国相关人物|[中岛阳子](docs/stills.md#中岛阳子) · [景麒](docs/stills.md#景麒) · [乐俊](docs/stills.md#乐俊) · [大木铃](docs/stills.md#大木铃) · [祥琼](docs/stills.md#祥琼) · [清秀](docs/stills.md#清秀) · [桓魋](docs/stills.md#桓魋) · [虎啸](docs/stills.md#虎啸) · [夕晖](docs/stills.md#夕晖)|远甫、浩瀚、兰玉、桂桂、升纮、呀峰、靖共|
+|庆国及庆国相关人物|[中岛阳子](docs/stills.md#中岛阳子) · [景麒](docs/stills.md#景麒) · [乐俊](docs/stills.md#乐俊) · [大木铃](docs/stills.md#大木铃) · [祥琼](docs/stills.md#祥琼) · [清秀](docs/stills.md#清秀) · [桓魋](docs/stills.md#桓魋) · [虎啸](docs/stills.md#虎啸) · [夕晖](docs/stills.md#夕晖) · [远甫](docs/stills.md#远甫)|浩瀚、兰玉、桂桂、升纮、呀峰、靖共|
 |恭国与升山|[珠晶](docs/stills.md#珠晶) · [供麒](docs/stills.md#供麒)|顽丘、利广|
-|戴国与蓬山|[泰麒](docs/stills.md#泰麒) · [骁宗](docs/stills.md#骁宗) · [李斋](docs/stills.md#李斋) · [白汕子](docs/stills.md#白汕子) · [蓉可](docs/stills.md#蓉可)|祯卫、玉叶、傲滥、阿选|
+|戴国与蓬山|[泰麒](docs/stills.md#泰麒) · [骁宗](docs/stills.md#骁宗) · [李斋](docs/stills.md#李斋) · [白汕子](docs/stills.md#白汕子) · [蓉可](docs/stills.md#蓉可) · [傲滥](docs/stills.md#傲滥)|祯卫、玉叶、阿选|
 |雁国|[尚隆](docs/stills.md#尚隆) · [六太](docs/stills.md#六太) · [朱衡](docs/stills.md#朱衡) · [帷湍](docs/stills.md#帷湍) · [成笙](docs/stills.md#成笙) · [更夜](docs/stills.md#更夜)|斡由、骊媚|
 |蓬莱|[杉本优香](docs/stills.md#杉本优香) · [浅野郁也](docs/stills.md#浅野郁也)|广濑|
 |其他国家与使令|[月溪](docs/stills.md#月溪) · [仲鞑](docs/stills.md#仲鞑) · [梨耀](docs/stills.md#梨耀) · [采王](docs/stills.md#采王)|峰麟、采麒、塙王、塙麟、苍猿、班渠、芥瑚|
