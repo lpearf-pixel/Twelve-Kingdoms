@@ -1,0 +1,7 @@
+编号,名称,用途,配套底模或架构,单文件大小,模型卡许可标签,文件页,站方SHA256,登记日期
+M05,TripleView,三视图 LoRA,FLUX.2 Klein 9B,331 MB,civitai-model-license,https://huggingface.co/Alissonerdx/CharacterSheet/blob/main/TripleView_klein9b_v1.safetensors,2db1f0bb7995e936b58011fb864b4f9909c3858548f2c8d8206514f06694454e,2026-12-18
+M06,QuadView,三视图加面部特写 LoRA,FLUX.2 Klein 9B,331 MB,civitai-model-license,https://huggingface.co/Alissonerdx/CharacterSheet/blob/main/QuadView_klein9b_v1.safetensors,d05d84e1dfcfffa8b099e562a11b0e26720a982b0dad0f872289ce5945c75d71,2026-12-18
+M07,DynamicCharacterSheet,表情与动态设定实验 LoRA,Krea 2,914 MB,civitai-model-license,https://huggingface.co/Alissonerdx/CharacterSheet/blob/main/DynamicCharacterSheet_krea2_v1.safetensors,bff2dd8003b5d4e50ef6f2f2793a02a3d1657aeb9176bfec7941be85cb646990,2026-12-18
+M08,ControlNet Union,姿态及线稿控制,SDXL,2.51 GB,Apache-2.0,https://huggingface.co/xinsir/controlnet-union-sdxl-1.0/blob/main/diffusion_pytorch_model.safetensors,a9e13fd61f3193887791c8a0dd07a07202174dc47d5ddaea94ea1344f07c7467,2026-12-18
+M09,Animagine XL 3.1,动漫底模,SDXL,6.94 GB,OpenRAIL++,https://huggingface.co/cagliostrolab/animagine-xl-3.1/blob/main/animagine-xl-3.1.safetensors,e3c47aedb06418c6c331443cd89f2b3b3b34b7ed2102a3d4c4408a8d35aad6b0,2026-12-18
+M10,Anime Lineart FP16,动画线稿控制,SD 1.5,723 MB,OpenRAIL,https://huggingface.co/lllyasviel/control_v11p_sd15s2_lineart_anime/blob/main/diffusion_pytorch_model.fp16.safetensors,d9619372316fb8ade82353be0c2b7821fa1da60ae3842d8c99afacf1d45ff73f,2026-12-18

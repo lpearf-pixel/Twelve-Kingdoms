@@ -1,0 +1,52 @@
+# 人物设定查页表与绘画工具
+
+2026-12-18 · [筛选 18 个版本](../data/view-coverage.csv) · [模型文件表](../data/model-files.csv)
+
+## 怎样看页码
+
+页码来自 [S1 大阪展第三方清单](https://yamadakawaraban.ninja-web.net/TVanimationTwelveKingdomsCharacterBlueprintList_osaka20240502.pdf)，对应 [新潮社《十二国記》アニメ設定画集](https://www.shinchosha.co.jp/book/335934/) 的纸本页。a、b 沿用清单的同页分项。另列的 AG 编号对应另一本动画指南。新潮社的[展览公告](https://www.shinchosha.co.jp/12kokuki/log/167.html)可核对展览背景，未逐页背书。可交叉查阅[出版社试读](https://www.shinchosha.co.jp/book/335934/preview/)、[画集翻拍书评](https://halcyonrealms.com/books/twelve-kingdoms-anime-settei-art-book-review/)与[旧版指南结构介绍](https://iroha48.com/nhk/etc/12koku.html)。
+
+**完整三视图仍待核验。** 全身图有可能是斜向。此处没有逐页验图，不把全身直接计为正面，也不把表情侧脸计为全身侧面。表情数量按分项记录，可能含相似角度。最后一栏包含后续研究建议。
+
+|人物|版本|全身页|背面页|表情页与数量|服装或核对提示|
+|---|---|---|---|---|---|
+|中岛阳子|校服|29|29|30a及30b 各8态|41破损校服、42日常、44披巾、45武装分开建档|
+|景麒|常服|46|32|33 共4态|47麒麟形另存|
+|乐俊|鼠形|50a|待查|50b 共8态|51修订稿单独复核|
+|乐俊|人形|52a|待查|52b 共6态|勿沿用鼠形面部定位|
+|高里要|校服|60|60|61 共7态|区分制服外套与泰麒人形|
+|泰麒|人形|62|62|63 共7态|胸扣作为服装定位点|
+|骁宗|戴国|64|64|65 共6态|先查衣领与肩部轮廓|
+|李斋|戴国|66|66|67 共7态|需另查后期伤情|
+|祥琼|十六岁|72a|72a|72b 共6态|与王宫版分列|
+|祥琼|王宫时期|73a|73a|73b 共3态|70另有设定待辨|
+|珠晶|供王|78a|78a|78b 共3态|巡礼行装另查|
+|供麒|人物设定|79a|79a|79b 共6态|勿推定含兽形|
+|尚隆|宫中|34|待查|35 共7态|88蓬莱版另有背面|
+|六太|常服|36|待查|37 记录有歧义|89蓬莱幼年版另有背面|
+|清秀|人物设定|82a|82a|82b 共6态|核对身高参照|
+|桓魋|人物设定|75a|75a|75b 共6态|对照肩宽|
+|夕晖|人物设定|76a|76a|76b 共5态|核对发束|
+|虎啸|人物设定|77a|77a|77b 共5态|核对外衣轮廓|
+
+### 优先补查
+
+1. 珠晶与供麒先查第 26 集。清单给出登场集数，镜头时间码待核。供王时期形象不能直接作为《图南之翼》旅装证据。
+2. 泰麒先查第 15–16 集，骁宗与李斋查第 18 集。高里要与幼年泰麒分开编号。仅在同一时期、同一服装下对齐肩线、裳长、发束和胸扣。
+3. 在[空白底板](../assets/model-sheet.svg)分别标明正、斜、侧、背的来源，区分原案、成片与推测。只有同版正侧背三项有可复核的页码或时间码才标齐全。模型推断保留独立标记。
+
+## 可查到权重的通用工具
+
+|编号|文件页|用途|配套或架构|文件大小|许可标签|
+|---|---|---|---|---|---|
+|M05|[TripleView](https://huggingface.co/Alissonerdx/CharacterSheet/blob/main/TripleView_klein9b_v1.safetensors)|三视图 LoRA|FLUX.2 Klein 9B|331 MB|civitai-model-license|
+|M06|[QuadView](https://huggingface.co/Alissonerdx/CharacterSheet/blob/main/QuadView_klein9b_v1.safetensors)|三视图加面部特写 LoRA|FLUX.2 Klein 9B|331 MB|civitai-model-license|
+|M07|[DynamicCharacterSheet](https://huggingface.co/Alissonerdx/CharacterSheet/blob/main/DynamicCharacterSheet_krea2_v1.safetensors)|表情与动态设定实验 LoRA|Krea 2|914 MB|civitai-model-license|
+|M08|[ControlNet Union](https://huggingface.co/xinsir/controlnet-union-sdxl-1.0/blob/main/diffusion_pytorch_model.safetensors)|姿态及线稿控制|SDXL|2.51 GB|Apache-2.0|
+|M09|[Animagine XL 3.1](https://huggingface.co/cagliostrolab/animagine-xl-3.1/blob/main/animagine-xl-3.1.safetensors)|动漫底模|SDXL|6.94 GB|OpenRAIL++|
+|M10|[Anime Lineart FP16](https://huggingface.co/lllyasviel/control_v11p_sd15s2_lineart_anime/blob/main/diffusion_pytorch_model.fp16.safetensors)|动画线稿控制|SD 1.5|723 MB|OpenRAIL|
+
+- [CharacterSheet](https://huggingface.co/Alissonerdx/CharacterSheet) 提供配套工作流。M05 面向正侧背，M06 加入面部特写。M07 为实验版本，表情栏的数量和身份一致性待测。三者均依赖对应底模。
+- [Union](https://huggingface.co/xinsir/controlnet-union-sdxl-1.0) 可控制姿态或线稿。[Animagine](https://huggingface.co/cagliostrolab/animagine-xl-3.1) 是 SDXL 动漫底模。两者配合效果待测。M01、M02 只确认 XL 标签，不能据此保证兼容。
+- 8 GB 显存可先评估 [SD 1.5 线稿控制](https://huggingface.co/lllyasviel/control_v11p_sd15s2_lineart_anime) 配合同架构底模。先用自绘通用人物与单张线稿记录显存、耗时和轮廓偏差。文件大小不能代表运行显存。
+- SHA256 来自文件页，尚未下载验算或本机运行。许可标签不覆盖其他底模与素材。公开库只存索引，未镜像权重和书页。后续独立记录获取、加载、推理、人工复核四步。

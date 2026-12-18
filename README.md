@@ -6,6 +6,8 @@
 
 **[人物设定与绘画模型](docs/art-library.md)** · [原著与动画入口](docs/art-library.md#原著与动画) · [绘画校对底板](assets/model-sheet.svg)
 
+**[按人物查设定页码、表情数量与服装版本](docs/model-sheets.md)** · [权重文件与校验值](data/model-files.csv)
+
 ## 从这里开始
 
 1. [动画索引](data/episodes.csv) 按电视版连续编号登记 45 集。已建立篇章索引，逐集内容尚待核对。

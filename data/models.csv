@@ -3,3 +3,9 @@ M01,中岛阳子,角色,XL,https://pixai.art/ja/model/1889928655690602462,未确
 M02,祥琼,角色,XL,https://pixai.art/ja/model/1885601185286156751,未确认,未测试
 M03,Akihiro Yamada 12 Kingdom,插画风格,SDXL,https://pixai.art/zh/model/1825357621050102572,未确认,未测试
 M04,Akihiro Yamada / 十二国记与翼神传说,混合作品风格,Illustrious XL,https://pixai.art/en/model/1872004212937686485/1872004215160667654,未确认,未测试
+M05,TripleView,三视图 LoRA,FLUX.2 Klein 9B,https://huggingface.co/Alissonerdx/CharacterSheet/blob/main/TripleView_klein9b_v1.safetensors,只链接原站,未测试
+M06,QuadView,三视图加面部特写 LoRA,FLUX.2 Klein 9B,https://huggingface.co/Alissonerdx/CharacterSheet/blob/main/QuadView_klein9b_v1.safetensors,只链接原站,未测试
+M07,DynamicCharacterSheet,表情与动态设定实验 LoRA,Krea 2,https://huggingface.co/Alissonerdx/CharacterSheet/blob/main/DynamicCharacterSheet_krea2_v1.safetensors,只链接原站,未测试
+M08,ControlNet Union,姿态及线稿控制,SDXL,https://huggingface.co/xinsir/controlnet-union-sdxl-1.0/blob/main/diffusion_pytorch_model.safetensors,只链接原站,未测试
+M09,Animagine XL 3.1,动漫底模,SDXL,https://huggingface.co/cagliostrolab/animagine-xl-3.1/blob/main/animagine-xl-3.1.safetensors,只链接原站,未测试
+M10,Anime Lineart FP16,动画线稿控制,SD 1.5,https://huggingface.co/lllyasviel/control_v11p_sd15s2_lineart_anime/blob/main/diffusion_pytorch_model.fp16.safetensors,只链接原站,未测试
