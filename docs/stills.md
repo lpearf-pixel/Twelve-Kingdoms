@@ -1,25 +1,147 @@
-# 电视动画人物截图
+# 按角色查动画画面
 
-[珠晶](#珠晶) · [供麒](#供麒) · [中岛阳子](#中岛阳子) · [六太](#六太) · [大木铃](#大木铃) · [清秀](#清秀) · [祥琼](#祥琼)
+[庆国及庆国相关人物](#庆国及庆国相关人物) · [恭国与升山](#恭国与升山) · [戴国与蓬山](#戴国与蓬山) · [雁国](#雁国) · [蓬莱](#蓬莱) · [其他国家与使令](#其他国家与使令)
 
-[按集数与时间筛选](../data/tv-frames.csv) · [宫装三视图进度与配色](tv-frames.md) · [出版参考](portraits.md)
+[人物清单和候选集](../data/characters.csv) · [逐镜时间码](../data/tv-frames.csv) · [宫装三视图与色板](tv-frames.md) · [出版图册](portraits.md)
 
-Tubi S01，单集 25:11。集号链接打开来源页，时间取自播放器，精确到秒。部分截图裁去界面或保留人物局部，未重绘、补色或镜像。图片权利归原权利人。
+先按人物找图。每张图都可点击放大，集号链接打开 Tubi 正片，时间按该版播放器读到秒。部分画面裁去控件，只保留人物所在区域。图片权利归原权利人。
 
-珠晶的腰带可对照第 28 集 18:47 与 18:40。正面是宽结，背面是平带，两侧各有金环。两张均为在位宫装，升山装另查。供麒仅有一张站姿全身远景，尚无法判定严格朝向。
+**51 个角色档案中，21 人已有截图，26 人有候选集待截图，4 人先查出版资料。** 同框图按角色分别标注，31 个 JPG 对应 46 条图中人物记录。截到局部也会展示，完整三视图须同套衣装、站姿、头脚入画且方向可辨。
 
-## 珠晶
+候选集来自[第 1–13 集](https://www.mau2.com/anime/juunikokuki/casts)、[14–26 集](https://www.mau2.com/anime/juunikokuki/casts?page=2)、[27–39 集](https://www.mau2.com/anime/juunikokuki/casts?page=3)及[40–45 集](https://www.mau2.com/anime/juunikokuki/casts?page=4)的配音记录。仅用于找镜头，可能包含回顾或画外音。未列名也不能据此断言没有出镜。当前名单覆盖原图册人物并扩展到部分配角，仍可增加。
+
+## 庆国及庆国相关人物
+
+[中岛阳子](#中岛阳子) · [景麒](#景麒) · [乐俊](#乐俊) · [大木铃](#大木铃) · [祥琼](#祥琼) · [清秀](#清秀) · [远甫](#远甫) · [浩瀚](#浩瀚) · [桓魋](#桓魋) · [虎啸](#虎啸) · [夕晖](#夕晖) · [兰玉](#兰玉) · [桂桂](#桂桂) · [升纮](#升纮) · [呀峰](#呀峰) · [靖共](#靖共)
+
+### 中岛阳子
+
+景王，蓬莱出身 · 校服、行旅装、朝服分开  
+[返回庆国及庆国相关人物](#庆国及庆国相关人物)
 
 |画面|出处与可见范围|
 |---|---|
-|[![珠晶 偏正面站姿](../assets/stills/ep28/18-47.jpg)](../assets/stills/ep28/18-47.jpg)|[第 28 集](https://tubitv.com/tv-shows/556892/s01-e28-a-great-distance-in-the-wind-the-sky-at-dawn-pt-6) **18:47** · Z2805<br>**偏正面站姿**<br>冠至粉紫裙下缘。金色腰结与双环垂带清楚，鞋被前景挡住|
-|[![珠晶 左向托腮](../assets/stills/ep27/04-40.jpg)](../assets/stills/ep27/04-40.jpg)|[第 27 集](https://tubitv.com/tv-shows/556891/s01-e27-a-great-distance-in-the-wind-the-sky-at-dawn-pt-5) **04:40** · Z2703<br>**左向托腮**<br>右侧坐姿。看发髻、耳坠、白袖口和胸前绿坠|
-|[![珠晶 背面站姿](../assets/stills/ep28/18-40-shushou.jpg)](../assets/stills/ep28/18-40-shushou.jpg)|[第 28 集](https://tubitv.com/tv-shows/556892/s01-e28-a-great-distance-in-the-wind-the-sky-at-dawn-pt-6) **18:40** · Z2806<br>**背面站姿**<br>深灰背片镶白边，红色肩穗下接浅黄绿袖。腰后两对细带穿金环，头顶和脚出画|
-|[![珠晶 远景坐姿](../assets/stills/ep27/04-36.jpg)](../assets/stills/ep27/04-36.jpg)|[第 27 集](https://tubitv.com/tv-shows/556891/s01-e27-a-great-distance-in-the-wind-the-sky-at-dawn-pt-5) **04:36** · Z2701<br>**远景坐姿**<br>桌右坐姿，衣裙部分遮挡|
-|[![珠晶 斜正面说话](../assets/stills/ep27/03-49.jpg)](../assets/stills/ep27/03-49.jpg)|[第 27 集](https://tubitv.com/tv-shows/556891/s01-e27-a-great-distance-in-the-wind-the-sky-at-dawn-pt-5) **03:49** · Z2704<br>**斜正面说话**<br>金冠、红绳环和耳坠可见，观察立领和肩部层次|
-|[![珠晶 近正面抬手](../assets/stills/ep28/17-49.jpg)](../assets/stills/ep28/17-49.jpg)|[第 28 集](https://tubitv.com/tv-shows/556892/s01-e28-a-great-distance-in-the-wind-the-sky-at-dawn-pt-6) **17:49** · Z2801<br>**近正面抬手**<br>左侧冠饰、额发和颈圈可见，裁至领口|
+|[![中岛阳子 右向侧坐](../assets/stills/ep40/04-14.jpg)](../assets/stills/ep40/04-14.jpg)|[第 40 集](https://tubitv.com/tv-shows/556904/s01-e40-ally-of-the-moon) **04:14** · Y4001<br>**右向侧坐**<br>画面最左，黑金冠、红发、垂饰和白袖可见。画边截去后脑部分|
 
-## 供麒
+### 景麒
+
+庆国麒麟 · 人形长袍与麒麟形态分开  
+[返回庆国及庆国相关人物](#庆国及庆国相关人物)
+
+|画面|出处与可见范围|
+|---|---|
+|[![景麒 向右站立](../assets/stills/ep01/11-52.jpg)](../assets/stills/ep01/11-52.jpg)|[第 1 集](https://tubitv.com/tv-shows/556865/s01-e01-shadow-of-the-moon-sea-of-the-shadow-pt-1) **11:52** · TV01-02<br>**向右站立**<br>紫黑长衣、白色袖边与腰侧系绳，足部出画|
+|[![景麒 侧面屈膝](../assets/stills/ep01/12-24.jpg)](../assets/stills/ep01/12-24.jpg)|[第 1 集](https://tubitv.com/tv-shows/556865/s01-e01-shadow-of-the-moon-sea-of-the-shadow-pt-1) **12:24** · TV01-01<br>**侧面屈膝**<br>蓬莱教室。浅金长发盖住大半背部，膝下裁切|
+|[![景麒 偏正面](../assets/stills/ep01/19-02.jpg)](../assets/stills/ep01/19-02.jpg)|[第 1 集](https://tubitv.com/tv-shows/556865/s01-e01-shadow-of-the-moon-sea-of-the-shadow-pt-1) **19:02** · TV01-06<br>**偏正面**<br>右侧长发垂胸，白边斜襟。雨中光线偏暗|
+
+### 乐俊
+
+巧国出身的半兽，阳子的旅伴 · 鼠形、人形分别补全身  
+[返回庆国及庆国相关人物](#庆国及庆国相关人物)
+
+|画面|出处与可见范围|
+|---|---|
+|[![乐俊 鼠形仰头](../assets/stills/ep06/05-39.jpg)](../assets/stills/ep06/05-39.jpg)|[第 6 集](https://tubitv.com/tv-shows/556870/s01-e06-shadow-of-the-moon-sea-of-the-shadow-pt-6) **05:39** · TV06-07<br>**鼠形仰头**<br>灰色背毛、米白口鼻和粉灰耳内，右耳外缘出画。人形另查|
+
+### 大木铃
+
+铃，蓬莱出身 · 仙籍时期与旅装分开  
+[返回庆国及庆国相关人物](#庆国及庆国相关人物)
+
+|画面|出处与可见范围|
+|---|---|
+|[![大木铃 斜背](../assets/stills/ep28/06-16.jpg)](../assets/stills/ep28/06-16.jpg)|[第 28 集](https://tubitv.com/tv-shows/556892/s01-e28-a-great-distance-in-the-wind-the-sky-at-dawn-pt-6) **06:16** · S2801<br>**斜背**<br>低马尾绕灰色发绳，后颈露出浅色内领和粉色系带|
+
+### 祥琼
+
+芳国公主 · 公主装、恭国服役装和旅装分开  
+[返回庆国及庆国相关人物](#庆国及庆国相关人物)
+
+|画面|出处与可见范围|
+|---|---|
+|[![祥琼 右向低头](../assets/stills/ep27/03-00.jpg)](../assets/stills/ep27/03-00.jpg)|[第 27 集](https://tubitv.com/tv-shows/556891/s01-e27-a-great-distance-in-the-wind-the-sky-at-dawn-pt-5) **03:00** · X2701<br>**右向低头**<br>侧脸近特写。眉眼下压、露齿，适合核对表情|
+
+### 清秀
+
+铃的旅伴 · 马尾、领口与鞋履  
+[返回庆国及庆国相关人物](#庆国及庆国相关人物)
+
+|画面|出处与可见范围|
+|---|---|
+|[![清秀 左向侧面](../assets/stills/ep28/06-18.jpg)](../assets/stills/ep28/06-18.jpg)|[第 28 集](https://tubitv.com/tv-shows/556892/s01-e28-a-great-distance-in-the-wind-the-sky-at-dawn-pt-6) **06:18** · C2801<br>**左向侧面**<br>前景橙红马尾、灰色束发圈及雀斑清晰，身躯出画|
+
+### 远甫
+
+阳子的老师 · 常服、侧面与背面  
+待截图，先查第 24、28、29、32、33、34、39 集。
+
+### 浩瀚
+
+庆国官员 · 官服冠帽  
+待截图，先查第 39、40 集。
+
+### 桓魋
+
+庆国将领 · 人形、兽形与军装  
+待截图，先查第 33、34、35、36、37、38、39、40 集。
+
+### 虎啸
+
+夕晖之兄 · 旅店与起事时期  
+待截图，先查第 30、32、33、34、35、36、37、38、39 集。
+
+### 夕晖
+
+虎啸之弟 · 兄弟同框比例  
+待截图，先查第 30、32、33、34、35、36、37、38、39 集。
+
+### 兰玉
+
+里家人物 · 里家日常衣着  
+待截图，先查第 15、20、24、28、29、30、32、33、34 集。
+
+### 桂桂
+
+里家人物 · 儿童比例  
+待截图，先查第 15、20、24、28、29、30、32、33、34、39 集。
+
+### 升纮
+
+止水乡长 · 官服与车驾  
+待截图，先查第 30、31、32、33、34、36、37 集。
+
+### 呀峰
+
+和州侯 · 官服  
+待截图，先查第 24、33 集。
+
+### 靖共
+
+庆国官员 · 朝服  
+待截图，先查第 22、23、24、25、26、32、33、36、38、39 集。
+
+## 恭国与升山
+
+[珠晶](#珠晶) · [供麒](#供麒) · [顽丘](#顽丘) · [利广](#利广)
+
+### 珠晶
+
+供王 · 宫装正侧背与升山服分开  
+[返回恭国与升山](#恭国与升山)
+
+|画面|出处与可见范围|
+|---|---|
+|[![珠晶 斜正面说话](../assets/stills/ep27/03-49.jpg)](../assets/stills/ep27/03-49.jpg)|[第 27 集](https://tubitv.com/tv-shows/556891/s01-e27-a-great-distance-in-the-wind-the-sky-at-dawn-pt-5) **03:49** · Z2704<br>**斜正面说话**<br>金冠、红绳环和耳坠可见，观察立领和肩部层次|
+|[![珠晶 远景坐姿](../assets/stills/ep27/04-36.jpg)](../assets/stills/ep27/04-36.jpg)|[第 27 集](https://tubitv.com/tv-shows/556891/s01-e27-a-great-distance-in-the-wind-the-sky-at-dawn-pt-5) **04:36** · Z2701<br>**远景坐姿**<br>桌右坐姿，衣裙部分遮挡|
+|[![珠晶 左向托腮](../assets/stills/ep27/04-40.jpg)](../assets/stills/ep27/04-40.jpg)|[第 27 集](https://tubitv.com/tv-shows/556891/s01-e27-a-great-distance-in-the-wind-the-sky-at-dawn-pt-5) **04:40** · Z2703<br>**左向托腮**<br>右侧坐姿。看发髻、耳坠、白袖口和胸前绿坠|
+|[![珠晶 近正面抬手](../assets/stills/ep28/17-49.jpg)](../assets/stills/ep28/17-49.jpg)|[第 28 集](https://tubitv.com/tv-shows/556892/s01-e28-a-great-distance-in-the-wind-the-sky-at-dawn-pt-6) **17:49** · Z2801<br>**近正面抬手**<br>左侧冠饰、额发和颈圈可见，裁至领口|
+|[![珠晶 背面站姿](../assets/stills/ep28/18-40-shushou.jpg)](../assets/stills/ep28/18-40-shushou.jpg)|[第 28 集](https://tubitv.com/tv-shows/556892/s01-e28-a-great-distance-in-the-wind-the-sky-at-dawn-pt-6) **18:40** · Z2806<br>**背面站姿**<br>深灰背片镶白边，红色肩穗下接浅黄绿袖。腰后两对细带穿金环，头顶和脚出画|
+|[![珠晶 偏正面站姿](../assets/stills/ep28/18-47.jpg)](../assets/stills/ep28/18-47.jpg)|[第 28 集](https://tubitv.com/tv-shows/556892/s01-e28-a-great-distance-in-the-wind-the-sky-at-dawn-pt-6) **18:47** · Z2805<br>**偏正面站姿**<br>冠至粉紫裙下缘。金色腰结与双环垂带清楚，鞋被前景挡住|
+
+### 供麒
+
+恭国麒麟 · 正面、严格侧面、背面与兽形  
+[返回恭国与升山](#恭国与升山)
 
 |画面|出处与可见范围|
 |---|---|
@@ -28,32 +150,250 @@ Tubi S01，单集 25:11。集号链接打开来源页，时间取自播放器，
 |[![供麒 左向侧脸](../assets/stills/ep28/17-49.jpg)](../assets/stills/ep28/17-49.jpg)|[第 28 集](https://tubitv.com/tv-shows/556892/s01-e28-a-great-distance-in-the-wind-the-sky-at-dawn-pt-6) **17:49** · K2801<br>**左向侧脸**<br>右侧金发向后梳，脸颊有红痕。下颌出画|
 |[![供麒 屈膝姿态局部](../assets/stills/ep28/18-40-kyouki.jpg)](../assets/stills/ep28/18-40-kyouki.jpg)|[第 28 集](https://tubitv.com/tv-shows/556892/s01-e28-a-great-distance-in-the-wind-the-sky-at-dawn-pt-6) **18:40** · K2802<br>**屈膝姿态局部**<br>青绿色织物搭在头肩。截图仅保留上身，勿当作常服领片|
 
-## 中岛阳子
+### 顽丘
+
+朱氏，珠晶的升山旅伴 · 黄海旅装  
+配音表未定位到同名记录。[查出版图与原著线索](portraits.md) 。
+
+### 利广
+
+奏国二王子，升山途中相识 · 旅装和随行装备  
+配音表未定位到同名记录。[查出版图与原著线索](portraits.md) 。
+
+## 戴国与蓬山
+
+[泰麒](#泰麒) · [骁宗](#骁宗) · [李斋](#李斋) · [白汕子](#白汕子) · [蓉可](#蓉可) · [祯卫](#祯卫) · [玉叶](#玉叶) · [傲滥](#傲滥) · [阿选](#阿选)
+
+### 泰麒
+
+戴国麒麟 · 蓬莱学生、蓬山幼年和麒麟形态分别建档  
+[返回戴国与蓬山](#戴国与蓬山)
 
 |画面|出处与可见范围|
 |---|---|
-|[![中岛阳子 右向侧坐](../assets/stills/ep40/04-14.jpg)](../assets/stills/ep40/04-14.jpg)|[第 40 集](https://tubitv.com/tv-shows/556904/s01-e40-ally-of-the-moon) **04:14** · Y4001<br>**右向侧坐**<br>画面最左，黑金冠、红发、垂饰和白袖可见。画边截去后脑部分|
+|[![泰麒 幼年正面](../assets/stills/ep18/04-04.jpg)](../assets/stills/ep18/04-04.jpg)|[第 18 集](https://tubitv.com/tv-shows/556882/s01-e18-sea-of-the-wind-shore-of-the-labyrinth-pt-4) **04:04** · TV18-09<br>**幼年正面**<br>右侧黑发、灰白交领和金色双扣，前景遮住腰部|
+|[![泰麒 幼年背面](../assets/stills/ep18/18-45.jpg)](../assets/stills/ep18/18-45.jpg)|[第 18 集](https://tubitv.com/tv-shows/556882/s01-e18-sea-of-the-wind-shore-of-the-labyrinth-pt-4) **18:45** · TV18-14<br>**幼年背面**<br>黑发下露出金色圆徽，深色袖口有细金边。腰以下出画|
+|[![泰麒 幼年偏正面](../assets/stills/ep18/19-16.jpg)](../assets/stills/ep18/19-16.jpg)|[第 18 集](https://tubitv.com/tv-shows/556882/s01-e18-sea-of-the-wind-shore-of-the-labyrinth-pt-4) **19:16** · TV18-15<br>**幼年偏正面**<br>黑发中分，眼睛和嘴角可作微笑参考|
 
-## 六太
+### 骁宗
+
+戴国升山者，后为泰王 · 升山服、军装和王服  
+[返回戴国与蓬山](#戴国与蓬山)
+
+|画面|出处与可见范围|
+|---|---|
+|[![骁宗 正面上身](../assets/stills/ep18/11-35.jpg)](../assets/stills/ep18/11-35.jpg)|[第 18 集](https://tubitv.com/tv-shows/556882/s01-e18-sea-of-the-wind-shore-of-the-labyrinth-pt-4) **11:35** · TV18-13<br>**正面上身**<br>白发后束，两侧长鬓。青色内领外罩金边深袍|
+
+### 李斋
+
+戴国将军 · 升山装、骑装与铠甲  
+[返回戴国与蓬山](#戴国与蓬山)
+
+|画面|出处与可见范围|
+|---|---|
+|[![李斋 正面至腰](../assets/stills/ep18/20-05.jpg)](../assets/stills/ep18/20-05.jpg)|[第 18 集](https://tubitv.com/tv-shows/556882/s01-e18-sea-of-the-wind-shore-of-the-labyrinth-pt-4) **20:05** · TV18-16<br>**正面至腰**<br>红棕长发，青领紫衣、金色扣饰与深红腰带|
+
+### 白汕子
+
+泰麒的女怪 · 白发、兽身、四足与尾部  
+[返回戴国与蓬山](#戴国与蓬山)
+
+|画面|出处与可见范围|
+|---|---|
+|[![白汕子 斜正面](../assets/stills/ep18/04-04.jpg)](../assets/stills/ep18/04-04.jpg)|[第 18 集](https://tubitv.com/tv-shows/556882/s01-e18-sea-of-the-wind-shore-of-the-labyrinth-pt-4) **04:04** · TV18-08<br>**斜正面**<br>左侧白色长发，左下可见豹纹兽身，四足未入画|
+|[![白汕子 俯身近景](../assets/stills/ep18/11-45.jpg)](../assets/stills/ep18/11-45.jpg)|[第 18 集](https://tubitv.com/tv-shows/556882/s01-e18-sea-of-the-wind-shore-of-the-labyrinth-pt-4) **11:45** · TV18-10<br>**俯身近景**<br>左侧白发和青绿眼睛，前景遮面|
+
+### 蓉可
+
+照料泰麒的蓬山女仙 · 双环髻、花饰与披帛  
+[返回戴国与蓬山](#戴国与蓬山)
+
+|画面|出处与可见范围|
+|---|---|
+|[![蓉可 低头近景](../assets/stills/ep18/11-45.jpg)](../assets/stills/ep18/11-45.jpg)|[第 18 集](https://tubitv.com/tv-shows/556882/s01-e18-sea-of-the-wind-shore-of-the-labyrinth-pt-4) **11:45** · TV18-11<br>**低头近景**<br>右侧双鬓粉花、齐刘海和碧色衣领|
+|[![蓉可 正面](../assets/stills/ep18/16-45.jpg)](../assets/stills/ep18/16-45.jpg)|[第 18 集](https://tubitv.com/tv-shows/556882/s01-e18-sea-of-the-wind-shore-of-the-labyrinth-pt-4) **16:45** · TV18-12<br>**正面**<br>中间双环髻，浅青宽袖配白色披帛。下摆有遮挡|
+
+### 祯卫
+
+蓬山女仙 · 发髻、衣领与袖型  
+待截图，先查第 11、15、16、17、18、19、21 集。
+
+### 玉叶
+
+碧霞玄君 · 冠饰与礼服  
+待截图，先查第 3、5、7、8、15、17、18、20、21、22、24、27、28、33、39 集。
+
+### 傲滥
+
+泰麒的使令 · 兽身轮廓  
+待截图，先查第 19、21 集。
+
+### 阿选
+
+戴国将领 · 军装，优先查出版资料  
+配音表未定位到同名记录。[查出版图与原著线索](portraits.md) 。
+
+## 雁国
+
+[尚隆](#尚隆) · [六太](#六太) · [朱衡](#朱衡) · [帷湍](#帷湍) · [成笙](#成笙) · [更夜](#更夜) · [斡由](#斡由) · [骊媚](#骊媚)
+
+### 尚隆
+
+延王，小松尚隆 · 蓬莱时期与雁国服装分开  
+[返回雁国](#雁国)
+
+|画面|出处与可见范围|
+|---|---|
+|[![尚隆 偏正面](../assets/stills/ep41/21-06.jpg)](../assets/stills/ep41/21-06.jpg)|[第 41 集](https://tubitv.com/tv-shows/556905/s01-e41-sea-god-of-the-east-azure-sea-of-the-west-pt-1) **21:06** · TV41-25<br>**偏正面**<br>右侧红绳束发，白色高领和金色领边|
+|[![尚隆 左向站姿](../assets/stills/ep41/21-16.jpg)](../assets/stills/ep41/21-16.jpg)|[第 41 集](https://tubitv.com/tv-shows/556905/s01-e41-sea-god-of-the-east-azure-sea-of-the-west-pt-1) **21:16** · TV41-27<br>**左向站姿**<br>左起第二，深色长袍和长马尾，脚出画|
+|[![尚隆 斜背上身](../assets/stills/ep41/21-48.jpg)](../assets/stills/ep41/21-48.jpg)|[第 41 集](https://tubitv.com/tv-shows/556905/s01-e41-sea-god-of-the-east-azure-sea-of-the-west-pt-1) **21:48** · TV41-31<br>**斜背上身**<br>后脑红色系绳与金色回纹领边，发尾出画|
+
+### 六太
+
+延麒 · 幼年、常服和麒麟形态  
+[返回雁国](#雁国)
 
 |画面|出处与可见范围|
 |---|---|
 |[![六太 斜面仰视](../assets/stills/ep40/04-23.jpg)](../assets/stills/ep40/04-23.jpg)|[第 40 集](https://tubitv.com/tv-shows/556904/s01-e40-ally-of-the-moon) **04:23** · R4001<br>**斜面仰视**<br>金色发束向外翻，深蓝衣领镶白边|
 
-## 大木铃
+### 朱衡
+
+雁国文官 · 高冠、白巾及衣摆  
+[返回雁国](#雁国)
 
 |画面|出处与可见范围|
 |---|---|
-|[![大木铃 斜背](../assets/stills/ep28/06-16.jpg)](../assets/stills/ep28/06-16.jpg)|[第 28 集](https://tubitv.com/tv-shows/556892/s01-e28-a-great-distance-in-the-wind-the-sky-at-dawn-pt-6) **06:16** · S2801<br>**斜背**<br>低马尾绕灰色发绳，后颈露出浅色内领和粉色系带|
+|[![朱衡 侧后站姿](../assets/stills/ep41/03-49.jpg)](../assets/stills/ep41/03-49.jpg)|[第 41 集](https://tubitv.com/tv-shows/556905/s01-e41-sea-god-of-the-east-azure-sea-of-the-west-pt-1) **03:49** · TV41-17<br>**侧后站姿**<br>最左高冠白巾，紫灰外袍，椅背遮住部分下摆|
+|[![朱衡 右向侧脸](../assets/stills/ep41/06-16.jpg)](../assets/stills/ep41/06-16.jpg)|[第 41 集](https://tubitv.com/tv-shows/556905/s01-e41-sea-god-of-the-east-azure-sea-of-the-west-pt-1) **06:16** · TV41-20<br>**右向侧脸**<br>左侧高黑冠配白色垂巾，与帷湍的低冠对照|
+|[![朱衡 近正面](../assets/stills/ep41/21-16.jpg)](../assets/stills/ep41/21-16.jpg)|[第 41 集](https://tubitv.com/tv-shows/556905/s01-e41-sea-god-of-the-east-azure-sea-of-the-west-pt-1) **21:16** · TV41-29<br>**近正面**<br>右起第二，白巾垂至肩，暗色腰封|
 
-## 清秀
+### 帷湍
+
+雁国官员 · 低冠、垂绳和胡须  
+[返回雁国](#雁国)
 
 |画面|出处与可见范围|
 |---|---|
-|[![清秀 左向侧面](../assets/stills/ep28/06-18.jpg)](../assets/stills/ep28/06-18.jpg)|[第 28 集](https://tubitv.com/tv-shows/556892/s01-e28-a-great-distance-in-the-wind-the-sky-at-dawn-pt-6) **06:18** · C2801<br>**左向侧面**<br>前景橙红马尾、灰色束发圈及雀斑清晰，身躯出画|
+|[![帷湍 右向站姿](../assets/stills/ep41/03-49.jpg)](../assets/stills/ep41/03-49.jpg)|[第 41 集](https://tubitv.com/tv-shows/556905/s01-e41-sea-god-of-the-east-azure-sea-of-the-west-pt-1) **03:49** · TV41-18<br>**右向站姿**<br>中间灰紫外袍、浅绿内层与白褶下摆，鞋被衣摆挡住|
+|[![帷湍 右向侧脸](../assets/stills/ep41/06-16.jpg)](../assets/stills/ep41/06-16.jpg)|[第 41 集](https://tubitv.com/tv-shows/556905/s01-e41-sea-god-of-the-east-azure-sea-of-the-west-pt-1) **06:16** · TV41-21<br>**右向侧脸**<br>中间短须，低冠两侧垂红绳|
+|[![帷湍 左向侧身](../assets/stills/ep41/21-16.jpg)](../assets/stills/ep41/21-16.jpg)|[第 41 集](https://tubitv.com/tv-shows/556905/s01-e41-sea-god-of-the-east-azure-sea-of-the-west-pt-1) **21:16** · TV41-30<br>**左向侧身**<br>最右，灰紫外袍和白袖缘|
 
-## 祥琼
+### 成笙
+
+雁国武官 · 披肩、铠甲和护腿  
+[返回雁国](#雁国)
 
 |画面|出处与可见范围|
 |---|---|
-|[![祥琼 右向低头](../assets/stills/ep27/03-00.jpg)](../assets/stills/ep27/03-00.jpg)|[第 27 集](https://tubitv.com/tv-shows/556891/s01-e27-a-great-distance-in-the-wind-the-sky-at-dawn-pt-5) **03:00** · X2701<br>**右向低头**<br>侧脸近特写。眉眼下压、露齿，适合核对表情|
+|[![成笙 偏正面全身](../assets/stills/ep41/03-49.jpg)](../assets/stills/ep41/03-49.jpg)|[第 41 集](https://tubitv.com/tv-shows/556905/s01-e41-sea-god-of-the-east-azure-sea-of-the-west-pt-1) **03:49** · TV41-19<br>**偏正面全身**<br>右侧抱臂，赭黄披肩、深蓝护甲、护腿和靴子均可见。远景|
+|[![成笙 正面低头](../assets/stills/ep41/06-16.jpg)](../assets/stills/ep41/06-16.jpg)|[第 41 集](https://tubitv.com/tv-shows/556905/s01-e41-sea-god-of-the-east-azure-sea-of-the-west-pt-1) **06:16** · TV41-22<br>**正面低头**<br>右侧黑金小冠，赭黄披肩|
+|[![成笙 背面头部](../assets/stills/ep41/21-06.jpg)](../assets/stills/ep41/21-06.jpg)|[第 41 集](https://tubitv.com/tv-shows/556905/s01-e41-sea-god-of-the-east-azure-sea-of-the-west-pt-1) **21:06** · TV41-26<br>**背面头部**<br>左侧束髻和黑金小冠，后颈可见绿领|
+|[![成笙 背面至腰](../assets/stills/ep41/21-16.jpg)](../assets/stills/ep41/21-16.jpg)|[第 41 集](https://tubitv.com/tv-shows/556905/s01-e41-sea-god-of-the-east-azure-sea-of-the-west-pt-1) **21:16** · TV41-28<br>**背面至腰**<br>左侧赭黄披肩后缘呈尖角，腰下裁切|
+
+### 更夜
+
+与六太相识的少年 · 幼年与青年分开  
+[返回雁国](#雁国)
+
+|画面|出处与可见范围|
+|---|---|
+|[![更夜 幼年右侧面](../assets/stills/ep41/09-16.jpg)](../assets/stills/ep41/09-16.jpg)|[第 41 集](https://tubitv.com/tv-shows/556905/s01-e41-sea-god-of-the-east-azure-sea-of-the-west-pt-1) **09:16** · TV41-23<br>**幼年右侧面**<br>月下与妖魔同行。短发，浅色披布在肩头打结|
+|[![更夜 青年左侧面](../assets/stills/ep41/14-04.jpg)](../assets/stills/ep41/14-04.jpg)|[第 41 集](https://tubitv.com/tv-shows/556905/s01-e41-sea-god-of-the-east-azure-sea-of-the-west-pt-1) **14:04** · TV41-24<br>**青年左侧面**<br>深青发束起，额前碎发，灰褐外衣。与幼年分开使用|
+
+### 斡由
+
+元州人物 · 官服与冠饰  
+待截图，先查第 41、42、43、44 集。
+
+### 骊媚
+
+雁国女性角色 · 发饰与额饰  
+待截图，先查第 11、41、42 集。
+
+## 蓬莱
+
+[杉本优香](#杉本优香) · [浅野郁也](#浅野郁也) · [广濑](#广濑)
+
+### 杉本优香
+
+阳子的同学 · 水手服和异世界装束  
+[返回蓬莱](#蓬莱)
+
+|画面|出处与可见范围|
+|---|---|
+|[![杉本优香 俯身全身](../assets/stills/ep01/18-13.jpg)](../assets/stills/ep01/18-13.jpg)|[第 1 集](https://tubitv.com/tv-shows/556865/s01-e01-shadow-of-the-moon-sea-of-the-shadow-pt-1) **18:13** · TV01-03<br>**俯身全身**<br>左侧双手撑膝，深色百褶裙、白袜和黑鞋。雨夜远景，不能作直立比例|
+|[![杉本优香 斜背上身](../assets/stills/ep01/19-02.jpg)](../assets/stills/ep01/19-02.jpg)|[第 1 集](https://tubitv.com/tv-shows/556865/s01-e01-shadow-of-the-moon-sea-of-the-shadow-pt-1) **19:02** · TV01-05<br>**斜背上身**<br>左侧齐颈短发，水手服后领有白线|
+
+### 浅野郁也
+
+阳子的同学 · 校服和旅装  
+[返回蓬莱](#蓬莱)
+
+|画面|出处与可见范围|
+|---|---|
+|[![浅野郁也 坐姿全身](../assets/stills/ep01/18-13.jpg)](../assets/stills/ep01/18-13.jpg)|[第 1 集](https://tubitv.com/tv-shows/556865/s01-e01-shadow-of-the-moon-sea-of-the-shadow-pt-1) **18:13** · TV01-04<br>**坐姿全身**<br>中间向后支撑，外套敞开，双脚可见。远景|
+
+### 广濑
+
+《魔性之子》教师 · 先核出版图，勿用其他教师代替  
+配音表未定位到同名记录。[查出版图与原著线索](portraits.md) 。
+
+## 其他国家与使令
+
+[月溪](#月溪) · [仲鞑](#仲鞑) · [峰麟](#峰麟) · [梨耀](#梨耀) · [采王](#采王) · [采麒](#采麒) · [塙王](#塙王) · [塙麟](#塙麟) · [苍猿](#苍猿) · [班渠](#班渠) · [芥瑚](#芥瑚)
+
+### 月溪
+
+芳国人物 · 军装与朝服  
+待截图，先查第 23、26、40 集。
+
+### 仲鞑
+
+芳国前王 · 王服  
+待截图，先查第 23、25、40 集。
+
+### 峰麟
+
+芳国麒麟 · 人形和兽形  
+待截图，先查第 23 集。
+
+### 梨耀
+
+翠微君 · 发饰和常服  
+待截图，先查第 23、24、25、27 集。
+
+### 采王
+
+才国之王 · 朝服  
+待截图，先查第 26、27 集。
+
+### 采麒
+
+才国麒麟 · 人形和兽形  
+待截图，先查第 27 集。
+
+### 塙王
+
+巧国之王 · 朝服  
+待截图，先查第 3、4、5、6、8、12、13、14 集。
+
+### 塙麟
+
+巧国麒麟 · 人形和兽形  
+待截图，先查第 3、4、5、6、8、10、12、13、14 集。
+
+### 苍猿
+
+与水禺刀相关的幻象 · 面部与体态  
+待截图，先查第 1、3、4、5、6、7、12、14、23、30 集。
+
+### 班渠
+
+景麒使令 · 兽形  
+待截图，先查第 2、27、33、34、36、37、38 集。
+
+### 芥瑚
+
+景麒的女怪 · 兽形与面部  
+待截图，先查第 1、2 集。
