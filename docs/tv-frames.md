@@ -1,0 +1,45 @@
+# 珠晶与供麒的电视版宫装
+
+[人物图册](portraits.md) · [全部镜头 CSV](../data/tv-frames.csv) · [升山服装另查](tonan.md)
+
+先看第 27 集 04:36 的廊下远景判断供麒袍长，再看第 28 集 18:37 分辨鞋头与袍里。珠晶的腰结和两侧垂饰在第 28 集 18:47–18:48 最清楚。下摆被挡的部分可对照 18:43，仍不能推断鞋款。
+
+## 同套站姿三视图
+
+|角色|正面|严格侧面|背面|
+|---|---|---|---|
+|珠晶|Z2805 偏正，缺足|缺|Z2803 仅斜背上部|
+|供麒|K2702 局部，K2802 为跪姿|K2801 仅侧脸|缺|
+
+K2701 虽然全身入画，距离太远，暂不归入具体方向。两人均未集齐同版三视图。这里记录在位时的宫装，不能据此给《图南之翼》升山装定色。
+
+## 正片抽查
+
+Tubi S01 版，播放器显示全长 25:11。点击集号打开正片，再按播放器时间定位。时间精度为秒，未取得逐帧步进或帧号。未把时间轴预览当作正片。公开库只保存定位、观察和自制色板。
+
+|编号|集号|分秒|角色|构图|画面核对|
+|---|---|---|---|---|---|
+|K2701|[27](https://tubitv.com/tv-shows/556891/s01-e27-a-great-distance-in-the-wind-the-sky-at-dawn-pt-5)|04:36|供麒|站姿远景|头脚入画，站在桌左，长袍下露出双足。人物很小，朝向待核|
+|Z2701|[27](https://tubitv.com/tv-shows/556891/s01-e27-a-great-distance-in-the-wind-the-sky-at-dawn-pt-5)|04:36|珠晶|桌边坐姿|桌右，桌案挡住部分衣裙，勿据此计算站立身高|
+|K2702|[27](https://tubitv.com/tv-shows/556891/s01-e27-a-great-distance-in-the-wind-the-sky-at-dawn-pt-5)|05:22|供麒|正面局部|高领和灰青色门襟沿白细边展开，胸前可见三道金扣，下摆出画|
+|Z2702|[27](https://tubitv.com/tv-shows/556891/s01-e27-a-great-distance-in-the-wind-the-sky-at-dawn-pt-5)|05:22|珠晶|伸手局部|淡黄绿袖身与白袖口，手指伸至供麒身前|
+|Z2801|[28](https://tubitv.com/tv-shows/556892/s01-e28-a-great-distance-in-the-wind-the-sky-at-dawn-pt-6)|17:49|珠晶|近正面上身|金色冠饰，青绿串珠和金坠，白边深色外搭，肩部有酒红流苏|
+|K2801|[28](https://tubitv.com/tv-shows/556892/s01-e28-a-great-distance-in-the-wind-the-sky-at-dawn-pt-6)|17:49|供麒|左向侧脸|金发向后梳，发下部偏铜色，肩以下不全|
+|Z2802|[28](https://tubitv.com/tv-shows/556892/s01-e28-a-great-distance-in-the-wind-the-sky-at-dawn-pt-6)|17:53|珠晶|领口特写|淡紫粉立领镶白边，中央圆形扣饰，红色环绳垂穗|
+|Z2803|[28](https://tubitv.com/tv-shows/556892/s01-e28-a-great-distance-in-the-wind-the-sky-at-dawn-pt-6)|18:10|珠晶|俯拍斜背|画面左下可见发髻后方的红绳结、两条垂穗与白领，腰背不全|
+|K2802|[28](https://tubitv.com/tv-shows/556892/s01-e28-a-great-distance-in-the-wind-the-sky-at-dawn-pt-6)|18:37|供麒|单膝跪姿全景|头至落地袍摆入画，一只黑鞋露出浅灰鞋头，另一足藏于袍下。青绿织物搭在头肩上|
+|Z2804|[28](https://tubitv.com/tv-shows/556892/s01-e28-a-great-distance-in-the-wind-the-sky-at-dawn-pt-6)|18:43|珠晶|下摆局部|左缘粉紫裙层下露出白色长褶层，结合下一站姿辨认，足部不可见|
+|Z2805|[28](https://tubitv.com/tv-shows/556892/s01-e28-a-great-distance-in-the-wind-the-sky-at-dawn-pt-6)|18:47–18:48|珠晶|仰拍偏正站姿|头饰至粉紫裙下缘，宽金色腰结、两侧金环垂带清楚，前景遮挡，鞋未入画|
+
+## 服装配色
+
+![两人宫装目测色板](../assets/tv-palace.svg)
+
+[下载 GIMP 调色板](../assets/tv-palace.gpl)。按画面目测拟色，未做像素采样或白平衡校准。珠晶参考 Z2801、Z2804、Z2805，供麒参考 K2702、K2802。供麒头肩上临时覆盖的青绿织物仅限该镜，勿并入常服领片。袍身亮部偏紫灰，暗部接近黑色。
+
+## 其余两集的抽查范围
+
+- [第 26 集](https://tubitv.com/tv-shows/556890/s01-e26-a-great-distance-in-the-wind-the-sky-at-dawn-pt-4) 预览抽查 20:05、21:00、22:11、22:35、24:34。末尾已见片尾字幕。
+- [第 40 集](https://tubitv.com/tv-shows/556904/s01-e40-ally-of-the-moon) 预览抽查 04:19、12:22、19:51。未从这两集的抽查点确认目标全身，仍须复核其余时段。
+
+以上四集均未完成连续逐帧排查。未命中只指抽查点，不推断整集缺席。
