@@ -1,12 +1,14 @@
 # 按角色查动画画面
 
+[人物模型资产总览](character-assets.md) · [实测取色](../data/character-colors.csv)
+
 [庆国及庆国相关人物](#庆国及庆国相关人物) · [恭国与升山](#恭国与升山) · [戴国与蓬山](#戴国与蓬山) · [雁国](#雁国) · [蓬莱](#蓬莱) · [其他国家与使令](#其他国家与使令)
 
 [人物清单和候选集](../data/characters.csv) · [逐镜时间码](../data/tv-frames.csv) · [宫装三视图与色板](tv-frames.md) · [出版图册](portraits.md)
 
 先按人物找图。每张图都可点击放大，集号链接打开 Tubi 正片，时间按该版播放器读到秒。部分画面裁去控件，只保留人物所在区域。图片权利归原权利人。
 
-**51 个角色档案中，21 人已有截图，26 人有候选集待截图，4 人先查出版资料。** 同框图按角色分别标注，31 个 JPG 对应 46 条图中人物记录。截到局部也会展示，完整三视图须同套衣装、站姿、头脚入画且方向可辨。
+**51 个角色档案中，28 人已有截图，19 人有候选集待截图，4 人先查出版资料。** 同框图按角色分别标注，46 个 JPG 对应 62 条图中人物记录。截到局部也会展示，完整三视图须同套衣装、站姿、头脚入画且方向可辨。
 
 候选集来自[第 1–13 集](https://www.mau2.com/anime/juunikokuki/casts)、[14–26 集](https://www.mau2.com/anime/juunikokuki/casts?page=2)、[27–39 集](https://www.mau2.com/anime/juunikokuki/casts?page=3)及[40–45 集](https://www.mau2.com/anime/juunikokuki/casts?page=4)的配音记录。仅用于找镜头，可能包含回顾或画外音。未列名也不能据此断言没有出镜。当前名单覆盖原图册人物并扩展到部分配角，仍可增加。
 
@@ -21,6 +23,7 @@
 
 |画面|出处与可见范围|
 |---|---|
+|[![中岛阳子 束发近景](../assets/stills/ep30/19-04.jpg)](../assets/stills/ep30/19-04.jpg)|[第 30 集](https://tubitv.com/tv-shows/556894/s01-e30-a-great-distance-in-the-wind-the-sky-at-dawn-pt-8) **19:04** · M30-06<br>**束发近景**<br>红发挽髻，深绿束带，额发分束，前景手部遮挡|
 |[![中岛阳子 右向侧坐](../assets/stills/ep40/04-14.jpg)](../assets/stills/ep40/04-14.jpg)|[第 40 集](https://tubitv.com/tv-shows/556904/s01-e40-ally-of-the-moon) **04:14** · Y4001<br>**右向侧坐**<br>画面最左，黑金冠、红发、垂饰和白袖可见。画边截去后脑部分|
 
 ### 景麒
@@ -50,7 +53,9 @@
 
 |画面|出处与可见范围|
 |---|---|
+|[![大木铃 斜正面](../assets/stills/ep27/08-08.jpg)](../assets/stills/ep27/08-08.jpg)|[第 27 集](https://tubitv.com/tv-shows/556891/s01-e27-a-great-distance-in-the-wind-the-sky-at-dawn-pt-5) **08:08** · M27-05<br>**斜正面**<br>长发披肩，深色交领内露白边。右侧裁切|
 |[![大木铃 斜背](../assets/stills/ep28/06-16.jpg)](../assets/stills/ep28/06-16.jpg)|[第 28 集](https://tubitv.com/tv-shows/556892/s01-e28-a-great-distance-in-the-wind-the-sky-at-dawn-pt-6) **06:16** · S2801<br>**斜背**<br>低马尾绕灰色发绳，后颈露出浅色内领和粉色系带|
+|[![大木铃 近正面](../assets/stills/ep34/15-07.jpg)](../assets/stills/ep34/15-07.jpg)|[第 34 集](https://tubitv.com/tv-shows/556898/s01-e34-a-great-distance-in-the-wind-the-sky-at-dawn-pt-11) **15:07** · M34-07<br>**近正面**<br>低束发与银灰发绳，眉心抬起，嘴微张|
 
 ### 祥琼
 
@@ -83,17 +88,31 @@
 ### 桓魋
 
 庆国将领 · 人形、兽形与军装  
-待截图，先查第 33、34、35、36、37、38、39、40 集。
+[返回庆国及庆国相关人物](#庆国及庆国相关人物)
+
+|画面|出处与可见范围|
+|---|---|
+|[![桓魋 左侧面](../assets/stills/ep40/10-56.jpg)](../assets/stills/ep40/10-56.jpg)|[第 40 集](https://tubitv.com/tv-shows/556904/s01-e40-ally-of-the-moon) **10:56** · M40-12<br>**左侧面**<br>黑发束起，额前尖发束，耳廓和下颌清楚。冠顶裁切|
 
 ### 虎啸
 
 夕晖之兄 · 旅店与起事时期  
-待截图，先查第 30、32、33、34、35、36、37、38、39 集。
+[返回庆国及庆国相关人物](#庆国及庆国相关人物)
+
+|画面|出处与可见范围|
+|---|---|
+|[![虎啸 上身局部](../assets/stills/ep34/14-56.jpg)](../assets/stills/ep34/14-56.jpg)|[第 34 集](https://tubitv.com/tv-shows/556898/s01-e34-a-great-distance-in-the-wind-the-sky-at-dawn-pt-11) **14:56** · M34-10<br>**上身局部**<br>后方裸臂、橄榄褐无袖衣、浅黄领巾。脸部和下身出画|
+|[![虎啸 后颈与肩背](../assets/stills/ep34/15-12.jpg)](../assets/stills/ep34/15-12.jpg)|[第 34 集](https://tubitv.com/tv-shows/556898/s01-e34-a-great-distance-in-the-wind-the-sky-at-dawn-pt-11) **15:12** · M34-11<br>**后颈与肩背**<br>后脑白色系带垂至颈后，浅黄领巾横跨肩背|
 
 ### 夕晖
 
 虎啸之弟 · 兄弟同框比例  
-待截图，先查第 30、32、33、34、35、36、37、38、39 集。
+[返回庆国及庆国相关人物](#庆国及庆国相关人物)
+
+|画面|出处与可见范围|
+|---|---|
+|[![夕晖 右侧面](../assets/stills/ep34/14-56.jpg)](../assets/stills/ep34/14-56.jpg)|[第 34 集](https://tubitv.com/tv-shows/556898/s01-e34-a-great-distance-in-the-wind-the-sky-at-dawn-pt-11) **14:56** · M34-09<br>**右侧面**<br>中间黑发，浅蓝发带与淡黄领巾。可见侧脸和领结|
+|[![夕晖 右侧局部](../assets/stills/ep34/15-00.jpg)](../assets/stills/ep34/15-00.jpg)|[第 34 集](https://tubitv.com/tv-shows/556898/s01-e34-a-great-distance-in-the-wind-the-sky-at-dawn-pt-11) **15:00** · M34-08<br>**右侧局部**<br>浅蓝布包发髻，两条飘带下垂。鼻下出画|
 
 ### 兰玉
 
@@ -346,12 +365,22 @@
 ### 月溪
 
 芳国人物 · 军装与朝服  
-待截图，先查第 23、26、40 集。
+[返回其他国家与使令](#其他国家与使令)
+
+|画面|出处与可见范围|
+|---|---|
+|[![月溪 右侧站姿](../assets/stills/ep40/11-40.jpg)](../assets/stills/ep40/11-40.jpg)|[第 40 集](https://tubitv.com/tv-shows/556904/s01-e40-ally-of-the-moon) **11:40** · M40-13<br>**右侧站姿**<br>灰黑披风、浅绿袍、深色束带和白色前幅。脚部出画|
+|[![月溪 转身全身](../assets/stills/ep40/11-57.jpg)](../assets/stills/ep40/11-57.jpg)|[第 40 集](https://tubitv.com/tv-shows/556904/s01-e40-ally-of-the-moon) **11:57** · M40-14<br>**转身全身**<br>左侧人物回头，发髻至鞋履入画，披风近地。远景斜向|
 
 ### 仲鞑
 
 芳国前王 · 王服  
-待截图，先查第 23、25、40 集。
+[返回其他国家与使令](#其他国家与使令)
+
+|画面|出处与可见范围|
+|---|---|
+|[![仲鞑 正面特写](../assets/stills/ep40/13-47.jpg)](../assets/stills/ep40/13-47.jpg)|[第 40 集](https://tubitv.com/tv-shows/556904/s01-e40-ally-of-the-moon) **13:47** · M40-16<br>**正面特写**<br>金色高冠、浓眉与连鬓胡须。回忆画面，冠顶被截|
+|[![仲鞑 朝服远景](../assets/stills/ep40/13-49.jpg)](../assets/stills/ep40/13-49.jpg)|[第 40 集](https://tubitv.com/tv-shows/556904/s01-e40-ally-of-the-moon) **13:49** · M40-15<br>**朝服远景**<br>画面右上。冠至袍摆可见，伸臂宽袖，逆光回忆镜头不宜定色|
 
 ### 峰麟
 
@@ -361,14 +390,26 @@
 ### 梨耀
 
 翠微君 · 发饰和常服  
-待截图，先查第 23、24、25、27 集。
+[返回其他国家与使令](#其他国家与使令)
+
+|画面|出处与可见范围|
+|---|---|
+|[![梨耀 低眉俯视](../assets/stills/ep27/08-51.jpg)](../assets/stills/ep27/08-51.jpg)|[第 27 集](https://tubitv.com/tv-shows/556891/s01-e27-a-great-distance-in-the-wind-the-sky-at-dawn-pt-5) **08:51** · M27-04<br>**低眉俯视**<br>细眉与眼尾上挑，低头时耳饰靠近颈侧|
+|[![梨耀 偏正面](../assets/stills/ep27/09-41.jpg)](../assets/stills/ep27/09-41.jpg)|[第 27 集](https://tubitv.com/tv-shows/556891/s01-e27-a-great-distance-in-the-wind-the-sky-at-dawn-pt-5) **09:41** · M27-03<br>**偏正面**<br>高髻两侧有深粉花饰，双金簪横穿，耳环下垂长坠。高髻上缘出画|
 
 ### 采王
 
 才国之王 · 朝服  
-待截图，先查第 26、27 集。
+[返回其他国家与使令](#其他国家与使令)
+
+|画面|出处与可见范围|
+|---|---|
+|[![采王 正面特写](../assets/stills/ep27/08-56.jpg)](../assets/stills/ep27/08-56.jpg)|[第 27 集](https://tubitv.com/tv-shows/556891/s01-e27-a-great-distance-in-the-wind-the-sky-at-dawn-pt-5) **08:56** · M27-01<br>**正面特写**<br>灰发后梳，双排青绿耳坠。眼睑下垂，嘴微张|
+|[![采王 正面至领口](../assets/stills/ep27/10-39.jpg)](../assets/stills/ep27/10-39.jpg)|[第 27 集](https://tubitv.com/tv-shows/556891/s01-e27-a-great-distance-in-the-wind-the-sky-at-dawn-pt-5) **10:39** · M27-02<br>**正面至领口**<br>金簪、灰发、垂珠、蓝灰领边和金色滚边。可与低眉表情对照|
 
 ### 采麒
+
+画集索引作采麟（揺籃）。
 
 才国麒麟 · 人形和兽形  
 待截图，先查第 27 集。

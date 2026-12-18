@@ -2,6 +2,8 @@
 
 2026-12-18 · [筛选 18 个版本](../data/view-coverage.csv) · [模型文件表](../data/model-files.csv)
 
+[人物模型资产总览](character-assets.md) · [实测取色](../data/character-colors.csv)
+
 ## 怎样看页码
 
 页码来自 [S1 大阪展第三方清单](https://yamadakawaraban.ninja-web.net/TVanimationTwelveKingdomsCharacterBlueprintList_osaka20240502.pdf)，对应 [新潮社《十二国記》アニメ設定画集](https://www.shinchosha.co.jp/book/335934/) 的纸本页。a、b 沿用清单的同页分项。另列的 AG 编号对应另一本动画指南。新潮社的[展览公告](https://www.shinchosha.co.jp/12kokuki/log/167.html)可核对展览背景，未逐页背书。可交叉查阅[出版社试读](https://www.shinchosha.co.jp/book/335934/preview/)、[画集翻拍书评](https://halcyonrealms.com/books/twelve-kingdoms-anime-settei-art-book-review/)与[旧版指南结构介绍](https://iroha48.com/nhk/etc/12koku.html)。
