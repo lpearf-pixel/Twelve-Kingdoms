@@ -515,6 +515,58 @@
       "date": "2026-12-19"
     },
     {
+      "id": "DVD007-C001",
+      "work": "月之影 影之海 2",
+      "type": "DVD 封绘",
+      "notes": "动画设定画集 7 页，姬路展目 190。右下红发，侧脸朝左，俯身与刀身同框，难辨完整衣层。未见完整双鞋或四足。",
+      "source": "https://www.suruga-ya.jp/product/detail/128007817",
+      "image": "https://cdn.suruga-ya.jp/database/pics_webp/game/128007817.jpg.webp",
+      "status": "出版色，已看包装缩图，非正片",
+      "date": "2026-12-20"
+    },
+    {
+      "id": "DVD008-C001",
+      "work": "月之影 影之海 3",
+      "type": "DVD 封绘",
+      "notes": "动画设定画集 8 页，姬路展目 191。行旅中动态持剑，长发后束、长袖、腰间浅色系布与深色长裤。弯腰屈腿，脚部不完整，不能作平视侧身。未见完整双鞋或四足。",
+      "source": "https://www.suruga-ya.jp/kaitori/kaitori_detail/128008022",
+      "image": "https://cdn.suruga-ya.jp/pics_webp/boxart_m/128008022m.jpg.webp",
+      "status": "出版色，已看包装缩图，非正片",
+      "date": "2026-12-20",
+      "variant": "journey"
+    },
+    {
+      "id": "DVD002-C001",
+      "work": "月之影 影之海 5",
+      "type": "DVD 封绘",
+      "notes": "动画设定画集 2 页，姬路展目 193。下方正面红发、白色宽袖和深色束腰，手握剑。不能作初敕朝服。未见完整双鞋或四足。",
+      "source": "https://www.suruga-ya.jp/product/detail/128008488",
+      "image": "https://cdn.suruga-ya.jp/database/pics_webp/game/128008488.jpg.webp",
+      "status": "出版色，已看包装缩图，非正片",
+      "date": "2026-12-20"
+    },
+    {
+      "id": "DVD014-C001",
+      "work": "风之万里 黎明之空 2",
+      "type": "DVD 封绘",
+      "notes": "动画设定画集 14 页，姬路展目 254。前景束发，浅色上衣，执剑转身，片名遮挡下身，服装时期待核。未见完整双鞋或四足。",
+      "source": "https://www.suruga-ya.jp/product/detail/128009448",
+      "image": "https://cdn.suruga-ya.jp/database/pics_webp/game/128009448.jpg.webp",
+      "status": "出版色，已看包装缩图，非正片",
+      "date": "2026-12-20"
+    },
+    {
+      "id": "DVD018-C001",
+      "work": "风之万里 黎明之空 6",
+      "type": "DVD 封绘",
+      "notes": "动画设定画集 18 页，姬路展目 258。上方高束发，侧脸朝右，肩甲与护臂可辨，俯身骑乘。不可作初敕或冠服。未见完整双鞋或四足。",
+      "source": "https://www.suruga-ya.jp/product/detail/128010221",
+      "image": "https://cdn.suruga-ya.jp/database/pics_webp/game/128010221.jpg.webp",
+      "status": "出版色，已看包装缩图，非正片",
+      "date": "2026-12-20",
+      "variant": "armor"
+    },
+    {
       "id": "BOOK2",
       "work": "月之影 影之海",
       "type": "卷封",
@@ -756,7 +808,7 @@
     44,
     45
   ],
-  "artbook_pages": "校服29、30ab，袍31，武装45",
+  "artbook_pages": "校服29、30ab，袍31，武装45，DVD 封绘 7，DVD 封绘 8，DVD 封绘 2，DVD 封绘 14，DVD 封绘 18",
   "turnaround": "未核齐",
   "missing": "行旅装严格侧背、初敕朝服含鞋站姿与侧背",
   "production_ready": false,

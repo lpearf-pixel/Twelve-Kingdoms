@@ -4,7 +4,7 @@
 
 元州人物　｜　雁国　｜　检索名 元斡由
 
-**0 张电视画面**　官服与冠饰。画集查页 92。待补 首张可辨认正片图。
+**0 张电视画面**　官服与冠饰。画集查页 92，DVD 封绘 20。待补 首张可辨认正片图。
 
 暂无电视截图。候选集号仅作检索线索。
 
@@ -33,5 +33,9 @@ AC14524 · 近正面 · 遮足 · 项目已采纳（yuan）　赤褐宽袖，金
 ![BOX4 外盒 发行方包装缩图](https://www.nbcuni.co.jp/rondorobe/anime/blu-ray/12kokuki/images/jacket4.png)
 
 [BX4-C036 BOX4 外盒 · 发行方包装缩图](https://www.nbcuni.co.jp/rondorobe/anime/blu-ray/12kokuki/)　第126页展目列名。可见部分群像，不能从此缩图确认斡由位置。 · [已核商品图，人物依展目](https://www.nbcuni.co.jp/rondorobe/anime/blu-ray/12kokuki/images/jacket4.png)
+
+![东之海神 西之沧海 2 DVD 封绘](https://cdn.suruga-ya.jp/database/pics_webp/game/128010899.jpg.webp)
+
+[DVD020-C036 东之海神 西之沧海 2 · DVD 封绘](https://www.suruga-ya.jp/product/detail/128010899)　动画设定画集 20 页，姬路展目 292。背景左向侧脸，长发后束，浅紫衣领，肩部以下被前景遮挡。未见完整双鞋或四足。 · [出版色，已看包装缩图，非正片](https://cdn.suruga-ya.jp/database/pics_webp/game/128010899.jpg.webp)
 
 候选集号　41 42 43 44

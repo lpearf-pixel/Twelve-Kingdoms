@@ -220,7 +220,7 @@ for name, group, alt, role, focus, episodes, *_ in people:
     if pub:
         md.append('## 出版图与辅助线索 · 外链可能失效')
         for p in pub:
-            if p['id'].startswith(('P','BOOK','BX')) or p['id']=='Z01':
+            if p['id'].startswith(('P','BOOK','BX','DVD')) or p['id']=='Z01':
                 md.append(f"![{p['work']} {p['type']}]({p['image']})")
             md.append(f"[{p['id']} {p['work']} · {p['type']}]({p['source']})　{p['notes']} · [{p['status']}]({p['image']})")
     md.append('候选集号　' + (episodes or '待查'))

@@ -4,7 +4,7 @@
 
 戴国麒麟　｜　戴国与蓬山　｜　检索名 高里要
 
-**3 张电视画面**　蓬莱学生、蓬山幼年、回戴和麒麟形态分别建档。画集查页 高里要60、61，幼年62、63，白银卷1封面（青阳之曲 28）。待补 同装全身正侧背核验。
+**3 张电视画面**　蓬莱学生、蓬山幼年、回戴和麒麟形态分别建档。画集查页 高里要60、61，幼年62、63，白银卷1封面（青阳之曲 28），DVD 封绘 10，DVD 封绘 11，DVD 封绘 12。待补 同装全身正侧背核验。
 
 ![第 18 集 04:04 · 幼年正面](../../assets/stills/ep18/04-04.jpg)
 
@@ -121,6 +121,18 @@ AC14550 · 正面 · 见鞋 · 项目已采纳（child）　蓬山幼年，黑�
 ![白銀の墟 玄の月（一） 新潮文库卷封](https://www.shinchosha.co.jp/12kokuki/img/common/book/124062/pc_book.png)
 
 [BOOK10 白銀の墟 玄の月（一） · 新潮文库卷封](https://www.shinchosha.co.jp/12kokuki/series/10.html)　姬路展目 160。回戴寻王。向画面左侧的侧脸，黑色长发向右飘，深色衣领。仅头肩，未见鞋。 · [出版色，已核缩略图](https://www.shinchosha.co.jp/12kokuki/img/common/book/124062/pc_book.png)
+
+![风之海 迷宫之岸 1 DVD 封绘](https://cdn.suruga-ya.jp/database/pics_webp/game/128008664.jpg.webp)
+
+[DVD010-C021 风之海 迷宫之岸 1 · DVD 封绘](https://www.suruga-ya.jp/product/detail/128008664)　动画设定画集 10 页，姬路展目 236。幼年仰视，双手交叠，深色外层与白色袖口，腰以下不可辨。未见完整双鞋或四足。 · [出版色，已看包装缩图，非正片](https://cdn.suruga-ya.jp/database/pics_webp/game/128008664.jpg.webp)
+
+![风之海 迷宫之岸 2 DVD 封绘](https://cdn.suruga-ya.jp/database/pics_webp/game/128008837.jpg.webp)
+
+[DVD011-C021 风之海 迷宫之岸 2 · DVD 封绘](https://www.suruga-ya.jp/product/detail/128008837)　动画设定画集 11 页，姬路展目 237。左下黑发、闭眼，贴近骁宗胸前，身体被手臂遮挡。未见完整双鞋或四足。 · [出版色，已看包装缩图，非正片](https://cdn.suruga-ya.jp/database/pics_webp/game/128008837.jpg.webp)
+
+![月之影 影之海 转章 DVD 封绘](https://cdn.suruga-ya.jp/database/pics_webp/game/128009024.jpg.webp)
+
+[DVD012-C021 月之影 影之海 转章 · DVD 封绘](https://www.suruga-ya.jp/product/detail/128009024)　动画设定画集 12 页，姬路展目 238。上部黑麒麟，深色鬃毛与侧向头颈，身体和四足不全。未见完整双鞋或四足。 · [出版色，已看包装缩图，非正片](https://cdn.suruga-ya.jp/database/pics_webp/game/128009024.jpg.webp)
 
 ![风之海 迷宫之岸 卷封](https://www.shinchosha.co.jp/12kokuki/img/common/book/124054/pc_book.png)
 

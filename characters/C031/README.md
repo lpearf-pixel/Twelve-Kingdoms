@@ -4,7 +4,7 @@
 
 延麒　｜　雁国　｜　检索名 延麒六太、延麒
 
-**3 张电视画面**　幼年、常服和麒麟形态。画集查页 36、37，幼年89。待补 同装全身正侧背核验。
+**3 张电视画面**　幼年、常服和麒麟形态。画集查页 36、37，幼年89，DVD 封绘 12，DVD 封绘 19。待补 同装全身正侧背核验。
 
 ![第 40 集 04:23 · 斜面仰视](../../assets/stills/ep40/04-23.jpg)
 
@@ -81,6 +81,14 @@ AC14540 · 近正面 · 见鞋　人形金发束起，黑白袖层、系带与�
 ![BOX4 外盒 发行方包装缩图](https://www.nbcuni.co.jp/rondorobe/anime/blu-ray/12kokuki/images/jacket4.png)
 
 [BX4-C031 BOX4 外盒 · 发行方包装缩图](https://www.nbcuni.co.jp/rondorobe/anime/blu-ray/12kokuki/)　第126页展目列名。可见部分群像，不能从此缩图确认斡由位置。 · [已核商品图，人物依展目](https://www.nbcuni.co.jp/rondorobe/anime/blu-ray/12kokuki/images/jacket4.png)
+
+![月之影 影之海 转章 DVD 封绘](https://cdn.suruga-ya.jp/database/pics_webp/game/128009024.jpg.webp)
+
+[DVD012-C031 月之影 影之海 转章 · DVD 封绘](https://www.suruga-ya.jp/product/detail/128009024)　动画设定画集 12 页，姬路展目 238。左下短发人物，浅衣、向右抬头，未据构图判年代。未见完整双鞋或四足。 · [出版色，已看包装缩图，非正片](https://cdn.suruga-ya.jp/database/pics_webp/game/128009024.jpg.webp)
+
+![东之海神 西之沧海 1 DVD 封绘](https://cdn.suruga-ya.jp/pics_webp/boxart_m/128010747m.jpg.webp)
+
+[DVD019-C031 东之海神 西之沧海 1 · DVD 封绘](https://www.suruga-ya.jp/kaitori/kaitori_detail/128010747)　动画设定画集 19 页，姬路展目 291。右上金发少年侧向俯视，披红布，屈膝坐姿，脚被衣褶遮挡。未见完整双鞋或四足。 · [出版色，已看包装缩图，非正片](https://cdn.suruga-ya.jp/pics_webp/boxart_m/128010747m.jpg.webp)
 
 ![东之海神 西之沧海 卷封](https://www.shinchosha.co.jp/12kokuki/img/common/book/124055/pc_book.png)
 

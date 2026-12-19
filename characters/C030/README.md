@@ -4,7 +4,7 @@
 
 延王，小松尚隆　｜　雁国　｜　检索名 延王尚隆、小松尚隆
 
-**3 张电视画面**　蓬莱时期与雁国服装分开。画集查页 宫中34、35，蓬莱88。待补 同装全身正侧背核验。
+**3 张电视画面**　蓬莱时期与雁国服装分开。画集查页 宫中34、35，蓬莱88，DVD 封绘 20。待补 同装全身正侧背核验。
 
 ![第 41 集 21:06 · 偏正面](../../assets/stills/ep41/21-06.jpg)
 
@@ -69,6 +69,10 @@ AC14547 · 正面 · 遮足　深青王服，金色领缘和浅色褶摆，手�
 ![BOX4 外盒 发行方包装缩图](https://www.nbcuni.co.jp/rondorobe/anime/blu-ray/12kokuki/images/jacket4.png)
 
 [BX4-C030 BOX4 外盒 · 发行方包装缩图](https://www.nbcuni.co.jp/rondorobe/anime/blu-ray/12kokuki/)　第126页展目列名。可见部分群像，不能从此缩图确认斡由位置。 · [已核商品图，人物依展目](https://www.nbcuni.co.jp/rondorobe/anime/blu-ray/12kokuki/images/jacket4.png)
+
+![东之海神 西之沧海 2 DVD 封绘](https://cdn.suruga-ya.jp/database/pics_webp/game/128010899.jpg.webp)
+
+[DVD020-C030 东之海神 西之沧海 2 · DVD 封绘](https://www.suruga-ya.jp/product/detail/128010899)　动画设定画集 20 页，姬路展目 292。前景向右转头，长黑发、赭色外衣与浅色领缘，露出一侧肩臂。未见完整双鞋或四足。 · [出版色，已看包装缩图，非正片](https://cdn.suruga-ya.jp/database/pics_webp/game/128010899.jpg.webp)
 
 ![东之海神 西之沧海 卷封](https://www.shinchosha.co.jp/12kokuki/img/common/book/124055/pc_book.png)
 

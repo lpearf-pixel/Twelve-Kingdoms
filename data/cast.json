@@ -65,7 +65,8 @@
     "舒荣": "C063",
     "壁落人": "C064",
     "卖糖玉叶": "C065",
-    "微真": "C066"
+    "微真": "C066",
+    "黄铁": "C067"
   },
   "extra_colors": [],
   "aliases": {
@@ -999,13 +1000,42 @@
   ],
   "publication_variants": {
     "泰麒": {
-      "BOOK10": "return"
+      "BOOK10": "return",
+      "DVD010-C021": "child",
+      "DVD011-C021": "child",
+      "DVD012-C021": "beast"
     },
     "李斋": {
       "BOOK10V3-C023": "return"
     },
     "珠晶": {
       "Z01": "ascent"
+    },
+    "斡由": {
+      "DVD020-C036": "yuan"
+    },
+    "尚隆": {
+      "DVD020-C030": "early"
+    },
+    "中岛阳子": {
+      "DVD008-C001": "journey",
+      "DVD018-C001": "armor"
+    },
+    "乐俊": {
+      "DVD008-C003": "rat"
+    },
+    "景麒": {
+      "DVD002-C002": "beast",
+      "DVD018-C002": "beast"
+    },
+    "六太": {
+      "DVD019-C031": "yuan"
+    },
+    "更夜": {
+      "DVD019-C035": "child"
+    },
+    "天犬": {
+      "DVD019-C052": "child_companion"
     }
   }
 }

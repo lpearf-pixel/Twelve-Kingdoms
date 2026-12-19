@@ -4,7 +4,7 @@
 
 更夜幼年同行的妖魔　｜　雁国　｜　检索名 ろくた、大きいの、天犬ろくた
 
-**1 张电视画面**　喙、耳、斑纹与四足。画集查页 插画19，小说背封。待补 兽身全貌、四足及正背面。
+**1 张电视画面**　喙、耳、斑纹与四足。画集查页 插画19，小说背封，DVD 封绘 19。待补 兽身全貌、四足及正背面。
 
 ![第 41 集 09:16 · 右向头部侧面](../../assets/stills/ep41/09-16.jpg)
 
@@ -31,5 +31,11 @@
 [![dアニメストア 第 44 集 · DA44-C052](https://cs1.animestore.docomo.ne.jp/anime/1/12/96/dYyHew/044/AwJA6g/11296044_1_6.png?1427216400000)](https://animestore.docomo.ne.jp/animestore/cd_pc?partId=11296044)
 
 dアニメストア 第 44 集 · DA44-C052　右向侧面，足部未完整显示。左侧红紫毛、浅色斑纹及眼部，吻部受手掌遮挡。
+
+## 出版图与辅助线索 · 外链可能失效
+
+![东之海神 西之沧海 1 DVD 封绘](https://cdn.suruga-ya.jp/pics_webp/boxart_m/128010747m.jpg.webp)
+
+[DVD019-C052 东之海神 西之沧海 1 · DVD 封绘](https://www.suruga-ya.jp/kaitori/kaitori_detail/128010747)　动画设定画集 19 页，姬路展目 291。下方蜷卧，长喙朝左，紫红色斑纹，四足不全。未见完整双鞋或四足。 · [出版色，已看包装缩图，非正片](https://cdn.suruga-ya.jp/pics_webp/boxart_m/128010747m.jpg.webp)
 
 候选集号　41 44

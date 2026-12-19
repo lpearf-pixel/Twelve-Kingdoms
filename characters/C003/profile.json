@@ -114,6 +114,17 @@
       "image": "https://www.nbcuni.co.jp/rondorobe/anime/blu-ray/12kokuki/images/jacket4.png",
       "status": "已核商品图，人物依展目",
       "date": "2026-12-19"
+    },
+    {
+      "id": "DVD008-C003",
+      "work": "月之影 影之海 3",
+      "type": "DVD 封绘",
+      "notes": "动画设定画集 8 页，姬路展目 191。左下鼠形，仰头，颈部有系带，身体局部被标题挡住。未见完整双鞋或四足。",
+      "source": "https://www.suruga-ya.jp/kaitori/kaitori_detail/128008022",
+      "image": "https://cdn.suruga-ya.jp/pics_webp/boxart_m/128008022m.jpg.webp",
+      "status": "出版色，已看包装缩图，非正片",
+      "date": "2026-12-20",
+      "variant": "rat"
     }
   ],
   "relations": [
@@ -173,7 +184,7 @@
     43,
     45
   ],
-  "artbook_pages": "鼠形50、51，人形52",
+  "artbook_pages": "鼠形50、51，人形52，DVD 封绘 8",
   "turnaround": "未核齐",
   "missing": "同装全身正侧背核验",
   "production_ready": false,

@@ -19,13 +19,16 @@ if args.variant:
     designs = [s for s in p.get('design_references', [])
                if s.get('project_approved') and s['variant'] == args.variant]
     publications = [s for s in p['publications'] if s.get('variant') == args.variant]
+    previews = [s for s in p.get('episode_images', []) if s.get('variant') == args.variant]
     keys = {s['id'] for s in frames}
     p = dict(id=cid, name=p['name'], variant=args.variant, frames=frames,
              colors=[c for c in p['colors'] if c['frame'] in keys],
-             production_ready=False, status='partial' if keys or designs else 'missing')
+             production_ready=False, status='partial' if keys or designs or previews else 'missing')
+    if previews:
+        p['episode_images'] = previews
     if publications:
         p['publications'] = publications
-        if not keys and not designs:
+        if not (keys or designs or previews):
             p['status'] = 'publication_only'
     if designs:
         p['design_references'] = designs

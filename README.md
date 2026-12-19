@@ -48,6 +48,12 @@
 
 [发行方包装参考与人物辨认限制](docs/portraits.md#蓝光包装参考)
 
+|斡由与尚隆|苍猿与阳子等人|阳子与乐俊|泰麒兽形与六太、景麒|
+|---|---|---|---|
+|[![东之海神 西之沧海 2](https://cdn.suruga-ya.jp/database/pics_webp/game/128010899.jpg.webp)](https://www.suruga-ya.jp/product/detail/128010899)|[![月之影 影之海 2](https://cdn.suruga-ya.jp/database/pics_webp/game/128007817.jpg.webp)](https://www.suruga-ya.jp/product/detail/128007817)|[![月之影 影之海 3](https://cdn.suruga-ya.jp/pics_webp/boxart_m/128008022m.jpg.webp)](https://www.suruga-ya.jp/kaitori/kaitori_detail/128008022)|[![月之影 影之海 转章](https://cdn.suruga-ya.jp/database/pics_webp/game/128009024.jpg.webp)](https://www.suruga-ya.jp/product/detail/128009024)|
+
+[10 张动画 DVD 封绘与 24 条人物标注](docs/portraits.md#动画-dvd-封绘) · 出版色，独立于带时间码截图。
+
 ## [人物模型资产总览](docs/character-assets.md)
 
 [![新潮版下卷封面](https://www.shinchosha.co.jp/12kokuki/img/common/book/124053/pc_book.png)](https://www.shinchosha.co.jp/book/124053/)
@@ -60,11 +66,11 @@
 
 [白银四卷封面核对](docs/portraits.md#白银四卷封面) · 出版色，均未见鞋。
 
-66 个角色中 32 个已有电视动画截图。按角色查图、服装、表情、画集页码与实测配色。完整三视图仍待核验。
+67 个角色中 32 个已有电视动画截图。按角色查图、服装、表情、画集页码与实测配色。完整三视图仍待核验。
 
 ## [按人物查截图与缺图清单](docs/stills.md)
 
-[66 个角色档案与候选集](data/characters.csv) · [按时间查画面](data/tv-frames.csv)
+[67 个角色档案与候选集](data/characters.csv) · [按时间查画面](data/tv-frames.csv)
 
 |分组|已收录截图|待补图或核对片源|
 |---|---|---|
@@ -73,7 +79,7 @@
 |戴国与蓬山|[泰麒](docs/stills.md#泰麒) · [骁宗](docs/stills.md#骁宗) · [李斋](docs/stills.md#李斋) · [白汕子](docs/stills.md#白汕子) · [蓉可](docs/stills.md#蓉可) · [傲滥](docs/stills.md#傲滥)|祯卫、[玉叶（碧霞玄君）](characters/C027/)、[阿选（卷四封面）](characters/C029/)|
 |雁国|[尚隆](docs/stills.md#尚隆) · [六太](docs/stills.md#六太) · [朱衡](docs/stills.md#朱衡) · [帷湍](docs/stills.md#帷湍) · [成笙](docs/stills.md#成笙) · [更夜](docs/stills.md#更夜) · [天犬](docs/stills.md#天犬)|[斡由](characters/C036/)、[骊媚](characters/C037/)、[铭心](characters/C060/)、[元魁](characters/C061/)、[壁落人](characters/C064/)|
 |蓬莱|[杉本优香](docs/stills.md#杉本优香) · [浅野郁也](docs/stills.md#浅野郁也) · [渡边老师](docs/stills.md#渡边老师)|广濑、中岛正志、中岛律子|
-|其他国家与使令|[月溪](docs/stills.md#月溪) · [仲鞑](docs/stills.md#仲鞑) · [梨耀](docs/stills.md#梨耀) · [采王](docs/stills.md#采王)|峰麟、采麒、塙王、[塙麟](characters/C048/)（有配图）、[苍猿](characters/C049/)、班渠、[芥瑚](characters/C051/)（有配图）、骠骑、[达姐](characters/C057/)（有配图）、[佳花](characters/C058/)、[廉麟](characters/C059/)、[卖糖玉叶](characters/C065/)、[微真](characters/C066/)|
+|其他国家与使令|[月溪](docs/stills.md#月溪) · [仲鞑](docs/stills.md#仲鞑) · [梨耀](docs/stills.md#梨耀) · [采王](docs/stills.md#采王)|峰麟、采麒、塙王、[塙麟](characters/C048/)（有配图）、[苍猿](characters/C049/)、班渠、[芥瑚](characters/C051/)（有配图）、骠骑、[达姐](characters/C057/)（有配图）、[佳花](characters/C058/)、[廉麟](characters/C059/)、[卖糖玉叶](characters/C065/)、[微真](characters/C066/)、[黄铁](characters/C067/)|
 
 |景麒 · 01 集 11:52|李斋 · 18 集 20:05|雁国朝臣 · 41 集 03:49|
 |---|---|---|

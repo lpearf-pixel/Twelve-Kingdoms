@@ -4,7 +4,7 @@
 
 庆国麒麟　｜　庆国及庆国相关人物　｜　检索名 ケイキ
 
-**6 张电视画面**　人形长袍与麒麟形态分开。画集查页 常服46、32、33，兽形47。待补 同装全身正侧背核验。
+**6 张电视画面**　人形长袍与麒麟形态分开。画集查页 常服46、32、33，兽形47，DVD 封绘 2，DVD 封绘 12，DVD 封绘 14，DVD 封绘 18。待补 同装全身正侧背核验。
 
 ![第 1 集 11:52 · 向右站立](../../assets/stills/ep01/11-52.jpg)
 
@@ -95,5 +95,21 @@ AC14532 · 近正面 · 见鞋　人形，浅色长发，黑衣宽袖，裤脚�
 ![BOX2 外盒 发行方包装缩图](https://www.nbcuni.co.jp/rondorobe/anime/blu-ray/12kokuki/images/jacket2.png)
 
 [BX2-C002 BOX2 外盒 · 发行方包装缩图](https://www.nbcuni.co.jp/rondorobe/anime/blu-ray/12kokuki/)　第118页群像。幼年泰麒居中，不能代作回戴造型。展目列名不保证每人都在商品图可见。 · [已核商品图，人物依展目](https://www.nbcuni.co.jp/rondorobe/anime/blu-ray/12kokuki/images/jacket2.png)
+
+![月之影 影之海 5 DVD 封绘](https://cdn.suruga-ya.jp/database/pics_webp/game/128008488.jpg.webp)
+
+[DVD002-C002 月之影 影之海 5 · DVD 封绘](https://www.suruga-ya.jp/product/detail/128008488)　动画设定画集 2 页，姬路展目 193。上方兽形侧头、金鬃与前肢，身体被构图截断。未见完整双鞋或四足。 · [出版色，已看包装缩图，非正片](https://cdn.suruga-ya.jp/database/pics_webp/game/128008488.jpg.webp)
+
+![月之影 影之海 转章 DVD 封绘](https://cdn.suruga-ya.jp/database/pics_webp/game/128009024.jpg.webp)
+
+[DVD012-C002 月之影 影之海 转章 · DVD 封绘](https://www.suruga-ya.jp/product/detail/128009024)　动画设定画集 12 页，姬路展目 238。右下人形，浅色长发，深色衣层，头朝左。未见完整双鞋或四足。 · [出版色，已看包装缩图，非正片](https://cdn.suruga-ya.jp/database/pics_webp/game/128009024.jpg.webp)
+
+![风之万里 黎明之空 2 DVD 封绘](https://cdn.suruga-ya.jp/database/pics_webp/game/128009448.jpg.webp)
+
+[DVD014-C002 风之万里 黎明之空 2 · DVD 封绘](https://www.suruga-ya.jp/product/detail/128009448)　动画设定画集 14 页，姬路展目 254。后方人形侧脸，长发飘向画面右侧，浅色袍袖。未见完整双鞋或四足。 · [出版色，已看包装缩图，非正片](https://cdn.suruga-ya.jp/database/pics_webp/game/128009448.jpg.webp)
+
+![风之万里 黎明之空 6 DVD 封绘](https://cdn.suruga-ya.jp/database/pics_webp/game/128010221.jpg.webp)
+
+[DVD018-C002 风之万里 黎明之空 6 · DVD 封绘](https://www.suruga-ya.jp/product/detail/128010221)　动画设定画集 18 页，姬路展目 258。下方麒麟形，向右低头，浅色长鬃，后躯和四足未完整入画。未见完整双鞋或四足。 · [出版色，已看包装缩图，非正片](https://cdn.suruga-ya.jp/database/pics_webp/game/128010221.jpg.webp)
 
 候选集号　1 2 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 32 33 34 36 38 39

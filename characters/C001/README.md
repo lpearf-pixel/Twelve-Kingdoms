@@ -4,7 +4,7 @@
 
 景王，蓬莱出身　｜　庆国及庆国相关人物　｜　检索名 阳子、中嶋陽子、陽子、景王阳子、中島陽子
 
-**13 张电视画面**　校服、行旅装、朝服分开。画集查页 校服29、30ab，袍31，武装45。待补 行旅装严格侧背、初敕朝服含鞋站姿与侧背。
+**13 张电视画面**　校服、行旅装、朝服分开。画集查页 校服29、30ab，袍31，武装45，DVD 封绘 7，DVD 封绘 8，DVD 封绘 2，DVD 封绘 14，DVD 封绘 18。待补 行旅装严格侧背、初敕朝服含鞋站姿与侧背。
 
 ![第 6 集 21:34 · 正面全身](../../assets/stills/ep06/21-34.jpg)
 
@@ -253,6 +253,26 @@ AC14552 · 正面 · 见鞋 · 项目已采纳（school）　蓬莱校服，深�
 ![BOX4 外盒 发行方包装缩图](https://www.nbcuni.co.jp/rondorobe/anime/blu-ray/12kokuki/images/jacket4.png)
 
 [BX4-C001 BOX4 外盒 · 发行方包装缩图](https://www.nbcuni.co.jp/rondorobe/anime/blu-ray/12kokuki/)　第126页展目列名。可见部分群像，不能从此缩图确认斡由位置。 · [已核商品图，人物依展目](https://www.nbcuni.co.jp/rondorobe/anime/blu-ray/12kokuki/images/jacket4.png)
+
+![月之影 影之海 2 DVD 封绘](https://cdn.suruga-ya.jp/database/pics_webp/game/128007817.jpg.webp)
+
+[DVD007-C001 月之影 影之海 2 · DVD 封绘](https://www.suruga-ya.jp/product/detail/128007817)　动画设定画集 7 页，姬路展目 190。右下红发，侧脸朝左，俯身与刀身同框，难辨完整衣层。未见完整双鞋或四足。 · [出版色，已看包装缩图，非正片](https://cdn.suruga-ya.jp/database/pics_webp/game/128007817.jpg.webp)
+
+![月之影 影之海 3 DVD 封绘](https://cdn.suruga-ya.jp/pics_webp/boxart_m/128008022m.jpg.webp)
+
+[DVD008-C001 月之影 影之海 3 · DVD 封绘](https://www.suruga-ya.jp/kaitori/kaitori_detail/128008022)　动画设定画集 8 页，姬路展目 191。行旅中动态持剑，长发后束、长袖、腰间浅色系布与深色长裤。弯腰屈腿，脚部不完整，不能作平视侧身。未见完整双鞋或四足。 · [出版色，已看包装缩图，非正片](https://cdn.suruga-ya.jp/pics_webp/boxart_m/128008022m.jpg.webp)
+
+![月之影 影之海 5 DVD 封绘](https://cdn.suruga-ya.jp/database/pics_webp/game/128008488.jpg.webp)
+
+[DVD002-C001 月之影 影之海 5 · DVD 封绘](https://www.suruga-ya.jp/product/detail/128008488)　动画设定画集 2 页，姬路展目 193。下方正面红发、白色宽袖和深色束腰，手握剑。不能作初敕朝服。未见完整双鞋或四足。 · [出版色，已看包装缩图，非正片](https://cdn.suruga-ya.jp/database/pics_webp/game/128008488.jpg.webp)
+
+![风之万里 黎明之空 2 DVD 封绘](https://cdn.suruga-ya.jp/database/pics_webp/game/128009448.jpg.webp)
+
+[DVD014-C001 风之万里 黎明之空 2 · DVD 封绘](https://www.suruga-ya.jp/product/detail/128009448)　动画设定画集 14 页，姬路展目 254。前景束发，浅色上衣，执剑转身，片名遮挡下身，服装时期待核。未见完整双鞋或四足。 · [出版色，已看包装缩图，非正片](https://cdn.suruga-ya.jp/database/pics_webp/game/128009448.jpg.webp)
+
+![风之万里 黎明之空 6 DVD 封绘](https://cdn.suruga-ya.jp/database/pics_webp/game/128010221.jpg.webp)
+
+[DVD018-C001 风之万里 黎明之空 6 · DVD 封绘](https://www.suruga-ya.jp/product/detail/128010221)　动画设定画集 18 页，姬路展目 258。上方高束发，侧脸朝右，肩甲与护臂可辨，俯身骑乘。不可作初敕或冠服。未见完整双鞋或四足。 · [出版色，已看包装缩图，非正片](https://cdn.suruga-ya.jp/database/pics_webp/game/128010221.jpg.webp)
 
 ![月之影 影之海 卷封](https://www.shinchosha.co.jp/12kokuki/img/common/book/124052/pc_book.png)
 

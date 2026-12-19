@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "C067",
+  "name": "黄铁",
+  "aliases": [
+    "黄鉄",
+    "こうてつ"
+  ],
+  "group": "其他国家与使令",
+  "role": "旅艺人一行的成员",
+  "focus": "头巾、侧脸与旅装",
+  "variants": [],
+  "frames": [],
+  "colors": [],
+  "publications": [],
+  "relations": [],
+  "candidate_episodes": [
+    7,
+    8,
+    28
+  ],
+  "artbook_pages": "",
+  "turnaround": "未核齐",
+  "missing": "首张可辨认正片图",
+  "production_ready": false
+}

@@ -4,7 +4,7 @@
 
 与六太相识的少年　｜　雁国　｜　检索名 幼少の更夜、駁更夜、犬狼真君、犬狼神君
 
-**2 张电视画面**　幼年与青年分开。画集查页 幼年91，犬狼神君68、69。待补 同装全身正侧背核验。
+**2 张电视画面**　幼年与青年分开。画集查页 幼年91，犬狼神君68、69，DVD 封绘 19。待补 同装全身正侧背核验。
 
 ![第 41 集 09:16 · 幼年右侧面](../../assets/stills/ep41/09-16.jpg)
 
@@ -67,5 +67,9 @@ AC14534 · 近正面 · 见鞋　青年束发，浅蓝长衣与深腰带，单�
 ![BOX4 外盒 发行方包装缩图](https://www.nbcuni.co.jp/rondorobe/anime/blu-ray/12kokuki/images/jacket4.png)
 
 [BX4-C035 BOX4 外盒 · 发行方包装缩图](https://www.nbcuni.co.jp/rondorobe/anime/blu-ray/12kokuki/)　第126页展目列名。可见部分群像，不能从此缩图确认斡由位置。 · [已核商品图，人物依展目](https://www.nbcuni.co.jp/rondorobe/anime/blu-ray/12kokuki/images/jacket4.png)
+
+![东之海神 西之沧海 1 DVD 封绘](https://cdn.suruga-ya.jp/pics_webp/boxart_m/128010747m.jpg.webp)
+
+[DVD019-C035 东之海神 西之沧海 1 · DVD 封绘](https://www.suruga-ya.jp/kaitori/kaitori_detail/128010747)　动画设定画集 19 页，姬路展目 291。左下短发幼年，白色上衣与深色下装，屈腿，足部与天犬重叠。未见完整双鞋或四足。 · [出版色，已看包装缩图，非正片](https://cdn.suruga-ya.jp/pics_webp/boxart_m/128010747m.jpg.webp)
 
 候选集号　16 17 19 41 42 43 44

@@ -22,3 +22,9 @@
 |---|---|---|
 |R065 · 卖糖玉叶|![候选少女](https://renote.net/files/blobs/proxy/eyJfcmFpbHMiOnsiZGF0YSI6MTAxMzcwLCJwdXIiOiJibG9iX2lkIn19--596a2010aee6dac8b46246c66fb36d8066eea62e/5ed2dc77846c2d9fd699f9c5e66efbbe.png)|双髻、额饰及红衣是否对应金田朋子配音的卖糖少女？署名「玉葉」另有同名角色。|
 |R066 · 微真|![候选微真](https://renote.net/files/blobs/proxy/eyJfcmFpbHMiOnsiZGF0YSI6MTIwMDI2LCJwdXIiOiJibG9iX2lkIn19--09907630080446cd610ad533ba843f2784d83b5f/3431167ddf627ee36e6f970ec9d31baf.png)|盘髻、浅色衣领的女性是否为微真？图中没有母女同框或场景标记。|
+
+## 旅艺人黄铁待核
+
+[![R067 黄铁候选图](https://renote.net/files/blobs/proxy/eyJfcmFpbHMiOnsiZGF0YSI6MTIwMDI1LCJwdXIiOiJibG9iX2lkIn19--ffa3ed806337b798f99f852ec77aecc98be461f0/7171d58d6dc7a0a6d83412af4a2e1b5d.png)](https://renote.net/articles/9630/page/3)
+
+R067 · [RENOTE 黄鉄条目](https://renote.net/articles/9630/page/3) 标注来自 NeoApo。戴深色头巾的男性侧脸，仅见头肩，无原集时间码。尚不能凭此图核实是黄铁本人，暂不纳入 [C067](../characters/C067/) 可用造型。

@@ -4,7 +4,7 @@
 
 阳子的同学　｜　蓬莱　｜　检索名 杉本優香
 
-**2 张电视画面**　水手服和异世界装束。画集查页 38。待补 同装全身正侧背核验。
+**2 张电视画面**　水手服和异世界装束。画集查页 38，DVD 封绘 7。待补 同装全身正侧背核验。
 
 ![第 1 集 18:13 · 俯身全身](../../assets/stills/ep01/18-13.jpg)
 
@@ -51,5 +51,9 @@ AC14553 · 斜正 · 见鞋　蓬莱水手服、百褶裙和白袜，单手扶�
 ![BOX1 外盒 发行方包装缩图](https://www.nbcuni.co.jp/rondorobe/anime/blu-ray/12kokuki/images/jacket1.png)
 
 [BX1-C038 BOX1 外盒 · 发行方包装缩图](https://www.nbcuni.co.jp/rondorobe/anime/blu-ray/12kokuki/)　第114页展目列名。商品图仅展示盒面与书脊，未确认每位角色的位置。 · [已核商品图，人物依展目](https://www.nbcuni.co.jp/rondorobe/anime/blu-ray/12kokuki/images/jacket1.png)
+
+![月之影 影之海 2 DVD 封绘](https://cdn.suruga-ya.jp/database/pics_webp/game/128007817.jpg.webp)
+
+[DVD007-C038 月之影 影之海 2 · DVD 封绘](https://www.suruga-ya.jp/product/detail/128007817)　动画设定画集 7 页，姬路展目 190。左下低头，深发、浅色上衣，身体被前景遮挡。未见完整双鞋或四足。 · [出版色，已看包装缩图，非正片](https://cdn.suruga-ya.jp/database/pics_webp/game/128007817.jpg.webp)
 
 候选集号　1 2 3 4 5 6 7 8 9 10 12 13 14 15 20 21

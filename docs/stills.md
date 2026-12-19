@@ -12,7 +12,7 @@
 
 先按人物找图。每张图都可点击放大，集号链接打开 Tubi 正片，时间按该版播放器读到秒，采集与读数有短暂时差，复查可前后找约 2 秒。部分画面裁去控件，只保留人物所在区域。图片权利归原权利人。
 
-**66 个角色档案中，32 个已有截图，30 个有候选集待截图，4 个先查出版资料。** 同框图按角色分别标注，66 个 JPG 对应 99 条图中人物记录。截到局部也会展示，完整三视图须同套衣装、站姿、头脚入画且方向可辨。
+**67 个角色档案中，32 个已有截图，31 个有候选集待截图，4 个先查出版资料。** 同框图按角色分别标注，66 个 JPG 对应 99 条图中人物记录。截到局部也会展示，完整三视图须同套衣装、站姿、头脚入画且方向可辨。
 
 候选集来自[第 1–13 集](https://www.mau2.com/anime/juunikokuki/casts)、[14–26 集](https://www.mau2.com/anime/juunikokuki/casts?page=2)、[27–39 集](https://www.mau2.com/anime/juunikokuki/casts?page=3)及[40–45 集](https://www.mau2.com/anime/juunikokuki/casts?page=4)的配音记录。仅用于找镜头，可能包含回顾或画外音。未列名也不能据此断言没有出镜。当前名单覆盖原图册人物并扩展到部分配角，仍可增加。
 
@@ -406,6 +406,10 @@ BOOK10V4-C029 · 白銀の墟 玄の月（四） · 出版色。向画面右侧�
 
 ### 斡由
 
+[![东之海神 西之沧海 2](https://cdn.suruga-ya.jp/database/pics_webp/game/128010899.jpg.webp)](https://www.suruga-ya.jp/product/detail/128010899)
+
+DVD020-C036 · DVD 封绘，出版色。动画设定画集 20 页，姬路展目 292。背景左向侧脸，长发后束，浅紫衣领，肩部以下被前景遮挡。未见完整双鞋或四足。无正片时间码。
+
 [AC14524 · 已采纳的第三方造型](../characters/C036/)，遮足，未核正片。
 
 [![BOX4 外盒](https://www.nbcuni.co.jp/rondorobe/anime/blu-ray/12kokuki/images/jacket4.png)](https://www.nbcuni.co.jp/rondorobe/anime/blu-ray/12kokuki/)
@@ -493,7 +497,7 @@ BOOK10V4-C029 · 白銀の墟 玄の月（四） · 出版色。向画面右侧�
 
 ## 其他国家与使令
 
-[月溪](#月溪) · [仲鞑](#仲鞑) · [峰麟](#峰麟) · [梨耀](#梨耀) · [采王](#采王) · [采麒](#采麒) · [塙王](#塙王) · [塙麟](#塙麟) · [苍猿](#苍猿) · [班渠](#班渠) · [芥瑚](#芥瑚) · [骠骑](#骠骑) · [达姐](#达姐) · [佳花](#佳花) · [廉麟](#廉麟) · [卖糖玉叶](#卖糖玉叶) · [微真](#微真)
+[月溪](#月溪) · [仲鞑](#仲鞑) · [峰麟](#峰麟) · [梨耀](#梨耀) · [采王](#采王) · [采麒](#采麒) · [塙王](#塙王) · [塙麟](#塙麟) · [苍猿](#苍猿) · [班渠](#班渠) · [芥瑚](#芥瑚) · [骠骑](#骠骑) · [达姐](#达姐) · [佳花](#佳花) · [廉麟](#廉麟) · [卖糖玉叶](#卖糖玉叶) · [微真](#微真) · [黄铁](#黄铁)
 
 ### 月溪
 
@@ -567,6 +571,10 @@ BOOK10V4-C029 · 白銀の墟 玄の月（四） · 出版色。向画面右侧�
 
 ### 苍猿
 
+[![月之影 影之海 2](https://cdn.suruga-ya.jp/database/pics_webp/game/128007817.jpg.webp)](https://www.suruga-ya.jp/product/detail/128007817)
+
+DVD007-C049 · DVD 封绘，出版色。动画设定画集 7 页，姬路展目 190。右上大幅低头侧脸，蓝灰发丝与蓝色面部，未见衣摆。未见完整双鞋或四足。无正片时间码。
+
 [AC14523 · 已采纳的第三方造型](../characters/C049/)，裸足，未核正片。
 
 [![BOX1 外盒](https://www.nbcuni.co.jp/rondorobe/anime/blu-ray/12kokuki/images/jacket1.png)](https://www.nbcuni.co.jp/rondorobe/anime/blu-ray/12kokuki/)
@@ -620,3 +628,7 @@ BOOK10V4-C029 · 白銀の墟 玄の月（四） · 出版色。向画面右侧�
 ### 微真
 
 [卖糖玉叶的母亲](../characters/C066/) · 紗ゆり，候选第 5、7、8、27、28 集。发髻、衣领与母女同框。[大阪展目第 59 页](https://yamadakawaraban.ninja-web.net/TVanimationTwelveKingdomsCharacterBlueprintList_osaka20240502.pdf#page=1) 为母女合列，未验内页。[第三方候选图](design-review.md#旅艺人母女待核)未采纳。
+
+### 黄铁
+
+[黄鉄 · C067](../characters/C067/) · [第 7、8 集](https://www.mau2.com/anime/juunikokuki/casts)及[第 28 集](https://www.mau2.com/anime/juunikokuki/casts?page=3)列中田譲治。先核旅艺人一行的同框和声音，回顾片段另记。[R067 待核](design-review.md#旅艺人黄铁待核)，不计入正片。

@@ -92,6 +92,17 @@
       "image": "https://www.nbcuni.co.jp/rondorobe/anime/blu-ray/12kokuki/images/jacket4.png",
       "status": "已核商品图，人物依展目",
       "date": "2026-12-19"
+    },
+    {
+      "id": "DVD019-C035",
+      "work": "东之海神 西之沧海 1",
+      "type": "DVD 封绘",
+      "notes": "动画设定画集 19 页，姬路展目 291。左下短发幼年，白色上衣与深色下装，屈腿，足部与天犬重叠。未见完整双鞋或四足。",
+      "source": "https://www.suruga-ya.jp/kaitori/kaitori_detail/128010747",
+      "image": "https://cdn.suruga-ya.jp/pics_webp/boxart_m/128010747m.jpg.webp",
+      "status": "出版色，已看包装缩图，非正片",
+      "date": "2026-12-20",
+      "variant": "child"
     }
   ],
   "relations": [
@@ -138,7 +149,7 @@
     43,
     44
   ],
-  "artbook_pages": "幼年91，犬狼神君68、69",
+  "artbook_pages": "幼年91，犬狼神君68、69，DVD 封绘 19",
   "turnaround": "未核齐",
   "missing": "同装全身正侧背核验",
   "production_ready": false,

@@ -104,6 +104,27 @@
       "date": "2026-12-19"
     },
     {
+      "id": "DVD012-C031",
+      "work": "月之影 影之海 转章",
+      "type": "DVD 封绘",
+      "notes": "动画设定画集 12 页，姬路展目 238。左下短发人物，浅衣、向右抬头，未据构图判年代。未见完整双鞋或四足。",
+      "source": "https://www.suruga-ya.jp/product/detail/128009024",
+      "image": "https://cdn.suruga-ya.jp/database/pics_webp/game/128009024.jpg.webp",
+      "status": "出版色，已看包装缩图，非正片",
+      "date": "2026-12-20"
+    },
+    {
+      "id": "DVD019-C031",
+      "work": "东之海神 西之沧海 1",
+      "type": "DVD 封绘",
+      "notes": "动画设定画集 19 页，姬路展目 291。右上金发少年侧向俯视，披红布，屈膝坐姿，脚被衣褶遮挡。未见完整双鞋或四足。",
+      "source": "https://www.suruga-ya.jp/kaitori/kaitori_detail/128010747",
+      "image": "https://cdn.suruga-ya.jp/pics_webp/boxart_m/128010747m.jpg.webp",
+      "status": "出版色，已看包装缩图，非正片",
+      "date": "2026-12-20",
+      "variant": "yuan"
+    },
+    {
       "id": "BOOK4",
       "work": "东之海神 西之沧海",
       "type": "卷封",
@@ -185,7 +206,7 @@
     44,
     45
   ],
-  "artbook_pages": "36、37，幼年89",
+  "artbook_pages": "36、37，幼年89，DVD 封绘 12，DVD 封绘 19",
   "turnaround": "未核齐",
   "missing": "同装全身正侧背核验",
   "production_ready": false,

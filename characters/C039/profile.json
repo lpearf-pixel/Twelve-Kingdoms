@@ -32,6 +32,16 @@
       "image": "https://www.nbcuni.co.jp/rondorobe/anime/blu-ray/12kokuki/images/jacket1.png",
       "status": "已核商品图，人物依展目",
       "date": "2026-12-19"
+    },
+    {
+      "id": "DVD007-C039",
+      "work": "月之影 影之海 2",
+      "type": "DVD 封绘",
+      "notes": "动画设定画集 7 页，姬路展目 190。左上低头，深色短发，面部侧转，手靠近刀身。未见完整双鞋或四足。",
+      "source": "https://www.suruga-ya.jp/product/detail/128007817",
+      "image": "https://cdn.suruga-ya.jp/database/pics_webp/game/128007817.jpg.webp",
+      "status": "出版色，已看包装缩图，非正片",
+      "date": "2026-12-20"
     }
   ],
   "relations": [
@@ -67,7 +77,7 @@
     37,
     38
   ],
-  "artbook_pages": "48、49",
+  "artbook_pages": "48、49，DVD 封绘 7",
   "turnaround": "未核齐",
   "missing": "同装全身正侧背核验",
   "production_ready": false,

@@ -4,7 +4,7 @@
 
 戴国升山者，后为泰王　｜　戴国与蓬山　｜　检索名 驍宗、泰王骁宗
 
-**1 张电视画面**　升山服、军装和王服。画集查页 64、65，白银卷2封面（青阳之曲 30）。待补 同装全身正侧背核验。
+**1 张电视画面**　升山服、军装和王服。画集查页 64、65，白银卷2封面（青阳之曲 30），DVD 封绘 11。待补 同装全身正侧背核验。
 
 ![第 18 集 11:35 · 正面上身](../../assets/stills/ep18/11-35.jpg)
 
@@ -57,6 +57,10 @@ AC14527 · 近正面 · 见鞋　黑甲、红系带、披风与高靴，附正�
 ![白銀の墟 玄の月（二） 新潮文库卷封](https://www.shinchosha.co.jp/12kokuki/img/common/book/124063/pc_book.png)
 
 [BOOK10V2-C022 白銀の墟 玄の月（二） · 新潮文库卷封](https://www.shinchosha.co.jp/12kokuki/series/10.html)　姬路展目 167。正面略低头，白发披散，暗色衣层。仅上身，未见鞋。 · [出版色，已核缩略图](https://www.shinchosha.co.jp/12kokuki/img/common/book/124063/pc_book.png)
+
+![风之海 迷宫之岸 2 DVD 封绘](https://cdn.suruga-ya.jp/database/pics_webp/game/128008837.jpg.webp)
+
+[DVD011-C022 风之海 迷宫之岸 2 · DVD 封绘](https://www.suruga-ya.jp/product/detail/128008837)　动画设定画集 11 页，姬路展目 237。白发后束，侧头下视，宽袖抱住泰麒。不能据封绘确定登极前后。未见完整双鞋或四足。 · [出版色，已看包装缩图，非正片](https://cdn.suruga-ya.jp/database/pics_webp/game/128008837.jpg.webp)
 
 ![风之海 迷宫之岸 卷封](https://www.shinchosha.co.jp/12kokuki/img/common/book/124054/pc_book.png)
 

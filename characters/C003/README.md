@@ -4,7 +4,7 @@
 
 巧国出身的半兽，阳子的旅伴　｜　庆国及庆国相关人物　｜　检索名 楽俊
 
-**3 张电视画面**　鼠形、人形分别补全身。画集查页 鼠形50、51，人形52。待补 同装全身正侧背核验。
+**3 张电视画面**　鼠形、人形分别补全身。画集查页 鼠形50、51，人形52，DVD 封绘 8。待补 同装全身正侧背核验。
 
 ![第 6 集 05:39 · 鼠形仰头](../../assets/stills/ep06/05-39.jpg)
 
@@ -75,5 +75,9 @@ dアニメストア 第 31 集 · DA31-C003　斜正面，足部未完整显示�
 ![BOX4 外盒 发行方包装缩图](https://www.nbcuni.co.jp/rondorobe/anime/blu-ray/12kokuki/images/jacket4.png)
 
 [BX4-C003 BOX4 外盒 · 发行方包装缩图](https://www.nbcuni.co.jp/rondorobe/anime/blu-ray/12kokuki/)　第126页展目列名。可见部分群像，不能从此缩图确认斡由位置。 · [已核商品图，人物依展目](https://www.nbcuni.co.jp/rondorobe/anime/blu-ray/12kokuki/images/jacket4.png)
+
+![月之影 影之海 3 DVD 封绘](https://cdn.suruga-ya.jp/pics_webp/boxart_m/128008022m.jpg.webp)
+
+[DVD008-C003 月之影 影之海 3 · DVD 封绘](https://www.suruga-ya.jp/kaitori/kaitori_detail/128008022)　动画设定画集 8 页，姬路展目 191。左下鼠形，仰头，颈部有系带，身体局部被标题挡住。未见完整双鞋或四足。 · [出版色，已看包装缩图，非正片](https://cdn.suruga-ya.jp/pics_webp/boxart_m/128008022m.jpg.webp)
 
 候选集号　6 7 9 10 12 13 14 22 24 28 29 30 31 32 39 40 41 42 43 45
