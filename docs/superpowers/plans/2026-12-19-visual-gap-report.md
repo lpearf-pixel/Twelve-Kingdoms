@@ -57,8 +57,8 @@
 - Daily discovery enqueues one idempotent `visual-gap-report:<date>` task.
 - `tk-worker gaps` enqueues and executes one immediate report task and prints its result.
 
-- [ ] Test that the report task succeeds and persists its JSON under the private home.
-- [ ] Test `gaps` CLI output and the scheduled idempotency key.
-- [ ] Run focused tests and the complete worker test suite.
-- [ ] Run `python3 tools/build_cast.py`, verify `git diff --check`, and run one real installed `gaps` task against the current 69-person data.
+- [x] Test that the report task succeeds and persists its JSON under the private home.
+- [x] Test `gaps` CLI output and the scheduled idempotency key.
+- [x] Run focused tests and the complete worker test suite (17 tests pass; first sandbox attempt denied a loopback socket, rerun with socket permission passed).
+- [ ] Run `python3 tools/build_cast.py`, verify `git diff --check`, and run one real installed `gaps` task against the current 69-person data. Build and diff checks pass. Installed smoke test is blocked: installer refuses to overwrite a differing existing private `cli.py`, and user systemd bus is inaccessible in this session; no runtime files were overwritten.
 - [ ] Commit only this plan and feature files; push normally only if origin has not advanced.

@@ -10,6 +10,7 @@ import signal
 import subprocess
 import sys
 import time
+import uuid
 from datetime import datetime, timezone
 from pathlib import Path
 
@@ -26,7 +27,7 @@ def parser() -> argparse.ArgumentParser:
         os.environ.get("TK_PROJECT_ROOT", Path(__file__).resolve().parents[1])))
     commands = root.add_subparsers(dest="command", required=True)
     for name in ("status", "start", "stop", "restart", "logs", "queue", "report",
-                 "doctor", "run-once", "run-loop", "install", "uninstall"):
+                 "doctor", "run-once", "run-loop", "install", "uninstall", "gaps"):
         command = commands.add_parser(name)
         if name == "logs":
             command.add_argument("--tail", type=int, default=80)
@@ -276,6 +277,13 @@ def main(argv: list[str] | None = None) -> int:
         result = run_one(queue, args.project, args.home)
         print(json.dumps(result, ensure_ascii=False, indent=2))
         return 0 if result and result["status"] == "SUCCESS" else 1
+    if args.command == "gaps":
+        queue = _queue(args.home)
+        task_id = queue.enqueue("visual_gap_report", "visual-gap-report:manual:" + uuid.uuid4().hex,
+                                priority=100)
+        result = run_one(queue, args.project, args.home)
+        print(json.dumps(result, ensure_ascii=False, indent=2))
+        return 0 if result and result["task_id"] == task_id and result["status"] == "SUCCESS" else 1
     if args.command == "status":
         queue = _queue(args.home)
         pid = _running(args.home) or _systemd_pid()

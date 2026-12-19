@@ -13,6 +13,7 @@ from logging.handlers import RotatingFileHandler
 from pathlib import Path
 
 from worker.audit import audit_project
+from worker.gaps import visual_gap_report
 from worker.queue import Queue, now
 
 DEFAULTS = {
@@ -49,28 +50,37 @@ def setup_logging(home: Path) -> None:
         root.setLevel(logging.INFO)
 
 
+def enqueue_daily_tasks(queue: Queue, day: str) -> tuple[str, str]:
+    audit_id = queue.enqueue("project_audit", f"project-audit:{day}", priority=10)
+    gaps_id = queue.enqueue("visual_gap_report", f"visual-gap-report:{day}", priority=8)
+    return audit_id, gaps_id
+
+
 def run_one(queue: Queue, project: Path, home: Path) -> dict | None:
     task = queue.claim_next()
     if task is None:
         return None
-    if task["task_type"] != "project_audit":
+    task_type = task["task_type"]
+    if task_type not in {"project_audit", "visual_gap_report"}:
         queue.finish(task["task_id"], "BLOCKED", error="unsupported task type")
         return {"task_id": task["task_id"], "status": "BLOCKED"}
     try:
-        report = audit_project(project)
+        report = (audit_project(project) if task_type == "project_audit"
+                  else visual_gap_report(project))
         report.update(task_id=task["task_id"], checked_at=now(), project=str(project))
         folder = home / "reports"
         folder.mkdir(parents=True, exist_ok=True)
-        report_path = folder / f"audit-{task['task_id']}.json"
+        prefix = "audit" if task_type == "project_audit" else "visual-gaps"
+        report_path = folder / f"{prefix}-{task['task_id']}.json"
         temp_path = report_path.with_suffix(".tmp")
         temp_path.write_text(json.dumps(report, ensure_ascii=False, indent=2) + "\n",
                              encoding="utf-8")
         os.replace(temp_path, report_path)
-        status = "SUCCESS" if not report["issues"] else "BLOCKED"
+        status = "SUCCESS" if not report.get("issues") else "BLOCKED"
         queue.finish(task["task_id"], status,
-                     error="; ".join(report["issues"]) or None,
+                     error="; ".join(report.get("issues", [])) or None,
                      checkpoint={"phase": "complete"}, result_path=str(report_path))
-        logging.info("task=%s type=project_audit status=%s", task["task_id"], status)
+        logging.info("task=%s type=%s status=%s", task["task_id"], task_type, status)
         return {"task_id": task["task_id"], "status": status,
                 "result_path": str(report_path), "report": report}
     except Exception as exc:
@@ -120,7 +130,7 @@ def run_loop(home: Path, project: Path) -> int:
             current = time.monotonic()
             if current - last_discovery >= max(60, int(settings["discovery_interval"])):
                 day = now()[:10]
-                queue.enqueue("project_audit", f"project-audit:{day}", priority=10)
+                enqueue_daily_tasks(queue, day)
                 last_discovery = current
             if run_one(queue, project, home) is None:
                 stop.wait(max(1, int(settings["scheduler_interval"])))

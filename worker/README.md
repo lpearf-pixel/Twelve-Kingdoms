@@ -17,6 +17,7 @@ tk-worker start | stop | restart
 tk-worker logs [--tail N]
 tk-worker queue
 tk-worker report
+tk-worker gaps
 tk-worker review [--port 8765]
 tk-worker review add --character-id C001 --image-id REF-1 \
   --source-url https://example.org/source --image-url https://example.org/image.jpg \
@@ -31,6 +32,12 @@ into the public repository. The review server binds only to `127.0.0.1` and
 persists APPROVE, REJECT or DEFER decisions in SQLite. Uninstall removes the
 user service definition but intentionally preserves state, logs, reports and
 the installed code.
+
+`tk-worker gaps` writes a private JSON coverage report under the worker's
+reports directory. It counts roster entries with no matching frame carrying a
+non-empty Tubi full-episode timecode; it copies existing status metadata and
+does not infer priority. The daily scheduler refreshes this report
+idempotently.
 
 The generated `systemd --user` unit starts the worker with the user's session.
 Running it after logout requires systemd linger; this tool does not enable
