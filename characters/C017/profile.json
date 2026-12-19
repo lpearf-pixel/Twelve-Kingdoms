@@ -471,6 +471,17 @@
       "source": "待逐章复核 · 项目工作表",
       "url": "https://raw.githubusercontent.com/lpearf-pixel/Twelve-Kingdoms/main/data/characters.csv",
       "evidence": "provisional"
+    },
+    {
+      "subject": "C005",
+      "object": "C017",
+      "subject_name": "祥琼",
+      "object_name": "珠晶",
+      "relation": "在宫中服侍供王",
+      "period": "TV 第27集，珠晶已在位，不能回填升山时期",
+      "source": "TV 第27集 · Hulu 日本分集简介",
+      "url": "https://www.hulu.jp/watch/60740271",
+      "evidence": "tv_synopsis"
     }
   ],
   "candidate_episodes": [

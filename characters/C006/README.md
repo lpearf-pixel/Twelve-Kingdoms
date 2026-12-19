@@ -12,7 +12,9 @@
 
 ## 人物关系与发生时点
 
-- [清秀](../C006/) → [大木铃](../C004/)　旅伴 · 旅途　[待逐章复核 · 项目工作表](https://raw.githubusercontent.com/lpearf-pixel/Twelve-Kingdoms/main/data/characters.csv)
+- [清秀](../C006/) → [大木铃](../C004/)　在赴庆的船上与铃相识 · TV 第29集，初识时态度冷淡，后来关系另记　[TV 第29集 · Hulu 日本分集简介](https://www.hulu.jp/watch/60740258)
+
+- [升纮](../C014/) → [清秀](../C006/)　其车轧死清秀 · TV 第32集，铃获知相关消息后决意复仇　[TV 第32集 · Hulu 日本分集简介](https://www.hulu.jp/watch/60740253)
 
 ## [分集配图](../../docs/episode-images.md) · 平台外链，时间码待核
 

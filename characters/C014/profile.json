@@ -12,7 +12,19 @@
   "frames": [],
   "colors": [],
   "publications": [],
-  "relations": [],
+  "relations": [
+    {
+      "subject": "C014",
+      "object": "C006",
+      "subject_name": "升纮",
+      "object_name": "清秀",
+      "relation": "其车轧死清秀",
+      "period": "TV 第32集，铃获知相关消息后决意复仇",
+      "source": "TV 第32集 · Hulu 日本分集简介",
+      "url": "https://www.hulu.jp/watch/60740253",
+      "evidence": "tv_synopsis"
+    }
+  ],
   "candidate_episodes": [
     30,
     31,
@@ -45,7 +57,9 @@
       "date": "2026-12-19",
       "evidence": "third_party",
       "official_color": false,
-      "turnaround_verified": false
+      "turnaround_verified": false,
+      "project_approved": false,
+      "review_question": "升纮的高冠、红色交领和宽腰带是否可作官服参考？鞋被遮挡。"
     }
   ]
 }

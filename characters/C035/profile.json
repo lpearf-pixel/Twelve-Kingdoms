@@ -100,11 +100,11 @@
       "object": "C031",
       "subject_name": "更夜",
       "object_name": "六太",
-      "relation": "少年时相识",
-      "period": "雁国往事",
-      "source": "待逐章复核 · 项目工作表",
-      "url": "https://raw.githubusercontent.com/lpearf-pixel/Twelve-Kingdoms/main/data/characters.csv",
-      "evidence": "provisional"
+      "relation": "与六太相识，后将他带走",
+      "period": "TV 元州之乱，尚隆即位约二十年后。初识年龄另核",
+      "source": "TV《东之海神 西之沧海》· 发行方简介",
+      "url": "https://www.nbcuni.co.jp/rondorobe/anime/blu-ray/12kokuki/",
+      "evidence": "tv_synopsis"
     },
     {
       "subject": "C052",
@@ -116,6 +116,17 @@
       "source": "TV 41 · 09:16",
       "url": "https://raw.githubusercontent.com/lpearf-pixel/Twelve-Kingdoms/main/assets/stills/ep41/09-16.jpg",
       "evidence": "tv"
+    },
+    {
+      "subject": "C035",
+      "object": "C036",
+      "subject_name": "更夜",
+      "object_name": "斡由",
+      "relation": "担任其麾下射士",
+      "period": "TV 元州之乱，不能由此推定更夜认同斡由的一切主张",
+      "source": "TV《东之海神 西之沧海》· 发行方简介",
+      "url": "https://www.nbcuni.co.jp/rondorobe/anime/blu-ray/12kokuki/",
+      "evidence": "tv_synopsis"
     }
   ],
   "candidate_episodes": [

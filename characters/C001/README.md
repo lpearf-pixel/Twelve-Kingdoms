@@ -42,7 +42,7 @@
 
 - [浅野郁也](../C039/) → [中岛阳子](../C001/)　同学，被卷入渡海 · 电视版第2集　[TV 限定 · Tubi](https://tubitv.com/tv-shows/556866/s01-e02-shadow-of-the-moon-sea-of-the-shadow-pt-2)
 
-- [远甫](../C007/) → [中岛阳子](../C001/)　教导 · 庆国　[待逐章复核 · 项目工作表](https://raw.githubusercontent.com/lpearf-pixel/Twelve-Kingdoms/main/data/characters.csv)
+- [远甫](../C007/) → [中岛阳子](../C001/)　应阳子请求教导她 · TV 第29集，阳子在固继里求学期间　[TV 第29集 · Hulu 日本分集简介](https://www.hulu.jp/watch/60740258)
 
 - [渡边老师](../C053/) → [中岛阳子](../C001/)　课堂师生 · 蓬莱 · 第1集10:36、12:49　[TV 01 · 课堂同框](https://raw.githubusercontent.com/lpearf-pixel/Twelve-Kingdoms/main/assets/stills/ep01/10-36.jpg)
 
@@ -53,6 +53,14 @@
 - [中岛阳子](../C001/) → [桓魋](../C009/)　派遣送信 · TV 第40集，庆国致芳国的亲书　[TV 第40集 · d动画商城剧情简介](https://animestore.docomo.ne.jp/animestore/ci_pc?partId=11296040&workId=11296)
 
 - [中岛阳子](../C001/) → [靖共](../C016/)　察觉其在幕后支持呀峰、升纮 · TV 第39集禁军出现后。此前不预设阳子已知　[TV 第39集 · d动画商城剧情简介](https://animestore.docomo.ne.jp/animestore/ci_pc?workId=11296&partId=11296039)
+
+- [蓉可](../C025/) → [中岛阳子](../C001/)　与景麒一同向阳子讲述泰麒幼年的经历 · TV 第16集，阳子听到的是转述，未亲历往事　[TV 第16集 · Hulu 日本分集简介](https://www.hulu.jp/watch/60740240)
+
+- [兰玉](../C012/) → [中岛阳子](../C001/)　向阳子讲述止水乡长升纮的情况 · TV 第32集，仅确认消息传递，不推定兰玉知道阳子的身份　[TV 第32集 · Hulu 日本分集简介](https://www.hulu.jp/watch/60740253)
+
+## 当时所知与行动
+
+**行动** · [TV 第33集 · Hulu 日本分集简介](https://www.hulu.jp/watch/60740282)　与景麒前往明郭调查和州情况。此时不能预设她已经掌握第39集的幕后线索。
 
 ## 镜头色样
 

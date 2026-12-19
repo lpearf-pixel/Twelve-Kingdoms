@@ -89,6 +89,17 @@
       "source": "二手人物资料，待核原文",
       "url": "https://renote.net/articles/9630/page/10",
       "evidence": "provisional"
+    },
+    {
+      "subject": "C041",
+      "object": "C042",
+      "subject_name": "月溪",
+      "object_name": "仲鞑",
+      "relation": "起兵讨伐并杀死峯王",
+      "period": "《乘月》回述芳国政变。事后月溪拒绝推举",
+      "source": "华胥之幽梦",
+      "url": "https://www.shinchosha.co.jp/12kokuki/series/8.html",
+      "evidence": "publisher_synopsis"
     }
   ],
   "candidate_episodes": [

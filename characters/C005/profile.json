@@ -94,6 +94,39 @@
       "source": "二手人物资料，待核原文",
       "url": "https://renote.net/articles/9630/page/10",
       "evidence": "provisional"
+    },
+    {
+      "subject": "C041",
+      "object": "C005",
+      "subject_name": "月溪",
+      "object_name": "祥琼",
+      "relation": "安排其前往恭国",
+      "period": "TV 第27集，芳国政变后",
+      "source": "TV 第27集 · Hulu 日本分集简介",
+      "url": "https://www.hulu.jp/watch/60740271",
+      "evidence": "tv_synopsis"
+    },
+    {
+      "subject": "C005",
+      "object": "C017",
+      "subject_name": "祥琼",
+      "object_name": "珠晶",
+      "relation": "在宫中服侍供王",
+      "period": "TV 第27集，珠晶已在位，不能回填升山时期",
+      "source": "TV 第27集 · Hulu 日本分集简介",
+      "url": "https://www.hulu.jp/watch/60740271",
+      "evidence": "tv_synopsis"
+    },
+    {
+      "subject": "C003",
+      "object": "C005",
+      "subject_name": "乐俊",
+      "object_name": "祥琼",
+      "relation": "护送她到雁庆边境后分别",
+      "period": "TV 第32集，同行至此结束",
+      "source": "TV 第32集 · Hulu 日本分集简介",
+      "url": "https://www.hulu.jp/watch/60740253",
+      "evidence": "tv_synopsis"
     }
   ],
   "candidate_episodes": [

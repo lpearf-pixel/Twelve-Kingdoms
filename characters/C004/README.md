@@ -20,9 +20,15 @@
 
 - [大木铃](../C004/) → [中岛阳子](../C001/)　希望求见 · 脱离役使后，尚非相识　[风之万里 黎明之空](https://www.shinchosha.co.jp/12kokuki/series/5.html)
 
-- [清秀](../C006/) → [大木铃](../C004/)　旅伴 · 旅途　[待逐章复核 · 项目工作表](https://raw.githubusercontent.com/lpearf-pixel/Twelve-Kingdoms/main/data/characters.csv)
+- [清秀](../C006/) → [大木铃](../C004/)　在赴庆的船上与铃相识 · TV 第29集，初识时态度冷淡，后来关系另记　[TV 第29集 · Hulu 日本分集简介](https://www.hulu.jp/watch/60740258)
 
-- [梨耀](../C044/) → [大木铃](../C004/)　役使 · 离开前　[待逐章复核 · 项目工作表](https://raw.githubusercontent.com/lpearf-pixel/Twelve-Kingdoms/main/data/characters.csv)
+- [梨耀](../C044/) → [大木铃](../C004/)　苛待在身边服役的铃 · TV 第25集，铃离开前，尚寄望景王能救她　[TV 第25集 · Hulu 日本分集简介](https://www.hulu.jp/watch/60740276)
+
+- [采王](../C045/) → [大木铃](../C004/)　建议她到里中生活 · TV 第27集，铃逃离梨耀后入宫求见　[TV 第27集 · Hulu 日本分集简介](https://www.hulu.jp/watch/60740271)
+
+## 当时所知与行动
+
+**传闻** · [TV 第33集 · Hulu 日本分集简介](https://www.hulu.jp/watch/60740282)　听说景王包庇升纮，前往王宫。不能据此认定阳子包庇升纮。
 
 ## 镜头色样
 

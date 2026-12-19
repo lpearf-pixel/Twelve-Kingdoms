@@ -123,22 +123,33 @@
       "object": "C004",
       "subject_name": "清秀",
       "object_name": "大木铃",
-      "relation": "旅伴",
-      "period": "旅途",
-      "source": "待逐章复核 · 项目工作表",
-      "url": "https://raw.githubusercontent.com/lpearf-pixel/Twelve-Kingdoms/main/data/characters.csv",
-      "evidence": "provisional"
+      "relation": "在赴庆的船上与铃相识",
+      "period": "TV 第29集，初识时态度冷淡，后来关系另记",
+      "source": "TV 第29集 · Hulu 日本分集简介",
+      "url": "https://www.hulu.jp/watch/60740258",
+      "evidence": "tv_synopsis"
     },
     {
       "subject": "C044",
       "object": "C004",
       "subject_name": "梨耀",
       "object_name": "大木铃",
-      "relation": "役使",
-      "period": "离开前",
-      "source": "待逐章复核 · 项目工作表",
-      "url": "https://raw.githubusercontent.com/lpearf-pixel/Twelve-Kingdoms/main/data/characters.csv",
-      "evidence": "provisional"
+      "relation": "苛待在身边服役的铃",
+      "period": "TV 第25集，铃离开前，尚寄望景王能救她",
+      "source": "TV 第25集 · Hulu 日本分集简介",
+      "url": "https://www.hulu.jp/watch/60740276",
+      "evidence": "tv_synopsis"
+    },
+    {
+      "subject": "C045",
+      "object": "C004",
+      "subject_name": "采王",
+      "object_name": "大木铃",
+      "relation": "建议她到里中生活",
+      "period": "TV 第27集，铃逃离梨耀后入宫求见",
+      "source": "TV 第27集 · Hulu 日本分集简介",
+      "url": "https://www.hulu.jp/watch/60740271",
+      "evidence": "tv_synopsis"
     }
   ],
   "candidate_episodes": [
@@ -250,6 +261,14 @@
       "evidence": "third_party",
       "official_color": false,
       "turnaround_verified": false
+    }
+  ],
+  "knowledge_notes": [
+    {
+      "source": "TV 第33集 · Hulu 日本分集简介",
+      "url": "https://www.hulu.jp/watch/60740282",
+      "kind": "传闻",
+      "notes": "听说景王包庇升纮，前往王宫。不能据此认定阳子包庇升纮。"
     }
   ]
 }

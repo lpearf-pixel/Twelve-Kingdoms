@@ -24,6 +24,12 @@
 
 - [佳花](../C058/) → [祥琼](../C005/)　母亲（待核原文） · 芳国王宫，未核知情范围　[二手人物资料，待核原文](https://renote.net/articles/9630/page/10)
 
+- [月溪](../C041/) → [祥琼](../C005/)　安排其前往恭国 · TV 第27集，芳国政变后　[TV 第27集 · Hulu 日本分集简介](https://www.hulu.jp/watch/60740271)
+
+- [祥琼](../C005/) → [珠晶](../C017/)　在宫中服侍供王 · TV 第27集，珠晶已在位，不能回填升山时期　[TV 第27集 · Hulu 日本分集简介](https://www.hulu.jp/watch/60740271)
+
+- [乐俊](../C003/) → [祥琼](../C005/)　护送她到雁庆边境后分别 · TV 第32集，同行至此结束　[TV 第32集 · Hulu 日本分集简介](https://www.hulu.jp/watch/60740253)
+
 ## [分集配图](../../docs/episode-images.md) · 平台外链，时间码待核
 
 [![Tubi 第 24 集 · EP24-C005](https://canvas-lb.tubitv.com/opts/oawRCLziqhSU7Q==/880283bc-8094-4588-be7c-bde071f0e6f2/CIAFEOgCOgUxLjEuOQ==)](https://tubitv.com/tv-shows/556888/s01-e24-a-great-distance-in-the-wind-the-sky-at-dawn-pt-2)

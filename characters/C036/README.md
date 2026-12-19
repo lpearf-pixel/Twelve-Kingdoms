@@ -2,7 +2,7 @@
 
 [人物目录](../) · [读取 JSON](profile.json) · [画集索引](../../docs/model-sheets.md)
 
-元州人物　｜　雁国　｜　检索名 斡由
+元州人物　｜　雁国　｜　检索名 元斡由
 
 **0 张电视画面**　官服与冠饰。画集查页 92。待补 首张可辨认正片图。
 
@@ -16,11 +16,13 @@
 
 - [斡由](../C036/) → [六太](../C031/)　扣留 · TV 第43集，元州之乱　[TV 第43集 · d动画商城剧情简介](https://animestore.docomo.ne.jp/animestore/ci_pc?workId=11296&partId=11296043)
 
+- [更夜](../C035/) → [斡由](../C036/)　担任其麾下射士 · TV 元州之乱，不能由此推定更夜认同斡由的一切主张　[TV《东之海神 西之沧海》· 发行方简介](https://www.nbcuni.co.jp/rondorobe/anime/blu-ray/12kokuki/)
+
 ## [第三方造型参考](../../docs/design-references.md) · 原稿及官方颜色待核
 
-[![AC14524 · 近正面 · 遮足](https://ami.animecharactersdatabase.com/images/TwelveKingdoms/Atsuyu_thumb.jpg)](https://www.animecharactersdatabase.com/characters.php?id=14524)
+[![AC14524 · 近正面 · 遮足 · 待逐图确认，暂不采纳](https://ami.animecharactersdatabase.com/images/TwelveKingdoms/Atsuyu_thumb.jpg)](https://www.animecharactersdatabase.com/characters.php?id=14524)
 
-AC14524 · 近正面 · 遮足　赤褐宽袖，金色肩部纹饰，深紫前幅和白色褶摆。
+AC14524 · 近正面 · 遮足 · 待逐图确认，暂不采纳　赤褐宽袖，金色肩部纹饰，深紫前幅和白色褶摆。
 
 ## 出版图与辅助线索 · 外链可能失效
 

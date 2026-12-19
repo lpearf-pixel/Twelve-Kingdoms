@@ -61,11 +61,11 @@
       "object": "C001",
       "subject_name": "远甫",
       "object_name": "中岛阳子",
-      "relation": "教导",
-      "period": "庆国",
-      "source": "待逐章复核 · 项目工作表",
-      "url": "https://raw.githubusercontent.com/lpearf-pixel/Twelve-Kingdoms/main/data/characters.csv",
-      "evidence": "provisional"
+      "relation": "应阳子请求教导她",
+      "period": "TV 第29集，阳子在固继里求学期间",
+      "source": "TV 第29集 · Hulu 日本分集简介",
+      "url": "https://www.hulu.jp/watch/60740258",
+      "evidence": "tv_synopsis"
     }
   ],
   "candidate_episodes": [

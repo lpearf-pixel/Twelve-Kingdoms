@@ -14,6 +14,8 @@
 
 - [蓉可](../C025/) → [泰麒](../C021/)　照料 · 蓬山　[待逐章复核 · 项目工作表](https://raw.githubusercontent.com/lpearf-pixel/Twelve-Kingdoms/main/data/characters.csv)
 
+- [蓉可](../C025/) → [中岛阳子](../C001/)　与景麒一同向阳子讲述泰麒幼年的经历 · TV 第16集，阳子听到的是转述，未亲历往事　[TV 第16集 · Hulu 日本分集简介](https://www.hulu.jp/watch/60740240)
+
 ## 其余电视画面
 
 ![第 18 集 16:45 · 正面](../../assets/stills/ep18/16-45.jpg)

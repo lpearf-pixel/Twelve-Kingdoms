@@ -14,6 +14,10 @@
 
 - [桓魋](../C009/) → [月溪](../C041/)　奉命携信拜访 · TV 第40集，桓魋到访时听说月溪已任假王，不能据此断定月溪已经接受　[TV 第40集 · d动画商城剧情简介](https://animestore.docomo.ne.jp/animestore/ci_pc?partId=11296040&workId=11296)
 
+- [月溪](../C041/) → [仲鞑](../C042/)　起兵讨伐并杀死峯王 · 《乘月》回述芳国政变。事后月溪拒绝推举　[华胥之幽梦](https://www.shinchosha.co.jp/12kokuki/series/8.html)
+
+- [月溪](../C041/) → [祥琼](../C005/)　安排其前往恭国 · TV 第27集，芳国政变后　[TV 第27集 · Hulu 日本分集简介](https://www.hulu.jp/watch/60740271)
+
 ## 镜头色样
 
 ![镜头色值与坐标](colors.svg)

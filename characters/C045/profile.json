@@ -85,6 +85,17 @@
       "source": "待逐章复核 · 项目工作表",
       "url": "https://raw.githubusercontent.com/lpearf-pixel/Twelve-Kingdoms/main/data/characters.csv",
       "evidence": "provisional"
+    },
+    {
+      "subject": "C045",
+      "object": "C004",
+      "subject_name": "采王",
+      "object_name": "大木铃",
+      "relation": "建议她到里中生活",
+      "period": "TV 第27集，铃逃离梨耀后入宫求见",
+      "source": "TV 第27集 · Hulu 日本分集简介",
+      "url": "https://www.hulu.jp/watch/60740271",
+      "evidence": "tv_synopsis"
     }
   ],
   "candidate_episodes": [

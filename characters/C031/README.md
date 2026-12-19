@@ -22,7 +22,7 @@
 
 - [六太](../C031/) → [尚隆](../C030/)　选王 · 雁国往事　[东之海神 西之沧海](https://www.shinchosha.co.jp/12kokuki/series/4.html)
 
-- [更夜](../C035/) → [六太](../C031/)　少年时相识 · 雁国往事　[待逐章复核 · 项目工作表](https://raw.githubusercontent.com/lpearf-pixel/Twelve-Kingdoms/main/data/characters.csv)
+- [更夜](../C035/) → [六太](../C031/)　与六太相识，后将他带走 · TV 元州之乱，尚隆即位约二十年后。初识年龄另核　[TV《东之海神 西之沧海》· 发行方简介](https://www.nbcuni.co.jp/rondorobe/anime/blu-ray/12kokuki/)
 
 - [铭心](../C060/) → [六太](../C031/)　提出从地下通道逃走 · TV 第43集，六太被扣留期间。建议不等于已经脱身　[TV 第43集 · d动画商城剧情简介](https://animestore.docomo.ne.jp/animestore/ci_pc?workId=11296&partId=11296043)
 

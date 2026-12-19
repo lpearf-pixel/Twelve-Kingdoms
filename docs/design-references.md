@@ -1,5 +1,7 @@
 # 人物站姿与衣装参考
 
+[逐张查看 7 张待确认造型](design-review.md) · 暂不采纳，不计新增图片。
+
 [人物目录](../characters/) · [结构化标注](../data/design-references.csv) · [来源和图片链接](../data/portrait-index.csv) · [正片图册](stills.md)
 
 以下 31 张为 [ACDB 角色库](https://www.animecharactersdatabase.com/sort_characters.php?pid=1839&mode=pid)公开缩略图，覆盖 29 人。点击图片查看来源。原稿出处、原案页码和配色授权未核实，造型采纳范围见下表。外链可能失效。不计入正片、正式三视图或官方色卡。见鞋表示可辨鞋部，不保证两只鞋完整。

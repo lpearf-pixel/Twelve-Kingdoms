@@ -12,7 +12,7 @@
 
 ## 人物关系与发生时点
 
-- [远甫](../C007/) → [中岛阳子](../C001/)　教导 · 庆国　[待逐章复核 · 项目工作表](https://raw.githubusercontent.com/lpearf-pixel/Twelve-Kingdoms/main/data/characters.csv)
+- [远甫](../C007/) → [中岛阳子](../C001/)　应阳子请求教导她 · TV 第29集，阳子在固继里求学期间　[TV 第29集 · Hulu 日本分集简介](https://www.hulu.jp/watch/60740258)
 
 ## 镜头色样
 

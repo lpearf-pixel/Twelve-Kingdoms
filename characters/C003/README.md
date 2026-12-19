@@ -22,6 +22,8 @@
 
 - [中岛阳子](../C001/) → [乐俊](../C003/)　友人通信 · 即位后　[华胥之幽梦](https://www.shinchosha.co.jp/12kokuki/series/8.html)
 
+- [乐俊](../C003/) → [祥琼](../C005/)　护送她到雁庆边境后分别 · TV 第32集，同行至此结束　[TV 第32集 · Hulu 日本分集简介](https://www.hulu.jp/watch/60740253)
+
 ## 镜头色样
 
 ![镜头色值与坐标](colors.svg)

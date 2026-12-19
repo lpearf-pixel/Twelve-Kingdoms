@@ -41,7 +41,9 @@
       "date": "2026-12-19",
       "evidence": "third_party",
       "official_color": false,
-      "turnaround_verified": false
+      "turnaround_verified": false,
+      "project_approved": false,
+      "review_question": "骊媚的高髻、紫红宽袖和浅色披帛是否可作人形参考？"
     }
   ]
 }

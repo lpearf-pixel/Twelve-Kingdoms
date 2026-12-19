@@ -14,6 +14,8 @@
 
 - [采麒](../C046/) → [采王](../C045/)　麒麟与王 · 才国　[待逐章复核 · 项目工作表](https://raw.githubusercontent.com/lpearf-pixel/Twelve-Kingdoms/main/data/characters.csv)
 
+- [采王](../C045/) → [大木铃](../C004/)　建议她到里中生活 · TV 第27集，铃逃离梨耀后入宫求见　[TV 第27集 · Hulu 日本分集简介](https://www.hulu.jp/watch/60740271)
+
 ## 镜头色样
 
 ![镜头色值与坐标](colors.svg)

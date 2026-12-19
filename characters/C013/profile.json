@@ -46,7 +46,9 @@
       "date": "2026-12-19",
       "evidence": "third_party",
       "official_color": false,
-      "turnaround_verified": false
+      "turnaround_verified": false,
+      "project_approved": false,
+      "review_question": "桂桂的束发、青绿短衣和宽裤是否可作日常造型？"
     }
   ]
 }

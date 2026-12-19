@@ -609,11 +609,11 @@
       "object": "C001",
       "subject_name": "远甫",
       "object_name": "中岛阳子",
-      "relation": "教导",
-      "period": "庆国",
-      "source": "待逐章复核 · 项目工作表",
-      "url": "https://raw.githubusercontent.com/lpearf-pixel/Twelve-Kingdoms/main/data/characters.csv",
-      "evidence": "provisional"
+      "relation": "应阳子请求教导她",
+      "period": "TV 第29集，阳子在固继里求学期间",
+      "source": "TV 第29集 · Hulu 日本分集简介",
+      "url": "https://www.hulu.jp/watch/60740258",
+      "evidence": "tv_synopsis"
     },
     {
       "subject": "C053",
@@ -668,6 +668,28 @@
       "period": "TV 第39集禁军出现后。此前不预设阳子已知",
       "source": "TV 第39集 · d动画商城剧情简介",
       "url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=11296&partId=11296039",
+      "evidence": "tv_synopsis"
+    },
+    {
+      "subject": "C025",
+      "object": "C001",
+      "subject_name": "蓉可",
+      "object_name": "中岛阳子",
+      "relation": "与景麒一同向阳子讲述泰麒幼年的经历",
+      "period": "TV 第16集，阳子听到的是转述，未亲历往事",
+      "source": "TV 第16集 · Hulu 日本分集简介",
+      "url": "https://www.hulu.jp/watch/60740240",
+      "evidence": "tv_synopsis"
+    },
+    {
+      "subject": "C012",
+      "object": "C001",
+      "subject_name": "兰玉",
+      "object_name": "中岛阳子",
+      "relation": "向阳子讲述止水乡长升纮的情况",
+      "period": "TV 第32集，仅确认消息传递，不推定兰玉知道阳子的身份",
+      "source": "TV 第32集 · Hulu 日本分集简介",
+      "url": "https://www.hulu.jp/watch/60740253",
       "evidence": "tv_synopsis"
     }
   ],
@@ -1254,6 +1276,14 @@
       "official_color": false,
       "turnaround_verified": false,
       "project_approved": true
+    }
+  ],
+  "knowledge_notes": [
+    {
+      "source": "TV 第33集 · Hulu 日本分集简介",
+      "url": "https://www.hulu.jp/watch/60740282",
+      "kind": "行动",
+      "notes": "与景麒前往明郭调查和州情况。此时不能预设她已经掌握第39集的幕后线索。"
     }
   ]
 }

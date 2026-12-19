@@ -20,9 +20,11 @@
 
 ## 人物关系与发生时点
 
-- [更夜](../C035/) → [六太](../C031/)　少年时相识 · 雁国往事　[待逐章复核 · 项目工作表](https://raw.githubusercontent.com/lpearf-pixel/Twelve-Kingdoms/main/data/characters.csv)
+- [更夜](../C035/) → [六太](../C031/)　与六太相识，后将他带走 · TV 元州之乱，尚隆即位约二十年后。初识年龄另核　[TV《东之海神 西之沧海》· 发行方简介](https://www.nbcuni.co.jp/rondorobe/anime/blu-ray/12kokuki/)
 
 - [天犬](../C052/) → [更夜](../C035/)　与幼年更夜同行 · 雁国回忆 · 第41集09:16　[TV 41 · 09:16](https://raw.githubusercontent.com/lpearf-pixel/Twelve-Kingdoms/main/assets/stills/ep41/09-16.jpg)
+
+- [更夜](../C035/) → [斡由](../C036/)　担任其麾下射士 · TV 元州之乱，不能由此推定更夜认同斡由的一切主张　[TV《东之海神 西之沧海》· 发行方简介](https://www.nbcuni.co.jp/rondorobe/anime/blu-ray/12kokuki/)
 
 ## 镜头色样
 

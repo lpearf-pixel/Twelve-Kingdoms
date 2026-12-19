@@ -12,8 +12,8 @@
 
 ## [第三方造型参考](../../docs/design-references.md) · 原稿及官方颜色待核
 
-[![AC14526 · 近正面 · 遮足](https://ami.animecharactersdatabase.com/images/TwelveKingdoms/Gahou_thumb.jpg)](https://www.animecharactersdatabase.com/characters.php?id=14526)
+[![AC14526 · 近正面 · 遮足 · 待逐图确认，暂不采纳](https://ami.animecharactersdatabase.com/images/TwelveKingdoms/Gahou_thumb.jpg)](https://www.animecharactersdatabase.com/characters.php?id=14526)
 
-AC14526 · 近正面 · 遮足　深青宽袍，腰间长穗，附发髻与短须侧转图。
+AC14526 · 近正面 · 遮足 · 待逐图确认，暂不采纳　深青宽袍，腰间长穗，附发髻与短须侧转图。
 
 候选集号　24 33

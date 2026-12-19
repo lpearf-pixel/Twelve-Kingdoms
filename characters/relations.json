@@ -202,22 +202,22 @@
     "object": "C001",
     "subject_name": "远甫",
     "object_name": "中岛阳子",
-    "relation": "教导",
-    "period": "庆国",
-    "source": "待逐章复核 · 项目工作表",
-    "url": "https://raw.githubusercontent.com/lpearf-pixel/Twelve-Kingdoms/main/data/characters.csv",
-    "evidence": "provisional"
+    "relation": "应阳子请求教导她",
+    "period": "TV 第29集，阳子在固继里求学期间",
+    "source": "TV 第29集 · Hulu 日本分集简介",
+    "url": "https://www.hulu.jp/watch/60740258",
+    "evidence": "tv_synopsis"
   },
   {
     "subject": "C006",
     "object": "C004",
     "subject_name": "清秀",
     "object_name": "大木铃",
-    "relation": "旅伴",
-    "period": "旅途",
-    "source": "待逐章复核 · 项目工作表",
-    "url": "https://raw.githubusercontent.com/lpearf-pixel/Twelve-Kingdoms/main/data/characters.csv",
-    "evidence": "provisional"
+    "relation": "在赴庆的船上与铃相识",
+    "period": "TV 第29集，初识时态度冷淡，后来关系另记",
+    "source": "TV 第29集 · Hulu 日本分集简介",
+    "url": "https://www.hulu.jp/watch/60740258",
+    "evidence": "tv_synopsis"
   },
   {
     "subject": "C010",
@@ -257,11 +257,11 @@
     "object": "C031",
     "subject_name": "更夜",
     "object_name": "六太",
-    "relation": "少年时相识",
-    "period": "雁国往事",
-    "source": "待逐章复核 · 项目工作表",
-    "url": "https://raw.githubusercontent.com/lpearf-pixel/Twelve-Kingdoms/main/data/characters.csv",
-    "evidence": "provisional"
+    "relation": "与六太相识，后将他带走",
+    "period": "TV 元州之乱，尚隆即位约二十年后。初识年龄另核",
+    "source": "TV《东之海神 西之沧海》· 发行方简介",
+    "url": "https://www.nbcuni.co.jp/rondorobe/anime/blu-ray/12kokuki/",
+    "evidence": "tv_synopsis"
   },
   {
     "subject": "C050",
@@ -356,22 +356,22 @@
     "object": "C047",
     "subject_name": "塙麟",
     "object_name": "塙王",
-    "relation": "麒麟与王",
-    "period": "巧国",
-    "source": "待逐章复核 · 项目工作表",
-    "url": "https://raw.githubusercontent.com/lpearf-pixel/Twelve-Kingdoms/main/data/characters.csv",
-    "evidence": "provisional"
+    "relation": "病中劝王恢复善政",
+    "period": "TV 第13集，塙王命她杀阳子之前",
+    "source": "TV 第13集 · Hulu 日本分集简介",
+    "url": "https://www.hulu.jp/watch/60740296",
+    "evidence": "tv_synopsis"
   },
   {
     "subject": "C044",
     "object": "C004",
     "subject_name": "梨耀",
     "object_name": "大木铃",
-    "relation": "役使",
-    "period": "离开前",
-    "source": "待逐章复核 · 项目工作表",
-    "url": "https://raw.githubusercontent.com/lpearf-pixel/Twelve-Kingdoms/main/data/characters.csv",
-    "evidence": "provisional"
+    "relation": "苛待在身边服役的铃",
+    "period": "TV 第25集，铃离开前，尚寄望景王能救她",
+    "source": "TV 第25集 · Hulu 日本分集简介",
+    "url": "https://www.hulu.jp/watch/60740276",
+    "evidence": "tv_synopsis"
   },
   {
     "subject": "C029",
@@ -536,6 +536,116 @@
     "period": "TV 第39集禁军出现后。此前不预设阳子已知",
     "source": "TV 第39集 · d动画商城剧情简介",
     "url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=11296&partId=11296039",
+    "evidence": "tv_synopsis"
+  },
+  {
+    "subject": "C041",
+    "object": "C042",
+    "subject_name": "月溪",
+    "object_name": "仲鞑",
+    "relation": "起兵讨伐并杀死峯王",
+    "period": "《乘月》回述芳国政变。事后月溪拒绝推举",
+    "source": "华胥之幽梦",
+    "url": "https://www.shinchosha.co.jp/12kokuki/series/8.html",
+    "evidence": "publisher_synopsis"
+  },
+  {
+    "subject": "C041",
+    "object": "C005",
+    "subject_name": "月溪",
+    "object_name": "祥琼",
+    "relation": "安排其前往恭国",
+    "period": "TV 第27集，芳国政变后",
+    "source": "TV 第27集 · Hulu 日本分集简介",
+    "url": "https://www.hulu.jp/watch/60740271",
+    "evidence": "tv_synopsis"
+  },
+  {
+    "subject": "C005",
+    "object": "C017",
+    "subject_name": "祥琼",
+    "object_name": "珠晶",
+    "relation": "在宫中服侍供王",
+    "period": "TV 第27集，珠晶已在位，不能回填升山时期",
+    "source": "TV 第27集 · Hulu 日本分集简介",
+    "url": "https://www.hulu.jp/watch/60740271",
+    "evidence": "tv_synopsis"
+  },
+  {
+    "subject": "C045",
+    "object": "C004",
+    "subject_name": "采王",
+    "object_name": "大木铃",
+    "relation": "建议她到里中生活",
+    "period": "TV 第27集，铃逃离梨耀后入宫求见",
+    "source": "TV 第27集 · Hulu 日本分集简介",
+    "url": "https://www.hulu.jp/watch/60740271",
+    "evidence": "tv_synopsis"
+  },
+  {
+    "subject": "C025",
+    "object": "C001",
+    "subject_name": "蓉可",
+    "object_name": "中岛阳子",
+    "relation": "与景麒一同向阳子讲述泰麒幼年的经历",
+    "period": "TV 第16集，阳子听到的是转述，未亲历往事",
+    "source": "TV 第16集 · Hulu 日本分集简介",
+    "url": "https://www.hulu.jp/watch/60740240",
+    "evidence": "tv_synopsis"
+  },
+  {
+    "subject": "C047",
+    "object": "C048",
+    "subject_name": "塙王",
+    "object_name": "塙麟",
+    "relation": "命令她杀死阳子",
+    "period": "TV 第13集，阳子出面制止。命令不代表已经执行",
+    "source": "TV 第13集 · Hulu 日本分集简介",
+    "url": "https://www.hulu.jp/watch/60740296",
+    "evidence": "tv_synopsis"
+  },
+  {
+    "subject": "C012",
+    "object": "C001",
+    "subject_name": "兰玉",
+    "object_name": "中岛阳子",
+    "relation": "向阳子讲述止水乡长升纮的情况",
+    "period": "TV 第32集，仅确认消息传递，不推定兰玉知道阳子的身份",
+    "source": "TV 第32集 · Hulu 日本分集简介",
+    "url": "https://www.hulu.jp/watch/60740253",
+    "evidence": "tv_synopsis"
+  },
+  {
+    "subject": "C014",
+    "object": "C006",
+    "subject_name": "升纮",
+    "object_name": "清秀",
+    "relation": "其车轧死清秀",
+    "period": "TV 第32集，铃获知相关消息后决意复仇",
+    "source": "TV 第32集 · Hulu 日本分集简介",
+    "url": "https://www.hulu.jp/watch/60740253",
+    "evidence": "tv_synopsis"
+  },
+  {
+    "subject": "C003",
+    "object": "C005",
+    "subject_name": "乐俊",
+    "object_name": "祥琼",
+    "relation": "护送她到雁庆边境后分别",
+    "period": "TV 第32集，同行至此结束",
+    "source": "TV 第32集 · Hulu 日本分集简介",
+    "url": "https://www.hulu.jp/watch/60740253",
+    "evidence": "tv_synopsis"
+  },
+  {
+    "subject": "C035",
+    "object": "C036",
+    "subject_name": "更夜",
+    "object_name": "斡由",
+    "relation": "担任其麾下射士",
+    "period": "TV 元州之乱，不能由此推定更夜认同斡由的一切主张",
+    "source": "TV《东之海神 西之沧海》· 发行方简介",
+    "url": "https://www.nbcuni.co.jp/rondorobe/anime/blu-ray/12kokuki/",
     "evidence": "tv_synopsis"
   }
 ]

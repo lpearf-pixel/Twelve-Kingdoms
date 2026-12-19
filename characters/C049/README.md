@@ -12,9 +12,9 @@
 
 ## [第三方造型参考](../../docs/design-references.md) · 原稿及官方颜色待核
 
-[![AC14523 · 正面 · 裸足](https://ami.animecharactersdatabase.com/images/TwelveKingdoms/Aozaru_thumb.jpg)](https://www.animecharactersdatabase.com/characters.php?id=14523)
+[![AC14523 · 正面 · 裸足 · 待逐图确认，暂不采纳](https://ami.animecharactersdatabase.com/images/TwelveKingdoms/Aozaru_thumb.jpg)](https://www.animecharactersdatabase.com/characters.php?id=14523)
 
-AC14523 · 正面 · 裸足　蓝灰乱发，蓝衣白束带，手足外露。
+AC14523 · 正面 · 裸足 · 待逐图确认，暂不采纳　蓝灰乱发，蓝衣白束带，手足外露。
 
 ## 出版图与辅助线索 · 外链可能失效
 

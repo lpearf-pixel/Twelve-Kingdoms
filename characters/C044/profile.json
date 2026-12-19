@@ -71,11 +71,11 @@
       "object": "C004",
       "subject_name": "梨耀",
       "object_name": "大木铃",
-      "relation": "役使",
-      "period": "离开前",
-      "source": "待逐章复核 · 项目工作表",
-      "url": "https://raw.githubusercontent.com/lpearf-pixel/Twelve-Kingdoms/main/data/characters.csv",
-      "evidence": "provisional"
+      "relation": "苛待在身边服役的铃",
+      "period": "TV 第25集，铃离开前，尚寄望景王能救她",
+      "source": "TV 第25集 · Hulu 日本分集简介",
+      "url": "https://www.hulu.jp/watch/60740276",
+      "evidence": "tv_synopsis"
     }
   ],
   "candidate_episodes": [

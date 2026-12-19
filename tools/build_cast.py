@@ -49,12 +49,13 @@ sources['D40'] = ('TV 第40集 · d动画商城剧情简介', 'https://animestor
 for number in (39,43):
     sources[f'D{number}'] = (f'TV 第{number}集 · d动画商城剧情简介',
         f'https://animestore.docomo.ne.jp/animestore/ci_pc?workId=11296&partId=11296{number:03}')
+sources.update(data.get('tv_sources', {}))
 edges = []
 for a, b, label, period, key in data['edges']:
     title, url = sources[key]
     edges.append(dict(subject=ids[a], object=ids[b], subject_name=a, object_name=b,
                       relation=label, period=period, source=title, url=url,
-                      evidence={'D39':'tv_synopsis','D43':'tv_synopsis','D40':'tv_synopsis','T03':'tv_preview','K23':'provisional','R':'provisional','TV':'tv','F41':'tv','F01':'tv','AG13':'catalog'}.get(key,'publisher_synopsis')))
+                      evidence='tv_synopsis' if key in data.get('tv_sources', {}) else {'D39':'tv_synopsis','D43':'tv_synopsis','D40':'tv_synopsis','T03':'tv_preview','K23':'provisional','R':'provisional','TV':'tv','F41':'tv','F01':'tv','AG13':'catalog'}.get(key,'publisher_synopsis')))
 save(out / 'relations.json', edges)
 colors = read('character-colors') + data['extra_colors']
 refs = read('portrait-index')
@@ -75,6 +76,10 @@ for key, cid, phase, angle, foot, digest, width, height in read('design-referenc
         if not phase or expected != dict(character=cid, variant=phase, sha256=digest):
             raise ValueError(f'{key} 造型、人物或图片已变更，请重新核对')
         designs[cid][-1]['project_approved'] = True
+    if key in data.get('review_designs', {}):
+        assert key not in data.get('approved_designs', {})
+        designs[cid][-1].update(project_approved=False, review_question=data['review_designs'][key])
+assert set(data.get('review_designs', {})) <= seen_designs
 assert seen_designs == set(design_index)
 assert set(data.get('approved_designs', {})) <= seen_designs
 previews = {}
@@ -141,6 +146,10 @@ for name, group, alt, role, focus, episodes, *_ in people:
         profile['episode_images'] = previews[cid]
     if cid in designs:
         profile['design_references'] = designs[cid]
+    knowledge = [dict(source=sources[k][0], url=sources[k][1], kind=kind, notes=note)
+                 for actor,k,kind,note in data.get('knowledge_notes', []) if actor == name]
+    if knowledge:
+        profile['knowledge_notes'] = knowledge
     save(folder / 'profile.json', profile)
     actual = [s for s in shots if s['path']]
     table.append(f'|[{name}]({cid}/) | {role} | {len(actual)} | {sum(not s.get("supplemental_view") for s in previews.get(cid, []))} | {len(links)} | {gap} |')
@@ -167,6 +176,10 @@ for name, group, alt, role, focus, episodes, *_ in people:
             md.append(f"- [{e['subject_name']}](../{a}/) → [{e['object_name']}](../{b}/)　{e['relation']} · {e['period']}　[{e['source']}]({e['url']})")
     else:
         md.append('人物关系待核，空表不代表没有交集。')
+    if knowledge:
+        md.append('## 当时所知与行动')
+        for item in knowledge:
+            md.append(f"**{item['kind']}** · [{item['source']}]({item['url']})　{item['notes']}")
     if palette:
         svg = [f'<svg xmlns="http://www.w3.org/2000/svg" width="480" height="{len(palette)*36}"><rect width="100%" height="100%" fill="#f5f4ef"/>']
         for i,c in enumerate(palette):
@@ -194,6 +207,8 @@ for name, group, alt, role, focus, episodes, *_ in people:
             caption = f"{d['id']} · {d['view']} · {d['foot_note']}"
             if d.get('project_approved'):
                 caption += f" · 项目已采纳（{d['variant']}）"
+            if d.get('review_question'):
+                caption += ' · 待逐图确认，暂不采纳'
             md.append(f"[![{caption}]({d['image']})]({d['source']})\n\n{caption}　{d['notes']}")
     if pub:
         md.append('## 出版图与辅助线索 · 外链可能失效')

@@ -26,6 +26,8 @@
 
 - [供麒](../C018/) → [珠晶](../C017/)　恭国麒麟与供王 · 选定之后　[待逐章复核 · 项目工作表](https://raw.githubusercontent.com/lpearf-pixel/Twelve-Kingdoms/main/data/characters.csv)
 
+- [祥琼](../C005/) → [珠晶](../C017/)　在宫中服侍供王 · TV 第27集，珠晶已在位，不能回填升山时期　[TV 第27集 · Hulu 日本分集简介](https://www.hulu.jp/watch/60740271)
+
 ## 镜头色样
 
 ![镜头色值与坐标](colors.svg)

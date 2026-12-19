@@ -12,7 +12,7 @@
 
 ## 人物关系与发生时点
 
-- [梨耀](../C044/) → [大木铃](../C004/)　役使 · 离开前　[待逐章复核 · 项目工作表](https://raw.githubusercontent.com/lpearf-pixel/Twelve-Kingdoms/main/data/characters.csv)
+- [梨耀](../C044/) → [大木铃](../C004/)　苛待在身边服役的铃 · TV 第25集，铃离开前，尚寄望景王能救她　[TV 第25集 · Hulu 日本分集简介](https://www.hulu.jp/watch/60740276)
 
 ## 镜头色样
 

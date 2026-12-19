@@ -10,7 +10,9 @@
 
 ## 人物关系与发生时点
 
-- [塙麟](../C048/) → [塙王](../C047/)　麒麟与王 · 巧国　[待逐章复核 · 项目工作表](https://raw.githubusercontent.com/lpearf-pixel/Twelve-Kingdoms/main/data/characters.csv)
+- [塙麟](../C048/) → [塙王](../C047/)　病中劝王恢复善政 · TV 第13集，塙王命她杀阳子之前　[TV 第13集 · Hulu 日本分集简介](https://www.hulu.jp/watch/60740296)
+
+- [塙王](../C047/) → [塙麟](../C048/)　命令她杀死阳子 · TV 第13集，阳子出面制止。命令不代表已经执行　[TV 第13集 · Hulu 日本分集简介](https://www.hulu.jp/watch/60740296)
 
 ## [分集配图](../../docs/episode-images.md) · 平台外链，时间码待核
 

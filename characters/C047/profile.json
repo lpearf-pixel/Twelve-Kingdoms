@@ -16,11 +16,22 @@
       "object": "C047",
       "subject_name": "塙麟",
       "object_name": "塙王",
-      "relation": "麒麟与王",
-      "period": "巧国",
-      "source": "待逐章复核 · 项目工作表",
-      "url": "https://raw.githubusercontent.com/lpearf-pixel/Twelve-Kingdoms/main/data/characters.csv",
-      "evidence": "provisional"
+      "relation": "病中劝王恢复善政",
+      "period": "TV 第13集，塙王命她杀阳子之前",
+      "source": "TV 第13集 · Hulu 日本分集简介",
+      "url": "https://www.hulu.jp/watch/60740296",
+      "evidence": "tv_synopsis"
+    },
+    {
+      "subject": "C047",
+      "object": "C048",
+      "subject_name": "塙王",
+      "object_name": "塙麟",
+      "relation": "命令她杀死阳子",
+      "period": "TV 第13集，阳子出面制止。命令不代表已经执行",
+      "source": "TV 第13集 · Hulu 日本分集简介",
+      "url": "https://www.hulu.jp/watch/60740296",
+      "evidence": "tv_synopsis"
     }
   ],
   "candidate_episodes": [
