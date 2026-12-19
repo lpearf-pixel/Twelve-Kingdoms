@@ -12,10 +12,10 @@
 
 - [杉本优香](../C038/) → [达姐](../C057/)　从后方抓住对方 · TV 第3集初遇，不能据此断定已知对方后续计划　[TV 03 · 分集配图，时间待核](https://tubitv.com/tv-shows/556867/s01-e03-shadow-of-the-moon-sea-of-the-shadow-pt-3)
 
-## [分集配图](../../docs/episode-images.md) · Tubi 外链，时间码待核
+## [分集配图](../../docs/episode-images.md) · 平台外链，时间码待核
 
-[![第 3 集 · EP03-C057](https://canvas-lb.tubitv.com/opts/1lNfjQEtj5s20A==/4c4e1934-73b0-41ad-846b-09beab57ea7a/CIAFEOgCOgUxLjEuOQ==)](https://tubitv.com/tv-shows/556867/s01-e03-shadow-of-the-moon-sea-of-the-shadow-pt-3)
+[![Tubi 第 3 集 · EP03-C057](https://canvas-lb.tubitv.com/opts/1lNfjQEtj5s20A==/4c4e1934-73b0-41ad-846b-09beab57ea7a/CIAFEOgCOgUxLjEuOQ==)](https://tubitv.com/tv-shows/556867/s01-e03-shadow-of-the-moon-sea-of-the-shadow-pt-3)
 
-第 3 集 · EP03-C057　近正面，脚部出画。左前，紫粉包头巾、深紫领、土黄外衣，肩头被杉本手臂遮挡。 配图取色 头巾 `#966678` [311, 57]
+Tubi 第 3 集 · EP03-C057　近正面，脚部出画。左前，紫粉包头巾、深紫领、土黄外衣，肩头被杉本手臂遮挡。 配图取色 头巾 `#966678` [311, 57]
 
 候选集号　3 4

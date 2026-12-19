@@ -87,5 +87,29 @@
   "artbook_pages": "98",
   "turnaround": "未核齐",
   "missing": "同装全身正侧背核验",
-  "production_ready": false
+  "production_ready": false,
+  "episode_images": [
+    {
+      "id": "DA24-C044",
+      "episode": 24,
+      "time": null,
+      "source": "https://animestore.docomo.ne.jp/animestore/cd_pc?partId=11296024",
+      "image": "https://cs1.animestore.docomo.ne.jp/anime/1/12/96/dYyHew/024/nDAraQ/11296024_1_6.png?1427216400000",
+      "sha256": "fe52f5e8ef77abc6a86c0fdf92058abc53be305650cfca4a7d7c010c55bf577f",
+      "view": "右向斜面",
+      "variant": null,
+      "notes": "右向斜面，足部未完整显示。鬓花、金色长耳饰和红指甲，手指抬至面前。",
+      "status": "已验图，时间码待核",
+      "date": "2026-12-19",
+      "feet_visible": false,
+      "full_body": false,
+      "preview_sample": null,
+      "provider": "dアニメストア",
+      "size": [
+        208,
+        117
+      ],
+      "supplemental_view": false
+    }
+  ]
 }

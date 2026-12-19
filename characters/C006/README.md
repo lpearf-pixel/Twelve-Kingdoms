@@ -14,4 +14,10 @@
 
 - [清秀](../C006/) → [大木铃](../C004/)　旅伴 · 旅途　[待逐章复核 · 项目工作表](https://raw.githubusercontent.com/lpearf-pixel/Twelve-Kingdoms/main/data/characters.csv)
 
+## [分集配图](../../docs/episode-images.md) · 平台外链，时间码待核
+
+[![dアニメストア 第 30 集 · DA30-C006](https://cs1.animestore.docomo.ne.jp/anime/1/12/96/dYyHew/030/pOR32Q/11296030_1_6.png?1427216400000)](https://animestore.docomo.ne.jp/animestore/cd_pc?partId=11296030)
+
+dアニメストア 第 30 集 · DA30-C006　闭眼侧面，足部未完整显示。短发，口角有血迹。受伤场景，留作表情参考。
+
 候选集号　28 29 30

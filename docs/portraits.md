@@ -1,6 +1,10 @@
 # 人物定装与造型参考
 
-[33 张分集配图，涉及 12 人、35 条人物标注](episode-images.md)。外链配图单列，不计作带时间码截图或全身视图。
+[59 张分集配图，涉及 20 人、72 条人物标注（含 1 条补充视野）](episode-images.md)。外链配图单列，不计作带时间码截图或三视图验收。
+
+|芥瑚与阳子 · 第 2 集|塙麟 · 第 5 集|阳子武装站姿 · 第 36 集|
+|---|---|---|
+|[![第 2 集](https://cs1.animestore.docomo.ne.jp/anime/1/12/96/dYyHew/002/efqVzA/11296002_1_6.png?1427216400000)](https://animestore.docomo.ne.jp/animestore/cd_pc?partId=11296002)|[![第 5 集](https://cs1.animestore.docomo.ne.jp/anime/1/12/96/dYyHew/005/mtquUg/11296005_1_6.png?1427216400000)](https://animestore.docomo.ne.jp/animestore/cd_pc?partId=11296005)|[![第 36 集](https://cs1.animestore.docomo.ne.jp/anime/1/12/96/dYyHew/036/q-_hng/11296036_1_6.png?1427216400000)](https://animestore.docomo.ne.jp/animestore/cd_pc?partId=11296036)|
 
 |达姐与杉本 · 第 3 集|阳子早期行旅 · 第 5 集|幼年泰麒 · 第 18 集|
 |---|---|---|

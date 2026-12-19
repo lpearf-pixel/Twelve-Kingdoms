@@ -45,27 +45,34 @@ sources['F01'] = ('TV 01 · 课堂同框', raw + 'assets/stills/ep01/10-36.jpg')
 sources['AG13'] = ('动画原案展目 54 页', 'https://yamadakawaraban.ninja-web.net/TVanimationTwelveKingdomsCharacterBlueprintList_osaka20240502.pdf')
 sources['K23'] = ('二手人物资料，待核原文', 'https://renote.net/articles/9630/page/10')
 sources['T03'] = ('TV 03 · 分集配图，时间待核', next(r[5] for r in read('portrait-index') if r[0]=='EP03-C057'))
+sources['D40'] = ('TV 第40集 · d动画商城剧情简介', 'https://animestore.docomo.ne.jp/animestore/ci_pc?partId=11296040&workId=11296')
 edges = []
 for a, b, label, period, key in data['edges']:
     title, url = sources[key]
     edges.append(dict(subject=ids[a], object=ids[b], subject_name=a, object_name=b,
                       relation=label, period=period, source=title, url=url,
-                      evidence={'T03':'tv_preview','K23':'provisional','R':'provisional','TV':'tv','F41':'tv','F01':'tv','AG13':'catalog'}.get(key,'publisher_synopsis')))
+                      evidence={'D40':'tv_synopsis','T03':'tv_preview','K23':'provisional','R':'provisional','TV':'tv','F41':'tv','F01':'tv','AG13':'catalog'}.get(key,'publisher_synopsis')))
 save(out / 'relations.json', edges)
 colors = read('character-colors') + data['extra_colors']
 refs = read('portrait-index')
 previews = {}
 external = {r[0]: r for r in refs if r[3]=='分集配图'}
 seen = set()
-for key, ep, cid, view, phase, digest, part, x, y, rgb in read('episode-images'):
+for key, ep, cid, view, phase, digest, part, x, y, rgb, feet, body, supplement in read('episode-images'):
     _, who, _, _, notes, source, image, status, date = external[key]
-    assert key == f'EP{int(ep):02}-{cid}' and ids[who] == cid and key not in seen
+    prefix = key[:2]
+    assert prefix in ('EP', 'DA')
+    assert key == f'{prefix}{int(ep):02}-{cid}' and ids[who] == cid and key not in seen
     assert not phase or phase in {v[0] for v in data['variants'][who]}
     seen.add(key)
     sample = dict(part=part, xy=[int(x), int(y)], hex=rgb) if rgb else None
+    assert {feet, body, supplement} <= {'0','1'} and body <= feet
     previews.setdefault(cid, []).append(dict(id=key, episode=int(ep), time=None, source=source,
         image=image, sha256=digest, view=view, variant=phase or None, notes=notes, status=status,
-        date=date, feet_visible=False, full_body=False, preview_sample=sample))
+        date=date, feet_visible=feet=='1', full_body=body=='1', preview_sample=sample))
+    if prefix == 'DA':
+        previews[cid][-1].update(provider='dアニメストア', size=[208,117],
+            supplemental_view=(supplement == '1'))
 assert seen == set(external)
 table = []
 for name, group, alt, role, focus, episodes, *_ in people:
@@ -112,7 +119,7 @@ for name, group, alt, role, focus, episodes, *_ in people:
         profile['episode_images'] = previews[cid]
     save(folder / 'profile.json', profile)
     actual = [s for s in shots if s['path']]
-    table.append(f'|[{name}]({cid}/) | {role} | {len(actual)} | {len(previews.get(cid, []))} | {len(links)} | {gap} |')
+    table.append(f'|[{name}]({cid}/) | {role} | {len(actual)} | {sum(not s.get('supplemental_view') for s in previews.get(cid, []))} | {len(links)} | {gap} |')
     md = [f'# {name} · {cid}', '[人物目录](../) · [读取 JSON](profile.json) · [画集索引](../../docs/model-sheets.md)',
           role + '　｜　' + group + '　｜　检索名 ' + '、'.join(aliases or [name]),
           f'**{len(actual)} 张电视画面**　{focus}。画集查页 {pages or "待查"}。待补 {gap}。']
@@ -151,9 +158,9 @@ for name, group, alt, role, focus, episodes, *_ in people:
         if not s['path']:
             md.append(f"仅定位 · [{s['id']} 第 {s['episode']} 集 {s['time']}]({s['source']})　{s['notes']}")
     if cid in previews:
-        md.append('## [分集配图](../../docs/episode-images.md) · Tubi 外链，时间码待核')
+        md.append('## [分集配图](../../docs/episode-images.md) · 平台外链，时间码待核')
         for item in previews[cid]:
-            label = f"第 {item['episode']} 集 · {item['id']}"
+            label = f"{item.get('provider','Tubi')} 第 {item['episode']} 集 · {item['id']}"
             sample = item['preview_sample']
             extra = f" 配图取色 {sample['part']} `{sample['hex']}` {sample['xy']}" if sample else ''
             md.append(f"[![{label}]({item['image']})]({item['source']})\n\n{label}　{item['notes']}{extra}")

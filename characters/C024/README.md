@@ -20,6 +20,16 @@
 
 [第 18 集 11:45 · 俯身近景](https://tubitv.com/tv-shows/556882/s01-e18-sea-of-the-wind-shore-of-the-labyrinth-pt-4) · TV18-10 · 阶段待核　左侧白发和青绿眼睛，前景遮面
 
+## [分集配图](../../docs/episode-images.md) · 平台外链，时间码待核
+
+[![dアニメストア 第 15 集 · DA15-C024](https://cs1.animestore.docomo.ne.jp/anime/1/12/96/dYyHew/015/n3AGKw/11296015_1_6.png?1427216400000)](https://animestore.docomo.ne.jp/animestore/cd_pc?partId=11296015)
+
+dアニメストア 第 15 集 · DA15-C024　闭眼侧面，足部未完整显示。白发，双手贴近金色卵果，肩下出画。蓬山守护期。
+
+[![dアニメストア 第 18 集 · DA18-C024](https://cs1.animestore.docomo.ne.jp/anime/1/12/96/dYyHew/018/JqQw1A/11296018_1_6.png?1427216400000)](https://animestore.docomo.ne.jp/animestore/cd_pc?partId=11296018)
+
+dアニメストア 第 18 集 · DA18-C024　斜背局部，足部未完整显示。右侧白发垂在斑纹兽身上，后躯及四足不完整。
+
 ## 出版图与辅助线索 · 外链可能失效
 
 ![風の海 迷宮の岸 头像](https://www.shinchosha.co.jp/12kokuki/img/common/chara/chara_thumb_13.jpg)

@@ -56,11 +56,19 @@
 
 [第 39 集 22:56 · 左向侧身](https://tubitv.com/tv-shows/556903/s01-e39-a-great-distance-in-the-wind-the-sky-at-dawn-the-final-chapter) · J3901 · edict　右侧白金长发垂至小腿，黑袍白色袖边与下摆可见，身体前倾，鞋被台阶遮挡。
 
-## [分集配图](../../docs/episode-images.md) · Tubi 外链，时间码待核
+## [分集配图](../../docs/episode-images.md) · 平台外链，时间码待核
 
-[![第 22 集 · EP22-C002](https://canvas-lb.tubitv.com/opts/XbmKrkgPXVIrmA==/15bf91b7-d9d2-4160-b7dc-ab98e6f7773c/CIAFEOgCOgUxLjEuOQ==)](https://tubitv.com/tv-shows/556886/s01-e22-sea-of-the-wind-shore-of-the-labyrinth-chapter-of-correspondence)
+[![Tubi 第 22 集 · EP22-C002](https://canvas-lb.tubitv.com/opts/XbmKrkgPXVIrmA==/15bf91b7-d9d2-4160-b7dc-ab98e6f7773c/CIAFEOgCOgUxLjEuOQ==)](https://tubitv.com/tv-shows/556886/s01-e22-sea-of-the-wind-shore-of-the-labyrinth-chapter-of-correspondence)
 
-第 22 集 · EP22-C002　正面，脚部出画。人形，浅金长发分垂，深色交领带浅色滚边。
+Tubi 第 22 集 · EP22-C002　正面，脚部出画。人形，浅金长发分垂，深色交领带浅色滚边。
+
+[![dアニメストア 第 20 集 · DA20-C002](https://cs1.animestore.docomo.ne.jp/anime/1/12/96/dYyHew/020/rRSFog/11296020_1_6.png?1427216400000)](https://animestore.docomo.ne.jp/animestore/cd_pc?partId=11296020)
+
+dアニメストア 第 20 集 · DA20-C002　斜正面，足部未完整显示。左侧人形，浅发垂胸，深衣交领，蓬山篇。
+
+[![dアニメストア 第 25 集 · DA25-C002](https://cs1.animestore.docomo.ne.jp/anime/1/12/96/dYyHew/025/G1tR2Q/11296025_1_6.png?1427216400000)](https://animestore.docomo.ne.jp/animestore/cd_pc?partId=11296025)
+
+dアニメストア 第 25 集 · DA25-C002　左向侧面，足部未完整显示。右侧人形，浅金长发垂肩，衣领和深色外层可辨，腰下截断。
 
 ## 出版图与辅助线索 · 外链可能失效
 

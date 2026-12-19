@@ -70,5 +70,29 @@
   "artbook_pages": "48、49",
   "turnaround": "未核齐",
   "missing": "同装全身正侧背核验",
-  "production_ready": false
+  "production_ready": false,
+  "episode_images": [
+    {
+      "id": "DA28-C039",
+      "episode": 28,
+      "time": null,
+      "source": "https://animestore.docomo.ne.jp/animestore/cd_pc?partId=11296028",
+      "image": "https://cs1.animestore.docomo.ne.jp/anime/1/12/96/dYyHew/028/CZZDZg/11296028_1_6.png?1427216400000",
+      "sha256": "002b88c59f00bf6216243462825b7a1cc64a5ecc2394483f940c5eb7666a5ec8",
+      "view": "近正面",
+      "variant": null,
+      "notes": "近正面，足部未完整显示。额头布带，短发、浅色围巾，面部处在阴影中。",
+      "status": "已验图，时间码待核",
+      "date": "2026-12-19",
+      "feet_visible": false,
+      "full_body": false,
+      "preview_sample": null,
+      "provider": "dアニメストア",
+      "size": [
+        208,
+        117
+      ],
+      "supplemental_view": false
+    }
+  ]
 }

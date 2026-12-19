@@ -22,15 +22,23 @@
 
 [第 1 集 19:02 · 斜背上身](https://tubitv.com/tv-shows/556865/s01-e01-shadow-of-the-moon-sea-of-the-shadow-pt-1) · TV01-05 · 阶段待核　左侧齐颈短发，水手服后领有白线
 
-## [分集配图](../../docs/episode-images.md) · Tubi 外链，时间码待核
+## [分集配图](../../docs/episode-images.md) · 平台外链，时间码待核
 
-[![第 2 集 · EP02-C038](https://canvas-lb.tubitv.com/opts/RJUMjh72BRnE9w==/6ed9c4dc-9d79-4426-a38a-a79c287e0447/CIAFEOgCOgUxLjEuOQ==)](https://tubitv.com/tv-shows/556866/s01-e02-shadow-of-the-moon-sea-of-the-shadow-pt-2)
+[![Tubi 第 2 集 · EP02-C038](https://canvas-lb.tubitv.com/opts/RJUMjh72BRnE9w==/6ed9c4dc-9d79-4426-a38a-a79c287e0447/CIAFEOgCOgUxLjEuOQ==)](https://tubitv.com/tv-shows/556866/s01-e02-shadow-of-the-moon-sea-of-the-shadow-pt-2)
 
-第 2 集 · EP02-C038　斜正面，脚部出画。校服，黑短发、深色水手领和浅色双线，视线向侧下方。
+Tubi 第 2 集 · EP02-C038　斜正面，脚部出画。校服，黑短发、深色水手领和浅色双线，视线向侧下方。
 
-[![第 3 集 · EP03-C038](https://canvas-lb.tubitv.com/opts/1lNfjQEtj5s20A==/4c4e1934-73b0-41ad-846b-09beab57ea7a/CIAFEOgCOgUxLjEuOQ==)](https://tubitv.com/tv-shows/556867/s01-e03-shadow-of-the-moon-sea-of-the-shadow-pt-3)
+[![Tubi 第 3 集 · EP03-C038](https://canvas-lb.tubitv.com/opts/1lNfjQEtj5s20A==/4c4e1934-73b0-41ad-846b-09beab57ea7a/CIAFEOgCOgUxLjEuOQ==)](https://tubitv.com/tv-shows/556867/s01-e03-shadow-of-the-moon-sea-of-the-shadow-pt-3)
 
-第 3 集 · EP03-C038　斜正面，脚部出画。右后，短发外翻，皱眉，从背后抓住达姐，校服袖口有白线。
+Tubi 第 3 集 · EP03-C038　斜正面，脚部出画。右后，短发外翻，皱眉，从背后抓住达姐，校服袖口有白线。
+
+[![dアニメストア 第 9 集 · DA09-C038](https://cs1.animestore.docomo.ne.jp/anime/1/12/96/dYyHew/009/CDUbeg/11296009_1_6.png?1427216400000)](https://animestore.docomo.ne.jp/animestore/cd_pc?partId=11296009)
+
+dアニメストア 第 9 集 · DA09-C038　俯拍近正面，足部未完整显示。黑短发，暗红衣襟，手收在胸口。与蓬莱水手服分开。
+
+[![dアニメストア 第 12 集 · DA12-C038](https://cs1.animestore.docomo.ne.jp/anime/1/12/96/dYyHew/012/24o3Pg/11296012_1_6.png?1427216400000)](https://animestore.docomo.ne.jp/animestore/cd_pc?partId=11296012)
+
+dアニメストア 第 12 集 · DA12-C038　右向斜面，足部未完整显示。前景短发，俯身持剑，手腕与衣袖可辨，下身被裁。
 
 ## 出版图与辅助线索 · 外链可能失效
 

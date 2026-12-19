@@ -13,6 +13,8 @@
 |[珠晶](../characters/C017/)|![珠晶偏正](../assets/stills/ep28/18-47.jpg)28 集 18:47|![斜侧](../assets/stills/ep27/05-14.jpg)27 集 05:14|![珠晶在右](../assets/stills/ep28/17-36.jpg)右侧，裙遮足|
 |[供麒](../characters/C018/)|![供麒在左](../assets/stills/ep27/04-40.jpg)27 集 04:40 左侧|![侧脸](../assets/stills/ep28/17-49.jpg)28 集 17:49|![供麒在左](../assets/stills/ep28/17-36.jpg)左侧，可见双鞋|
 
+[正片取色表](../data/character-colors.csv)新增 K2703 右袖和面颊、Z2805 腰间垂条和腰结暗面。仅适用于在位宫装。
+
 ## 同套站姿三视图
 
 |角色|正面|严格侧面|背面|

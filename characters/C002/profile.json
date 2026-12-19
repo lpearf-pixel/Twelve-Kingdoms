@@ -272,6 +272,50 @@
       "feet_visible": false,
       "full_body": false,
       "preview_sample": null
+    },
+    {
+      "id": "DA20-C002",
+      "episode": 20,
+      "time": null,
+      "source": "https://animestore.docomo.ne.jp/animestore/cd_pc?partId=11296020",
+      "image": "https://cs1.animestore.docomo.ne.jp/anime/1/12/96/dYyHew/020/rRSFog/11296020_1_6.png?1427216400000",
+      "sha256": "b9ec0444c7d451f9ab186f4ad69c2bacabbe7dd7c75b33f01b36adce139651f0",
+      "view": "斜正面",
+      "variant": null,
+      "notes": "斜正面，足部未完整显示。左侧人形，浅发垂胸，深衣交领，蓬山篇。",
+      "status": "已验图，时间码待核",
+      "date": "2026-12-19",
+      "feet_visible": false,
+      "full_body": false,
+      "preview_sample": null,
+      "provider": "dアニメストア",
+      "size": [
+        208,
+        117
+      ],
+      "supplemental_view": false
+    },
+    {
+      "id": "DA25-C002",
+      "episode": 25,
+      "time": null,
+      "source": "https://animestore.docomo.ne.jp/animestore/cd_pc?partId=11296025",
+      "image": "https://cs1.animestore.docomo.ne.jp/anime/1/12/96/dYyHew/025/G1tR2Q/11296025_1_6.png?1427216400000",
+      "sha256": "26d915d5e454ce5fb01703593b18d7d10ab6102133656d53fa63c762026998f8",
+      "view": "左向侧面",
+      "variant": null,
+      "notes": "左向侧面，足部未完整显示。右侧人形，浅金长发垂肩，衣领和深色外层可辨，腰下截断。",
+      "status": "已验图，时间码待核",
+      "date": "2026-12-19",
+      "feet_visible": false,
+      "full_body": false,
+      "preview_sample": null,
+      "provider": "dアニメストア",
+      "size": [
+        208,
+        117
+      ],
+      "supplemental_view": false
     }
   ]
 }

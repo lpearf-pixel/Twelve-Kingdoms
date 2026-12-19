@@ -36,6 +36,30 @@
   ],
   "artbook_pages": "57b",
   "turnaround": "未核齐",
-  "missing": "首张可辨认正片图",
-  "production_ready": false
+  "missing": "首张带时间码正片图、全身与形态",
+  "production_ready": false,
+  "episode_images": [
+    {
+      "id": "DA05-C048",
+      "episode": 5,
+      "time": null,
+      "source": "https://animestore.docomo.ne.jp/animestore/cd_pc?partId=11296005",
+      "image": "https://cs1.animestore.docomo.ne.jp/anime/1/12/96/dYyHew/005/mtquUg/11296005_1_6.png?1427216400000",
+      "sha256": "1a2879d6a1a1b1d0ce338a726ec9105ab5c46d3c1e3c77b5d0b3499b5e4abf7c",
+      "view": "人形正面",
+      "variant": null,
+      "notes": "人形正面，足部未完整显示。浅色长发侧分，垂耳饰、深衣浅滚边，肩旁有鸟。逆光，不能据此定常光发色。",
+      "status": "已验图，时间码待核",
+      "date": "2026-12-19",
+      "feet_visible": false,
+      "full_body": false,
+      "preview_sample": null,
+      "provider": "dアニメストア",
+      "size": [
+        208,
+        117
+      ],
+      "supplemental_view": false
+    }
+  ]
 }

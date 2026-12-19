@@ -82,5 +82,51 @@
   "artbook_pages": "",
   "turnaround": "未核齐",
   "missing": "同装全身正侧背核验",
-  "production_ready": false
+  "production_ready": false,
+  "episode_images": [
+    {
+      "id": "DA15-C024",
+      "episode": 15,
+      "time": null,
+      "source": "https://animestore.docomo.ne.jp/animestore/cd_pc?partId=11296015",
+      "image": "https://cs1.animestore.docomo.ne.jp/anime/1/12/96/dYyHew/015/n3AGKw/11296015_1_6.png?1427216400000",
+      "sha256": "7666c4c4209df6ca84f2de207aa3d2c3d555d68a281be5e728ffbcf3ca000121",
+      "view": "闭眼侧面",
+      "variant": null,
+      "notes": "闭眼侧面，足部未完整显示。白发，双手贴近金色卵果，肩下出画。蓬山守护期。",
+      "status": "已验图，时间码待核",
+      "date": "2026-12-19",
+      "feet_visible": false,
+      "full_body": false,
+      "preview_sample": null,
+      "provider": "dアニメストア",
+      "size": [
+        208,
+        117
+      ],
+      "supplemental_view": false
+    },
+    {
+      "id": "DA18-C024",
+      "episode": 18,
+      "time": null,
+      "source": "https://animestore.docomo.ne.jp/animestore/cd_pc?partId=11296018",
+      "image": "https://cs1.animestore.docomo.ne.jp/anime/1/12/96/dYyHew/018/JqQw1A/11296018_1_6.png?1427216400000",
+      "sha256": "2c946721f6638ef4f090437a5c6d3eafd059361b2a76f0ab432299150febb943",
+      "view": "斜背局部",
+      "variant": null,
+      "notes": "斜背局部，足部未完整显示。右侧白发垂在斑纹兽身上，后躯及四足不完整。",
+      "status": "已验图，时间码待核",
+      "date": "2026-12-19",
+      "feet_visible": false,
+      "full_body": false,
+      "preview_sample": null,
+      "provider": "dアニメストア",
+      "size": [
+        208,
+        117
+      ],
+      "supplemental_view": false
+    }
+  ]
 }

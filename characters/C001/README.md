@@ -22,6 +22,8 @@
 
 **庆国 · 初敕朝服** `edict`　第39集金色小发饰与黑金交领，区别第40集黑金冠白袖。　Y3901 / Y3902
 
+**庆国 · 武装** `armor`　第36集配图可辨甲片、绑腿与鞋。与行旅灰衣和初敕礼服分开。　暂无已归类镜头
+
 ## 人物关系与发生时点
 
 - [景麒](../C002/) → [中岛阳子](../C001/)　选定并立誓效忠 · 蓬莱初遇　[月之影 影之海](https://www.shinchosha.co.jp/12kokuki/series/2.html)
@@ -47,6 +49,8 @@
 - [中岛正志](../C054/) → [中岛阳子](../C001/)　父亲 · 蓬莱 · 动画设定　[动画原案展目 54 页](https://yamadakawaraban.ninja-web.net/TVanimationTwelveKingdomsCharacterBlueprintList_osaka20240502.pdf)
 
 - [中岛律子](../C055/) → [中岛阳子](../C001/)　母亲 · 蓬莱 · 待核原著称谓　[待逐章复核 · 项目工作表](https://raw.githubusercontent.com/lpearf-pixel/Twelve-Kingdoms/main/data/characters.csv)
+
+- [中岛阳子](../C001/) → [桓魋](../C009/)　派遣送信 · TV 第40集，庆国致芳国的亲书　[TV 第40集 · d动画商城剧情简介](https://animestore.docomo.ne.jp/animestore/ci_pc?partId=11296040&workId=11296)
 
 ## 镜头色样
 
@@ -104,47 +108,91 @@
 
 [第 40 集 04:14 · 右向侧坐](https://tubitv.com/tv-shows/556904/s01-e40-ally-of-the-moon) · Y4001 · court　画面最左，黑金冠、红发、垂饰和白袖可见。画边截去后脑部分
 
-## [分集配图](../../docs/episode-images.md) · Tubi 外链，时间码待核
+## [分集配图](../../docs/episode-images.md) · 平台外链，时间码待核
 
-[![第 1 集 · EP01-C001](https://canvas-lb.tubitv.com/opts/a-4MqGNzmR_wfA==/077f3ab8-6005-42f9-ab2e-bdee8f5c0ee3/CIAFEOgCOgUxLjEuOQ==)](https://tubitv.com/tv-shows/556865/s01-e01-shadow-of-the-moon-sea-of-the-shadow-pt-1)
+[![Tubi 第 1 集 · EP01-C001](https://canvas-lb.tubitv.com/opts/a-4MqGNzmR_wfA==/077f3ab8-6005-42f9-ab2e-bdee8f5c0ee3/CIAFEOgCOgUxLjEuOQ==)](https://tubitv.com/tv-shows/556865/s01-e01-shadow-of-the-moon-sea-of-the-shadow-pt-1)
 
-第 1 集 · EP01-C001　正面偏转，脚部出画。蓬莱，粉色上衣、白尖领，头顶裁切。不能据此补校服裙装。
+Tubi 第 1 集 · EP01-C001　正面偏转，脚部出画。蓬莱，粉色上衣、白尖领，头顶裁切。不能据此补校服裙装。
 
-[![第 4 集 · EP04-C001](https://canvas-lb.tubitv.com/opts/d1GbvRjwBjGOfQ==/4e0ae01c-8df9-4b41-ab99-70a783d46ad2/CIAFEOgCOgUxLjEuOQ==)](https://tubitv.com/tv-shows/556868/s01-e04-shadow-of-the-moon-sea-of-the-shadow-pt-4)
+[![Tubi 第 4 集 · EP04-C001](https://canvas-lb.tubitv.com/opts/d1GbvRjwBjGOfQ==/4e0ae01c-8df9-4b41-ab99-70a783d46ad2/CIAFEOgCOgUxLjEuOQ==)](https://tubitv.com/tv-shows/556868/s01-e04-shadow-of-the-moon-sea-of-the-shadow-pt-4)
 
-第 4 集 · EP04-C001　斜正面，脚部出画。渡海早期，散发、浅色颈布、粉红外衣，深色斜缘。与灰紫行旅装分开。 配图取色 外衣 `#B85454` [495, 300]
+Tubi 第 4 集 · EP04-C001　斜正面，脚部出画。渡海早期，散发、浅色颈布、粉红外衣，深色斜缘。与灰紫行旅装分开。 配图取色 外衣 `#B85454` [495, 300]
 
-[![第 5 集 · EP05-C001](https://canvas-lb.tubitv.com/opts/3q79MHIwe96Vsg==/e696d86b-c7ed-48b5-a84e-47b6381c4896/CIAFEOgCOgUxLjEuOQ==)](https://tubitv.com/tv-shows/556869/s01-e05-shadow-of-the-moon-sea-of-the-shadow-pt-5)
+[![Tubi 第 5 集 · EP05-C001](https://canvas-lb.tubitv.com/opts/3q79MHIwe96Vsg==/e696d86b-c7ed-48b5-a84e-47b6381c4896/CIAFEOgCOgUxLjEuOQ==)](https://tubitv.com/tv-shows/556869/s01-e05-shadow-of-the-moon-sea-of-the-shadow-pt-5)
 
-第 5 集 · EP05-C001　近正面，脚部出画。渡海早期，粉色头巾遮发，颈侧有结，灰紫颈布与深红衣缘可辨。 配图取色 头巾 `#CEA8B0` [315, 75]
+Tubi 第 5 集 · EP05-C001　近正面，脚部出画。渡海早期，粉色头巾遮发，颈侧有结，灰紫颈布与深红衣缘可辨。 配图取色 头巾 `#CEA8B0` [315, 75]
 
-[![第 6 集 · EP06-C001](https://canvas-lb.tubitv.com/opts/hp-k_XvC-l_6BA==/47e9972f-f4fe-4682-afe3-aac43f1f0866/CIAFEOgCOgUxLjEuOQ==)](https://tubitv.com/tv-shows/556870/s01-e06-shadow-of-the-moon-sea-of-the-shadow-pt-6)
+[![Tubi 第 6 集 · EP06-C001](https://canvas-lb.tubitv.com/opts/hp-k_XvC-l_6BA==/47e9972f-f4fe-4682-afe3-aac43f1f0866/CIAFEOgCOgUxLjEuOQ==)](https://tubitv.com/tv-shows/556870/s01-e06-shadow-of-the-moon-sea-of-the-shadow-pt-6)
 
-第 6 集 · EP06-C001　斜正面，脚部出画。渡海早期，长发散下，粉红衣身，眉头收紧。与同集后段束发灰衣分开。 配图取色 外衣 `#B65D5E` [392, 327]
+Tubi 第 6 集 · EP06-C001　斜正面，脚部出画。渡海早期，长发散下，粉红衣身，眉头收紧。与同集后段束发灰衣分开。 配图取色 外衣 `#B65D5E` [392, 327]
 
-[![第 9 集 · EP09-C001](https://canvas-lb.tubitv.com/opts/ev6whMf2t4leTQ==/00592504-a793-4f2d-8bfc-d524d5a4d14e/CIAFEOgCOgUxLjEuOQ==)](https://tubitv.com/tv-shows/556873/s01-e09-shadow-of-the-moon-sea-of-the-shadow-pt-9)
+[![Tubi 第 9 集 · EP09-C001](https://canvas-lb.tubitv.com/opts/ev6whMf2t4leTQ==/00592504-a793-4f2d-8bfc-d524d5a4d14e/CIAFEOgCOgUxLjEuOQ==)](https://tubitv.com/tv-shows/556873/s01-e09-shadow-of-the-moon-sea-of-the-shadow-pt-9)
 
-第 9 集 · EP09-C001　正面，脚部出画。中间，红发高束，灰色立领，视线向前。腰下未见，整套服装待比对。
+Tubi 第 9 集 · EP09-C001　正面，脚部出画。中间，红发高束，灰色立领，视线向前。腰下未见，整套服装待比对。
 
-[![第 10 集 · EP10-C001](https://canvas-lb.tubitv.com/opts/8BL1GvNLI4r7Rw==/8270898c-21ff-41c2-a251-24464b50e8e3/CIAFEOgCOgUxLjEuOQ==)](https://tubitv.com/tv-shows/556874/s01-e10-shadow-of-the-moon-sea-of-the-shadow-pt-10)
+[![Tubi 第 10 集 · EP10-C001](https://canvas-lb.tubitv.com/opts/8BL1GvNLI4r7Rw==/8270898c-21ff-41c2-a251-24464b50e8e3/CIAFEOgCOgUxLjEuOQ==)](https://tubitv.com/tv-shows/556874/s01-e10-shadow-of-the-moon-sea-of-the-shadow-pt-10)
 
-第 10 集 · EP10-C001　正面特写，脚部出画。红色刘海，紧眉，面部一侧有强阴影，不能定衣色。
+Tubi 第 10 集 · EP10-C001　正面特写，脚部出画。红色刘海，紧眉，面部一侧有强阴影，不能定衣色。
 
-[![第 14 集 · EP14-C001](https://canvas-lb.tubitv.com/opts/ae-3zc8slVAXcw==/79b1f3ce-4ad8-41dc-8953-3fe008ba63ec/CIAFEOgCOgUxLjEuOQ==)](https://tubitv.com/tv-shows/556878/s01-e14-shadow-of-the-moon-sea-of-the-shadow-chapter-of-recollection)
+[![Tubi 第 14 集 · EP14-C001](https://canvas-lb.tubitv.com/opts/ae-3zc8slVAXcw==/79b1f3ce-4ad8-41dc-8953-3fe008ba63ec/CIAFEOgCOgUxLjEuOQ==)](https://tubitv.com/tv-shows/556878/s01-e14-shadow-of-the-moon-sea-of-the-shadow-chapter-of-recollection)
 
-第 14 集 · EP14-C001　正面，脚部出画。金色领缘、黑色内领，侧发收拢。不能归为第39集初敕或第40集冠服。
+Tubi 第 14 集 · EP14-C001　正面，脚部出画。金色领缘、黑色内领，侧发收拢。不能归为第39集初敕或第40集冠服。
 
-[![第 25 集 · EP25-C001](https://canvas-lb.tubitv.com/opts/lnAkRJFrjXQqCg==/31f66e09-519e-4e47-b02c-67f2495e2c58/CIAFEOgCOgUxLjEuOQ==)](https://tubitv.com/tv-shows/556889/s01-e25-a-great-distance-in-the-wind-the-sky-at-dawn-pt-3)
+[![Tubi 第 25 集 · EP25-C001](https://canvas-lb.tubitv.com/opts/lnAkRJFrjXQqCg==/31f66e09-519e-4e47-b02c-67f2495e2c58/CIAFEOgCOgUxLjEuOQ==)](https://tubitv.com/tv-shows/556889/s01-e25-a-great-distance-in-the-wind-the-sky-at-dawn-pt-3)
 
-第 25 集 · EP25-C001　斜正面，脚部出画。庆国，红发向后收拢，深色立领，眼周逆光。不据局部指定礼服。
+Tubi 第 25 集 · EP25-C001　斜正面，脚部出画。庆国，红发向后收拢，深色立领，眼周逆光。不据局部指定礼服。
 
-[![第 36 集 · EP36-C001](https://canvas-lb.tubitv.com/opts/hR19wmaGiniUXw==/6f2a8afc-7d06-429c-b70f-522fa6435f5c/CIAFEOgCOgUxLjEuOQ==)](https://tubitv.com/tv-shows/556900/s01-e36-a-great-distance-in-the-wind-the-sky-at-dawn-pt-13)
+[![Tubi 第 36 集 · EP36-C001](https://canvas-lb.tubitv.com/opts/hR19wmaGiniUXw==/6f2a8afc-7d06-429c-b70f-522fa6435f5c/CIAFEOgCOgUxLjEuOQ==)](https://tubitv.com/tv-shows/556900/s01-e36-a-great-distance-in-the-wind-the-sky-at-dawn-pt-13)
 
-第 36 集 · EP36-C001　回头斜面，脚部出画。庆国，束发，肩后露出剑柄，眉压低。头部转向不能作身体侧视。
+Tubi 第 36 集 · EP36-C001　回头斜面，脚部出画。庆国，束发，肩后露出剑柄，眉压低。头部转向不能作身体侧视。
 
-[![第 39 集 · EP39-C001](https://canvas-lb.tubitv.com/opts/bLIK1C4Yfr6nqw==/6a32b92d-8a95-4456-a521-7fea0d3d8537/CIAFEOgCOgUxLjEuOQ==)](https://tubitv.com/tv-shows/556903/s01-e39-a-great-distance-in-the-wind-the-sky-at-dawn-the-final-chapter)
+[![Tubi 第 39 集 · EP39-C001](https://canvas-lb.tubitv.com/opts/bLIK1C4Yfr6nqw==/6a32b92d-8a95-4456-a521-7fea0d3d8537/CIAFEOgCOgUxLjEuOQ==)](https://tubitv.com/tv-shows/556903/s01-e39-a-great-distance-in-the-wind-the-sky-at-dawn-the-final-chapter)
 
-第 39 集 · EP39-C001　斜正面，脚部出画。庆国户外，红色高马尾、灰绿高领和深色衣缘。与宣读初敕的礼服分开。
+Tubi 第 39 集 · EP39-C001　斜正面，脚部出画。庆国户外，红色高马尾、灰绿高领和深色衣缘。与宣读初敕的礼服分开。
+
+[![dアニメストア 第 1 集 · DA01-C001](https://cs1.animestore.docomo.ne.jp/anime/1/12/96/dYyHew/001/tptNHQ/11296001_1_6.png?1427216400000)](https://animestore.docomo.ne.jp/animestore/cd_pc?partId=11296001)
+
+dアニメストア 第 1 集 · DA01-C001　左向站姿，鞋入画。右侧低头，裙摆、小腿及黑鞋可见，逆光。与TV01-01相似构图，仅补视野，不计新图。
+
+[![dアニメストア 第 2 集 · DA02-C001](https://cs1.animestore.docomo.ne.jp/anime/1/12/96/dYyHew/002/efqVzA/11296002_1_6.png?1427216400000)](https://animestore.docomo.ne.jp/animestore/cd_pc?partId=11296002)
+
+dアニメストア 第 2 集 · DA02-C001　左向斜面，足部未完整显示。左侧棕红长发，水手服领线露出，身体被羽翼遮挡。渡海途中。
+
+[![dアニメストア 第 3 集 · DA03-C001](https://cs1.animestore.docomo.ne.jp/anime/1/12/96/dYyHew/003/B_-ttA/11296003_1_6.png?1427216400000)](https://animestore.docomo.ne.jp/animestore/cd_pc?partId=11296003)
+
+dアニメストア 第 3 集 · DA03-C001　近正面，足部未完整显示。初期行旅，粉色包头巾、交领，斜带自肩向胸前延伸。与灰紫束发行旅装分开。
+
+[![dアニメストア 第 6 集 · DA06-C001](https://cs1.animestore.docomo.ne.jp/anime/1/12/96/dYyHew/006/3yzIGQ/11296006_1_6.png?1427216400000)](https://animestore.docomo.ne.jp/animestore/cd_pc?partId=11296006)
+
+dアニメストア 第 6 集 · DA06-C001　右向侧坐，足部未完整显示。左侧对弈，桌沿挡腰，腿部可见。坐姿、暖光，无法确认同装平视站姿。
+
+[![dアニメストア 第 7 集 · DA07-C001](https://cs1.animestore.docomo.ne.jp/anime/1/12/96/dYyHew/007/7PNNng/11296007_1_6.png?1427216400000)](https://animestore.docomo.ne.jp/animestore/cd_pc?partId=11296007)
+
+dアニメストア 第 7 集 · DA07-C001　仰视斜正面，足部未完整显示。黄昏逆光，灰上衣、深色高领，右肩后有长发，腰以下缺失。
+
+[![dアニメストア 第 8 集 · DA08-C001](https://cs1.animestore.docomo.ne.jp/anime/1/12/96/dYyHew/008/NvpRlQ/11296008_1_6.png?1427216400000)](https://animestore.docomo.ne.jp/animestore/cd_pc?partId=11296008)
+
+dアニメストア 第 8 集 · DA08-C001　斜面特写，足部未完整显示。眼睑压低，眉头内收，颊侧两绺发丝。落日暖光，不能用作固有色。
+
+[![dアニメストア 第 10 集 · DA10-C001](https://cs1.animestore.docomo.ne.jp/anime/1/12/96/dYyHew/010/Um_uhA/11296010_1_6.png?1427216400000)](https://animestore.docomo.ne.jp/animestore/cd_pc?partId=11296010)
+
+dアニメストア 第 10 集 · DA10-C001　右向侧面，足部未完整显示。右后，风吹红发，头部倾向下方，肩臂受前景遮挡。
+
+[![dアニメストア 第 12 集 · DA12-C001](https://cs1.animestore.docomo.ne.jp/anime/1/12/96/dYyHew/012/24o3Pg/11296012_1_6.png?1427216400000)](https://animestore.docomo.ne.jp/animestore/cd_pc?partId=11296012)
+
+dアニメストア 第 12 集 · DA12-C001　斜背，足部未完整显示。后方红发高束，肩背与杉本重叠。不能算行旅装背面全身。
+
+[![dアニメストア 第 25 集 · DA25-C001](https://cs1.animestore.docomo.ne.jp/anime/1/12/96/dYyHew/025/G1tR2Q/11296025_1_6.png?1427216400000)](https://animestore.docomo.ne.jp/animestore/cd_pc?partId=11296025)
+
+dアニメストア 第 25 集 · DA25-C001　左向侧坐，足部未完整显示。左侧宫廷高冠、红发与层叠领缘，坐姿。未核同装，不并入初敕或第40集冠服。
+
+[![dアニメストア 第 29 集 · DA29-C001](https://cs1.animestore.docomo.ne.jp/anime/1/12/96/dYyHew/029/0HrAtQ/11296029_1_6.png?1427216400000)](https://animestore.docomo.ne.jp/animestore/cd_pc?partId=11296029)
+
+dアニメストア 第 29 集 · DA29-C001　左向侧面，足部未完整显示。右侧束发，额带和耳侧碎发可见，脸部略仰，衣身出画。
+
+[![dアニメストア 第 36 集 · DA36-C001](https://cs1.animestore.docomo.ne.jp/anime/1/12/96/dYyHew/036/q-_hng/11296036_1_6.png?1427216400000)](https://animestore.docomo.ne.jp/animestore/cd_pc?partId=11296036)
+
+dアニメストア 第 36 集 · DA36-C001　左向站姿，鞋入画。右侧红发高束，甲片、浅色腰下衣层、绑腿和深鞋可辨，右缘有人物遮挡。武装不可代替初敕。
 
 ## 出版图与辅助线索 · 外链可能失效
 

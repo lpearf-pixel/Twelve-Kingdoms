@@ -19,6 +19,12 @@
         "R4002",
         "R4101"
       ]
+    },
+    {
+      "id": "beast",
+      "title": "麒麟形",
+      "note": "金色鬃毛与角见第11集配图，身体比例待核。",
+      "frame_ids": []
     }
   ],
   "frames": [
@@ -171,6 +177,50 @@
       "feet_visible": false,
       "full_body": false,
       "preview_sample": null
+    },
+    {
+      "id": "DA11-C031",
+      "episode": 11,
+      "time": null,
+      "source": "https://animestore.docomo.ne.jp/animestore/cd_pc?partId=11296011",
+      "image": "https://cs1.animestore.docomo.ne.jp/anime/1/12/96/dYyHew/011/NoqBkg/11296011_1_6.png?1427216400000",
+      "sha256": "327cf13bdce40c41775c0d7a9c12a1b88160224b609dad73cc90c7665a31625e",
+      "view": "左向侧面",
+      "variant": "beast",
+      "notes": "左向侧面，足部未完整显示。兽形头部，角、长耳、浅色面部和金鬃可见，角尖与躯干不全。",
+      "status": "已验图，时间码待核",
+      "date": "2026-12-19",
+      "feet_visible": false,
+      "full_body": false,
+      "preview_sample": null,
+      "provider": "dアニメストア",
+      "size": [
+        208,
+        117
+      ],
+      "supplemental_view": false
+    },
+    {
+      "id": "DA20-C031",
+      "episode": 20,
+      "time": null,
+      "source": "https://animestore.docomo.ne.jp/animestore/cd_pc?partId=11296020",
+      "image": "https://cs1.animestore.docomo.ne.jp/anime/1/12/96/dYyHew/020/rRSFog/11296020_1_6.png?1427216400000",
+      "sha256": "b9ec0444c7d451f9ab186f4ad69c2bacabbe7dd7c75b33f01b36adce139651f0",
+      "view": "斜正面",
+      "variant": null,
+      "notes": "斜正面，足部未完整显示。右侧金发人形，手靠面部，深色衣层和浅色袖口可辨。",
+      "status": "已验图，时间码待核",
+      "date": "2026-12-19",
+      "feet_visible": false,
+      "full_body": false,
+      "preview_sample": null,
+      "provider": "dアニメストア",
+      "size": [
+        208,
+        117
+      ],
+      "supplemental_view": false
     }
   ]
 }

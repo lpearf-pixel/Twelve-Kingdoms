@@ -144,5 +144,29 @@
   "artbook_pages": "64、65",
   "turnaround": "未核齐",
   "missing": "同装全身正侧背核验",
-  "production_ready": false
+  "production_ready": false,
+  "episode_images": [
+    {
+      "id": "DA19-C022",
+      "episode": 19,
+      "time": null,
+      "source": "https://animestore.docomo.ne.jp/animestore/cd_pc?partId=11296019",
+      "image": "https://cs1.animestore.docomo.ne.jp/anime/1/12/96/dYyHew/019/B8E45A/11296019_1_6.png?1427216400000",
+      "sha256": "1fbdf5a968f5d66331fe9534ccc899e1d66c6b30f3827217275d19fc1025a636",
+      "view": "右向侧面",
+      "variant": null,
+      "notes": "右向侧面，足部未完整显示。右侧银发，深色披挂，红色绑带与肩部轮廓可见。",
+      "status": "已验图，时间码待核",
+      "date": "2026-12-19",
+      "feet_visible": false,
+      "full_body": false,
+      "preview_sample": null,
+      "provider": "dアニメストア",
+      "size": [
+        208,
+        117
+      ],
+      "supplemental_view": false
+    }
+  ]
 }

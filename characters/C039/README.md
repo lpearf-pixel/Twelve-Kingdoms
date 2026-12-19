@@ -14,6 +14,12 @@
 
 - [浅野郁也](../C039/) → [中岛阳子](../C001/)　同学，被卷入渡海 · 电视版第2集　[TV 限定 · Tubi](https://tubitv.com/tv-shows/556866/s01-e02-shadow-of-the-moon-sea-of-the-shadow-pt-2)
 
+## [分集配图](../../docs/episode-images.md) · 平台外链，时间码待核
+
+[![dアニメストア 第 28 集 · DA28-C039](https://cs1.animestore.docomo.ne.jp/anime/1/12/96/dYyHew/028/CZZDZg/11296028_1_6.png?1427216400000)](https://animestore.docomo.ne.jp/animestore/cd_pc?partId=11296028)
+
+dアニメストア 第 28 集 · DA28-C039　近正面，足部未完整显示。额头布带，短发、浅色围巾，面部处在阴影中。
+
 ## 出版图与辅助线索 · 外链可能失效
 
 ![BOX1 外盒 发行方包装缩图](https://www.nbcuni.co.jp/rondorobe/anime/blu-ray/12kokuki/images/jacket1.png)

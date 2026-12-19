@@ -52,23 +52,39 @@
 
 [第 18 集 19:16 · 幼年偏正面](https://tubitv.com/tv-shows/556882/s01-e18-sea-of-the-wind-shore-of-the-labyrinth-pt-4) · TV18-15 · child　黑发中分，眼睛和嘴角可作微笑参考
 
-## [分集配图](../../docs/episode-images.md) · Tubi 外链，时间码待核
+## [分集配图](../../docs/episode-images.md) · 平台外链，时间码待核
 
-[![第 16 集 · EP16-C021](https://canvas-lb.tubitv.com/opts/HZEGmGAPrrRzSQ==/d2749ba8-000a-42f0-9e98-04904bcb8d2b/CIAFEOgCOgUxLjEuOQ==)](https://tubitv.com/tv-shows/556880/s01-e16-sea-of-the-wind-shore-of-the-labyrinth-pt-2)
+[![Tubi 第 16 集 · EP16-C021](https://canvas-lb.tubitv.com/opts/HZEGmGAPrrRzSQ==/d2749ba8-000a-42f0-9e98-04904bcb8d2b/CIAFEOgCOgUxLjEuOQ==)](https://tubitv.com/tv-shows/556880/s01-e16-sea-of-the-wind-shore-of-the-labyrinth-pt-2)
 
-第 16 集 · EP16-C021　正面，脚部出画。蓬山幼年人形，黑发垂肩，浅灰交领，微笑。
+Tubi 第 16 集 · EP16-C021　正面，脚部出画。蓬山幼年人形，黑发垂肩，浅灰交领，微笑。
 
-[![第 17 集 · EP17-C021](https://canvas-lb.tubitv.com/opts/wI5jRwZtBsoXJQ==/27cc6c39-64a6-4721-8724-3deefcf9f6ef/CIAFEOgCOgUxLjEuOQ==)](https://tubitv.com/tv-shows/556881/s01-e17-sea-of-the-wind-shore-of-the-labyrinth-pt-3)
+[![Tubi 第 17 集 · EP17-C021](https://canvas-lb.tubitv.com/opts/wI5jRwZtBsoXJQ==/27cc6c39-64a6-4721-8724-3deefcf9f6ef/CIAFEOgCOgUxLjEuOQ==)](https://tubitv.com/tv-shows/556881/s01-e17-sea-of-the-wind-shore-of-the-labyrinth-pt-3)
 
-第 17 集 · EP17-C021　斜正面，脚部出画。蓬山幼年人形，白布横覆额头，眉梢下垂。 配图取色 白布 `#E9E9E9` [310, 110]
+Tubi 第 17 集 · EP17-C021　斜正面，脚部出画。蓬山幼年人形，白布横覆额头，眉梢下垂。 配图取色 白布 `#E9E9E9` [310, 110]
 
-[![第 18 集 · EP18-C021](https://canvas-lb.tubitv.com/opts/p0ZhE-yyh0tDrg==/37089510-da0a-4e3b-94c4-161fc2667386/CIAFEOgCOgUxLjEuOQ==)](https://tubitv.com/tv-shows/556882/s01-e18-sea-of-the-wind-shore-of-the-labyrinth-pt-4)
+[![Tubi 第 18 集 · EP18-C021](https://canvas-lb.tubitv.com/opts/p0ZhE-yyh0tDrg==/37089510-da0a-4e3b-94c4-161fc2667386/CIAFEOgCOgUxLjEuOQ==)](https://tubitv.com/tv-shows/556882/s01-e18-sea-of-the-wind-shore-of-the-labyrinth-pt-4)
 
-第 18 集 · EP18-C021　斜正面，脚部出画。蓬山幼年人形，黑色外层、细金边和粉色花形饰物。外衣与浅色内领分记。 配图取色 外衣 `#4C4E58` [454, 333]
+Tubi 第 18 集 · EP18-C021　斜正面，脚部出画。蓬山幼年人形，黑色外层、细金边和粉色花形饰物。外衣与浅色内领分记。 配图取色 外衣 `#4C4E58` [454, 333]
 
-[![第 21 集 · EP21-C021](https://canvas-lb.tubitv.com/opts/ozUmX5c_h8sVcg==/19429533-87d3-4d98-8628-ed73f550afde/CIAFEOgCOgUxLjEuOQ==)](https://tubitv.com/tv-shows/556885/s01-e21-sea-of-the-wind-shore-of-the-labyrinth-chapter-of-reminiscence)
+[![Tubi 第 21 集 · EP21-C021](https://canvas-lb.tubitv.com/opts/ozUmX5c_h8sVcg==/19429533-87d3-4d98-8628-ed73f550afde/CIAFEOgCOgUxLjEuOQ==)](https://tubitv.com/tv-shows/556885/s01-e21-sea-of-the-wind-shore-of-the-labyrinth-chapter-of-reminiscence)
 
-第 21 集 · EP21-C021　近正面，脚部出画。蓬山幼年人形，长发贴颊，眼角含泪，嘴角向下。
+Tubi 第 21 集 · EP21-C021　近正面，脚部出画。蓬山幼年人形，长发贴颊，眼角含泪，嘴角向下。
+
+[![dアニメストア 第 16 集 · DA16-C021](https://cs1.animestore.docomo.ne.jp/anime/1/12/96/dYyHew/016/b6EfXg/11296016_1_6.png?1427216400000)](https://animestore.docomo.ne.jp/animestore/cd_pc?partId=11296016)
+
+dアニメストア 第 16 集 · DA16-C021　近正面，足部未完整显示。幼年笑容，灰衣浅色交领与双金扣，窗格逆光。
+
+[![dアニメストア 第 17 集 · DA17-C021](https://cs1.animestore.docomo.ne.jp/anime/1/12/96/dYyHew/017/SfeAxg/11296017_1_6.png?1427216400000)](https://animestore.docomo.ne.jp/animestore/cd_pc?partId=11296017)
+
+dアニメストア 第 17 集 · DA17-C021　右向侧面，足部未完整显示。左下幼年仰头，与兽首相对。身体出画。
+
+[![dアニメストア 第 18 集 · DA18-C021](https://cs1.animestore.docomo.ne.jp/anime/1/12/96/dYyHew/018/JqQw1A/11296018_1_6.png?1427216400000)](https://animestore.docomo.ne.jp/animestore/cd_pc?partId=11296018)
+
+dアニメストア 第 18 集 · DA18-C021　远景背面，鞋入画。临崖站立，深衣、浅色下摆、深色鞋入画。人物过小，站姿仅供构图。
+
+[![dアニメストア 第 19 集 · DA19-C021](https://cs1.animestore.docomo.ne.jp/anime/1/12/96/dYyHew/019/B8E45A/11296019_1_6.png?1427216400000)](https://animestore.docomo.ne.jp/animestore/cd_pc?partId=11296019)
+
+dアニメストア 第 19 集 · DA19-C021　右向侧面，足部未完整显示。左侧幼年低头，黑发、深色外衣，冷光，腰下出画。
 
 ## 出版图与辅助线索 · 外链可能失效
 

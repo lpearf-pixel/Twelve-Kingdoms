@@ -30,10 +30,10 @@
 
 [第 40 集 13:47 · 正面特写](https://tubitv.com/tv-shows/556904/s01-e40-ally-of-the-moon) · M40-16 · 阶段待核　金色高冠、浓眉与连鬓胡须。回忆画面，冠顶被截
 
-## [分集配图](../../docs/episode-images.md) · Tubi 外链，时间码待核
+## [分集配图](../../docs/episode-images.md) · 平台外链，时间码待核
 
-[![第 23 集 · EP23-C042](https://canvas-lb.tubitv.com/opts/0KZbV-JB3wA72g==/1963e539-9d09-46d9-8820-2bccd707e3e6/CIAFEOgCOgUxLjEuOQ==)](https://tubitv.com/tv-shows/556887/s01-e23-a-great-distance-in-the-wind-the-sky-at-dawn-pt-1)
+[![Tubi 第 23 集 · EP23-C042](https://canvas-lb.tubitv.com/opts/0KZbV-JB3wA72g==/1963e539-9d09-46d9-8820-2bccd707e3e6/CIAFEOgCOgUxLjEuOQ==)](https://tubitv.com/tv-shows/556887/s01-e23-a-great-distance-in-the-wind-the-sky-at-dawn-pt-1)
 
-第 23 集 · EP23-C042　正面，脚部出画。左侧金冠上缘出画，浓眉与黑须。右侧人物身份待核。
+Tubi 第 23 集 · EP23-C042　正面，脚部出画。左侧金冠上缘出画，浓眉与黑须。右侧人物身份待核。
 
 候选集号　23 25 40

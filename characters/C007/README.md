@@ -20,6 +20,12 @@
 
 原图左上为原点，5×5 像素中位数。保留环境光偏色，不作官方标准色。
 
+## [分集配图](../../docs/episode-images.md) · 平台外链，时间码待核
+
+[![dアニメストア 第 29 集 · DA29-C007](https://cs1.animestore.docomo.ne.jp/anime/1/12/96/dYyHew/029/0HrAtQ/11296029_1_6.png?1427216400000)](https://animestore.docomo.ne.jp/animestore/cd_pc?partId=11296029)
+
+dアニメストア 第 29 集 · DA29-C007　左向侧面，足部未完整显示。左侧白眉、白须、后束发，身着深色衣服。
+
 ## 出版图与辅助线索 · 外链可能失效
 
 ![BOX3 外盒 发行方包装缩图](https://www.nbcuni.co.jp/rondorobe/anime/blu-ray/12kokuki/images/jacket3.png)

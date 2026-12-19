@@ -19,6 +19,18 @@
       "path": "assets/stills/ep40/10-56.jpg",
       "url": "https://raw.githubusercontent.com/lpearf-pixel/Twelve-Kingdoms/main/assets/stills/ep40/10-56.jpg",
       "sha256": "fb362720bec00ca21aad1392518d5534b868c539fc05a24ebd8af9074b1b03a3"
+    },
+    {
+      "id": "M40-17",
+      "episode": 40,
+      "time": "11:57",
+      "source": "https://tubitv.com/tv-shows/556904/s01-e40-ally-of-the-moon",
+      "view": "左向站姿局部",
+      "notes": "右缘人物朝左，束发、深色外层、浅色下摆和鞋尖可见。右半身被画框截断，远景不能量比例。",
+      "variant": null,
+      "path": "assets/stills/ep40/11-57.jpg",
+      "url": "https://raw.githubusercontent.com/lpearf-pixel/Twelve-Kingdoms/main/assets/stills/ep40/11-57.jpg",
+      "sha256": "aaad9190f0e3c652fa711a15aa91232169d7a0a5072e68e80731705f990f70bb"
     }
   ],
   "colors": [
@@ -53,7 +65,30 @@
       "date": "2026-12-19"
     }
   ],
-  "relations": [],
+  "relations": [
+    {
+      "subject": "C001",
+      "object": "C009",
+      "subject_name": "中岛阳子",
+      "object_name": "桓魋",
+      "relation": "派遣送信",
+      "period": "TV 第40集，庆国致芳国的亲书",
+      "source": "TV 第40集 · d动画商城剧情简介",
+      "url": "https://animestore.docomo.ne.jp/animestore/ci_pc?partId=11296040&workId=11296",
+      "evidence": "tv_synopsis"
+    },
+    {
+      "subject": "C009",
+      "object": "C041",
+      "subject_name": "桓魋",
+      "object_name": "月溪",
+      "relation": "奉命携信拜访",
+      "period": "TV 第40集，桓魋到访时听说月溪已任假王，不能据此断定月溪已经接受",
+      "source": "TV 第40集 · d动画商城剧情简介",
+      "url": "https://animestore.docomo.ne.jp/animestore/ci_pc?partId=11296040&workId=11296",
+      "evidence": "tv_synopsis"
+    }
+  ],
   "candidate_episodes": [
     33,
     34,

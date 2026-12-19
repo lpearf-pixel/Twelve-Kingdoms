@@ -24,6 +24,12 @@
 
 - [阿选](../C029/) → [骁宗](../C022/)　同为将领，处于竞争关系 · 戴国　[白银之墟 玄之月](https://www.shinchosha.co.jp/12kokuki/series/10.html)
 
+## [分集配图](../../docs/episode-images.md) · 平台外链，时间码待核
+
+[![dアニメストア 第 19 集 · DA19-C022](https://cs1.animestore.docomo.ne.jp/anime/1/12/96/dYyHew/019/B8E45A/11296019_1_6.png?1427216400000)](https://animestore.docomo.ne.jp/animestore/cd_pc?partId=11296019)
+
+dアニメストア 第 19 集 · DA19-C022　右向侧面，足部未完整显示。右侧银发，深色披挂，红色绑带与肩部轮廓可见。
+
 ## 出版图与辅助线索 · 外链可能失效
 
 ![風の海 迷宮の岸 头像](https://www.shinchosha.co.jp/12kokuki/img/common/chara/chara_thumb_5.jpg)

@@ -126,6 +126,50 @@
       "feet_visible": false,
       "full_body": false,
       "preview_sample": null
+    },
+    {
+      "id": "DA09-C038",
+      "episode": 9,
+      "time": null,
+      "source": "https://animestore.docomo.ne.jp/animestore/cd_pc?partId=11296009",
+      "image": "https://cs1.animestore.docomo.ne.jp/anime/1/12/96/dYyHew/009/CDUbeg/11296009_1_6.png?1427216400000",
+      "sha256": "4fab2afde988b027977840ccfed4b7e0383cc69df102819665b8508fe2d33f3d",
+      "view": "俯拍近正面",
+      "variant": null,
+      "notes": "俯拍近正面，足部未完整显示。黑短发，暗红衣襟，手收在胸口。与蓬莱水手服分开。",
+      "status": "已验图，时间码待核",
+      "date": "2026-12-19",
+      "feet_visible": false,
+      "full_body": false,
+      "preview_sample": null,
+      "provider": "dアニメストア",
+      "size": [
+        208,
+        117
+      ],
+      "supplemental_view": false
+    },
+    {
+      "id": "DA12-C038",
+      "episode": 12,
+      "time": null,
+      "source": "https://animestore.docomo.ne.jp/animestore/cd_pc?partId=11296012",
+      "image": "https://cs1.animestore.docomo.ne.jp/anime/1/12/96/dYyHew/012/24o3Pg/11296012_1_6.png?1427216400000",
+      "sha256": "a42c21d284dd14616464a54bc50ea70a9092bbeb3818c6274dcbd0098df08b70",
+      "view": "右向斜面",
+      "variant": null,
+      "notes": "右向斜面，足部未完整显示。前景短发，俯身持剑，手腕与衣袖可辨，下身被裁。",
+      "status": "已验图，时间码待核",
+      "date": "2026-12-19",
+      "feet_visible": false,
+      "full_body": false,
+      "preview_sample": null,
+      "provider": "dアニメストア",
+      "size": [
+        208,
+        117
+      ],
+      "supplemental_view": false
     }
   ]
 }

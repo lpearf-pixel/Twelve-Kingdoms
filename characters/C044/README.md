@@ -26,4 +26,10 @@
 
 [第 27 集 08:51 · 低眉俯视](https://tubitv.com/tv-shows/556891/s01-e27-a-great-distance-in-the-wind-the-sky-at-dawn-pt-5) · M27-04 · 阶段待核　细眉与眼尾上挑，低头时耳饰靠近颈侧
 
+## [分集配图](../../docs/episode-images.md) · 平台外链，时间码待核
+
+[![dアニメストア 第 24 集 · DA24-C044](https://cs1.animestore.docomo.ne.jp/anime/1/12/96/dYyHew/024/nDAraQ/11296024_1_6.png?1427216400000)](https://animestore.docomo.ne.jp/animestore/cd_pc?partId=11296024)
+
+dアニメストア 第 24 集 · DA24-C044　右向斜面，足部未完整显示。鬓花、金色长耳饰和红指甲，手指抬至面前。
+
 候选集号　23 24 25 27

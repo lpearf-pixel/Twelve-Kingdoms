@@ -29,6 +29,30 @@
   ],
   "artbook_pages": "40",
   "turnaround": "未核齐",
-  "missing": "首张可辨认正片图",
-  "production_ready": false
+  "missing": "首张带时间码正片图、全身与形态",
+  "production_ready": false,
+  "episode_images": [
+    {
+      "id": "DA02-C051",
+      "episode": 2,
+      "time": null,
+      "source": "https://animestore.docomo.ne.jp/animestore/cd_pc?partId=11296002",
+      "image": "https://cs1.animestore.docomo.ne.jp/anime/1/12/96/dYyHew/002/efqVzA/11296002_1_6.png?1427216400000",
+      "sha256": "4dc8645d3e027383186f86fac33bc086dab9b855fc0857a5c534ba254d762e8c",
+      "view": "左向斜面",
+      "variant": null,
+      "notes": "左向斜面，足部未完整显示。右前白羽环身，额侧翎羽、紫色颊纹和眼妆可见，翼端、下身出画。",
+      "status": "已验图，时间码待核",
+      "date": "2026-12-19",
+      "feet_visible": false,
+      "full_body": false,
+      "preview_sample": null,
+      "provider": "dアニメストア",
+      "size": [
+        208,
+        117
+      ],
+      "supplemental_view": false
+    }
+  ]
 }

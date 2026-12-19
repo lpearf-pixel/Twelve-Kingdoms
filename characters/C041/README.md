@@ -10,7 +10,9 @@
 
 [第 40 集 11:57 · 转身全身](https://tubitv.com/tv-shows/556904/s01-e40-ally-of-the-moon) · M40-14 · 阶段待核　左侧人物回头，发髻至鞋履入画，披风近地。远景斜向
 
-人物关系待核，空表不代表没有交集。
+## 人物关系与发生时点
+
+- [桓魋](../C009/) → [月溪](../C041/)　奉命携信拜访 · TV 第40集，桓魋到访时听说月溪已任假王，不能据此断定月溪已经接受　[TV 第40集 · d动画商城剧情简介](https://animestore.docomo.ne.jp/animestore/ci_pc?partId=11296040&workId=11296)
 
 ## 镜头色样
 
@@ -24,10 +26,10 @@
 
 [第 40 集 11:40 · 右侧站姿](https://tubitv.com/tv-shows/556904/s01-e40-ally-of-the-moon) · M40-13 · 阶段待核　灰黑披风、浅绿袍、深色束带和白色前幅。脚部出画
 
-## [分集配图](../../docs/episode-images.md) · Tubi 外链，时间码待核
+## [分集配图](../../docs/episode-images.md) · 平台外链，时间码待核
 
-[![第 26 集 · EP26-C041](https://canvas-lb.tubitv.com/opts/Y114DCxope238g==/8b93f450-2826-4103-845d-2994700ec36d/CIAFEOgCOgUxLjEuOQ==)](https://tubitv.com/tv-shows/556890/s01-e26-a-great-distance-in-the-wind-the-sky-at-dawn-pt-4)
+[![Tubi 第 26 集 · EP26-C041](https://canvas-lb.tubitv.com/opts/Y114DCxope238g==/8b93f450-2826-4103-845d-2994700ec36d/CIAFEOgCOgUxLjEuOQ==)](https://tubitv.com/tv-shows/556890/s01-e26-a-great-distance-in-the-wind-the-sky-at-dawn-pt-4)
 
-第 26 集 · EP26-C041　正面，脚部出画。户外，蓝灰软帽、深额带、灰鬓和棕褐毛领，与朝服分列。
+Tubi 第 26 集 · EP26-C041　正面，脚部出画。户外，蓝灰软帽、深额带、灰鬓和棕褐毛领，与朝服分列。
 
 候选集号　23 26 40

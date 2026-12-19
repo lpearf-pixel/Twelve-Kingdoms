@@ -14,6 +14,8 @@
 
 **阳子即位后** `present`　区分雁国当下和回忆中的六太。　R4001 / R4002 / R4101
 
+**麒麟形** `beast`　金色鬃毛与角见第11集配图，身体比例待核。　暂无已归类镜头
+
 ## 人物关系与发生时点
 
 - [六太](../C031/) → [尚隆](../C030/)　选王 · 雁国往事　[东之海神 西之沧海](https://www.shinchosha.co.jp/12kokuki/series/4.html)
@@ -36,11 +38,19 @@
 
 [第 41 集 03:49 · 远景坐姿](https://tubitv.com/tv-shows/556905/s01-e41-sea-god-of-the-east-azure-sea-of-the-west-pt-1) · R4101 · present　左侧朱衡身后，可见金发、深色上衣和白袖，人物小且有遮挡。
 
-## [分集配图](../../docs/episode-images.md) · Tubi 外链，时间码待核
+## [分集配图](../../docs/episode-images.md) · 平台外链，时间码待核
 
-[![第 41 集 · EP41-C031](https://canvas-lb.tubitv.com/opts/pHIVsKVzaRachA==/4966fc50-e440-4c71-86a9-47f671a631b6/CIAFEOgCOgUxLjEuOQ==)](https://tubitv.com/tv-shows/556905/s01-e41-sea-god-of-the-east-azure-sea-of-the-west-pt-1)
+[![Tubi 第 41 集 · EP41-C031](https://canvas-lb.tubitv.com/opts/pHIVsKVzaRachA==/4966fc50-e440-4c71-86a9-47f671a631b6/CIAFEOgCOgUxLjEuOQ==)](https://tubitv.com/tv-shows/556905/s01-e41-sea-god-of-the-east-azure-sea-of-the-west-pt-1)
 
-第 41 集 · EP41-C031　斜正面，脚部出画。雁国人形，金发后束，深色上衣配浅色领边，颈前可见细绳。
+Tubi 第 41 集 · EP41-C031　斜正面，脚部出画。雁国人形，金发后束，深色上衣配浅色领边，颈前可见细绳。
+
+[![dアニメストア 第 11 集 · DA11-C031](https://cs1.animestore.docomo.ne.jp/anime/1/12/96/dYyHew/011/NoqBkg/11296011_1_6.png?1427216400000)](https://animestore.docomo.ne.jp/animestore/cd_pc?partId=11296011)
+
+dアニメストア 第 11 集 · DA11-C031　左向侧面，足部未完整显示。兽形头部，角、长耳、浅色面部和金鬃可见，角尖与躯干不全。
+
+[![dアニメストア 第 20 集 · DA20-C031](https://cs1.animestore.docomo.ne.jp/anime/1/12/96/dYyHew/020/rRSFog/11296020_1_6.png?1427216400000)](https://animestore.docomo.ne.jp/animestore/cd_pc?partId=11296020)
+
+dアニメストア 第 20 集 · DA20-C031　斜正面，足部未完整显示。右侧金发人形，手靠面部，深色衣层和浅色袖口可辨。
 
 ## 出版图与辅助线索 · 外链可能失效
 

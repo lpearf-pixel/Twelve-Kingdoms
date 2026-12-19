@@ -60,6 +60,12 @@
         "Y3901",
         "Y3902"
       ]
+    },
+    {
+      "id": "armor",
+      "title": "庆国 · 武装",
+      "note": "第36集配图可辨甲片、绑腿与鞋。与行旅灰衣和初敕礼服分开。",
+      "frame_ids": []
     }
   ],
   "frames": [
@@ -391,6 +397,42 @@
         420
       ],
       "frame": "Y4001"
+    },
+    {
+      "part": "行旅发束",
+      "hex": "#4F2B2B",
+      "xy": [
+        242,
+        96
+      ],
+      "frame": "Y0602"
+    },
+    {
+      "part": "行旅翻袖",
+      "hex": "#8B8D89",
+      "xy": [
+        304,
+        378
+      ],
+      "frame": "Y0602"
+    },
+    {
+      "part": "初敕立领",
+      "hex": "#503B40",
+      "xy": [
+        503,
+        306
+      ],
+      "frame": "Y3902"
+    },
+    {
+      "part": "初敕领缘",
+      "hex": "#5D5239",
+      "xy": [
+        531,
+        331
+      ],
+      "frame": "Y3902"
     }
   ],
   "publications": [
@@ -605,6 +647,17 @@
       "source": "待逐章复核 · 项目工作表",
       "url": "https://raw.githubusercontent.com/lpearf-pixel/Twelve-Kingdoms/main/data/characters.csv",
       "evidence": "provisional"
+    },
+    {
+      "subject": "C001",
+      "object": "C009",
+      "subject_name": "中岛阳子",
+      "object_name": "桓魋",
+      "relation": "派遣送信",
+      "period": "TV 第40集，庆国致芳国的亲书",
+      "source": "TV 第40集 · d动画商城剧情简介",
+      "url": "https://animestore.docomo.ne.jp/animestore/ci_pc?partId=11296040&workId=11296",
+      "evidence": "tv_synopsis"
     }
   ],
   "candidate_episodes": [
@@ -837,6 +890,248 @@
       "feet_visible": false,
       "full_body": false,
       "preview_sample": null
+    },
+    {
+      "id": "DA01-C001",
+      "episode": 1,
+      "time": null,
+      "source": "https://animestore.docomo.ne.jp/animestore/cd_pc?partId=11296001",
+      "image": "https://cs1.animestore.docomo.ne.jp/anime/1/12/96/dYyHew/001/tptNHQ/11296001_1_6.png?1427216400000",
+      "sha256": "e72978d31f221909ea55a876ebe6c2740168f7962f38fc984b8b148272079b04",
+      "view": "左向站姿",
+      "variant": "school",
+      "notes": "左向站姿，鞋入画。右侧低头，裙摆、小腿及黑鞋可见，逆光。与TV01-01相似构图，仅补视野，不计新图。",
+      "status": "已验图，时间码待核",
+      "date": "2026-12-19",
+      "feet_visible": true,
+      "full_body": true,
+      "preview_sample": null,
+      "provider": "dアニメストア",
+      "size": [
+        208,
+        117
+      ],
+      "supplemental_view": true
+    },
+    {
+      "id": "DA02-C001",
+      "episode": 2,
+      "time": null,
+      "source": "https://animestore.docomo.ne.jp/animestore/cd_pc?partId=11296002",
+      "image": "https://cs1.animestore.docomo.ne.jp/anime/1/12/96/dYyHew/002/efqVzA/11296002_1_6.png?1427216400000",
+      "sha256": "4dc8645d3e027383186f86fac33bc086dab9b855fc0857a5c534ba254d762e8c",
+      "view": "左向斜面",
+      "variant": null,
+      "notes": "左向斜面，足部未完整显示。左侧棕红长发，水手服领线露出，身体被羽翼遮挡。渡海途中。",
+      "status": "已验图，时间码待核",
+      "date": "2026-12-19",
+      "feet_visible": false,
+      "full_body": false,
+      "preview_sample": null,
+      "provider": "dアニメストア",
+      "size": [
+        208,
+        117
+      ],
+      "supplemental_view": false
+    },
+    {
+      "id": "DA03-C001",
+      "episode": 3,
+      "time": null,
+      "source": "https://animestore.docomo.ne.jp/animestore/cd_pc?partId=11296003",
+      "image": "https://cs1.animestore.docomo.ne.jp/anime/1/12/96/dYyHew/003/B_-ttA/11296003_1_6.png?1427216400000",
+      "sha256": "5135f98dd4ad15ac76926bf752316facc1c2e929dd901d916a92a23141923ce0",
+      "view": "近正面",
+      "variant": null,
+      "notes": "近正面，足部未完整显示。初期行旅，粉色包头巾、交领，斜带自肩向胸前延伸。与灰紫束发行旅装分开。",
+      "status": "已验图，时间码待核",
+      "date": "2026-12-19",
+      "feet_visible": false,
+      "full_body": false,
+      "preview_sample": null,
+      "provider": "dアニメストア",
+      "size": [
+        208,
+        117
+      ],
+      "supplemental_view": false
+    },
+    {
+      "id": "DA06-C001",
+      "episode": 6,
+      "time": null,
+      "source": "https://animestore.docomo.ne.jp/animestore/cd_pc?partId=11296006",
+      "image": "https://cs1.animestore.docomo.ne.jp/anime/1/12/96/dYyHew/006/3yzIGQ/11296006_1_6.png?1427216400000",
+      "sha256": "114f790128af2b9c61dfc26cf6d20b05a364ed1ca8f47c8b817432be37336f9f",
+      "view": "右向侧坐",
+      "variant": null,
+      "notes": "右向侧坐，足部未完整显示。左侧对弈，桌沿挡腰，腿部可见。坐姿、暖光，无法确认同装平视站姿。",
+      "status": "已验图，时间码待核",
+      "date": "2026-12-19",
+      "feet_visible": false,
+      "full_body": false,
+      "preview_sample": null,
+      "provider": "dアニメストア",
+      "size": [
+        208,
+        117
+      ],
+      "supplemental_view": false
+    },
+    {
+      "id": "DA07-C001",
+      "episode": 7,
+      "time": null,
+      "source": "https://animestore.docomo.ne.jp/animestore/cd_pc?partId=11296007",
+      "image": "https://cs1.animestore.docomo.ne.jp/anime/1/12/96/dYyHew/007/7PNNng/11296007_1_6.png?1427216400000",
+      "sha256": "061221403027a2180de73797f120f007aafdb95f40e58fdf74b63d2d38b606bd",
+      "view": "仰视斜正面",
+      "variant": null,
+      "notes": "仰视斜正面，足部未完整显示。黄昏逆光，灰上衣、深色高领，右肩后有长发，腰以下缺失。",
+      "status": "已验图，时间码待核",
+      "date": "2026-12-19",
+      "feet_visible": false,
+      "full_body": false,
+      "preview_sample": null,
+      "provider": "dアニメストア",
+      "size": [
+        208,
+        117
+      ],
+      "supplemental_view": false
+    },
+    {
+      "id": "DA08-C001",
+      "episode": 8,
+      "time": null,
+      "source": "https://animestore.docomo.ne.jp/animestore/cd_pc?partId=11296008",
+      "image": "https://cs1.animestore.docomo.ne.jp/anime/1/12/96/dYyHew/008/NvpRlQ/11296008_1_6.png?1427216400000",
+      "sha256": "ad1a78514107fecdb6a69406ae9493208fc1f54acd021736bf08b5aba241f593",
+      "view": "斜面特写",
+      "variant": null,
+      "notes": "斜面特写，足部未完整显示。眼睑压低，眉头内收，颊侧两绺发丝。落日暖光，不能用作固有色。",
+      "status": "已验图，时间码待核",
+      "date": "2026-12-19",
+      "feet_visible": false,
+      "full_body": false,
+      "preview_sample": null,
+      "provider": "dアニメストア",
+      "size": [
+        208,
+        117
+      ],
+      "supplemental_view": false
+    },
+    {
+      "id": "DA10-C001",
+      "episode": 10,
+      "time": null,
+      "source": "https://animestore.docomo.ne.jp/animestore/cd_pc?partId=11296010",
+      "image": "https://cs1.animestore.docomo.ne.jp/anime/1/12/96/dYyHew/010/Um_uhA/11296010_1_6.png?1427216400000",
+      "sha256": "f193edcfcc550272b3f0e98f0297f4042941c6a13233823a3a95459752055dac",
+      "view": "右向侧面",
+      "variant": null,
+      "notes": "右向侧面，足部未完整显示。右后，风吹红发，头部倾向下方，肩臂受前景遮挡。",
+      "status": "已验图，时间码待核",
+      "date": "2026-12-19",
+      "feet_visible": false,
+      "full_body": false,
+      "preview_sample": null,
+      "provider": "dアニメストア",
+      "size": [
+        208,
+        117
+      ],
+      "supplemental_view": false
+    },
+    {
+      "id": "DA12-C001",
+      "episode": 12,
+      "time": null,
+      "source": "https://animestore.docomo.ne.jp/animestore/cd_pc?partId=11296012",
+      "image": "https://cs1.animestore.docomo.ne.jp/anime/1/12/96/dYyHew/012/24o3Pg/11296012_1_6.png?1427216400000",
+      "sha256": "a42c21d284dd14616464a54bc50ea70a9092bbeb3818c6274dcbd0098df08b70",
+      "view": "斜背",
+      "variant": null,
+      "notes": "斜背，足部未完整显示。后方红发高束，肩背与杉本重叠。不能算行旅装背面全身。",
+      "status": "已验图，时间码待核",
+      "date": "2026-12-19",
+      "feet_visible": false,
+      "full_body": false,
+      "preview_sample": null,
+      "provider": "dアニメストア",
+      "size": [
+        208,
+        117
+      ],
+      "supplemental_view": false
+    },
+    {
+      "id": "DA25-C001",
+      "episode": 25,
+      "time": null,
+      "source": "https://animestore.docomo.ne.jp/animestore/cd_pc?partId=11296025",
+      "image": "https://cs1.animestore.docomo.ne.jp/anime/1/12/96/dYyHew/025/G1tR2Q/11296025_1_6.png?1427216400000",
+      "sha256": "26d915d5e454ce5fb01703593b18d7d10ab6102133656d53fa63c762026998f8",
+      "view": "左向侧坐",
+      "variant": null,
+      "notes": "左向侧坐，足部未完整显示。左侧宫廷高冠、红发与层叠领缘，坐姿。未核同装，不并入初敕或第40集冠服。",
+      "status": "已验图，时间码待核",
+      "date": "2026-12-19",
+      "feet_visible": false,
+      "full_body": false,
+      "preview_sample": null,
+      "provider": "dアニメストア",
+      "size": [
+        208,
+        117
+      ],
+      "supplemental_view": false
+    },
+    {
+      "id": "DA29-C001",
+      "episode": 29,
+      "time": null,
+      "source": "https://animestore.docomo.ne.jp/animestore/cd_pc?partId=11296029",
+      "image": "https://cs1.animestore.docomo.ne.jp/anime/1/12/96/dYyHew/029/0HrAtQ/11296029_1_6.png?1427216400000",
+      "sha256": "2e5deca38d062948d0bf66c83ec055fa8d0f9bc979d6403e5f9254dfc204530c",
+      "view": "左向侧面",
+      "variant": null,
+      "notes": "左向侧面，足部未完整显示。右侧束发，额带和耳侧碎发可见，脸部略仰，衣身出画。",
+      "status": "已验图，时间码待核",
+      "date": "2026-12-19",
+      "feet_visible": false,
+      "full_body": false,
+      "preview_sample": null,
+      "provider": "dアニメストア",
+      "size": [
+        208,
+        117
+      ],
+      "supplemental_view": false
+    },
+    {
+      "id": "DA36-C001",
+      "episode": 36,
+      "time": null,
+      "source": "https://animestore.docomo.ne.jp/animestore/cd_pc?partId=11296036",
+      "image": "https://cs1.animestore.docomo.ne.jp/anime/1/12/96/dYyHew/036/q-_hng/11296036_1_6.png?1427216400000",
+      "sha256": "3f9831cb33261c9fea7d43ce69c562298430264fad3edcc3e9c464a4ec852cb2",
+      "view": "左向站姿",
+      "variant": "armor",
+      "notes": "左向站姿，鞋入画。右侧红发高束，甲片、浅色腰下衣层、绑腿和深鞋可辨，右缘有人物遮挡。武装不可代替初敕。",
+      "status": "已验图，时间码待核",
+      "date": "2026-12-19",
+      "feet_visible": true,
+      "full_body": true,
+      "preview_sample": null,
+      "provider": "dアニメストア",
+      "size": [
+        208,
+        117
+      ],
+      "supplemental_view": false
     }
   ]
 }

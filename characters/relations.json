@@ -471,5 +471,27 @@
     "source": "TV 03 · 分集配图，时间待核",
     "url": "https://tubitv.com/tv-shows/556867/s01-e03-shadow-of-the-moon-sea-of-the-shadow-pt-3",
     "evidence": "tv_preview"
+  },
+  {
+    "subject": "C001",
+    "object": "C009",
+    "subject_name": "中岛阳子",
+    "object_name": "桓魋",
+    "relation": "派遣送信",
+    "period": "TV 第40集，庆国致芳国的亲书",
+    "source": "TV 第40集 · d动画商城剧情简介",
+    "url": "https://animestore.docomo.ne.jp/animestore/ci_pc?partId=11296040&workId=11296",
+    "evidence": "tv_synopsis"
+  },
+  {
+    "subject": "C009",
+    "object": "C041",
+    "subject_name": "桓魋",
+    "object_name": "月溪",
+    "relation": "奉命携信拜访",
+    "period": "TV 第40集，桓魋到访时听说月溪已任假王，不能据此断定月溪已经接受",
+    "source": "TV 第40集 · d动画商城剧情简介",
+    "url": "https://animestore.docomo.ne.jp/animestore/ci_pc?partId=11296040&workId=11296",
+    "evidence": "tv_synopsis"
   }
 ]

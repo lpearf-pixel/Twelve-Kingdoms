@@ -24,31 +24,43 @@
 
 - [佳花](../C058/) → [祥琼](../C005/)　母亲（待核原文） · 芳国王宫，未核知情范围　[二手人物资料，待核原文](https://renote.net/articles/9630/page/10)
 
-## [分集配图](../../docs/episode-images.md) · Tubi 外链，时间码待核
+## [分集配图](../../docs/episode-images.md) · 平台外链，时间码待核
 
-[![第 24 集 · EP24-C005](https://canvas-lb.tubitv.com/opts/oawRCLziqhSU7Q==/880283bc-8094-4588-be7c-bde071f0e6f2/CIAFEOgCOgUxLjEuOQ==)](https://tubitv.com/tv-shows/556888/s01-e24-a-great-distance-in-the-wind-the-sky-at-dawn-pt-2)
+[![Tubi 第 24 集 · EP24-C005](https://canvas-lb.tubitv.com/opts/oawRCLziqhSU7Q==/880283bc-8094-4588-be7c-bde071f0e6f2/CIAFEOgCOgUxLjEuOQ==)](https://tubitv.com/tv-shows/556888/s01-e24-a-great-distance-in-the-wind-the-sky-at-dawn-pt-2)
 
-第 24 集 · EP24-C005　近正面，脚部出画。雪中握住木柄，浅色围巾绕颈，长发垂在衣前。
+Tubi 第 24 集 · EP24-C005　近正面，脚部出画。雪中握住木柄，浅色围巾绕颈，长发垂在衣前。
 
-[![第 28 集 · EP28-C005](https://canvas-lb.tubitv.com/opts/slZ8wbABOqk6Ow==/6cf0bb8f-eff6-4997-8a75-1eda61bbc022/CIAFEOgCOgUxLjEuOQ==)](https://tubitv.com/tv-shows/556892/s01-e28-a-great-distance-in-the-wind-the-sky-at-dawn-pt-6)
+[![Tubi 第 28 集 · EP28-C005](https://canvas-lb.tubitv.com/opts/slZ8wbABOqk6Ow==/6cf0bb8f-eff6-4997-8a75-1eda61bbc022/CIAFEOgCOgUxLjEuOQ==)](https://tubitv.com/tv-shows/556892/s01-e28-a-great-distance-in-the-wind-the-sky-at-dawn-pt-6)
 
-第 28 集 · EP28-C005　正面，脚部出画。紫色眼睛，蓝紫波浪长发，微张嘴，肩下出画。
+Tubi 第 28 集 · EP28-C005　正面，脚部出画。紫色眼睛，蓝紫波浪长发，微张嘴，肩下出画。
 
-[![第 30 集 · EP30-C005](https://canvas-lb.tubitv.com/opts/3nXHko2GhnOgew==/e43a7565-a788-4d98-9e88-3c5259091dcb/CIAFEOgCOgUxLjEuOQ==)](https://tubitv.com/tv-shows/556894/s01-e30-a-great-distance-in-the-wind-the-sky-at-dawn-pt-8)
+[![Tubi 第 30 集 · EP30-C005](https://canvas-lb.tubitv.com/opts/3nXHko2GhnOgew==/e43a7565-a788-4d98-9e88-3c5259091dcb/CIAFEOgCOgUxLjEuOQ==)](https://tubitv.com/tv-shows/556894/s01-e30-a-great-distance-in-the-wind-the-sky-at-dawn-pt-8)
 
-第 30 集 · EP30-C005　斜正面，脚部出画。低头垂眼，浅粉内领，深色波浪发沿两肩垂下。
+Tubi 第 30 集 · EP30-C005　斜正面，脚部出画。低头垂眼，浅粉内领，深色波浪发沿两肩垂下。
 
-[![第 31 集 · EP31-C005](https://canvas-lb.tubitv.com/opts/wQhQWYTAhEcNlg==/edefdaa1-8a46-4ff0-9e63-cd371af00f4a/CIAFEOgCOgUxLjEuOQ==)](https://tubitv.com/tv-shows/556895/s01-e31-a-great-distance-in-the-wind-the-sky-at-dawn-reminiscence-chapter)
+[![Tubi 第 31 集 · EP31-C005](https://canvas-lb.tubitv.com/opts/wQhQWYTAhEcNlg==/edefdaa1-8a46-4ff0-9e63-cd371af00f4a/CIAFEOgCOgUxLjEuOQ==)](https://tubitv.com/tv-shows/556895/s01-e31-a-great-distance-in-the-wind-the-sky-at-dawn-reminiscence-chapter)
 
-第 31 集 · EP31-C005　倾头特写，脚部出画。蓝紫发丝掠过眉旁，眼角带泪，口部局部出画。
+Tubi 第 31 集 · EP31-C005　倾头特写，脚部出画。蓝紫发丝掠过眉旁，眼角带泪，口部局部出画。
 
-[![第 34 集 · EP34-C005](https://canvas-lb.tubitv.com/opts/C1D47iMD7HSNrg==/8b14311a-7280-4fe4-af19-506c305ff2b2/CIAFEOgCOgUxLjEuOQ==)](https://tubitv.com/tv-shows/556898/s01-e34-a-great-distance-in-the-wind-the-sky-at-dawn-pt-11)
+[![Tubi 第 34 集 · EP34-C005](https://canvas-lb.tubitv.com/opts/C1D47iMD7HSNrg==/8b14311a-7280-4fe4-af19-506c305ff2b2/CIAFEOgCOgUxLjEuOQ==)](https://tubitv.com/tv-shows/556898/s01-e34-a-great-distance-in-the-wind-the-sky-at-dawn-pt-11)
 
-第 34 集 · EP34-C005　俯拍近正面，脚部出画。蓝紫长发，灰绿外层配粉色交领，发梢出画。
+Tubi 第 34 集 · EP34-C005　俯拍近正面，脚部出画。蓝紫长发，灰绿外层配粉色交领，发梢出画。
 
-[![第 35 集 · EP35-C005](https://canvas-lb.tubitv.com/opts/51c1t6WqmkQTig==/9a06b409-b494-4e83-9c69-72aaa7d52633/CIAFEOgCOgUxLjEuOQ==)](https://tubitv.com/tv-shows/556899/s01-e35-a-great-distance-in-the-wind-the-sky-at-dawn-pt-12)
+[![Tubi 第 35 集 · EP35-C005](https://canvas-lb.tubitv.com/opts/51c1t6WqmkQTig==/9a06b409-b494-4e83-9c69-72aaa7d52633/CIAFEOgCOgUxLjEuOQ==)](https://tubitv.com/tv-shows/556899/s01-e35-a-great-distance-in-the-wind-the-sky-at-dawn-pt-12)
 
-第 35 集 · EP35-C005　正面，脚部出画。浅粉紫披巾包头并交叠绕肩，鬓发露出。 配图取色 披巾 `#8C767E` [360, 303]
+Tubi 第 35 集 · EP35-C005　正面，脚部出画。浅粉紫披巾包头并交叠绕肩，鬓发露出。 配图取色 披巾 `#8C767E` [360, 303]
+
+[![dアニメストア 第 23 集 · DA23-C005](https://cs1.animestore.docomo.ne.jp/anime/1/12/96/dYyHew/023/GFP9pQ/11296023_1_6.png?1427216400000)](https://animestore.docomo.ne.jp/animestore/cd_pc?partId=11296023)
+
+dアニメストア 第 23 集 · DA23-C005　正面特写，足部未完整显示。蓝紫发、眼睛睁大、嘴微张，双侧手部遮挡，衣身不可见。
+
+[![dアニメストア 第 31 集 · DA31-C005](https://cs1.animestore.docomo.ne.jp/anime/1/12/96/dYyHew/031/LKpv0w/11296031_1_6.png?1427216400000)](https://animestore.docomo.ne.jp/animestore/cd_pc?partId=11296031)
+
+dアニメストア 第 31 集 · DA31-C005　斜正面，足部未完整显示。右侧包头巾，握住披巾边缘，视线向侧方。
+
+[![dアニメストア 第 33 集 · DA33-C005](https://cs1.animestore.docomo.ne.jp/anime/1/12/96/dYyHew/033/gINJTQ/11296033_1_6.png?1427216400000)](https://animestore.docomo.ne.jp/animestore/cd_pc?partId=11296033)
+
+dアニメストア 第 33 集 · DA33-C005　左向侧面，足部未完整显示。左侧长发披散，灰绿外层、粉色交领，腰下被裁。
 
 ## 出版图与辅助线索 · 外链可能失效
 
