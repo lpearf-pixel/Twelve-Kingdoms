@@ -60,5 +60,5 @@
 - [x] Test that the report task succeeds and persists its JSON under the private home.
 - [x] Test `gaps` CLI output and the scheduled idempotency key.
 - [x] Run focused tests and the complete worker test suite (17 tests pass; first sandbox attempt denied a loopback socket, rerun with socket permission passed).
-- [x] Run `python3 tools/build_cast.py`, verify `git diff --check`, and run one real installed `gaps` task against the current 71-person data. Build and diff checks pass; installed task `70b3d8714a854a5dba48e89f5b262006` succeeded with roster 71, covered 32, missing 39. Updated worker service is active.
+- [x] Run `python3 tools/build_cast.py`, verify `git diff --check`, and run one real installed `gaps` task against the current 83-person data. Build and diff checks pass; latest installed task `7b9b28aefe314755b5ae877a1b7654e4` succeeded with roster 83, covered 32, missing 51. Updated worker service is active.
 - [x] Commit only this plan and feature files; pushed normally after rebasing onto the advanced origin.
