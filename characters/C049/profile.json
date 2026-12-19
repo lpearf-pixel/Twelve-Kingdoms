@@ -11,7 +11,18 @@
   "variants": [],
   "frames": [],
   "colors": [],
-  "publications": [],
+  "publications": [
+    {
+      "id": "BX1-C049",
+      "work": "BOX1 外盒",
+      "type": "发行方包装缩图",
+      "notes": "第114页展目列名。商品图仅展示盒面与书脊，未确认每位角色的位置。",
+      "source": "https://www.nbcuni.co.jp/rondorobe/anime/blu-ray/12kokuki/",
+      "image": "https://www.nbcuni.co.jp/rondorobe/anime/blu-ray/12kokuki/images/jacket1.png",
+      "status": "已核商品图，人物依展目",
+      "date": "2026-12-19"
+    }
+  ],
   "relations": [],
   "candidate_episodes": [
     1,
@@ -25,7 +36,7 @@
     23,
     30
   ],
-  "artbook_pages": "少年39",
+  "artbook_pages": "少年39a着彩、39b背面及表情",
   "turnaround": "未核齐",
   "missing": "首张可辨认正片图",
   "production_ready": false

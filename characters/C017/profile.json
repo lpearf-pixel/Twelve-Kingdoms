@@ -328,6 +328,24 @@
         463
       ],
       "frame": "Z2808"
+    },
+    {
+      "part": "后腰带",
+      "hex": "#867D58",
+      "xy": [
+        394,
+        383
+      ],
+      "frame": "Z2807"
+    },
+    {
+      "part": "后裙白褶",
+      "hex": "#EAEAE7",
+      "xy": [
+        400,
+        470
+      ],
+      "frame": "Z2807"
     }
   ],
   "publications": [
@@ -390,6 +408,16 @@
       "image": "https://cdn.suruga-ya.jp/database/pics_webp/game/560430396.jpg.webp",
       "status": "仅核对商品图链接",
       "date": "2026-12-18"
+    },
+    {
+      "id": "BX3I-C017",
+      "work": "BOX3 盒内总览",
+      "type": "发行方包装缩图",
+      "notes": "121页对应供王与供麒，124页对应采王与采麟。只见内容物合照，不能分离核对人像、鞋履或定色。",
+      "source": "https://www.nbcuni.co.jp/rondorobe/anime/blu-ray/12kokuki/",
+      "image": "https://www.nbcuni.co.jp/rondorobe/anime/blu-ray/12kokuki/images/tokutenBox3.png",
+      "status": "已核商品图，人物依展目",
+      "date": "2026-12-19"
     }
   ],
   "relations": [

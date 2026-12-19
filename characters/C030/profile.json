@@ -72,6 +72,16 @@
       "date": "2026-12-18"
     },
     {
+      "id": "BX4-C030",
+      "work": "BOX4 外盒",
+      "type": "发行方包装缩图",
+      "notes": "第126页展目列名。可见部分群像，不能从此缩图确认斡由位置。",
+      "source": "https://www.nbcuni.co.jp/rondorobe/anime/blu-ray/12kokuki/",
+      "image": "https://www.nbcuni.co.jp/rondorobe/anime/blu-ray/12kokuki/images/jacket4.png",
+      "status": "已核商品图，人物依展目",
+      "date": "2026-12-19"
+    },
+    {
       "id": "BOOK4",
       "work": "东之海神 西之沧海",
       "type": "卷封",

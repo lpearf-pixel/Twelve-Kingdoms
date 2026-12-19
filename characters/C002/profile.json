@@ -158,6 +158,26 @@
       "image": "https://www.shinchosha.co.jp/12kokuki/img/common/chara/chara_thumb_21.jpg",
       "status": "已查看",
       "date": "2026-12-18"
+    },
+    {
+      "id": "BX1-C002",
+      "work": "BOX1 外盒",
+      "type": "发行方包装缩图",
+      "notes": "第114页展目列名。商品图仅展示盒面与书脊，未确认每位角色的位置。",
+      "source": "https://www.nbcuni.co.jp/rondorobe/anime/blu-ray/12kokuki/",
+      "image": "https://www.nbcuni.co.jp/rondorobe/anime/blu-ray/12kokuki/images/jacket1.png",
+      "status": "已核商品图，人物依展目",
+      "date": "2026-12-19"
+    },
+    {
+      "id": "BX2-C002",
+      "work": "BOX2 外盒",
+      "type": "发行方包装缩图",
+      "notes": "第118页群像。幼年泰麒居中，不能代作回戴造型。展目列名不保证每人都在商品图可见。",
+      "source": "https://www.nbcuni.co.jp/rondorobe/anime/blu-ray/12kokuki/",
+      "image": "https://www.nbcuni.co.jp/rondorobe/anime/blu-ray/12kokuki/images/jacket2.png",
+      "status": "已核商品图，人物依展目",
+      "date": "2026-12-19"
     }
   ],
   "relations": [
@@ -193,11 +213,44 @@
       "source": "待逐章复核 · 项目工作表",
       "url": "https://raw.githubusercontent.com/lpearf-pixel/Twelve-Kingdoms/main/data/characters.csv",
       "evidence": "provisional"
+    },
+    {
+      "subject": "C056",
+      "object": "C002",
+      "subject_name": "骠骑",
+      "object_name": "景麒",
+      "relation": "使令",
+      "period": "庆国 · 待逐章确认",
+      "source": "待逐章复核 · 项目工作表",
+      "url": "https://raw.githubusercontent.com/lpearf-pixel/Twelve-Kingdoms/main/data/characters.csv",
+      "evidence": "provisional"
     }
   ],
   "candidate_episodes": [
     1,
-    2
+    2,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    32,
+    33,
+    34,
+    36,
+    38,
+    39
   ],
   "artbook_pages": "常服46、32、33，兽形47",
   "turnaround": "未核齐",

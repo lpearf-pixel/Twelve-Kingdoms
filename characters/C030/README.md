@@ -42,6 +42,10 @@
 
 [P09 東の海神 西の滄海 · 头像](https://www.shinchosha.co.jp/12kokuki/series/4.html)　发束后收、斜侧 · [已查看](https://www.shinchosha.co.jp/12kokuki/img/common/chara/chara_thumb_6.jpg)
 
+![BOX4 外盒 发行方包装缩图](https://www.nbcuni.co.jp/rondorobe/anime/blu-ray/12kokuki/images/jacket4.png)
+
+[BX4-C030 BOX4 外盒 · 发行方包装缩图](https://www.nbcuni.co.jp/rondorobe/anime/blu-ray/12kokuki/)　第126页展目列名。可见部分群像，不能从此缩图确认斡由位置。 · [已核商品图，人物依展目](https://www.nbcuni.co.jp/rondorobe/anime/blu-ray/12kokuki/images/jacket4.png)
+
 ![东之海神 西之沧海 卷封](https://www.shinchosha.co.jp/12kokuki/img/common/book/124055/pc_book.png)
 
 [BOOK4 东之海神 西之沧海 · 卷封](https://www.shinchosha.co.jp/12kokuki/series/4.html)　作品整体用色，仅作篇章参考，不认定画中每个人的身份 · [外链](https://www.shinchosha.co.jp/12kokuki/img/common/book/124055/pc_book.png)

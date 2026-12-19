@@ -3,7 +3,10 @@
   "id": "C035",
   "name": "更夜",
   "aliases": [
-    "幼少の更夜"
+    "幼少の更夜",
+    "駁更夜",
+    "犬狼真君",
+    "犬狼神君"
   ],
   "group": "雁国",
   "role": "与六太相识的少年",
@@ -24,6 +27,12 @@
       "frame_ids": [
         "TV41-24"
       ]
+    },
+    {
+      "id": "guardian",
+      "title": "犬狼真君",
+      "note": "第16、17、19集有该名义配音。幼年同行图不能说明《图南之翼》时期天犬的身份。",
+      "frame_ids": []
     }
   ],
   "frames": [
@@ -52,8 +61,39 @@
       "sha256": "f1f8d38f21498b63a24994d56fad91fd76e5d1654e3e648d0703900d8ea85ff0"
     }
   ],
-  "colors": [],
-  "publications": [],
+  "colors": [
+    {
+      "part": "幼年外衣",
+      "hex": "#374047",
+      "xy": [
+        366,
+        294
+      ],
+      "frame": "TV41-23"
+    }
+  ],
+  "publications": [
+    {
+      "id": "BX2-C035",
+      "work": "BOX2 外盒",
+      "type": "发行方包装缩图",
+      "notes": "第118页群像。幼年泰麒居中，不能代作回戴造型。展目列名不保证每人都在商品图可见。",
+      "source": "https://www.nbcuni.co.jp/rondorobe/anime/blu-ray/12kokuki/",
+      "image": "https://www.nbcuni.co.jp/rondorobe/anime/blu-ray/12kokuki/images/jacket2.png",
+      "status": "已核商品图，人物依展目",
+      "date": "2026-12-19"
+    },
+    {
+      "id": "BX4-C035",
+      "work": "BOX4 外盒",
+      "type": "发行方包装缩图",
+      "notes": "第126页展目列名。可见部分群像，不能从此缩图确认斡由位置。",
+      "source": "https://www.nbcuni.co.jp/rondorobe/anime/blu-ray/12kokuki/",
+      "image": "https://www.nbcuni.co.jp/rondorobe/anime/blu-ray/12kokuki/images/jacket4.png",
+      "status": "已核商品图，人物依展目",
+      "date": "2026-12-19"
+    }
+  ],
   "relations": [
     {
       "subject": "C035",
@@ -65,9 +105,23 @@
       "source": "待逐章复核 · 项目工作表",
       "url": "https://raw.githubusercontent.com/lpearf-pixel/Twelve-Kingdoms/main/data/characters.csv",
       "evidence": "provisional"
+    },
+    {
+      "subject": "C052",
+      "object": "C035",
+      "subject_name": "天犬",
+      "object_name": "更夜",
+      "relation": "与幼年更夜同行",
+      "period": "雁国回忆 · 第41集09:16",
+      "source": "TV 41 · 09:16",
+      "url": "https://raw.githubusercontent.com/lpearf-pixel/Twelve-Kingdoms/main/assets/stills/ep41/09-16.jpg",
+      "evidence": "tv"
     }
   ],
   "candidate_episodes": [
+    16,
+    17,
+    19,
     41,
     42,
     43,

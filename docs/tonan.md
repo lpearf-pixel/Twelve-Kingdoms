@@ -32,3 +32,7 @@
 ## 下一处应核对的镜头
 
 大阪清单把两人都标为第 26 集初登场。[26 集配音表](https://www.mau2.com/anime/juunikokuki/ep/26)列供王，未见供麒署名，不能排除无台词出镜。[27 集](https://www.mau2.com/anime/juunikokuki/ep/27)和[28 集](https://www.mau2.com/anime/juunikokuki/ep/28)均列两人，优先查这两集。第 27、28 集已有[珠晶](../characters/C017/)与[供麒](../characters/C018/)带时间码的截图，第 26 集仍待核。找到可用画面时记录片源版本、起止秒、视角、是否裁脚及服装时期，不跨版本拼接。
+
+## 版本对读 · 2026-12-19
+
+[姬路展目录](https://yamadakawaraban.ninja-web.net/event2025_12himeji_Episode_Novel_TwelveKingdoms_Illustration.pdf)第 112、113 项都是第 51 页珠晶与孟极，第 115、116 项对应新潮 169 页和旧版 175 页的珠晶与顽丘。新潮 241 页为树下，旧版 325 页为与人妖对峙，不能当成同一场景的不同方向。新潮 305 页另列顽丘和利广。第 120、121 项的犬狼真君见旧版 373 页和新潮 365 页。以上仅核展目，未见书页，仍无法据此判定初遇供麒的形态和衣装。

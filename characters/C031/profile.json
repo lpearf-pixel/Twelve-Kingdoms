@@ -9,7 +9,18 @@
   "group": "雁国",
   "role": "延麒",
   "focus": "幼年、常服和麒麟形态",
-  "variants": [],
+  "variants": [
+    {
+      "id": "present",
+      "title": "阳子即位后",
+      "note": "区分雁国当下和回忆中的六太。",
+      "frame_ids": [
+        "R4001",
+        "R4002",
+        "R4101"
+      ]
+    }
+  ],
   "frames": [
     {
       "id": "R4001",
@@ -18,13 +29,47 @@
       "source": "https://tubitv.com/tv-shows/556904/s01-e40-ally-of-the-moon",
       "view": "斜面仰视",
       "notes": "金色发束向外翻，深蓝衣领镶白边",
-      "variant": null,
+      "variant": "present",
       "path": "assets/stills/ep40/04-23.jpg",
       "url": "https://raw.githubusercontent.com/lpearf-pixel/Twelve-Kingdoms/main/assets/stills/ep40/04-23.jpg",
       "sha256": "3e99b7a49c6b05fa211491e15372841a80f7745d9a1b051d15cf61c3d094b2e0"
+    },
+    {
+      "id": "R4002",
+      "episode": 40,
+      "time": "04:14",
+      "source": "https://tubitv.com/tv-shows/556904/s01-e40-ally-of-the-moon",
+      "view": "左向侧坐局部",
+      "notes": "最右侧仅见部分金发、侧脸、白色袖口与手。脸和下肢均被裁切。",
+      "variant": "present",
+      "path": "assets/stills/ep40/04-14.jpg",
+      "url": "https://raw.githubusercontent.com/lpearf-pixel/Twelve-Kingdoms/main/assets/stills/ep40/04-14.jpg",
+      "sha256": "6a07d01ffafd3eb2effe7749942e66a6d0db7b59a38d331470d6957f9cdbb768"
+    },
+    {
+      "id": "R4101",
+      "episode": 41,
+      "time": "03:49",
+      "source": "https://tubitv.com/tv-shows/556905/s01-e41-sea-god-of-the-east-azure-sea-of-the-west-pt-1",
+      "view": "远景坐姿",
+      "notes": "左侧朱衡身后，可见金发、深色上衣和白袖，人物小且有遮挡。",
+      "variant": "present",
+      "path": "assets/stills/ep41/03-49.jpg",
+      "url": "https://raw.githubusercontent.com/lpearf-pixel/Twelve-Kingdoms/main/assets/stills/ep41/03-49.jpg",
+      "sha256": "92024e8a1639c80b1af4a4f53ef0aba7a5b23c205a63a4137fba1b0d393bb104"
     }
   ],
-  "colors": [],
+  "colors": [
+    {
+      "part": "金发暗部",
+      "hex": "#95713F",
+      "xy": [
+        556,
+        84
+      ],
+      "frame": "R4001"
+    }
+  ],
   "publications": [
     {
       "id": "P10",
@@ -35,6 +80,16 @@
       "image": "https://www.shinchosha.co.jp/12kokuki/img/common/chara/chara_thumb_7.jpg",
       "status": "已查看",
       "date": "2026-12-18"
+    },
+    {
+      "id": "BX4-C031",
+      "work": "BOX4 外盒",
+      "type": "发行方包装缩图",
+      "notes": "第126页展目列名。可见部分群像，不能从此缩图确认斡由位置。",
+      "source": "https://www.nbcuni.co.jp/rondorobe/anime/blu-ray/12kokuki/",
+      "image": "https://www.nbcuni.co.jp/rondorobe/anime/blu-ray/12kokuki/images/jacket4.png",
+      "status": "已核商品图，人物依展目",
+      "date": "2026-12-19"
     },
     {
       "id": "BOOK4",

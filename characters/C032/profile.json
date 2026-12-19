@@ -6,7 +6,26 @@
   "group": "雁国",
   "role": "雁国文官",
   "focus": "高冠、白巾及衣摆",
-  "variants": [],
+  "variants": [
+    {
+      "id": "present",
+      "title": "雁国 · 阳子即位后",
+      "note": "高冠垂巾。",
+      "frame_ids": [
+        "H4001",
+        "TV41-17",
+        "TV41-20"
+      ]
+    },
+    {
+      "id": "past",
+      "title": "雁国 · 往事",
+      "note": "深色腰封。",
+      "frame_ids": [
+        "TV41-29"
+      ]
+    }
+  ],
   "frames": [
     {
       "id": "TV41-17",
@@ -15,10 +34,22 @@
       "source": "https://tubitv.com/tv-shows/556905/s01-e41-sea-god-of-the-east-azure-sea-of-the-west-pt-1",
       "view": "侧后站姿",
       "notes": "最左高冠白巾，紫灰外袍，椅背遮住部分下摆",
-      "variant": null,
+      "variant": "present",
       "path": "assets/stills/ep41/03-49.jpg",
       "url": "https://raw.githubusercontent.com/lpearf-pixel/Twelve-Kingdoms/main/assets/stills/ep41/03-49.jpg",
       "sha256": "92024e8a1639c80b1af4a4f53ef0aba7a5b23c205a63a4137fba1b0d393bb104"
+    },
+    {
+      "id": "H4001",
+      "episode": 40,
+      "time": "04:14",
+      "source": "https://tubitv.com/tv-shows/556904/s01-e40-ally-of-the-moon",
+      "view": "近正面站姿",
+      "notes": "右侧高冠白巾，紫灰宽袍配青色斜襟、黄色菱纹前片。桌沿横过下身，鞋不完整。",
+      "variant": "present",
+      "path": "assets/stills/ep40/04-14.jpg",
+      "url": "https://raw.githubusercontent.com/lpearf-pixel/Twelve-Kingdoms/main/assets/stills/ep40/04-14.jpg",
+      "sha256": "6a07d01ffafd3eb2effe7749942e66a6d0db7b59a38d331470d6957f9cdbb768"
     },
     {
       "id": "TV41-20",
@@ -27,7 +58,7 @@
       "source": "https://tubitv.com/tv-shows/556905/s01-e41-sea-god-of-the-east-azure-sea-of-the-west-pt-1",
       "view": "右向侧脸",
       "notes": "左侧高黑冠配白色垂巾，与帷湍的低冠对照",
-      "variant": null,
+      "variant": "present",
       "path": "assets/stills/ep41/06-16.jpg",
       "url": "https://raw.githubusercontent.com/lpearf-pixel/Twelve-Kingdoms/main/assets/stills/ep41/06-16.jpg",
       "sha256": "10459dd222a217e134420ba72c4edb4aa0f91856faf795d3d491b6a2503ac72e"
@@ -39,13 +70,23 @@
       "source": "https://tubitv.com/tv-shows/556905/s01-e41-sea-god-of-the-east-azure-sea-of-the-west-pt-1",
       "view": "近正面",
       "notes": "右起第二，白巾垂至肩，暗色腰封",
-      "variant": null,
+      "variant": "past",
       "path": "assets/stills/ep41/21-16.jpg",
       "url": "https://raw.githubusercontent.com/lpearf-pixel/Twelve-Kingdoms/main/assets/stills/ep41/21-16.jpg",
       "sha256": "95441347c3159342e04ec59171524e3bf37f0cba23b31f11534ae78b21bd4fe2"
     }
   ],
-  "colors": [],
+  "colors": [
+    {
+      "part": "前片黄纹",
+      "hex": "#BDB44F",
+      "xy": [
+        609,
+        336
+      ],
+      "frame": "H4001"
+    }
+  ],
   "publications": [],
   "relations": [
     {

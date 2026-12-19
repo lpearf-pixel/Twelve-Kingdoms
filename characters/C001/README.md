@@ -42,6 +42,12 @@
 
 - [远甫](../C007/) → [中岛阳子](../C001/)　教导 · 庆国　[待逐章复核 · 项目工作表](https://raw.githubusercontent.com/lpearf-pixel/Twelve-Kingdoms/main/data/characters.csv)
 
+- [渡边老师](../C053/) → [中岛阳子](../C001/)　课堂师生 · 蓬莱 · 第1集10:36、12:49　[TV 01 · 课堂同框](https://raw.githubusercontent.com/lpearf-pixel/Twelve-Kingdoms/main/assets/stills/ep01/10-36.jpg)
+
+- [中岛正志](../C054/) → [中岛阳子](../C001/)　父亲 · 蓬莱 · 动画设定　[动画原案展目 54 页](https://yamadakawaraban.ninja-web.net/TVanimationTwelveKingdomsCharacterBlueprintList_osaka20240502.pdf)
+
+- [中岛律子](../C055/) → [中岛阳子](../C001/)　母亲 · 蓬莱 · 待核原著称谓　[待逐章复核 · 项目工作表](https://raw.githubusercontent.com/lpearf-pixel/Twelve-Kingdoms/main/data/characters.csv)
+
 ## 镜头色样
 
 ![镜头色值与坐标](colors.svg)
@@ -111,6 +117,18 @@
 ![黄昏の岸 暁の天 头像](https://www.shinchosha.co.jp/12kokuki/img/common/chara/chara_thumb_14.jpg)
 
 [P20 黄昏の岸 暁の天 · 头像](https://www.shinchosha.co.jp/12kokuki/series/9.html)　长发、眉眼特写 · [已查看](https://www.shinchosha.co.jp/12kokuki/img/common/chara/chara_thumb_14.jpg)
+
+![BOX1 外盒 发行方包装缩图](https://www.nbcuni.co.jp/rondorobe/anime/blu-ray/12kokuki/images/jacket1.png)
+
+[BX1-C001 BOX1 外盒 · 发行方包装缩图](https://www.nbcuni.co.jp/rondorobe/anime/blu-ray/12kokuki/)　第114页展目列名。商品图仅展示盒面与书脊，未确认每位角色的位置。 · [已核商品图，人物依展目](https://www.nbcuni.co.jp/rondorobe/anime/blu-ray/12kokuki/images/jacket1.png)
+
+![BOX3 外盒 发行方包装缩图](https://www.nbcuni.co.jp/rondorobe/anime/blu-ray/12kokuki/images/jacket3.png)
+
+[BX3-C001 BOX3 外盒 · 发行方包装缩图](https://www.nbcuni.co.jp/rondorobe/anime/blu-ray/12kokuki/)　第122页群像。中央红发阳子，未核定服装场次。外盒仅展示部分构图。 · [已核商品图，人物依展目](https://www.nbcuni.co.jp/rondorobe/anime/blu-ray/12kokuki/images/jacket3.png)
+
+![BOX4 外盒 发行方包装缩图](https://www.nbcuni.co.jp/rondorobe/anime/blu-ray/12kokuki/images/jacket4.png)
+
+[BX4-C001 BOX4 外盒 · 发行方包装缩图](https://www.nbcuni.co.jp/rondorobe/anime/blu-ray/12kokuki/)　第126页展目列名。可见部分群像，不能从此缩图确认斡由位置。 · [已核商品图，人物依展目](https://www.nbcuni.co.jp/rondorobe/anime/blu-ray/12kokuki/images/jacket4.png)
 
 ![月之影 影之海 卷封](https://www.shinchosha.co.jp/12kokuki/img/common/book/124052/pc_book.png)
 

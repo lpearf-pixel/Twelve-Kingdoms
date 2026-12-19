@@ -26,4 +26,10 @@
 
 [第 34 集 15:00 · 右侧局部](https://tubitv.com/tv-shows/556898/s01-e34-a-great-distance-in-the-wind-the-sky-at-dawn-pt-11) · M34-08 · 阶段待核　浅蓝布包发髻，两条飘带下垂。鼻下出画
 
+## 出版图与辅助线索 · 外链可能失效
+
+![BOX3 外盒 发行方包装缩图](https://www.nbcuni.co.jp/rondorobe/anime/blu-ray/12kokuki/images/jacket3.png)
+
+[BX3-C011 BOX3 外盒 · 发行方包装缩图](https://www.nbcuni.co.jp/rondorobe/anime/blu-ray/12kokuki/)　第122页群像。中央红发阳子，未核定服装场次。外盒仅展示部分构图。 · [已核商品图，人物依展目](https://www.nbcuni.co.jp/rondorobe/anime/blu-ray/12kokuki/images/jacket3.png)
+
 候选集号　30 32 33 34 35 36 37 38 39

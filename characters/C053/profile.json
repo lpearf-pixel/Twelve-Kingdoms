@@ -1,0 +1,92 @@
+{
+  "schema": 1,
+  "id": "C053",
+  "name": "渡边老师",
+  "aliases": [
+    "渡辺先生",
+    "渡邊先生",
+    "渡边先生"
+  ],
+  "group": "蓬莱",
+  "role": "阳子的班主任",
+  "focus": "眼镜、西装和领带",
+  "variants": [
+    {
+      "id": "school",
+      "title": "蓬莱 · 教室",
+      "note": "可见他与阳子和景麒同处教室，不能推断他知晓选王。",
+      "frame_ids": [
+        "W0101",
+        "W0102"
+      ]
+    }
+  ],
+  "frames": [
+    {
+      "id": "W0101",
+      "episode": 1,
+      "time": "10:36",
+      "source": "https://tubitv.com/tv-shows/556865/s01-e01-shadow-of-the-moon-sea-of-the-shadow-pt-1",
+      "view": "左向斜正面",
+      "notes": "右侧眼镜男教师，黑色短发，白衬衫配暗红领带、深色西装。学生挡住下身。",
+      "variant": "school",
+      "path": "assets/stills/ep01/10-36.jpg",
+      "url": "https://raw.githubusercontent.com/lpearf-pixel/Twelve-Kingdoms/main/assets/stills/ep01/10-36.jpg",
+      "sha256": "21694efcadf89d7b916ad1f0a2529d941518181d15043fe5e44be946b14a1189"
+    },
+    {
+      "id": "W0102",
+      "episode": 1,
+      "time": "12:49",
+      "source": "https://tubitv.com/tv-shows/556865/s01-e01-shadow-of-the-moon-sea-of-the-shadow-pt-1",
+      "view": "左向侧身",
+      "notes": "右侧前倾，镜腿、翻领、口袋及袖口清楚。桌椅挡腿，脚出画。",
+      "variant": "school",
+      "path": "assets/stills/ep01/12-49.jpg",
+      "url": "https://raw.githubusercontent.com/lpearf-pixel/Twelve-Kingdoms/main/assets/stills/ep01/12-49.jpg",
+      "sha256": "1a5a3f83471b7faf2ed9020ef74267d3c000d9d8f0f1f3feef66800750188285"
+    }
+  ],
+  "colors": [
+    {
+      "part": "西装",
+      "hex": "#353539",
+      "xy": [
+        553,
+        217
+      ],
+      "frame": "W0101"
+    },
+    {
+      "part": "西装侧面",
+      "hex": "#494850",
+      "xy": [
+        585,
+        304
+      ],
+      "frame": "W0102"
+    }
+  ],
+  "publications": [],
+  "relations": [
+    {
+      "subject": "C053",
+      "object": "C001",
+      "subject_name": "渡边老师",
+      "object_name": "中岛阳子",
+      "relation": "课堂师生",
+      "period": "蓬莱 · 第1集10:36、12:49",
+      "source": "TV 01 · 课堂同框",
+      "url": "https://raw.githubusercontent.com/lpearf-pixel/Twelve-Kingdoms/main/assets/stills/ep01/10-36.jpg",
+      "evidence": "tv"
+    }
+  ],
+  "candidate_episodes": [
+    1,
+    5
+  ],
+  "artbook_pages": "",
+  "turnaround": "未核齐",
+  "missing": "含鞋站姿与背面",
+  "production_ready": false
+}

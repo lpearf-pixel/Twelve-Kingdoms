@@ -4,10 +4,16 @@
 
 与水禺刀相关的幻象　｜　其他国家与使令　｜　检索名 蒼猿
 
-**0 张电视画面**　面部与体态。画集查页 少年39。待补 首张可辨认正片图。
+**0 张电视画面**　面部与体态。画集查页 少年39a着彩、39b背面及表情。待补 首张可辨认正片图。
 
 暂无电视截图。候选集号仅作检索线索。
 
 人物关系待核，空表不代表没有交集。
+
+## 出版图与辅助线索 · 外链可能失效
+
+![BOX1 外盒 发行方包装缩图](https://www.nbcuni.co.jp/rondorobe/anime/blu-ray/12kokuki/images/jacket1.png)
+
+[BX1-C049 BOX1 外盒 · 发行方包装缩图](https://www.nbcuni.co.jp/rondorobe/anime/blu-ray/12kokuki/)　第114页展目列名。商品图仅展示盒面与书脊，未确认每位角色的位置。 · [已核商品图，人物依展目](https://www.nbcuni.co.jp/rondorobe/anime/blu-ray/12kokuki/images/jacket1.png)
 
 候选集号　1 3 4 5 6 7 12 14 23 30

@@ -1,0 +1,40 @@
+{
+  "schema": 1,
+  "id": "C055",
+  "name": "中岛律子",
+  "aliases": [
+    "中嶋律子"
+  ],
+  "group": "蓬莱",
+  "role": "阳子的母亲",
+  "focus": "发型与家居服",
+  "variants": [],
+  "frames": [],
+  "colors": [],
+  "publications": [],
+  "relations": [
+    {
+      "subject": "C055",
+      "object": "C001",
+      "subject_name": "中岛律子",
+      "object_name": "中岛阳子",
+      "relation": "母亲",
+      "period": "蓬莱 · 待核原著称谓",
+      "source": "待逐章复核 · 项目工作表",
+      "url": "https://raw.githubusercontent.com/lpearf-pixel/Twelve-Kingdoms/main/data/characters.csv",
+      "evidence": "provisional"
+    }
+  ],
+  "candidate_episodes": [
+    1,
+    3,
+    4,
+    5,
+    7,
+    13
+  ],
+  "artbook_pages": "55",
+  "turnaround": "未核齐",
+  "missing": "首张可辨认正片图",
+  "production_ready": false
+}

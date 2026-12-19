@@ -70,6 +70,10 @@
 
 [P21 白銀の墟 玄の月 · 头像](https://www.shinchosha.co.jp/12kokuki/series/10.html)　深色长发、青年 · [已查看](https://www.shinchosha.co.jp/12kokuki/img/common/chara/chara_thumb_24.jpg)
 
+![BOX2 外盒 发行方包装缩图](https://www.nbcuni.co.jp/rondorobe/anime/blu-ray/12kokuki/images/jacket2.png)
+
+[BX2-C021 BOX2 外盒 · 发行方包装缩图](https://www.nbcuni.co.jp/rondorobe/anime/blu-ray/12kokuki/)　第118页群像。幼年泰麒居中，不能代作回戴造型。展目列名不保证每人都在商品图可见。 · [已核商品图，人物依展目](https://www.nbcuni.co.jp/rondorobe/anime/blu-ray/12kokuki/images/jacket2.png)
+
 ![风之海 迷宫之岸 卷封](https://www.shinchosha.co.jp/12kokuki/img/common/book/124054/pc_book.png)
 
 [BOOK3 风之海 迷宫之岸 · 卷封](https://www.shinchosha.co.jp/12kokuki/series/3.html)　作品整体用色，仅作篇章参考，不认定画中每个人的身份 · [外链](https://www.shinchosha.co.jp/12kokuki/img/common/book/124054/pc_book.png)

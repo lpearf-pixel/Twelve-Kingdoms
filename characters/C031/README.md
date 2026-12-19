@@ -4,11 +4,15 @@
 
 延麒　｜　雁国　｜　检索名 延麒六太、延麒
 
-**1 张电视画面**　幼年、常服和麒麟形态。画集查页 36、37，幼年89。待补 同装全身正侧背核验。
+**3 张电视画面**　幼年、常服和麒麟形态。画集查页 36、37，幼年89。待补 同装全身正侧背核验。
 
 ![第 40 集 04:23 · 斜面仰视](../../assets/stills/ep40/04-23.jpg)
 
-[第 40 集 04:23 · 斜面仰视](https://tubitv.com/tv-shows/556904/s01-e40-ally-of-the-moon) · R4001 · 阶段待核　金色发束向外翻，深蓝衣领镶白边
+[第 40 集 04:23 · 斜面仰视](https://tubitv.com/tv-shows/556904/s01-e40-ally-of-the-moon) · R4001 · present　金色发束向外翻，深蓝衣领镶白边
+
+## 剧情阶段与造型判断（含剧透）
+
+**阳子即位后** `present`　区分雁国当下和回忆中的六太。　R4001 / R4002 / R4101
 
 ## 人物关系与发生时点
 
@@ -16,11 +20,31 @@
 
 - [更夜](../C035/) → [六太](../C031/)　少年时相识 · 雁国往事　[待逐章复核 · 项目工作表](https://raw.githubusercontent.com/lpearf-pixel/Twelve-Kingdoms/main/data/characters.csv)
 
+## 镜头色样
+
+![镜头色值与坐标](colors.svg)
+
+原图左上为原点，5×5 像素中位数。保留环境光偏色，不作官方标准色。
+
+## 其余电视画面
+
+![第 40 集 04:14 · 左向侧坐局部](../../assets/stills/ep40/04-14.jpg)
+
+[第 40 集 04:14 · 左向侧坐局部](https://tubitv.com/tv-shows/556904/s01-e40-ally-of-the-moon) · R4002 · present　最右侧仅见部分金发、侧脸、白色袖口与手。脸和下肢均被裁切。
+
+![第 41 集 03:49 · 远景坐姿](../../assets/stills/ep41/03-49.jpg)
+
+[第 41 集 03:49 · 远景坐姿](https://tubitv.com/tv-shows/556905/s01-e41-sea-god-of-the-east-azure-sea-of-the-west-pt-1) · R4101 · present　左侧朱衡身后，可见金发、深色上衣和白袖，人物小且有遮挡。
+
 ## 出版图与辅助线索 · 外链可能失效
 
 ![東の海神 西の滄海 头像](https://www.shinchosha.co.jp/12kokuki/img/common/chara/chara_thumb_7.jpg)
 
 [P10 東の海神 西の滄海 · 头像](https://www.shinchosha.co.jp/12kokuki/series/4.html)　浅色发束与眉眼 · [已查看](https://www.shinchosha.co.jp/12kokuki/img/common/chara/chara_thumb_7.jpg)
+
+![BOX4 外盒 发行方包装缩图](https://www.nbcuni.co.jp/rondorobe/anime/blu-ray/12kokuki/images/jacket4.png)
+
+[BX4-C031 BOX4 外盒 · 发行方包装缩图](https://www.nbcuni.co.jp/rondorobe/anime/blu-ray/12kokuki/)　第126页展目列名。可见部分群像，不能从此缩图确认斡由位置。 · [已核商品图，人物依展目](https://www.nbcuni.co.jp/rondorobe/anime/blu-ray/12kokuki/images/jacket4.png)
 
 ![东之海神 西之沧海 卷封](https://www.shinchosha.co.jp/12kokuki/img/common/book/124055/pc_book.png)
 

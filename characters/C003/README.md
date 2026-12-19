@@ -4,7 +4,7 @@
 
 巧国出身的半兽，阳子的旅伴　｜　庆国及庆国相关人物　｜　检索名 楽俊
 
-**2 张电视画面**　鼠形、人形分别补全身。画集查页 鼠形50、51，人形52。待补 同装全身正侧背核验。
+**3 张电视画面**　鼠形、人形分别补全身。画集查页 鼠形50、51，人形52。待补 同装全身正侧背核验。
 
 ![第 6 集 05:39 · 鼠形仰头](../../assets/stills/ep06/05-39.jpg)
 
@@ -12,7 +12,7 @@
 
 ## 剧情阶段与造型判断（含剧透）
 
-**巧国 · 鼠形** `rat`　救助阳子时有自己的求学与仕途目标。　TV06-07 / R0601
+**巧国 · 鼠形** `rat`　救助阳子时有自己的求学与仕途目标。　TV06-07 / R0601 / R0602
 
 **人形** `human`　人形身高待核。　暂无已归类镜头
 
@@ -34,10 +34,22 @@
 
 [第 6 集 21:34 · 鼠形正面全身](https://tubitv.com/tv-shows/556870/s01-e06-shadow-of-the-moon-sea-of-the-shadow-pt-6) · R0601 · rat　左侧低头，颈巾、肩带、腹毛、脚爪和横伸的尾巴均可见。
 
+![第 6 集 22:16 · 鼠形斜背远景](../../assets/stills/ep06/22-16.jpg)
+
+[第 6 集 22:16 · 鼠形斜背远景](https://tubitv.com/tv-shows/556870/s01-e06-shadow-of-the-moon-sea-of-the-shadow-pt-6) · R0602 · rat　左侧背着浅色包裹，腰带斜过背部。双脚可见，尾端出左边界。
+
 ## 出版图与辅助线索 · 外链可能失效
 
 ![月の影 影の海 头像](https://www.shinchosha.co.jp/12kokuki/img/common/chara/chara_thumb_22.jpg)
 
 [P05 月の影 影の海 · 头像](https://www.shinchosha.co.jp/12kokuki/series/2.html)　鼠形、圆耳与长须 · [已查看](https://www.shinchosha.co.jp/12kokuki/img/common/chara/chara_thumb_22.jpg)
+
+![BOX1 外盒 发行方包装缩图](https://www.nbcuni.co.jp/rondorobe/anime/blu-ray/12kokuki/images/jacket1.png)
+
+[BX1-C003 BOX1 外盒 · 发行方包装缩图](https://www.nbcuni.co.jp/rondorobe/anime/blu-ray/12kokuki/)　第114页展目列名。商品图仅展示盒面与书脊，未确认每位角色的位置。 · [已核商品图，人物依展目](https://www.nbcuni.co.jp/rondorobe/anime/blu-ray/12kokuki/images/jacket1.png)
+
+![BOX4 外盒 发行方包装缩图](https://www.nbcuni.co.jp/rondorobe/anime/blu-ray/12kokuki/images/jacket4.png)
+
+[BX4-C003 BOX4 外盒 · 发行方包装缩图](https://www.nbcuni.co.jp/rondorobe/anime/blu-ray/12kokuki/)　第126页展目列名。可见部分群像，不能从此缩图确认斡由位置。 · [已核商品图，人物依展目](https://www.nbcuni.co.jp/rondorobe/anime/blu-ray/12kokuki/images/jacket4.png)
 
 候选集号　6 7 9 10 12 13 14 22 24 28 29 30 31 32 39 40 41 42 43 45

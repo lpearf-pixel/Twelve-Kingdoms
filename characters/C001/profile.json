@@ -346,6 +346,51 @@
         188
       ],
       "frame": "Y3902"
+    },
+    {
+      "part": "行旅鞋面",
+      "hex": "#31312F",
+      "xy": [
+        444,
+        438
+      ],
+      "frame": "Y0601"
+    },
+    {
+      "part": "初敕腰带暗部",
+      "hex": "#5E5339",
+      "xy": [
+        102,
+        282
+      ],
+      "frame": "Y3901"
+    },
+    {
+      "part": "初敕袖口",
+      "hex": "#978A91",
+      "xy": [
+        161,
+        322
+      ],
+      "frame": "Y3901"
+    },
+    {
+      "part": "冠服外袖",
+      "hex": "#33363B",
+      "xy": [
+        25,
+        333
+      ],
+      "frame": "Y4001"
+    },
+    {
+      "part": "冠服白袖",
+      "hex": "#939393",
+      "xy": [
+        87,
+        420
+      ],
+      "frame": "Y4001"
     }
   ],
   "publications": [
@@ -378,6 +423,36 @@
       "image": "https://www.shinchosha.co.jp/12kokuki/img/common/chara/chara_thumb_14.jpg",
       "status": "已查看",
       "date": "2026-12-18"
+    },
+    {
+      "id": "BX1-C001",
+      "work": "BOX1 外盒",
+      "type": "发行方包装缩图",
+      "notes": "第114页展目列名。商品图仅展示盒面与书脊，未确认每位角色的位置。",
+      "source": "https://www.nbcuni.co.jp/rondorobe/anime/blu-ray/12kokuki/",
+      "image": "https://www.nbcuni.co.jp/rondorobe/anime/blu-ray/12kokuki/images/jacket1.png",
+      "status": "已核商品图，人物依展目",
+      "date": "2026-12-19"
+    },
+    {
+      "id": "BX3-C001",
+      "work": "BOX3 外盒",
+      "type": "发行方包装缩图",
+      "notes": "第122页群像。中央红发阳子，未核定服装场次。外盒仅展示部分构图。",
+      "source": "https://www.nbcuni.co.jp/rondorobe/anime/blu-ray/12kokuki/",
+      "image": "https://www.nbcuni.co.jp/rondorobe/anime/blu-ray/12kokuki/images/jacket3.png",
+      "status": "已核商品图，人物依展目",
+      "date": "2026-12-19"
+    },
+    {
+      "id": "BX4-C001",
+      "work": "BOX4 外盒",
+      "type": "发行方包装缩图",
+      "notes": "第126页展目列名。可见部分群像，不能从此缩图确认斡由位置。",
+      "source": "https://www.nbcuni.co.jp/rondorobe/anime/blu-ray/12kokuki/",
+      "image": "https://www.nbcuni.co.jp/rondorobe/anime/blu-ray/12kokuki/images/jacket4.png",
+      "status": "已核商品图，人物依展目",
+      "date": "2026-12-19"
     },
     {
       "id": "BOOK2",
@@ -494,6 +569,39 @@
       "object_name": "中岛阳子",
       "relation": "教导",
       "period": "庆国",
+      "source": "待逐章复核 · 项目工作表",
+      "url": "https://raw.githubusercontent.com/lpearf-pixel/Twelve-Kingdoms/main/data/characters.csv",
+      "evidence": "provisional"
+    },
+    {
+      "subject": "C053",
+      "object": "C001",
+      "subject_name": "渡边老师",
+      "object_name": "中岛阳子",
+      "relation": "课堂师生",
+      "period": "蓬莱 · 第1集10:36、12:49",
+      "source": "TV 01 · 课堂同框",
+      "url": "https://raw.githubusercontent.com/lpearf-pixel/Twelve-Kingdoms/main/assets/stills/ep01/10-36.jpg",
+      "evidence": "tv"
+    },
+    {
+      "subject": "C054",
+      "object": "C001",
+      "subject_name": "中岛正志",
+      "object_name": "中岛阳子",
+      "relation": "父亲",
+      "period": "蓬莱 · 动画设定",
+      "source": "动画原案展目 54 页",
+      "url": "https://yamadakawaraban.ninja-web.net/TVanimationTwelveKingdomsCharacterBlueprintList_osaka20240502.pdf",
+      "evidence": "catalog"
+    },
+    {
+      "subject": "C055",
+      "object": "C001",
+      "subject_name": "中岛律子",
+      "object_name": "中岛阳子",
+      "relation": "母亲",
+      "period": "蓬莱 · 待核原著称谓",
       "source": "待逐章复核 · 项目工作表",
       "url": "https://raw.githubusercontent.com/lpearf-pixel/Twelve-Kingdoms/main/data/characters.csv",
       "evidence": "provisional"

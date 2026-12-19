@@ -46,4 +46,8 @@
 
 [P12 風の万里 黎明の空 · 头像](https://www.shinchosha.co.jp/12kokuki/series/5.html)　额前碎发、低头 · [已查看](https://www.shinchosha.co.jp/12kokuki/img/common/chara/chara_thumb_15.jpg)
 
+![BOX3 外盒 发行方包装缩图](https://www.nbcuni.co.jp/rondorobe/anime/blu-ray/12kokuki/images/jacket3.png)
+
+[BX3-C004 BOX3 外盒 · 发行方包装缩图](https://www.nbcuni.co.jp/rondorobe/anime/blu-ray/12kokuki/)　第122页群像。中央红发阳子，未核定服装场次。外盒仅展示部分构图。 · [已核商品图，人物依展目](https://www.nbcuni.co.jp/rondorobe/anime/blu-ray/12kokuki/images/jacket3.png)
+
 候选集号　23 24 25 26 27 28 29 30 31 32 33 34 35 36 37 38 39

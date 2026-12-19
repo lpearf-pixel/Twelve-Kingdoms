@@ -12,4 +12,10 @@
 
 - [斡由](../C036/) → [尚隆](../C030/)　起兵反叛 · 元州之乱　[东之海神 西之沧海](https://www.shinchosha.co.jp/12kokuki/series/4.html)
 
+## 出版图与辅助线索 · 外链可能失效
+
+![BOX4 外盒 发行方包装缩图](https://www.nbcuni.co.jp/rondorobe/anime/blu-ray/12kokuki/images/jacket4.png)
+
+[BX4-C036 BOX4 外盒 · 发行方包装缩图](https://www.nbcuni.co.jp/rondorobe/anime/blu-ray/12kokuki/)　第126页展目列名。可见部分群像，不能从此缩图确认斡由位置。 · [已核商品图，人物依展目](https://www.nbcuni.co.jp/rondorobe/anime/blu-ray/12kokuki/images/jacket4.png)
+
 候选集号　41 42 43 44

@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "C057",
+  "name": "达姐",
+  "aliases": [
+    "達姐"
+  ],
+  "group": "其他国家与使令",
+  "role": "阳子早期旅途遇到的人物",
+  "focus": "旅装与随身物品",
+  "variants": [],
+  "frames": [],
+  "colors": [],
+  "publications": [],
+  "relations": [],
+  "candidate_episodes": [
+    3,
+    4
+  ],
+  "artbook_pages": "旧版月之影上169",
+  "turnaround": "未核齐",
+  "missing": "首张可辨认正片图",
+  "production_ready": false
+}

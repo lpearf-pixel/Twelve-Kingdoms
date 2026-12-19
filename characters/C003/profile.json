@@ -15,7 +15,8 @@
       "note": "救助阳子时有自己的求学与仕途目标。",
       "frame_ids": [
         "TV06-07",
-        "R0601"
+        "R0601",
+        "R0602"
       ]
     },
     {
@@ -49,6 +50,18 @@
       "path": "assets/stills/ep06/21-34.jpg",
       "url": "https://raw.githubusercontent.com/lpearf-pixel/Twelve-Kingdoms/main/assets/stills/ep06/21-34.jpg",
       "sha256": "32aaaa6550d4dacf962337651de089015a703779850c3067b18cd0fccf69500c"
+    },
+    {
+      "id": "R0602",
+      "episode": 6,
+      "time": "22:16",
+      "source": "https://tubitv.com/tv-shows/556870/s01-e06-shadow-of-the-moon-sea-of-the-shadow-pt-6",
+      "view": "鼠形斜背远景",
+      "notes": "左侧背着浅色包裹，腰带斜过背部。双脚可见，尾端出左边界。",
+      "variant": "rat",
+      "path": "assets/stills/ep06/22-16.jpg",
+      "url": "https://raw.githubusercontent.com/lpearf-pixel/Twelve-Kingdoms/main/assets/stills/ep06/22-16.jpg",
+      "sha256": "032fe47ba48f5d88f7d17b5c6fe815fe55c55dd6c0d5eb791f573e829a166162"
     }
   ],
   "colors": [
@@ -81,6 +94,26 @@
       "image": "https://www.shinchosha.co.jp/12kokuki/img/common/chara/chara_thumb_22.jpg",
       "status": "已查看",
       "date": "2026-12-18"
+    },
+    {
+      "id": "BX1-C003",
+      "work": "BOX1 外盒",
+      "type": "发行方包装缩图",
+      "notes": "第114页展目列名。商品图仅展示盒面与书脊，未确认每位角色的位置。",
+      "source": "https://www.nbcuni.co.jp/rondorobe/anime/blu-ray/12kokuki/",
+      "image": "https://www.nbcuni.co.jp/rondorobe/anime/blu-ray/12kokuki/images/jacket1.png",
+      "status": "已核商品图，人物依展目",
+      "date": "2026-12-19"
+    },
+    {
+      "id": "BX4-C003",
+      "work": "BOX4 外盒",
+      "type": "发行方包装缩图",
+      "notes": "第126页展目列名。可见部分群像，不能从此缩图确认斡由位置。",
+      "source": "https://www.nbcuni.co.jp/rondorobe/anime/blu-ray/12kokuki/",
+      "image": "https://www.nbcuni.co.jp/rondorobe/anime/blu-ray/12kokuki/images/jacket4.png",
+      "status": "已核商品图，人物依展目",
+      "date": "2026-12-19"
     }
   ],
   "relations": [

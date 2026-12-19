@@ -26,6 +26,8 @@
 
 - [芥瑚](../C051/) → [景麒](../C002/)　女怪 · 庆国　[待逐章复核 · 项目工作表](https://raw.githubusercontent.com/lpearf-pixel/Twelve-Kingdoms/main/data/characters.csv)
 
+- [骠骑](../C056/) → [景麒](../C002/)　使令 · 庆国 · 待逐章确认　[待逐章复核 · 项目工作表](https://raw.githubusercontent.com/lpearf-pixel/Twelve-Kingdoms/main/data/characters.csv)
+
 ## 镜头色样
 
 ![镜头色值与坐标](colors.svg)
@@ -60,4 +62,12 @@
 
 [P04 月の影 影の海 · 头像](https://www.shinchosha.co.jp/12kokuki/series/2.html)　浅色长发、侧转 · [已查看](https://www.shinchosha.co.jp/12kokuki/img/common/chara/chara_thumb_21.jpg)
 
-候选集号　1 2
+![BOX1 外盒 发行方包装缩图](https://www.nbcuni.co.jp/rondorobe/anime/blu-ray/12kokuki/images/jacket1.png)
+
+[BX1-C002 BOX1 外盒 · 发行方包装缩图](https://www.nbcuni.co.jp/rondorobe/anime/blu-ray/12kokuki/)　第114页展目列名。商品图仅展示盒面与书脊，未确认每位角色的位置。 · [已核商品图，人物依展目](https://www.nbcuni.co.jp/rondorobe/anime/blu-ray/12kokuki/images/jacket1.png)
+
+![BOX2 外盒 发行方包装缩图](https://www.nbcuni.co.jp/rondorobe/anime/blu-ray/12kokuki/images/jacket2.png)
+
+[BX2-C002 BOX2 外盒 · 发行方包装缩图](https://www.nbcuni.co.jp/rondorobe/anime/blu-ray/12kokuki/)　第118页群像。幼年泰麒居中，不能代作回戴造型。展目列名不保证每人都在商品图可见。 · [已核商品图，人物依展目](https://www.nbcuni.co.jp/rondorobe/anime/blu-ray/12kokuki/images/jacket2.png)
+
+候选集号　1 2 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 32 33 34 36 38 39

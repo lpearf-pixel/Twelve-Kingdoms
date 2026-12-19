@@ -20,4 +20,10 @@
 
 原图左上为原点，5×5 像素中位数。保留环境光偏色，不作官方标准色。
 
+## 出版图与辅助线索 · 外链可能失效
+
+![BOX3 外盒 发行方包装缩图](https://www.nbcuni.co.jp/rondorobe/anime/blu-ray/12kokuki/images/jacket3.png)
+
+[BX3-C007 BOX3 外盒 · 发行方包装缩图](https://www.nbcuni.co.jp/rondorobe/anime/blu-ray/12kokuki/)　第122页群像。中央红发阳子，未核定服装场次。外盒仅展示部分构图。 · [已核商品图，人物依展目](https://www.nbcuni.co.jp/rondorobe/anime/blu-ray/12kokuki/images/jacket3.png)
+
 候选集号　24 28 29 32 33 34 39

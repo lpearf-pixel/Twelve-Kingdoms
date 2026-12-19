@@ -72,4 +72,8 @@
 
 [B02-K 周边 · Q版](https://store.shopping.yahoo.co.jp/kdmbz/p157632.html)　长发和长袍 · [已查看](https://item-shopping.c.yimg.jp/i/n/kdmbz_p157632)
 
+![BOX3 盒内总览 发行方包装缩图](https://www.nbcuni.co.jp/rondorobe/anime/blu-ray/12kokuki/images/tokutenBox3.png)
+
+[BX3I-C018 BOX3 盒内总览 · 发行方包装缩图](https://www.nbcuni.co.jp/rondorobe/anime/blu-ray/12kokuki/)　121页对应供王与供麒，124页对应采王与采麟。只见内容物合照，不能分离核对人像、鞋履或定色。 · [已核商品图，人物依展目](https://www.nbcuni.co.jp/rondorobe/anime/blu-ray/12kokuki/images/tokutenBox3.png)
+
 候选集号　27 28

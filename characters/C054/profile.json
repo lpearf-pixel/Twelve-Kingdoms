@@ -1,0 +1,39 @@
+{
+  "schema": 1,
+  "id": "C054",
+  "name": "中岛正志",
+  "aliases": [
+    "中嶋正志"
+  ],
+  "group": "蓬莱",
+  "role": "阳子的父亲",
+  "focus": "居家与外出服",
+  "variants": [],
+  "frames": [],
+  "colors": [],
+  "publications": [],
+  "relations": [
+    {
+      "subject": "C054",
+      "object": "C001",
+      "subject_name": "中岛正志",
+      "object_name": "中岛阳子",
+      "relation": "父亲",
+      "period": "蓬莱 · 动画设定",
+      "source": "动画原案展目 54 页",
+      "url": "https://yamadakawaraban.ninja-web.net/TVanimationTwelveKingdomsCharacterBlueprintList_osaka20240502.pdf",
+      "evidence": "catalog"
+    }
+  ],
+  "candidate_episodes": [
+    1,
+    3,
+    4,
+    5,
+    7
+  ],
+  "artbook_pages": "54",
+  "turnaround": "未核齐",
+  "missing": "首张可辨认正片图",
+  "production_ready": false
+}

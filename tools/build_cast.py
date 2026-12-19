@@ -40,12 +40,15 @@ for *row, ref in data['extra_frames']:
 sources = {k: (v, base + 'series/' + k + '.html') for k, v in data['books'].items()}
 sources['TV'] = ('TV 限定 · Tubi', 'https://tubitv.com/tv-shows/556866/s01-e02-shadow-of-the-moon-sea-of-the-shadow-pt-2')
 sources['R'] = ('待逐章复核 · 项目工作表', raw + 'data/characters.csv')
+sources['F41'] = ('TV 41 · 09:16', raw + 'assets/stills/ep41/09-16.jpg')
+sources['F01'] = ('TV 01 · 课堂同框', raw + 'assets/stills/ep01/10-36.jpg')
+sources['AG13'] = ('动画原案展目 54 页', 'https://yamadakawaraban.ninja-web.net/TVanimationTwelveKingdomsCharacterBlueprintList_osaka20240502.pdf')
 edges = []
 for a, b, label, period, key in data['edges']:
     title, url = sources[key]
     edges.append(dict(subject=ids[a], object=ids[b], subject_name=a, object_name=b,
                       relation=label, period=period, source=title, url=url,
-                      evidence={'R':'provisional','TV':'tv'}.get(key,'publisher_synopsis')))
+                      evidence={'R':'provisional','TV':'tv','F41':'tv','F01':'tv','AG13':'catalog'}.get(key,'publisher_synopsis')))
 save(out / 'relations.json', edges)
 colors = read('character-colors') + data['extra_colors']
 refs = read('portrait-index')
@@ -133,7 +136,7 @@ for name, group, alt, role, focus, episodes, *_ in people:
     if pub:
         md.append('## 出版图与辅助线索 · 外链可能失效')
         for p in pub:
-            if p['id'].startswith(('P','BOOK')) or p['id']=='Z01':
+            if p['id'].startswith(('P','BOOK','BX')) or p['id']=='Z01':
                 md.append(f"![{p['work']} {p['type']}]({p['image']})")
             md.append(f"[{p['id']} {p['work']} · {p['type']}]({p['source']})　{p['notes']} · [{p['status']}]({p['image']})")
     md.append('候选集号　' + (episodes or '待查'))

@@ -124,3 +124,24 @@
 [查看逐项来源](../data/tonan-evidence.csv) · [返回首页](../README.md)
 
 2026-12-18 核对。图片权利归原权利人，正片截图与出版外链分别登记。
+
+## 蓝光包装参考
+
+[发行方商品页](https://www.nbcuni.co.jp/rondorobe/anime/blu-ray/12kokuki/) · [大阪展插画表](https://yamadakawaraban.ninja-web.net/TVanimationTwelveKingdomsIllustrationList_osaka20240502.pdf)。以下图片直接引用发行方缩图。展目记录完整插画的角色，缩图只展示部分画面，暂不作为个人正片或标准色。
+
+|第一盒 · 第114页|第二盒 · 第118页|第三盒 · 第122页|第四盒 · 第126页|
+|---|---|---|---|
+|![第一盒](https://www.nbcuni.co.jp/rondorobe/anime/blu-ray/12kokuki/images/jacket1.png)|![第二盒](https://www.nbcuni.co.jp/rondorobe/anime/blu-ray/12kokuki/images/jacket2.png)|![第三盒](https://www.nbcuni.co.jp/rondorobe/anime/blu-ray/12kokuki/images/jacket3.png)|![第四盒](https://www.nbcuni.co.jp/rondorobe/anime/blu-ray/12kokuki/images/jacket4.png)|
+|苍猿位置待核|幼年泰麒|红发阳子|斡由位置待核|
+
+![第三盒内容物](https://www.nbcuni.co.jp/rondorobe/anime/blu-ray/12kokuki/images/tokutenBox3.png)
+
+第三盒内包装另查 121 页的供王与供麒、124 页的采王与采麟。总览不能分辨鞋底或后腰结构。
+
+## 同框辨认
+
+|[渡边老师](../characters/C053/) · 01 集 10:36|[天犬](../characters/C052/)与更夜 · 41 集 09:16|
+|---|---|
+|![右侧戴眼镜的教师](../assets/stills/ep01/10-36.jpg)|![左侧天犬，右侧更夜](../assets/stills/ep41/09-16.jpg)|
+
+[姬路展小说插画表](https://yamadakawaraban.ninja-web.net/event2025_12himeji_Episode_Novel_TwelveKingdoms_Illustration.pdf)第 63、67 项可交叉检索天犬ろくた与幼年更夜。大阪展第 37 项另列六太、更夜和ろくた，故六太与天犬分开建档。第 86 项将兰玉和桂桂定位在新潮文库《风之万里 黎明之空》上卷第 203 页。仅核目录，未见对应页图。

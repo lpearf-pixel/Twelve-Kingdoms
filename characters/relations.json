@@ -383,5 +383,60 @@
     "source": "白银之墟 玄之月",
     "url": "https://www.shinchosha.co.jp/12kokuki/series/10.html",
     "evidence": "publisher_synopsis"
+  },
+  {
+    "subject": "C052",
+    "object": "C035",
+    "subject_name": "天犬",
+    "object_name": "更夜",
+    "relation": "与幼年更夜同行",
+    "period": "雁国回忆 · 第41集09:16",
+    "source": "TV 41 · 09:16",
+    "url": "https://raw.githubusercontent.com/lpearf-pixel/Twelve-Kingdoms/main/assets/stills/ep41/09-16.jpg",
+    "evidence": "tv"
+  },
+  {
+    "subject": "C053",
+    "object": "C001",
+    "subject_name": "渡边老师",
+    "object_name": "中岛阳子",
+    "relation": "课堂师生",
+    "period": "蓬莱 · 第1集10:36、12:49",
+    "source": "TV 01 · 课堂同框",
+    "url": "https://raw.githubusercontent.com/lpearf-pixel/Twelve-Kingdoms/main/assets/stills/ep01/10-36.jpg",
+    "evidence": "tv"
+  },
+  {
+    "subject": "C054",
+    "object": "C001",
+    "subject_name": "中岛正志",
+    "object_name": "中岛阳子",
+    "relation": "父亲",
+    "period": "蓬莱 · 动画设定",
+    "source": "动画原案展目 54 页",
+    "url": "https://yamadakawaraban.ninja-web.net/TVanimationTwelveKingdomsCharacterBlueprintList_osaka20240502.pdf",
+    "evidence": "catalog"
+  },
+  {
+    "subject": "C055",
+    "object": "C001",
+    "subject_name": "中岛律子",
+    "object_name": "中岛阳子",
+    "relation": "母亲",
+    "period": "蓬莱 · 待核原著称谓",
+    "source": "待逐章复核 · 项目工作表",
+    "url": "https://raw.githubusercontent.com/lpearf-pixel/Twelve-Kingdoms/main/data/characters.csv",
+    "evidence": "provisional"
+  },
+  {
+    "subject": "C056",
+    "object": "C002",
+    "subject_name": "骠骑",
+    "object_name": "景麒",
+    "relation": "使令",
+    "period": "庆国 · 待逐章确认",
+    "source": "待逐章复核 · 项目工作表",
+    "url": "https://raw.githubusercontent.com/lpearf-pixel/Twelve-Kingdoms/main/data/characters.csv",
+    "evidence": "provisional"
   }
 ]

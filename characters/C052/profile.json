@@ -1,0 +1,78 @@
+{
+  "schema": 1,
+  "id": "C052",
+  "name": "天犬",
+  "aliases": [
+    "ろくた",
+    "大きいの",
+    "天犬ろくた"
+  ],
+  "group": "雁国",
+  "role": "更夜幼年同行的妖魔",
+  "focus": "喙、耳、斑纹与四足",
+  "variants": [
+    {
+      "id": "child_companion",
+      "title": "雁国 · 更夜幼年",
+      "note": "ろくた指天犬。六太是延麒，另查 C031。",
+      "frame_ids": [
+        "D4101"
+      ]
+    }
+  ],
+  "frames": [
+    {
+      "id": "D4101",
+      "episode": 41,
+      "time": "09:16",
+      "source": "https://tubitv.com/tv-shows/556905/s01-e41-sea-god-of-the-east-azure-sea-of-the-west-pt-1",
+      "view": "右向头部侧面",
+      "notes": "月光下画左的尖耳、浅色眼、斑点和深色长喙。颈后与四足出画，体色受夜景影响。",
+      "variant": "child_companion",
+      "path": "assets/stills/ep41/09-16.jpg",
+      "url": "https://raw.githubusercontent.com/lpearf-pixel/Twelve-Kingdoms/main/assets/stills/ep41/09-16.jpg",
+      "sha256": "6664a15265cead5ecc20d8fa781282f69b59740be29a2079f4fd211de0bfa8eb"
+    }
+  ],
+  "colors": [
+    {
+      "part": "夜景颊毛",
+      "hex": "#292830",
+      "xy": [
+        77,
+        347
+      ],
+      "frame": "D4101"
+    },
+    {
+      "part": "夜景喙",
+      "hex": "#131618",
+      "xy": [
+        257,
+        316
+      ],
+      "frame": "D4101"
+    }
+  ],
+  "publications": [],
+  "relations": [
+    {
+      "subject": "C052",
+      "object": "C035",
+      "subject_name": "天犬",
+      "object_name": "更夜",
+      "relation": "与幼年更夜同行",
+      "period": "雁国回忆 · 第41集09:16",
+      "source": "TV 41 · 09:16",
+      "url": "https://raw.githubusercontent.com/lpearf-pixel/Twelve-Kingdoms/main/assets/stills/ep41/09-16.jpg",
+      "evidence": "tv"
+    }
+  ],
+  "candidate_episodes": [
+    41
+  ],
+  "artbook_pages": "插画19，小说背封",
+  "turnaround": "未核齐",
+  "missing": "兽身全貌、四足及正背面",
+  "production_ready": false
+}

@@ -8,9 +8,11 @@
 
 先按人物找图。每张图都可点击放大，集号链接打开 Tubi 正片，时间按该版播放器读到秒，采集与读数有短暂时差，复查可前后找约 2 秒。部分画面裁去控件，只保留人物所在区域。图片权利归原权利人。
 
-**51 个角色档案中，30 人已有截图，17 人有候选集待截图，4 人先查出版资料。** 同框图按角色分别标注，66 个 JPG 对应 91 条图中人物记录。截到局部也会展示，完整三视图须同套衣装、站姿、头脚入画且方向可辨。
+**57 个角色档案中，32 个已有截图，21 个有候选集待截图，4 个先查出版资料。** 同框图按角色分别标注，66 个 JPG 对应 98 条图中人物记录。截到局部也会展示，完整三视图须同套衣装、站姿、头脚入画且方向可辨。
 
 候选集来自[第 1–13 集](https://www.mau2.com/anime/juunikokuki/casts)、[14–26 集](https://www.mau2.com/anime/juunikokuki/casts?page=2)、[27–39 集](https://www.mau2.com/anime/juunikokuki/casts?page=3)及[40–45 集](https://www.mau2.com/anime/juunikokuki/casts?page=4)的配音记录。仅用于找镜头，可能包含回顾或画外音。未列名也不能据此断言没有出镜。当前名单覆盖原图册人物并扩展到部分配角，仍可增加。
+
+第 40–45 集也可逐集核对 [40](https://www.mau2.com/anime/juunikokuki/ep/40) · [41](https://www.mau2.com/anime/juunikokuki/ep/41) · [42](https://www.mau2.com/anime/juunikokuki/ep/42) · [43](https://www.mau2.com/anime/juunikokuki/ep/43) · [44](https://www.mau2.com/anime/juunikokuki/ep/44) · [45](https://www.mau2.com/anime/juunikokuki/ep/45)。天犬第 41 集据同框画面定位。景麒合并两种署名，更夜另收犬狼真君名义的候选集。
 
 ## 庆国及庆国相关人物
 
@@ -58,6 +60,7 @@
 
 |画面|出处与可见范围|
 |---|---|
+|[![乐俊 鼠形斜背远景](../assets/stills/ep06/22-16.jpg)](../assets/stills/ep06/22-16.jpg)|[第 6 集](https://tubitv.com/tv-shows/556870/s01-e06-shadow-of-the-moon-sea-of-the-shadow-pt-6) **22:16** · R0602<br>**鼠形斜背远景**<br>左侧背着浅色包裹，腰带斜过背部。双脚可见，尾端出左边界。|
 |[![乐俊 鼠形正面全身](../assets/stills/ep06/21-34.jpg)](../assets/stills/ep06/21-34.jpg)|[第 6 集](https://tubitv.com/tv-shows/556870/s01-e06-shadow-of-the-moon-sea-of-the-shadow-pt-6) **21:34** · R0601<br>**鼠形正面全身**<br>左侧低头，颈巾、肩带、腹毛、脚爪和横伸的尾巴均可见。|
 |[![乐俊 鼠形仰头](../assets/stills/ep06/05-39.jpg)](../assets/stills/ep06/05-39.jpg)|[第 6 集](https://tubitv.com/tv-shows/556870/s01-e06-shadow-of-the-moon-sea-of-the-shadow-pt-6) **05:39** · TV06-07<br>**鼠形仰头**<br>灰色背毛、米白口鼻和粉灰耳内，右耳外缘出画。人形另查|
 
@@ -289,7 +292,7 @@
 
 ## 雁国
 
-[尚隆](#尚隆) · [六太](#六太) · [朱衡](#朱衡) · [帷湍](#帷湍) · [成笙](#成笙) · [更夜](#更夜) · [斡由](#斡由) · [骊媚](#骊媚)
+[尚隆](#尚隆) · [六太](#六太) · [朱衡](#朱衡) · [帷湍](#帷湍) · [成笙](#成笙) · [更夜](#更夜) · [斡由](#斡由) · [骊媚](#骊媚) · [天犬](#天犬)
 
 ### 尚隆
 
@@ -309,6 +312,8 @@
 
 |画面|出处与可见范围|
 |---|---|
+|[![六太 远景坐姿](../assets/stills/ep41/03-49.jpg)](../assets/stills/ep41/03-49.jpg)|[第 41 集](https://tubitv.com/tv-shows/556905/s01-e41-sea-god-of-the-east-azure-sea-of-the-west-pt-1) **03:49** · R4101<br>**远景坐姿**<br>左侧朱衡身后，可见金发、深色上衣和白袖，人物小且有遮挡。|
+|[![六太 左向侧坐局部](../assets/stills/ep40/04-14.jpg)](../assets/stills/ep40/04-14.jpg)|[第 40 集](https://tubitv.com/tv-shows/556904/s01-e40-ally-of-the-moon) **04:14** · R4002<br>**左向侧坐局部**<br>最右侧仅见部分金发、侧脸、白色袖口与手。脸和下肢均被裁切。|
 |[![六太 斜面仰视](../assets/stills/ep40/04-23.jpg)](../assets/stills/ep40/04-23.jpg)|[第 40 集](https://tubitv.com/tv-shows/556904/s01-e40-ally-of-the-moon) **04:23** · R4001<br>**斜面仰视**<br>金色发束向外翻，深蓝衣领镶白边|
 
 ### 朱衡
@@ -318,6 +323,7 @@
 
 |画面|出处与可见范围|
 |---|---|
+|[![朱衡 近正面站姿](../assets/stills/ep40/04-14.jpg)](../assets/stills/ep40/04-14.jpg)|[第 40 集](https://tubitv.com/tv-shows/556904/s01-e40-ally-of-the-moon) **04:14** · H4001<br>**近正面站姿**<br>右侧高冠白巾，紫灰宽袍配青色斜襟、黄色菱纹前片。桌沿横过下身，鞋不完整。|
 |[![朱衡 侧后站姿](../assets/stills/ep41/03-49.jpg)](../assets/stills/ep41/03-49.jpg)|[第 41 集](https://tubitv.com/tv-shows/556905/s01-e41-sea-god-of-the-east-azure-sea-of-the-west-pt-1) **03:49** · TV41-17<br>**侧后站姿**<br>最左高冠白巾，紫灰外袍，椅背遮住部分下摆|
 |[![朱衡 右向侧脸](../assets/stills/ep41/06-16.jpg)](../assets/stills/ep41/06-16.jpg)|[第 41 集](https://tubitv.com/tv-shows/556905/s01-e41-sea-god-of-the-east-azure-sea-of-the-west-pt-1) **06:16** · TV41-20<br>**右向侧脸**<br>左侧高黑冠配白色垂巾，与帷湍的低冠对照|
 |[![朱衡 近正面](../assets/stills/ep41/21-16.jpg)](../assets/stills/ep41/21-16.jpg)|[第 41 集](https://tubitv.com/tv-shows/556905/s01-e41-sea-god-of-the-east-azure-sea-of-the-west-pt-1) **21:16** · TV41-29<br>**近正面**<br>右起第二，白巾垂至肩，暗色腰封|
@@ -357,6 +363,10 @@
 
 ### 斡由
 
+[![BOX4 外盒](https://www.nbcuni.co.jp/rondorobe/anime/blu-ray/12kokuki/images/jacket4.png)](https://www.nbcuni.co.jp/rondorobe/anime/blu-ray/12kokuki/)
+
+[包装展目](https://yamadakawaraban.ninja-web.net/TVanimationTwelveKingdomsIllustrationList_osaka20240502.pdf) · 第126页展目列名。可见部分群像，不能从此缩图确认斡由位置。
+
 元州人物 · 官服与冠饰  
 待截图，先查第 41、42、43、44 集。
 
@@ -365,9 +375,18 @@
 雁国女性角色 · 发饰与额饰  
 待截图，先查第 11、41、42 集。
 
+### 天犬
+
+更夜幼年同行的妖魔 · 喙、耳、斑纹与四足  
+[返回雁国](#雁国)
+
+|画面|出处与可见范围|
+|---|---|
+|[![天犬 右向头部侧面](../assets/stills/ep41/09-16.jpg)](../assets/stills/ep41/09-16.jpg)|[第 41 集](https://tubitv.com/tv-shows/556905/s01-e41-sea-god-of-the-east-azure-sea-of-the-west-pt-1) **09:16** · D4101<br>**右向头部侧面**<br>月光下画左的尖耳、浅色眼、斑点和深色长喙。颈后与四足出画，体色受夜景影响。|
+
 ## 蓬莱
 
-[杉本优香](#杉本优香) · [浅野郁也](#浅野郁也) · [广濑](#广濑)
+[杉本优香](#杉本优香) · [浅野郁也](#浅野郁也) · [广濑](#广濑) · [渡边老师](#渡边老师) · [中岛正志](#中岛正志) · [中岛律子](#中岛律子)
 
 ### 杉本优香
 
@@ -393,9 +412,29 @@
 《魔性之子》教师 · 先核出版图，勿用其他教师代替  
 配音表未定位到同名记录。[查出版图与原著线索](portraits.md) 。
 
+### 渡边老师
+
+阳子的班主任 · 眼镜、西装和领带  
+[返回蓬莱](#蓬莱)
+
+|画面|出处与可见范围|
+|---|---|
+|[![渡边老师 左向侧身](../assets/stills/ep01/12-49.jpg)](../assets/stills/ep01/12-49.jpg)|[第 1 集](https://tubitv.com/tv-shows/556865/s01-e01-shadow-of-the-moon-sea-of-the-shadow-pt-1) **12:49** · W0102<br>**左向侧身**<br>右侧前倾，镜腿、翻领、口袋及袖口清楚。桌椅挡腿，脚出画。|
+|[![渡边老师 左向斜正面](../assets/stills/ep01/10-36.jpg)](../assets/stills/ep01/10-36.jpg)|[第 1 集](https://tubitv.com/tv-shows/556865/s01-e01-shadow-of-the-moon-sea-of-the-shadow-pt-1) **10:36** · W0101<br>**左向斜正面**<br>右侧眼镜男教师，黑色短发，白衬衫配暗红领带、深色西装。学生挡住下身。|
+
+### 中岛正志
+
+阳子的父亲 · 居家与外出服  
+待截图，先查第 1、3、4、5、7 集。
+
+### 中岛律子
+
+阳子的母亲 · 发型与家居服  
+待截图，先查第 1、3、4、5、7、13 集。
+
 ## 其他国家与使令
 
-[月溪](#月溪) · [仲鞑](#仲鞑) · [峰麟](#峰麟) · [梨耀](#梨耀) · [采王](#采王) · [采麒](#采麒) · [塙王](#塙王) · [塙麟](#塙麟) · [苍猿](#苍猿) · [班渠](#班渠) · [芥瑚](#芥瑚)
+[月溪](#月溪) · [仲鞑](#仲鞑) · [峰麟](#峰麟) · [梨耀](#梨耀) · [采王](#采王) · [采麒](#采麒) · [塙王](#塙王) · [塙麟](#塙麟) · [苍猿](#苍猿) · [班渠](#班渠) · [芥瑚](#芥瑚) · [骠骑](#骠骑) · [达姐](#达姐)
 
 ### 月溪
 
@@ -444,6 +483,10 @@
 
 ### 采麒
 
+[![BOX3 盒内总览](https://www.nbcuni.co.jp/rondorobe/anime/blu-ray/12kokuki/images/tokutenBox3.png)](https://www.nbcuni.co.jp/rondorobe/anime/blu-ray/12kokuki/)
+
+[包装展目](https://yamadakawaraban.ninja-web.net/TVanimationTwelveKingdomsIllustrationList_osaka20240502.pdf) · 121页对应供王与供麒，124页对应采王与采麟。只见内容物合照，不能分离核对人像、鞋履或定色。
+
 画集索引作采麟（揺籃）。
 
 才国麒麟 · 人形和兽形  
@@ -461,6 +504,10 @@
 
 ### 苍猿
 
+[![BOX1 外盒](https://www.nbcuni.co.jp/rondorobe/anime/blu-ray/12kokuki/images/jacket1.png)](https://www.nbcuni.co.jp/rondorobe/anime/blu-ray/12kokuki/)
+
+[包装展目](https://yamadakawaraban.ninja-web.net/TVanimationTwelveKingdomsIllustrationList_osaka20240502.pdf) · 第114页展目列名。商品图仅展示盒面与书脊，未确认每位角色的位置。
+
 与水禺刀相关的幻象 · 面部与体态  
 待截图，先查第 1、3、4、5、6、7、12、14、23、30 集。
 
@@ -473,3 +520,14 @@
 
 景麒的女怪 · 兽形与面部  
 待截图，先查第 1、2 集。
+
+### 骠骑
+
+景麒使令 · 头部和兽身轮廓  
+待截图，先查第 1、2、29、35、37 集。
+
+### 达姐
+
+阳子早期旅途遇到的人物 · 旅装与随身物品  
+待截图，先查第 3、4 集。
+

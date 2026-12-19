@@ -26,4 +26,8 @@
 
 [P08 風の海 迷宮の岸 · 头像](https://www.shinchosha.co.jp/12kokuki/series/3.html)　侧脸与发丝 · [已查看](https://www.shinchosha.co.jp/12kokuki/img/common/chara/chara_thumb_13.jpg)
 
+![BOX2 外盒 发行方包装缩图](https://www.nbcuni.co.jp/rondorobe/anime/blu-ray/12kokuki/images/jacket2.png)
+
+[BX2-C024 BOX2 外盒 · 发行方包装缩图](https://www.nbcuni.co.jp/rondorobe/anime/blu-ray/12kokuki/)　第118页群像。幼年泰麒居中，不能代作回戴造型。展目列名不保证每人都在商品图可见。 · [已核商品图，人物依展目](https://www.nbcuni.co.jp/rondorobe/anime/blu-ray/12kokuki/images/jacket2.png)
+
 候选集号　15 16 17 18 19 21

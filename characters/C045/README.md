@@ -26,4 +26,10 @@
 
 [第 27 集 08:56 · 正面特写](https://tubitv.com/tv-shows/556891/s01-e27-a-great-distance-in-the-wind-the-sky-at-dawn-pt-5) · M27-01 · 阶段待核　灰发后梳，双排青绿耳坠。眼睑下垂，嘴微张
 
+## 出版图与辅助线索 · 外链可能失效
+
+![BOX3 盒内总览 发行方包装缩图](https://www.nbcuni.co.jp/rondorobe/anime/blu-ray/12kokuki/images/tokutenBox3.png)
+
+[BX3I-C045 BOX3 盒内总览 · 发行方包装缩图](https://www.nbcuni.co.jp/rondorobe/anime/blu-ray/12kokuki/)　121页对应供王与供麒，124页对应采王与采麟。只见内容物合照，不能分离核对人像、鞋履或定色。 · [已核商品图，人物依展目](https://www.nbcuni.co.jp/rondorobe/anime/blu-ray/12kokuki/images/tokutenBox3.png)
+
 候选集号　26 27
