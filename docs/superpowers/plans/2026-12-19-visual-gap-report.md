@@ -60,5 +60,5 @@
 - [x] Test that the report task succeeds and persists its JSON under the private home.
 - [x] Test `gaps` CLI output and the scheduled idempotency key.
 - [x] Run focused tests and the complete worker test suite (17 tests pass; first sandbox attempt denied a loopback socket, rerun with socket permission passed).
-- [ ] Run `python3 tools/build_cast.py`, verify `git diff --check`, and run one real installed `gaps` task against the current 71-person data. Build and diff checks pass. Installed smoke test is blocked: installer refuses to overwrite a differing existing private `cli.py`, and user systemd bus is inaccessible in this session; no runtime files were overwritten.
-- [ ] Commit only this plan and feature files; push normally only if origin has not advanced.
+- [x] Run `python3 tools/build_cast.py`, verify `git diff --check`, and run one real installed `gaps` task against the current 71-person data. Build and diff checks pass; installed task `70b3d8714a854a5dba48e89f5b262006` succeeded with roster 71, covered 32, missing 39. Updated worker service is active.
+- [x] Commit only this plan and feature files; pushed normally after rebasing onto the advanced origin.
