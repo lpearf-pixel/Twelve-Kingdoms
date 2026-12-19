@@ -1,0 +1,12 @@
+#!/bin/sh
+set -eu
+SCRIPT_DIR=$(CDPATH= cd -- "$(dirname -- "$0")" && pwd)
+if [ -f "$SCRIPT_DIR/../worker/cli.py" ]; then
+    APP_ROOT=$(CDPATH= cd -- "$SCRIPT_DIR/.." && pwd)
+elif [ -f "$SCRIPT_DIR/../app/worker/cli.py" ]; then
+    APP_ROOT=$(CDPATH= cd -- "$SCRIPT_DIR/../app" && pwd)
+else
+    echo "tk-worker application not found" >&2
+    exit 2
+fi
+PYTHONPATH="$APP_ROOT${PYTHONPATH:+:$PYTHONPATH}" exec python3 -m worker.cli "$@"
