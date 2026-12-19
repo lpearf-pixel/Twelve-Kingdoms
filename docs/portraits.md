@@ -1,6 +1,14 @@
 # 人物定装与造型参考
 
-[59 张分集配图，涉及 20 人、72 条人物标注（含 1 条补充视野）](episode-images.md)。外链配图单列，不计作带时间码截图或三视图验收。
+[31 张第三方站姿参考 · 29 人](design-references.md)　含 7 名尚无截图人物。原始设定出处待核，颜色和角度仅作辅助。
+
+|珠晶 · 在位宫装，遮足|阳子 · 校服|泰麒 · 蓬山幼年|高里要 · 蓬莱|
+|---|---|---|---|
+|[![Image of Kyouou](https://ami.animecharactersdatabase.com/images/TwelveKingdoms/Kyouou_thumb.jpg)](https://www.animecharactersdatabase.com/characters.php?id=14535)|[![Image of Youko Nakajima](https://ami.animecharactersdatabase.com/images/TwelveKingdoms/Youko_Nakajima_thumb.jpg)](https://www.animecharactersdatabase.com/characters.php?id=14552)|[![Image of Taiki](https://ami.animecharactersdatabase.com/images/TwelveKingdoms/Taiki_thumb.jpg)](https://www.animecharactersdatabase.com/characters.php?id=14550)|[![Image of Kaname Takasato](https://ami.animecharactersdatabase.com/images/TwelveKingdoms/Kaname_Takasato_thumb.jpg)](https://www.animecharactersdatabase.com/characters.php?id=14529)|
+
+[![阳子骑乘景麒](https://cs1.animestore.docomo.ne.jp/anime/1/12/96/dYyHew/039/81vtww/11296039_1_6.png?1427216400000)](https://animestore.docomo.ne.jp/animestore/cd_pc?partId=11296039) 第 39 集 · 武装阳子与兽形景麒，非初敕站姿。
+
+[67 张分集配图，涉及 23 人、84 条人物标注（含 1 条补充视野）](episode-images.md)。外链配图单列，不计作带时间码截图或三视图验收。
 
 |芥瑚与阳子 · 第 2 集|塙麟 · 第 5 集|阳子武装站姿 · 第 36 集|
 |---|---|---|

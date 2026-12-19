@@ -219,6 +219,50 @@
       "feet_visible": false,
       "full_body": false,
       "preview_sample": null
+    },
+    {
+      "id": "DA45-C030",
+      "episode": 45,
+      "time": null,
+      "source": "https://animestore.docomo.ne.jp/animestore/cd_pc?partId=11296045",
+      "image": "https://cs1.animestore.docomo.ne.jp/anime/1/12/96/dYyHew/045/g_CEsw/11296045_1_6.png?1427216400000",
+      "sha256": "b12bedf9ed1456cebe6cef5589e658ab3bd8f4e31ec98a1628d17c15e60764be",
+      "view": "斜正面",
+      "variant": null,
+      "notes": "斜正面，足部未完整显示。右侧蓝灰外衣、浅色领巾与佩剑，转章对谈。",
+      "status": "已验图，时间码待核",
+      "date": "2026-12-19",
+      "feet_visible": false,
+      "full_body": false,
+      "preview_sample": null,
+      "provider": "dアニメストア",
+      "size": [
+        208,
+        117
+      ],
+      "supplemental_view": false
+    }
+  ],
+  "design_references": [
+    {
+      "id": "AC14547",
+      "variant": null,
+      "view": "正面",
+      "feet_visible": false,
+      "foot_note": "遮足",
+      "source": "https://www.animecharactersdatabase.com/characters.php?id=14547",
+      "image": "https://ami.animecharactersdatabase.com/images/TwelveKingdoms/Shouryu_thumb.jpg",
+      "sha256": "216cd21ee1275a1a290193cf70f7a90be2f55ee5c177660a7fd349fa10bc6fe9",
+      "size": [
+        200,
+        200
+      ],
+      "notes": "深青王服，金色领缘和浅色褶摆，手部藏于袖内。",
+      "status": "已看缩略图，原始出处待核",
+      "date": "2026-12-19",
+      "evidence": "third_party",
+      "official_color": false,
+      "turnaround_verified": false
     }
   ]
 }

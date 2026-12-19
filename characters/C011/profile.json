@@ -85,5 +85,27 @@
   "artbook_pages": "76",
   "turnaround": "未核齐",
   "missing": "正面、背面及足部",
-  "production_ready": false
+  "production_ready": false,
+  "design_references": [
+    {
+      "id": "AC14543",
+      "variant": null,
+      "view": "近正面",
+      "feet_visible": true,
+      "foot_note": "见鞋",
+      "source": "https://www.animecharactersdatabase.com/characters.php?id=14543",
+      "image": "https://ami.animecharactersdatabase.com/images/TwelveKingdoms/Sekki_thumb.jpg",
+      "sha256": "e82b6fc2a8621aceade186575d50e110185fcf40fc9e9f45b7da604269016630",
+      "size": [
+        200,
+        200
+      ],
+      "notes": "深发束起，黄色颈巾，青灰外衣，附正脸。",
+      "status": "已看缩略图，原始出处待核",
+      "date": "2026-12-19",
+      "evidence": "third_party",
+      "official_color": false,
+      "turnaround_verified": false
+    }
+  ]
 }

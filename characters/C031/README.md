@@ -16,11 +16,17 @@
 
 **麒麟形** `beast`　金色鬃毛与角见第11集配图，身体比例待核。　暂无已归类镜头
 
+**雁国往事** `yuan`　第41集回忆与第42集扣留期间分列，不能混用服装。　暂无已归类镜头
+
 ## 人物关系与发生时点
 
 - [六太](../C031/) → [尚隆](../C030/)　选王 · 雁国往事　[东之海神 西之沧海](https://www.shinchosha.co.jp/12kokuki/series/4.html)
 
 - [更夜](../C035/) → [六太](../C031/)　少年时相识 · 雁国往事　[待逐章复核 · 项目工作表](https://raw.githubusercontent.com/lpearf-pixel/Twelve-Kingdoms/main/data/characters.csv)
+
+- [铭心](../C060/) → [六太](../C031/)　提出从地下通道逃走 · TV 第43集，六太被扣留期间。建议不等于已经脱身　[TV 第43集 · d动画商城剧情简介](https://animestore.docomo.ne.jp/animestore/ci_pc?workId=11296&partId=11296043)
+
+- [斡由](../C036/) → [六太](../C031/)　扣留 · TV 第43集，元州之乱　[TV 第43集 · d动画商城剧情简介](https://animestore.docomo.ne.jp/animestore/ci_pc?workId=11296&partId=11296043)
 
 ## 镜头色样
 
@@ -51,6 +57,20 @@ dアニメストア 第 11 集 · DA11-C031　左向侧面，足部未完整显�
 [![dアニメストア 第 20 集 · DA20-C031](https://cs1.animestore.docomo.ne.jp/anime/1/12/96/dYyHew/020/rRSFog/11296020_1_6.png?1427216400000)](https://animestore.docomo.ne.jp/animestore/cd_pc?partId=11296020)
 
 dアニメストア 第 20 集 · DA20-C031　斜正面，足部未完整显示。右侧金发人形，手靠面部，深色衣层和浅色袖口可辨。
+
+[![dアニメストア 第 41 集 · DA41-C031](https://cs1.animestore.docomo.ne.jp/anime/1/12/96/dYyHew/041/t9Umow/11296041_1_6.png?1427216400000)](https://animestore.docomo.ne.jp/animestore/cd_pc?partId=11296041)
+
+dアニメストア 第 41 集 · DA41-C031　斜正面，足部未完整显示。左侧金发，深衣浅领。雁国回忆。
+
+[![dアニメストア 第 42 集 · DA42-C031](https://cs1.animestore.docomo.ne.jp/anime/1/12/96/dYyHew/042/qQASug/11296042_1_6.png?1427216400000)](https://animestore.docomo.ne.jp/animestore/cd_pc?partId=11296042)
+
+dアニメストア 第 42 集 · DA42-C031　近正面，足部未完整显示。额前细链和中央珠饰，视线向下。与第41集衣饰分开。
+
+## [第三方造型参考](../../docs/design-references.md) · 原稿及官方颜色待核
+
+[![AC14540 · 近正面 · 见鞋](https://ami.animecharactersdatabase.com/images/TwelveKingdoms/Rokuta_thumb.jpg)](https://www.animecharactersdatabase.com/characters.php?id=14540)
+
+AC14540 · 近正面 · 见鞋　人形金发束起，黑白袖层、系带与高靴。
 
 ## 出版图与辅助线索 · 外链可能失效
 

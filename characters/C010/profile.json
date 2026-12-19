@@ -94,5 +94,27 @@
   "artbook_pages": "77",
   "turnaround": "未核齐",
   "missing": "完整正脸与全身",
-  "production_ready": false
+  "production_ready": false,
+  "design_references": [
+    {
+      "id": "AC14533",
+      "variant": null,
+      "view": "近正面",
+      "feet_visible": true,
+      "foot_note": "见鞋",
+      "source": "https://www.animecharactersdatabase.com/characters.php?id=14533",
+      "image": "https://ami.animecharactersdatabase.com/images/TwelveKingdoms/Koshou_thumb.jpg",
+      "sha256": "1219c6f7243c23136c301db959e6a0ef8817c261c36e0b79702a063cd397b4af",
+      "size": [
+        200,
+        200
+      ],
+      "notes": "黄巾、无袖深衣，双臂外露，交叉绑腿。",
+      "status": "已看缩略图，原始出处待核",
+      "date": "2026-12-19",
+      "evidence": "third_party",
+      "official_color": false,
+      "turnaround_verified": false
+    }
+  ]
 }

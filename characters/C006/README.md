@@ -20,4 +20,10 @@
 
 dアニメストア 第 30 集 · DA30-C006　闭眼侧面，足部未完整显示。短发，口角有血迹。受伤场景，留作表情参考。
 
+## [第三方造型参考](../../docs/design-references.md) · 原稿及官方颜色待核
+
+[![AC14542 · 近正面 · 见鞋](https://ami.animecharactersdatabase.com/images/TwelveKingdoms/Seishu_thumb.jpg)](https://www.animecharactersdatabase.com/characters.php?id=14542)
+
+AC14542 · 近正面 · 见鞋　橙发，灰衣与蓝灰收脚裤，附侧转头部。
+
 候选集号　28 29 30

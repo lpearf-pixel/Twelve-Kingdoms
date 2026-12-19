@@ -435,5 +435,47 @@
       ],
       "supplemental_view": false
     }
+  ],
+  "design_references": [
+    {
+      "id": "AC14529",
+      "variant": "student",
+      "view": "正面",
+      "feet_visible": true,
+      "foot_note": "见鞋",
+      "source": "https://www.animecharactersdatabase.com/characters.php?id=14529",
+      "image": "https://ami.animecharactersdatabase.com/images/TwelveKingdoms/Kaname_Takasato_thumb.jpg",
+      "sha256": "fb4b7e7eceba7bfad9f00f05e3f6a82e0fc1ac22f7bced4d9e9a6dc65a26b0a5",
+      "size": [
+        200,
+        200
+      ],
+      "notes": "蓬莱高里要，白短袖深长裤。不得用作回戴。",
+      "status": "已看缩略图，原始出处待核",
+      "date": "2026-12-19",
+      "evidence": "third_party",
+      "official_color": false,
+      "turnaround_verified": false
+    },
+    {
+      "id": "AC14550",
+      "variant": "child",
+      "view": "正面",
+      "feet_visible": true,
+      "foot_note": "见鞋",
+      "source": "https://www.animecharactersdatabase.com/characters.php?id=14550",
+      "image": "https://ami.animecharactersdatabase.com/images/TwelveKingdoms/Taiki_thumb.jpg",
+      "sha256": "f7d2d26fcf9b25dc136a004c93bce269d8ff812eecea56efadc2285a7c68da27",
+      "size": [
+        200,
+        200
+      ],
+      "notes": "蓬山幼年，黑发、深色披衣、浅色褶摆和收脚裤，附睁眼与闭眼笑容。",
+      "status": "已看缩略图，原始出处待核",
+      "date": "2026-12-19",
+      "evidence": "third_party",
+      "official_color": false,
+      "turnaround_verified": false
+    }
   ]
 }

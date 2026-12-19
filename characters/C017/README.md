@@ -90,6 +90,12 @@
 
 仅定位 · [Z2804 第 28 集 18:43](https://tubitv.com/tv-shows/556892/s01-e28-a-great-distance-in-the-wind-the-sky-at-dawn-pt-6)　左缘粉紫裙层下露出白色长褶层，结合下一站姿辨认，足部不可见
 
+## [第三方造型参考](../../docs/design-references.md) · 原稿及官方颜色待核
+
+[![AC14535 · 近正面 · 遮足](https://ami.animecharactersdatabase.com/images/TwelveKingdoms/Kyouou_thumb.jpg)](https://www.animecharactersdatabase.com/characters.php?id=14535)
+
+AC14535 · 近正面 · 遮足　供王在位宫装，正腰双垂带、紫裙和白褶下摆。右侧仅为头部斜面，非升山。
+
 ## 出版图与辅助线索 · 外链可能失效
 
 ![図南の翼 头像](https://www.shinchosha.co.jp/12kokuki/img/common/chara/chara_thumb_23.jpg)

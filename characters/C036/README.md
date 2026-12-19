@@ -12,6 +12,16 @@
 
 - [斡由](../C036/) → [尚隆](../C030/)　起兵反叛 · 元州之乱　[东之海神 西之沧海](https://www.shinchosha.co.jp/12kokuki/series/4.html)
 
+- [元魁](../C061/) → [斡由](../C036/)　父亲 · TV 第43集回述，尚隆即位前的元州　[TV 第43集 · d动画商城剧情简介](https://animestore.docomo.ne.jp/animestore/ci_pc?workId=11296&partId=11296043)
+
+- [斡由](../C036/) → [六太](../C031/)　扣留 · TV 第43集，元州之乱　[TV 第43集 · d动画商城剧情简介](https://animestore.docomo.ne.jp/animestore/ci_pc?workId=11296&partId=11296043)
+
+## [第三方造型参考](../../docs/design-references.md) · 原稿及官方颜色待核
+
+[![AC14524 · 近正面 · 遮足](https://ami.animecharactersdatabase.com/images/TwelveKingdoms/Atsuyu_thumb.jpg)](https://www.animecharactersdatabase.com/characters.php?id=14524)
+
+AC14524 · 近正面 · 遮足　赤褐宽袖，金色肩部纹饰，深紫前幅和白色褶摆。
+
 ## 出版图与辅助线索 · 外链可能失效
 
 ![BOX4 外盒 发行方包装缩图](https://www.nbcuni.co.jp/rondorobe/anime/blu-ray/12kokuki/images/jacket4.png)

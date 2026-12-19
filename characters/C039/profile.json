@@ -94,5 +94,27 @@
       ],
       "supplemental_view": false
     }
+  ],
+  "design_references": [
+    {
+      "id": "AC14528",
+      "variant": null,
+      "view": "正面",
+      "feet_visible": true,
+      "foot_note": "见鞋",
+      "source": "https://www.animecharactersdatabase.com/characters.php?id=14528",
+      "image": "https://ami.animecharactersdatabase.com/images/TwelveKingdoms/Ikuya_Asano_thumb.jpg",
+      "sha256": "2c5cdcbcddb0654d817b3ebf49f4cdff4c1c5245d3c84843b15e0411aad077c6",
+      "size": [
+        200,
+        200
+      ],
+      "notes": "蓬莱西式制服，领带与浅色鞋底可辨。",
+      "status": "已看缩略图，原始出处待核",
+      "date": "2026-12-19",
+      "evidence": "third_party",
+      "official_color": false,
+      "turnaround_verified": false
+    }
   ]
 }

@@ -10,6 +10,12 @@
 
 人物关系待核，空表不代表没有交集。
 
+## [第三方造型参考](../../docs/design-references.md) · 原稿及官方颜色待核
+
+[![AC14523 · 正面 · 裸足](https://ami.animecharactersdatabase.com/images/TwelveKingdoms/Aozaru_thumb.jpg)](https://www.animecharactersdatabase.com/characters.php?id=14523)
+
+AC14523 · 正面 · 裸足　蓝灰乱发，蓝衣白束带，手足外露。
+
 ## 出版图与辅助线索 · 外链可能失效
 
 ![BOX1 外盒 发行方包装缩图](https://www.nbcuni.co.jp/rondorobe/anime/blu-ray/12kokuki/images/jacket1.png)

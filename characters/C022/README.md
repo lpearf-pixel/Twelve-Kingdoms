@@ -30,6 +30,12 @@
 
 dアニメストア 第 19 集 · DA19-C022　右向侧面，足部未完整显示。右侧银发，深色披挂，红色绑带与肩部轮廓可见。
 
+## [第三方造型参考](../../docs/design-references.md) · 原稿及官方颜色待核
+
+[![AC14527 · 近正面 · 见鞋](https://ami.animecharactersdatabase.com/images/TwelveKingdoms/Gyousou_thumb.jpg)](https://www.animecharactersdatabase.com/characters.php?id=14527)
+
+AC14527 · 近正面 · 见鞋　黑甲、红系带、披风与高靴，附正脸。
+
 ## 出版图与辅助线索 · 外链可能失效
 
 ![風の海 迷宮の岸 头像](https://www.shinchosha.co.jp/12kokuki/img/common/chara/chara_thumb_5.jpg)

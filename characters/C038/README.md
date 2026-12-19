@@ -40,6 +40,12 @@ dアニメストア 第 9 集 · DA09-C038　俯拍近正面，足部未完整�
 
 dアニメストア 第 12 集 · DA12-C038　右向斜面，足部未完整显示。前景短发，俯身持剑，手腕与衣袖可辨，下身被裁。
 
+## [第三方造型参考](../../docs/design-references.md) · 原稿及官方颜色待核
+
+[![AC14553 · 斜正 · 见鞋](https://ami.animecharactersdatabase.com/images/TwelveKingdoms/Yuka_Sugimoto_thumb.jpg)](https://www.animecharactersdatabase.com/characters.php?id=14553)
+
+AC14553 · 斜正 · 见鞋　蓬莱水手服、百褶裙和白袜，单手扶腰。
+
 ## 出版图与辅助线索 · 外链可能失效
 
 ![BOX1 外盒 发行方包装缩图](https://www.nbcuni.co.jp/rondorobe/anime/blu-ray/12kokuki/images/jacket1.png)

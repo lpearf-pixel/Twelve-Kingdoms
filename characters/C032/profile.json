@@ -113,5 +113,27 @@
   "artbook_pages": "96",
   "turnaround": "未核齐",
   "missing": "同装全身正侧背核验",
-  "production_ready": false
+  "production_ready": false,
+  "design_references": [
+    {
+      "id": "AC14548",
+      "variant": null,
+      "view": "近正面",
+      "feet_visible": false,
+      "foot_note": "遮足",
+      "source": "https://www.animecharactersdatabase.com/characters.php?id=14548",
+      "image": "https://ami.animecharactersdatabase.com/images/TwelveKingdoms/Shukou_thumb.jpg",
+      "sha256": "d48716aff4ee1795b431e9a57b20b6144aae3d09b5c43fcd54574595f1822b9e",
+      "size": [
+        200,
+        200
+      ],
+      "notes": "黑色高帽、紫色外衣、深色前幅与浅色下摆。",
+      "status": "已看缩略图，原始出处待核",
+      "date": "2026-12-19",
+      "evidence": "third_party",
+      "official_color": false,
+      "turnaround_verified": false
+    }
+  ]
 }

@@ -1,0 +1,35 @@
+{
+  "schema": 1,
+  "id": "C060",
+  "name": "铭心",
+  "aliases": [
+    "銘心"
+  ],
+  "group": "雁国",
+  "role": "照料六太的女官",
+  "focus": "元州往事与服装",
+  "variants": [],
+  "frames": [],
+  "colors": [],
+  "publications": [],
+  "relations": [
+    {
+      "subject": "C060",
+      "object": "C031",
+      "subject_name": "铭心",
+      "object_name": "六太",
+      "relation": "提出从地下通道逃走",
+      "period": "TV 第43集，六太被扣留期间。建议不等于已经脱身",
+      "source": "TV 第43集 · d动画商城剧情简介",
+      "url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=11296&partId=11296043",
+      "evidence": "tv_synopsis"
+    }
+  ],
+  "candidate_episodes": [
+    43
+  ],
+  "artbook_pages": "",
+  "turnaround": "未核齐",
+  "missing": "首张可辨认正片图",
+  "production_ready": false
+}

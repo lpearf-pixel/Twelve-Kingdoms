@@ -25,6 +25,12 @@
       "title": "麒麟形",
       "note": "金色鬃毛与角见第11集配图，身体比例待核。",
       "frame_ids": []
+    },
+    {
+      "id": "yuan",
+      "title": "雁国往事",
+      "note": "第41集回忆与第42集扣留期间分列，不能混用服装。",
+      "frame_ids": []
     }
   ],
   "frames": [
@@ -129,6 +135,28 @@
       "source": "待逐章复核 · 项目工作表",
       "url": "https://raw.githubusercontent.com/lpearf-pixel/Twelve-Kingdoms/main/data/characters.csv",
       "evidence": "provisional"
+    },
+    {
+      "subject": "C060",
+      "object": "C031",
+      "subject_name": "铭心",
+      "object_name": "六太",
+      "relation": "提出从地下通道逃走",
+      "period": "TV 第43集，六太被扣留期间。建议不等于已经脱身",
+      "source": "TV 第43集 · d动画商城剧情简介",
+      "url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=11296&partId=11296043",
+      "evidence": "tv_synopsis"
+    },
+    {
+      "subject": "C036",
+      "object": "C031",
+      "subject_name": "斡由",
+      "object_name": "六太",
+      "relation": "扣留",
+      "period": "TV 第43集，元州之乱",
+      "source": "TV 第43集 · d动画商城剧情简介",
+      "url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=11296&partId=11296043",
+      "evidence": "tv_synopsis"
     }
   ],
   "candidate_episodes": [
@@ -221,6 +249,72 @@
         117
       ],
       "supplemental_view": false
+    },
+    {
+      "id": "DA41-C031",
+      "episode": 41,
+      "time": null,
+      "source": "https://animestore.docomo.ne.jp/animestore/cd_pc?partId=11296041",
+      "image": "https://cs1.animestore.docomo.ne.jp/anime/1/12/96/dYyHew/041/t9Umow/11296041_1_6.png?1427216400000",
+      "sha256": "acc5b61ed1e5e538471c93c8889b83c93235ead825fa2c7bf0d6bfb5ff503fb4",
+      "view": "斜正面",
+      "variant": "yuan",
+      "notes": "斜正面，足部未完整显示。左侧金发，深衣浅领。雁国回忆。",
+      "status": "已验图，时间码待核",
+      "date": "2026-12-19",
+      "feet_visible": false,
+      "full_body": false,
+      "preview_sample": null,
+      "provider": "dアニメストア",
+      "size": [
+        208,
+        117
+      ],
+      "supplemental_view": false
+    },
+    {
+      "id": "DA42-C031",
+      "episode": 42,
+      "time": null,
+      "source": "https://animestore.docomo.ne.jp/animestore/cd_pc?partId=11296042",
+      "image": "https://cs1.animestore.docomo.ne.jp/anime/1/12/96/dYyHew/042/qQASug/11296042_1_6.png?1427216400000",
+      "sha256": "85fdd12f06215084a8e9b955e8e1b5378117a2f6815ae6ef82400d72318087ba",
+      "view": "近正面",
+      "variant": "yuan",
+      "notes": "近正面，足部未完整显示。额前细链和中央珠饰，视线向下。与第41集衣饰分开。",
+      "status": "已验图，时间码待核",
+      "date": "2026-12-19",
+      "feet_visible": false,
+      "full_body": false,
+      "preview_sample": null,
+      "provider": "dアニメストア",
+      "size": [
+        208,
+        117
+      ],
+      "supplemental_view": false
+    }
+  ],
+  "design_references": [
+    {
+      "id": "AC14540",
+      "variant": null,
+      "view": "近正面",
+      "feet_visible": true,
+      "foot_note": "见鞋",
+      "source": "https://www.animecharactersdatabase.com/characters.php?id=14540",
+      "image": "https://ami.animecharactersdatabase.com/images/TwelveKingdoms/Rokuta_thumb.jpg",
+      "sha256": "c43470ff0ca823e7c285c4c1b42122786b9d0a26c26dae4320327d86ff5ffac9",
+      "size": [
+        200,
+        200
+      ],
+      "notes": "人形金发束起，黑白袖层、系带与高靴。",
+      "status": "已看缩略图，原始出处待核",
+      "date": "2026-12-19",
+      "evidence": "third_party",
+      "official_color": false,
+      "turnaround_verified": false
     }
   ]
 }

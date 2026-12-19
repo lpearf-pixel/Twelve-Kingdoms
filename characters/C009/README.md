@@ -28,6 +28,18 @@
 
 [第 40 集 11:57 · 左向站姿局部](https://tubitv.com/tv-shows/556904/s01-e40-ally-of-the-moon) · M40-17 · 阶段待核　右缘人物朝左，束发、深色外层、浅色下摆和鞋尖可见。右半身被画框截断，远景不能量比例。
 
+## [分集配图](../../docs/episode-images.md) · 平台外链，时间码待核
+
+[![dアニメストア 第 40 集 · DA40-C009](https://cs1.animestore.docomo.ne.jp/anime/1/12/96/dYyHew/040/NvTYpg/11296040_1_6.png?1427216400000)](https://animestore.docomo.ne.jp/animestore/cd_pc?partId=11296040)
+
+dアニメストア 第 40 集 · DA40-C009　斜正面，足部未完整显示。夜景，束发、浅色高领和金饰。暗处偏蓝。
+
+## [第三方造型参考](../../docs/design-references.md) · 原稿及官方颜色待核
+
+[![AC14530 · 斜正 · 见鞋](https://ami.animecharactersdatabase.com/images/TwelveKingdoms/Kantai_thumb.jpg)](https://www.animecharactersdatabase.com/characters.php?id=14530)
+
+AC14530 · 斜正 · 见鞋　执长兵器，短甲、浅色褶片、绑腿。
+
 ## 出版图与辅助线索 · 外链可能失效
 
 ![BOX3 外盒 发行方包装缩图](https://www.nbcuni.co.jp/rondorobe/anime/blu-ray/12kokuki/images/jacket3.png)

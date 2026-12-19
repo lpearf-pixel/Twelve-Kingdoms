@@ -24,6 +24,12 @@
 
 - [李斋](../C023/) → [泰麒](../C021/)　同行寻找骁宗 · 回戴　[白银之墟 玄之月](https://www.shinchosha.co.jp/12kokuki/series/10.html)
 
+## [第三方造型参考](../../docs/design-references.md) · 原稿及官方颜色待核
+
+[![AC14538 · 近正面 · 见鞋](https://ami.animecharactersdatabase.com/images/TwelveKingdoms/Risai_thumb.jpg)](https://www.animecharactersdatabase.com/characters.php?id=14538)
+
+AC14538 · 近正面 · 见鞋　紫色外衣配浅色下裳，深靴，附正脸。
+
 ## 出版图与辅助线索 · 外链可能失效
 
 ![黄昏の岸 暁の天 头像](https://www.shinchosha.co.jp/12kokuki/img/common/chara/chara_thumb_19.jpg)

@@ -658,6 +658,17 @@
       "source": "TV 第40集 · d动画商城剧情简介",
       "url": "https://animestore.docomo.ne.jp/animestore/ci_pc?partId=11296040&workId=11296",
       "evidence": "tv_synopsis"
+    },
+    {
+      "subject": "C001",
+      "object": "C016",
+      "subject_name": "中岛阳子",
+      "object_name": "靖共",
+      "relation": "察觉其在幕后支持呀峰、升纮",
+      "period": "TV 第39集禁军出现后。此前不预设阳子已知",
+      "source": "TV 第39集 · d动画商城剧情简介",
+      "url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=11296&partId=11296039",
+      "evidence": "tv_synopsis"
     }
   ],
   "candidate_episodes": [
@@ -1132,6 +1143,116 @@
         117
       ],
       "supplemental_view": false
+    },
+    {
+      "id": "DA37-C001",
+      "episode": 37,
+      "time": null,
+      "source": "https://animestore.docomo.ne.jp/animestore/cd_pc?partId=11296037",
+      "image": "https://cs1.animestore.docomo.ne.jp/anime/1/12/96/dYyHew/037/4KIDFQ/11296037_1_6.png?1427216400000",
+      "sha256": "8de4c959b5e21aae42554d6fb0490a0372ff7060ca392c28082d176dd6dce8e7",
+      "view": "近正面",
+      "variant": null,
+      "notes": "近正面，足部未完整显示。交锋时压眉咬牙，剑刃遮住面部边缘。",
+      "status": "已验图，时间码待核",
+      "date": "2026-12-19",
+      "feet_visible": false,
+      "full_body": false,
+      "preview_sample": null,
+      "provider": "dアニメストア",
+      "size": [
+        208,
+        117
+      ],
+      "supplemental_view": false
+    },
+    {
+      "id": "DA38-C001",
+      "episode": 38,
+      "time": null,
+      "source": "https://animestore.docomo.ne.jp/animestore/cd_pc?partId=11296038",
+      "image": "https://cs1.animestore.docomo.ne.jp/anime/1/12/96/dYyHew/038/-ich1g/11296038_1_6.png?1427216400000",
+      "sha256": "e603044b2503bc2baeaed67db0b4e5e13ea549e217079cd30ff5ee89451a8dce",
+      "view": "斜面特写",
+      "variant": null,
+      "notes": "斜面特写，足部未完整显示。眼下泪痕与红发，不能据此判定服装。",
+      "status": "已验图，时间码待核",
+      "date": "2026-12-19",
+      "feet_visible": false,
+      "full_body": false,
+      "preview_sample": null,
+      "provider": "dアニメストア",
+      "size": [
+        208,
+        117
+      ],
+      "supplemental_view": false
+    },
+    {
+      "id": "DA39-C001",
+      "episode": 39,
+      "time": null,
+      "source": "https://animestore.docomo.ne.jp/animestore/cd_pc?partId=11296039",
+      "image": "https://cs1.animestore.docomo.ne.jp/anime/1/12/96/dYyHew/039/81vtww/11296039_1_6.png?1427216400000",
+      "sha256": "4b5a4637cc9819a619863d06c548fb42714fa9719300615cf94a0e7cd5dd74ea",
+      "view": "仰视骑姿",
+      "variant": "armor",
+      "notes": "仰视骑姿，足部未完整显示。红发后扬，胸甲、斜带、腰结、护腕可见，骑乘遮腿。与初敕、冠服隔离。",
+      "status": "已验图，时间码待核",
+      "date": "2026-12-19",
+      "feet_visible": false,
+      "full_body": false,
+      "preview_sample": null,
+      "provider": "dアニメストア",
+      "size": [
+        208,
+        117
+      ],
+      "supplemental_view": false
+    },
+    {
+      "id": "DA45-C001",
+      "episode": 45,
+      "time": null,
+      "source": "https://animestore.docomo.ne.jp/animestore/cd_pc?partId=11296045",
+      "image": "https://cs1.animestore.docomo.ne.jp/anime/1/12/96/dYyHew/045/g_CEsw/11296045_1_6.png?1427216400000",
+      "sha256": "b12bedf9ed1456cebe6cef5589e658ab3bd8f4e31ec98a1628d17c15e60764be",
+      "view": "右向侧面",
+      "variant": null,
+      "notes": "右向侧面，足部未完整显示。左侧红发束起，胸前抱物，非灰紫行旅装全身。",
+      "status": "已验图，时间码待核",
+      "date": "2026-12-19",
+      "feet_visible": false,
+      "full_body": false,
+      "preview_sample": null,
+      "provider": "dアニメストア",
+      "size": [
+        208,
+        117
+      ],
+      "supplemental_view": false
+    }
+  ],
+  "design_references": [
+    {
+      "id": "AC14552",
+      "variant": "school",
+      "view": "正面",
+      "feet_visible": true,
+      "foot_note": "见鞋",
+      "source": "https://www.animecharactersdatabase.com/characters.php?id=14552",
+      "image": "https://ami.animecharactersdatabase.com/images/TwelveKingdoms/Youko_Nakajima_thumb.jpg",
+      "sha256": "93c62cf748a9b46fd5435407198beabce559665e5ca2cb4c50217c6607fb4a16",
+      "size": [
+        200,
+        200
+      ],
+      "notes": "蓬莱校服，深色水手领、百褶裙、白袜与黑鞋。发色与正片分开核对。",
+      "status": "已看缩略图，原始出处待核",
+      "date": "2026-12-19",
+      "evidence": "third_party",
+      "official_color": false,
+      "turnaround_verified": false
     }
   ]
 }

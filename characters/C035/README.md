@@ -36,6 +36,26 @@
 
 [第 41 集 14:04 · 青年左侧面](https://tubitv.com/tv-shows/556905/s01-e41-sea-god-of-the-east-azure-sea-of-the-west-pt-1) · TV41-24 · youth　深青发束起，额前碎发，灰褐外衣。与幼年分开使用
 
+## [分集配图](../../docs/episode-images.md) · 平台外链，时间码待核
+
+[![dアニメストア 第 41 集 · DA41-C035](https://cs1.animestore.docomo.ne.jp/anime/1/12/96/dYyHew/041/t9Umow/11296041_1_6.png?1427216400000)](https://animestore.docomo.ne.jp/animestore/cd_pc?partId=11296041)
+
+dアニメストア 第 41 集 · DA41-C035　斜侧，足部未完整显示。右侧短发，肩头系布，幼年与六太同框。
+
+[![dアニメストア 第 44 集 · DA44-C035](https://cs1.animestore.docomo.ne.jp/anime/1/12/96/dYyHew/044/AwJA6g/11296044_1_6.png?1427216400000)](https://animestore.docomo.ne.jp/animestore/cd_pc?partId=11296044)
+
+dアニメストア 第 44 集 · DA44-C035　左向侧面，足部未完整显示。右侧长发束起，浅色宽袖，手抚天犬。
+
+## [第三方造型参考](../../docs/design-references.md) · 原稿及官方颜色待核
+
+[![AC14544 · 近正面 · 见鞋](https://ami.animecharactersdatabase.com/images/TwelveKingdoms/Shinroushinkun_thumb.jpg)](https://www.animecharactersdatabase.com/characters.php?id=14544)
+
+AC14544 · 近正面 · 见鞋　犬狼真君名义，持杖披巾，另有头部侧面，不能代作严格全身侧视。
+
+[![AC14534 · 近正面 · 见鞋](https://ami.animecharactersdatabase.com/images/TwelveKingdoms/Kouya_thumb.jpg)](https://www.animecharactersdatabase.com/characters.php?id=14534)
+
+AC14534 · 近正面 · 见鞋　青年束发，浅蓝长衣与深腰带，单臂外伸。
+
 ## 出版图与辅助线索 · 外链可能失效
 
 ![BOX2 外盒 发行方包装缩图](https://www.nbcuni.co.jp/rondorobe/anime/blu-ray/12kokuki/images/jacket2.png)

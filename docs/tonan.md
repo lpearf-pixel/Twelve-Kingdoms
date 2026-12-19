@@ -1,6 +1,6 @@
 # 珠晶与供麒｜《图南之翼》服装和视图
 
-2026-12-18 · [14 条定位记录](../data/tonan-evidence.csv) · [通用设定表](model-sheets.md)
+2026-12-18 · [15 条定位记录](../data/tonan-evidence.csv) · [通用设定表](model-sheets.md)
 
 [打开人物图册](portraits.md) · [按图号查询](../data/portrait-index.csv)
 
@@ -24,6 +24,10 @@
 - [N 姬路小说展目](https://yamadakawaraban.ninja-web.net/event2025_12himeji_Episode_Novel_TwelveKingdoms_Illustration.pdf) 第 108–121 项。依次核对新潮文库 51、169、241 页，分别对应[《青阳之曲》](https://www.shinchosha.co.jp/12kokuki/series/seiyounokyoku.html) 75、76、77 页。旧版 White Heart 51、175、325 页对应《久远之庭》60、62、63 页。前两组同题可对照，旧版 325 页与新版 241 页是不同场面。以上是印刷页码。展目将新版 305 页列为顽丘与利广，365 页列为犬狼真君，不用来补供麒。
 
 ## 供麒和供王
+
+[![Image of Kyouou](https://ami.animecharactersdatabase.com/images/TwelveKingdoms/Kyouou_thumb.jpg)](https://www.animecharactersdatabase.com/characters.php?id=14535)
+
+AC14535 · 第三方供王立姿可见双垂带与白色褶摆，鞋被遮挡。附图只到颈部，不能算第二个全身角度。未核原案页，不用于升山。
 
 [大阪清单 O](https://yamadakawaraban.ninja-web.net/TVanimationTwelveKingdomsCharacterBlueprintList_osaka20240502.pdf) 第 91–94 项与[姬路动画清单 A](https://yamadakawaraban.ninja-web.net/event2025_12himeji_Extra1_TVanimation_TwelveKingdoms_Illustration.pdf) 第 261、262、270、271 项均列出两组原案。两份清单来自同一整理网站。查[动画设定画集](https://www.shinchosha.co.jp/book/335934/) 第 78 页珠晶 3 态、第 79 页供麒 6 态。旧动画指南中珠晶 AG34a 为全身和背面、AG34b 为表情，供麒顺序相反，AG35b 为全身和背面、AG35a 为表情。
 

@@ -60,5 +60,27 @@
   "artbook_pages": "",
   "turnaround": "未核齐",
   "missing": "同装全身正侧背核验",
-  "production_ready": false
+  "production_ready": false,
+  "design_references": [
+    {
+      "id": "AC14551",
+      "variant": null,
+      "view": "近正面",
+      "feet_visible": false,
+      "foot_note": "遮足",
+      "source": "https://www.animecharactersdatabase.com/characters.php?id=14551",
+      "image": "https://ami.animecharactersdatabase.com/images/TwelveKingdoms/Youka_thumb.jpg",
+      "sha256": "41f135363dc0d892dc1d741eafb6b53da8effc3414d29eaa892841d2f6f1c9f4",
+      "size": [
+        200,
+        200
+      ],
+      "notes": "双环髻，浅青宽袖，白色披帛和曳地裙摆。",
+      "status": "已看缩略图，原始出处待核",
+      "date": "2026-12-19",
+      "evidence": "third_party",
+      "official_color": false,
+      "turnaround_verified": false
+    }
+  ]
 }

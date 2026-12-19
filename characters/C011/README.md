@@ -26,6 +26,12 @@
 
 [第 34 集 15:00 · 右侧局部](https://tubitv.com/tv-shows/556898/s01-e34-a-great-distance-in-the-wind-the-sky-at-dawn-pt-11) · M34-08 · 阶段待核　浅蓝布包发髻，两条飘带下垂。鼻下出画
 
+## [第三方造型参考](../../docs/design-references.md) · 原稿及官方颜色待核
+
+[![AC14543 · 近正面 · 见鞋](https://ami.animecharactersdatabase.com/images/TwelveKingdoms/Sekki_thumb.jpg)](https://www.animecharactersdatabase.com/characters.php?id=14543)
+
+AC14543 · 近正面 · 见鞋　深发束起，黄色颈巾，青灰外衣，附正脸。
+
 ## 出版图与辅助线索 · 外链可能失效
 
 ![BOX3 外盒 发行方包装缩图](https://www.nbcuni.co.jp/rondorobe/anime/blu-ray/12kokuki/images/jacket3.png)

@@ -111,5 +111,27 @@
       ],
       "supplemental_view": false
     }
+  ],
+  "design_references": [
+    {
+      "id": "AC14539",
+      "variant": null,
+      "view": "斜正",
+      "feet_visible": false,
+      "foot_note": "遮足",
+      "source": "https://www.animecharactersdatabase.com/characters.php?id=14539",
+      "image": "https://ami.animecharactersdatabase.com/images/TwelveKingdoms/Riyou_thumb.jpg",
+      "sha256": "8ad7b605867f65cf8bbc13ded98818883677df1c3816f31019723652c5c95e54",
+      "size": [
+        200,
+        200
+      ],
+      "notes": "花饰、浅外衣和青色条纹衣层，手持合伞。",
+      "status": "已看缩略图，原始出处待核",
+      "date": "2026-12-19",
+      "evidence": "third_party",
+      "official_color": false,
+      "turnaround_verified": false
+    }
   ]
 }

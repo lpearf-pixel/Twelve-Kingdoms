@@ -4,7 +4,7 @@
 
 [平台分集页](https://animestore.docomo.ne.jp/animestore/ci_pc?partId=11296040&workId=11296) · [配图数据](../data/episode-images.csv) · [按人物查看](../characters/)
 
-核看全部 45 集列表图。下列 26 张独立配图和 1 张补充视野共 37 条标注，涉及 15 人。图为 208×117 PNG，点击可查集页。无秒级定位，脚入画仍需另核站姿、遮挡和清晰度。第 1 集与 TV01-01 构图相近，单列补充视野。第 27 集珠晶的侧转与 Z2705 相近，未重收。第 39 集为骑乘，未补初敕站姿。
+核看全部 45 集列表图。下列 34 张独立配图和 1 张补充视野共 49 条标注，涉及 19 人。图为 208×117 PNG，点击可查集页。无秒级定位，脚入画仍需另核站姿、遮挡和清晰度。第 1 集与 TV01-01 构图相近，单列补充视野。第 27 集珠晶的侧转与 Z2705 相近，未重收。第 39 集为骑乘，未补初敕站姿。
 
 芥瑚的白羽与[女怪形貌索引](https://hensan.sakura.ne.jp/db/database/12kokuki/data/jinbutsu/kaiko.htm)相合。白汕子护卵果的身份可对照[新潮社人物介绍](https://www.shinchosha.co.jp/12kokuki/series/3.html)。第 5 集仅标注塙麟，肩旁鸟的身份待核。
 
@@ -37,6 +37,14 @@
 |[![第 31 集](https://cs1.animestore.docomo.ne.jp/anime/1/12/96/dYyHew/031/LKpv0w/11296031_1_6.png?1427216400000)](https://animestore.docomo.ne.jp/animestore/cd_pc?partId=11296031)|第 31 集<br>[乐俊](../characters/C003/) · DA31-C003 · 斜正面，足部未完整显示。左侧鼠形，浅色腹毛和橙色颈巾，前爪抬起。<br>[祥琼](../characters/C005/) · DA31-C005 · 斜正面，足部未完整显示。右侧包头巾，握住披巾边缘，视线向侧方。|
 |[![第 33 集](https://cs1.animestore.docomo.ne.jp/anime/1/12/96/dYyHew/033/gINJTQ/11296033_1_6.png?1427216400000)](https://animestore.docomo.ne.jp/animestore/cd_pc?partId=11296033)|第 33 集<br>[祥琼](../characters/C005/) · DA33-C005 · 左向侧面，足部未完整显示。左侧长发披散，灰绿外层、粉色交领，腰下被裁。|
 |[![第 36 集](https://cs1.animestore.docomo.ne.jp/anime/1/12/96/dYyHew/036/q-_hng/11296036_1_6.png?1427216400000)](https://animestore.docomo.ne.jp/animestore/cd_pc?partId=11296036)|第 36 集<br>[中岛阳子](../characters/C001/) · DA36-C001 · 左向站姿，鞋入画。右侧红发高束，甲片、浅色腰下衣层、绑腿和深鞋可辨，右缘有人物遮挡。武装不可代替初敕。|
+|[![第 37 集](https://cs1.animestore.docomo.ne.jp/anime/1/12/96/dYyHew/037/4KIDFQ/11296037_1_6.png?1427216400000)](https://animestore.docomo.ne.jp/animestore/cd_pc?partId=11296037)|第 37 集 · 足部不全<br>[中岛阳子](../characters/C001/) · DA37-C001 · 近正面　交锋时压眉咬牙，剑刃遮住面部边缘。|
+|[![第 38 集](https://cs1.animestore.docomo.ne.jp/anime/1/12/96/dYyHew/038/-ich1g/11296038_1_6.png?1427216400000)](https://animestore.docomo.ne.jp/animestore/cd_pc?partId=11296038)|第 38 集 · 足部不全<br>[中岛阳子](../characters/C001/) · DA38-C001 · 斜面特写　眼下泪痕与红发，不能据此判定服装。|
+|[![第 39 集](https://cs1.animestore.docomo.ne.jp/anime/1/12/96/dYyHew/039/81vtww/11296039_1_6.png?1427216400000)](https://animestore.docomo.ne.jp/animestore/cd_pc?partId=11296039)|第 39 集 · 足部不全<br>[中岛阳子](../characters/C001/) · DA39-C001 · 仰视骑姿　红发后扬，胸甲、斜带、腰结、护腕可见，骑乘遮腿。与初敕、冠服隔离。<br>[景麒](../characters/C002/) · DA39-C002 · 正面兽形　前景独角、长耳、浅金鬃毛，胸以下出画。与人形分开。|
+|[![第 40 集](https://cs1.animestore.docomo.ne.jp/anime/1/12/96/dYyHew/040/NvTYpg/11296040_1_6.png?1427216400000)](https://animestore.docomo.ne.jp/animestore/cd_pc?partId=11296040)|第 40 集 · 足部不全<br>[桓魋](../characters/C009/) · DA40-C009 · 斜正面　夜景，束发、浅色高领和金饰。暗处偏蓝。|
+|[![第 41 集](https://cs1.animestore.docomo.ne.jp/anime/1/12/96/dYyHew/041/t9Umow/11296041_1_6.png?1427216400000)](https://animestore.docomo.ne.jp/animestore/cd_pc?partId=11296041)|第 41 集 · 足部不全<br>[六太](../characters/C031/) · DA41-C031 · 斜正面　左侧金发，深衣浅领。雁国回忆。<br>[更夜](../characters/C035/) · DA41-C035 · 斜侧　右侧短发，肩头系布，幼年与六太同框。|
+|[![第 42 集](https://cs1.animestore.docomo.ne.jp/anime/1/12/96/dYyHew/042/qQASug/11296042_1_6.png?1427216400000)](https://animestore.docomo.ne.jp/animestore/cd_pc?partId=11296042)|第 42 集 · 足部不全<br>[六太](../characters/C031/) · DA42-C031 · 近正面　额前细链和中央珠饰，视线向下。与第41集衣饰分开。|
+|[![第 44 集](https://cs1.animestore.docomo.ne.jp/anime/1/12/96/dYyHew/044/AwJA6g/11296044_1_6.png?1427216400000)](https://animestore.docomo.ne.jp/animestore/cd_pc?partId=11296044)|第 44 集 · 足部不全<br>[更夜](../characters/C035/) · DA44-C035 · 左向侧面　右侧长发束起，浅色宽袖，手抚天犬。<br>[天犬](../characters/C052/) · DA44-C052 · 右向侧面　左侧红紫毛、浅色斑纹及眼部，吻部受手掌遮挡。|
+|[![第 45 集](https://cs1.animestore.docomo.ne.jp/anime/1/12/96/dYyHew/045/g_CEsw/11296045_1_6.png?1427216400000)](https://animestore.docomo.ne.jp/animestore/cd_pc?partId=11296045)|第 45 集 · 足部不全<br>[中岛阳子](../characters/C001/) · DA45-C001 · 右向侧面　左侧红发束起，胸前抱物，非灰紫行旅装全身。<br>[尚隆](../characters/C030/) · DA45-C030 · 斜正面　右侧蓝灰外衣、浅色领巾与佩剑，转章对谈。|
 
 ## Tubi 分集彩色参考
 

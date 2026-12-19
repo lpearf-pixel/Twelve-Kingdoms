@@ -1,6 +1,8 @@
 # 人物档案库
 
-[59 张分集配图，涉及 20 人、72 条人物标注（含 1 条补充视野）](../docs/episode-images.md)。外链配图单列，不计作带时间码截图或三视图验收。 个人 JSON 的可选字段 episode_images 记录来源、SHA256、局部取色和裁切。time 为 null。按阶段查询只返回已归类的本地镜头。
+[31 张第三方站姿参考 · 29 人](../docs/design-references.md)　含 7 名尚无截图人物。原始设定出处待核，颜色和角度仅作辅助。
+
+[67 张分集配图，涉及 23 人、84 条人物标注（含 1 条补充视野）](../docs/episode-images.md)。外链配图单列，不计作带时间码截图或三视图验收。 个人 JSON 的可选字段 episode_images 记录来源、SHA256、局部取色和裁切。time 为 null。按阶段查询只返回已归类的本地镜头。
 
 [阳子](C001/) · [景麒](C002/) · [乐俊](C003/) · [珠晶](C017/) · [供麒](C018/) · [泰麒](C021/) · [李斋](C023/)　｜　[名字与编号](index.json) · [关系数据](relations.json)
 
@@ -15,7 +17,7 @@
 - 按篇章确定视角。《月之影》看阳子与景麒分离后如何判断他人。《风之万里》分别记阳子、铃、祥琼的诉求。她们在相遇之前可以互相想象，不能共享见闻。
 - [《图南之翼》](https://www.shinchosha.co.jp/12kokuki/series/7.html)约早于阳子故事九十年。先按珠晶雇请顽丘、黄海再遇利广核事件。观众可能知道供王是谁，升山者此刻仍不知道结果。第 27、28 集宫装只服务在位时期。
 - [电视版](https://en.pierrot.jp/archive/2000/tv00_11.html)全 45 集。按[篇章与转章](../docs/continuity.md)核对覆盖范围。杉本与浅野同行属于电视改编层。戴国线应把广濑在蓬莱的观察和李斋在庆国的求援分开，先对齐事件时间再排揭晓次序。
-- 关系方向为主语指向对象，反向浏览沿用同一句。publisher_synopsis 为出版简介层级，阶段说明含编辑判断。tv_synopsis 为电视分集简介，不证明某帧人物身份。DA 开头为 d 动画商城 208×117 PNG，EP 开头为 Tubi。supplemental_view 为 true 时只作视野补充，不计入配图数。tv_preview 仅记录平台配图可见动作，不提供时间码。tv 只用于电视连续性，provisional 是待核线索，不能用于推断剧情。空白关系仍待考证。
+- 关系方向为主语指向对象，反向浏览沿用同一句。publisher_synopsis 为出版简介层级，阶段说明含编辑判断。design_references 单列第三方配图，variant 仅区分造型，不能作为正片或官方核色依据。tv_synopsis 为电视分集简介，不证明某帧人物身份。DA 开头为 d 动画商城 208×117 PNG，EP 开头为 Tubi。supplemental_view 为 true 时只作视野补充，不计入配图数。tv_preview 仅记录平台配图可见动作，不提供时间码。tv 只用于电视连续性，provisional 是待核线索，不能用于推断剧情。空白关系仍待考证。
 - 分镜前给事件分配 event_id，记录原著版本与页码、故事先后、观众获知顺序、各人在场与否、已知事实和关系变化。镜头再绑定 shot_id、event_id、人物编号、造型、表情、道具、参考图编号。缺少同装全身正侧背、鞋履、表情、色彩与形态核验时保留缺口。production_ready 当前统一为 false。
 - 维护时修改 data 下原始表和 cast.json，新增人物只追加编号。运行 `python3 tools/build_cast.py` 重建。extra_frames 专记已入库画面的新增人物标注，extra_colors 补充旧表。移入主表时去重。目录说明源在 tools/cast-guide.md。
 

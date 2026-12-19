@@ -27,5 +27,27 @@
   "artbook_pages": "新潮风之万里上203",
   "turnaround": "未核齐",
   "missing": "首张可辨认正片图",
-  "production_ready": false
+  "production_ready": false,
+  "design_references": [
+    {
+      "id": "AC14536",
+      "variant": null,
+      "view": "斜正",
+      "feet_visible": true,
+      "foot_note": "见鞋",
+      "source": "https://www.animecharactersdatabase.com/characters.php?id=14536",
+      "image": "https://ami.animecharactersdatabase.com/images/TwelveKingdoms/Rangyoku_thumb.jpg",
+      "sha256": "8e82b447b94cbd992f3b42783ee26fa56920f5b5f6f153d20aba63d898b1a25e",
+      "size": [
+        200,
+        200
+      ],
+      "notes": "粉色交领外衣、深色围幅、浅色褶裙，附短发头像。",
+      "status": "已看缩略图，原始出处待核",
+      "date": "2026-12-19",
+      "evidence": "third_party",
+      "official_color": false,
+      "turnaround_verified": false
+    }
+  ]
 }

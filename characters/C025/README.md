@@ -20,4 +20,10 @@
 
 [第 18 集 16:45 · 正面](https://tubitv.com/tv-shows/556882/s01-e18-sea-of-the-wind-shore-of-the-labyrinth-pt-4) · TV18-12 · 阶段待核　中间双环髻，浅青宽袖配白色披帛。下摆有遮挡
 
+## [第三方造型参考](../../docs/design-references.md) · 原稿及官方颜色待核
+
+[![AC14551 · 近正面 · 遮足](https://ami.animecharactersdatabase.com/images/TwelveKingdoms/Youka_thumb.jpg)](https://www.animecharactersdatabase.com/characters.php?id=14551)
+
+AC14551 · 近正面 · 遮足　双环髻，浅青宽袖，白色披帛和曳地裙摆。
+
 候选集号　15 16 17 18 19 20 21

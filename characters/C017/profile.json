@@ -482,5 +482,27 @@
   "artbook_pages": "78",
   "turnaround": "未核齐",
   "missing": "严格侧身及正背足部",
-  "production_ready": false
+  "production_ready": false,
+  "design_references": [
+    {
+      "id": "AC14535",
+      "variant": "court",
+      "view": "近正面",
+      "feet_visible": false,
+      "foot_note": "遮足",
+      "source": "https://www.animecharactersdatabase.com/characters.php?id=14535",
+      "image": "https://ami.animecharactersdatabase.com/images/TwelveKingdoms/Kyouou_thumb.jpg",
+      "sha256": "b41c5429e86e9d82eb86b3a182435f9c06dcd9c01111c85de37e272a6acf4ec9",
+      "size": [
+        200,
+        200
+      ],
+      "notes": "供王在位宫装，正腰双垂带、紫裙和白褶下摆。右侧仅为头部斜面，非升山。",
+      "status": "已看缩略图，原始出处待核",
+      "date": "2026-12-19",
+      "evidence": "third_party",
+      "official_color": false,
+      "turnaround_verified": false
+    }
+  ]
 }

@@ -316,6 +316,50 @@
         117
       ],
       "supplemental_view": false
+    },
+    {
+      "id": "DA39-C002",
+      "episode": 39,
+      "time": null,
+      "source": "https://animestore.docomo.ne.jp/animestore/cd_pc?partId=11296039",
+      "image": "https://cs1.animestore.docomo.ne.jp/anime/1/12/96/dYyHew/039/81vtww/11296039_1_6.png?1427216400000",
+      "sha256": "4b5a4637cc9819a619863d06c548fb42714fa9719300615cf94a0e7cd5dd74ea",
+      "view": "正面兽形",
+      "variant": "beast",
+      "notes": "正面兽形，足部未完整显示。前景独角、长耳、浅金鬃毛，胸以下出画。与人形分开。",
+      "status": "已验图，时间码待核",
+      "date": "2026-12-19",
+      "feet_visible": false,
+      "full_body": false,
+      "preview_sample": null,
+      "provider": "dアニメストア",
+      "size": [
+        208,
+        117
+      ],
+      "supplemental_view": false
+    }
+  ],
+  "design_references": [
+    {
+      "id": "AC14532",
+      "variant": null,
+      "view": "近正面",
+      "feet_visible": true,
+      "foot_note": "见鞋",
+      "source": "https://www.animecharactersdatabase.com/characters.php?id=14532",
+      "image": "https://ami.animecharactersdatabase.com/images/TwelveKingdoms/Keiki_thumb.jpg",
+      "sha256": "0d210e52947a26c2ee7df86d3ea565ecc977025746b144084c0456fea0d34a58",
+      "size": [
+        200,
+        200
+      ],
+      "notes": "人形，浅色长发，黑衣宽袖，裤脚收束。",
+      "status": "已看缩略图，原始出处待核",
+      "date": "2026-12-19",
+      "evidence": "third_party",
+      "official_color": false,
+      "turnaround_verified": false
     }
   ]
 }

@@ -58,6 +58,12 @@ Tubi 第 33 集 · EP33-C004　近正面，脚部出画。束发，白色内领�
 
 Tubi 第 37 集 · EP37-C004　正面，脚部出画。束发，眼睛睁大，浅色围布覆盖双肩。夜景偏蓝。
 
+## [第三方造型参考](../../docs/design-references.md) · 原稿及官方颜色待核
+
+[![AC14549 · 近正面 · 见鞋](https://ami.animecharactersdatabase.com/images/TwelveKingdoms/Suzu_thumb.jpg)](https://www.animecharactersdatabase.com/characters.php?id=14549)
+
+AC14549 · 近正面 · 见鞋　束发，浅色外衣、深色前幅和宽裤，附表情。
+
 ## 出版图与辅助线索 · 外链可能失效
 
 ![風の万里 黎明の空 头像](https://www.shinchosha.co.jp/12kokuki/img/common/chara/chara_thumb_15.jpg)

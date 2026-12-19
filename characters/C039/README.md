@@ -20,6 +20,12 @@
 
 dアニメストア 第 28 集 · DA28-C039　近正面，足部未完整显示。额头布带，短发、浅色围巾，面部处在阴影中。
 
+## [第三方造型参考](../../docs/design-references.md) · 原稿及官方颜色待核
+
+[![AC14528 · 正面 · 见鞋](https://ami.animecharactersdatabase.com/images/TwelveKingdoms/Ikuya_Asano_thumb.jpg)](https://www.animecharactersdatabase.com/characters.php?id=14528)
+
+AC14528 · 正面 · 见鞋　蓬莱西式制服，领带与浅色鞋底可辨。
+
 ## 出版图与辅助线索 · 外链可能失效
 
 ![BOX1 外盒 发行方包装缩图](https://www.nbcuni.co.jp/rondorobe/anime/blu-ray/12kokuki/images/jacket1.png)

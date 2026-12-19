@@ -46,15 +46,31 @@ sources['AG13'] = ('动画原案展目 54 页', 'https://yamadakawaraban.ninja-w
 sources['K23'] = ('二手人物资料，待核原文', 'https://renote.net/articles/9630/page/10')
 sources['T03'] = ('TV 03 · 分集配图，时间待核', next(r[5] for r in read('portrait-index') if r[0]=='EP03-C057'))
 sources['D40'] = ('TV 第40集 · d动画商城剧情简介', 'https://animestore.docomo.ne.jp/animestore/ci_pc?partId=11296040&workId=11296')
+for number in (39,43):
+    sources[f'D{number}'] = (f'TV 第{number}集 · d动画商城剧情简介',
+        f'https://animestore.docomo.ne.jp/animestore/ci_pc?workId=11296&partId=11296{number:03}')
 edges = []
 for a, b, label, period, key in data['edges']:
     title, url = sources[key]
     edges.append(dict(subject=ids[a], object=ids[b], subject_name=a, object_name=b,
                       relation=label, period=period, source=title, url=url,
-                      evidence={'D40':'tv_synopsis','T03':'tv_preview','K23':'provisional','R':'provisional','TV':'tv','F41':'tv','F01':'tv','AG13':'catalog'}.get(key,'publisher_synopsis')))
+                      evidence={'D39':'tv_synopsis','D43':'tv_synopsis','D40':'tv_synopsis','T03':'tv_preview','K23':'provisional','R':'provisional','TV':'tv','F41':'tv','F01':'tv','AG13':'catalog'}.get(key,'publisher_synopsis')))
 save(out / 'relations.json', edges)
 colors = read('character-colors') + data['extra_colors']
 refs = read('portrait-index')
+designs = {}
+design_index = {r[0]:r for r in refs if r[3]=='第三方造型参考'}
+seen_designs = set()
+for key, cid, phase, angle, foot, digest, width, height in read('design-references'):
+    _, who, _, _, notes, source, image, status, date = design_index[key]
+    assert key not in seen_designs and ids[who] == cid and key == 'AC'+source.split('=')[-1]
+    assert not phase or phase in {v[0] for v in data['variants'][who]}
+    seen_designs.add(key)
+    designs.setdefault(cid, []).append(dict(id=key, variant=phase or None, view=angle,
+        feet_visible=foot!='遮足', foot_note=foot, source=source, image=image, sha256=digest,
+        size=[int(width),int(height)], notes=notes, status=status, date=date, evidence='third_party',
+        official_color=False, turnaround_verified=False))
+assert seen_designs == set(design_index)
 previews = {}
 external = {r[0]: r for r in refs if r[3]=='分集配图'}
 seen = set()
@@ -104,7 +120,7 @@ for name, group, alt, role, focus, episodes, *_ in people:
             assert frames[key][3] == name and frames[key][-1] == path
             palette.append(dict(part=area, hex=color, xy=[int(x),int(y)], frame=key))
     pub = [dict(id=k, work=w, type=t, notes=n, source=u, image=img, status=status, date=date)
-           for k, who, w, t, n, u, img, status, date in refs if names.get(who)==cid and k not in frames and k not in external]
+           for k, who, w, t, n, u, img, status, date in refs if names.get(who)==cid and k not in frames and k not in external and k not in design_index]
     covers = {'C001':[2,5], 'C021':[3,10], 'C022':[3,10], 'C023':[9], 'C030':[4], 'C031':[4]}
     for vol in covers.get(cid, []):
         title, url = sources[str(vol)]
@@ -117,9 +133,11 @@ for name, group, alt, role, focus, episodes, *_ in people:
                    turnaround=views, missing=gap, production_ready=False)
     if cid in previews:
         profile['episode_images'] = previews[cid]
+    if cid in designs:
+        profile['design_references'] = designs[cid]
     save(folder / 'profile.json', profile)
     actual = [s for s in shots if s['path']]
-    table.append(f'|[{name}]({cid}/) | {role} | {len(actual)} | {sum(not s.get('supplemental_view') for s in previews.get(cid, []))} | {len(links)} | {gap} |')
+    table.append(f'|[{name}]({cid}/) | {role} | {len(actual)} | {sum(not s.get("supplemental_view") for s in previews.get(cid, []))} | {len(links)} | {gap} |')
     md = [f'# {name} · {cid}', '[人物目录](../) · [读取 JSON](profile.json) · [画集索引](../../docs/model-sheets.md)',
           role + '　｜　' + group + '　｜　检索名 ' + '、'.join(aliases or [name]),
           f'**{len(actual)} 张电视画面**　{focus}。画集查页 {pages or "待查"}。待补 {gap}。']
@@ -164,6 +182,11 @@ for name, group, alt, role, focus, episodes, *_ in people:
             sample = item['preview_sample']
             extra = f" 配图取色 {sample['part']} `{sample['hex']}` {sample['xy']}" if sample else ''
             md.append(f"[![{label}]({item['image']})]({item['source']})\n\n{label}　{item['notes']}{extra}")
+    if cid in designs:
+        md.append('## [第三方造型参考](../../docs/design-references.md) · 原稿及官方颜色待核')
+        for d in designs[cid]:
+            caption = f"{d['id']} · {d['view']} · {d['foot_note']}"
+            md.append(f"[![{caption}]({d['image']})]({d['source']})\n\n{caption}　{d['notes']}")
     if pub:
         md.append('## 出版图与辅助线索 · 外链可能失效')
         for p in pub:

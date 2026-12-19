@@ -68,5 +68,27 @@
       ],
       "supplemental_view": false
     }
+  ],
+  "design_references": [
+    {
+      "id": "AC14542",
+      "variant": null,
+      "view": "近正面",
+      "feet_visible": true,
+      "foot_note": "见鞋",
+      "source": "https://www.animecharactersdatabase.com/characters.php?id=14542",
+      "image": "https://ami.animecharactersdatabase.com/images/TwelveKingdoms/Seishu_thumb.jpg",
+      "sha256": "172ed5214619e714c3a2e1e47e45b421d137c1ec401ef19303bbc075606d1cb6",
+      "size": [
+        200,
+        200
+      ],
+      "notes": "橙发，灰衣与蓝灰收脚裤，附侧转头部。",
+      "status": "已看缩略图，原始出处待核",
+      "date": "2026-12-19",
+      "evidence": "third_party",
+      "official_color": false,
+      "turnaround_verified": false
+    }
   ]
 }

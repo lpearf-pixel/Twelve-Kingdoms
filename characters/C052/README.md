@@ -14,6 +14,8 @@
 
 **雁国 · 更夜幼年** `child_companion`　ろくた指天犬。六太是延麒，另查 C031。　D4101
 
+**元州之乱** `yuan`　第44集头部近景与幼年同行分开。　暂无已归类镜头
+
 ## 人物关系与发生时点
 
 - [天犬](../C052/) → [更夜](../C035/)　与幼年更夜同行 · 雁国回忆 · 第41集09:16　[TV 41 · 09:16](https://raw.githubusercontent.com/lpearf-pixel/Twelve-Kingdoms/main/assets/stills/ep41/09-16.jpg)
@@ -24,4 +26,10 @@
 
 原图左上为原点，5×5 像素中位数。保留环境光偏色，不作官方标准色。
 
-候选集号　41
+## [分集配图](../../docs/episode-images.md) · 平台外链，时间码待核
+
+[![dアニメストア 第 44 集 · DA44-C052](https://cs1.animestore.docomo.ne.jp/anime/1/12/96/dYyHew/044/AwJA6g/11296044_1_6.png?1427216400000)](https://animestore.docomo.ne.jp/animestore/cd_pc?partId=11296044)
+
+dアニメストア 第 44 集 · DA44-C052　右向侧面，足部未完整显示。左侧红紫毛、浅色斑纹及眼部，吻部受手掌遮挡。
+
+候选集号　41 44

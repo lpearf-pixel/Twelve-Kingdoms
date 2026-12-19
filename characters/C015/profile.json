@@ -18,5 +18,27 @@
   "artbook_pages": "",
   "turnaround": "未核齐",
   "missing": "首张可辨认正片图",
-  "production_ready": false
+  "production_ready": false,
+  "design_references": [
+    {
+      "id": "AC14526",
+      "variant": null,
+      "view": "近正面",
+      "feet_visible": false,
+      "foot_note": "遮足",
+      "source": "https://www.animecharactersdatabase.com/characters.php?id=14526",
+      "image": "https://ami.animecharactersdatabase.com/images/TwelveKingdoms/Gahou_thumb.jpg",
+      "sha256": "7961f6fc0dbb3b2ea6872bafcd7f0de9e6ea50419229f3927aa67038052670e5",
+      "size": [
+        200,
+        200
+      ],
+      "notes": "深青宽袍，腰间长穗，附发髻与短须侧转图。",
+      "status": "已看缩略图，原始出处待核",
+      "date": "2026-12-19",
+      "evidence": "third_party",
+      "official_color": false,
+      "turnaround_verified": false
+    }
+  ]
 }

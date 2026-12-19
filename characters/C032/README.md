@@ -40,4 +40,10 @@
 
 [第 41 集 21:16 · 近正面](https://tubitv.com/tv-shows/556905/s01-e41-sea-god-of-the-east-azure-sea-of-the-west-pt-1) · TV41-29 · past　右起第二，白巾垂至肩，暗色腰封
 
+## [第三方造型参考](../../docs/design-references.md) · 原稿及官方颜色待核
+
+[![AC14548 · 近正面 · 遮足](https://ami.animecharactersdatabase.com/images/TwelveKingdoms/Shukou_thumb.jpg)](https://www.animecharactersdatabase.com/characters.php?id=14548)
+
+AC14548 · 近正面 · 遮足　黑色高帽、紫色外衣、深色前幅与浅色下摆。
+
 候选集号　10 11 12 40 41 42 44

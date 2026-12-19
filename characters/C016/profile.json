@@ -10,7 +10,19 @@
   "frames": [],
   "colors": [],
   "publications": [],
-  "relations": [],
+  "relations": [
+    {
+      "subject": "C001",
+      "object": "C016",
+      "subject_name": "中岛阳子",
+      "object_name": "靖共",
+      "relation": "察觉其在幕后支持呀峰、升纮",
+      "period": "TV 第39集禁军出现后。此前不预设阳子已知",
+      "source": "TV 第39集 · d动画商城剧情简介",
+      "url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=11296&partId=11296039",
+      "evidence": "tv_synopsis"
+    }
+  ],
   "candidate_episodes": [
     22,
     23,

@@ -52,6 +52,8 @@
 
 - [中岛阳子](../C001/) → [桓魋](../C009/)　派遣送信 · TV 第40集，庆国致芳国的亲书　[TV 第40集 · d动画商城剧情简介](https://animestore.docomo.ne.jp/animestore/ci_pc?partId=11296040&workId=11296)
 
+- [中岛阳子](../C001/) → [靖共](../C016/)　察觉其在幕后支持呀峰、升纮 · TV 第39集禁军出现后。此前不预设阳子已知　[TV 第39集 · d动画商城剧情简介](https://animestore.docomo.ne.jp/animestore/ci_pc?workId=11296&partId=11296039)
+
 ## 镜头色样
 
 ![镜头色值与坐标](colors.svg)
@@ -193,6 +195,28 @@ dアニメストア 第 29 集 · DA29-C001　左向侧面，足部未完整显�
 [![dアニメストア 第 36 集 · DA36-C001](https://cs1.animestore.docomo.ne.jp/anime/1/12/96/dYyHew/036/q-_hng/11296036_1_6.png?1427216400000)](https://animestore.docomo.ne.jp/animestore/cd_pc?partId=11296036)
 
 dアニメストア 第 36 集 · DA36-C001　左向站姿，鞋入画。右侧红发高束，甲片、浅色腰下衣层、绑腿和深鞋可辨，右缘有人物遮挡。武装不可代替初敕。
+
+[![dアニメストア 第 37 集 · DA37-C001](https://cs1.animestore.docomo.ne.jp/anime/1/12/96/dYyHew/037/4KIDFQ/11296037_1_6.png?1427216400000)](https://animestore.docomo.ne.jp/animestore/cd_pc?partId=11296037)
+
+dアニメストア 第 37 集 · DA37-C001　近正面，足部未完整显示。交锋时压眉咬牙，剑刃遮住面部边缘。
+
+[![dアニメストア 第 38 集 · DA38-C001](https://cs1.animestore.docomo.ne.jp/anime/1/12/96/dYyHew/038/-ich1g/11296038_1_6.png?1427216400000)](https://animestore.docomo.ne.jp/animestore/cd_pc?partId=11296038)
+
+dアニメストア 第 38 集 · DA38-C001　斜面特写，足部未完整显示。眼下泪痕与红发，不能据此判定服装。
+
+[![dアニメストア 第 39 集 · DA39-C001](https://cs1.animestore.docomo.ne.jp/anime/1/12/96/dYyHew/039/81vtww/11296039_1_6.png?1427216400000)](https://animestore.docomo.ne.jp/animestore/cd_pc?partId=11296039)
+
+dアニメストア 第 39 集 · DA39-C001　仰视骑姿，足部未完整显示。红发后扬，胸甲、斜带、腰结、护腕可见，骑乘遮腿。与初敕、冠服隔离。
+
+[![dアニメストア 第 45 集 · DA45-C001](https://cs1.animestore.docomo.ne.jp/anime/1/12/96/dYyHew/045/g_CEsw/11296045_1_6.png?1427216400000)](https://animestore.docomo.ne.jp/animestore/cd_pc?partId=11296045)
+
+dアニメストア 第 45 集 · DA45-C001　右向侧面，足部未完整显示。左侧红发束起，胸前抱物，非灰紫行旅装全身。
+
+## [第三方造型参考](../../docs/design-references.md) · 原稿及官方颜色待核
+
+[![AC14552 · 正面 · 见鞋](https://ami.animecharactersdatabase.com/images/TwelveKingdoms/Youko_Nakajima_thumb.jpg)](https://www.animecharactersdatabase.com/characters.php?id=14552)
+
+AC14552 · 正面 · 见鞋　蓬莱校服，深色水手领、百褶裙、白袜与黑鞋。发色与正片分开核对。
 
 ## 出版图与辅助线索 · 外链可能失效
 

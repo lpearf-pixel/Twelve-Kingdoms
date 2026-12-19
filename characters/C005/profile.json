@@ -290,5 +290,27 @@
       ],
       "supplemental_view": false
     }
+  ],
+  "design_references": [
+    {
+      "id": "AC14545",
+      "variant": null,
+      "view": "斜正",
+      "feet_visible": true,
+      "foot_note": "见鞋",
+      "source": "https://www.animecharactersdatabase.com/characters.php?id=14545",
+      "image": "https://ami.animecharactersdatabase.com/images/TwelveKingdoms/Shoukei_thumb.jpg",
+      "sha256": "d22dd2cb24ad9e707d477ebac98b33fa856754778a0e0e1a9dd904461c80ec27",
+      "size": [
+        200,
+        200
+      ],
+      "notes": "蓝紫披发，灰绿宽袖与浅褐长裙，粉色领缘。",
+      "status": "已看缩略图，原始出处待核",
+      "date": "2026-12-19",
+      "evidence": "third_party",
+      "official_color": false,
+      "turnaround_verified": false
+    }
   ]
 }

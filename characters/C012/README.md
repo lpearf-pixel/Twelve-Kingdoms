@@ -10,4 +10,10 @@
 
 人物关系待核，空表不代表没有交集。
 
+## [第三方造型参考](../../docs/design-references.md) · 原稿及官方颜色待核
+
+[![AC14536 · 斜正 · 见鞋](https://ami.animecharactersdatabase.com/images/TwelveKingdoms/Rangyoku_thumb.jpg)](https://www.animecharactersdatabase.com/characters.php?id=14536)
+
+AC14536 · 斜正 · 见鞋　粉色交领外衣、深色围幅、浅色褶裙，附短发头像。
+
 候选集号　15 20 24 28 29 30 32 33 34

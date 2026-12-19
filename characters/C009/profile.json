@@ -102,5 +102,51 @@
   "artbook_pages": "75",
   "turnaround": "未核齐",
   "missing": "同装全身正侧背核验",
-  "production_ready": false
+  "production_ready": false,
+  "episode_images": [
+    {
+      "id": "DA40-C009",
+      "episode": 40,
+      "time": null,
+      "source": "https://animestore.docomo.ne.jp/animestore/cd_pc?partId=11296040",
+      "image": "https://cs1.animestore.docomo.ne.jp/anime/1/12/96/dYyHew/040/NvTYpg/11296040_1_6.png?1427216400000",
+      "sha256": "3ca5737bd8e5ab2a35aaff52c0dc7ff2a7b5a6734a96de518b4f1a2a28aa36e8",
+      "view": "斜正面",
+      "variant": null,
+      "notes": "斜正面，足部未完整显示。夜景，束发、浅色高领和金饰。暗处偏蓝。",
+      "status": "已验图，时间码待核",
+      "date": "2026-12-19",
+      "feet_visible": false,
+      "full_body": false,
+      "preview_sample": null,
+      "provider": "dアニメストア",
+      "size": [
+        208,
+        117
+      ],
+      "supplemental_view": false
+    }
+  ],
+  "design_references": [
+    {
+      "id": "AC14530",
+      "variant": null,
+      "view": "斜正",
+      "feet_visible": true,
+      "foot_note": "见鞋",
+      "source": "https://www.animecharactersdatabase.com/characters.php?id=14530",
+      "image": "https://ami.animecharactersdatabase.com/images/TwelveKingdoms/Kantai_thumb.jpg",
+      "sha256": "57090a29402a58cb7c09194c99403da3a82577c3c768d0f12820dc9dc26755ae",
+      "size": [
+        200,
+        200
+      ],
+      "notes": "执长兵器，短甲、浅色褶片、绑腿。",
+      "status": "已看缩略图，原始出处待核",
+      "date": "2026-12-19",
+      "evidence": "third_party",
+      "official_color": false,
+      "turnaround_verified": false
+    }
+  ]
 }

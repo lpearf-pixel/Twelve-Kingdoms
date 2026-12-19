@@ -26,5 +26,27 @@
   "artbook_pages": "新潮风之万里上203",
   "turnaround": "未核齐",
   "missing": "首张可辨认正片图",
-  "production_ready": false
+  "production_ready": false,
+  "design_references": [
+    {
+      "id": "AC14531",
+      "variant": null,
+      "view": "正面",
+      "feet_visible": true,
+      "foot_note": "见鞋",
+      "source": "https://www.animecharactersdatabase.com/characters.php?id=14531",
+      "image": "https://ami.animecharactersdatabase.com/images/TwelveKingdoms/Keikei_thumb.jpg",
+      "sha256": "3490eeef0817b6b640246f5921319bd1779a08f7e74fe99896514c89698f406c",
+      "size": [
+        200,
+        200
+      ],
+      "notes": "高束发，青绿短衣、紫腰结、宽裤与深鞋。",
+      "status": "已看缩略图，原始出处待核",
+      "date": "2026-12-19",
+      "evidence": "third_party",
+      "official_color": false,
+      "turnaround_verified": false
+    }
+  ]
 }

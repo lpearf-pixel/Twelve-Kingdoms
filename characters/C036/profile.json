@@ -32,6 +32,28 @@
       "source": "东之海神 西之沧海",
       "url": "https://www.shinchosha.co.jp/12kokuki/series/4.html",
       "evidence": "publisher_synopsis"
+    },
+    {
+      "subject": "C061",
+      "object": "C036",
+      "subject_name": "元魁",
+      "object_name": "斡由",
+      "relation": "父亲",
+      "period": "TV 第43集回述，尚隆即位前的元州",
+      "source": "TV 第43集 · d动画商城剧情简介",
+      "url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=11296&partId=11296043",
+      "evidence": "tv_synopsis"
+    },
+    {
+      "subject": "C036",
+      "object": "C031",
+      "subject_name": "斡由",
+      "object_name": "六太",
+      "relation": "扣留",
+      "period": "TV 第43集，元州之乱",
+      "source": "TV 第43集 · d动画商城剧情简介",
+      "url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=11296&partId=11296043",
+      "evidence": "tv_synopsis"
     }
   ],
   "candidate_episodes": [
@@ -43,5 +65,27 @@
   "artbook_pages": "92",
   "turnaround": "未核齐",
   "missing": "首张可辨认正片图",
-  "production_ready": false
+  "production_ready": false,
+  "design_references": [
+    {
+      "id": "AC14524",
+      "variant": null,
+      "view": "近正面",
+      "feet_visible": false,
+      "foot_note": "遮足",
+      "source": "https://www.animecharactersdatabase.com/characters.php?id=14524",
+      "image": "https://ami.animecharactersdatabase.com/images/TwelveKingdoms/Atsuyu_thumb.jpg",
+      "sha256": "490eff54e4f177491f5831674cbebfb8af50718ffb4ca75ee50e048422d662d3",
+      "size": [
+        200,
+        200
+      ],
+      "notes": "赤褐宽袖，金色肩部纹饰，深紫前幅和白色褶摆。",
+      "status": "已看缩略图，原始出处待核",
+      "date": "2026-12-19",
+      "evidence": "third_party",
+      "official_color": false,
+      "turnaround_verified": false
+    }
+  ]
 }

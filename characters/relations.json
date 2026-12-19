@@ -493,5 +493,49 @@
     "source": "TV 第40集 · d动画商城剧情简介",
     "url": "https://animestore.docomo.ne.jp/animestore/ci_pc?partId=11296040&workId=11296",
     "evidence": "tv_synopsis"
+  },
+  {
+    "subject": "C060",
+    "object": "C031",
+    "subject_name": "铭心",
+    "object_name": "六太",
+    "relation": "提出从地下通道逃走",
+    "period": "TV 第43集，六太被扣留期间。建议不等于已经脱身",
+    "source": "TV 第43集 · d动画商城剧情简介",
+    "url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=11296&partId=11296043",
+    "evidence": "tv_synopsis"
+  },
+  {
+    "subject": "C061",
+    "object": "C036",
+    "subject_name": "元魁",
+    "object_name": "斡由",
+    "relation": "父亲",
+    "period": "TV 第43集回述，尚隆即位前的元州",
+    "source": "TV 第43集 · d动画商城剧情简介",
+    "url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=11296&partId=11296043",
+    "evidence": "tv_synopsis"
+  },
+  {
+    "subject": "C036",
+    "object": "C031",
+    "subject_name": "斡由",
+    "object_name": "六太",
+    "relation": "扣留",
+    "period": "TV 第43集，元州之乱",
+    "source": "TV 第43集 · d动画商城剧情简介",
+    "url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=11296&partId=11296043",
+    "evidence": "tv_synopsis"
+  },
+  {
+    "subject": "C001",
+    "object": "C016",
+    "subject_name": "中岛阳子",
+    "object_name": "靖共",
+    "relation": "察觉其在幕后支持呀峰、升纮",
+    "period": "TV 第39集禁军出现后。此前不预设阳子已知",
+    "source": "TV 第39集 · d动画商城剧情简介",
+    "url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=11296&partId=11296039",
+    "evidence": "tv_synopsis"
   }
 ]

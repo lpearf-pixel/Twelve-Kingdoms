@@ -39,5 +39,27 @@
   "artbook_pages": "少年39a着彩、39b背面及表情",
   "turnaround": "未核齐",
   "missing": "首张可辨认正片图",
-  "production_ready": false
+  "production_ready": false,
+  "design_references": [
+    {
+      "id": "AC14523",
+      "variant": null,
+      "view": "正面",
+      "feet_visible": true,
+      "foot_note": "裸足",
+      "source": "https://www.animecharactersdatabase.com/characters.php?id=14523",
+      "image": "https://ami.animecharactersdatabase.com/images/TwelveKingdoms/Aozaru_thumb.jpg",
+      "sha256": "7f2c941d12eede53c16090841db43de600a0efeecd1cf0d8b1cb1e4a34245e3f",
+      "size": [
+        200,
+        200
+      ],
+      "notes": "蓝灰乱发，蓝衣白束带，手足外露。",
+      "status": "已看缩略图，原始出处待核",
+      "date": "2026-12-19",
+      "evidence": "third_party",
+      "official_color": false,
+      "turnaround_verified": false
+    }
+  ]
 }

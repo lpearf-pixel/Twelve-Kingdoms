@@ -171,5 +171,27 @@
       ],
       "supplemental_view": false
     }
+  ],
+  "design_references": [
+    {
+      "id": "AC14553",
+      "variant": null,
+      "view": "斜正",
+      "feet_visible": true,
+      "foot_note": "见鞋",
+      "source": "https://www.animecharactersdatabase.com/characters.php?id=14553",
+      "image": "https://ami.animecharactersdatabase.com/images/TwelveKingdoms/Yuka_Sugimoto_thumb.jpg",
+      "sha256": "220a8543e3742529b22342ca9ac04e8dbefcb8dd6ac82f2437769d8ebd3027a7",
+      "size": [
+        200,
+        200
+      ],
+      "notes": "蓬莱水手服、百褶裙和白袜，单手扶腰。",
+      "status": "已看缩略图，原始出处待核",
+      "date": "2026-12-19",
+      "evidence": "third_party",
+      "official_color": false,
+      "turnaround_verified": false
+    }
   ]
 }

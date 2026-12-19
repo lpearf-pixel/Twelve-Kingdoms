@@ -229,5 +229,27 @@
       "full_body": false,
       "preview_sample": null
     }
+  ],
+  "design_references": [
+    {
+      "id": "AC14549",
+      "variant": null,
+      "view": "近正面",
+      "feet_visible": true,
+      "foot_note": "见鞋",
+      "source": "https://www.animecharactersdatabase.com/characters.php?id=14549",
+      "image": "https://ami.animecharactersdatabase.com/images/TwelveKingdoms/Suzu_thumb.jpg",
+      "sha256": "f7eba0ed6702ea3fb9cc3d646fef0707468842e0bef259f79c08590a97cdc07e",
+      "size": [
+        200,
+        200
+      ],
+      "notes": "束发，浅色外衣、深色前幅和宽裤，附表情。",
+      "status": "已看缩略图，原始出处待核",
+      "date": "2026-12-19",
+      "evidence": "third_party",
+      "official_color": false,
+      "turnaround_verified": false
+    }
   ]
 }

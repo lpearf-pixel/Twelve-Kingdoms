@@ -70,6 +70,16 @@ dアニメストア 第 20 集 · DA20-C002　斜正面，足部未完整显示�
 
 dアニメストア 第 25 集 · DA25-C002　左向侧面，足部未完整显示。右侧人形，浅金长发垂肩，衣领和深色外层可辨，腰下截断。
 
+[![dアニメストア 第 39 集 · DA39-C002](https://cs1.animestore.docomo.ne.jp/anime/1/12/96/dYyHew/039/81vtww/11296039_1_6.png?1427216400000)](https://animestore.docomo.ne.jp/animestore/cd_pc?partId=11296039)
+
+dアニメストア 第 39 集 · DA39-C002　正面兽形，足部未完整显示。前景独角、长耳、浅金鬃毛，胸以下出画。与人形分开。
+
+## [第三方造型参考](../../docs/design-references.md) · 原稿及官方颜色待核
+
+[![AC14532 · 近正面 · 见鞋](https://ami.animecharactersdatabase.com/images/TwelveKingdoms/Keiki_thumb.jpg)](https://www.animecharactersdatabase.com/characters.php?id=14532)
+
+AC14532 · 近正面 · 见鞋　人形，浅色长发，黑衣宽袖，裤脚收束。
+
 ## 出版图与辅助线索 · 外链可能失效
 
 ![月の影 影の海 头像](https://www.shinchosha.co.jp/12kokuki/img/common/chara/chara_thumb_21.jpg)

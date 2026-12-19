@@ -50,6 +50,16 @@ Tubi 第 20 集 · EP20-C030　俯拍上身，脚部出画。雁国，手抵面�
 
 Tubi 第 45 集 · EP45-C030　正面，脚部出画。雁国，黑发中分、白色高翻领、蓝色外衣与金边。
 
+[![dアニメストア 第 45 集 · DA45-C030](https://cs1.animestore.docomo.ne.jp/anime/1/12/96/dYyHew/045/g_CEsw/11296045_1_6.png?1427216400000)](https://animestore.docomo.ne.jp/animestore/cd_pc?partId=11296045)
+
+dアニメストア 第 45 集 · DA45-C030　斜正面，足部未完整显示。右侧蓝灰外衣、浅色领巾与佩剑，转章对谈。
+
+## [第三方造型参考](../../docs/design-references.md) · 原稿及官方颜色待核
+
+[![AC14547 · 正面 · 遮足](https://ami.animecharactersdatabase.com/images/TwelveKingdoms/Shouryu_thumb.jpg)](https://www.animecharactersdatabase.com/characters.php?id=14547)
+
+AC14547 · 正面 · 遮足　深青王服，金色领缘和浅色褶摆，手部藏于袖内。
+
 ## 出版图与辅助线索 · 外链可能失效
 
 ![東の海神 西の滄海 头像](https://www.shinchosha.co.jp/12kokuki/img/common/chara/chara_thumb_6.jpg)

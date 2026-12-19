@@ -1,0 +1,33 @@
+{
+  "schema": 1,
+  "id": "C061",
+  "name": "元魁",
+  "aliases": [],
+  "group": "雁国",
+  "role": "元州侯，斡由之父",
+  "focus": "元州往事与服装",
+  "variants": [],
+  "frames": [],
+  "colors": [],
+  "publications": [],
+  "relations": [
+    {
+      "subject": "C061",
+      "object": "C036",
+      "subject_name": "元魁",
+      "object_name": "斡由",
+      "relation": "父亲",
+      "period": "TV 第43集回述，尚隆即位前的元州",
+      "source": "TV 第43集 · d动画商城剧情简介",
+      "url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=11296&partId=11296043",
+      "evidence": "tv_synopsis"
+    }
+  ],
+  "candidate_episodes": [
+    43
+  ],
+  "artbook_pages": "",
+  "turnaround": "未核齐",
+  "missing": "首张可辨认正片图",
+  "production_ready": false
+}

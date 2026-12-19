@@ -26,6 +26,12 @@
 
 [第 34 集 15:12 · 后颈与肩背](https://tubitv.com/tv-shows/556898/s01-e34-a-great-distance-in-the-wind-the-sky-at-dawn-pt-11) · M34-11 · 阶段待核　后脑白色系带垂至颈后，浅黄领巾横跨肩背
 
+## [第三方造型参考](../../docs/design-references.md) · 原稿及官方颜色待核
+
+[![AC14533 · 近正面 · 见鞋](https://ami.animecharactersdatabase.com/images/TwelveKingdoms/Koshou_thumb.jpg)](https://www.animecharactersdatabase.com/characters.php?id=14533)
+
+AC14533 · 近正面 · 见鞋　黄巾、无袖深衣，双臂外露，交叉绑腿。
+
 ## 出版图与辅助线索 · 外链可能失效
 
 ![BOX3 外盒 发行方包装缩图](https://www.nbcuni.co.jp/rondorobe/anime/blu-ray/12kokuki/images/jacket3.png)

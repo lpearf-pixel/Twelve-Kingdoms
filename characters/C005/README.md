@@ -62,6 +62,12 @@ dアニメストア 第 31 集 · DA31-C005　斜正面，足部未完整显示�
 
 dアニメストア 第 33 集 · DA33-C005　左向侧面，足部未完整显示。左侧长发披散，灰绿外层、粉色交领，腰下被裁。
 
+## [第三方造型参考](../../docs/design-references.md) · 原稿及官方颜色待核
+
+[![AC14545 · 斜正 · 见鞋](https://ami.animecharactersdatabase.com/images/TwelveKingdoms/Shoukei_thumb.jpg)](https://www.animecharactersdatabase.com/characters.php?id=14545)
+
+AC14545 · 斜正 · 见鞋　蓝紫披发，灰绿宽袖与浅褐长裙，粉色领缘。
+
 ## 出版图与辅助线索 · 外链可能失效
 
 ![風の万里 黎明の空 头像](https://www.shinchosha.co.jp/12kokuki/img/common/chara/chara_thumb_16.jpg)

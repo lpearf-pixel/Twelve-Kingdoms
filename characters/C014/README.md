@@ -10,4 +10,10 @@
 
 人物关系待核，空表不代表没有交集。
 
+## [第三方造型参考](../../docs/design-references.md) · 原稿及官方颜色待核
+
+[![AC14546 · 近正面 · 遮足](https://ami.animecharactersdatabase.com/images/TwelveKingdoms/Shoukou_thumb.jpg)](https://www.animecharactersdatabase.com/characters.php?id=14546)
+
+AC14546 · 近正面 · 遮足　高冠、红色交领、深色上衣、宽腰带与浅色下摆。
+
 候选集号　30 31 32 33 34 36 37

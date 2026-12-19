@@ -18,6 +18,12 @@
       "frame_ids": [
         "D4101"
       ]
+    },
+    {
+      "id": "yuan",
+      "title": "元州之乱",
+      "note": "第44集头部近景与幼年同行分开。",
+      "frame_ids": []
     }
   ],
   "frames": [
@@ -69,10 +75,35 @@
     }
   ],
   "candidate_episodes": [
-    41
+    41,
+    44
   ],
   "artbook_pages": "插画19，小说背封",
   "turnaround": "未核齐",
   "missing": "兽身全貌、四足及正背面",
-  "production_ready": false
+  "production_ready": false,
+  "episode_images": [
+    {
+      "id": "DA44-C052",
+      "episode": 44,
+      "time": null,
+      "source": "https://animestore.docomo.ne.jp/animestore/cd_pc?partId=11296044",
+      "image": "https://cs1.animestore.docomo.ne.jp/anime/1/12/96/dYyHew/044/AwJA6g/11296044_1_6.png?1427216400000",
+      "sha256": "0e4c954cdd384c0b7a015b9a2b2e649db50cd3db4c5d7ffac76540b8daad687b",
+      "view": "右向侧面",
+      "variant": "yuan",
+      "notes": "右向侧面，足部未完整显示。左侧红紫毛、浅色斑纹及眼部，吻部受手掌遮挡。",
+      "status": "已验图，时间码待核",
+      "date": "2026-12-19",
+      "feet_visible": false,
+      "full_body": false,
+      "preview_sample": null,
+      "provider": "dアニメストア",
+      "size": [
+        208,
+        117
+      ],
+      "supplemental_view": false
+    }
+  ]
 }

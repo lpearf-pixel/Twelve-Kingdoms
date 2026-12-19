@@ -32,4 +32,10 @@
 
 dアニメストア 第 24 集 · DA24-C044　右向斜面，足部未完整显示。鬓花、金色长耳饰和红指甲，手指抬至面前。
 
+## [第三方造型参考](../../docs/design-references.md) · 原稿及官方颜色待核
+
+[![AC14539 · 斜正 · 遮足](https://ami.animecharactersdatabase.com/images/TwelveKingdoms/Riyou_thumb.jpg)](https://www.animecharactersdatabase.com/characters.php?id=14539)
+
+AC14539 · 斜正 · 遮足　花饰、浅外衣和青色条纹衣层，手持合伞。
+
 候选集号　23 24 25 27

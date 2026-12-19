@@ -10,4 +10,10 @@
 
 人物关系待核，空表不代表没有交集。
 
+## [第三方造型参考](../../docs/design-references.md) · 原稿及官方颜色待核
+
+[![AC14531 · 正面 · 见鞋](https://ami.animecharactersdatabase.com/images/TwelveKingdoms/Keikei_thumb.jpg)](https://www.animecharactersdatabase.com/characters.php?id=14531)
+
+AC14531 · 正面 · 见鞋　高束发，青绿短衣、紫腰结、宽裤与深鞋。
+
 候选集号　15 20 24 28 29 30 32 33 34 39

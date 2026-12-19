@@ -26,6 +26,12 @@
 
 [第 27 集 08:56 · 正面特写](https://tubitv.com/tv-shows/556891/s01-e27-a-great-distance-in-the-wind-the-sky-at-dawn-pt-5) · M27-01 · 阶段待核　灰发后梳，双排青绿耳坠。眼睑下垂，嘴微张
 
+## [第三方造型参考](../../docs/design-references.md) · 原稿及官方颜色待核
+
+[![AC14541 · 正面 · 遮足](https://ami.animecharactersdatabase.com/images/TwelveKingdoms/Saiou_thumb.jpg)](https://www.animecharactersdatabase.com/characters.php?id=14541)
+
+AC14541 · 正面 · 遮足　灰蓝长袍，淡色外袖及冠饰，双袖展开。
+
 ## 出版图与辅助线索 · 外链可能失效
 
 ![BOX3 盒内总览 发行方包装缩图](https://www.nbcuni.co.jp/rondorobe/anime/blu-ray/12kokuki/images/tokutenBox3.png)

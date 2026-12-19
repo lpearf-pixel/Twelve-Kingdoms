@@ -26,6 +26,12 @@
 
 dアニメストア 第 29 集 · DA29-C007　左向侧面，足部未完整显示。左侧白眉、白须、后束发，身着深色衣服。
 
+## [第三方造型参考](../../docs/design-references.md) · 原稿及官方颜色待核
+
+[![AC14525 · 正面 · 遮足](https://ami.animecharactersdatabase.com/images/TwelveKingdoms/Enho_thumb.jpg)](https://www.animecharactersdatabase.com/characters.php?id=14525)
+
+AC14525 · 正面 · 遮足　深色外袍，褐色下裳，白须垂胸，附侧转头部。
+
 ## 出版图与辅助线索 · 外链可能失效
 
 ![BOX3 外盒 发行方包装缩图](https://www.nbcuni.co.jp/rondorobe/anime/blu-ray/12kokuki/images/jacket3.png)
