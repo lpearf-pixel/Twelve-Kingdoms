@@ -78,6 +78,17 @@
       "source": "待逐章复核 · 项目工作表",
       "url": "https://raw.githubusercontent.com/lpearf-pixel/Twelve-Kingdoms/main/data/characters.csv",
       "evidence": "provisional"
+    },
+    {
+      "subject": "C058",
+      "object": "C042",
+      "subject_name": "佳花",
+      "object_name": "仲鞑",
+      "relation": "妻子（待核原文）",
+      "period": "芳国在位期",
+      "source": "二手人物资料，待核原文",
+      "url": "https://renote.net/articles/9630/page/10",
+      "evidence": "provisional"
     }
   ],
   "candidate_episodes": [
@@ -88,5 +99,23 @@
   "artbook_pages": "",
   "turnaround": "未核齐",
   "missing": "日常光线的侧背面",
-  "production_ready": false
+  "production_ready": false,
+  "episode_images": [
+    {
+      "id": "EP23-C042",
+      "episode": 23,
+      "time": null,
+      "source": "https://tubitv.com/tv-shows/556887/s01-e23-a-great-distance-in-the-wind-the-sky-at-dawn-pt-1",
+      "image": "https://canvas-lb.tubitv.com/opts/0KZbV-JB3wA72g==/1963e539-9d09-46d9-8820-2bccd707e3e6/CIAFEOgCOgUxLjEuOQ==",
+      "sha256": "7194005c47beb5b7463cfe930b3c6df7ae9f4334f2511298e0d8e202ae5e1bbe",
+      "view": "正面",
+      "variant": null,
+      "notes": "正面，脚部出画。左侧金冠上缘出画，浓眉与黑须。右侧人物身份待核。",
+      "status": "已验图，时间码待核",
+      "date": "2026-12-19",
+      "feet_visible": false,
+      "full_body": false,
+      "preview_sample": null
+    }
+  ]
 }

@@ -438,5 +438,38 @@
     "source": "待逐章复核 · 项目工作表",
     "url": "https://raw.githubusercontent.com/lpearf-pixel/Twelve-Kingdoms/main/data/characters.csv",
     "evidence": "provisional"
+  },
+  {
+    "subject": "C058",
+    "object": "C005",
+    "subject_name": "佳花",
+    "object_name": "祥琼",
+    "relation": "母亲（待核原文）",
+    "period": "芳国王宫，未核知情范围",
+    "source": "二手人物资料，待核原文",
+    "url": "https://renote.net/articles/9630/page/10",
+    "evidence": "provisional"
+  },
+  {
+    "subject": "C058",
+    "object": "C042",
+    "subject_name": "佳花",
+    "object_name": "仲鞑",
+    "relation": "妻子（待核原文）",
+    "period": "芳国在位期",
+    "source": "二手人物资料，待核原文",
+    "url": "https://renote.net/articles/9630/page/10",
+    "evidence": "provisional"
+  },
+  {
+    "subject": "C038",
+    "object": "C057",
+    "subject_name": "杉本优香",
+    "object_name": "达姐",
+    "relation": "从后方抓住对方",
+    "period": "TV 第3集初遇，不能据此断定已知对方后续计划",
+    "source": "TV 03 · 分集配图，时间待核",
+    "url": "https://tubitv.com/tv-shows/556867/s01-e03-shadow-of-the-moon-sea-of-the-shadow-pt-3",
+    "evidence": "tv_preview"
   }
 ]

@@ -12,13 +12,50 @@
   "frames": [],
   "colors": [],
   "publications": [],
-  "relations": [],
+  "relations": [
+    {
+      "subject": "C038",
+      "object": "C057",
+      "subject_name": "杉本优香",
+      "object_name": "达姐",
+      "relation": "从后方抓住对方",
+      "period": "TV 第3集初遇，不能据此断定已知对方后续计划",
+      "source": "TV 03 · 分集配图，时间待核",
+      "url": "https://tubitv.com/tv-shows/556867/s01-e03-shadow-of-the-moon-sea-of-the-shadow-pt-3",
+      "evidence": "tv_preview"
+    }
+  ],
   "candidate_episodes": [
     3,
     4
   ],
   "artbook_pages": "旧版月之影上169",
   "turnaround": "未核齐",
-  "missing": "首张可辨认正片图",
-  "production_ready": false
+  "missing": "首张带时间码正片图、全身及鞋履",
+  "production_ready": false,
+  "episode_images": [
+    {
+      "id": "EP03-C057",
+      "episode": 3,
+      "time": null,
+      "source": "https://tubitv.com/tv-shows/556867/s01-e03-shadow-of-the-moon-sea-of-the-shadow-pt-3",
+      "image": "https://canvas-lb.tubitv.com/opts/1lNfjQEtj5s20A==/4c4e1934-73b0-41ad-846b-09beab57ea7a/CIAFEOgCOgUxLjEuOQ==",
+      "sha256": "4537c1e4ff0b3e6860198185c0bfe560be700ae237e3f42404e80079fdabc65a",
+      "view": "近正面",
+      "variant": null,
+      "notes": "近正面，脚部出画。左前，紫粉包头巾、深紫领、土黄外衣，肩头被杉本手臂遮挡。",
+      "status": "已验图，时间码待核",
+      "date": "2026-12-19",
+      "feet_visible": false,
+      "full_body": false,
+      "preview_sample": {
+        "part": "头巾",
+        "xy": [
+          311,
+          57
+        ],
+        "hex": "#966678"
+      }
+    }
+  ]
 }

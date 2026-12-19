@@ -154,5 +154,23 @@
   "artbook_pages": "36、37，幼年89",
   "turnaround": "未核齐",
   "missing": "同装全身正侧背核验",
-  "production_ready": false
+  "production_ready": false,
+  "episode_images": [
+    {
+      "id": "EP41-C031",
+      "episode": 41,
+      "time": null,
+      "source": "https://tubitv.com/tv-shows/556905/s01-e41-sea-god-of-the-east-azure-sea-of-the-west-pt-1",
+      "image": "https://canvas-lb.tubitv.com/opts/pHIVsKVzaRachA==/4966fc50-e440-4c71-86a9-47f671a631b6/CIAFEOgCOgUxLjEuOQ==",
+      "sha256": "377ae7e5f12ddea26317dca6d7dd569d37df12831d0e9ad7c05800e1a811e5ba",
+      "view": "斜正面",
+      "variant": null,
+      "notes": "斜正面，脚部出画。雁国人形，金发后束，深色上衣配浅色领边，颈前可见细绳。",
+      "status": "已验图，时间码待核",
+      "date": "2026-12-19",
+      "feet_visible": false,
+      "full_body": false,
+      "preview_sample": null
+    }
+  ]
 }

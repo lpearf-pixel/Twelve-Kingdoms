@@ -267,5 +267,85 @@
   "artbook_pages": "高里要60、61，幼年62、63",
   "turnaround": "未核齐",
   "missing": "同装全身正侧背核验",
-  "production_ready": false
+  "production_ready": false,
+  "episode_images": [
+    {
+      "id": "EP16-C021",
+      "episode": 16,
+      "time": null,
+      "source": "https://tubitv.com/tv-shows/556880/s01-e16-sea-of-the-wind-shore-of-the-labyrinth-pt-2",
+      "image": "https://canvas-lb.tubitv.com/opts/HZEGmGAPrrRzSQ==/d2749ba8-000a-42f0-9e98-04904bcb8d2b/CIAFEOgCOgUxLjEuOQ==",
+      "sha256": "3100aed3d417bf80e7cc714a9c3167d0c0402580dd05ecbd791000c01826ffcc",
+      "view": "正面",
+      "variant": "child",
+      "notes": "正面，脚部出画。蓬山幼年人形，黑发垂肩，浅灰交领，微笑。",
+      "status": "已验图，时间码待核",
+      "date": "2026-12-19",
+      "feet_visible": false,
+      "full_body": false,
+      "preview_sample": null
+    },
+    {
+      "id": "EP17-C021",
+      "episode": 17,
+      "time": null,
+      "source": "https://tubitv.com/tv-shows/556881/s01-e17-sea-of-the-wind-shore-of-the-labyrinth-pt-3",
+      "image": "https://canvas-lb.tubitv.com/opts/wI5jRwZtBsoXJQ==/27cc6c39-64a6-4721-8724-3deefcf9f6ef/CIAFEOgCOgUxLjEuOQ==",
+      "sha256": "1d319eafb02a1dcd72d221e19b44b7bd23eb4d59858398b2c9e368f76a84f828",
+      "view": "斜正面",
+      "variant": "child",
+      "notes": "斜正面，脚部出画。蓬山幼年人形，白布横覆额头，眉梢下垂。",
+      "status": "已验图，时间码待核",
+      "date": "2026-12-19",
+      "feet_visible": false,
+      "full_body": false,
+      "preview_sample": {
+        "part": "白布",
+        "xy": [
+          310,
+          110
+        ],
+        "hex": "#E9E9E9"
+      }
+    },
+    {
+      "id": "EP18-C021",
+      "episode": 18,
+      "time": null,
+      "source": "https://tubitv.com/tv-shows/556882/s01-e18-sea-of-the-wind-shore-of-the-labyrinth-pt-4",
+      "image": "https://canvas-lb.tubitv.com/opts/p0ZhE-yyh0tDrg==/37089510-da0a-4e3b-94c4-161fc2667386/CIAFEOgCOgUxLjEuOQ==",
+      "sha256": "704cacfff81796a7734da91604094a75cd9db44d3dcab52021a495d8ceddcbd6",
+      "view": "斜正面",
+      "variant": "child",
+      "notes": "斜正面，脚部出画。蓬山幼年人形，黑色外层、细金边和粉色花形饰物。外衣与浅色内领分记。",
+      "status": "已验图，时间码待核",
+      "date": "2026-12-19",
+      "feet_visible": false,
+      "full_body": false,
+      "preview_sample": {
+        "part": "外衣",
+        "xy": [
+          454,
+          333
+        ],
+        "hex": "#4C4E58"
+      }
+    },
+    {
+      "id": "EP21-C021",
+      "episode": 21,
+      "time": null,
+      "source": "https://tubitv.com/tv-shows/556885/s01-e21-sea-of-the-wind-shore-of-the-labyrinth-chapter-of-reminiscence",
+      "image": "https://canvas-lb.tubitv.com/opts/ozUmX5c_h8sVcg==/19429533-87d3-4d98-8628-ed73f550afde/CIAFEOgCOgUxLjEuOQ==",
+      "sha256": "d524f03848aeae1708bc0b34305ecbb884678c60b30b86936cfc7105dc503b1e",
+      "view": "近正面",
+      "variant": "child",
+      "notes": "近正面，脚部出画。蓬山幼年人形，长发贴颊，眼角含泪，嘴角向下。",
+      "status": "已验图，时间码待核",
+      "date": "2026-12-19",
+      "feet_visible": false,
+      "full_body": false,
+      "preview_sample": null
+    }
+  ]
 }

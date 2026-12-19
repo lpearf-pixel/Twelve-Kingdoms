@@ -38,6 +38,12 @@
 
 [第 6 集 22:16 · 鼠形斜背远景](https://tubitv.com/tv-shows/556870/s01-e06-shadow-of-the-moon-sea-of-the-shadow-pt-6) · R0602 · rat　左侧背着浅色包裹，腰带斜过背部。双脚可见，尾端出左边界。
 
+## [分集配图](../../docs/episode-images.md) · Tubi 外链，时间码待核
+
+[![第 9 集 · EP09-C003](https://canvas-lb.tubitv.com/opts/ev6whMf2t4leTQ==/00592504-a793-4f2d-8bfc-d524d5a4d14e/CIAFEOgCOgUxLjEuOQ==)](https://tubitv.com/tv-shows/556873/s01-e09-shadow-of-the-moon-sea-of-the-shadow-pt-9)
+
+第 9 集 · EP09-C003　正面局部，脚部出画。右下鼠形，仅见耳、眼与部分额毛，口鼻下缘被切。
+
 ## 出版图与辅助线索 · 外链可能失效
 
 ![月の影 影の海 头像](https://www.shinchosha.co.jp/12kokuki/img/common/chara/chara_thumb_22.jpg)

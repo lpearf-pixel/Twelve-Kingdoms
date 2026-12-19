@@ -104,6 +104,48 @@
 
 [第 40 集 04:14 · 右向侧坐](https://tubitv.com/tv-shows/556904/s01-e40-ally-of-the-moon) · Y4001 · court　画面最左，黑金冠、红发、垂饰和白袖可见。画边截去后脑部分
 
+## [分集配图](../../docs/episode-images.md) · Tubi 外链，时间码待核
+
+[![第 1 集 · EP01-C001](https://canvas-lb.tubitv.com/opts/a-4MqGNzmR_wfA==/077f3ab8-6005-42f9-ab2e-bdee8f5c0ee3/CIAFEOgCOgUxLjEuOQ==)](https://tubitv.com/tv-shows/556865/s01-e01-shadow-of-the-moon-sea-of-the-shadow-pt-1)
+
+第 1 集 · EP01-C001　正面偏转，脚部出画。蓬莱，粉色上衣、白尖领，头顶裁切。不能据此补校服裙装。
+
+[![第 4 集 · EP04-C001](https://canvas-lb.tubitv.com/opts/d1GbvRjwBjGOfQ==/4e0ae01c-8df9-4b41-ab99-70a783d46ad2/CIAFEOgCOgUxLjEuOQ==)](https://tubitv.com/tv-shows/556868/s01-e04-shadow-of-the-moon-sea-of-the-shadow-pt-4)
+
+第 4 集 · EP04-C001　斜正面，脚部出画。渡海早期，散发、浅色颈布、粉红外衣，深色斜缘。与灰紫行旅装分开。 配图取色 外衣 `#B85454` [495, 300]
+
+[![第 5 集 · EP05-C001](https://canvas-lb.tubitv.com/opts/3q79MHIwe96Vsg==/e696d86b-c7ed-48b5-a84e-47b6381c4896/CIAFEOgCOgUxLjEuOQ==)](https://tubitv.com/tv-shows/556869/s01-e05-shadow-of-the-moon-sea-of-the-shadow-pt-5)
+
+第 5 集 · EP05-C001　近正面，脚部出画。渡海早期，粉色头巾遮发，颈侧有结，灰紫颈布与深红衣缘可辨。 配图取色 头巾 `#CEA8B0` [315, 75]
+
+[![第 6 集 · EP06-C001](https://canvas-lb.tubitv.com/opts/hp-k_XvC-l_6BA==/47e9972f-f4fe-4682-afe3-aac43f1f0866/CIAFEOgCOgUxLjEuOQ==)](https://tubitv.com/tv-shows/556870/s01-e06-shadow-of-the-moon-sea-of-the-shadow-pt-6)
+
+第 6 集 · EP06-C001　斜正面，脚部出画。渡海早期，长发散下，粉红衣身，眉头收紧。与同集后段束发灰衣分开。 配图取色 外衣 `#B65D5E` [392, 327]
+
+[![第 9 集 · EP09-C001](https://canvas-lb.tubitv.com/opts/ev6whMf2t4leTQ==/00592504-a793-4f2d-8bfc-d524d5a4d14e/CIAFEOgCOgUxLjEuOQ==)](https://tubitv.com/tv-shows/556873/s01-e09-shadow-of-the-moon-sea-of-the-shadow-pt-9)
+
+第 9 集 · EP09-C001　正面，脚部出画。中间，红发高束，灰色立领，视线向前。腰下未见，整套服装待比对。
+
+[![第 10 集 · EP10-C001](https://canvas-lb.tubitv.com/opts/8BL1GvNLI4r7Rw==/8270898c-21ff-41c2-a251-24464b50e8e3/CIAFEOgCOgUxLjEuOQ==)](https://tubitv.com/tv-shows/556874/s01-e10-shadow-of-the-moon-sea-of-the-shadow-pt-10)
+
+第 10 集 · EP10-C001　正面特写，脚部出画。红色刘海，紧眉，面部一侧有强阴影，不能定衣色。
+
+[![第 14 集 · EP14-C001](https://canvas-lb.tubitv.com/opts/ae-3zc8slVAXcw==/79b1f3ce-4ad8-41dc-8953-3fe008ba63ec/CIAFEOgCOgUxLjEuOQ==)](https://tubitv.com/tv-shows/556878/s01-e14-shadow-of-the-moon-sea-of-the-shadow-chapter-of-recollection)
+
+第 14 集 · EP14-C001　正面，脚部出画。金色领缘、黑色内领，侧发收拢。不能归为第39集初敕或第40集冠服。
+
+[![第 25 集 · EP25-C001](https://canvas-lb.tubitv.com/opts/lnAkRJFrjXQqCg==/31f66e09-519e-4e47-b02c-67f2495e2c58/CIAFEOgCOgUxLjEuOQ==)](https://tubitv.com/tv-shows/556889/s01-e25-a-great-distance-in-the-wind-the-sky-at-dawn-pt-3)
+
+第 25 集 · EP25-C001　斜正面，脚部出画。庆国，红发向后收拢，深色立领，眼周逆光。不据局部指定礼服。
+
+[![第 36 集 · EP36-C001](https://canvas-lb.tubitv.com/opts/hR19wmaGiniUXw==/6f2a8afc-7d06-429c-b70f-522fa6435f5c/CIAFEOgCOgUxLjEuOQ==)](https://tubitv.com/tv-shows/556900/s01-e36-a-great-distance-in-the-wind-the-sky-at-dawn-pt-13)
+
+第 36 集 · EP36-C001　回头斜面，脚部出画。庆国，束发，肩后露出剑柄，眉压低。头部转向不能作身体侧视。
+
+[![第 39 集 · EP39-C001](https://canvas-lb.tubitv.com/opts/bLIK1C4Yfr6nqw==/6a32b92d-8a95-4456-a521-7fea0d3d8537/CIAFEOgCOgUxLjEuOQ==)](https://tubitv.com/tv-shows/556903/s01-e39-a-great-distance-in-the-wind-the-sky-at-dawn-the-final-chapter)
+
+第 39 集 · EP39-C001　斜正面，脚部出画。庆国户外，红色高马尾、灰绿高领和深色衣缘。与宣读初敕的礼服分开。
+
 ## 出版图与辅助线索 · 外链可能失效
 
 ![月の影 影の海 头像](https://www.shinchosha.co.jp/12kokuki/img/common/chara/chara_thumb_20.jpg)

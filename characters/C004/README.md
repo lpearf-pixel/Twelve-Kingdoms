@@ -40,6 +40,24 @@
 
 [第 28 集 06:16 · 斜背](https://tubitv.com/tv-shows/556892/s01-e28-a-great-distance-in-the-wind-the-sky-at-dawn-pt-6) · S2801 · travel　低马尾绕灰色发绳，后颈露出浅色内领和粉色系带
 
+## [分集配图](../../docs/episode-images.md) · Tubi 外链，时间码待核
+
+[![第 27 集 · EP27-C004](https://canvas-lb.tubitv.com/opts/kvHSCkrsVCPTqA==/5b2a7e77-0eff-4935-a570-9f2428b430cc/CIAFEOgCOgUxLjEuOQ==)](https://tubitv.com/tv-shows/556891/s01-e27-a-great-distance-in-the-wind-the-sky-at-dawn-pt-5)
+
+第 27 集 · EP27-C004　斜正面，脚部出画。额发中分，长发垂下，眉头向上，眼角有泪。衣身不可见。
+
+[![第 32 集 · EP32-C004](https://canvas-lb.tubitv.com/opts/0YQ4o0vFRu73NQ==/a7b98737-aba0-42e3-97f7-fb8b10df528c/CIAFEOgCOgUxLjEuOQ==)](https://tubitv.com/tv-shows/556896/s01-e32-a-great-distance-in-the-wind-the-sky-at-dawn-pt-9)
+
+第 32 集 · EP32-C004　正面，脚部出画。束发，额前两缕碎发，抬眼皱眉，衣身不可见。
+
+[![第 33 集 · EP33-C004](https://canvas-lb.tubitv.com/opts/zs4qoACUKYTDog==/017679fb-ea76-4b25-85a6-1c0f2f118ebc/CIAFEOgCOgUxLjEuOQ==)](https://tubitv.com/tv-shows/556897/s01-e33-a-great-distance-in-the-wind-the-sky-at-dawn-pt-10)
+
+第 33 集 · EP33-C004　近正面，脚部出画。束发，白色内领和深色交领，眉间收紧。
+
+[![第 37 集 · EP37-C004](https://canvas-lb.tubitv.com/opts/Zik2eqYGYREPrg==/89a6a8f1-0865-4f1f-9b85-44569d8847ee/CIAFEOgCOgUxLjEuOQ==)](https://tubitv.com/tv-shows/556901/s01-e37-a-great-distance-in-the-wind-the-sky-at-dawn-pt-14)
+
+第 37 集 · EP37-C004　正面，脚部出画。束发，眼睛睁大，浅色围布覆盖双肩。夜景偏蓝。
+
 ## 出版图与辅助线索 · 外链可能失效
 
 ![風の万里 黎明の空 头像](https://www.shinchosha.co.jp/12kokuki/img/common/chara/chara_thumb_15.jpg)

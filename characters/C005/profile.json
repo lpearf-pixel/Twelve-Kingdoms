@@ -83,6 +83,17 @@
       "source": "待逐章复核 · 项目工作表",
       "url": "https://raw.githubusercontent.com/lpearf-pixel/Twelve-Kingdoms/main/data/characters.csv",
       "evidence": "provisional"
+    },
+    {
+      "subject": "C058",
+      "object": "C005",
+      "subject_name": "佳花",
+      "object_name": "祥琼",
+      "relation": "母亲（待核原文）",
+      "period": "芳国王宫，未核知情范围",
+      "source": "二手人物资料，待核原文",
+      "url": "https://renote.net/articles/9630/page/10",
+      "evidence": "provisional"
     }
   ],
   "candidate_episodes": [
@@ -108,5 +119,110 @@
   "artbook_pages": "十六岁72，王宫73",
   "turnaround": "未核齐",
   "missing": "同装全身正侧背核验",
-  "production_ready": false
+  "production_ready": false,
+  "episode_images": [
+    {
+      "id": "EP24-C005",
+      "episode": 24,
+      "time": null,
+      "source": "https://tubitv.com/tv-shows/556888/s01-e24-a-great-distance-in-the-wind-the-sky-at-dawn-pt-2",
+      "image": "https://canvas-lb.tubitv.com/opts/oawRCLziqhSU7Q==/880283bc-8094-4588-be7c-bde071f0e6f2/CIAFEOgCOgUxLjEuOQ==",
+      "sha256": "0ec56653887bf26b92e5f90405f48a9b39e941bed2bf4ff35f209b4dcaeaad2d",
+      "view": "近正面",
+      "variant": null,
+      "notes": "近正面，脚部出画。雪中握住木柄，浅色围巾绕颈，长发垂在衣前。",
+      "status": "已验图，时间码待核",
+      "date": "2026-12-19",
+      "feet_visible": false,
+      "full_body": false,
+      "preview_sample": null
+    },
+    {
+      "id": "EP28-C005",
+      "episode": 28,
+      "time": null,
+      "source": "https://tubitv.com/tv-shows/556892/s01-e28-a-great-distance-in-the-wind-the-sky-at-dawn-pt-6",
+      "image": "https://canvas-lb.tubitv.com/opts/slZ8wbABOqk6Ow==/6cf0bb8f-eff6-4997-8a75-1eda61bbc022/CIAFEOgCOgUxLjEuOQ==",
+      "sha256": "255b66d531d3672cb211b467a462a54eec5ddca41e9f47497656bba83bbd8855",
+      "view": "正面",
+      "variant": null,
+      "notes": "正面，脚部出画。紫色眼睛，蓝紫波浪长发，微张嘴，肩下出画。",
+      "status": "已验图，时间码待核",
+      "date": "2026-12-19",
+      "feet_visible": false,
+      "full_body": false,
+      "preview_sample": null
+    },
+    {
+      "id": "EP30-C005",
+      "episode": 30,
+      "time": null,
+      "source": "https://tubitv.com/tv-shows/556894/s01-e30-a-great-distance-in-the-wind-the-sky-at-dawn-pt-8",
+      "image": "https://canvas-lb.tubitv.com/opts/3nXHko2GhnOgew==/e43a7565-a788-4d98-9e88-3c5259091dcb/CIAFEOgCOgUxLjEuOQ==",
+      "sha256": "90225751b951670cf6cb24f7c7df0b3174dea6f09cab5afc67d93e848c1cd527",
+      "view": "斜正面",
+      "variant": null,
+      "notes": "斜正面，脚部出画。低头垂眼，浅粉内领，深色波浪发沿两肩垂下。",
+      "status": "已验图，时间码待核",
+      "date": "2026-12-19",
+      "feet_visible": false,
+      "full_body": false,
+      "preview_sample": null
+    },
+    {
+      "id": "EP31-C005",
+      "episode": 31,
+      "time": null,
+      "source": "https://tubitv.com/tv-shows/556895/s01-e31-a-great-distance-in-the-wind-the-sky-at-dawn-reminiscence-chapter",
+      "image": "https://canvas-lb.tubitv.com/opts/wQhQWYTAhEcNlg==/edefdaa1-8a46-4ff0-9e63-cd371af00f4a/CIAFEOgCOgUxLjEuOQ==",
+      "sha256": "660056f14bb88c031fff3d883da1f623ea4ea901b0f581d59bf6d5a2f0496bf8",
+      "view": "倾头特写",
+      "variant": null,
+      "notes": "倾头特写，脚部出画。蓝紫发丝掠过眉旁，眼角带泪，口部局部出画。",
+      "status": "已验图，时间码待核",
+      "date": "2026-12-19",
+      "feet_visible": false,
+      "full_body": false,
+      "preview_sample": null
+    },
+    {
+      "id": "EP34-C005",
+      "episode": 34,
+      "time": null,
+      "source": "https://tubitv.com/tv-shows/556898/s01-e34-a-great-distance-in-the-wind-the-sky-at-dawn-pt-11",
+      "image": "https://canvas-lb.tubitv.com/opts/C1D47iMD7HSNrg==/8b14311a-7280-4fe4-af19-506c305ff2b2/CIAFEOgCOgUxLjEuOQ==",
+      "sha256": "8b43df468e7a1116778e9375a0c7149f05008357d886ce9695510ada97a0f9c9",
+      "view": "俯拍近正面",
+      "variant": null,
+      "notes": "俯拍近正面，脚部出画。蓝紫长发，灰绿外层配粉色交领，发梢出画。",
+      "status": "已验图，时间码待核",
+      "date": "2026-12-19",
+      "feet_visible": false,
+      "full_body": false,
+      "preview_sample": null
+    },
+    {
+      "id": "EP35-C005",
+      "episode": 35,
+      "time": null,
+      "source": "https://tubitv.com/tv-shows/556899/s01-e35-a-great-distance-in-the-wind-the-sky-at-dawn-pt-12",
+      "image": "https://canvas-lb.tubitv.com/opts/51c1t6WqmkQTig==/9a06b409-b494-4e83-9c69-72aaa7d52633/CIAFEOgCOgUxLjEuOQ==",
+      "sha256": "50992c1b291224f796ecd87bd0833bd2e322f52a729067f25bba10ad9862e724",
+      "view": "正面",
+      "variant": null,
+      "notes": "正面，脚部出画。浅粉紫披巾包头并交叠绕肩，鬓发露出。",
+      "status": "已验图，时间码待核",
+      "date": "2026-12-19",
+      "feet_visible": false,
+      "full_body": false,
+      "preview_sample": {
+        "part": "披巾",
+        "xy": [
+          360,
+          303
+        ],
+        "hex": "#8C767E"
+      }
+    }
+  ]
 }

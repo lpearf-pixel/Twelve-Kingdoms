@@ -1,5 +1,11 @@
 # 十二国记｜原著与动画补完研究
 
+[33 张分集配图，涉及 12 人、35 条人物标注](docs/episode-images.md)。外链配图单列，不计作带时间码截图或全身视图。
+
+|达姐与杉本 · 第 3 集|阳子早期行旅 · 第 5 集|幼年泰麒 · 第 18 集|
+|---|---|---|
+|[![第 3 集](https://canvas-lb.tubitv.com/opts/1lNfjQEtj5s20A==/4c4e1934-73b0-41ad-846b-09beab57ea7a/CIAFEOgCOgUxLjEuOQ==)](https://tubitv.com/tv-shows/556867/s01-e03-shadow-of-the-moon-sea-of-the-shadow-pt-3)|[![第 5 集](https://canvas-lb.tubitv.com/opts/3q79MHIwe96Vsg==/e696d86b-c7ed-48b5-a84e-47b6381c4896/CIAFEOgCOgUxLjEuOQ==)](https://tubitv.com/tv-shows/556869/s01-e05-shadow-of-the-moon-sea-of-the-shadow-pt-5)|[![第 18 集](https://canvas-lb.tubitv.com/opts/p0ZhE-yyh0tDrg==/37089510-da0a-4e3b-94c4-161fc2667386/CIAFEOgCOgUxLjEuOQ==)](https://tubitv.com/tv-shows/556882/s01-e18-sea-of-the-wind-shore-of-the-labyrinth-pt-4)|
+
 2026-12-19 · 非官方研究档案
 
 以小野不由美的原著为叙事依据，承接已播动画，保留传统二维手绘质感。世界资料库用于核对历史、人物和制度，不让模型自行续写历史。
@@ -30,11 +36,11 @@
 
 ## [人物模型资产总览](docs/character-assets.md)
 
-57 个角色中 32 个已有电视动画截图。按角色查图、服装、表情、画集页码与实测配色。完整三视图仍待核验。
+58 个角色中 32 个已有电视动画截图。按角色查图、服装、表情、画集页码与实测配色。完整三视图仍待核验。
 
 ## [按人物查截图与缺图清单](docs/stills.md)
 
-[57 个角色档案与候选集](data/characters.csv) · [按时间查画面](data/tv-frames.csv)
+[58 个角色档案与候选集](data/characters.csv) · [按时间查画面](data/tv-frames.csv)
 
 |分组|已收录截图|待补图或核对片源|
 |---|---|---|
@@ -43,7 +49,7 @@
 |戴国与蓬山|[泰麒](docs/stills.md#泰麒) · [骁宗](docs/stills.md#骁宗) · [李斋](docs/stills.md#李斋) · [白汕子](docs/stills.md#白汕子) · [蓉可](docs/stills.md#蓉可) · [傲滥](docs/stills.md#傲滥)|祯卫、玉叶、阿选|
 |雁国|[尚隆](docs/stills.md#尚隆) · [六太](docs/stills.md#六太) · [朱衡](docs/stills.md#朱衡) · [帷湍](docs/stills.md#帷湍) · [成笙](docs/stills.md#成笙) · [更夜](docs/stills.md#更夜) · [天犬](docs/stills.md#天犬)|斡由、骊媚|
 |蓬莱|[杉本优香](docs/stills.md#杉本优香) · [浅野郁也](docs/stills.md#浅野郁也) · [渡边老师](docs/stills.md#渡边老师)|广濑、中岛正志、中岛律子|
-|其他国家与使令|[月溪](docs/stills.md#月溪) · [仲鞑](docs/stills.md#仲鞑) · [梨耀](docs/stills.md#梨耀) · [采王](docs/stills.md#采王)|峰麟、采麒、塙王、塙麟、苍猿、班渠、芥瑚、骠骑、达姐|
+|其他国家与使令|[月溪](docs/stills.md#月溪) · [仲鞑](docs/stills.md#仲鞑) · [梨耀](docs/stills.md#梨耀) · [采王](docs/stills.md#采王)|峰麟、采麒、塙王、塙麟、苍猿、班渠、芥瑚、骠骑、[达姐](characters/C057/)（有配图）、[佳花](characters/C058/)|
 
 |景麒 · 01 集 11:52|李斋 · 18 集 20:05|雁国朝臣 · 41 集 03:49|
 |---|---|---|

@@ -74,5 +74,23 @@
   "artbook_pages": "84",
   "turnaround": "未核齐",
   "missing": "正面与背面站姿",
-  "production_ready": false
+  "production_ready": false,
+  "episode_images": [
+    {
+      "id": "EP26-C041",
+      "episode": 26,
+      "time": null,
+      "source": "https://tubitv.com/tv-shows/556890/s01-e26-a-great-distance-in-the-wind-the-sky-at-dawn-pt-4",
+      "image": "https://canvas-lb.tubitv.com/opts/Y114DCxope238g==/8b93f450-2826-4103-845d-2994700ec36d/CIAFEOgCOgUxLjEuOQ==",
+      "sha256": "0799e9db63693b5f50ebdcb8159c48ce4d50a2352d926ac7519346fab40b3032",
+      "view": "正面",
+      "variant": null,
+      "notes": "正面，脚部出画。户外，蓝灰软帽、深额带、灰鬓和棕褐毛领，与朝服分列。",
+      "status": "已验图，时间码待核",
+      "date": "2026-12-19",
+      "feet_visible": false,
+      "full_body": false,
+      "preview_sample": null
+    }
+  ]
 }

@@ -52,6 +52,24 @@
 
 [第 18 集 19:16 · 幼年偏正面](https://tubitv.com/tv-shows/556882/s01-e18-sea-of-the-wind-shore-of-the-labyrinth-pt-4) · TV18-15 · child　黑发中分，眼睛和嘴角可作微笑参考
 
+## [分集配图](../../docs/episode-images.md) · Tubi 外链，时间码待核
+
+[![第 16 集 · EP16-C021](https://canvas-lb.tubitv.com/opts/HZEGmGAPrrRzSQ==/d2749ba8-000a-42f0-9e98-04904bcb8d2b/CIAFEOgCOgUxLjEuOQ==)](https://tubitv.com/tv-shows/556880/s01-e16-sea-of-the-wind-shore-of-the-labyrinth-pt-2)
+
+第 16 集 · EP16-C021　正面，脚部出画。蓬山幼年人形，黑发垂肩，浅灰交领，微笑。
+
+[![第 17 集 · EP17-C021](https://canvas-lb.tubitv.com/opts/wI5jRwZtBsoXJQ==/27cc6c39-64a6-4721-8724-3deefcf9f6ef/CIAFEOgCOgUxLjEuOQ==)](https://tubitv.com/tv-shows/556881/s01-e17-sea-of-the-wind-shore-of-the-labyrinth-pt-3)
+
+第 17 集 · EP17-C021　斜正面，脚部出画。蓬山幼年人形，白布横覆额头，眉梢下垂。 配图取色 白布 `#E9E9E9` [310, 110]
+
+[![第 18 集 · EP18-C021](https://canvas-lb.tubitv.com/opts/p0ZhE-yyh0tDrg==/37089510-da0a-4e3b-94c4-161fc2667386/CIAFEOgCOgUxLjEuOQ==)](https://tubitv.com/tv-shows/556882/s01-e18-sea-of-the-wind-shore-of-the-labyrinth-pt-4)
+
+第 18 集 · EP18-C021　斜正面，脚部出画。蓬山幼年人形，黑色外层、细金边和粉色花形饰物。外衣与浅色内领分记。 配图取色 外衣 `#4C4E58` [454, 333]
+
+[![第 21 集 · EP21-C021](https://canvas-lb.tubitv.com/opts/ozUmX5c_h8sVcg==/19429533-87d3-4d98-8628-ed73f550afde/CIAFEOgCOgUxLjEuOQ==)](https://tubitv.com/tv-shows/556885/s01-e21-sea-of-the-wind-shore-of-the-labyrinth-chapter-of-reminiscence)
+
+第 21 集 · EP21-C021　近正面，脚部出画。蓬山幼年人形，长发贴颊，眼角含泪，嘴角向下。
+
 ## 出版图与辅助线索 · 外链可能失效
 
 ![魔性の子 头像](https://www.shinchosha.co.jp/12kokuki/img/common/chara/chara_thumb_10.jpg)

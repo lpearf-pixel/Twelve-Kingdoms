@@ -56,6 +56,12 @@
 
 [第 39 集 22:56 · 左向侧身](https://tubitv.com/tv-shows/556903/s01-e39-a-great-distance-in-the-wind-the-sky-at-dawn-the-final-chapter) · J3901 · edict　右侧白金长发垂至小腿，黑袍白色袖边与下摆可见，身体前倾，鞋被台阶遮挡。
 
+## [分集配图](../../docs/episode-images.md) · Tubi 外链，时间码待核
+
+[![第 22 集 · EP22-C002](https://canvas-lb.tubitv.com/opts/XbmKrkgPXVIrmA==/15bf91b7-d9d2-4160-b7dc-ab98e6f7773c/CIAFEOgCOgUxLjEuOQ==)](https://tubitv.com/tv-shows/556886/s01-e22-sea-of-the-wind-shore-of-the-labyrinth-chapter-of-correspondence)
+
+第 22 集 · EP22-C002　正面，脚部出画。人形，浅金长发分垂，深色交领带浅色滚边。
+
 ## 出版图与辅助线索 · 外链可能失效
 
 ![月の影 影の海 头像](https://www.shinchosha.co.jp/12kokuki/img/common/chara/chara_thumb_21.jpg)

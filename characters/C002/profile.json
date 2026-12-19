@@ -255,5 +255,23 @@
   "artbook_pages": "常服46、32、33，兽形47",
   "turnaround": "未核齐",
   "missing": "同装全身正侧背核验",
-  "production_ready": false
+  "production_ready": false,
+  "episode_images": [
+    {
+      "id": "EP22-C002",
+      "episode": 22,
+      "time": null,
+      "source": "https://tubitv.com/tv-shows/556886/s01-e22-sea-of-the-wind-shore-of-the-labyrinth-chapter-of-correspondence",
+      "image": "https://canvas-lb.tubitv.com/opts/XbmKrkgPXVIrmA==/15bf91b7-d9d2-4160-b7dc-ab98e6f7773c/CIAFEOgCOgUxLjEuOQ==",
+      "sha256": "426226ff87b676f98180ca04c30202224455d75ee370cdce1a121f90d4cf9486",
+      "view": "正面",
+      "variant": null,
+      "notes": "正面，脚部出画。人形，浅金长发分垂，深色交领带浅色滚边。",
+      "status": "已验图，时间码待核",
+      "date": "2026-12-19",
+      "feet_visible": false,
+      "full_body": false,
+      "preview_sample": null
+    }
+  ]
 }

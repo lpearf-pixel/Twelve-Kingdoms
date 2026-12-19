@@ -36,6 +36,20 @@
 
 [第 41 集 21:48 · 斜背上身](https://tubitv.com/tv-shows/556905/s01-e41-sea-god-of-the-east-azure-sea-of-the-west-pt-1) · TV41-31 · early　后脑红色系绳与金色回纹领边，发尾出画
 
+## [分集配图](../../docs/episode-images.md) · Tubi 外链，时间码待核
+
+[![第 12 集 · EP12-C030](https://canvas-lb.tubitv.com/opts/Z4dhXn5nflG6rQ==/735347a2-0fb2-4e04-890c-f051feb10fa0/CIAFEOgCOgUxLjEuOQ==)](https://tubitv.com/tv-shows/556876/s01-e12-shadow-of-the-moon-sea-of-the-shadow-pt-12)
+
+第 12 集 · EP12-C030　正面，脚部出画。雁国，额前两束黑发，白色高领，金色衣缘只露一角。
+
+[![第 20 集 · EP20-C030](https://canvas-lb.tubitv.com/opts/jw03ZnfoOb65Ig==/14355eab-f8a6-4e2d-832c-e45eb5beada0/CIAFEOgCOgUxLjEuOQ==)](https://tubitv.com/tv-shows/556884/s01-e20-sea-of-the-wind-shore-of-the-labyrinth-the-final-chapter)
+
+第 20 集 · EP20-C030　俯拍上身，脚部出画。雁国，手抵面颊，黑色宽袖、金边、红色内层及蓝色腰带。屈臂挡衣。
+
+[![第 45 集 · EP45-C030](https://canvas-lb.tubitv.com/opts/tT_PhH-HNNkmdQ==/51fcdde3-a066-40fe-a5e4-d1302fc85812/CIAFEOgCOgUxLjEuOQ==)](https://tubitv.com/tv-shows/556909/s01-e45-sea-god-of-the-east-azure-sea-of-the-west-reminiscence-chapter)
+
+第 45 集 · EP45-C030　正面，脚部出画。雁国，黑发中分、白色高翻领、蓝色外衣与金边。
+
 ## 出版图与辅助线索 · 外链可能失效
 
 ![東の海神 西の滄海 头像](https://www.shinchosha.co.jp/12kokuki/img/common/chara/chara_thumb_6.jpg)

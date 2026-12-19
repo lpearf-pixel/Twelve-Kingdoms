@@ -163,5 +163,71 @@
   "artbook_pages": "74",
   "turnaround": "未核齐",
   "missing": "同装全身正侧背核验",
-  "production_ready": false
+  "production_ready": false,
+  "episode_images": [
+    {
+      "id": "EP27-C004",
+      "episode": 27,
+      "time": null,
+      "source": "https://tubitv.com/tv-shows/556891/s01-e27-a-great-distance-in-the-wind-the-sky-at-dawn-pt-5",
+      "image": "https://canvas-lb.tubitv.com/opts/kvHSCkrsVCPTqA==/5b2a7e77-0eff-4935-a570-9f2428b430cc/CIAFEOgCOgUxLjEuOQ==",
+      "sha256": "7dfbb2af0da3146ed053794faa405bdd93210797b2a085bce4eb41b7b37ec31e",
+      "view": "斜正面",
+      "variant": null,
+      "notes": "斜正面，脚部出画。额发中分，长发垂下，眉头向上，眼角有泪。衣身不可见。",
+      "status": "已验图，时间码待核",
+      "date": "2026-12-19",
+      "feet_visible": false,
+      "full_body": false,
+      "preview_sample": null
+    },
+    {
+      "id": "EP32-C004",
+      "episode": 32,
+      "time": null,
+      "source": "https://tubitv.com/tv-shows/556896/s01-e32-a-great-distance-in-the-wind-the-sky-at-dawn-pt-9",
+      "image": "https://canvas-lb.tubitv.com/opts/0YQ4o0vFRu73NQ==/a7b98737-aba0-42e3-97f7-fb8b10df528c/CIAFEOgCOgUxLjEuOQ==",
+      "sha256": "bd4668da56e43fba8104da1db40328c8d9134f6da3d04c194382d05e4254a3bd",
+      "view": "正面",
+      "variant": null,
+      "notes": "正面，脚部出画。束发，额前两缕碎发，抬眼皱眉，衣身不可见。",
+      "status": "已验图，时间码待核",
+      "date": "2026-12-19",
+      "feet_visible": false,
+      "full_body": false,
+      "preview_sample": null
+    },
+    {
+      "id": "EP33-C004",
+      "episode": 33,
+      "time": null,
+      "source": "https://tubitv.com/tv-shows/556897/s01-e33-a-great-distance-in-the-wind-the-sky-at-dawn-pt-10",
+      "image": "https://canvas-lb.tubitv.com/opts/zs4qoACUKYTDog==/017679fb-ea76-4b25-85a6-1c0f2f118ebc/CIAFEOgCOgUxLjEuOQ==",
+      "sha256": "4cbfe588788b2d37e974fc80a0ed640f39eead30ca345d1f5dd665a6320f22b1",
+      "view": "近正面",
+      "variant": null,
+      "notes": "近正面，脚部出画。束发，白色内领和深色交领，眉间收紧。",
+      "status": "已验图，时间码待核",
+      "date": "2026-12-19",
+      "feet_visible": false,
+      "full_body": false,
+      "preview_sample": null
+    },
+    {
+      "id": "EP37-C004",
+      "episode": 37,
+      "time": null,
+      "source": "https://tubitv.com/tv-shows/556901/s01-e37-a-great-distance-in-the-wind-the-sky-at-dawn-pt-14",
+      "image": "https://canvas-lb.tubitv.com/opts/Zik2eqYGYREPrg==/89a6a8f1-0865-4f1f-9b85-44569d8847ee/CIAFEOgCOgUxLjEuOQ==",
+      "sha256": "d7aa0a5fa8d62a8e5c898c94c61ca007384414b6bc7f109838f414b1d494f646",
+      "view": "正面",
+      "variant": null,
+      "notes": "正面，脚部出画。束发，眼睛睁大，浅色围布覆盖双肩。夜景偏蓝。",
+      "status": "已验图，时间码待核",
+      "date": "2026-12-19",
+      "feet_visible": false,
+      "full_body": false,
+      "preview_sample": null
+    }
+  ]
 }

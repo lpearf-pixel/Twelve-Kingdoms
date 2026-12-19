@@ -59,6 +59,17 @@
       "source": "TV 限定 · Tubi",
       "url": "https://tubitv.com/tv-shows/556866/s01-e02-shadow-of-the-moon-sea-of-the-shadow-pt-2",
       "evidence": "tv"
+    },
+    {
+      "subject": "C038",
+      "object": "C057",
+      "subject_name": "杉本优香",
+      "object_name": "达姐",
+      "relation": "从后方抓住对方",
+      "period": "TV 第3集初遇，不能据此断定已知对方后续计划",
+      "source": "TV 03 · 分集配图，时间待核",
+      "url": "https://tubitv.com/tv-shows/556867/s01-e03-shadow-of-the-moon-sea-of-the-shadow-pt-3",
+      "evidence": "tv_preview"
     }
   ],
   "candidate_episodes": [
@@ -82,5 +93,39 @@
   "artbook_pages": "38",
   "turnaround": "未核齐",
   "missing": "同装全身正侧背核验",
-  "production_ready": false
+  "production_ready": false,
+  "episode_images": [
+    {
+      "id": "EP02-C038",
+      "episode": 2,
+      "time": null,
+      "source": "https://tubitv.com/tv-shows/556866/s01-e02-shadow-of-the-moon-sea-of-the-shadow-pt-2",
+      "image": "https://canvas-lb.tubitv.com/opts/RJUMjh72BRnE9w==/6ed9c4dc-9d79-4426-a38a-a79c287e0447/CIAFEOgCOgUxLjEuOQ==",
+      "sha256": "ddf21830a9464bf55df5fdf161b0092fe8e729075ddf539c53bede6ada9a5877",
+      "view": "斜正面",
+      "variant": null,
+      "notes": "斜正面，脚部出画。校服，黑短发、深色水手领和浅色双线，视线向侧下方。",
+      "status": "已验图，时间码待核",
+      "date": "2026-12-19",
+      "feet_visible": false,
+      "full_body": false,
+      "preview_sample": null
+    },
+    {
+      "id": "EP03-C038",
+      "episode": 3,
+      "time": null,
+      "source": "https://tubitv.com/tv-shows/556867/s01-e03-shadow-of-the-moon-sea-of-the-shadow-pt-3",
+      "image": "https://canvas-lb.tubitv.com/opts/1lNfjQEtj5s20A==/4c4e1934-73b0-41ad-846b-09beab57ea7a/CIAFEOgCOgUxLjEuOQ==",
+      "sha256": "4537c1e4ff0b3e6860198185c0bfe560be700ae237e3f42404e80079fdabc65a",
+      "view": "斜正面",
+      "variant": null,
+      "notes": "斜正面，脚部出画。右后，短发外翻，皱眉，从背后抓住达姐，校服袖口有白线。",
+      "status": "已验图，时间码待核",
+      "date": "2026-12-19",
+      "feet_visible": false,
+      "full_body": false,
+      "preview_sample": null
+    }
+  ]
 }

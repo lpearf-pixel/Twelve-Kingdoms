@@ -1,8 +1,10 @@
 # 人物模型资产总览
 
+[33 张分集配图，涉及 12 人、35 条人物标注](episode-images.md)。外链配图单列，不计作带时间码截图或全身视图。
+
 [逐镜看图](stills.md) · [按人物筛选](../data/character-assets.csv) · [取色坐标](../data/character-colors.csv) · [画集查页](model-sheets.md)
 
-首批 51 人中 30 人已有正片截图。扩展后共 57 个角色，其中 32 个有截图，4 个仅有出版头像，21 个待核正片。包装群像不计入个人截图。每行的图片链接通往该角色的全部镜头。画集页码据[大阪展清单](https://yamadakawaraban.ninja-web.net/TVanimationTwelveKingdomsCharacterBlueprintList_osaka20240502.pdf)对照，供查阅纸本使用。未取得的页图不计入可用视角。
+首批 51 人中 30 人已有正片截图。扩展后共 58 个角色，其中 32 个有截图，4 个仅有出版头像，22 个待核正片。包装群像不计入个人截图。每行的图片链接通往该角色的全部镜头。画集页码据[大阪展清单](https://yamadakawaraban.ninja-web.net/TVanimationTwelveKingdomsCharacterBlueprintList_osaka20240502.pdf)对照，供查阅纸本使用。未取得的页图不计入可用视角。
 
 ![人物色卡](../assets/character-colors.svg)
 
@@ -94,4 +96,5 @@
 |[**班渠**](stills.md#班渠)<br>待截图|兽形<br>优先查第 2、27、33 集|页码待核<br>待补首张可辨认正片图|
 |[**芥瑚**](stills.md#芥瑚)<br>待截图|兽形与面部<br>优先查第 1、2 集|40<br>待补首张可辨认正片图|
 |[**骠骑**](stills.md#骠骑)<br>待截图|头部和兽身轮廓<br>优先查第 1、2、29 集|40<br>待补首张可辨认正片图|
-|[**达姐**](stills.md#达姐)<br>待截图|旅装与随身物品<br>优先查第 3、4 集|旧版月之影上169<br>待补首张可辨认正片图|
+|[**达姐**](stills.md#达姐)<br>[第 3 集配图](../characters/C057/)，待截图|旅装与随身物品<br>优先查第 3、4 集|旧版月之影上169<br>待补首张可辨认正片图|
+|[**佳花**](stills.md#佳花)<br>待截图|芳国王宫，查第 23 集|人物位置待核|

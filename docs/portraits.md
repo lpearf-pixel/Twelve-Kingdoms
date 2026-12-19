@@ -1,5 +1,11 @@
 # 人物定装与造型参考
 
+[33 张分集配图，涉及 12 人、35 条人物标注](episode-images.md)。外链配图单列，不计作带时间码截图或全身视图。
+
+|达姐与杉本 · 第 3 集|阳子早期行旅 · 第 5 集|幼年泰麒 · 第 18 集|
+|---|---|---|
+|[![第 3 集](https://canvas-lb.tubitv.com/opts/1lNfjQEtj5s20A==/4c4e1934-73b0-41ad-846b-09beab57ea7a/CIAFEOgCOgUxLjEuOQ==)](https://tubitv.com/tv-shows/556867/s01-e03-shadow-of-the-moon-sea-of-the-shadow-pt-3)|[![第 5 集](https://canvas-lb.tubitv.com/opts/3q79MHIwe96Vsg==/e696d86b-c7ed-48b5-a84e-47b6381c4896/CIAFEOgCOgUxLjEuOQ==)](https://tubitv.com/tv-shows/556869/s01-e05-shadow-of-the-moon-sea-of-the-shadow-pt-5)|[![第 18 集](https://canvas-lb.tubitv.com/opts/p0ZhE-yyh0tDrg==/37089510-da0a-4e3b-94c4-161fc2667386/CIAFEOgCOgUxLjEuOQ==)](https://tubitv.com/tv-shows/556882/s01-e18-sea-of-the-wind-shore-of-the-labyrinth-pt-4)|
+
 [**按人物查看正片截图及待补人员**](stills.md) · [角色与候选集](../data/characters.csv) · [镜头数据](../data/tv-frames.csv)
 
 |阳子 · 行旅全身 06 集 21:34|阳子 · 初敕朝服 39 集 22:56，遮足|供麒与珠晶 · 背面 28 集 17:36|

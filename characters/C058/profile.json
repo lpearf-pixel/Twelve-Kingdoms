@@ -1,0 +1,44 @@
+{
+  "schema": 1,
+  "id": "C058",
+  "name": "佳花",
+  "aliases": [],
+  "group": "其他国家与使令",
+  "role": "芳国王室人物，亲属关系待核原文",
+  "focus": "发髻、衣领与王宫同框",
+  "variants": [],
+  "frames": [],
+  "colors": [],
+  "publications": [],
+  "relations": [
+    {
+      "subject": "C058",
+      "object": "C005",
+      "subject_name": "佳花",
+      "object_name": "祥琼",
+      "relation": "母亲（待核原文）",
+      "period": "芳国王宫，未核知情范围",
+      "source": "二手人物资料，待核原文",
+      "url": "https://renote.net/articles/9630/page/10",
+      "evidence": "provisional"
+    },
+    {
+      "subject": "C058",
+      "object": "C042",
+      "subject_name": "佳花",
+      "object_name": "仲鞑",
+      "relation": "妻子（待核原文）",
+      "period": "芳国在位期",
+      "source": "二手人物资料，待核原文",
+      "url": "https://renote.net/articles/9630/page/10",
+      "evidence": "provisional"
+    }
+  ],
+  "candidate_episodes": [
+    23
+  ],
+  "artbook_pages": "",
+  "turnaround": "未核齐",
+  "missing": "首张可辨认正片图，核第23集右侧人物",
+  "production_ready": false
+}

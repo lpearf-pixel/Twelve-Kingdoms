@@ -655,5 +655,188 @@
   "artbook_pages": "校服29、30ab，袍31，武装45",
   "turnaround": "未核齐",
   "missing": "行旅装严格侧背、初敕朝服含鞋站姿与侧背",
-  "production_ready": false
+  "production_ready": false,
+  "episode_images": [
+    {
+      "id": "EP01-C001",
+      "episode": 1,
+      "time": null,
+      "source": "https://tubitv.com/tv-shows/556865/s01-e01-shadow-of-the-moon-sea-of-the-shadow-pt-1",
+      "image": "https://canvas-lb.tubitv.com/opts/a-4MqGNzmR_wfA==/077f3ab8-6005-42f9-ab2e-bdee8f5c0ee3/CIAFEOgCOgUxLjEuOQ==",
+      "sha256": "645954f5bcecf52df8e2b7808e16aae9a4651eef0177951f3e645ca866fb3d48",
+      "view": "正面偏转",
+      "variant": null,
+      "notes": "正面偏转，脚部出画。蓬莱，粉色上衣、白尖领，头顶裁切。不能据此补校服裙装。",
+      "status": "已验图，时间码待核",
+      "date": "2026-12-19",
+      "feet_visible": false,
+      "full_body": false,
+      "preview_sample": null
+    },
+    {
+      "id": "EP04-C001",
+      "episode": 4,
+      "time": null,
+      "source": "https://tubitv.com/tv-shows/556868/s01-e04-shadow-of-the-moon-sea-of-the-shadow-pt-4",
+      "image": "https://canvas-lb.tubitv.com/opts/d1GbvRjwBjGOfQ==/4e0ae01c-8df9-4b41-ab99-70a783d46ad2/CIAFEOgCOgUxLjEuOQ==",
+      "sha256": "54b79087c0493ea961b602f225507d494cbdee08f94e7efdd58fcd36abc6dcaf",
+      "view": "斜正面",
+      "variant": null,
+      "notes": "斜正面，脚部出画。渡海早期，散发、浅色颈布、粉红外衣，深色斜缘。与灰紫行旅装分开。",
+      "status": "已验图，时间码待核",
+      "date": "2026-12-19",
+      "feet_visible": false,
+      "full_body": false,
+      "preview_sample": {
+        "part": "外衣",
+        "xy": [
+          495,
+          300
+        ],
+        "hex": "#B85454"
+      }
+    },
+    {
+      "id": "EP05-C001",
+      "episode": 5,
+      "time": null,
+      "source": "https://tubitv.com/tv-shows/556869/s01-e05-shadow-of-the-moon-sea-of-the-shadow-pt-5",
+      "image": "https://canvas-lb.tubitv.com/opts/3q79MHIwe96Vsg==/e696d86b-c7ed-48b5-a84e-47b6381c4896/CIAFEOgCOgUxLjEuOQ==",
+      "sha256": "41fc99fab57b134db28c9ac16e5702aeeebb0deff8aa3d483e6cec56053bf2f4",
+      "view": "近正面",
+      "variant": null,
+      "notes": "近正面，脚部出画。渡海早期，粉色头巾遮发，颈侧有结，灰紫颈布与深红衣缘可辨。",
+      "status": "已验图，时间码待核",
+      "date": "2026-12-19",
+      "feet_visible": false,
+      "full_body": false,
+      "preview_sample": {
+        "part": "头巾",
+        "xy": [
+          315,
+          75
+        ],
+        "hex": "#CEA8B0"
+      }
+    },
+    {
+      "id": "EP06-C001",
+      "episode": 6,
+      "time": null,
+      "source": "https://tubitv.com/tv-shows/556870/s01-e06-shadow-of-the-moon-sea-of-the-shadow-pt-6",
+      "image": "https://canvas-lb.tubitv.com/opts/hp-k_XvC-l_6BA==/47e9972f-f4fe-4682-afe3-aac43f1f0866/CIAFEOgCOgUxLjEuOQ==",
+      "sha256": "dd184096ab5f4e864a2a1c3ed823f0a22b3f7a9a15416cb33762e84eb911aa13",
+      "view": "斜正面",
+      "variant": null,
+      "notes": "斜正面，脚部出画。渡海早期，长发散下，粉红衣身，眉头收紧。与同集后段束发灰衣分开。",
+      "status": "已验图，时间码待核",
+      "date": "2026-12-19",
+      "feet_visible": false,
+      "full_body": false,
+      "preview_sample": {
+        "part": "外衣",
+        "xy": [
+          392,
+          327
+        ],
+        "hex": "#B65D5E"
+      }
+    },
+    {
+      "id": "EP09-C001",
+      "episode": 9,
+      "time": null,
+      "source": "https://tubitv.com/tv-shows/556873/s01-e09-shadow-of-the-moon-sea-of-the-shadow-pt-9",
+      "image": "https://canvas-lb.tubitv.com/opts/ev6whMf2t4leTQ==/00592504-a793-4f2d-8bfc-d524d5a4d14e/CIAFEOgCOgUxLjEuOQ==",
+      "sha256": "a578ec3ff7e83ac9036233549ddca490a46d35ce4e1c1063024177b8383d6d09",
+      "view": "正面",
+      "variant": null,
+      "notes": "正面，脚部出画。中间，红发高束，灰色立领，视线向前。腰下未见，整套服装待比对。",
+      "status": "已验图，时间码待核",
+      "date": "2026-12-19",
+      "feet_visible": false,
+      "full_body": false,
+      "preview_sample": null
+    },
+    {
+      "id": "EP10-C001",
+      "episode": 10,
+      "time": null,
+      "source": "https://tubitv.com/tv-shows/556874/s01-e10-shadow-of-the-moon-sea-of-the-shadow-pt-10",
+      "image": "https://canvas-lb.tubitv.com/opts/8BL1GvNLI4r7Rw==/8270898c-21ff-41c2-a251-24464b50e8e3/CIAFEOgCOgUxLjEuOQ==",
+      "sha256": "e0b23185c2e44d6d6acfb8bbe21b7837ab2dfcc7ed44951eabe6f012bbf9ee9a",
+      "view": "正面特写",
+      "variant": null,
+      "notes": "正面特写，脚部出画。红色刘海，紧眉，面部一侧有强阴影，不能定衣色。",
+      "status": "已验图，时间码待核",
+      "date": "2026-12-19",
+      "feet_visible": false,
+      "full_body": false,
+      "preview_sample": null
+    },
+    {
+      "id": "EP14-C001",
+      "episode": 14,
+      "time": null,
+      "source": "https://tubitv.com/tv-shows/556878/s01-e14-shadow-of-the-moon-sea-of-the-shadow-chapter-of-recollection",
+      "image": "https://canvas-lb.tubitv.com/opts/ae-3zc8slVAXcw==/79b1f3ce-4ad8-41dc-8953-3fe008ba63ec/CIAFEOgCOgUxLjEuOQ==",
+      "sha256": "32fc698d9ffc4825eacf3110519558ab5dbb7a26ed1093fb098857f281168a36",
+      "view": "正面",
+      "variant": null,
+      "notes": "正面，脚部出画。金色领缘、黑色内领，侧发收拢。不能归为第39集初敕或第40集冠服。",
+      "status": "已验图，时间码待核",
+      "date": "2026-12-19",
+      "feet_visible": false,
+      "full_body": false,
+      "preview_sample": null
+    },
+    {
+      "id": "EP25-C001",
+      "episode": 25,
+      "time": null,
+      "source": "https://tubitv.com/tv-shows/556889/s01-e25-a-great-distance-in-the-wind-the-sky-at-dawn-pt-3",
+      "image": "https://canvas-lb.tubitv.com/opts/lnAkRJFrjXQqCg==/31f66e09-519e-4e47-b02c-67f2495e2c58/CIAFEOgCOgUxLjEuOQ==",
+      "sha256": "b69412bba7dc8fa97d6e29c69e2db7482b23d86b4f7f930cf03c7ebcea0ce79a",
+      "view": "斜正面",
+      "variant": null,
+      "notes": "斜正面，脚部出画。庆国，红发向后收拢，深色立领，眼周逆光。不据局部指定礼服。",
+      "status": "已验图，时间码待核",
+      "date": "2026-12-19",
+      "feet_visible": false,
+      "full_body": false,
+      "preview_sample": null
+    },
+    {
+      "id": "EP36-C001",
+      "episode": 36,
+      "time": null,
+      "source": "https://tubitv.com/tv-shows/556900/s01-e36-a-great-distance-in-the-wind-the-sky-at-dawn-pt-13",
+      "image": "https://canvas-lb.tubitv.com/opts/hR19wmaGiniUXw==/6f2a8afc-7d06-429c-b70f-522fa6435f5c/CIAFEOgCOgUxLjEuOQ==",
+      "sha256": "d0b4a09958f304b559f42baac623daaad992f15c1c87be402a8bd4aaaef1720e",
+      "view": "回头斜面",
+      "variant": null,
+      "notes": "回头斜面，脚部出画。庆国，束发，肩后露出剑柄，眉压低。头部转向不能作身体侧视。",
+      "status": "已验图，时间码待核",
+      "date": "2026-12-19",
+      "feet_visible": false,
+      "full_body": false,
+      "preview_sample": null
+    },
+    {
+      "id": "EP39-C001",
+      "episode": 39,
+      "time": null,
+      "source": "https://tubitv.com/tv-shows/556903/s01-e39-a-great-distance-in-the-wind-the-sky-at-dawn-the-final-chapter",
+      "image": "https://canvas-lb.tubitv.com/opts/bLIK1C4Yfr6nqw==/6a32b92d-8a95-4456-a521-7fea0d3d8537/CIAFEOgCOgUxLjEuOQ==",
+      "sha256": "7bbdb97c9ede4ebd59ed5c6acdb608292a99cb0f0dab0e01b7b5311331599baa",
+      "view": "斜正面",
+      "variant": null,
+      "notes": "斜正面，脚部出画。庆国户外，红色高马尾、灰绿高领和深色衣缘。与宣读初敕的礼服分开。",
+      "status": "已验图，时间码待核",
+      "date": "2026-12-19",
+      "feet_visible": false,
+      "full_body": false,
+      "preview_sample": null
+    }
+  ]
 }

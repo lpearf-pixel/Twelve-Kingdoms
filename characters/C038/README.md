@@ -14,11 +14,23 @@
 
 - [杉本优香](../C038/) → [中岛阳子](../C001/)　同学，被卷入渡海 · 电视版第2集　[TV 限定 · Tubi](https://tubitv.com/tv-shows/556866/s01-e02-shadow-of-the-moon-sea-of-the-shadow-pt-2)
 
+- [杉本优香](../C038/) → [达姐](../C057/)　从后方抓住对方 · TV 第3集初遇，不能据此断定已知对方后续计划　[TV 03 · 分集配图，时间待核](https://tubitv.com/tv-shows/556867/s01-e03-shadow-of-the-moon-sea-of-the-shadow-pt-3)
+
 ## 其余电视画面
 
 ![第 1 集 19:02 · 斜背上身](../../assets/stills/ep01/19-02.jpg)
 
 [第 1 集 19:02 · 斜背上身](https://tubitv.com/tv-shows/556865/s01-e01-shadow-of-the-moon-sea-of-the-shadow-pt-1) · TV01-05 · 阶段待核　左侧齐颈短发，水手服后领有白线
+
+## [分集配图](../../docs/episode-images.md) · Tubi 外链，时间码待核
+
+[![第 2 集 · EP02-C038](https://canvas-lb.tubitv.com/opts/RJUMjh72BRnE9w==/6ed9c4dc-9d79-4426-a38a-a79c287e0447/CIAFEOgCOgUxLjEuOQ==)](https://tubitv.com/tv-shows/556866/s01-e02-shadow-of-the-moon-sea-of-the-shadow-pt-2)
+
+第 2 集 · EP02-C038　斜正面，脚部出画。校服，黑短发、深色水手领和浅色双线，视线向侧下方。
+
+[![第 3 集 · EP03-C038](https://canvas-lb.tubitv.com/opts/1lNfjQEtj5s20A==/4c4e1934-73b0-41ad-846b-09beab57ea7a/CIAFEOgCOgUxLjEuOQ==)](https://tubitv.com/tv-shows/556867/s01-e03-shadow-of-the-moon-sea-of-the-shadow-pt-3)
+
+第 3 集 · EP03-C038　斜正面，脚部出画。右后，短发外翻，皱眉，从背后抓住达姐，校服袖口有白线。
 
 ## 出版图与辅助线索 · 外链可能失效
 
