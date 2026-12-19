@@ -50,18 +50,22 @@
 
 ## [人物模型资产总览](docs/character-assets.md)
 
-61 个角色中 32 个已有电视动画截图。按角色查图、服装、表情、画集页码与实测配色。完整三视图仍待核验。
+[![新潮版下卷封面](https://www.shinchosha.co.jp/12kokuki/img/common/book/124053/pc_book.png)](https://www.shinchosha.co.jp/book/124053/)
+
+[舒荣 · 出版群像](characters/C063/) 与 [予王舒觉](characters/C062/) 分档。另见 [壁落人](characters/C064/) 的设定画查页。三人均待正片截图。
+
+64 个角色中 32 个已有电视动画截图。按角色查图、服装、表情、画集页码与实测配色。完整三视图仍待核验。
 
 ## [按人物查截图与缺图清单](docs/stills.md)
 
-[61 个角色档案与候选集](data/characters.csv) · [按时间查画面](data/tv-frames.csv)
+[64 个角色档案与候选集](data/characters.csv) · [按时间查画面](data/tv-frames.csv)
 
 |分组|已收录截图|待补图或核对片源|
 |---|---|---|
-|庆国及庆国相关人物|[中岛阳子](docs/stills.md#中岛阳子) · [景麒](docs/stills.md#景麒) · [乐俊](docs/stills.md#乐俊) · [大木铃](docs/stills.md#大木铃) · [祥琼](docs/stills.md#祥琼) · [清秀](docs/stills.md#清秀) · [桓魋](docs/stills.md#桓魋) · [虎啸](docs/stills.md#虎啸) · [夕晖](docs/stills.md#夕晖) · [远甫](docs/stills.md#远甫)|浩瀚、[兰玉](characters/C012/)、[桂桂](characters/C013/)、[升纮](characters/C014/)、[呀峰](characters/C015/)、靖共|
+|庆国及庆国相关人物|[中岛阳子](docs/stills.md#中岛阳子) · [景麒](docs/stills.md#景麒) · [乐俊](docs/stills.md#乐俊) · [大木铃](docs/stills.md#大木铃) · [祥琼](docs/stills.md#祥琼) · [清秀](docs/stills.md#清秀) · [桓魋](docs/stills.md#桓魋) · [虎啸](docs/stills.md#虎啸) · [夕晖](docs/stills.md#夕晖) · [远甫](docs/stills.md#远甫)|浩瀚、[兰玉](characters/C012/)、[桂桂](characters/C013/)、[升纮](characters/C014/)、[呀峰](characters/C015/)、靖共、[舒觉](characters/C062/)、[舒荣](characters/C063/)（出版群像）|
 |恭国与升山|[珠晶](docs/stills.md#珠晶) · [供麒](docs/stills.md#供麒)|顽丘、利广|
 |戴国与蓬山|[泰麒](docs/stills.md#泰麒) · [骁宗](docs/stills.md#骁宗) · [李斋](docs/stills.md#李斋) · [白汕子](docs/stills.md#白汕子) · [蓉可](docs/stills.md#蓉可) · [傲滥](docs/stills.md#傲滥)|祯卫、玉叶、阿选|
-|雁国|[尚隆](docs/stills.md#尚隆) · [六太](docs/stills.md#六太) · [朱衡](docs/stills.md#朱衡) · [帷湍](docs/stills.md#帷湍) · [成笙](docs/stills.md#成笙) · [更夜](docs/stills.md#更夜) · [天犬](docs/stills.md#天犬)|[斡由](characters/C036/)、[骊媚](characters/C037/)、[铭心](characters/C060/)、[元魁](characters/C061/)|
+|雁国|[尚隆](docs/stills.md#尚隆) · [六太](docs/stills.md#六太) · [朱衡](docs/stills.md#朱衡) · [帷湍](docs/stills.md#帷湍) · [成笙](docs/stills.md#成笙) · [更夜](docs/stills.md#更夜) · [天犬](docs/stills.md#天犬)|[斡由](characters/C036/)、[骊媚](characters/C037/)、[铭心](characters/C060/)、[元魁](characters/C061/)、[壁落人](characters/C064/)|
 |蓬莱|[杉本优香](docs/stills.md#杉本优香) · [浅野郁也](docs/stills.md#浅野郁也) · [渡边老师](docs/stills.md#渡边老师)|广濑、中岛正志、中岛律子|
 |其他国家与使令|[月溪](docs/stills.md#月溪) · [仲鞑](docs/stills.md#仲鞑) · [梨耀](docs/stills.md#梨耀) · [采王](docs/stills.md#采王)|峰麟、采麒、塙王、[塙麟](characters/C048/)（有配图）、[苍猿](characters/C049/)、班渠、[芥瑚](characters/C051/)（有配图）、骠骑、[达姐](characters/C057/)（有配图）、[佳花](characters/C058/)、[廉麟](characters/C059/)|
 

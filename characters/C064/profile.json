@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "C064",
+  "name": "壁落人",
+  "aliases": [],
+  "group": "雁国",
+  "role": "阳子到雁国后登场的角色",
+  "focus": "正背轮廓与表情",
+  "variants": [],
+  "frames": [],
+  "colors": [],
+  "publications": [],
+  "relations": [],
+  "candidate_episodes": [
+    9,
+    10,
+    12,
+    14
+  ],
+  "artbook_pages": "58a 全身及背面，58b 六种表情",
+  "turnaround": "未核齐",
+  "missing": "首张可辨认正片图",
+  "production_ready": false
+}

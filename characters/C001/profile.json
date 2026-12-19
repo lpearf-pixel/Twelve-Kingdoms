@@ -433,6 +433,24 @@
         331
       ],
       "frame": "Y3902"
+    },
+    {
+      "part": "剑柄包布",
+      "hex": "#7B7F79",
+      "xy": [
+        186,
+        143
+      ],
+      "frame": "Y0602"
+    },
+    {
+      "part": "束发饰",
+      "hex": "#897F5A",
+      "xy": [
+        555,
+        26
+      ],
+      "frame": "Y3902"
     }
   ],
   "publications": [
@@ -1284,6 +1302,12 @@
       "url": "https://www.hulu.jp/watch/60740282",
       "kind": "行动",
       "notes": "与景麒前往明郭调查和州情况。此时不能预设她已经掌握第39集的幕后线索。"
+    },
+    {
+      "source": "TV《月之影 影之海》篇 · d动画商城剧情简介",
+      "url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=11296",
+      "kind": "知情时点",
+      "notes": "篇末已知塙王扶立舒荣的动机。不能据此推定初到异界时已经知情。"
     }
   ]
 }

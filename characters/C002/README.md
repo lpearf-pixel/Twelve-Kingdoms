@@ -28,6 +28,8 @@
 
 - [骠骑](../C056/) → [景麒](../C002/)　使令 · 庆国 · 待逐章确认　[待逐章复核 · 项目工作表](https://raw.githubusercontent.com/lpearf-pixel/Twelve-Kingdoms/main/data/characters.csv)
 
+- [舒荣](../C063/) → [景麒](../C002/)　拘禁景麒 · TV《月之影 影之海》篇，景麒获救前　[TV《月之影 影之海》篇 · d动画商城剧情简介](https://animestore.docomo.ne.jp/animestore/ci_pc?workId=11296)
+
 ## 镜头色样
 
 ![镜头色值与坐标](colors.svg)

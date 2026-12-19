@@ -1,0 +1,29 @@
+{
+  "schema": 1,
+  "id": "C062",
+  "name": "舒觉",
+  "aliases": [
+    "舒覚",
+    "予王舒覚",
+    "予王舒觉",
+    "予王"
+  ],
+  "group": "庆国及庆国相关人物",
+  "role": "庆国予王",
+  "focus": "回忆与在位造型分辨",
+  "variants": [],
+  "frames": [],
+  "colors": [],
+  "publications": [],
+  "relations": [],
+  "candidate_episodes": [
+    12,
+    14,
+    17,
+    20
+  ],
+  "artbook_pages": "",
+  "turnaround": "未核齐",
+  "missing": "首张可辨认正片图",
+  "production_ready": false
+}

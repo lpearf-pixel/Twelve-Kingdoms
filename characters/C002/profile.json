@@ -224,6 +224,17 @@
       "source": "待逐章复核 · 项目工作表",
       "url": "https://raw.githubusercontent.com/lpearf-pixel/Twelve-Kingdoms/main/data/characters.csv",
       "evidence": "provisional"
+    },
+    {
+      "subject": "C063",
+      "object": "C002",
+      "subject_name": "舒荣",
+      "object_name": "景麒",
+      "relation": "拘禁景麒",
+      "period": "TV《月之影 影之海》篇，景麒获救前",
+      "source": "TV《月之影 影之海》篇 · d动画商城剧情简介",
+      "url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=11296",
+      "evidence": "tv_synopsis"
     }
   ],
   "candidate_episodes": [

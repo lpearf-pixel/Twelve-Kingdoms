@@ -62,6 +62,12 @@
 
 [两人的分版本记录与书页定位](tonan.md) · [立牌系列介绍](https://note.com/shincho_shop/n/n9ae528d125b1)
 
+## 《月之影 影之海》下卷封面
+
+[![舒荣所在的下卷群像](https://www.shinchosha.co.jp/12kokuki/img/common/book/124053/pc_book.png)](https://www.shinchosha.co.jp/book/124053/)
+
+**BOOK2L-C063** · [姬路展目 17](https://yamadakawaraban.ninja-web.net/event2025_12himeji_Episode_Novel_TwelveKingdoms_Illustration.pdf#page=1) · 展目 17 列阳子、景麒、舒荣。封面下方可见横卧人物的黑发、浅色衣层与红带，题字遮挡，鞋履不可辨。仅作出版群像参考，不能提取独立站姿或 TV 配色。
+
 ## 人物头像
 
 按新潮社的作品页分组。P 编号对应人物与作品，同图在不同作品中出现时保留各自索引。24 条记录共 21 张不同的头像。仅供比对局部特征。

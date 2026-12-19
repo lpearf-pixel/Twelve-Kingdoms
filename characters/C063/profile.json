@@ -1,0 +1,59 @@
+{
+  "schema": 1,
+  "id": "C063",
+  "name": "舒荣",
+  "aliases": [
+    "舒栄",
+    "偽王舒栄",
+    "伪王舒荣"
+  ],
+  "group": "庆国及庆国相关人物",
+  "role": "庆国伪王",
+  "focus": "衣结、耳饰与全身站姿",
+  "variants": [],
+  "frames": [],
+  "colors": [],
+  "publications": [
+    {
+      "id": "BOOK2L-C063",
+      "work": "月の影 影の海〔下〕",
+      "type": "新潮文库下卷封面",
+      "notes": "展目 17 列阳子、景麒、舒荣。封面下方可见横卧人物的黑发、浅色衣层与红带，题字遮挡，鞋履不可辨。仅作出版群像参考，不能提取独立站姿或 TV 配色。",
+      "source": "https://www.shinchosha.co.jp/book/124053/",
+      "image": "https://www.shinchosha.co.jp/12kokuki/img/common/book/124053/pc_book.png",
+      "status": "出版群像，已看缩略图",
+      "date": "2026-12-19"
+    }
+  ],
+  "relations": [
+    {
+      "subject": "C047",
+      "object": "C063",
+      "subject_name": "塙王",
+      "object_name": "舒荣",
+      "relation": "扶立为庆国伪王",
+      "period": "TV《月之影 影之海》篇，阳子夺回景麒前",
+      "source": "TV《月之影 影之海》篇 · d动画商城剧情简介",
+      "url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=11296",
+      "evidence": "tv_synopsis"
+    },
+    {
+      "subject": "C063",
+      "object": "C002",
+      "subject_name": "舒荣",
+      "object_name": "景麒",
+      "relation": "拘禁景麒",
+      "period": "TV《月之影 影之海》篇，景麒获救前",
+      "source": "TV《月之影 影之海》篇 · d动画商城剧情简介",
+      "url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=11296",
+      "evidence": "tv_synopsis"
+    }
+  ],
+  "candidate_episodes": [
+    13
+  ],
+  "artbook_pages": "56a 全身及衣结，56b 表情及耳饰",
+  "turnaround": "未核齐",
+  "missing": "首张可辨认正片图",
+  "production_ready": false
+}

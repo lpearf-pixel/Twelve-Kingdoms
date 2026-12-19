@@ -62,6 +62,8 @@
 
 **行动** · [TV 第33集 · Hulu 日本分集简介](https://www.hulu.jp/watch/60740282)　与景麒前往明郭调查和州情况。此时不能预设她已经掌握第39集的幕后线索。
 
+**知情时点** · [TV《月之影 影之海》篇 · d动画商城剧情简介](https://animestore.docomo.ne.jp/animestore/ci_pc?workId=11296)　篇末已知塙王扶立舒荣的动机。不能据此推定初到异界时已经知情。
+
 ## 镜头色样
 
 ![镜头色值与坐标](colors.svg)
