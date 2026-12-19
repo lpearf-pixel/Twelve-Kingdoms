@@ -8,7 +8,14 @@
   "group": "庆国及庆国相关人物",
   "role": "里家人物",
   "focus": "里家日常衣着",
-  "variants": [],
+  "variants": [
+    {
+      "id": "daily",
+      "title": "里家日常装",
+      "note": "粉色交领外衣、深色围幅和浅色褶裙。",
+      "frame_ids": []
+    }
+  ],
   "frames": [],
   "colors": [],
   "publications": [],
@@ -43,7 +50,7 @@
   "design_references": [
     {
       "id": "AC14536",
-      "variant": null,
+      "variant": "daily",
       "view": "斜正",
       "feet_visible": true,
       "foot_note": "见鞋",
@@ -60,8 +67,7 @@
       "evidence": "third_party",
       "official_color": false,
       "turnaround_verified": false,
-      "project_approved": false,
-      "review_question": "兰玉的粉衣与深色围幅是否可作为里家日常装？"
+      "project_approved": true
     }
   ]
 }

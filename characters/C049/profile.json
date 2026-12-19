@@ -8,7 +8,14 @@
   "group": "其他国家与使令",
   "role": "与水禺刀相关的幻象",
   "focus": "面部与体态",
-  "variants": [],
+  "variants": [
+    {
+      "id": "blue",
+      "title": "蓝衣形态",
+      "note": "蓝灰乱发、蓝衣、白束带与赤足。其他形态另核。",
+      "frame_ids": []
+    }
+  ],
   "frames": [],
   "colors": [],
   "publications": [
@@ -43,7 +50,7 @@
   "design_references": [
     {
       "id": "AC14523",
-      "variant": null,
+      "variant": "blue",
       "view": "正面",
       "feet_visible": true,
       "foot_note": "裸足",
@@ -60,8 +67,7 @@
       "evidence": "third_party",
       "official_color": false,
       "turnaround_verified": false,
-      "project_approved": false,
-      "review_question": "苍猿的蓝灰乱发、蓝衣与赤足是否可作这套外形的参考？其他形态另核。"
+      "project_approved": true
     }
   ]
 }

@@ -6,7 +6,14 @@
   "group": "庆国及庆国相关人物",
   "role": "和州侯",
   "focus": "官服",
-  "variants": [],
+  "variants": [
+    {
+      "id": "official",
+      "title": "和州侯官服",
+      "note": "发髻、短须和深青宽袍，鞋被遮挡。",
+      "frame_ids": []
+    }
+  ],
   "frames": [],
   "colors": [],
   "publications": [],
@@ -22,7 +29,7 @@
   "design_references": [
     {
       "id": "AC14526",
-      "variant": null,
+      "variant": "official",
       "view": "近正面",
       "feet_visible": false,
       "foot_note": "遮足",
@@ -39,8 +46,7 @@
       "evidence": "third_party",
       "official_color": false,
       "turnaround_verified": false,
-      "project_approved": false,
-      "review_question": "呀峰的发髻、短须和深青宽袍是否可作官服参考？鞋被遮挡。"
+      "project_approved": true
     }
   ]
 }

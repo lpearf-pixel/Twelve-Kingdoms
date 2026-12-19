@@ -8,6 +8,10 @@
 
 暂无电视截图。候选集号仅作检索线索。
 
+## 剧情阶段与造型判断（含剧透）
+
+**元州时期** `yuan`　赤褐外袖、金色肩饰和深紫前幅，鞋被遮挡。　暂无已归类镜头
+
 ## 人物关系与发生时点
 
 - [斡由](../C036/) → [尚隆](../C030/)　起兵反叛 · 元州之乱　[东之海神 西之沧海](https://www.shinchosha.co.jp/12kokuki/series/4.html)
@@ -20,9 +24,9 @@
 
 ## [第三方造型参考](../../docs/design-references.md) · 原稿及官方颜色待核
 
-[![AC14524 · 近正面 · 遮足 · 待逐图确认，暂不采纳](https://ami.animecharactersdatabase.com/images/TwelveKingdoms/Atsuyu_thumb.jpg)](https://www.animecharactersdatabase.com/characters.php?id=14524)
+[![AC14524 · 近正面 · 遮足 · 项目已采纳（yuan）](https://ami.animecharactersdatabase.com/images/TwelveKingdoms/Atsuyu_thumb.jpg)](https://www.animecharactersdatabase.com/characters.php?id=14524)
 
-AC14524 · 近正面 · 遮足 · 待逐图确认，暂不采纳　赤褐宽袖，金色肩部纹饰，深紫前幅和白色褶摆。
+AC14524 · 近正面 · 遮足 · 项目已采纳（yuan）　赤褐宽袖，金色肩部纹饰，深紫前幅和白色褶摆。
 
 ## 出版图与辅助线索 · 外链可能失效
 

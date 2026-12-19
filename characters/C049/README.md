@@ -8,13 +8,17 @@
 
 暂无电视截图。候选集号仅作检索线索。
 
+## 剧情阶段与造型判断（含剧透）
+
+**蓝衣形态** `blue`　蓝灰乱发、蓝衣、白束带与赤足。其他形态另核。　暂无已归类镜头
+
 人物关系待核，空表不代表没有交集。
 
 ## [第三方造型参考](../../docs/design-references.md) · 原稿及官方颜色待核
 
-[![AC14523 · 正面 · 裸足 · 待逐图确认，暂不采纳](https://ami.animecharactersdatabase.com/images/TwelveKingdoms/Aozaru_thumb.jpg)](https://www.animecharactersdatabase.com/characters.php?id=14523)
+[![AC14523 · 正面 · 裸足 · 项目已采纳（blue）](https://ami.animecharactersdatabase.com/images/TwelveKingdoms/Aozaru_thumb.jpg)](https://www.animecharactersdatabase.com/characters.php?id=14523)
 
-AC14523 · 正面 · 裸足 · 待逐图确认，暂不采纳　蓝灰乱发，蓝衣白束带，手足外露。
+AC14523 · 正面 · 裸足 · 项目已采纳（blue）　蓝灰乱发，蓝衣白束带，手足外露。
 
 ## 出版图与辅助线索 · 外链可能失效
 

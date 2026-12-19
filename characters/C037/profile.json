@@ -8,7 +8,14 @@
   "group": "雁国",
   "role": "雁国女性角色",
   "focus": "发饰与额饰",
-  "variants": [],
+  "variants": [
+    {
+      "id": "human",
+      "title": "人形",
+      "note": "高髻、紫红宽袖与浅色披帛，鞋被遮挡。",
+      "frame_ids": []
+    }
+  ],
   "frames": [],
   "colors": [],
   "publications": [],
@@ -25,7 +32,7 @@
   "design_references": [
     {
       "id": "AC14537",
-      "variant": null,
+      "variant": "human",
       "view": "正面",
       "feet_visible": false,
       "foot_note": "遮足",
@@ -42,8 +49,7 @@
       "evidence": "third_party",
       "official_color": false,
       "turnaround_verified": false,
-      "project_approved": false,
-      "review_question": "骊媚的高髻、紫红宽袖和浅色披帛是否可作人形参考？"
+      "project_approved": true
     }
   ]
 }
