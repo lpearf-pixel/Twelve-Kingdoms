@@ -6,7 +6,7 @@
 
 [逐镜看图](stills.md) · [按人物筛选](../data/character-assets.csv) · [取色坐标](../data/character-colors.csv) · [画集查页](model-sheets.md)
 
-首批 51 人中 30 人已有正片截图。扩展后共 64 个角色，其中 32 个有截图，4 个仅有出版头像，28 个待核正片。包装群像不计入个人截图。每行的图片链接通往该角色的全部镜头。画集页码据[大阪展清单](https://yamadakawaraban.ninja-web.net/TVanimationTwelveKingdomsCharacterBlueprintList_osaka20240502.pdf)对照，供查阅纸本使用。未取得的页图不计入可用视角。
+首批 51 人中 30 人已有正片截图。扩展后共 66 个角色，其中 32 个有截图，4 个先查出版资料，30 个有候选集待核正片。包装群像不计入个人截图。每行的图片链接通往该角色的全部镜头。画集页码据[大阪展清单](https://yamadakawaraban.ninja-web.net/TVanimationTwelveKingdomsCharacterBlueprintList_osaka20240502.pdf)对照，供查阅纸本使用。未取得的页图不计入可用视角。
 
 ![人物色卡](../assets/character-colors.svg)
 
@@ -53,15 +53,15 @@
 
 |人物与参考图|可见特征与版本|画集页码与待补项|
 |---|---|---|
-|[**泰麒**](stills.md#泰麒)<br>[![泰麒](../assets/stills/ep18/04-04.jpg)](stills.md#泰麒)<br>18 集 04:04|蓬莱学生、蓬山幼年和麒麟形态分别建档<br>右侧黑发、灰白交领和金色双扣，前景遮住腰部|高里要60、61，幼年62、63<br>待补同装全身正侧背核验|
+|[**泰麒**](stills.md#泰麒)<br>[![泰麒](../assets/stills/ep18/04-04.jpg)](stills.md#泰麒)<br>18 集 04:04|蓬莱学生、蓬山幼年、回戴和麒麟形态分别建档<br>右侧黑发、灰白交领和金色双扣，前景遮住腰部|高里要60、61，幼年62、63<br>待补同装全身正侧背核验|
 |[**骁宗**](stills.md#骁宗)<br>[![骁宗](../assets/stills/ep18/11-35.jpg)](stills.md#骁宗)<br>18 集 11:35|升山服、军装和王服<br>白发后束，两侧长鬓。青色内领外罩金边深袍|64、65<br>待补同装全身正侧背核验|
 |[**李斋**](stills.md#李斋)<br>[![李斋](../assets/stills/ep18/20-05.jpg)](stills.md#李斋)<br>18 集 20:05|升山装、骑装与铠甲<br>红棕长发，青领紫衣、金色扣饰与深红腰带|66、67<br>待补同装全身正侧背核验|
 |[**白汕子**](stills.md#白汕子)<br>[![白汕子](../assets/stills/ep18/04-04.jpg)](stills.md#白汕子)<br>18 集 04:04|白发、兽身、四足与尾部<br>左侧白色长发，左下可见豹纹兽身，四足未入画|页码待核<br>待补同装全身正侧背核验|
 |[**蓉可**](stills.md#蓉可)<br>[![蓉可](../assets/stills/ep18/11-45.jpg)](stills.md#蓉可)<br>18 集 11:45|双环髻、花饰与披帛<br>右侧双鬓粉花、齐刘海和碧色衣领|页码待核<br>待补同装全身正侧背核验|
 |[**祯卫**](stills.md#祯卫)<br>待截图|发髻、衣领与袖型<br>优先查第 11、15、16 集|70<br>待补首张可辨认正片图|
-|[**玉叶**](stills.md#玉叶)<br>待截图|冠饰与礼服<br>优先查第 3、5、7 集|71<br>待补首张可辨认正片图|
+|[**玉叶**](stills.md#玉叶)<br>待截图|碧霞玄君的冠饰与礼服<br>第 15、17、18、20、21 集|71a、71b<br>待补首张可辨认正片图|
 |[**傲滥**](stills.md#傲滥)<br>[正片](../assets/stills/ep19/11-01.jpg)|兽身轮廓<br>第 19 集 11:01，待查完整兽身|页码待核<br>泰麒降伏饕餮段，黑暗中一对大红眼与周边小眼。仅作局部参考，不能推断兽身外形。|
-|[**阿选**](stills.md#阿选)<br>[![阿选](https://www.shinchosha.co.jp/12kokuki/img/common/chara/chara_thumb_27.jpg)](stills.md#阿选)<br>出版头像|军装，优先查出版资料<br>眉眼与面部阴影|页码待核<br>待补全身出版图与动画出处|
+|[**阿选**](stills.md#阿选)<br>[![阿选](https://www.shinchosha.co.jp/12kokuki/img/common/book/124065/pc_book.png)](https://www.shinchosha.co.jp/12kokuki/series/10.html)|出版卷封，肩部可见，鞋未入画|白银卷四<br>待补军装全身与侧背|
 ## 雁国
 
 |人物与参考图|可见特征与版本|画集页码与待补项|
@@ -109,3 +109,5 @@
 |[**达姐**](stills.md#达姐)<br>[第 3 集配图](../characters/C057/)，待截图|旅装与随身物品<br>优先查第 3、4 集|旧版月之影上169<br>待补首张可辨认正片图|
 |[**佳花**](stills.md#佳花)<br>待截图|芳国王宫，查第 23 集|人物位置待核|
 |[**廉麟**](stills.md#廉麟)<br>待截图|人形、兽形与发饰|第 15 集待核|
+|[**卖糖玉叶**](stills.md#卖糖玉叶)<br>待截图|发饰、衣袖与糖艺道具<br>第 3、5、7、8、27、28 集|59，母女合列，未验图|
+|[**微真**](stills.md#微真)<br>待截图|发髻、衣领与母女同框<br>第 5、7、8、27、28 集|59，母女合列，未验图|

@@ -669,5 +669,16 @@
     "source": "TV《月之影 影之海》篇 · d动画商城剧情简介",
     "url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=11296",
     "evidence": "tv_synopsis"
+  },
+  {
+    "subject": "C066",
+    "object": "C065",
+    "subject_name": "微真",
+    "object_name": "卖糖玉叶",
+    "relation": "母亲",
+    "period": "TV 旅艺人一行，展目列母女，非蓬山碧霞玄君",
+    "source": "动画原案大阪展目 59 页",
+    "url": "https://yamadakawaraban.ninja-web.net/TVanimationTwelveKingdomsCharacterBlueprintList_osaka20240502.pdf#page=1",
+    "evidence": "catalog"
   }
 ]

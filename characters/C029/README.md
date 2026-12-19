@@ -4,7 +4,7 @@
 
 戴国将领　｜　戴国与蓬山　｜　检索名 阿選
 
-**0 张电视画面**　军装，优先查出版资料。画集查页 待查。待补 全身出版图与动画出处。
+**0 张电视画面**　军装，优先查出版资料。画集查页 白银卷4封面（青阳之曲 34）。待补 含鞋全身与军装侧背，动画出场待核。
 
 暂无电视截图。候选集号仅作检索线索。
 
@@ -17,5 +17,9 @@
 ![白銀の墟 玄の月 头像](https://www.shinchosha.co.jp/12kokuki/img/common/chara/chara_thumb_27.jpg)
 
 [P24 白銀の墟 玄の月 · 头像](https://www.shinchosha.co.jp/12kokuki/series/10.html)　眉眼与面部阴影 · [已查看](https://www.shinchosha.co.jp/12kokuki/img/common/chara/chara_thumb_27.jpg)
+
+![白銀の墟 玄の月（四） 新潮文库卷封](https://www.shinchosha.co.jp/12kokuki/img/common/book/124065/pc_book.png)
+
+[BOOK10V4-C029 白銀の墟 玄の月（四） · 新潮文库卷封](https://www.shinchosha.co.jp/12kokuki/series/10.html)　姬路展目 181。向画面右侧转头，深色长发、暗色肩部与棕金色衣缘。上身局部，未见鞋。 · [出版色，已核缩略图](https://www.shinchosha.co.jp/12kokuki/img/common/book/124065/pc_book.png)
 
 候选集号　待查

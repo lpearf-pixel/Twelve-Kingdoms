@@ -18,10 +18,15 @@ if args.variant:
     frames = [s for s in p['frames'] if s['variant']==args.variant and s['path']]
     designs = [s for s in p.get('design_references', [])
                if s.get('project_approved') and s['variant'] == args.variant]
+    publications = [s for s in p['publications'] if s.get('variant') == args.variant]
     keys = {s['id'] for s in frames}
     p = dict(id=cid, name=p['name'], variant=args.variant, frames=frames,
              colors=[c for c in p['colors'] if c['frame'] in keys],
              production_ready=False, status='partial' if keys or designs else 'missing')
+    if publications:
+        p['publications'] = publications
+        if not keys and not designs:
+            p['status'] = 'publication_only'
     if designs:
         p['design_references'] = designs
 print(json.dumps(p, ensure_ascii=False, indent=2))

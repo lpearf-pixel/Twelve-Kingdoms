@@ -77,6 +77,17 @@
       "date": "2026-12-19"
     },
     {
+      "id": "BOOK10V3-C023",
+      "work": "白銀の墟 玄の月（三）",
+      "type": "新潮文库卷封",
+      "notes": "姬路展目 174。面向画面左侧，褐发向右飘，浅色领缘。上身局部，未见鞋，不能判定完整甲胄。",
+      "source": "https://www.shinchosha.co.jp/12kokuki/series/10.html",
+      "image": "https://www.shinchosha.co.jp/12kokuki/img/common/book/124064/pc_book.png",
+      "status": "出版色，已核缩略图",
+      "date": "2026-12-20",
+      "variant": "return"
+    },
+    {
       "id": "BOOK9",
       "work": "黄昏之岸 晓之天",
       "type": "卷封",
@@ -114,7 +125,7 @@
     18,
     19
   ],
-  "artbook_pages": "66、67",
+  "artbook_pages": "66、67，白银卷3封面（青阳之曲 32）",
   "turnaround": "未核齐",
   "missing": "同装全身正侧背核验",
   "production_ready": false,

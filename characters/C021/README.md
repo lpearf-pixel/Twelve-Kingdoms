@@ -4,7 +4,7 @@
 
 戴国麒麟　｜　戴国与蓬山　｜　检索名 高里要
 
-**3 张电视画面**　蓬莱学生、蓬山幼年和麒麟形态分别建档。画集查页 高里要60、61，幼年62、63。待补 同装全身正侧背核验。
+**3 张电视画面**　蓬莱学生、蓬山幼年、回戴和麒麟形态分别建档。画集查页 高里要60、61，幼年62、63，白银卷1封面（青阳之曲 28）。待补 同装全身正侧背核验。
 
 ![第 18 集 04:04 · 幼年正面](../../assets/stills/ep18/04-04.jpg)
 
@@ -118,12 +118,12 @@ AC14550 · 正面 · 见鞋 · 项目已采纳（child）　蓬山幼年，黑�
 
 [BX2-C021 BOX2 外盒 · 发行方包装缩图](https://www.nbcuni.co.jp/rondorobe/anime/blu-ray/12kokuki/)　第118页群像。幼年泰麒居中，不能代作回戴造型。展目列名不保证每人都在商品图可见。 · [已核商品图，人物依展目](https://www.nbcuni.co.jp/rondorobe/anime/blu-ray/12kokuki/images/jacket2.png)
 
+![白銀の墟 玄の月（一） 新潮文库卷封](https://www.shinchosha.co.jp/12kokuki/img/common/book/124062/pc_book.png)
+
+[BOOK10 白銀の墟 玄の月（一） · 新潮文库卷封](https://www.shinchosha.co.jp/12kokuki/series/10.html)　姬路展目 160。回戴寻王。向画面左侧的侧脸，黑色长发向右飘，深色衣领。仅头肩，未见鞋。 · [出版色，已核缩略图](https://www.shinchosha.co.jp/12kokuki/img/common/book/124062/pc_book.png)
+
 ![风之海 迷宫之岸 卷封](https://www.shinchosha.co.jp/12kokuki/img/common/book/124054/pc_book.png)
 
 [BOOK3 风之海 迷宫之岸 · 卷封](https://www.shinchosha.co.jp/12kokuki/series/3.html)　作品整体用色，仅作篇章参考，不认定画中每个人的身份 · [外链](https://www.shinchosha.co.jp/12kokuki/img/common/book/124054/pc_book.png)
-
-![白银之墟 玄之月 卷封](https://www.shinchosha.co.jp/12kokuki/img/common/book/124062/pc_book.png)
-
-[BOOK10 白银之墟 玄之月 · 卷封](https://www.shinchosha.co.jp/12kokuki/series/10.html)　作品整体用色，仅作篇章参考，不认定画中每个人的身份 · [外链](https://www.shinchosha.co.jp/12kokuki/img/common/book/124062/pc_book.png)
 
 候选集号　13 15 16 17 18 19 20 21

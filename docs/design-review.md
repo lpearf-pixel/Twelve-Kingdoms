@@ -13,3 +13,12 @@
 |5 · [斡由](../characters/C036/)<br>AC14524|[![斡由](https://ami.animecharactersdatabase.com/images/TwelveKingdoms/Atsuyu_thumb.jpg)](https://www.animecharactersdatabase.com/characters.php?id=14524)|已采纳 · 元州时期。赤褐外袖、金色肩饰和深紫前幅，鞋被遮挡。|
 |6 · [骊媚](../characters/C037/)<br>AC14537|[![骊媚](https://ami.animecharactersdatabase.com/images/TwelveKingdoms/Ribi_thumb.jpg)](https://www.animecharactersdatabase.com/characters.php?id=14537)|已采纳 · 人形。高髻、紫红宽袖与浅色披帛，鞋被遮挡。|
 |7 · [苍猿](../characters/C049/)<br>AC14523|[![苍猿](https://ami.animecharactersdatabase.com/images/TwelveKingdoms/Aozaru_thumb.jpg)](https://www.animecharactersdatabase.com/characters.php?id=14523)|已采纳 · 蓝衣形态。蓝灰乱发、蓝衣、白束带与赤足。其他形态另核。|
+
+## 旅艺人母女待核
+
+[RENOTE 人物条目](https://renote.net/articles/9630/page/3) 标注图片来自 NeoApo。以下两图没有正片时间码，仅供辨认，不进已采纳造型、配色或截图统计。
+
+|候选编号|来源缩略图|待核内容|
+|---|---|---|
+|R065 · 卖糖玉叶|![候选少女](https://renote.net/files/blobs/proxy/eyJfcmFpbHMiOnsiZGF0YSI6MTAxMzcwLCJwdXIiOiJibG9iX2lkIn19--596a2010aee6dac8b46246c66fb36d8066eea62e/5ed2dc77846c2d9fd699f9c5e66efbbe.png)|双髻、额饰及红衣是否对应金田朋子配音的卖糖少女？署名「玉葉」另有同名角色。|
+|R066 · 微真|![候选微真](https://renote.net/files/blobs/proxy/eyJfcmFpbHMiOnsiZGF0YSI6MTIwMDI2LCJwdXIiOiJibG9iX2lkIn19--09907630080446cd610ad533ba843f2784d83b5f/3431167ddf627ee36e6f970ec9d31baf.png)|盘髻、浅色衣领的女性是否为微真？图中没有母女同框或场景标记。|

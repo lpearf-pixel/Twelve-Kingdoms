@@ -43,6 +43,7 @@ sources['R'] = ('待逐章复核 · 项目工作表', raw + 'data/characters.csv
 sources['F41'] = ('TV 41 · 09:16', raw + 'assets/stills/ep41/09-16.jpg')
 sources['F01'] = ('TV 01 · 课堂同框', raw + 'assets/stills/ep01/10-36.jpg')
 sources['AG13'] = ('动画原案展目 54 页', 'https://yamadakawaraban.ninja-web.net/TVanimationTwelveKingdomsCharacterBlueprintList_osaka20240502.pdf')
+sources['AG59'] = ('动画原案大阪展目 59 页', 'https://yamadakawaraban.ninja-web.net/TVanimationTwelveKingdomsCharacterBlueprintList_osaka20240502.pdf#page=1')
 sources['K23'] = ('二手人物资料，待核原文', 'https://renote.net/articles/9630/page/10')
 sources['T03'] = ('TV 03 · 分集配图，时间待核', next(r[5] for r in read('portrait-index') if r[0]=='EP03-C057'))
 sources['D40'] = ('TV 第40集 · d动画商城剧情简介', 'https://animestore.docomo.ne.jp/animestore/ci_pc?partId=11296040&workId=11296')
@@ -55,7 +56,7 @@ for a, b, label, period, key in data['edges']:
     title, url = sources[key]
     edges.append(dict(subject=ids[a], object=ids[b], subject_name=a, object_name=b,
                       relation=label, period=period, source=title, url=url,
-                      evidence='tv_synopsis' if key in data.get('tv_sources', {}) else {'D39':'tv_synopsis','D43':'tv_synopsis','D40':'tv_synopsis','T03':'tv_preview','K23':'provisional','R':'provisional','TV':'tv','F41':'tv','F01':'tv','AG13':'catalog'}.get(key,'publisher_synopsis')))
+                      evidence='tv_synopsis' if key in data.get('tv_sources', {}) else {'D39':'tv_synopsis','D43':'tv_synopsis','D40':'tv_synopsis','T03':'tv_preview','K23':'provisional','R':'provisional','TV':'tv','F41':'tv','F01':'tv','AG13':'catalog','AG59':'catalog'}.get(key,'publisher_synopsis')))
 save(out / 'relations.json', edges)
 colors = read('character-colors') + data['extra_colors']
 refs = read('portrait-index')
@@ -132,12 +133,18 @@ for name, group, alt, role, focus, episodes, *_ in people:
             palette.append(dict(part=area, hex=color, xy=[int(x),int(y)], frame=key))
     pub = [dict(id=k, work=w, type=t, notes=n, source=u, image=img, status=status, date=date)
            for k, who, w, t, n, u, img, status, date in refs if names.get(who)==cid and k not in frames and k not in external and k not in design_index]
-    covers = {'C001':[2,5], 'C021':[3,10], 'C022':[3,10], 'C023':[9], 'C030':[4], 'C031':[4]}
+    covers = {'C001':[2,5], 'C021':[3], 'C022':[3], 'C023':[9], 'C030':[4], 'C031':[4]}
     for vol in covers.get(cid, []):
         title, url = sources[str(vol)]
         book = {2:52,3:54,4:55,5:56,9:61,10:62}[vol]
         pub.append(dict(id='BOOK'+str(vol), work=title, type='卷封', notes='作品整体用色，仅作篇章参考，不认定画中每个人的身份',
                         source=url, image=base+f'img/common/book/1240{book}/pc_book.png',status='外链'))
+    phases = data.get('publication_variants', {}).get(name, {})
+    assert set(phases) <= {p['id'] for p in pub}
+    for p in pub:
+        if p['id'] in phases:
+            p['variant'] = phases[p['id']]
+            assert p['variant'] in {v['id'] for v in versions}
     profile = dict(schema=1, id=cid, name=name, aliases=aliases, group=group, role=role, focus=focus,
                    variants=versions, frames=shots, colors=palette, publications=pub, relations=links,
                    candidate_episodes=list(map(int,episodes.split())), artbook_pages=pages,

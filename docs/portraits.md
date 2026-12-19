@@ -68,6 +68,19 @@
 
 **BOOK2L-C063** · [姬路展目 17](https://yamadakawaraban.ninja-web.net/event2025_12himeji_Episode_Novel_TwelveKingdoms_Illustration.pdf#page=1) · 展目 17 列阳子、景麒、舒荣。封面下方可见横卧人物的黑发、浅色衣层与红带，题字遮挡，鞋履不可辨。仅作出版群像参考，不能提取独立站姿或 TV 配色。
 
+## 白银四卷封面
+
+|泰麒 · 卷一|骁宗 · 卷二|李斋 · 卷三|阿选 · 卷四|
+|---|---|---|---|
+|[![泰麒](https://www.shinchosha.co.jp/12kokuki/img/common/book/124062/pc_book.png)](https://www.shinchosha.co.jp/12kokuki/series/10.html)|[![骁宗](https://www.shinchosha.co.jp/12kokuki/img/common/book/124063/pc_book.png)](https://www.shinchosha.co.jp/12kokuki/series/10.html)|[![李斋](https://www.shinchosha.co.jp/12kokuki/img/common/book/124064/pc_book.png)](https://www.shinchosha.co.jp/12kokuki/series/10.html)|[![阿选](https://www.shinchosha.co.jp/12kokuki/img/common/book/124065/pc_book.png)](https://www.shinchosha.co.jp/12kokuki/series/10.html)|
+
+[姬路展目录](https://yamadakawaraban.ninja-web.net/event2025_12himeji_Episode_Novel_TwelveKingdoms_Illustration.pdf#page=4)第 160、167、174、181 项分别列名。仅核新潮社卷封缩略图。第一卷沿用泰麒档案原有 BOOK10，其余三卷各用独立图号。
+
+- BOOK10 · 泰麒　回戴寻王。向画面左侧的侧脸，黑色长发向右飘，深色衣领。仅头肩，未见鞋。
+- BOOK10V2-C022 · 骁宗　正面略低头，白发披散，暗色衣层。仅上身，未见鞋。
+- BOOK10V3-C023 · 李斋　面向画面左侧，褐发向右飘，浅色领缘。上身局部，未见鞋，不能判定完整甲胄。
+- BOOK10V4-C029 · 阿选　向画面右侧转头，深色长发、暗色肩部与棕金色衣缘。上身局部，未见鞋。
+
 ## 人物头像
 
 按新潮社的作品页分组。P 编号对应人物与作品，同图在不同作品中出现时保留各自索引。24 条记录共 21 张不同的头像。仅供比对局部特征。

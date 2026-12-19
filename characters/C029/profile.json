@@ -21,6 +21,16 @@
       "image": "https://www.shinchosha.co.jp/12kokuki/img/common/chara/chara_thumb_27.jpg",
       "status": "已查看",
       "date": "2026-12-18"
+    },
+    {
+      "id": "BOOK10V4-C029",
+      "work": "白銀の墟 玄の月（四）",
+      "type": "新潮文库卷封",
+      "notes": "姬路展目 181。向画面右侧转头，深色长发、暗色肩部与棕金色衣缘。上身局部，未见鞋。",
+      "source": "https://www.shinchosha.co.jp/12kokuki/series/10.html",
+      "image": "https://www.shinchosha.co.jp/12kokuki/img/common/book/124065/pc_book.png",
+      "status": "出版色，已核缩略图",
+      "date": "2026-12-20"
     }
   ],
   "relations": [
@@ -37,8 +47,8 @@
     }
   ],
   "candidate_episodes": [],
-  "artbook_pages": "",
+  "artbook_pages": "白银卷4封面（青阳之曲 34）",
   "turnaround": "未核齐",
-  "missing": "全身出版图与动画出处",
+  "missing": "含鞋全身与军装侧背，动画出场待核",
   "production_ready": false
 }

@@ -12,7 +12,7 @@
 
 先按人物找图。每张图都可点击放大，集号链接打开 Tubi 正片，时间按该版播放器读到秒，采集与读数有短暂时差，复查可前后找约 2 秒。部分画面裁去控件，只保留人物所在区域。图片权利归原权利人。
 
-**64 个角色档案中，32 个已有截图，28 个有候选集待截图，4 个先查出版资料。** 同框图按角色分别标注，66 个 JPG 对应 99 条图中人物记录。截到局部也会展示，完整三视图须同套衣装、站姿、头脚入画且方向可辨。
+**66 个角色档案中，32 个已有截图，30 个有候选集待截图，4 个先查出版资料。** 同框图按角色分别标注，66 个 JPG 对应 99 条图中人物记录。截到局部也会展示，完整三视图须同套衣装、站姿、头脚入画且方向可辨。
 
 候选集来自[第 1–13 集](https://www.mau2.com/anime/juunikokuki/casts)、[14–26 集](https://www.mau2.com/anime/juunikokuki/casts?page=2)、[27–39 集](https://www.mau2.com/anime/juunikokuki/casts?page=3)及[40–45 集](https://www.mau2.com/anime/juunikokuki/casts?page=4)的配音记录。仅用于找镜头，可能包含回顾或画外音。未列名也不能据此断言没有出镜。当前名单覆盖原图册人物并扩展到部分配角，仍可增加。
 
@@ -244,7 +244,11 @@
 
 ### 泰麒
 
-戴国麒麟 · 蓬莱学生、蓬山幼年和麒麟形态分别建档  
+[![泰麒](https://www.shinchosha.co.jp/12kokuki/img/common/book/124062/pc_book.png)](https://www.shinchosha.co.jp/12kokuki/series/10.html)
+
+BOOK10 · 白銀の墟 玄の月（一） · 出版色。回戴寻王。向画面左侧的侧脸，黑色长发向右飘，深色衣领。仅头肩，未见鞋。
+
+戴国麒麟 · 蓬莱学生、蓬山幼年、回戴和麒麟形态分别建档  
 [返回戴国与蓬山](#戴国与蓬山)
 
 |画面|出处与可见范围|
@@ -255,6 +259,10 @@
 
 ### 骁宗
 
+[![骁宗](https://www.shinchosha.co.jp/12kokuki/img/common/book/124063/pc_book.png)](https://www.shinchosha.co.jp/12kokuki/series/10.html)
+
+BOOK10V2-C022 · 白銀の墟 玄の月（二） · 出版色。正面略低头，白发披散，暗色衣层。仅上身，未见鞋。
+
 戴国升山者，后为泰王 · 升山服、军装和王服  
 [返回戴国与蓬山](#戴国与蓬山)
 
@@ -263,6 +271,10 @@
 |[![骁宗 正面上身](../assets/stills/ep18/11-35.jpg)](../assets/stills/ep18/11-35.jpg)|[第 18 集](https://tubitv.com/tv-shows/556882/s01-e18-sea-of-the-wind-shore-of-the-labyrinth-pt-4) **11:35** · TV18-13<br>**正面上身**<br>白发后束，两侧长鬓。青色内领外罩金边深袍|
 
 ### 李斋
+
+[![李斋](https://www.shinchosha.co.jp/12kokuki/img/common/book/124064/pc_book.png)](https://www.shinchosha.co.jp/12kokuki/series/10.html)
+
+BOOK10V3-C023 · 白銀の墟 玄の月（三） · 出版色。面向画面左侧，褐发向右飘，浅色领缘。上身局部，未见鞋，不能判定完整甲胄。
 
 戴国将军 · 升山装、骑装与铠甲  
 [返回戴国与蓬山](#戴国与蓬山)
@@ -299,7 +311,9 @@
 ### 玉叶
 
 碧霞玄君 · 冠饰与礼服  
-待截图，先查第 3、5、7、8、15、17、18、20、21、22、24、27、28、33、39 集。
+津田匠子署名「碧霞玄君玉葉」，候选第 15、17、18、20、21 集。[大阪展目 71a、71b](https://yamadakawaraban.ninja-web.net/TVanimationTwelveKingdomsCharacterBlueprintList_osaka20240502.pdf#page=2) 列全身、背面与四种表情，未验内页。
+
+同名排查见[卖糖玉叶](#卖糖玉叶)。第 22、24、33、39 集的玉葉署名寺内よりえ，暂不归入两人，需按场景核实。
 
 ### 傲滥
 
@@ -311,6 +325,10 @@
 |[![傲滥 暗处眼部](../assets/stills/ep19/11-01.jpg)](../assets/stills/ep19/11-01.jpg)|[第 19 集](https://tubitv.com/tv-shows/556883/s01-e19-sea-of-the-wind-shore-of-the-labyrinth-pt-5) **11:01** · G1901<br>**暗处眼部**<br>泰麒降伏饕餮段，黑暗中一对大红眼与周边小眼。仅作局部参考，不能推断兽身外形。|
 
 ### 阿选
+
+[![阿选](https://www.shinchosha.co.jp/12kokuki/img/common/book/124065/pc_book.png)](https://www.shinchosha.co.jp/12kokuki/series/10.html)
+
+BOOK10V4-C029 · 白銀の墟 玄の月（四） · 出版色。向画面右侧转头，深色长发、暗色肩部与棕金色衣缘。上身局部，未见鞋。
 
 戴国将领 · 军装，优先查出版资料  
 配音表未定位到同名记录。[查出版图与原著线索](portraits.md) 。
@@ -475,7 +493,7 @@
 
 ## 其他国家与使令
 
-[月溪](#月溪) · [仲鞑](#仲鞑) · [峰麟](#峰麟) · [梨耀](#梨耀) · [采王](#采王) · [采麒](#采麒) · [塙王](#塙王) · [塙麟](#塙麟) · [苍猿](#苍猿) · [班渠](#班渠) · [芥瑚](#芥瑚) · [骠骑](#骠骑) · [达姐](#达姐) · [佳花](#佳花) · [廉麟](#廉麟)
+[月溪](#月溪) · [仲鞑](#仲鞑) · [峰麟](#峰麟) · [梨耀](#梨耀) · [采王](#采王) · [采麒](#采麒) · [塙王](#塙王) · [塙麟](#塙麟) · [苍猿](#苍猿) · [班渠](#班渠) · [芥瑚](#芥瑚) · [骠骑](#骠骑) · [达姐](#达姐) · [佳花](#佳花) · [廉麟](#廉麟) · [卖糖玉叶](#卖糖玉叶) · [微真](#微真)
 
 ### 月溪
 
@@ -594,3 +612,11 @@
 ### 廉麟
 
 [涟国麒麟](../characters/C059/) · [第 15 集配音表](https://www.mau2.com/anime/juunikokuki/casts?page=2)列冬馬由美。守护卵果的白发女怪归白汕子，廉麟另查正片。
+
+### 卖糖玉叶
+
+[旅艺人中的卖糖少女](../characters/C065/) · 金田朋子，候选第 3、5、7、8、27、28 集。发饰、衣袖与糖艺道具。[大阪展目第 59 页](https://yamadakawaraban.ninja-web.net/TVanimationTwelveKingdomsCharacterBlueprintList_osaka20240502.pdf#page=1) 为母女合列，未验内页。[第三方候选图](design-review.md#旅艺人母女待核)未采纳。
+
+### 微真
+
+[卖糖玉叶的母亲](../characters/C066/) · 紗ゆり，候选第 5、7、8、27、28 集。发髻、衣领与母女同框。[大阪展目第 59 页](https://yamadakawaraban.ninja-web.net/TVanimationTwelveKingdomsCharacterBlueprintList_osaka20240502.pdf#page=1) 为母女合列，未验内页。[第三方候选图](design-review.md#旅艺人母女待核)未采纳。

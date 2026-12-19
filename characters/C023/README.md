@@ -4,7 +4,7 @@
 
 戴国将军　｜　戴国与蓬山　｜　检索名 李斎
 
-**1 张电视画面**　升山装、骑装与铠甲。画集查页 66、67。待补 同装全身正侧背核验。
+**1 张电视画面**　升山装、骑装与铠甲。画集查页 66、67，白银卷3封面（青阳之曲 32）。待补 同装全身正侧背核验。
 
 ![第 18 集 20:05 · 正面至腰](../../assets/stills/ep18/20-05.jpg)
 
@@ -43,6 +43,10 @@ AC14538 · 近正面 · 见鞋　紫色外衣配浅色下裳，深靴，附正�
 ![BOX2 外盒 发行方包装缩图](https://www.nbcuni.co.jp/rondorobe/anime/blu-ray/12kokuki/images/jacket2.png)
 
 [BX2-C023 BOX2 外盒 · 发行方包装缩图](https://www.nbcuni.co.jp/rondorobe/anime/blu-ray/12kokuki/)　第118页群像。幼年泰麒居中，不能代作回戴造型。展目列名不保证每人都在商品图可见。 · [已核商品图，人物依展目](https://www.nbcuni.co.jp/rondorobe/anime/blu-ray/12kokuki/images/jacket2.png)
+
+![白銀の墟 玄の月（三） 新潮文库卷封](https://www.shinchosha.co.jp/12kokuki/img/common/book/124064/pc_book.png)
+
+[BOOK10V3-C023 白銀の墟 玄の月（三） · 新潮文库卷封](https://www.shinchosha.co.jp/12kokuki/series/10.html)　姬路展目 174。面向画面左侧，褐发向右飘，浅色领缘。上身局部，未见鞋，不能判定完整甲胄。 · [出版色，已核缩略图](https://www.shinchosha.co.jp/12kokuki/img/common/book/124064/pc_book.png)
 
 ![黄昏之岸 晓之天 卷封](https://www.shinchosha.co.jp/12kokuki/img/common/book/124061/pc_book.png)
 

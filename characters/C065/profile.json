@@ -1,0 +1,42 @@
+{
+  "schema": 1,
+  "id": "C065",
+  "name": "卖糖玉叶",
+  "aliases": [
+    "飴売り玉葉",
+    "卖糖的玉叶",
+    "卖糖玉葉"
+  ],
+  "group": "其他国家与使令",
+  "role": "旅艺人中的卖糖少女",
+  "focus": "发饰、衣袖与糖艺道具",
+  "variants": [],
+  "frames": [],
+  "colors": [],
+  "publications": [],
+  "relations": [
+    {
+      "subject": "C066",
+      "object": "C065",
+      "subject_name": "微真",
+      "object_name": "卖糖玉叶",
+      "relation": "母亲",
+      "period": "TV 旅艺人一行，展目列母女，非蓬山碧霞玄君",
+      "source": "动画原案大阪展目 59 页",
+      "url": "https://yamadakawaraban.ninja-web.net/TVanimationTwelveKingdomsCharacterBlueprintList_osaka20240502.pdf#page=1",
+      "evidence": "catalog"
+    }
+  ],
+  "candidate_episodes": [
+    3,
+    5,
+    7,
+    8,
+    27,
+    28
+  ],
+  "artbook_pages": "59 母女全身及表情共四态（展目）",
+  "turnaround": "未核齐",
+  "missing": "首张可辨认正片图",
+  "production_ready": false
+}

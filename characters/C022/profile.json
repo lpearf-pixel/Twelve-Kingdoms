@@ -82,21 +82,22 @@
       "date": "2026-12-19"
     },
     {
+      "id": "BOOK10V2-C022",
+      "work": "白銀の墟 玄の月（二）",
+      "type": "新潮文库卷封",
+      "notes": "姬路展目 167。正面略低头，白发披散，暗色衣层。仅上身，未见鞋。",
+      "source": "https://www.shinchosha.co.jp/12kokuki/series/10.html",
+      "image": "https://www.shinchosha.co.jp/12kokuki/img/common/book/124063/pc_book.png",
+      "status": "出版色，已核缩略图",
+      "date": "2026-12-20"
+    },
+    {
       "id": "BOOK3",
       "work": "风之海 迷宫之岸",
       "type": "卷封",
       "notes": "作品整体用色，仅作篇章参考，不认定画中每个人的身份",
       "source": "https://www.shinchosha.co.jp/12kokuki/series/3.html",
       "image": "https://www.shinchosha.co.jp/12kokuki/img/common/book/124054/pc_book.png",
-      "status": "外链"
-    },
-    {
-      "id": "BOOK10",
-      "work": "白银之墟 玄之月",
-      "type": "卷封",
-      "notes": "作品整体用色，仅作篇章参考，不认定画中每个人的身份",
-      "source": "https://www.shinchosha.co.jp/12kokuki/series/10.html",
-      "image": "https://www.shinchosha.co.jp/12kokuki/img/common/book/124062/pc_book.png",
       "status": "外链"
     }
   ],
@@ -141,7 +142,7 @@
     20,
     21
   ],
-  "artbook_pages": "64、65",
+  "artbook_pages": "64、65，白银卷2封面（青阳之曲 30）",
   "turnaround": "未核齐",
   "missing": "同装全身正侧背核验",
   "production_ready": false,

@@ -7,7 +7,7 @@
   ],
   "group": "戴国与蓬山",
   "role": "戴国麒麟",
-  "focus": "蓬莱学生、蓬山幼年和麒麟形态分别建档",
+  "focus": "蓬莱学生、蓬山幼年、回戴和麒麟形态分别建档",
   "variants": [
     {
       "id": "child",
@@ -157,21 +157,23 @@
       "date": "2026-12-19"
     },
     {
+      "id": "BOOK10",
+      "work": "白銀の墟 玄の月（一）",
+      "type": "新潮文库卷封",
+      "notes": "姬路展目 160。回戴寻王。向画面左侧的侧脸，黑色长发向右飘，深色衣领。仅头肩，未见鞋。",
+      "source": "https://www.shinchosha.co.jp/12kokuki/series/10.html",
+      "image": "https://www.shinchosha.co.jp/12kokuki/img/common/book/124062/pc_book.png",
+      "status": "出版色，已核缩略图",
+      "date": "2026-12-20",
+      "variant": "return"
+    },
+    {
       "id": "BOOK3",
       "work": "风之海 迷宫之岸",
       "type": "卷封",
       "notes": "作品整体用色，仅作篇章参考，不认定画中每个人的身份",
       "source": "https://www.shinchosha.co.jp/12kokuki/series/3.html",
       "image": "https://www.shinchosha.co.jp/12kokuki/img/common/book/124054/pc_book.png",
-      "status": "外链"
-    },
-    {
-      "id": "BOOK10",
-      "work": "白银之墟 玄之月",
-      "type": "卷封",
-      "notes": "作品整体用色，仅作篇章参考，不认定画中每个人的身份",
-      "source": "https://www.shinchosha.co.jp/12kokuki/series/10.html",
-      "image": "https://www.shinchosha.co.jp/12kokuki/img/common/book/124062/pc_book.png",
       "status": "外链"
     }
   ],
@@ -264,7 +266,7 @@
     20,
     21
   ],
-  "artbook_pages": "高里要60、61，幼年62、63",
+  "artbook_pages": "高里要60、61，幼年62、63，白银卷1封面（青阳之曲 28）",
   "turnaround": "未核齐",
   "missing": "同装全身正侧背核验",
   "production_ready": false,
