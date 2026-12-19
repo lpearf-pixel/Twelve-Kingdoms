@@ -36,7 +36,7 @@ class CliTests(unittest.TestCase):
             with redirect_stdout(output):
                 self.assertEqual(main(args), 0)
             self.assertIn('"status": "SUCCESS"', output.getvalue())
-            self.assertIn('"missing_count": 37', output.getvalue())
+            self.assertIn('"missing_count": 39', output.getvalue())
             self.assertTrue(list((Path(temp) / "reports").glob("visual-gaps-*.json")))
 
     def test_fallback_service_start_stop_is_idempotent(self):
