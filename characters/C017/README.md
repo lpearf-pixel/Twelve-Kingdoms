@@ -92,9 +92,9 @@
 
 ## [第三方造型参考](../../docs/design-references.md) · 原稿及官方颜色待核
 
-[![AC14535 · 近正面 · 遮足](https://ami.animecharactersdatabase.com/images/TwelveKingdoms/Kyouou_thumb.jpg)](https://www.animecharactersdatabase.com/characters.php?id=14535)
+[![AC14535 · 近正面 · 遮足 · 项目已采纳（court）](https://ami.animecharactersdatabase.com/images/TwelveKingdoms/Kyouou_thumb.jpg)](https://www.animecharactersdatabase.com/characters.php?id=14535)
 
-AC14535 · 近正面 · 遮足　供王在位宫装，正腰双垂带、紫裙和白褶下摆。右侧仅为头部斜面，非升山。
+AC14535 · 近正面 · 遮足 · 项目已采纳（court）　供王在位宫装，正腰双垂带、紫裙和白褶下摆。右侧仅为头部斜面，非升山。
 
 ## 出版图与辅助线索 · 外链可能失效
 

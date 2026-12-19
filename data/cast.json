@@ -725,5 +725,27 @@
       "TV 第39集禁军出现后。此前不预设阳子已知",
       "D39"
     ]
-  ]
+  ],
+  "approved_designs": {
+    "AC14529": {
+      "character": "C021",
+      "variant": "student",
+      "sha256": "fb4b7e7eceba7bfad9f00f05e3f6a82e0fc1ac22f7bced4d9e9a6dc65a26b0a5"
+    },
+    "AC14535": {
+      "character": "C017",
+      "variant": "court",
+      "sha256": "b41c5429e86e9d82eb86b3a182435f9c06dcd9c01111c85de37e272a6acf4ec9"
+    },
+    "AC14550": {
+      "character": "C021",
+      "variant": "child",
+      "sha256": "f7d2d26fcf9b25dc136a004c93bce269d8ff812eecea56efadc2285a7c68da27"
+    },
+    "AC14552": {
+      "character": "C001",
+      "variant": "school",
+      "sha256": "93c62cf748a9b46fd5435407198beabce559665e5ca2cb4c50217c6607fb4a16"
+    }
+  }
 }

@@ -455,7 +455,8 @@
       "date": "2026-12-19",
       "evidence": "third_party",
       "official_color": false,
-      "turnaround_verified": false
+      "turnaround_verified": false,
+      "project_approved": true
     },
     {
       "id": "AC14550",
@@ -475,7 +476,8 @@
       "date": "2026-12-19",
       "evidence": "third_party",
       "official_color": false,
-      "turnaround_verified": false
+      "turnaround_verified": false,
+      "project_approved": true
     }
   ]
 }

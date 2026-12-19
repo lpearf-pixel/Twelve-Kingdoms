@@ -88,13 +88,13 @@ dアニメストア 第 19 集 · DA19-C021　右向侧面，足部未完整显�
 
 ## [第三方造型参考](../../docs/design-references.md) · 原稿及官方颜色待核
 
-[![AC14529 · 正面 · 见鞋](https://ami.animecharactersdatabase.com/images/TwelveKingdoms/Kaname_Takasato_thumb.jpg)](https://www.animecharactersdatabase.com/characters.php?id=14529)
+[![AC14529 · 正面 · 见鞋 · 项目已采纳（student）](https://ami.animecharactersdatabase.com/images/TwelveKingdoms/Kaname_Takasato_thumb.jpg)](https://www.animecharactersdatabase.com/characters.php?id=14529)
 
-AC14529 · 正面 · 见鞋　蓬莱高里要，白短袖深长裤。不得用作回戴。
+AC14529 · 正面 · 见鞋 · 项目已采纳（student）　蓬莱高里要，白短袖深长裤。不得用作回戴。
 
-[![AC14550 · 正面 · 见鞋](https://ami.animecharactersdatabase.com/images/TwelveKingdoms/Taiki_thumb.jpg)](https://www.animecharactersdatabase.com/characters.php?id=14550)
+[![AC14550 · 正面 · 见鞋 · 项目已采纳（child）](https://ami.animecharactersdatabase.com/images/TwelveKingdoms/Taiki_thumb.jpg)](https://www.animecharactersdatabase.com/characters.php?id=14550)
 
-AC14550 · 正面 · 见鞋　蓬山幼年，黑发、深色披衣、浅色褶摆和收脚裤，附睁眼与闭眼笑容。
+AC14550 · 正面 · 见鞋 · 项目已采纳（child）　蓬山幼年，黑发、深色披衣、浅色褶摆和收脚裤，附睁眼与闭眼笑容。
 
 ## 出版图与辅助线索 · 外链可能失效
 

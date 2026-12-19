@@ -214,9 +214,9 @@ dアニメストア 第 45 集 · DA45-C001　右向侧面，足部未完整显�
 
 ## [第三方造型参考](../../docs/design-references.md) · 原稿及官方颜色待核
 
-[![AC14552 · 正面 · 见鞋](https://ami.animecharactersdatabase.com/images/TwelveKingdoms/Youko_Nakajima_thumb.jpg)](https://www.animecharactersdatabase.com/characters.php?id=14552)
+[![AC14552 · 正面 · 见鞋 · 项目已采纳（school）](https://ami.animecharactersdatabase.com/images/TwelveKingdoms/Youko_Nakajima_thumb.jpg)](https://www.animecharactersdatabase.com/characters.php?id=14552)
 
-AC14552 · 正面 · 见鞋　蓬莱校服，深色水手领、百褶裙、白袜与黑鞋。发色与正片分开核对。
+AC14552 · 正面 · 见鞋 · 项目已采纳（school）　蓬莱校服，深色水手领、百褶裙、白袜与黑鞋。发色与正片分开核对。
 
 ## 出版图与辅助线索 · 外链可能失效
 

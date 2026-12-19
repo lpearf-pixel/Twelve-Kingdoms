@@ -27,7 +27,7 @@
 
 [![Image of Kyouou](https://ami.animecharactersdatabase.com/images/TwelveKingdoms/Kyouou_thumb.jpg)](https://www.animecharactersdatabase.com/characters.php?id=14535)
 
-AC14535 · 第三方供王立姿可见双垂带与白色褶摆，鞋被遮挡。附图只到颈部，不能算第二个全身角度。未核原案页，不用于升山。
+AC14535 · 已采纳为在位宫装造型参考。第三方供王立姿可见双垂带与白色褶摆，鞋被遮挡。附图只到颈部，不能算第二个全身角度。未核原案页，不用于升山。
 
 [大阪清单 O](https://yamadakawaraban.ninja-web.net/TVanimationTwelveKingdomsCharacterBlueprintList_osaka20240502.pdf) 第 91–94 项与[姬路动画清单 A](https://yamadakawaraban.ninja-web.net/event2025_12himeji_Extra1_TVanimation_TwelveKingdoms_Illustration.pdf) 第 261、262、270、271 项均列出两组原案。两份清单来自同一整理网站。查[动画设定画集](https://www.shinchosha.co.jp/book/335934/) 第 78 页珠晶 3 态、第 79 页供麒 6 态。旧动画指南中珠晶 AG34a 为全身和背面、AG34b 为表情，供麒顺序相反，AG35b 为全身和背面、AG35a 为表情。
 

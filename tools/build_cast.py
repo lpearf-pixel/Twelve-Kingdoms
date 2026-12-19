@@ -70,7 +70,13 @@ for key, cid, phase, angle, foot, digest, width, height in read('design-referenc
         feet_visible=foot!='遮足', foot_note=foot, source=source, image=image, sha256=digest,
         size=[int(width),int(height)], notes=notes, status=status, date=date, evidence='third_party',
         official_color=False, turnaround_verified=False))
+    if key in data.get('approved_designs', {}):
+        expected = data['approved_designs'][key]
+        if not phase or expected != dict(character=cid, variant=phase, sha256=digest):
+            raise ValueError(f'{key} 造型、人物或图片已变更，请重新核对')
+        designs[cid][-1]['project_approved'] = True
 assert seen_designs == set(design_index)
+assert set(data.get('approved_designs', {})) <= seen_designs
 previews = {}
 external = {r[0]: r for r in refs if r[3]=='分集配图'}
 seen = set()
@@ -186,6 +192,8 @@ for name, group, alt, role, focus, episodes, *_ in people:
         md.append('## [第三方造型参考](../../docs/design-references.md) · 原稿及官方颜色待核')
         for d in designs[cid]:
             caption = f"{d['id']} · {d['view']} · {d['foot_note']}"
+            if d.get('project_approved'):
+                caption += f" · 项目已采纳（{d['variant']}）"
             md.append(f"[![{caption}]({d['image']})]({d['source']})\n\n{caption}　{d['notes']}")
     if pub:
         md.append('## 出版图与辅助线索 · 外链可能失效')

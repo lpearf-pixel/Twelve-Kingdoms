@@ -29,7 +29,7 @@
 
 78、79 页为[动画设定画集](https://www.shinchosha.co.jp/book/335934/)展品清单定位。B01 新增交叉依据为[大阪展插画表](https://yamadakawaraban.ninja-web.net/TVanimationTwelveKingdomsIllustrationList_osaka20240502.pdf)第 25 项 W03-03，标注第 121 页、2010 年 4 月 21 日、蓝光第三盒内包装的供王与供麒。不要把外盒当作内封，或将包装图当作动画截图。
 
-[供王站姿 AC14535](design-references.md)仅补衣层轮廓，未核原稿。第 39 集 DA39-C002 的兽形是景麒，不可借给供麒。
+[供王站姿 AC14535](design-references.md)已采纳为在位宫装参考，可核对发冠、腰结和衣层。鞋被遮挡，原稿待核。第 39 集 DA39-C002 的兽形是景麒，不可借给供麒。
 
 ## 黑白图配色
 
