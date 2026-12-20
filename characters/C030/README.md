@@ -32,6 +32,10 @@
 
 - [尚隆](../C030/) → [中岛阳子](../C001/)　向阳子讲述斡由的往事 · TV 第45集转章，阳子回想尚隆讲述的内容。阳子没有亲历元州之乱。　[TV 第45集 · Apple TV 日本分集简介](https://tv.apple.com/jp/episode/%E6%9D%B1%E3%81%AE%E6%B5%B7%E7%A5%9E-%E8%A5%BF%E3%81%AE%E6%BB%84%E6%B5%B7--%E8%BB%A2%E7%AB%A0/umc.cmc.2z50uifhf34c13qcv7xzf9053?showId=umc.cmc.2dietkwrdddpedk32ar757bd5)
 
+- [尚隆](../C030/) → [斡由](../C036/)　给已濒死的斡由最后一击 · TV 第45集回述元州之乱，分集简介未提供动作时间码。　[TV 第45集 · Filmarks 分集简介（二手）](https://filmarks.com/animes/324/486)
+
+- [尚隆](../C030/) → [更夜](../C035/)　承诺让更夜和天犬有安身之处 · TV 第45集回述。更夜说会在黄海等待，不能据此推定承诺已经兑现。　[TV 第45集 · Filmarks 分集简介（二手）](https://filmarks.com/animes/324/486)
+
 ## 镜头色样
 
 ![镜头色值与坐标](colors.svg)

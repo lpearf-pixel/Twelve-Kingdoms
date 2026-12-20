@@ -8,7 +8,7 @@
 
 ![第 19 集 11:01 · 暗处眼部](../../assets/stills/ep19/11-01.jpg)
 
-[第 19 集 11:01 · 暗处眼部](https://tubitv.com/tv-shows/556883/s01-e19-sea-of-the-wind-shore-of-the-labyrinth-pt-5) · G1901 · 阶段待核　泰麒降伏饕餮段，黑暗中一对大红眼与周边小眼。仅作局部参考，不能推断兽身外形。
+[第 19 集 11:01 · 暗处眼部](https://tubitv.com/tv-shows/556883/s01-e19-sea-of-the-wind-shore-of-the-labyrinth-pt-5) · G1901 · 阶段待核　泰麒降伏饕餮段，黑暗中一对大红眼与周边小眼。仅作局部参考，不能推断兽身外形。两只大眼上部暗红，下部亮红，瞳孔旁各有白色亮点。外围小亮点未见相连的轮廓，不能据此统计眼数。
 
 ## 剧情阶段与造型判断（含剧透）
 

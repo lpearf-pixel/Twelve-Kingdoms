@@ -6,7 +6,7 @@
     "驪媚"
   ],
   "group": "雁国",
-  "role": "雁国女性角色",
+  "role": "元州牧伯（TV 第42集简介）",
   "focus": "发饰与额饰",
   "variants": [
     {
@@ -19,7 +19,19 @@
   "frames": [],
   "colors": [],
   "publications": [],
-  "relations": [],
+  "relations": [
+    {
+      "subject": "C037",
+      "object": "C031",
+      "subject_name": "骊媚",
+      "object_name": "六太",
+      "relation": "与六太同囚",
+      "period": "TV 第42集，六太被带到元州、角被封后。共同被囚不表示彼此已知对方的打算。",
+      "source": "TV 第42集 · Filmarks 分集简介（二手）",
+      "url": "https://filmarks.com/animes/324/486",
+      "evidence": "tv_synopsis"
+    }
+  ],
   "candidate_episodes": [
     11,
     41,

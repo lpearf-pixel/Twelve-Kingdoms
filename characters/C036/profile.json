@@ -85,6 +85,28 @@
       "source": "TV《东之海神 西之沧海》· 发行方简介",
       "url": "https://www.nbcuni.co.jp/rondorobe/anime/blu-ray/12kokuki/",
       "evidence": "tv_synopsis"
+    },
+    {
+      "subject": "C073",
+      "object": "C036",
+      "subject_name": "悧角",
+      "object_name": "斡由",
+      "relation": "击倒斡由",
+      "period": "TV 第45集回述，发生在尚隆最后一击之前。",
+      "source": "TV 第45集 · Filmarks 分集简介（二手）",
+      "url": "https://filmarks.com/animes/324/486",
+      "evidence": "tv_synopsis"
+    },
+    {
+      "subject": "C030",
+      "object": "C036",
+      "subject_name": "尚隆",
+      "object_name": "斡由",
+      "relation": "给已濒死的斡由最后一击",
+      "period": "TV 第45集回述元州之乱，分集简介未提供动作时间码。",
+      "source": "TV 第45集 · Filmarks 分集简介（二手）",
+      "url": "https://filmarks.com/animes/324/486",
+      "evidence": "tv_synopsis"
     }
   ],
   "candidate_episodes": [
@@ -93,7 +115,7 @@
     43,
     44
   ],
-  "artbook_pages": "92，DVD 封绘 20，东之海神，白心121、295页，新潮317页（68、71、72），仅展目",
+  "artbook_pages": "92a全身及背面、92b表情6态，DVD 封绘 20，东之海神，白心121、295页，新潮317页（68、71、72），仅展目",
   "turnaround": "未核齐",
   "missing": "首张可辨认正片图",
   "production_ready": false,

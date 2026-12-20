@@ -255,6 +255,28 @@
       "source": "TV 第45集 · Apple TV 日本分集简介",
       "url": "https://tv.apple.com/jp/episode/%E6%9D%B1%E3%81%AE%E6%B5%B7%E7%A5%9E-%E8%A5%BF%E3%81%AE%E6%BB%84%E6%B5%B7--%E8%BB%A2%E7%AB%A0/umc.cmc.2z50uifhf34c13qcv7xzf9053?showId=umc.cmc.2dietkwrdddpedk32ar757bd5",
       "evidence": "tv_synopsis"
+    },
+    {
+      "subject": "C030",
+      "object": "C036",
+      "subject_name": "尚隆",
+      "object_name": "斡由",
+      "relation": "给已濒死的斡由最后一击",
+      "period": "TV 第45集回述元州之乱，分集简介未提供动作时间码。",
+      "source": "TV 第45集 · Filmarks 分集简介（二手）",
+      "url": "https://filmarks.com/animes/324/486",
+      "evidence": "tv_synopsis"
+    },
+    {
+      "subject": "C030",
+      "object": "C035",
+      "subject_name": "尚隆",
+      "object_name": "更夜",
+      "relation": "承诺让更夜和天犬有安身之处",
+      "period": "TV 第45集回述。更夜说会在黄海等待，不能据此推定承诺已经兑现。",
+      "source": "TV 第45集 · Filmarks 分集简介（二手）",
+      "url": "https://filmarks.com/animes/324/486",
+      "evidence": "tv_synopsis"
     }
   ],
   "candidate_episodes": [

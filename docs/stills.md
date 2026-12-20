@@ -1,5 +1,7 @@
 # 按角色查动画画面
 
+[更夜与元州往事](character-assets.md#更夜与元州往事) · 更夜幼年与青年分开取色。骊媚、斡由、悧角仍缺首张正片截图。
+
 [拓峰三人同框](character-assets.md#拓峰三人同框) · 第 34 集 14:56 补记左下角的铃（M34-14）。原图复用，未增加截图。
 
 [蓬山衣饰与转章对谈](character-assets.md#蓬山衣饰与转章对谈) · 泰麒背徽、蓉可披帛和阳子分期查询。第 20 集六太双臂交叠，已更正手势。
@@ -537,7 +539,7 @@ BOOK10V3-C023 · 白銀の墟 玄の月（三） · 出版色。面向画面左�
 
 |画面|出处与可见范围|
 |---|---|
-|[![傲滥 暗处眼部](../assets/stills/ep19/11-01.jpg)](../assets/stills/ep19/11-01.jpg)|[第 19 集](https://tubitv.com/tv-shows/556883/s01-e19-sea-of-the-wind-shore-of-the-labyrinth-pt-5) **11:01** · G1901<br>**暗处眼部**<br>泰麒降伏饕餮段，黑暗中一对大红眼与周边小眼。仅作局部参考，不能推断兽身外形。|
+|[![傲滥 暗处眼部](../assets/stills/ep19/11-01.jpg)](../assets/stills/ep19/11-01.jpg)|[第 19 集](https://tubitv.com/tv-shows/556883/s01-e19-sea-of-the-wind-shore-of-the-labyrinth-pt-5) **11:01** · G1901<br>**暗处眼部**<br>泰麒降伏饕餮段，黑暗中一对大红眼与周边小眼。仅作局部参考，不能推断兽身外形。两只大眼上部暗红，下部亮红，瞳孔旁各有白色亮点。外围小亮点未见相连的轮廓，不能据此统计眼数。|
 
 ### 阿选
 
@@ -650,8 +652,8 @@ BOOK10V4-C029 · 白銀の墟 玄の月（四） · 出版色。向画面右侧�
 
 |画面|出处与可见范围|
 |---|---|
-|[![更夜 幼年右侧面](../assets/stills/ep41/09-16.jpg)](../assets/stills/ep41/09-16.jpg)|[第 41 集](https://tubitv.com/tv-shows/556905/s01-e41-sea-god-of-the-east-azure-sea-of-the-west-pt-1) **09:16** · TV41-23<br>**幼年右侧面**<br>月下与妖魔同行。短发，浅色披布在肩头打结|
-|[![更夜 青年左侧面](../assets/stills/ep41/14-04.jpg)](../assets/stills/ep41/14-04.jpg)|[第 41 集](https://tubitv.com/tv-shows/556905/s01-e41-sea-god-of-the-east-azure-sea-of-the-west-pt-1) **14:04** · TV41-24<br>**青年左侧面**<br>深青发束起，额前碎发，灰褐外衣。与幼年分开使用|
+|[![更夜 幼年右侧面](../assets/stills/ep41/09-16.jpg)](../assets/stills/ep41/09-16.jpg)|[第 41 集](https://tubitv.com/tv-shows/556905/s01-e41-sea-god-of-the-east-azure-sea-of-the-west-pt-1) **09:16** · TV41-23<br>**幼年右侧面**<br>月下与妖魔同行。短发，浅色披布在肩头打结。发尾止于颈侧，翻袖下露前臂。手、下摆与脚出画，月光下的青色亮部不能作日景发色。|
+|[![更夜 青年左侧面](../assets/stills/ep41/14-04.jpg)](../assets/stills/ep41/14-04.jpg)|[第 41 集](https://tubitv.com/tv-shows/556905/s01-e41-sea-god-of-the-east-azure-sea-of-the-west-pt-1) **14:04** · TV41-24<br>**青年左侧面**<br>深青发束起，额前碎发，灰褐外衣。与幼年分开使用。画右上露白色束带一角，鬓发分束贴近耳前，领口有浅色窄边。发尾、腰以下和鞋均出画。|
 
 ### 斡由
 
@@ -672,8 +674,8 @@ DVD020-C036 · DVD 封绘，出版色。动画设定画集 20 页，姬路展目
 
 [AC14537 · 已采纳的第三方造型](../characters/C037/)，遮足，未核正片。
 
-雁国女性角色 · 发饰与额饰  
-待截图，先查第 11、41、42 集。
+元州牧伯 · 发饰与额饰  
+待截图，先查第 42 集与六太同囚段，再查第 11、41 集。[分集简介](https://filmarks.com/animes/324/486)只定位情节。
 
 ### 天犬
 
