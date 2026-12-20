@@ -41,6 +41,12 @@
       "title": "庆国 · 受缚",
       "note": "第13集额面覆索与深色包覆限此场景，不作常服。",
       "frame_ids": []
+    },
+    {
+      "id": "houzan",
+      "title": "蓬山 · 与幼年泰麒同场",
+      "note": "仅出版插画，不回填蓬莱、受缚或初敕场景。",
+      "frame_ids": []
     }
   ],
   "frames": [
@@ -257,6 +263,17 @@
       "status": "出版色，已看包装缩图，非正片",
       "date": "2026-12-20",
       "variant": "beast"
+    },
+    {
+      "id": "BOOK3P147-C002",
+      "work": "風の海 迷宮の岸",
+      "type": "黑白插画局部",
+      "notes": "新潮文库147页，姬路展目52，《青阳之曲》52页。画右长发垂落，向左下方俯视，手臂交叠，袍褶可见，脚在画外。",
+      "source": "https://www.shinchosha.co.jp/12kokuki/log/28.html",
+      "image": "https://www.shinchosha.co.jp/12kokuki/img/log/20121005_1.png",
+      "status": "出版社公开局部，页码据目录，颜色待定",
+      "date": "2026-12-20",
+      "variant": "houzan"
     }
   ],
   "relations": [
@@ -364,7 +381,7 @@
     38,
     39
   ],
-  "artbook_pages": "常服46、32、33，兽形47，DVD 封绘 2，DVD 封绘 12，DVD 封绘 14，DVD 封绘 18",
+  "artbook_pages": "常服46、32、33，兽形47，DVD 封绘 2，DVD 封绘 12，DVD 封绘 14，DVD 封绘 18，《風の海 迷宮の岸》147页（出版局部）",
   "turnaround": "未核齐",
   "missing": "同装全身正侧背核验",
   "production_ready": false,

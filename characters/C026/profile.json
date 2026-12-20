@@ -25,5 +25,22 @@
   "artbook_pages": "70a 全身与背面（AG26e）、70b 表情6态（AG26d），仅展目",
   "turnaround": "未核齐",
   "missing": "首张可辨认正片图",
-  "production_ready": false
+  "production_ready": false,
+  "review_candidates": [
+    {
+      "id": "R026",
+      "source": "https://renote.net/articles/9630/page/16",
+      "image": "https://renote.net/files/blobs/proxy/eyJfcmFpbHMiOnsiZGF0YSI6MTAxMzcyLCJwdXIiOiJibG9iX2lkIn19--fa5ad434af67271a8b03a369509d7cd7ced3314a/Teitei.png",
+      "work": "RENOTE 第16页",
+      "notes": "面向画右的斜侧胸像，黑发高髻、金色发饰、浅黄外衣与粉色领缘。髻顶及脚裁切。",
+      "status": "未采纳，时期、集号与时间码待核",
+      "date": "2026-12-20",
+      "review_question": "条目署禎衛，待与原案70a核对髻形及其他女仙的区别。",
+      "project_approved": false,
+      "evidence": "third_party",
+      "variant": null,
+      "episode": null,
+      "time": null
+    }
+  ]
 }

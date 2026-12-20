@@ -28,6 +28,12 @@
       "title": "回戴",
       "note": "与泰麒寻王。",
       "frame_ids": []
+    },
+    {
+      "id": "tai_before",
+      "title": "戴国 · 失踪前的幼年泰麒与李斋",
+      "note": "《黄昏之岸》第一章插画，按画面年龄隔离，勿作回戴寻王造型。",
+      "frame_ids": []
     }
   ],
   "frames": [
@@ -88,6 +94,17 @@
       "variant": "return"
     },
     {
+      "id": "BOOK9P43-C023",
+      "work": "黄昏の岸 暁の天",
+      "type": "黑白插画局部",
+      "notes": "新潮文库43页，姬路展目145，《青阳之曲》85页。画右向左下方低头，束发、肩部甲片与纹饰可见，手搭剑柄，腿脚裁切。",
+      "source": "https://www.shinchosha.co.jp/12kokuki/log/63.html",
+      "image": "https://www.shinchosha.co.jp/12kokuki/img/log/20140314.png",
+      "status": "出版社公开局部，页码据目录，颜色待定",
+      "date": "2026-12-20",
+      "variant": "tai_before"
+    },
+    {
       "id": "BOOK9",
       "work": "黄昏之岸 晓之天",
       "type": "卷封",
@@ -125,7 +142,7 @@
     18,
     19
   ],
-  "artbook_pages": "66、67，白银卷3封面（青阳之曲 32）",
+  "artbook_pages": "66、67，白银卷3封面（青阳之曲 32），《黄昏の岸 暁の天》43页（出版局部）",
   "turnaround": "未核齐",
   "missing": "同装全身正侧背核验",
   "production_ready": false,

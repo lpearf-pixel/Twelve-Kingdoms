@@ -10,4 +10,12 @@
 
 人物关系待核，空表不代表没有交集。
 
+## 待核图片
+
+[逐张确认](../../docs/design-review.md) · 未采纳，不用于制作或取色。
+
+[![R026 祯卫](https://renote.net/files/blobs/proxy/eyJfcmFpbHMiOnsiZGF0YSI6MTAxMzcyLCJwdXIiOiJibG9iX2lkIn19--fa5ad434af67271a8b03a369509d7cd7ced3314a/Teitei.png)](https://renote.net/articles/9630/page/16)
+
+R026 · RENOTE 第16页 · 未采纳，时期、集号与时间码待核。面向画右的斜侧胸像，黑发高髻、金色发饰、浅黄外衣与粉色领缘。髻顶及脚裁切。 条目署禎衛，待与原案70a核对髻形及其他女仙的区别。
+
 候选集号　11 15 16 17 18 19 21

@@ -4,7 +4,7 @@
 
 戴国将军　｜　戴国与蓬山　｜　检索名 李斎
 
-**1 张电视画面**　升山装、骑装与铠甲。画集查页 66、67，白银卷3封面（青阳之曲 32）。待补 同装全身正侧背核验。
+**1 张电视画面**　升山装、骑装与铠甲。画集查页 66、67，白银卷3封面（青阳之曲 32），《黄昏の岸 暁の天》43页（出版局部）。待补 同装全身正侧背核验。
 
 ![第 18 集 20:05 · 正面至腰](../../assets/stills/ep18/20-05.jpg)
 
@@ -17,6 +17,8 @@
 **赴庆求援** `appeal`　寻求景王帮助。　暂无已归类镜头
 
 **回戴** `return`　与泰麒寻王。　暂无已归类镜头
+
+**戴国 · 失踪前的幼年泰麒与李斋** `tai_before`　《黄昏之岸》第一章插画，按画面年龄隔离，勿作回戴寻王造型。　暂无已归类镜头
 
 ## 人物关系与发生时点
 
@@ -47,6 +49,10 @@ AC14538 · 近正面 · 见鞋　紫色外衣配浅色下裳，深靴，附正�
 ![白銀の墟 玄の月（三） 新潮文库卷封](https://www.shinchosha.co.jp/12kokuki/img/common/book/124064/pc_book.png)
 
 [BOOK10V3-C023 白銀の墟 玄の月（三） · 新潮文库卷封](https://www.shinchosha.co.jp/12kokuki/series/10.html)　姬路展目 174。面向画面左侧，褐发向右飘，浅色领缘。上身局部，未见鞋，不能判定完整甲胄。 · [出版色，已核缩略图](https://www.shinchosha.co.jp/12kokuki/img/common/book/124064/pc_book.png)
+
+![黄昏の岸 暁の天 黑白插画局部](https://www.shinchosha.co.jp/12kokuki/img/log/20140314.png)
+
+[BOOK9P43-C023 黄昏の岸 暁の天 · 黑白插画局部](https://www.shinchosha.co.jp/12kokuki/log/63.html)　新潮文库43页，姬路展目145，《青阳之曲》85页。画右向左下方低头，束发、肩部甲片与纹饰可见，手搭剑柄，腿脚裁切。 · [出版社公开局部，页码据目录，颜色待定](https://www.shinchosha.co.jp/12kokuki/img/log/20140314.png)
 
 ![黄昏之岸 晓之天 卷封](https://www.shinchosha.co.jp/12kokuki/img/common/book/124061/pc_book.png)
 

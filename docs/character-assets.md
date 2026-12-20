@@ -1,5 +1,7 @@
 # 人物模型资产总览
 
+[幼年泰麒与景麒、李斋的两张出版插画](portraits.md#幼年泰麒的两处出版插画) · [祯卫及中岛夫妇三张待核图](design-review.md#蓬山与蓬莱待核图)
+
 [巧国与雁国待核图](design-review.md#巧国与雁国待核图) · 塙王、尹洒、白泽、毛旋、丰老师。五张外链均未采纳。
 
 [雁国四张待核外链](design-review.md#雁国四张待核外链) · 沃飞、悧角、鸣贤、蛛枕。仅供逐图核对，未采纳。
@@ -20,7 +22,7 @@
 
 [逐镜看图](stills.md) · [按人物筛选](../data/character-assets.csv) · [取色坐标](../data/character-colors.csv) · [画集查页](model-sheets.md)
 
-首批 51 人中 30 人已有正片截图。扩展后共 81 个角色，其中 32 个有截图，4 个先查出版资料，45 个有候选集待核正片。包装群像不计入个人截图。每行的图片链接通往该角色的全部镜头。画集页码据[大阪展清单](https://yamadakawaraban.ninja-web.net/TVanimationTwelveKingdomsCharacterBlueprintList_osaka20240502.pdf)对照，供查阅纸本使用。未取得的页图不计入可用视角。
+首批 51 人中 30 人已有正片截图。扩展后共 82 个角色，其中 32 个有截图，4 个先查出版资料，46 个有候选集待核正片。包装群像不计入个人截图。每行的图片链接通往该角色的全部镜头。画集页码据[大阪展清单](https://yamadakawaraban.ninja-web.net/TVanimationTwelveKingdomsCharacterBlueprintList_osaka20240502.pdf)对照，供查阅纸本使用。未取得的页图不计入可用视角。
 
 ![人物色卡](../assets/character-colors.svg)
 
@@ -81,10 +83,10 @@
 |[**白汕子**](stills.md#白汕子)<br>[![白汕子](../assets/stills/ep18/04-04.jpg)](stills.md#白汕子)<br>18 集 04:04|白发、兽身、四足与尾部<br>左侧白色长发，左下可见豹纹兽身，四足未入画|页码待核<br>待补同装全身正侧背核验|
 |[**蓉可**](stills.md#蓉可)<br>[![蓉可](../assets/stills/ep18/11-45.jpg)](stills.md#蓉可)<br>18 集 11:45|双环髻、花饰与披帛<br>右侧双鬓粉花、齐刘海和碧色衣领|页码待核<br>待补同装全身正侧背核验|
 |[**祯卫**](stills.md#祯卫)<br>待截图|发髻、衣领与袖型<br>优先查第 11、15、16 集|70a 全身与背面、70b 表情6态（仅展目）<br>待补首张可辨认正片图|
-|[**玉叶**](stills.md#玉叶)<br>待截图|碧霞玄君的冠饰与礼服<br>第 15、17、18、20、21 集|71a、71b<br>待补首张可辨认正片图|
+|[**玉叶**](stills.md#玉叶)<br>待截图|碧霞玄君的冠饰与礼服<br>第 15、17、18、20、21 集|71a、71b<br>[新潮文库《风之海 迷宫之岸》55页，展目49与泰麒、白汕子同图](https://yamadakawaraban.ninja-web.net/event2025_12himeji_Episode_Novel_TwelveKingdoms_Illustration.pdf#page=2)，仅目录<br>待补首张可辨认正片图|
 |[**傲滥**](stills.md#傲滥)<br>[正片](../assets/stills/ep19/11-01.jpg)|兽身轮廓<br>第 19 集 11:01，待查完整兽身|[《青阳之曲》6、7、53 页查页](stills.md#傲滥)<br>泰麒降伏饕餮段，黑暗中一对大红眼与周边小眼。仅作局部参考，不能推断兽身外形。|
 |[**阿选**](stills.md#阿选)<br>[![阿选](https://www.shinchosha.co.jp/12kokuki/img/common/book/124065/pc_book.png)](https://www.shinchosha.co.jp/12kokuki/series/10.html)|出版卷封，肩部可见，鞋未入画|白银卷四<br>待补军装全身与侧背|
-|[**醐孙**](stills.md#醐孙)<br>待截图|锁链与同行者分辨|第 16 至 18 集待核|
+|[**醐孙**](stills.md#醐孙)<br>待截图|锁链与同行者分辨|第 16 至 18 集待核<br>[讲谈社白心版《风之海 迷宫之岸》上卷103页，展目51与泰麒、白汕子同图](https://yamadakawaraban.ninja-web.net/event2025_12himeji_Episode_Novel_TwelveKingdoms_Illustration.pdf#page=2)，仅目录|
 
 ## 雁国
 
@@ -120,8 +122,9 @@
 |[**浅野郁也**](stills.md#浅野郁也)<br>[![浅野郁也](../assets/stills/ep01/18-13.jpg)](stills.md#浅野郁也)<br>1 集 18:13|校服和旅装<br>中间向后支撑，外套敞开，双脚可见。远景|48、49<br>待补同装全身正侧背核验|
 |[**广濑**](stills.md#广濑)<br>[![广濑](https://www.shinchosha.co.jp/12kokuki/img/common/chara/chara_thumb_11.jpg)](stills.md#广濑)<br>出版头像|先核出版图，勿用其他教师代替<br>眼镜、短发、斜侧|[《魔性之子》封面](../characters/C040/) · 《青阳之曲》6 页<br>待补全身出版图与动画出处|
 |[**渡边老师**](stills.md#渡边老师)<br>[![渡边老师](../assets/stills/ep01/10-36.jpg)](stills.md#渡边老师)<br>1 集 10:36|眼镜、西装和领带<br>右侧眼镜男教师，黑色短发，白衬衫配暗红领带、深色西装。学生挡住下身。|页码待核<br>待补含鞋站姿与背面|
-|[**中岛正志**](stills.md#中岛正志)<br>待截图|居家与外出服<br>优先查第 1、3、4 集|54<br>待补首张可辨认正片图|
-|[**中岛律子**](stills.md#中岛律子)<br>待截图|发型与家居服<br>优先查第 1、3、4 集|55<br>待补首张可辨认正片图|
+|[**中岛正志**](stills.md#中岛正志)<br>待截图|居家与外出服<br>优先查第 1、3、4 集|54 AG13a 修订草稿，全身与表情共4态，仅展目<br>待补首张可辨认正片图|
+|[**中岛律子**](stills.md#中岛律子)<br>待截图|发型与家居服<br>优先查第 1、3、4 集|55 AG13b 修订草稿，全身与表情共4态，仅展目<br>待补首张可辨认正片图|
+|[**高里卓**](stills.md#高里卓)<br>待截图|幼年第15集、年长第15、16、20集|两阶段各缺首图|
 
 ## 其他国家与使令
 

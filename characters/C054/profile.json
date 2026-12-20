@@ -32,8 +32,25 @@
     5,
     7
   ],
-  "artbook_pages": "54",
+  "artbook_pages": "54 AG13a 修订草稿，全身与表情共4态，仅展目",
   "turnaround": "未核齐",
   "missing": "首张可辨认正片图",
-  "production_ready": false
+  "production_ready": false,
+  "review_candidates": [
+    {
+      "id": "R054",
+      "source": "https://renote.net/articles/9630/page/17",
+      "image": "https://renote.net/files/blobs/proxy/eyJfcmFpbHMiOnsiZGF0YSI6MTA3ODIyLCJwdXIiOiJibG9iX2lkIn19--8107b9298528418f991a1ae18d1efa74748d312e/Youko_27s_father.png",
+      "work": "RENOTE 第17页",
+      "notes": "朝画右的斜侧胸像，短发、方框眼镜、白衬衣、蓝领带。裁脚。",
+      "status": "未采纳，时期、集号与时间码待核",
+      "date": "2026-12-20",
+      "review_question": "原图无场次署名。仅凭衬衣和领带无法认定外出场景。",
+      "project_approved": false,
+      "evidence": "third_party",
+      "variant": null,
+      "episode": null,
+      "time": null
+    }
+  ]
 }

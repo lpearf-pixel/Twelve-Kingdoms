@@ -33,8 +33,25 @@
     7,
     13
   ],
-  "artbook_pages": "55",
+  "artbook_pages": "55 AG13b 修订草稿，全身与表情共4态，仅展目",
   "turnaround": "未核齐",
   "missing": "首张可辨认正片图",
-  "production_ready": false
+  "production_ready": false,
+  "review_candidates": [
+    {
+      "id": "R055",
+      "source": "https://renote.net/articles/9630/page/17",
+      "image": "https://renote.net/files/blobs/proxy/eyJfcmFpbHMiOnsiZGF0YSI6MTA3ODIxLCJwdXIiOiJibG9iX2lkIn19--a229c00da142bd4e3093a733e326e0eb4de3d7bb/Ritsuko_nakajima.png",
+      "work": "RENOTE 第17页",
+      "notes": "近正面略偏画左，棕发后束、浅紫衣、双手交握于胸前。裁脚。",
+      "status": "未采纳，时期、集号与时间码待核",
+      "date": "2026-12-20",
+      "review_question": "整理页列紗ゆり，分集配音表列さとうあい。须独立核对画面身份，不能据此更改声优。",
+      "project_approved": false,
+      "evidence": "third_party",
+      "variant": null,
+      "episode": null,
+      "time": null
+    }
+  ]
 }

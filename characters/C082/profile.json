@@ -1,0 +1,52 @@
+{
+  "schema": 1,
+  "id": "C082",
+  "name": "高里卓",
+  "aliases": [
+    "要の弟 卓",
+    "幼少の卓",
+    "たかさとすぐる"
+  ],
+  "group": "蓬莱",
+  "role": "高里要在蓬莱的弟弟",
+  "focus": "幼年和年长分查",
+  "variants": [
+    {
+      "id": "child",
+      "title": "蓬莱 · 幼年",
+      "note": "第15集另署幼少の卓，年长造型不可回填。",
+      "frame_ids": []
+    },
+    {
+      "id": "older",
+      "title": "蓬莱 · 年长",
+      "note": "第15、16、20集署要の弟 卓。未核具体镜头。",
+      "frame_ids": []
+    }
+  ],
+  "frames": [],
+  "colors": [],
+  "publications": [],
+  "relations": [
+    {
+      "subject": "C082",
+      "object": "C021",
+      "subject_name": "高里卓",
+      "object_name": "泰麒",
+      "relation": "高里要在蓬莱的弟弟",
+      "period": "TV 第15、16、20集配音署名，仅证称谓，不能推定卓知道要的麒麟身份。",
+      "source": "分集配音资料 · 要の弟 卓",
+      "url": "https://www.mau2.com/anime/juunikokuki/casts?page=2",
+      "evidence": "cast_credit"
+    }
+  ],
+  "candidate_episodes": [
+    15,
+    16,
+    20
+  ],
+  "artbook_pages": "",
+  "turnaround": "未核齐",
+  "missing": "分年龄补首张可辨认正片图",
+  "production_ready": false
+}

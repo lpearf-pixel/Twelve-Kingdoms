@@ -1,5 +1,17 @@
 # 造型确认记录
 
+## 蓬山与蓬莱待核图
+
+外链均为局部。已看图，身份和场次待与正片核对，未采纳，不作核色。
+
+图号与档案 | 原站配图 | 可见范围 | 疑点
+---|---|---|---
+[R026 祯卫](../characters/C026/) | [<img src="https://renote.net/files/blobs/proxy/eyJfcmFpbHMiOnsiZGF0YSI6MTAxMzcyLCJwdXIiOiJibG9iX2lkIn19--fa5ad434af67271a8b03a369509d7cd7ced3314a/Teitei.png" width="150" alt="祯卫候选图">](https://renote.net/articles/9630/page/16) [RENOTE](https://renote.net/articles/9630/page/16) | 面向画右的斜侧胸像，黑发高髻、金色发饰、浅黄外衣与粉色领缘。髻顶及脚裁切。 | 条目署禎衛，待与原案70a核对髻形及其他女仙的区别。
+[R054 中岛正志](../characters/C054/) | [<img src="https://renote.net/files/blobs/proxy/eyJfcmFpbHMiOnsiZGF0YSI6MTA3ODIyLCJwdXIiOiJibG9iX2lkIn19--8107b9298528418f991a1ae18d1efa74748d312e/Youko_27s_father.png" width="150" alt="中岛正志候选图">](https://renote.net/articles/9630/page/17) [RENOTE](https://renote.net/articles/9630/page/17) | 朝画右的斜侧胸像，短发、方框眼镜、白衬衣、蓝领带。裁脚。 | 原图无场次署名。仅凭衬衣和领带无法认定外出场景。
+[R055 中岛律子](../characters/C055/) | [<img src="https://renote.net/files/blobs/proxy/eyJfcmFpbHMiOnsiZGF0YSI6MTA3ODIxLCJwdXIiOiJibG9iX2lkIn19--a229c00da142bd4e3093a733e326e0eb4de3d7bb/Ritsuko_nakajima.png" width="150" alt="中岛律子候选图">](https://renote.net/articles/9630/page/17) [RENOTE](https://renote.net/articles/9630/page/17) | 近正面略偏画左，棕发后束、浅紫衣、双手交握于胸前。裁脚。 | 整理页列紗ゆり，分集配音表列さとうあい。须独立核对画面身份，不能据此更改声优。
+
+[中岛家配音对照](https://www.mau2.com/anime/juunikokuki/casts) · [原案展目54、55、70页](https://yamadakawaraban.ninja-web.net/TVanimationTwelveKingdomsCharacterBlueprintList_osaka20240502.pdf)
+
 ## 巧国与雁国待核图
 
 逐张查看了外链。配音集数不代表图源集数。五图均未采纳，不能用于正片统计、三视图或核色。

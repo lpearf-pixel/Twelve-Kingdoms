@@ -1,5 +1,7 @@
 # 人物定装与造型参考
 
+[幼年泰麒与景麒、李斋的两张出版插画](portraits.md#幼年泰麒的两处出版插画) · [祯卫及中岛夫妇三张待核图](design-review.md#蓬山与蓬莱待核图)
+
 [巧国与雁国待核图](design-review.md#巧国与雁国待核图) · 塙王、尹洒、白泽、毛旋、丰老师。五张外链均未采纳。
 
 [雁国四张待核外链](design-review.md#雁国四张待核外链) · 沃飞、悧角、鸣贤、蛛枕。仅供逐图核对，未采纳。
@@ -75,6 +77,24 @@
 |B02-K|供麒 · 立牌|浅金色长发、宽袖长袍、腰部束带|衣背、袖缘纹样、初遇时服装|
 
 [两人的分版本记录与书页定位](tonan.md) · [立牌系列介绍](https://note.com/shincho_shop/n/n9ae528d125b1)
+
+## 幼年泰麒的两处出版插画
+
+同一张插画按人物分别标注。以下两张为新潮社公开的黑白局部，页码依展目配对，未见整页。未核同版彩色依据，颜色待定。
+
+[<img src="https://www.shinchosha.co.jp/12kokuki/img/log/20121005_1.png" width="300" alt="風の海 迷宮の岸">](https://www.shinchosha.co.jp/12kokuki/log/28.html)
+
+[《風の海 迷宮の岸》新潮文库147页，姬路展目52，《青阳之曲》52页](https://yamadakawaraban.ninja-web.net/event2025_12himeji_Episode_Novel_TwelveKingdoms_Illustration.pdf#page=2)
+
+- [BOOK3P147-C021 泰麒](../characters/C021/) · 画左面向右，低头坐在高处，宽袖垂下，双足赤裸悬空，脚趾可辨。非含鞋站姿。
+- [BOOK3P147-C002 景麒](../characters/C002/) · 画右长发垂落，向左下方俯视，手臂交叠，袍褶可见，脚在画外。
+
+[<img src="https://www.shinchosha.co.jp/12kokuki/img/log/20140314.png" width="300" alt="黄昏の岸 暁の天">](https://www.shinchosha.co.jp/12kokuki/log/63.html)
+
+[《黄昏の岸 暁の天》新潮文库43页，姬路展目145，《青阳之曲》85页](https://yamadakawaraban.ninja-web.net/event2025_12himeji_Episode_Novel_TwelveKingdoms_Illustration.pdf#page=4)
+
+- [BOOK9P43-C021 泰麒](../characters/C021/) · 画左朝右上方仰视，短发、交领，张口抬手，腰以下及脚裁切。
+- [BOOK9P43-C023 李斋](../characters/C023/) · 画右向左下方低头，束发、肩部甲片与纹饰可见，手搭剑柄，腿脚裁切。
 
 ## 新潮文库彩色封面分人核对
 

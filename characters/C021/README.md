@@ -4,7 +4,7 @@
 
 戴国麒麟　｜　戴国与蓬山　｜　检索名 高里要
 
-**4 张电视画面**　蓬莱学生、蓬山幼年、回戴和麒麟形态分别建档。画集查页 高里要60、61，幼年62、63，白银卷1封面（青阳之曲 28），DVD 封绘 10，DVD 封绘 11，DVD 封绘 12，魔性の子封面（青阳之曲 6）。待补 蓬山左侧衣层可见，缺同装平视含鞋三面及回戴独立依据。
+**4 张电视画面**　蓬莱学生、蓬山幼年、回戴和麒麟形态分别建档。画集查页 高里要60、61，幼年62、63，白银卷1封面（青阳之曲 28），DVD 封绘 10，DVD 封绘 11，DVD 封绘 12，魔性の子封面（青阳之曲 6），《風の海 迷宮の岸》147页（出版局部），《黄昏の岸 暁の天》43页（出版局部）。待补 蓬山左侧衣层可见，缺同装平视含鞋三面及回戴独立依据。
 
 ![第 18 集 04:04 · 幼年正面](../../assets/stills/ep18/04-04.jpg)
 
@@ -19,6 +19,8 @@
 **回戴 · 寻王** `return`　与李斋追寻骁宗，去向尚待查明。　暂无已归类镜头
 
 **麒麟形** `beast`　勿将幼年人形当作兽形。　暂无已归类镜头
+
+**戴国 · 失踪前的幼年泰麒与李斋** `tai_before`　《黄昏之岸》第一章插画，按画面年龄隔离，勿作回戴寻王造型。　暂无已归类镜头
 
 ## 人物关系与发生时点
 
@@ -39,6 +41,8 @@
 - [醐孙](../C069/) → [泰麒](../C021/)　自报姓名，位于锁住泰麒手腕的锁链另一端 · TV 第17集，泰麒被拖出蓬庐宫后，不能据此认定为王　[TV 第17集 · Apple TV 日本分集简介](https://tv.apple.com/jp/episode/%E9%A2%A8%E3%81%AE%E6%B5%B7-%E8%BF%B7%E5%AE%AE%E3%81%AE%E5%B2%B8--%E4%B8%89%E7%AB%A0/umc.cmc.4anx44yz8pwp8nf2jbanzoq4o?showId=umc.cmc.2dietkwrdddpedk32ar757bd5)
 
 - [景麒](../C002/) → [泰麒](../C021/)　约定在泰麒选王后再见 · TV 第18集，离开蓬山前。约定不证明当时已选王　[TV 第18集 · Apple TV 日本分集简介](https://tv.apple.com/jp/episode/%E9%A2%A8%E3%81%AE%E6%B5%B7-%E8%BF%B7%E5%AE%AE%E3%81%AE%E5%B2%B8--%E5%9B%9B%E7%AB%A0/umc.cmc.5khuhsnm2tvtc7fkvay8asqjp?showId=umc.cmc.2dietkwrdddpedk32ar757bd5)
+
+- [高里卓](../C082/) → [泰麒](../C021/)　高里要在蓬莱的弟弟 · TV 第15、16、20集配音署名，仅证称谓，不能推定卓知道要的麒麟身份。　[分集配音资料 · 要の弟 卓](https://www.mau2.com/anime/juunikokuki/casts?page=2)
 
 ## 当时所知与行动
 
@@ -161,6 +165,14 @@ AC14550 · 正面 · 见鞋 · 项目已采纳（child）　蓬山幼年，黑�
 ![魔性の子 新潮文库卷封](https://www.shinchosha.co.jp/12kokuki/img/common/book/124051/pc_book.png)
 
 [BOOK1-C021 魔性の子 · 新潮文库卷封](https://www.shinchosha.co.jp/12kokuki/series/1.html)　姬路展目5，《青阳之曲》6页。前景高里向画面左侧低头，黑色短发、白色长袖衬衫、松开的赭色领带和灰裤。小腿以下被裁，肩上浅色手臂属于身后人物。 · [出版色，已核出版社封面缩图，未验画集原页](https://www.shinchosha.co.jp/12kokuki/img/common/book/124051/pc_book.png)
+
+![風の海 迷宮の岸 黑白插画局部](https://www.shinchosha.co.jp/12kokuki/img/log/20121005_1.png)
+
+[BOOK3P147-C021 風の海 迷宮の岸 · 黑白插画局部](https://www.shinchosha.co.jp/12kokuki/log/28.html)　新潮文库147页，姬路展目52，《青阳之曲》52页。画左面向右，低头坐在高处，宽袖垂下，双足赤裸悬空，脚趾可辨。非含鞋站姿。 · [出版社公开局部，页码据目录，颜色待定](https://www.shinchosha.co.jp/12kokuki/img/log/20121005_1.png)
+
+![黄昏の岸 暁の天 黑白插画局部](https://www.shinchosha.co.jp/12kokuki/img/log/20140314.png)
+
+[BOOK9P43-C021 黄昏の岸 暁の天 · 黑白插画局部](https://www.shinchosha.co.jp/12kokuki/log/63.html)　新潮文库43页，姬路展目145，《青阳之曲》85页。画左朝右上方仰视，短发、交领，张口抬手，腰以下及脚裁切。 · [出版社公开局部，页码据目录，颜色待定](https://www.shinchosha.co.jp/12kokuki/img/log/20140314.png)
 
 ![风之海 迷宫之岸 卷封](https://www.shinchosha.co.jp/12kokuki/img/common/book/124054/pc_book.png)
 

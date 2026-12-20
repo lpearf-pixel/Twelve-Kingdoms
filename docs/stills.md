@@ -1,5 +1,7 @@
 # 按角色查动画画面
 
+[幼年泰麒与景麒、李斋的两张出版插画](portraits.md#幼年泰麒的两处出版插画) · [祯卫及中岛夫妇三张待核图](design-review.md#蓬山与蓬莱待核图)
+
 [巧国与雁国待核图](design-review.md#巧国与雁国待核图) · 塙王、尹洒、白泽、毛旋、丰老师。五张外链均未采纳。
 
 [雁国四张待核外链](design-review.md#雁国四张待核外链) · 沃飞、悧角、鸣贤、蛛枕。仅供逐图核对，未采纳。
@@ -22,7 +24,7 @@
 
 先按人物找图。每张图都可点击放大，集号链接打开 Tubi 正片，时间按该版播放器读到秒，采集与读数有短暂时差，复查可前后找约 2 秒。部分画面裁去控件，只保留人物所在区域。图片权利归原权利人。
 
-**81 个角色档案中，32 个已有截图，45 个有候选集待截图，4 个先查出版资料。** 同框图按角色分别标注，66 个 JPG 对应 105 条图中人物记录。截到局部也会展示，完整三视图须同套衣装、站姿、头脚入画且方向可辨。
+**82 个角色档案中，32 个已有截图，46 个有候选集待截图，4 个先查出版资料。** 同框图按角色分别标注，66 个 JPG 对应 105 条图中人物记录。截到局部也会展示，完整三视图须同套衣装、站姿、头脚入画且方向可辨。
 
 候选集来自[第 1–13 集](https://www.mau2.com/anime/juunikokuki/casts)、[14–26 集](https://www.mau2.com/anime/juunikokuki/casts?page=2)、[27–39 集](https://www.mau2.com/anime/juunikokuki/casts?page=3)及[40–45 集](https://www.mau2.com/anime/juunikokuki/casts?page=4)的配音记录。仅用于找镜头，可能包含回顾或画外音。未列名也不能据此断言没有出镜。当前名单覆盖原图册人物并扩展到部分配角，仍可增加。
 
@@ -82,6 +84,8 @@
 |[![中岛阳子 右向侧坐](../assets/stills/ep40/04-14.jpg)](../assets/stills/ep40/04-14.jpg)|[第 40 集](https://tubitv.com/tv-shows/556904/s01-e40-ally-of-the-moon) **04:14** · Y4001<br>**右向侧坐**<br>画面最左，黑金冠、红发、垂饰和白袖可见。画边截去后脑部分|
 
 ### 景麒
+
+[<img src="https://www.shinchosha.co.jp/12kokuki/img/log/20121005_1.png" width="160" alt="BOOK3P147-C002">](https://www.shinchosha.co.jp/12kokuki/log/28.html) [BOOK3P147-C002 · 新潮文库147页，姬路展目52，《青阳之曲》52页](portraits.md#幼年泰麒的两处出版插画) · 画右长发垂落，向左下方俯视，手臂交叠，袍褶可见，脚在画外。 黑白出版局部，颜色待定。
 
 [![第 13 集](https://is1-ssl.mzstatic.com/image/thumb/qCjtYHayngUZQN2K-0u22w/340x261KF.TVALC02.webp?color=1E2025&style=l)](https://tv.apple.com/jp/episode/%E6%9C%88%E3%81%AE%E5%BD%B1-%E5%BD%B1%E3%81%AE%E6%B5%B7--%E7%B5%82%E7%AB%A0/umc.cmc.6zcin3fqqzp8stdx129yh0dwz?showId=umc.cmc.2dietkwrdddpedk32ar757bd5)
 
@@ -335,6 +339,10 @@
 
 ### 泰麒
 
+[<img src="https://www.shinchosha.co.jp/12kokuki/img/log/20140314.png" width="160" alt="BOOK9P43-C021">](https://www.shinchosha.co.jp/12kokuki/log/63.html) [BOOK9P43-C021 · 新潮文库43页，姬路展目145，《青阳之曲》85页](portraits.md#幼年泰麒的两处出版插画) · 画左朝右上方仰视，短发、交领，张口抬手，腰以下及脚裁切。 黑白出版局部，颜色待定。
+
+[<img src="https://www.shinchosha.co.jp/12kokuki/img/log/20121005_1.png" width="160" alt="BOOK3P147-C021">](https://www.shinchosha.co.jp/12kokuki/log/28.html) [BOOK3P147-C021 · 新潮文库147页，姬路展目52，《青阳之曲》52页](portraits.md#幼年泰麒的两处出版插画) · 画左面向右，低头坐在高处，宽袖垂下，双足赤裸悬空，脚趾可辨。非含鞋站姿。 黑白出版局部，颜色待定。
+
 [<img width="145" src="https://www.shinchosha.co.jp/12kokuki/img/common/book/124051/pc_book.png" alt="魔性の子封面">](https://www.shinchosha.co.jp/12kokuki/series/1.html)
 
 [BOOK1-C021 · 出版色](../characters/C021/)　前景高里向画面左侧低头，黑色短发、白色长袖衬衫、松开的赭色领带和灰裤。小腿以下被裁，肩上浅色手臂属于身后人物。
@@ -379,6 +387,8 @@ BOOK10V2-C022 · 白銀の墟 玄の月（二） · 出版色。正面略低头�
 |[![骁宗 正面上身](../assets/stills/ep18/11-35.jpg)](../assets/stills/ep18/11-35.jpg)|[第 18 集](https://tubitv.com/tv-shows/556882/s01-e18-sea-of-the-wind-shore-of-the-labyrinth-pt-4) **11:35** · TV18-13<br>**正面上身**<br>白发后束，两侧长鬓。青色内领外罩金边深袍|
 
 ### 李斋
+
+[<img src="https://www.shinchosha.co.jp/12kokuki/img/log/20140314.png" width="160" alt="BOOK9P43-C023">](https://www.shinchosha.co.jp/12kokuki/log/63.html) [BOOK9P43-C023 · 新潮文库43页，姬路展目145，《青阳之曲》85页](portraits.md#幼年泰麒的两处出版插画) · 画右向左下方低头，束发、肩部甲片与纹饰可见，手搭剑柄，腿脚裁切。 黑白出版局部，颜色待定。
 
 [![李斋](https://www.shinchosha.co.jp/12kokuki/img/common/book/124064/pc_book.png)](https://www.shinchosha.co.jp/12kokuki/series/10.html)
 
@@ -425,12 +435,16 @@ BOOK10V3-C023 · 白銀の墟 玄の月（三） · 出版色。面向画面左�
 
 ### 祯卫
 
+[R026 第三方候选图](../characters/C026/#待核图片) · 条目署禎衛，待与原案70a核对髻形及其他女仙的区别。
+
 [姬路动画展目第 242、243 项](https://yamadakawaraban.ninja-web.net/event2025_12himeji_Extra1_TVanimation_TwelveKingdoms_Illustration.pdf#page=2)对应 70a 全身和背面、70b 六种表情，旧指南依次为 AG26e、AG26d。仅核目录。
 
 蓬山女仙 · 发髻、衣领与袖型  
 待截图，先查第 11、15、16、17、18、19、21 集。
 
 ### 玉叶
+
+[新潮文库《风之海 迷宫之岸》55页，展目49与泰麒、白汕子同图](https://yamadakawaraban.ninja-web.net/event2025_12himeji_Episode_Novel_TwelveKingdoms_Illustration.pdf#page=2)。仅查目录，未见内页，不判定形态或衣色。
 
 碧霞玄君 · 冠饰与礼服  
 津田匠子署名「碧霞玄君玉葉」，候选第 15、17、18、20、21 集。[大阪展目 71a、71b](https://yamadakawaraban.ninja-web.net/TVanimationTwelveKingdomsCharacterBlueprintList_osaka20240502.pdf#page=2) 列全身、背面与四种表情，未验内页。
@@ -462,6 +476,8 @@ BOOK10V4-C029 · 白銀の墟 玄の月（四） · 出版色。向画面右侧�
 配音表未定位到同名记录。[查出版图与原著线索](portraits.md) 。
 
 ### 醐孙
+
+[讲谈社白心版《风之海 迷宫之岸》上卷103页，展目51与泰麒、白汕子同图](https://yamadakawaraban.ninja-web.net/event2025_12himeji_Episode_Novel_TwelveKingdoms_Illustration.pdf#page=2)。仅查目录，未见内页，不判定形态或衣色。
 
 [醐孫 · C069](../characters/C069/) · [第 16 至 18 集配音](https://www.mau2.com/anime/juunikokuki/casts?page=2)列江川央生。[第 17 集简介](https://tv.apple.com/jp/episode/%E9%A2%A8%E3%81%AE%E6%B5%B7-%E8%BF%B7%E5%AE%AE%E3%81%AE%E5%B2%B8--%E4%B8%89%E7%AB%A0/umc.cmc.4anx44yz8pwp8nf2jbanzoq4o?showId=umc.cmc.2dietkwrdddpedk32ar757bd5)将自报姓名者定位在锁链另一端。同集配图里的兜帽人物是犬狼真君，不能作醐孙首图。仍需核对持链者与同行者。
 
@@ -635,7 +651,7 @@ DVD020-C036 · DVD 封绘，出版色。动画设定画集 20 页，姬路展目
 
 ## 蓬莱
 
-[杉本优香](#杉本优香) · [浅野郁也](#浅野郁也) · [广濑](#广濑) · [渡边老师](#渡边老师) · [中岛正志](#中岛正志) · [中岛律子](#中岛律子)
+[杉本优香](#杉本优香) · [浅野郁也](#浅野郁也) · [广濑](#广濑) · [渡边老师](#渡边老师) · [中岛正志](#中岛正志) · [中岛律子](#中岛律子) · [高里卓](#高里卓)
 
 ### 杉本优香
 
@@ -681,13 +697,21 @@ DVD020-C036 · DVD 封绘，出版色。动画设定画集 20 页，姬路展目
 
 ### 中岛正志
 
+[R054 第三方候选图](../characters/C054/#待核图片) · 原图无场次署名。仅凭衬衣和领带无法认定外出场景。
+
 阳子的父亲 · 居家与外出服  
 待截图，先查第 1、3、4、5、7 集。
 
 ### 中岛律子
 
+[R055 第三方候选图](../characters/C055/#待核图片) · 整理页列紗ゆり，分集配音表列さとうあい。须独立核对画面身份，不能据此更改声优。
+
 阳子的母亲 · 发型与家居服  
 待截图，先查第 1、3、4、5、7、13 集。
+
+### 高里卓
+
+[高里卓 · C082](../characters/C082/) · [配音表](https://www.mau2.com/anime/juunikokuki/casts?page=2)在第15集同时列「幼少の卓」（野田順子）和「要の弟 卓」（阪口大助），第16、20集也列后者。[姓名对照](https://renote.net/articles/9630/page/16)。分别待核两阶段的正片首图。
 
 ## 其他国家与使令
 

@@ -823,5 +823,16 @@
     "source": "二手人物条目，待核正片",
     "url": "https://renote.net/articles/9630/page/8",
     "evidence": "provisional"
+  },
+  {
+    "subject": "C082",
+    "object": "C021",
+    "subject_name": "高里卓",
+    "object_name": "泰麒",
+    "relation": "高里要在蓬莱的弟弟",
+    "period": "TV 第15、16、20集配音署名，仅证称谓，不能推定卓知道要的麒麟身份。",
+    "source": "分集配音资料 · 要の弟 卓",
+    "url": "https://www.mau2.com/anime/juunikokuki/casts?page=2",
+    "evidence": "cast_credit"
   }
 ]

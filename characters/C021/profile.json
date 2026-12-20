@@ -37,6 +37,12 @@
       "title": "麒麟形",
       "note": "勿将幼年人形当作兽形。",
       "frame_ids": []
+    },
+    {
+      "id": "tai_before",
+      "title": "戴国 · 失踪前的幼年泰麒与李斋",
+      "note": "《黄昏之岸》第一章插画，按画面年龄隔离，勿作回戴寻王造型。",
+      "frame_ids": []
     }
   ],
   "frames": [
@@ -243,6 +249,28 @@
       "variant": "student"
     },
     {
+      "id": "BOOK3P147-C021",
+      "work": "風の海 迷宮の岸",
+      "type": "黑白插画局部",
+      "notes": "新潮文库147页，姬路展目52，《青阳之曲》52页。画左面向右，低头坐在高处，宽袖垂下，双足赤裸悬空，脚趾可辨。非含鞋站姿。",
+      "source": "https://www.shinchosha.co.jp/12kokuki/log/28.html",
+      "image": "https://www.shinchosha.co.jp/12kokuki/img/log/20121005_1.png",
+      "status": "出版社公开局部，页码据目录，颜色待定",
+      "date": "2026-12-20",
+      "variant": "child"
+    },
+    {
+      "id": "BOOK9P43-C021",
+      "work": "黄昏の岸 暁の天",
+      "type": "黑白插画局部",
+      "notes": "新潮文库43页，姬路展目145，《青阳之曲》85页。画左朝右上方仰视，短发、交领，张口抬手，腰以下及脚裁切。",
+      "source": "https://www.shinchosha.co.jp/12kokuki/log/63.html",
+      "image": "https://www.shinchosha.co.jp/12kokuki/img/log/20140314.png",
+      "status": "出版社公开局部，页码据目录，颜色待定",
+      "date": "2026-12-20",
+      "variant": "tai_before"
+    },
+    {
       "id": "BOOK3",
       "work": "风之海 迷宫之岸",
       "type": "卷封",
@@ -351,6 +379,17 @@
       "source": "TV 第18集 · Apple TV 日本分集简介",
       "url": "https://tv.apple.com/jp/episode/%E9%A2%A8%E3%81%AE%E6%B5%B7-%E8%BF%B7%E5%AE%AE%E3%81%AE%E5%B2%B8--%E5%9B%9B%E7%AB%A0/umc.cmc.5khuhsnm2tvtc7fkvay8asqjp?showId=umc.cmc.2dietkwrdddpedk32ar757bd5",
       "evidence": "tv_synopsis"
+    },
+    {
+      "subject": "C082",
+      "object": "C021",
+      "subject_name": "高里卓",
+      "object_name": "泰麒",
+      "relation": "高里要在蓬莱的弟弟",
+      "period": "TV 第15、16、20集配音署名，仅证称谓，不能推定卓知道要的麒麟身份。",
+      "source": "分集配音资料 · 要の弟 卓",
+      "url": "https://www.mau2.com/anime/juunikokuki/casts?page=2",
+      "evidence": "cast_credit"
     }
   ],
   "candidate_episodes": [
@@ -363,7 +402,7 @@
     20,
     21
   ],
-  "artbook_pages": "高里要60、61，幼年62、63，白银卷1封面（青阳之曲 28），DVD 封绘 10，DVD 封绘 11，DVD 封绘 12，魔性の子封面（青阳之曲 6）",
+  "artbook_pages": "高里要60、61，幼年62、63，白银卷1封面（青阳之曲 28），DVD 封绘 10，DVD 封绘 11，DVD 封绘 12，魔性の子封面（青阳之曲 6），《風の海 迷宮の岸》147页（出版局部），《黄昏の岸 暁の天》43页（出版局部）",
   "turnaround": "未核齐",
   "missing": "蓬山左侧衣层可见，缺同装平视含鞋三面及回戴独立依据",
   "production_ready": false,
