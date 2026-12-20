@@ -27,6 +27,18 @@
         "S2801",
         "S2802"
       ]
+    },
+    {
+      "id": "wind_cover",
+      "title": "出版 · 风之万里 上卷彩封",
+      "note": "出版色，非动画核色。不与 TV 共用。",
+      "frame_ids": []
+    },
+    {
+      "id": "wind_cliff",
+      "title": "出版 · 风之万里 上卷第 111 页",
+      "note": "待定色，未见同画彩稿。不与 TV 共用。",
+      "frame_ids": []
     }
   ],
   "frames": [
@@ -128,6 +140,29 @@
       "image": "https://www.nbcuni.co.jp/rondorobe/anime/blu-ray/12kokuki/images/jacket3.png",
       "status": "已核商品图，人物依展目",
       "date": "2026-12-19"
+    },
+    {
+      "id": "BOOK5U-C004",
+      "work": "风之万里 黎明之空 上卷彩封",
+      "type": "彩色卷封",
+      "notes": "展目76，《青阳之曲》16页。右前侧背向画右，长辫垂背，灰蓝卷袖、浅褐褶裙，手提木桶，足部出画。",
+      "source": "https://www.shinchosha.co.jp/12kokuki/log/40.html",
+      "image": "https://www.shinchosha.co.jp/12kokuki/img/log/20130328_1.jpg",
+      "status": "出版色，非动画核色",
+      "date": "2026-12-20",
+      "variant": "wind_cover"
+    },
+    {
+      "id": "BOOK5P111-C004",
+      "work": "风之万里 黎明之空 上卷第 111 页",
+      "type": "黑白插画",
+      "notes": "展目82，《青阳之曲》62页。上方侧身攀崖，长发扬起，一手执绳，长袖与束腰衣摆向下垂，双腿屈起，足部与岩面重叠。左下有赤虎。",
+      "source": "https://www.shinchosha.co.jp/12kokuki/log/43.html",
+      "image": "https://www.shinchosha.co.jp/12kokuki/img/log/20130505_1.png",
+      "status": "待定色，未见同画彩稿",
+      "date": "2026-12-20",
+      "image_bottom": "https://www.shinchosha.co.jp/12kokuki/img/log/20130505_2.png",
+      "variant": "wind_cliff"
     }
   ],
   "relations": [
@@ -197,7 +232,7 @@
     38,
     39
   ],
-  "artbook_pages": "74a全身与背面、74b表情（木鈴）",
+  "artbook_pages": "74a全身与背面、74b表情（木鈴），青阳之曲16、62（据展目，已核出版社缩图）",
   "turnaround": "未核齐",
   "missing": "同装全身正侧背核验",
   "production_ready": false,

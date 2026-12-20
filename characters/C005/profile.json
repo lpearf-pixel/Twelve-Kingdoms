@@ -28,6 +28,12 @@
       "frame_ids": [
         "X2701"
       ]
+    },
+    {
+      "id": "wind_cover",
+      "title": "出版 · 风之万里 上卷彩封",
+      "note": "出版色，非动画核色。不与 TV 共用。",
+      "frame_ids": []
     }
   ],
   "frames": [
@@ -65,6 +71,17 @@
       "image": "https://www.nbcuni.co.jp/rondorobe/anime/blu-ray/12kokuki/images/jacket3.png",
       "status": "已核商品图，人物依展目",
       "date": "2026-12-19"
+    },
+    {
+      "id": "BOOK5U-C005",
+      "work": "风之万里 黎明之空 上卷彩封",
+      "type": "彩色卷封",
+      "notes": "展目76，《青阳之曲》16页。左前侧抱双耳陶罐，银蓝卷发、粉头巾、紫色挽袖上衣和浅褐裙层，脚出画。",
+      "source": "https://www.shinchosha.co.jp/12kokuki/log/40.html",
+      "image": "https://www.shinchosha.co.jp/12kokuki/img/log/20130328_1.jpg",
+      "status": "出版色，非动画核色",
+      "date": "2026-12-20",
+      "variant": "wind_cover"
     }
   ],
   "relations": [
@@ -166,7 +183,7 @@
     39,
     40
   ],
-  "artbook_pages": "十六岁72，王宫73",
+  "artbook_pages": "十六岁72，王宫73，青阳之曲16（据展目，已核出版社缩图）",
   "turnaround": "未核齐",
   "missing": "同装全身正侧背核验",
   "production_ready": false,

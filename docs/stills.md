@@ -1,5 +1,7 @@
 # 按角色查动画画面
 
+[风之万里封面与插画](portraits.md#风之万里封面与插画) · 2 幅彩封、2 幅黑白插画，6 人 9 条标注。上卷彩封沿用 BOOK5。查询用 `wind_cover`、`wind_cliff`、`wind_battle`，均为出版参考。
+
 [《魔性之子》初版对照](portraits.md#魔性之子初版对照) · 新增 1 幅出版外链，按 `cover_1991` 查高里要和广濑。[廉麟、白汕子、傲滥位置待核](design-review.md#初版封面位置待核)。
 
 [三幅出版插画](portraits.md#三幅出版插画) · 阳子与骠骑、尚隆与六太、顽丘与利广。另有[骠骑头肩待核](design-review.md#骠骑头肩待核)。均不计正片。
@@ -41,6 +43,8 @@
 [中岛阳子](#中岛阳子) · [景麒](#景麒) · [乐俊](#乐俊) · [大木铃](#大木铃) · [祥琼](#祥琼) · [清秀](#清秀) · [远甫](#远甫) · [浩瀚](#浩瀚) · [桓魋](#桓魋) · [虎啸](#虎啸) · [夕晖](#夕晖) · [兰玉](#兰玉) · [桂桂](#桂桂) · [升纮](#升纮) · [呀峰](#呀峰) · [靖共](#靖共) · [舒觉](#舒觉) · [舒荣](#舒荣) · [柴望](#柴望) · [迅雷](#迅雷) · [劳蕃生](#劳蕃生) · [革牛](#革牛) · [凯之](#凯之)
 
 ### 中岛阳子
+
+[出版参考 · BOOK5 上卷彩封、BOOK5P266-C001 下卷第 266 页](portraits.md#风之万里封面与插画) · 不计正片。
 
 [![第 38 集](https://is1-ssl.mzstatic.com/image/thumb/EPfemha2cdJA4u4p1qOuaw/340x261KF.TVALC02.webp?color=050811&style=l)](https://tv.apple.com/jp/episode/%E9%A2%A8%E3%81%AE%E4%B8%87%E9%87%8C-%E9%BB%8E%E6%98%8E%E3%81%AE%E7%A9%BA--%E5%8D%81%E4%BA%94%E7%AB%A0/umc.cmc.485bqut1zsuuwd32ygvu5ucfd?showId=umc.cmc.2dietkwrdddpedk32ar757bd5)
 
@@ -139,6 +143,8 @@
 
 ### 大木铃
 
+[出版参考 · BOOK5U-C004 上卷彩封、BOOK5P111-C004 上卷第 111 页](portraits.md#风之万里封面与插画) · 不计正片。
+
 [第17、21集署名木鈴](https://www.mau2.com/anime/juunikokuki/casts?page=2)，与[原案目录74a、74b](https://yamadakawaraban.ninja-web.net/TVanimationTwelveKingdomsCharacterBlueprintList_osaka20240502.pdf#page=1)的大木鈴对应。新增候选集，尚未验图。
 
 [![第 38 集](https://is1-ssl.mzstatic.com/image/thumb/EPfemha2cdJA4u4p1qOuaw/340x261KF.TVALC02.webp?color=050811&style=l)](https://tv.apple.com/jp/episode/%E9%A2%A8%E3%81%AE%E4%B8%87%E9%87%8C-%E9%BB%8E%E6%98%8E%E3%81%AE%E7%A9%BA--%E5%8D%81%E4%BA%94%E7%AB%A0/umc.cmc.485bqut1zsuuwd32ygvu5ucfd?showId=umc.cmc.2dietkwrdddpedk32ar757bd5)
@@ -156,6 +162,8 @@
 |[![大木铃 后景局部](../assets/stills/ep28/06-18.jpg)](../assets/stills/ep28/06-18.jpg)|[第 28 集](https://tubitv.com/tv-shows/556892/s01-e28-a-great-distance-in-the-wind-the-sky-at-dawn-pt-6) **06:18** · S2802<br>**后景局部**<br>清秀身后可见中分深发、灰紫肩部和白袖，脸被马尾遮住。与 S2801 对看，不据此定表情或鞋履。|
 
 ### 祥琼
+
+[出版参考 · BOOK5U-C005 上卷彩封](portraits.md#风之万里封面与插画) · 不计正片。
 
 [![第 38 集](https://is1-ssl.mzstatic.com/image/thumb/EPfemha2cdJA4u4p1qOuaw/340x261KF.TVALC02.webp?color=050811&style=l)](https://tv.apple.com/jp/episode/%E9%A2%A8%E3%81%AE%E4%B8%87%E9%87%8C-%E9%BB%8E%E6%98%8E%E3%81%AE%E7%A9%BA--%E5%8D%81%E4%BA%94%E7%AB%A0/umc.cmc.485bqut1zsuuwd32ygvu5ucfd?showId=umc.cmc.2dietkwrdddpedk32ar757bd5)
 
@@ -200,6 +208,8 @@
 
 ### 桓魋
 
+[出版参考 · BOOK5L-C009 下卷彩封](portraits.md#风之万里封面与插画) · 不计正片。
+
 庆国将领 · 人形、兽形与军装  
 [返回庆国及庆国相关人物](#庆国及庆国相关人物)
 
@@ -209,6 +219,8 @@
 |[![桓魋在右缘](../assets/stills/ep40/11-57.jpg)](../assets/stills/ep40/11-57.jpg)|[第 40 集](https://tubitv.com/tv-shows/556904/s01-e40-ally-of-the-moon) **11:57** · M40-17<br>**左向站姿局部**<br>右缘人物朝左，束发、深色外层、浅色下摆和鞋尖可见。右半身被画框截断，远景不能量比例。|
 
 ### 虎啸
+
+[出版参考 · BOOK5L-C010 下卷彩封、BOOK5P266-C010 下卷第 266 页](portraits.md#风之万里封面与插画) · 不计正片。
 
 夕晖之兄 · 旅店与起事时期  
 [返回庆国及庆国相关人物](#庆国及庆国相关人物)
@@ -220,6 +232,8 @@
 |[![虎啸 后景肩臂](../assets/stills/ep34/15-00.jpg)](../assets/stills/ep34/15-00.jpg)|[第 34 集](https://tubitv.com/tv-shows/556898/s01-e34-a-great-distance-in-the-wind-the-sky-at-dawn-pt-11) **15:00** · M34-12<br>**后景肩臂**<br>左侧裸上臂，右上露橄榄褐衣身和浅黄领巾。夕晖发髻在前，与 14:56 对照。脸与脚出画。|
 
 ### 夕晖
+
+[出版参考 · BOOK5L-C011 下卷彩封](portraits.md#风之万里封面与插画) · 不计正片。
 
 虎啸之弟 · 兄弟同框比例  
 [返回庆国及庆国相关人物](#庆国及庆国相关人物)
@@ -288,6 +302,8 @@
 [柴望 · C070](../characters/C070/) · [第 35、37 集配音表](https://www.mau2.com/anime/juunikokuki/casts?page=3)列堀川仁。[小说人物索引](https://hensan.sakura.ne.jp/db/database/12kokuki/data/jinbutsu/saiboh.htm)列新潮《风之万里》下册第 194、195、354 页。仅作查页线索，未核正文。 待补可辨正片图。
 
 ### 迅雷
+
+[展目线索 · 旧版下卷第 339 页，勿与新版禁军群像混认](portraits.md#尚待验图)，未验图。
 
 [R071 第三方候选图，待核](../characters/C071/#待核图片)
 
@@ -882,6 +898,8 @@ DVD007-C049 · DVD 封绘，出版色。动画设定画集 7 页，姬路展目 
 待截图，先查第 2、27、33、34、36、37、38 集。
 
 ### 芥瑚
+
+[展目线索 · 新版下卷封底，非正封](portraits.md#尚待验图)，未验图。
 
 [![芥瑚](https://cs1.animestore.docomo.ne.jp/anime/1/12/96/dYyHew/002/efqVzA/11296002_1_6.png?1427216400000)](https://animestore.docomo.ne.jp/animestore/cd_pc?partId=11296002)
 

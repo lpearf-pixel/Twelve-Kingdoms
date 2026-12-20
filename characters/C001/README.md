@@ -4,7 +4,7 @@
 
 景王，蓬莱出身　｜　庆国及庆国相关人物　｜　检索名 阳子、中嶋陽子、陽子、景王阳子、中島陽子
 
-**13 张电视画面**　校服、行旅装、朝服分开。画集查页 校服29、30ab，袍31，武装45，DVD 封绘 7，DVD 封绘 8，DVD 封绘 2，DVD 封绘 14，DVD 封绘 18。待补 行旅装平视正侧与正背全身（UN06 仅侧面局部）、初敕朝服含鞋站姿与侧背。
+**13 张电视画面**　校服、行旅装、朝服分开。画集查页 校服29、30ab，袍31，武装45，DVD 封绘 7，DVD 封绘 8，DVD 封绘 2，DVD 封绘 14，DVD 封绘 18，青阳之曲16、69（据展目，已核出版社缩图）。待补 行旅装平视正侧与正背全身（UN06 仅侧面局部）、初敕朝服含鞋站姿与侧背。
 
 ![第 6 集 21:34 · 正面全身](../../assets/stills/ep06/21-34.jpg)
 
@@ -31,6 +31,10 @@
 **庆国 · 离宫骑乘** `kei_ride`　第27集灰衣高束发，按在位时期存放。骑乘不作行旅站姿。　暂无已归类镜头
 
 **小说插画 · 渡海** `novel_crossing`　仅出版插画，页码按展目推定，不对应 TV 服装。　暂无已归类镜头
+
+**出版 · 风之万里 上卷彩封** `wind_cover`　出版色，非动画核色。不与 TV 共用。　暂无已归类镜头
+
+**出版 · 风之万里 下卷第 266 页** `wind_battle`　待定色，未见同画彩稿。不与 TV 共用。　暂无已归类镜头
 
 ## 人物关系与发生时点
 
@@ -318,12 +322,16 @@ AC14552 · 正面 · 见鞋 · 项目已采纳（school）　蓬莱校服，深�
 
 [BOOK2P067-C001 月の影 影の海（上） · 黑白插画局部](https://www.shinchosha.co.jp/12kokuki/log/19.html)　新潮文库候选第67页，展目26，《青阳之曲》42页。侧向俯身伏在兽背上，头发与衣摆向右飘，脚部不清。不能用来补 TV 行旅装。 · [出版局部已看，页码据展目推定，颜色待定](https://www.shinchosha.co.jp/12kokuki/img/log/20120628_1.png)
 
+![风之万里 黎明之空 上卷彩封 彩色卷封](https://www.shinchosha.co.jp/12kokuki/img/log/20130328_1.jpg)
+
+[BOOK5 风之万里 黎明之空 上卷彩封 · 彩色卷封](https://www.shinchosha.co.jp/12kokuki/log/40.html)　展目76，《青阳之曲》16页。后景右向斜侧，红发高髻配金色鸟形饰件和长坠饰，浅色交领外叠菱格纹衣。胸下被前景遮挡，未见鞋。不能补 TV 初敕或冠服。 · [出版色，非动画核色](https://www.shinchosha.co.jp/12kokuki/img/log/20130328_1.jpg)
+
+<a href="https://www.shinchosha.co.jp/12kokuki/log/44.html"><img src="https://www.shinchosha.co.jp/12kokuki/img/log/20130505_3.png" width="339" alt="风之万里 黎明之空 下卷第 266 页（上）"><br><img src="https://www.shinchosha.co.jp/12kokuki/img/log/20130505_4.png" width="339" alt="风之万里 黎明之空 下卷第 266 页（下）"></a>
+
+[BOOK5P266-C001 风之万里 黎明之空 下卷第 266 页 · 黑白插画](https://www.shinchosha.co.jp/12kokuki/log/44.html)　展目97，《青阳之曲》69页。后景侧向画右持剑，长发向左扬起，下身与前景长柄交叠，可见一足，双鞋不全。仅作战斗动态参考。 · [待定色，未见同画彩稿](https://www.shinchosha.co.jp/12kokuki/img/log/20130505_3.png)
+
 ![月之影 影之海 卷封](https://www.shinchosha.co.jp/12kokuki/img/common/book/124052/pc_book.png)
 
 [BOOK2 月之影 影之海 · 卷封](https://www.shinchosha.co.jp/12kokuki/series/2.html)　作品整体用色，仅作篇章参考，不认定画中每个人的身份 · [外链](https://www.shinchosha.co.jp/12kokuki/img/common/book/124052/pc_book.png)
-
-![风之万里 黎明之空 卷封](https://www.shinchosha.co.jp/12kokuki/img/common/book/124056/pc_book.png)
-
-[BOOK5 风之万里 黎明之空 · 卷封](https://www.shinchosha.co.jp/12kokuki/series/5.html)　作品整体用色，仅作篇章参考，不认定画中每个人的身份 · [外链](https://www.shinchosha.co.jp/12kokuki/img/common/book/124056/pc_book.png)
 
 候选集号　1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 22 23 24 25 26 27 28 29 30 32 33 34 35 36 37 38 39 40 41 42 43 44 45

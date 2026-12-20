@@ -90,6 +90,18 @@
       "title": "小说插画 · 渡海",
       "note": "仅出版插画，页码按展目推定，不对应 TV 服装。",
       "frame_ids": []
+    },
+    {
+      "id": "wind_cover",
+      "title": "出版 · 风之万里 上卷彩封",
+      "note": "出版色，非动画核色。不与 TV 共用。",
+      "frame_ids": []
+    },
+    {
+      "id": "wind_battle",
+      "title": "出版 · 风之万里 下卷第 266 页",
+      "note": "待定色，未见同画彩稿。不与 TV 共用。",
+      "frame_ids": []
     }
   ],
   "frames": [
@@ -683,21 +695,35 @@
       "variant": "novel_crossing"
     },
     {
+      "id": "BOOK5",
+      "work": "风之万里 黎明之空 上卷彩封",
+      "type": "彩色卷封",
+      "notes": "展目76，《青阳之曲》16页。后景右向斜侧，红发高髻配金色鸟形饰件和长坠饰，浅色交领外叠菱格纹衣。胸下被前景遮挡，未见鞋。不能补 TV 初敕或冠服。",
+      "source": "https://www.shinchosha.co.jp/12kokuki/log/40.html",
+      "image": "https://www.shinchosha.co.jp/12kokuki/img/log/20130328_1.jpg",
+      "status": "出版色，非动画核色",
+      "date": "2026-12-20",
+      "variant": "wind_cover"
+    },
+    {
+      "id": "BOOK5P266-C001",
+      "work": "风之万里 黎明之空 下卷第 266 页",
+      "type": "黑白插画",
+      "notes": "展目97，《青阳之曲》69页。后景侧向画右持剑，长发向左扬起，下身与前景长柄交叠，可见一足，双鞋不全。仅作战斗动态参考。",
+      "source": "https://www.shinchosha.co.jp/12kokuki/log/44.html",
+      "image": "https://www.shinchosha.co.jp/12kokuki/img/log/20130505_3.png",
+      "status": "待定色，未见同画彩稿",
+      "date": "2026-12-20",
+      "image_bottom": "https://www.shinchosha.co.jp/12kokuki/img/log/20130505_4.png",
+      "variant": "wind_battle"
+    },
+    {
       "id": "BOOK2",
       "work": "月之影 影之海",
       "type": "卷封",
       "notes": "作品整体用色，仅作篇章参考，不认定画中每个人的身份",
       "source": "https://www.shinchosha.co.jp/12kokuki/series/2.html",
       "image": "https://www.shinchosha.co.jp/12kokuki/img/common/book/124052/pc_book.png",
-      "status": "外链"
-    },
-    {
-      "id": "BOOK5",
-      "work": "风之万里 黎明之空",
-      "type": "卷封",
-      "notes": "作品整体用色，仅作篇章参考，不认定画中每个人的身份",
-      "source": "https://www.shinchosha.co.jp/12kokuki/series/5.html",
-      "image": "https://www.shinchosha.co.jp/12kokuki/img/common/book/124056/pc_book.png",
       "status": "外链"
     }
   ],
@@ -946,7 +972,7 @@
     44,
     45
   ],
-  "artbook_pages": "校服29、30ab，袍31，武装45，DVD 封绘 7，DVD 封绘 8，DVD 封绘 2，DVD 封绘 14，DVD 封绘 18",
+  "artbook_pages": "校服29、30ab，袍31，武装45，DVD 封绘 7，DVD 封绘 8，DVD 封绘 2，DVD 封绘 14，DVD 封绘 18，青阳之曲16、69（据展目，已核出版社缩图）",
   "turnaround": "未核齐",
   "missing": "行旅装平视正侧与正背全身（UN06 仅侧面局部）、初敕朝服含鞋站姿与侧背",
   "production_ready": false,

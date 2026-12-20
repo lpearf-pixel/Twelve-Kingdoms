@@ -178,6 +178,18 @@
         "小说插画 · 渡海",
         "",
         "仅出版插画，页码按展目推定，不对应 TV 服装。"
+      ],
+      [
+        "wind_cover",
+        "出版 · 风之万里 上卷彩封",
+        "",
+        "出版色，非动画核色。不与 TV 共用。"
+      ],
+      [
+        "wind_battle",
+        "出版 · 风之万里 下卷第 266 页",
+        "",
+        "待定色，未见同画彩稿。不与 TV 共用。"
       ]
     ],
     "景麒": [
@@ -376,6 +388,18 @@
         "旅途",
         "S2801 S2802",
         "与清秀同行。"
+      ],
+      [
+        "wind_cover",
+        "出版 · 风之万里 上卷彩封",
+        "",
+        "出版色，非动画核色。不与 TV 共用。"
+      ],
+      [
+        "wind_cliff",
+        "出版 · 风之万里 上卷第 111 页",
+        "",
+        "待定色，未见同画彩稿。不与 TV 共用。"
       ]
     ],
     "祥琼": [
@@ -396,6 +420,12 @@
         "失位后 · 恭国",
         "X2701",
         "关注身份落差。侧面神情不能单独证明动机。"
+      ],
+      [
+        "wind_cover",
+        "出版 · 风之万里 上卷彩封",
+        "",
+        "出版色，非动画核色。不与 TV 共用。"
       ]
     ],
     "尚隆": [
@@ -584,6 +614,18 @@
         "拓峰 · 第34集",
         "M34-10 M34-11 M34-12",
         "仅按连续镜头归组，裁切影响兄弟身高比较。"
+      ],
+      [
+        "wind_cover",
+        "出版 · 风之万里 下卷彩封",
+        "",
+        "出版色，非动画核色。不与 TV 共用。"
+      ],
+      [
+        "wind_battle",
+        "出版 · 风之万里 下卷第 266 页",
+        "",
+        "待定色，未见同画彩稿。不与 TV 共用。"
       ]
     ],
     "夕晖": [
@@ -592,6 +634,12 @@
         "拓峰 · 第34集",
         "M34-09 M34-08 M34-13",
         "仅按连续镜头归组，裁切影响兄弟身高比较。"
+      ],
+      [
+        "wind_cover",
+        "出版 · 风之万里 下卷彩封",
+        "",
+        "出版色，非动画核色。不与 TV 共用。"
       ]
     ],
     "采麒": [
@@ -660,6 +708,14 @@
         "小说插画 · 升山途中",
         "",
         "仅出版插画，页码按展目推定，不对应 TV 服装。"
+      ]
+    ],
+    "桓魋": [
+      [
+        "wind_cover",
+        "出版 · 风之万里 下卷彩封",
+        "",
+        "出版色，非动画核色。不与 TV 共用。"
       ]
     ]
   },
@@ -1501,7 +1557,9 @@
     "中岛阳子": {
       "DVD008-C001": "journey",
       "DVD018-C001": "armor",
-      "BOOK2P067-C001": "novel_crossing"
+      "BOOK2P067-C001": "novel_crossing",
+      "BOOK5": "wind_cover",
+      "BOOK5P266-C001": "wind_battle"
     },
     "乐俊": {
       "DVD008-C003": "rat"
@@ -1542,6 +1600,23 @@
     },
     "利广": {
       "BOOK7P305-C020": "ascent"
+    },
+    "祥琼": {
+      "BOOK5U-C005": "wind_cover"
+    },
+    "大木铃": {
+      "BOOK5U-C004": "wind_cover",
+      "BOOK5P111-C004": "wind_cliff"
+    },
+    "夕晖": {
+      "BOOK5L-C011": "wind_cover"
+    },
+    "虎啸": {
+      "BOOK5L-C010": "wind_cover",
+      "BOOK5P266-C010": "wind_battle"
+    },
+    "桓魋": {
+      "BOOK5L-C009": "wind_cover"
     }
   },
   "credit_sources": {
@@ -1583,6 +1658,9 @@
     "BOOK1V1991-C040": "https://www.shinchosha.co.jp/12kokuki/img/log/20120622_2.png",
     "R059": "https://www.shinchosha.co.jp/12kokuki/img/log/20120622_2.png",
     "R024": "https://www.shinchosha.co.jp/12kokuki/img/log/20120622_2.png",
-    "R028B": "https://www.shinchosha.co.jp/12kokuki/img/log/20120622_2.png"
+    "R028B": "https://www.shinchosha.co.jp/12kokuki/img/log/20120622_2.png",
+    "BOOK5P111-C004": "https://www.shinchosha.co.jp/12kokuki/img/log/20130505_2.png",
+    "BOOK5P266-C010": "https://www.shinchosha.co.jp/12kokuki/img/log/20130505_4.png",
+    "BOOK5P266-C001": "https://www.shinchosha.co.jp/12kokuki/img/log/20130505_4.png"
   }
 }

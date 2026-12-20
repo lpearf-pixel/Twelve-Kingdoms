@@ -6,7 +6,14 @@
   "group": "庆国及庆国相关人物",
   "role": "庆国将领",
   "focus": "人形、兽形与军装",
-  "variants": [],
+  "variants": [
+    {
+      "id": "wind_cover",
+      "title": "出版 · 风之万里 下卷彩封",
+      "note": "出版色，非动画核色。不与 TV 共用。",
+      "frame_ids": []
+    }
+  ],
   "frames": [
     {
       "id": "M40-12",
@@ -63,6 +70,17 @@
       "image": "https://www.nbcuni.co.jp/rondorobe/anime/blu-ray/12kokuki/images/jacket3.png",
       "status": "已核商品图，人物依展目",
       "date": "2026-12-19"
+    },
+    {
+      "id": "BOOK5L-C009",
+      "work": "风之万里 黎明之空 下卷彩封",
+      "type": "彩色卷封",
+      "notes": "展目78，《青阳之曲》18页。左后斜正面，深发、浅褐外袍与深色交领，腰下与前景交叠。左下露出一只褐靴，无法单凭封面确定归属。",
+      "source": "https://www.shinchosha.co.jp/12kokuki/log/41.html",
+      "image": "https://www.shinchosha.co.jp/12kokuki/img/log/20130328_2.jpg",
+      "status": "出版色，非动画核色",
+      "date": "2026-12-20",
+      "variant": "wind_cover"
     }
   ],
   "relations": [
@@ -99,7 +117,7 @@
     39,
     40
   ],
-  "artbook_pages": "75",
+  "artbook_pages": "75，青阳之曲18（据展目，已核出版社缩图）",
   "turnaround": "未核齐",
   "missing": "同装全身正侧背核验",
   "production_ready": false,

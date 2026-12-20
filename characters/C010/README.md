@@ -4,7 +4,7 @@
 
 夕晖之兄　｜　庆国及庆国相关人物　｜　检索名 虎嘯
 
-**3 张电视画面**　旅店与起事时期。画集查页 77。待补 完整正脸与全身。
+**3 张电视画面**　旅店与起事时期。画集查页 77，青阳之曲18、69（据展目，已核出版社缩图）。待补 完整正脸与全身。
 
 ![第 34 集 14:56 · 上身局部](../../assets/stills/ep34/14-56.jpg)
 
@@ -13,6 +13,10 @@
 ## 剧情阶段与造型判断（含剧透）
 
 **拓峰 · 第34集** `takuhou`　仅按连续镜头归组，裁切影响兄弟身高比较。　M34-10 / M34-11 / M34-12
+
+**出版 · 风之万里 下卷彩封** `wind_cover`　出版色，非动画核色。不与 TV 共用。　暂无已归类镜头
+
+**出版 · 风之万里 下卷第 266 页** `wind_battle`　待定色，未见同画彩稿。不与 TV 共用。　暂无已归类镜头
 
 ## 人物关系与发生时点
 
@@ -45,5 +49,13 @@ AC14533 · 近正面 · 见鞋　黄巾、无袖深衣，双臂外露，交叉�
 ![BOX3 外盒 发行方包装缩图](https://www.nbcuni.co.jp/rondorobe/anime/blu-ray/12kokuki/images/jacket3.png)
 
 [BX3-C010 BOX3 外盒 · 发行方包装缩图](https://www.nbcuni.co.jp/rondorobe/anime/blu-ray/12kokuki/)　第122页群像。中央红发阳子，未核定服装场次。外盒仅展示部分构图。 · [已核商品图，人物依展目](https://www.nbcuni.co.jp/rondorobe/anime/blu-ray/12kokuki/images/jacket3.png)
+
+![风之万里 黎明之空 下卷彩封 彩色卷封](https://www.shinchosha.co.jp/12kokuki/img/log/20130328_2.jpg)
+
+[BOOK5L-C010 风之万里 黎明之空 下卷彩封 · 彩色卷封](https://www.shinchosha.co.jp/12kokuki/log/41.html)　展目78，《青阳之曲》18页。中景向左张口，束发后垂浅色巾尾，橙黄领巾、深色肩甲、裸臂与护腕。长柄横过身前，腿脚被遮。 · [出版色，非动画核色](https://www.shinchosha.co.jp/12kokuki/img/log/20130328_2.jpg)
+
+<a href="https://www.shinchosha.co.jp/12kokuki/log/44.html"><img src="https://www.shinchosha.co.jp/12kokuki/img/log/20130505_3.png" width="339" alt="风之万里 黎明之空 下卷第 266 页（上）"><br><img src="https://www.shinchosha.co.jp/12kokuki/img/log/20130505_4.png" width="339" alt="风之万里 黎明之空 下卷第 266 页（下）"></a>
+
+[BOOK5P266-C010 风之万里 黎明之空 下卷第 266 页 · 黑白插画](https://www.shinchosha.co.jp/12kokuki/log/44.html)　展目97，《青阳之曲》69页。前景近正面屈膝，束发、颈巾、肩甲、护腕和长柄弯刃可辨，画右绑带鞋清楚，另一足接近画框下缘。 · [待定色，未见同画彩稿](https://www.shinchosha.co.jp/12kokuki/img/log/20130505_3.png)
 
 候选集号　30 32 33 34 35 36 37 38 39

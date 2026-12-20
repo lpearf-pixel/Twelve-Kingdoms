@@ -100,6 +100,58 @@
 - [BOOK9P43-C021 泰麒](../characters/C021/) · 画左朝右上方仰视，短发、交领，张口抬手，腰以下及脚裁切。
 - [BOOK9P43-C023 李斋](../characters/C023/) · 画右向左下方低头，束发、肩部甲片与纹饰可见，手搭剑柄，腿脚裁切。
 
+## 风之万里封面与插画
+
+2013 年新潮文库版。对照[姬路展览整理表第 2 页](https://yamadakawaraban.ninja-web.net/event2025_12himeji_Episode_Novel_TwelveKingdoms_Illustration.pdf#page=2)和[第 3 页](https://yamadakawaraban.ninja-web.net/event2025_12himeji_Episode_Novel_TwelveKingdoms_Illustration.pdf#page=3)。已看新潮社公开缩图，页码据展目，未验画集原页。封面是组合构图，不能证明人物同场或相互认识。插画保留黑白，封面只供对比，未证实同场同装。
+
+### 上卷彩封
+
+[原 BOOK5 卷页](https://www.shinchosha.co.jp/12kokuki/series/5.html) · [原缩图](https://www.shinchosha.co.jp/12kokuki/img/common/book/124056/pc_book.png)与下图为同一封面，只计一幅。
+
+<a href="https://www.shinchosha.co.jp/12kokuki/log/40.html"><img src="https://www.shinchosha.co.jp/12kokuki/img/log/20130328_1.jpg" alt="上卷彩封" width="339"></a>
+
+[新潮社原页](https://www.shinchosha.co.jp/12kokuki/log/40.html) · 展目 76 · 《青阳之曲》16 页 · 出版色，非动画核色
+
+[BOOK5 · 中岛阳子](../characters/C001/)　后景右向斜侧，红发高髻配金色鸟形饰件和长坠饰，浅色交领外叠菱格纹衣。胸下被前景遮挡，未见鞋。不能补 TV 初敕或冠服。
+
+[BOOK5U-C005 · 祥琼](../characters/C005/)　左前侧抱双耳陶罐，银蓝卷发、粉头巾、紫色挽袖上衣和浅褐裙层，脚出画。
+
+[BOOK5U-C004 · 大木铃](../characters/C004/)　右前侧背向画右，长辫垂背，灰蓝卷袖、浅褐褶裙，手提木桶，足部出画。
+
+### 下卷彩封
+
+<a href="https://www.shinchosha.co.jp/12kokuki/log/41.html"><img src="https://www.shinchosha.co.jp/12kokuki/img/log/20130328_2.jpg" alt="下卷彩封" width="339"></a>
+
+[新潮社原页](https://www.shinchosha.co.jp/12kokuki/log/41.html) · 展目 78 · 《青阳之曲》18 页 · 出版色，非动画核色
+
+[BOOK5L-C011 · 夕晖](../characters/C011/)　前景持弓，斜向画右，黑发束起，橙黄领巾、灰白衣和蓝灰袖口。箭袋在肩后，腿脚出画。
+
+[BOOK5L-C010 · 虎啸](../characters/C010/)　中景向左张口，束发后垂浅色巾尾，橙黄领巾、深色肩甲、裸臂与护腕。长柄横过身前，腿脚被遮。
+
+[BOOK5L-C009 · 桓魋](../characters/C009/)　左后斜正面，深发、浅褐外袍与深色交领，腰下与前景交叠。左下露出一只褐靴，无法单凭封面确定归属。
+
+### 上卷第 111 页
+
+<a href="https://www.shinchosha.co.jp/12kokuki/log/43.html"><img src="https://www.shinchosha.co.jp/12kokuki/img/log/20130505_1.png" alt="上卷第 111 页" width="339"><br><img src="https://www.shinchosha.co.jp/12kokuki/img/log/20130505_2.png" alt="上卷第 111 页下半" width="339"></a>
+
+[新潮社原页](https://www.shinchosha.co.jp/12kokuki/log/43.html) · 展目 82 · 《青阳之曲》62 页 · 待定色，未见同画彩稿
+
+[BOOK5P111-C004 · 大木铃](../characters/C004/)　上方侧身攀崖，长发扬起，一手执绳，长袖与束腰衣摆向下垂，双腿屈起，足部与岩面重叠。左下有赤虎。
+
+### 下卷第 266 页
+
+<a href="https://www.shinchosha.co.jp/12kokuki/log/44.html"><img src="https://www.shinchosha.co.jp/12kokuki/img/log/20130505_3.png" alt="下卷第 266 页" width="339"><br><img src="https://www.shinchosha.co.jp/12kokuki/img/log/20130505_4.png" alt="下卷第 266 页下半" width="339"></a>
+
+[新潮社原页](https://www.shinchosha.co.jp/12kokuki/log/44.html) · 展目 97 · 《青阳之曲》69 页 · 待定色，未见同画彩稿
+
+[BOOK5P266-C010 · 虎啸](../characters/C010/)　前景近正面屈膝，束发、颈巾、肩甲、护腕和长柄弯刃可辨，画右绑带鞋清楚，另一足接近画框下缘。
+
+[BOOK5P266-C001 · 中岛阳子](../characters/C001/)　后景侧向画右持剑，长发向左扬起，下身与前景长柄交叠，可见一足，双鞋不全。仅作战斗动态参考。
+
+### 尚待验图
+
+迅雷在旧版下卷第 339 页与阳子、景麒同列（展目 99）。新版下卷第 361 页只列阳子、景麒和禁军（展目 100），不能据此点名迅雷。芥瑚在新版下卷封底（展目 79），与上方三人正封分开。
+
 ## 魔性之子初版对照
 
 [新潮社对照图](https://www.shinchosha.co.jp/12kokuki/log/17.html)左侧为 1991 年初版，右侧为已收录的 2012 年版。上下两段合看，只新增左侧一幅。[姬路展览整理表](https://yamadakawaraban.ninja-web.net/event2025_12himeji_Episode_Novel_TwelveKingdoms_Illustration.pdf#page=1)第 4 项列出初版五名角色，对应《久远之庭》第 5 页。画集原页未验，名单未注明各人位置。

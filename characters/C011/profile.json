@@ -18,6 +18,12 @@
         "M34-08",
         "M34-13"
       ]
+    },
+    {
+      "id": "wind_cover",
+      "title": "出版 · 风之万里 下卷彩封",
+      "note": "出版色，非动画核色。不与 TV 共用。",
+      "frame_ids": []
     }
   ],
   "frames": [
@@ -88,6 +94,17 @@
       "image": "https://www.nbcuni.co.jp/rondorobe/anime/blu-ray/12kokuki/images/jacket3.png",
       "status": "已核商品图，人物依展目",
       "date": "2026-12-19"
+    },
+    {
+      "id": "BOOK5L-C011",
+      "work": "风之万里 黎明之空 下卷彩封",
+      "type": "彩色卷封",
+      "notes": "展目78，《青阳之曲》18页。前景持弓，斜向画右，黑发束起，橙黄领巾、灰白衣和蓝灰袖口。箭袋在肩后，腿脚出画。",
+      "source": "https://www.shinchosha.co.jp/12kokuki/log/41.html",
+      "image": "https://www.shinchosha.co.jp/12kokuki/img/log/20130328_2.jpg",
+      "status": "出版色，非动画核色",
+      "date": "2026-12-20",
+      "variant": "wind_cover"
     }
   ],
   "relations": [
@@ -114,7 +131,7 @@
     38,
     39
   ],
-  "artbook_pages": "76",
+  "artbook_pages": "76，青阳之曲18（据展目，已核出版社缩图）",
   "turnaround": "未核齐",
   "missing": "正面、背面及足部",
   "production_ready": false,

@@ -18,6 +18,18 @@
         "M34-11",
         "M34-12"
       ]
+    },
+    {
+      "id": "wind_cover",
+      "title": "出版 · 风之万里 下卷彩封",
+      "note": "出版色，非动画核色。不与 TV 共用。",
+      "frame_ids": []
+    },
+    {
+      "id": "wind_battle",
+      "title": "出版 · 风之万里 下卷第 266 页",
+      "note": "待定色，未见同画彩稿。不与 TV 共用。",
+      "frame_ids": []
     }
   ],
   "frames": [
@@ -97,6 +109,29 @@
       "image": "https://www.nbcuni.co.jp/rondorobe/anime/blu-ray/12kokuki/images/jacket3.png",
       "status": "已核商品图，人物依展目",
       "date": "2026-12-19"
+    },
+    {
+      "id": "BOOK5L-C010",
+      "work": "风之万里 黎明之空 下卷彩封",
+      "type": "彩色卷封",
+      "notes": "展目78，《青阳之曲》18页。中景向左张口，束发后垂浅色巾尾，橙黄领巾、深色肩甲、裸臂与护腕。长柄横过身前，腿脚被遮。",
+      "source": "https://www.shinchosha.co.jp/12kokuki/log/41.html",
+      "image": "https://www.shinchosha.co.jp/12kokuki/img/log/20130328_2.jpg",
+      "status": "出版色，非动画核色",
+      "date": "2026-12-20",
+      "variant": "wind_cover"
+    },
+    {
+      "id": "BOOK5P266-C010",
+      "work": "风之万里 黎明之空 下卷第 266 页",
+      "type": "黑白插画",
+      "notes": "展目97，《青阳之曲》69页。前景近正面屈膝，束发、颈巾、肩甲、护腕和长柄弯刃可辨，画右绑带鞋清楚，另一足接近画框下缘。",
+      "source": "https://www.shinchosha.co.jp/12kokuki/log/44.html",
+      "image": "https://www.shinchosha.co.jp/12kokuki/img/log/20130505_3.png",
+      "status": "待定色，未见同画彩稿",
+      "date": "2026-12-20",
+      "image_bottom": "https://www.shinchosha.co.jp/12kokuki/img/log/20130505_4.png",
+      "variant": "wind_battle"
     }
   ],
   "relations": [
@@ -123,7 +158,7 @@
     38,
     39
   ],
-  "artbook_pages": "77",
+  "artbook_pages": "77，青阳之曲18、69（据展目，已核出版社缩图）",
   "turnaround": "未核齐",
   "missing": "完整正脸与全身",
   "production_ready": false,

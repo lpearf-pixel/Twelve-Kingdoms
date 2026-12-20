@@ -4,7 +4,7 @@
 
 铃，蓬莱出身　｜　庆国及庆国相关人物　｜　检索名 鈴、木鈴、木铃、铃、大木鈴
 
-**4 张电视画面**　仙籍时期与旅装分开。画集查页 74a全身与背面、74b表情（木鈴）。待补 同装全身正侧背核验。
+**4 张电视画面**　仙籍时期与旅装分开。画集查页 74a全身与背面、74b表情（木鈴），青阳之曲16、62（据展目，已核出版社缩图）。待补 同装全身正侧背核验。
 
 ![第 34 集 15:07 · 近正面](../../assets/stills/ep34/15-07.jpg)
 
@@ -15,6 +15,10 @@
 **侍奉梨耀** `service`　长久受役，寄希望于同为蓬莱出身的景王。　暂无已归类镜头
 
 **旅途** `travel`　与清秀同行。　S2801 / S2802
+
+**出版 · 风之万里 上卷彩封** `wind_cover`　出版色，非动画核色。不与 TV 共用。　暂无已归类镜头
+
+**出版 · 风之万里 上卷第 111 页** `wind_cliff`　待定色，未见同画彩稿。不与 TV 共用。　暂无已归类镜头
 
 ## 人物关系与发生时点
 
@@ -87,5 +91,13 @@ AC14549 · 近正面 · 见鞋　束发，浅色外衣、深色前幅和宽裤�
 ![BOX3 外盒 发行方包装缩图](https://www.nbcuni.co.jp/rondorobe/anime/blu-ray/12kokuki/images/jacket3.png)
 
 [BX3-C004 BOX3 外盒 · 发行方包装缩图](https://www.nbcuni.co.jp/rondorobe/anime/blu-ray/12kokuki/)　第122页群像。中央红发阳子，未核定服装场次。外盒仅展示部分构图。 · [已核商品图，人物依展目](https://www.nbcuni.co.jp/rondorobe/anime/blu-ray/12kokuki/images/jacket3.png)
+
+![风之万里 黎明之空 上卷彩封 彩色卷封](https://www.shinchosha.co.jp/12kokuki/img/log/20130328_1.jpg)
+
+[BOOK5U-C004 风之万里 黎明之空 上卷彩封 · 彩色卷封](https://www.shinchosha.co.jp/12kokuki/log/40.html)　展目76，《青阳之曲》16页。右前侧背向画右，长辫垂背，灰蓝卷袖、浅褐褶裙，手提木桶，足部出画。 · [出版色，非动画核色](https://www.shinchosha.co.jp/12kokuki/img/log/20130328_1.jpg)
+
+<a href="https://www.shinchosha.co.jp/12kokuki/log/43.html"><img src="https://www.shinchosha.co.jp/12kokuki/img/log/20130505_1.png" width="339" alt="风之万里 黎明之空 上卷第 111 页（上）"><br><img src="https://www.shinchosha.co.jp/12kokuki/img/log/20130505_2.png" width="339" alt="风之万里 黎明之空 上卷第 111 页（下）"></a>
+
+[BOOK5P111-C004 风之万里 黎明之空 上卷第 111 页 · 黑白插画](https://www.shinchosha.co.jp/12kokuki/log/43.html)　展目82，《青阳之曲》62页。上方侧身攀崖，长发扬起，一手执绳，长袖与束腰衣摆向下垂，双腿屈起，足部与岩面重叠。左下有赤虎。 · [待定色，未见同画彩稿](https://www.shinchosha.co.jp/12kokuki/img/log/20130505_1.png)
 
 候选集号　17 21 23 24 25 26 27 28 29 30 31 32 33 34 35 36 37 38 39

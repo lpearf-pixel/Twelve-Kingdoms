@@ -1,5 +1,7 @@
 # 十二国记｜原著与动画补完研究
 
+[风之万里封面与插画](docs/portraits.md#风之万里封面与插画) · 2 幅彩封、2 幅黑白插画，6 人 9 条标注。上卷彩封沿用 BOOK5。查询用 `wind_cover`、`wind_cliff`、`wind_battle`，均为出版参考。
+
 [《魔性之子》初版对照](docs/portraits.md#魔性之子初版对照) · 新增 1 幅出版外链，按 `cover_1991` 查高里要和广濑。[廉麟、白汕子、傲滥位置待核](docs/design-review.md#初版封面位置待核)。
 
 [三幅出版插画](docs/portraits.md#三幅出版插画) · 阳子与骠骑、尚隆与六太、顽丘与利广。另有[骠骑头肩待核](docs/design-review.md#骠骑头肩待核)。均不计正片。

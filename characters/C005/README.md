@@ -4,7 +4,7 @@
 
 芳国公主，后失去身份　｜　庆国及庆国相关人物　｜　检索名 祥瓊
 
-**1 张电视画面**　公主装、恭国服役装和旅装分开。画集查页 十六岁72，王宫73。待补 同装全身正侧背核验。
+**1 张电视画面**　公主装、恭国服役装和旅装分开。画集查页 十六岁72，王宫73，青阳之曲16（据展目，已核出版社缩图）。待补 同装全身正侧背核验。
 
 ![第 27 集 03:00 · 右向低头](../../assets/stills/ep27/03-00.jpg)
 
@@ -17,6 +17,8 @@
 **失位后 · 芳国里家** `village`　第26集里人已知其公主身份，不能据此外推为此前人人知情。　暂无已归类镜头
 
 **失位后 · 恭国** `kyou`　关注身份落差。侧面神情不能单独证明动机。　X2701
+
+**出版 · 风之万里 上卷彩封** `wind_cover`　出版色，非动画核色。不与 TV 共用。　暂无已归类镜头
 
 ## 人物关系与发生时点
 
@@ -99,5 +101,9 @@ AC14545 · 斜正 · 见鞋　蓝紫披发，灰绿宽袖与浅褐长裙，粉�
 ![BOX3 外盒 发行方包装缩图](https://www.nbcuni.co.jp/rondorobe/anime/blu-ray/12kokuki/images/jacket3.png)
 
 [BX3-C005 BOX3 外盒 · 发行方包装缩图](https://www.nbcuni.co.jp/rondorobe/anime/blu-ray/12kokuki/)　第122页群像。中央红发阳子，未核定服装场次。外盒仅展示部分构图。 · [已核商品图，人物依展目](https://www.nbcuni.co.jp/rondorobe/anime/blu-ray/12kokuki/images/jacket3.png)
+
+![风之万里 黎明之空 上卷彩封 彩色卷封](https://www.shinchosha.co.jp/12kokuki/img/log/20130328_1.jpg)
+
+[BOOK5U-C005 风之万里 黎明之空 上卷彩封 · 彩色卷封](https://www.shinchosha.co.jp/12kokuki/log/40.html)　展目76，《青阳之曲》16页。左前侧抱双耳陶罐，银蓝卷发、粉头巾、紫色挽袖上衣和浅褐裙层，脚出画。 · [出版色，非动画核色](https://www.shinchosha.co.jp/12kokuki/img/log/20130328_1.jpg)
 
 候选集号　23 24 25 26 27 28 29 30 31 32 33 34 35 36 37 38 39 40

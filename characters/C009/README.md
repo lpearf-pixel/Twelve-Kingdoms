@@ -4,11 +4,15 @@
 
 庆国将领　｜　庆国及庆国相关人物　｜　检索名 桓魋
 
-**2 张电视画面**　人形、兽形与军装。画集查页 75。待补 同装全身正侧背核验。
+**2 张电视画面**　人形、兽形与军装。画集查页 75，青阳之曲18（据展目，已核出版社缩图）。待补 同装全身正侧背核验。
 
 ![第 40 集 10:56 · 左侧面](../../assets/stills/ep40/10-56.jpg)
 
 [第 40 集 10:56 · 左侧面](https://tubitv.com/tv-shows/556904/s01-e40-ally-of-the-moon) · M40-12 · 阶段待核　黑发束起，额前尖发束，耳廓和下颌清楚。冠顶裁切
+
+## 剧情阶段与造型判断（含剧透）
+
+**出版 · 风之万里 下卷彩封** `wind_cover`　出版色，非动画核色。不与 TV 共用。　暂无已归类镜头
 
 ## 人物关系与发生时点
 
@@ -45,5 +49,9 @@ AC14530 · 斜正 · 见鞋　执长兵器，短甲、浅色褶片、绑腿。
 ![BOX3 外盒 发行方包装缩图](https://www.nbcuni.co.jp/rondorobe/anime/blu-ray/12kokuki/images/jacket3.png)
 
 [BX3-C009 BOX3 外盒 · 发行方包装缩图](https://www.nbcuni.co.jp/rondorobe/anime/blu-ray/12kokuki/)　第122页群像。中央红发阳子，未核定服装场次。外盒仅展示部分构图。 · [已核商品图，人物依展目](https://www.nbcuni.co.jp/rondorobe/anime/blu-ray/12kokuki/images/jacket3.png)
+
+![风之万里 黎明之空 下卷彩封 彩色卷封](https://www.shinchosha.co.jp/12kokuki/img/log/20130328_2.jpg)
+
+[BOOK5L-C009 风之万里 黎明之空 下卷彩封 · 彩色卷封](https://www.shinchosha.co.jp/12kokuki/log/41.html)　展目78，《青阳之曲》18页。左后斜正面，深发、浅褐外袍与深色交领，腰下与前景交叠。左下露出一只褐靴，无法单凭封面确定归属。 · [出版色，非动画核色](https://www.shinchosha.co.jp/12kokuki/img/log/20130328_2.jpg)
 
 候选集号　33 34 35 36 37 38 39 40
