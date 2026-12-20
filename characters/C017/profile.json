@@ -168,7 +168,7 @@
       "time": "17:36",
       "source": "https://tubitv.com/tv-shows/556892/s01-e28-a-great-distance-in-the-wind-the-sky-at-dawn-pt-6",
       "view": "俯拍背面站姿",
-      "notes": "右侧发髻至后裙下缘入画。深背片白边、浅黄绿宽袖、粉紫与白色裙层清楚，鞋被裙遮住。",
+      "notes": "右侧发髻至后裙下缘入画。深背片白边、浅黄绿宽袖、粉紫与白色裙层清楚，鞋被裙遮住。腰带下深色背片向中间收成尖角，白边下方先露粉紫短层，再露白色长褶。",
       "variant": "court",
       "path": "assets/stills/ep28/17-36.jpg",
       "url": "https://raw.githubusercontent.com/lpearf-pixel/Twelve-Kingdoms/main/assets/stills/ep28/17-36.jpg",
@@ -454,6 +454,15 @@
         313
       ],
       "frame": "Z2805"
+    },
+    {
+      "part": "腰下背片",
+      "hex": "#49484D",
+      "xy": [
+        390,
+        412
+      ],
+      "frame": "Z2807"
     }
   ],
   "publications": [

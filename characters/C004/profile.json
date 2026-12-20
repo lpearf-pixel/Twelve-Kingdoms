@@ -29,6 +29,15 @@
       ]
     },
     {
+      "id": "takuhou",
+      "title": "拓峰 · 第34集",
+      "note": "14:56 前景后脑与 15:07 正面低束发相互对照。后脑局部不作全身背面。",
+      "frame_ids": [
+        "M34-14",
+        "M34-07"
+      ]
+    },
+    {
       "id": "wind_cover",
       "title": "出版 · 风之万里 上卷彩封",
       "note": "出版色，非动画核色。不与 TV 共用。",
@@ -48,8 +57,8 @@
       "time": "15:07",
       "source": "https://tubitv.com/tv-shows/556898/s01-e34-a-great-distance-in-the-wind-the-sky-at-dawn-pt-11",
       "view": "近正面",
-      "notes": "低束发与银灰发绳，眉心抬起，嘴微张",
-      "variant": null,
+      "notes": "低束发与银灰发绳，眉心抬起，嘴微张。额前中分，耳前留一绺细发，深色交领内露浅边。下缘只到肩领，鞋未入画。",
+      "variant": "takuhou",
       "path": "assets/stills/ep34/15-07.jpg",
       "url": "https://raw.githubusercontent.com/lpearf-pixel/Twelve-Kingdoms/main/assets/stills/ep34/15-07.jpg",
       "sha256": "836506d040f8a1ab3d5be9e4103594e68e2897606ce2d92e093eedeeafa2fecb"
@@ -89,6 +98,18 @@
       "path": "assets/stills/ep28/06-18.jpg",
       "url": "https://raw.githubusercontent.com/lpearf-pixel/Twelve-Kingdoms/main/assets/stills/ep28/06-18.jpg",
       "sha256": "45ea9dee4dcaf5c75fe3c26ad9367629f3cba782ef15d47826afcba486373443"
+    },
+    {
+      "id": "M34-14",
+      "episode": 34,
+      "time": "14:56",
+      "source": "https://tubitv.com/tv-shows/556898/s01-e34-a-great-distance-in-the-wind-the-sky-at-dawn-pt-11",
+      "view": "前景斜后方头部",
+      "notes": "左下前景棕黑发在颈后低束，银灰发绳多圈，与 15:07 的 M34-07 对照。仅后脑、耳侧和发绳入画，下缘截断发尾，未见脸、衣身或鞋。",
+      "variant": "takuhou",
+      "path": "assets/stills/ep34/14-56.jpg",
+      "url": "https://raw.githubusercontent.com/lpearf-pixel/Twelve-Kingdoms/main/assets/stills/ep34/14-56.jpg",
+      "sha256": "9dfece294e47e17f5f256702eea8e8c30146dd97175244866adc9251781a6ed7"
     }
   ],
   "colors": [
@@ -118,6 +139,24 @@
         395
       ],
       "frame": "S2801"
+    },
+    {
+      "part": "拓峰后发",
+      "hex": "#4F4745",
+      "xy": [
+        135,
+        340
+      ],
+      "frame": "M34-14"
+    },
+    {
+      "part": "拓峰深领",
+      "hex": "#3A3A3A",
+      "xy": [
+        207,
+        421
+      ],
+      "frame": "M34-07"
     }
   ],
   "publications": [
@@ -208,6 +247,17 @@
       "period": "TV 第27集，铃逃离梨耀后入宫求见",
       "source": "TV 第27集 · Hulu 日本分集简介",
       "url": "https://www.hulu.jp/watch/60740271",
+      "evidence": "tv_synopsis"
+    },
+    {
+      "subject": "C004",
+      "object": "C014",
+      "subject_name": "大木铃",
+      "object_name": "升纮",
+      "relation": "得知清秀死因后决意找升纮报仇",
+      "period": "TV 第32集，简介仅确认铃的意图，不能据此认定双方已见面或升纮知情",
+      "source": "TV 第32集 · Apple TV 日本分集简介",
+      "url": "https://tv.apple.com/jp/episode/%E9%A2%A8%E3%81%AE%E4%B8%87%E9%87%8C-%E9%BB%8E%E6%98%8E%E3%81%AE%E7%A9%BA--%E4%B9%9D%E7%AB%A0/umc.cmc.2nd9qaoeuj0ik0i1zbhapf32t?showId=umc.cmc.2dietkwrdddpedk32ar757bd5",
       "evidence": "tv_synopsis"
     }
   ],

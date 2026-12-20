@@ -889,5 +889,16 @@
     "source": "TV 第45集 · Apple TV 日本分集简介",
     "url": "https://tv.apple.com/jp/episode/%E6%9D%B1%E3%81%AE%E6%B5%B7%E7%A5%9E-%E8%A5%BF%E3%81%AE%E6%BB%84%E6%B5%B7--%E8%BB%A2%E7%AB%A0/umc.cmc.2z50uifhf34c13qcv7xzf9053?showId=umc.cmc.2dietkwrdddpedk32ar757bd5",
     "evidence": "tv_synopsis"
+  },
+  {
+    "subject": "C004",
+    "object": "C014",
+    "subject_name": "大木铃",
+    "object_name": "升纮",
+    "relation": "得知清秀死因后决意找升纮报仇",
+    "period": "TV 第32集，简介仅确认铃的意图，不能据此认定双方已见面或升纮知情",
+    "source": "TV 第32集 · Apple TV 日本分集简介",
+    "url": "https://tv.apple.com/jp/episode/%E9%A2%A8%E3%81%AE%E4%B8%87%E9%87%8C-%E9%BB%8E%E6%98%8E%E3%81%AE%E7%A9%BA--%E4%B9%9D%E7%AB%A0/umc.cmc.2nd9qaoeuj0ik0i1zbhapf32t?showId=umc.cmc.2dietkwrdddpedk32ar757bd5",
+    "evidence": "tv_synopsis"
   }
 ]

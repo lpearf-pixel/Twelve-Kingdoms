@@ -1,5 +1,7 @@
 # 按角色查动画画面
 
+[拓峰三人同框](character-assets.md#拓峰三人同框) · 第 34 集 14:56 补记左下角的铃（M34-14）。原图复用，未增加截图。
+
 [蓬山衣饰与转章对谈](character-assets.md#蓬山衣饰与转章对谈) · 泰麒背徽、蓉可披帛和阳子分期查询。第 20 集六太双臂交叠，已更正手势。
 
 [正片取色覆盖](character-assets.md#正片取色覆盖) · 32 名有截图的角色均有镜头色样。全库 93 人中尚有 61 人缺首张正片图，同装三视图另行核验。
@@ -42,7 +44,7 @@
 
 先按人物找图。每张图都可点击放大，集号链接打开 Tubi 正片，时间按该版播放器读到秒，采集与读数有短暂时差，复查可前后找约 2 秒。部分画面裁去控件，只保留人物所在区域。图片权利归原权利人。
 
-**93 个角色档案中，32 个已有截图，55 个有候选集待截图，6 个先查出版资料。** 同框图按角色分别标注，66 个 JPG 对应 105 条图中人物记录。截到局部也会展示，完整三视图须同套衣装、站姿、头脚入画且方向可辨。
+**93 个角色档案中，32 个已有截图，55 个有候选集待截图，6 个先查出版资料。** 同框图按角色分别标注，66 个 JPG 对应 106 条图中人物记录。截到局部也会展示，完整三视图须同套衣装、站姿、头脚入画且方向可辨。
 
 候选集来自[第 1–13 集](https://www.mau2.com/anime/juunikokuki/casts)、[14–26 集](https://www.mau2.com/anime/juunikokuki/casts?page=2)、[27–39 集](https://www.mau2.com/anime/juunikokuki/casts?page=3)及[40–45 集](https://www.mau2.com/anime/juunikokuki/casts?page=4)的配音记录。仅用于找镜头，可能包含回顾或画外音。未列名也不能据此断言没有出镜。当前名单覆盖原图册人物并扩展到部分配角，仍可增加。
 
@@ -91,8 +93,8 @@
 |---|---|
 |[![中岛阳子 正面全身](../assets/stills/ep06/21-34.jpg)](../assets/stills/ep06/21-34.jpg)|[第 6 集](https://tubitv.com/tv-shows/556870/s01-e06-shadow-of-the-moon-sea-of-the-shadow-pt-6) **21:34** · Y0601<br>**正面全身**<br>右侧头顶至双鞋入画。灰紫上衣、浅色腰片、收脚裤和黑鞋，双手在腹前横持包裹的剑，手臂挡腰。双脚鞋尖分向两侧，裤口收在踝上，裤脚与低口鞋之间露出一段脚踝。剑带在画右垂成弧。|
 |[![中岛阳子 正面服装细节](../assets/stills/ep06/16-00.jpg)](../assets/stills/ep06/16-00.jpg)|[第 6 集](https://tubitv.com/tv-shows/556870/s01-e06-shadow-of-the-moon-sea-of-the-shadow-pt-6) **16:00** · Y0602<br>**正面服装细节**<br>包布剑柄露于画面左肩上，细带斜过胸前。翻袖、腰间浅色褶片与正中系结清楚，小腿下段出画。高束发髻，两侧各留一缕卷发垂至胸前。斜带自画左肩延至画右腰，腰结下分两条垂带。|
-|[![中岛阳子 右向斜背全身](../assets/stills/ep06/22-16.jpg)](../assets/stills/ep06/22-16.jpg)|[第 6 集](https://tubitv.com/tv-shows/556870/s01-e06-shadow-of-the-moon-sea-of-the-shadow-pt-6) **22:16** · Y0603<br>**右向斜背全身**<br>画面中间红发人物，束发盖住后颈，腰围后片与鞋入画。人物小，不能当作严格侧面。|
-|[![中岛阳子 初敕近正面站姿](../assets/stills/ep39/22-56.jpg)](../assets/stills/ep39/22-56.jpg)|[第 39 集](https://tubitv.com/tv-shows/556903/s01-e39-a-great-distance-in-the-wind-the-sky-at-dawn-the-final-chapter) **22:56** · Y3901<br>**初敕近正面站姿**<br>左侧从头顶至白色下层可见，黑色外袍金边交领、金腰带、紫袖白袖口、浅紫褶层。台阶遮脚，不能推断鞋型。黑色外袍下缘有一条窄金边，浅紫褶层下另露白层。画右袖口下垂的浅紫布片末端斜收。|
+|[![中岛阳子 右向斜背全身](../assets/stills/ep06/22-16.jpg)](../assets/stills/ep06/22-16.jpg)|[第 6 集](https://tubitv.com/tv-shows/556870/s01-e06-shadow-of-the-moon-sea-of-the-shadow-pt-6) **22:16** · Y0603<br>**右向斜背全身**<br>画面中间红发人物，束发盖住后颈，腰围后片与鞋入画。人物小，不能当作严格侧面。发束在背部上半段形成暗红色块，画右手垂在浅色腰围旁，双脚轮廓相叠。|
+|[![中岛阳子 初敕近正面站姿](../assets/stills/ep39/22-56.jpg)](../assets/stills/ep39/22-56.jpg)|[第 39 集](https://tubitv.com/tv-shows/556903/s01-e39-a-great-distance-in-the-wind-the-sky-at-dawn-the-final-chapter) **22:56** · Y3901<br>**初敕近正面站姿**<br>左侧从头顶至白色下层可见，黑色外袍金边交领、金腰带、紫袖白袖口、浅紫褶层。台阶遮脚，不能推断鞋型。黑色外袍下缘有一条窄金边，浅紫褶层下另露白层。画右袖口下垂的浅紫布片末端斜收。画左袖外侧较亮，袖口下露少量手指，画右袖口下的长垂片在左侧未见全貌。|
 |[![中岛阳子 初敕左侧脸](../assets/stills/ep39/20-39.jpg)](../assets/stills/ep39/20-39.jpg)|[第 39 集](https://tubitv.com/tv-shows/556903/s01-e39-a-great-distance-in-the-wind-the-sky-at-dawn-the-final-chapter) **20:39** · Y3902<br>**初敕左侧脸**<br>金色发饰、束起的长发、紫色立领和金色斜襟。仅见头肩。眉头压低，唇微启。鬓发收至耳后，马尾根部有金色束饰，发尾出画。|
 |[![中岛阳子 右侧坐姿](../assets/stills/ep01/10-36.jpg)](../assets/stills/ep01/10-36.jpg)|[第 1 集](https://tubitv.com/tv-shows/556865/s01-e01-shadow-of-the-moon-sea-of-the-shadow-pt-1) **10:36** · Y0102<br>**右侧坐姿**<br>左侧第二人，红发后收，校服长袖至腕。桌面及前排遮挡腰腿。|
 |[![中岛阳子 斜背回头](../assets/stills/ep01/11-28.jpg)](../assets/stills/ep01/11-28.jpg)|[第 1 集](https://tubitv.com/tv-shows/556865/s01-e01-shadow-of-the-moon-sea-of-the-shadow-pt-1) **11:28** · Y0103<br>**斜背回头**<br>右下红发半束，淡蓝发圈，下层长发披肩。仅见后领一角。|
@@ -168,7 +170,8 @@
 |---|---|
 |[![大木铃 斜正面](../assets/stills/ep27/08-08.jpg)](../assets/stills/ep27/08-08.jpg)|[第 27 集](https://tubitv.com/tv-shows/556891/s01-e27-a-great-distance-in-the-wind-the-sky-at-dawn-pt-5) **08:08** · M27-05<br>**斜正面**<br>长发披肩，深色交领内露白边。右侧裁切|
 |[![大木铃 斜背](../assets/stills/ep28/06-16.jpg)](../assets/stills/ep28/06-16.jpg)|[第 28 集](https://tubitv.com/tv-shows/556892/s01-e28-a-great-distance-in-the-wind-the-sky-at-dawn-pt-6) **06:16** · S2801<br>**斜背**<br>低马尾绕灰色发绳，后颈露出浅色内领和粉色系带|
-|[![大木铃 近正面](../assets/stills/ep34/15-07.jpg)](../assets/stills/ep34/15-07.jpg)|[第 34 集](https://tubitv.com/tv-shows/556898/s01-e34-a-great-distance-in-the-wind-the-sky-at-dawn-pt-11) **15:07** · M34-07<br>**近正面**<br>低束发与银灰发绳，眉心抬起，嘴微张|
+|[![大木铃 前景斜后方头部](../assets/stills/ep34/14-56.jpg)](../assets/stills/ep34/14-56.jpg)|[第 34 集](https://tubitv.com/tv-shows/556898/s01-e34-a-great-distance-in-the-wind-the-sky-at-dawn-pt-11) **14:56** · M34-14<br>**前景斜后方头部**<br>左下前景棕黑发在颈后低束，银灰发绳多圈，与 15:07 的 M34-07 对照。仅后脑、耳侧和发绳入画，下缘截断发尾，未见脸、衣身或鞋。|
+|[![大木铃 近正面](../assets/stills/ep34/15-07.jpg)](../assets/stills/ep34/15-07.jpg)|[第 34 集](https://tubitv.com/tv-shows/556898/s01-e34-a-great-distance-in-the-wind-the-sky-at-dawn-pt-11) **15:07** · M34-07<br>**近正面**<br>低束发与银灰发绳，眉心抬起，嘴微张。额前中分，耳前留一绺细发，深色交领内露浅边。下缘只到肩领，鞋未入画。|
 |[![大木铃 后景局部](../assets/stills/ep28/06-18.jpg)](../assets/stills/ep28/06-18.jpg)|[第 28 集](https://tubitv.com/tv-shows/556892/s01-e28-a-great-distance-in-the-wind-the-sky-at-dawn-pt-6) **06:18** · S2802<br>**后景局部**<br>清秀身后可见中分深发、灰紫肩部和白袖，脸被马尾遮住。与 S2801 对看，不据此定表情或鞋履。|
 
 ### 祥琼
@@ -342,7 +345,7 @@
 
 |画面|出处与可见范围|
 |---|---|
-|[![珠晶 俯拍背面站姿](../assets/stills/ep28/17-36.jpg)](../assets/stills/ep28/17-36.jpg)|[第 28 集](https://tubitv.com/tv-shows/556892/s01-e28-a-great-distance-in-the-wind-the-sky-at-dawn-pt-6) **17:36** · Z2807<br>**俯拍背面站姿**<br>右侧发髻至后裙下缘入画。深背片白边、浅黄绿宽袖、粉紫与白色裙层清楚，鞋被裙遮住。|
+|[![珠晶 俯拍背面站姿](../assets/stills/ep28/17-36.jpg)](../assets/stills/ep28/17-36.jpg)|[第 28 集](https://tubitv.com/tv-shows/556892/s01-e28-a-great-distance-in-the-wind-the-sky-at-dawn-pt-6) **17:36** · Z2807<br>**俯拍背面站姿**<br>右侧发髻至后裙下缘入画。深背片白边、浅黄绿宽袖、粉紫与白色裙层清楚，鞋被裙遮住。腰带下深色背片向中间收成尖角，白边下方先露粉紫短层，再露白色长褶。|
 |[![珠晶 右向斜背](../assets/stills/ep28/18-13.jpg)](../assets/stills/ep28/18-13.jpg)|[第 28 集](https://tubitv.com/tv-shows/556892/s01-e28-a-great-distance-in-the-wind-the-sky-at-dawn-pt-6) **18:13** · Z2808<br>**右向斜背**<br>左侧髻后红绳、白领、红色肩穗与浅色宽袖可辨，下半身出画。髻后绳结横展成双环，颈侧另见红色坠饰，肩穗上缘为白色弧边。|
 |[![珠晶 右向斜侧](../assets/stills/ep27/05-14.jpg)](../assets/stills/ep27/05-14.jpg)|[第 27 集](https://tubitv.com/tv-shows/556891/s01-e27-a-great-distance-in-the-wind-the-sky-at-dawn-pt-5) **05:14** · Z2705<br>**右向斜侧**<br>眼神偏侧，可辨金色花形耳饰、绿珠、环形鬓发和红绳。非严格侧面。|
 |[![珠晶 伸手局部](../assets/stills/ep27/05-23.jpg)](../assets/stills/ep27/05-23.jpg)|[第 27 集](https://tubitv.com/tv-shows/556891/s01-e27-a-great-distance-in-the-wind-the-sky-at-dawn-pt-5) **05:23** · Z2706<br>**伸手局部**<br>右方前景粉红指甲，白色宽袖口叠在浅黄绿袖内。人物主体为供麒。|
@@ -363,7 +366,7 @@
 
 |画面|出处与可见范围|
 |---|---|
-|[![供麒 俯拍背面全身](../assets/stills/ep28/17-36.jpg)](../assets/stills/ep28/17-36.jpg)|[第 28 集](https://tubitv.com/tv-shows/556892/s01-e28-a-great-distance-in-the-wind-the-sky-at-dawn-pt-6) **17:36** · K2803<br>**俯拍背面全身**<br>左侧金发至发梢、宽袖、深色袍摆和双鞋完整入画。长发遮后领，俯视透视缩短身高。|
+|[![供麒 俯拍背面全身](../assets/stills/ep28/17-36.jpg)](../assets/stills/ep28/17-36.jpg)|[第 28 集](https://tubitv.com/tv-shows/556892/s01-e28-a-great-distance-in-the-wind-the-sky-at-dawn-pt-6) **17:36** · K2803<br>**俯拍背面全身**<br>左侧金发至发梢、宽袖、深色袍摆和双鞋完整入画。长发遮后领，俯视透视缩短身高。发尾分束偏向画面右侧，在袍摆之上结束，两侧袖口垂在身侧。|
 |[![供麒 近正面上身](../assets/stills/ep28/17-41.jpg)](../assets/stills/ep28/17-41.jpg)|[第 28 集](https://tubitv.com/tv-shows/556892/s01-e28-a-great-distance-in-the-wind-the-sky-at-dawn-pt-6) **17:41** · K2804<br>**近正面上身**<br>金发向后分束，眉间微蹙，灰青高领与金色横扣清楚，裁至胸前。|
 |[![供麒 斜正面屈膝](../assets/stills/ep28/18-13.jpg)](../assets/stills/ep28/18-13.jpg)|[第 28 集](https://tubitv.com/tv-shows/556892/s01-e28-a-great-distance-in-the-wind-the-sky-at-dawn-pt-6) **18:13** · K2805<br>**斜正面屈膝**<br>右侧抬头，脸颊红痕、白袖口、门襟扣件与手背可见。非站姿。眉梢下垂，口微张。额发向后分束，耳旁发梢转红棕，脚出画。|
 |[![供麒 正面上身](../assets/stills/ep27/05-23.jpg)](../assets/stills/ep27/05-23.jpg)|[第 27 集](https://tubitv.com/tv-shows/556891/s01-e27-a-great-distance-in-the-wind-the-sky-at-dawn-pt-5) **05:23** · K2704<br>**正面上身**<br>高领至腰上，灰青门襟沿白边转折，四处扣件可见。前景手属于珠晶。眉头内抬，嘴角向下。领扣下白边在胸前收成尖角，领扣与下方三枚横扣分列。|

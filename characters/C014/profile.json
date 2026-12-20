@@ -30,6 +30,17 @@
       "source": "TV 第32集 · Hulu 日本分集简介",
       "url": "https://www.hulu.jp/watch/60740253",
       "evidence": "tv_synopsis"
+    },
+    {
+      "subject": "C004",
+      "object": "C014",
+      "subject_name": "大木铃",
+      "object_name": "升纮",
+      "relation": "得知清秀死因后决意找升纮报仇",
+      "period": "TV 第32集，简介仅确认铃的意图，不能据此认定双方已见面或升纮知情",
+      "source": "TV 第32集 · Apple TV 日本分集简介",
+      "url": "https://tv.apple.com/jp/episode/%E9%A2%A8%E3%81%AE%E4%B8%87%E9%87%8C-%E9%BB%8E%E6%98%8E%E3%81%AE%E7%A9%BA--%E4%B9%9D%E7%AB%A0/umc.cmc.2nd9qaoeuj0ik0i1zbhapf32t?showId=umc.cmc.2dietkwrdddpedk32ar757bd5",
+      "evidence": "tv_synopsis"
     }
   ],
   "candidate_episodes": [
@@ -41,7 +52,7 @@
     36,
     37
   ],
-  "artbook_pages": "初稿86，修改87",
+  "artbook_pages": "86a 初稿与87a 修改稿均列全身及背面，86b 表情5态、87b 表情4态（目录）",
   "turnaround": "未核齐",
   "missing": "首张可辨认正片图",
   "production_ready": false,

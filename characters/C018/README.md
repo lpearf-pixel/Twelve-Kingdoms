@@ -10,7 +10,7 @@
 
 ![第 28 集 17:36 · 俯拍背面全身](../../assets/stills/ep28/17-36.jpg)
 
-[第 28 集 17:36 · 俯拍背面全身](https://tubitv.com/tv-shows/556892/s01-e28-a-great-distance-in-the-wind-the-sky-at-dawn-pt-6) · K2803 · court　左侧金发至发梢、宽袖、深色袍摆和双鞋完整入画。长发遮后领，俯视透视缩短身高。
+[第 28 集 17:36 · 俯拍背面全身](https://tubitv.com/tv-shows/556892/s01-e28-a-great-distance-in-the-wind-the-sky-at-dawn-pt-6) · K2803 · court　左侧金发至发梢、宽袖、深色袍摆和双鞋完整入画。长发遮后领，俯视透视缩短身高。发尾分束偏向画面右侧，在袍摆之上结束，两侧袖口垂在身侧。
 
 ## 剧情阶段与造型判断（含剧透）
 

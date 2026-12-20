@@ -70,7 +70,7 @@
 
 ![第 28 集 17:36 · 俯拍背面站姿](../../assets/stills/ep28/17-36.jpg)
 
-[第 28 集 17:36 · 俯拍背面站姿](https://tubitv.com/tv-shows/556892/s01-e28-a-great-distance-in-the-wind-the-sky-at-dawn-pt-6) · Z2807 · court　右侧发髻至后裙下缘入画。深背片白边、浅黄绿宽袖、粉紫与白色裙层清楚，鞋被裙遮住。
+[第 28 集 17:36 · 俯拍背面站姿](https://tubitv.com/tv-shows/556892/s01-e28-a-great-distance-in-the-wind-the-sky-at-dawn-pt-6) · Z2807 · court　右侧发髻至后裙下缘入画。深背片白边、浅黄绿宽袖、粉紫与白色裙层清楚，鞋被裙遮住。腰带下深色背片向中间收成尖角，白边下方先露粉紫短层，再露白色长褶。
 
 ![第 28 集 17:49 · 近正面抬手](../../assets/stills/ep28/17-49.jpg)
 
