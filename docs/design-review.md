@@ -1,5 +1,16 @@
 # 造型确认记录
 
+## 黄昏之岸位置待核
+
+<a href="https://www.shinchosha.co.jp/12kokuki/log/62.html"><img src="https://www.shinchosha.co.jp/12kokuki/img/log/20140227_1.png" width="339" alt="黄昏之岸卷封上部"><br><img src="https://www.shinchosha.co.jp/12kokuki/img/log/20140227_2.png" width="339" alt="黄昏之岸卷封下部"></a>
+
+[出版社](https://www.shinchosha.co.jp/12kokuki/log/62.html) · [姬路展目143、144、154、155](https://yamadakawaraban.ninja-web.net/event2025_12himeji_Episode_Novel_TwelveKingdoms_Illustration.pdf#page=4)。同一幅图按角色分别确认，均未采纳。封底及内页只核目录。
+
+- R092B [飞燕](../characters/C092/) · 左侧深色长吻与上方羽翼是否同属飞燕？展目列名，但轮廓被人物隔断。
+- R093B [氾麟](../characters/C093/) · 下方数名浅发人物中，哪一位是氾麟？展目没有位置图，需对照新潮343页。
+- R059B [廉麟](../characters/C059/) · 上方阳子左下的浅发侧脸是否为廉麟？多名麒麟同画，发色不足以定位。
+- R027B [玉叶](../characters/C027/) · 下方左侧青绿宽袖、高髻人物是否为玉叶？需核冠饰，勿与卖糖玉叶混用。
+
 ## 吕迫与少春待核
 
 已查看两张转引图。下列集数只用于查找正片。两图均未采纳，无时间码，不用于取色或推算身高。

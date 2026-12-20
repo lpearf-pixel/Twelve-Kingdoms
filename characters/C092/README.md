@@ -1,0 +1,21 @@
+# 飞燕 · C092
+
+[人物目录](../) · [读取 JSON](profile.json) · [画集索引](../../docs/model-sheets.md)
+
+天马，姬路展目144列名　｜　戴国与蓬山　｜　检索名 飛燕
+
+**0 张电视画面**　头部、翼与四肢轮廓。画集查页 《青阳之曲》26、27页（展目143、144），未验原页。待补 待查封底单独构图和全身三面。
+
+暂无电视截图。候选集号仅作检索线索。
+
+人物关系待核，空表不代表没有交集。
+
+## 待核图片
+
+[逐张确认](../../docs/design-review.md) · 未采纳，不用于制作或取色。
+
+<a href="https://www.shinchosha.co.jp/12kokuki/log/62.html"><img src="https://www.shinchosha.co.jp/12kokuki/img/log/20140227_1.png" width="339" alt="黄昏の岸 暁の天（上）"><br><img src="https://www.shinchosha.co.jp/12kokuki/img/log/20140227_2.png" width="339" alt="黄昏の岸 暁の天（下）"></a>
+
+R092B · 黄昏の岸 暁の天 · 未采纳，位置待核。姬路展目143，《青阳之曲》26页。卷封群像未见完整足部，位置待核。 左侧深色长吻与上方羽翼是否同属飞燕？展目列名，但轮廓被人物隔断。
+
+候选集号　待查

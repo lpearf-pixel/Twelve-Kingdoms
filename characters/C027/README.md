@@ -20,4 +20,8 @@
 
 R027 · RENOTE 第16页 · 未采纳，时期、集号与时间码待核。近正面面部特写，深紫发、金色发饰、绿色圆耳坠、白立领。裁冠顶和脚。 条目指碧霞玄君。需与原案71b及蓬山正片对照，勿归入卖糖玉叶。
 
+<a href="https://www.shinchosha.co.jp/12kokuki/log/62.html"><img src="https://www.shinchosha.co.jp/12kokuki/img/log/20140227_1.png" width="339" alt="黄昏の岸 暁の天（上）"><br><img src="https://www.shinchosha.co.jp/12kokuki/img/log/20140227_2.png" width="339" alt="黄昏の岸 暁の天（下）"></a>
+
+R027B · 黄昏の岸 暁の天 · 未采纳，位置待核。姬路展目143，《青阳之曲》26页。卷封群像未见完整足部，位置待核。 下方左侧青绿宽袖、高髻人物是否为玉叶？需核冠饰，勿与卖糖玉叶混用。
+
 候选集号　15 17 18 20 21

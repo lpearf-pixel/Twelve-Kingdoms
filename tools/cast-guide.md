@@ -1,5 +1,7 @@
 # 人物档案库
 
+[黄昏之岸卷封](../docs/portraits.md#黄昏之岸卷封) · 用 `twilight_cover` 查询阳子、李斋、泰麒。飞燕和氾麟先查出版资料。
+
 [吕迫与少春待核](../docs/design-review.md#吕迫与少春待核) · R084、R086 只列入待审区，仍缺带时间码的正片图。
 
 [风之万里封面与插画](../docs/portraits.md#风之万里封面与插画) · 2 幅彩封、2 幅黑白插画，6 人 9 条标注。上卷彩封沿用 BOOK5。查询用 `wind_cover`、`wind_cliff`、`wind_battle`，均为出版参考。

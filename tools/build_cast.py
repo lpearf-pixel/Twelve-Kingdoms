@@ -87,7 +87,7 @@ for key, cid, phase, angle, foot, digest, width, height in read('design-referenc
         assert key not in data.get('approved_designs', {})
         designs[cid][-1].update(project_approved=False, review_question=data['review_designs'][key])
 def panel_html(item):
-    width, label = (339, item['work']) if item['id'].startswith('BOOK5P') else (650, '左初版，右新版')
+    width, label = (339, item['work']) if (item['id'].startswith('BOOK5P') or item['work'] == '黄昏の岸 暁の天') else (650, '左初版，右新版')
     return (f'<a href="{item["source"]}"><img src="{item["image"]}" width="{width}" alt="{label}（上）"><br>'
             f'<img src="{item["image_bottom"]}" width="{width}" alt="{label}（下）"></a>')
 
@@ -162,7 +162,7 @@ for name, group, alt, role, focus, episodes, *_ in people:
             palette.append(dict(part=area, hex=color, xy=[int(x),int(y)], frame=key))
     pub = [dict(id=k, work=w, type=t, notes=n, source=u, image=img, status=status, date=date)
            for k, who, w, t, n, u, img, status, date in refs if names.get(who)==cid and k not in frames and k not in external and k not in design_index and k not in candidate_ids]
-    covers = {'C001':[2], 'C021':[3], 'C022':[3], 'C023':[9], 'C030':[4], 'C031':[4]}
+    covers = {'C001':[2], 'C021':[3], 'C022':[3], 'C030':[4], 'C031':[4]}
     for vol in covers.get(cid, []):
         title, url = sources[str(vol)]
         book = {2:52,3:54,4:55,5:56,9:61,10:62}[vol]

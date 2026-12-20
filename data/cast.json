@@ -90,7 +90,9 @@
     "劳蕃生": "C088",
     "革牛": "C089",
     "凯之": "C090",
-    "小庸": "C091"
+    "小庸": "C091",
+    "飞燕": "C092",
+    "氾麟": "C093"
   },
   "extra_colors": [],
   "aliases": {
@@ -190,6 +192,12 @@
         "出版 · 风之万里 下卷第 266 页",
         "",
         "待定色，未见同画彩稿。不与 TV 共用。"
+      ],
+      [
+        "twilight_cover",
+        "出版 · 黄昏之岸卷封",
+        "",
+        "失踪与搜寻阶段的组合构图，不能据此认定同场或回戴造型。"
       ]
     ],
     "景麒": [
@@ -314,6 +322,12 @@
         "蓬莱 · 《魔性之子》1991 初版",
         "",
         "仅初版出版色，不与新版或 TV 互用。"
+      ],
+      [
+        "twilight_cover",
+        "出版 · 黄昏之岸卷封",
+        "",
+        "失踪与搜寻阶段的组合构图，不能据此认定同场或回戴造型。"
       ]
     ],
     "骁宗": [
@@ -354,6 +368,12 @@
         "戴国 · 失踪前的幼年泰麒与李斋",
         "",
         "《黄昏之岸》第一章插画，按画面年龄隔离，勿作回戴寻王造型。"
+      ],
+      [
+        "twilight_cover",
+        "出版 · 黄昏之岸卷封",
+        "",
+        "失踪与搜寻阶段的组合构图，不能据此认定同场或回戴造型。"
       ]
     ],
     "更夜": [
@@ -1371,7 +1391,11 @@
     "R024": "图上没有姓名标识。能否确认左上大幅面部为白汕子？",
     "R028B": "同画还有其他兽面。能否确认高里肩旁露齿的兽首为傲滥？",
     "R084": "图注转引 12 Kingdoms Wiki，未标集数。第 18 集另有醐孙及随从，需核对进香段称呼和第 19 集服装连续性。",
-    "R086": "图注转引 NeoApo。画中未见六太，需核对第 11 集回忆段的同框称呼，勿凭发髻与其他女仙混认。"
+    "R086": "图注转引 NeoApo。画中未见六太，需核对第 11 集回忆段的同框称呼，勿凭发髻与其他女仙混认。",
+    "R092B": "左侧深色长吻与上方羽翼是否同属飞燕？展目列名，但轮廓被人物隔断。",
+    "R093B": "下方数名浅发人物中，哪一位是氾麟？展目没有位置图，需对照新潮343页。",
+    "R059B": "上方阳子左下的浅发侧脸是否为廉麟？多名麒麟同画，发色不足以定位。",
+    "R027B": "下方左侧青绿宽袖、高髻人物是否为玉叶？需核冠饰，勿与卖糖玉叶混用。"
   },
   "tv_sources": {
     "H13": [
@@ -1540,11 +1564,13 @@
       "BOOK1-C021": "student",
       "BOOK3P147-C021": "child",
       "BOOK9P43-C021": "tai_before",
-      "BOOK1V1991-C021": "cover_1991"
+      "BOOK1V1991-C021": "cover_1991",
+      "BOOK9-C021": "twilight_cover"
     },
     "李斋": {
       "BOOK10V3-C023": "return",
-      "BOOK9P43-C023": "tai_before"
+      "BOOK9P43-C023": "tai_before",
+      "BOOK9": "twilight_cover"
     },
     "珠晶": {
       "Z01": "ascent"
@@ -1561,7 +1587,8 @@
       "DVD018-C001": "armor",
       "BOOK2P067-C001": "novel_crossing",
       "BOOK5": "wind_cover",
-      "BOOK5P266-C001": "wind_battle"
+      "BOOK5P266-C001": "wind_battle",
+      "BOOK9-C001": "twilight_cover"
     },
     "乐俊": {
       "DVD008-C003": "rat"
@@ -1663,6 +1690,13 @@
     "R028B": "https://www.shinchosha.co.jp/12kokuki/img/log/20120622_2.png",
     "BOOK5P111-C004": "https://www.shinchosha.co.jp/12kokuki/img/log/20130505_2.png",
     "BOOK5P266-C010": "https://www.shinchosha.co.jp/12kokuki/img/log/20130505_4.png",
-    "BOOK5P266-C001": "https://www.shinchosha.co.jp/12kokuki/img/log/20130505_4.png"
+    "BOOK5P266-C001": "https://www.shinchosha.co.jp/12kokuki/img/log/20130505_4.png",
+    "BOOK9": "https://www.shinchosha.co.jp/12kokuki/img/log/20140227_2.png",
+    "BOOK9-C021": "https://www.shinchosha.co.jp/12kokuki/img/log/20140227_2.png",
+    "BOOK9-C001": "https://www.shinchosha.co.jp/12kokuki/img/log/20140227_2.png",
+    "R092B": "https://www.shinchosha.co.jp/12kokuki/img/log/20140227_2.png",
+    "R093B": "https://www.shinchosha.co.jp/12kokuki/img/log/20140227_2.png",
+    "R059B": "https://www.shinchosha.co.jp/12kokuki/img/log/20140227_2.png",
+    "R027B": "https://www.shinchosha.co.jp/12kokuki/img/log/20140227_2.png"
   }
 }

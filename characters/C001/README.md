@@ -4,7 +4,7 @@
 
 景王，蓬莱出身　｜　庆国及庆国相关人物　｜　检索名 阳子、中嶋陽子、陽子、景王阳子、中島陽子
 
-**13 张电视画面**　校服、行旅装、朝服分开。画集查页 校服29、30ab，袍31，武装45，DVD 封绘 7，DVD 封绘 8，DVD 封绘 2，DVD 封绘 14，DVD 封绘 18，青阳之曲16、69（据展目，已核出版社缩图）。待补 行旅装平视正侧与正背全身（UN06 仅侧面局部）、初敕朝服含鞋站姿与侧背。
+**13 张电视画面**　校服、行旅装、朝服分开。画集查页 校服29、30ab，袍31，武装45，DVD 封绘 7，DVD 封绘 8，DVD 封绘 2，DVD 封绘 14，DVD 封绘 18，青阳之曲16、69（据展目，已核出版社缩图），黄昏卷封（青阳之曲26，已核出版社图）。待补 行旅装平视正侧与正背全身（UN06 仅侧面局部）、初敕朝服含鞋站姿与侧背。
 
 ![第 6 集 21:34 · 正面全身](../../assets/stills/ep06/21-34.jpg)
 
@@ -35,6 +35,8 @@
 **出版 · 风之万里 上卷彩封** `wind_cover`　出版色，非动画核色。不与 TV 共用。　暂无已归类镜头
 
 **出版 · 风之万里 下卷第 266 页** `wind_battle`　待定色，未见同画彩稿。不与 TV 共用。　暂无已归类镜头
+
+**出版 · 黄昏之岸卷封** `twilight_cover`　失踪与搜寻阶段的组合构图，不能据此认定同场或回戴造型。　暂无已归类镜头
 
 ## 人物关系与发生时点
 
@@ -329,6 +331,10 @@ AC14552 · 正面 · 见鞋 · 项目已采纳（school）　蓬莱校服，深�
 <a href="https://www.shinchosha.co.jp/12kokuki/log/44.html"><img src="https://www.shinchosha.co.jp/12kokuki/img/log/20130505_3.png" width="339" alt="风之万里 黎明之空 下卷第 266 页（上）"><br><img src="https://www.shinchosha.co.jp/12kokuki/img/log/20130505_4.png" width="339" alt="风之万里 黎明之空 下卷第 266 页（下）"></a>
 
 [BOOK5P266-C001 风之万里 黎明之空 下卷第 266 页 · 黑白插画](https://www.shinchosha.co.jp/12kokuki/log/44.html)　展目97，《青阳之曲》69页。后景侧向画右持剑，长发向左扬起，下身与前景长柄交叠，可见一足，双鞋不全。仅作战斗动态参考。 · [待定色，未见同画彩稿](https://www.shinchosha.co.jp/12kokuki/img/log/20130505_3.png)
+
+<a href="https://www.shinchosha.co.jp/12kokuki/log/62.html"><img src="https://www.shinchosha.co.jp/12kokuki/img/log/20140227_1.png" width="339" alt="黄昏の岸 暁の天（上）"><br><img src="https://www.shinchosha.co.jp/12kokuki/img/log/20140227_2.png" width="339" alt="黄昏の岸 暁の天（下）"></a>
+
+[BOOK9-C001 黄昏の岸 暁の天 · 彩色卷封](https://www.shinchosha.co.jp/12kokuki/log/62.html)　姬路展目143，《青阳之曲》26页。左上红发后束，向画左回望，蓝绿领肩局部可见，躯干与脚未展示。不能判作行旅装、初敕或冠服。 · [出版色，已核出版社图，未验画集原页](https://www.shinchosha.co.jp/12kokuki/img/log/20140227_1.png)
 
 ![月之影 影之海 卷封](https://www.shinchosha.co.jp/12kokuki/img/common/book/124052/pc_book.png)
 

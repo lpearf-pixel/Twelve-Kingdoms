@@ -1,0 +1,39 @@
+{
+  "schema": 1,
+  "id": "C092",
+  "name": "飞燕",
+  "aliases": [
+    "飛燕"
+  ],
+  "group": "戴国与蓬山",
+  "role": "天马，姬路展目144列名",
+  "focus": "头部、翼与四肢轮廓",
+  "variants": [],
+  "frames": [],
+  "colors": [],
+  "publications": [],
+  "relations": [],
+  "candidate_episodes": [],
+  "artbook_pages": "《青阳之曲》26、27页（展目143、144），未验原页",
+  "turnaround": "未核齐",
+  "missing": "待查封底单独构图和全身三面",
+  "production_ready": false,
+  "review_candidates": [
+    {
+      "id": "R092B",
+      "source": "https://www.shinchosha.co.jp/12kokuki/log/62.html",
+      "image": "https://www.shinchosha.co.jp/12kokuki/img/log/20140227_1.png",
+      "work": "黄昏の岸 暁の天",
+      "notes": "姬路展目143，《青阳之曲》26页。卷封群像未见完整足部，位置待核。",
+      "status": "未采纳，位置待核",
+      "date": "2026-12-20",
+      "review_question": "左侧深色长吻与上方羽翼是否同属飞燕？展目列名，但轮廓被人物隔断。",
+      "project_approved": false,
+      "evidence": "publisher_cover",
+      "variant": null,
+      "episode": null,
+      "time": null,
+      "image_bottom": "https://www.shinchosha.co.jp/12kokuki/img/log/20140227_2.png"
+    }
+  ]
+}

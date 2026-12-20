@@ -1,0 +1,39 @@
+{
+  "schema": 1,
+  "id": "C093",
+  "name": "氾麟",
+  "aliases": [
+    "泛麟"
+  ],
+  "group": "其他国家与使令",
+  "role": "与氾王同列于展目154，区别于峰麟 C043",
+  "focus": "人形发式、衣层与兽形分查",
+  "variants": [],
+  "frames": [],
+  "colors": [],
+  "publications": [],
+  "relations": [],
+  "candidate_episodes": [],
+  "artbook_pages": "《黄昏之岸》白心版下93页、新潮343页（展目154、155），未验原页",
+  "turnaround": "未核齐",
+  "missing": "待查单人插画、服色和全身三面",
+  "production_ready": false,
+  "review_candidates": [
+    {
+      "id": "R093B",
+      "source": "https://www.shinchosha.co.jp/12kokuki/log/62.html",
+      "image": "https://www.shinchosha.co.jp/12kokuki/img/log/20140227_1.png",
+      "work": "黄昏の岸 暁の天",
+      "notes": "姬路展目143，《青阳之曲》26页。卷封群像未见完整足部，位置待核。",
+      "status": "未采纳，位置待核",
+      "date": "2026-12-20",
+      "review_question": "下方数名浅发人物中，哪一位是氾麟？展目没有位置图，需对照新潮343页。",
+      "project_approved": false,
+      "evidence": "publisher_cover",
+      "variant": null,
+      "episode": null,
+      "time": null,
+      "image_bottom": "https://www.shinchosha.co.jp/12kokuki/img/log/20140227_2.png"
+    }
+  ]
+}

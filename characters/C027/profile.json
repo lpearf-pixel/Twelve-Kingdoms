@@ -54,6 +54,22 @@
       "variant": null,
       "episode": null,
       "time": null
+    },
+    {
+      "id": "R027B",
+      "source": "https://www.shinchosha.co.jp/12kokuki/log/62.html",
+      "image": "https://www.shinchosha.co.jp/12kokuki/img/log/20140227_1.png",
+      "work": "黄昏の岸 暁の天",
+      "notes": "姬路展目143，《青阳之曲》26页。卷封群像未见完整足部，位置待核。",
+      "status": "未采纳，位置待核",
+      "date": "2026-12-20",
+      "review_question": "下方左侧青绿宽袖、高髻人物是否为玉叶？需核冠饰，勿与卖糖玉叶混用。",
+      "project_approved": false,
+      "evidence": "publisher_cover",
+      "variant": null,
+      "episode": null,
+      "time": null,
+      "image_bottom": "https://www.shinchosha.co.jp/12kokuki/img/log/20140227_2.png"
     }
   ]
 }

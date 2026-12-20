@@ -154,6 +154,20 @@
 
 迅雷在旧版下卷第 339 页与阳子、景麒同列（展目 99）。新版下卷第 361 页只列阳子、景麒和禁军（展目 100），不能据此点名迅雷。芥瑚在新版下卷封底（展目 79），与上方三人正封分开。
 
+## 黄昏之岸卷封
+
+<a href="https://www.shinchosha.co.jp/12kokuki/log/62.html"><img src="https://www.shinchosha.co.jp/12kokuki/img/log/20140227_1.png" width="339" alt="黄昏之岸卷封上部"><br><img src="https://www.shinchosha.co.jp/12kokuki/img/log/20140227_2.png" width="339" alt="黄昏之岸卷封下部"></a>
+
+[新潮社无书腰图及说明](https://www.shinchosha.co.jp/12kokuki/log/62.html) · [原卷页](https://www.shinchosha.co.jp/12kokuki/series/9.html) · [原缩图](https://www.shinchosha.co.jp/12kokuki/img/common/book/124061/pc_book.png) · [姬路展目143](https://yamadakawaraban.ninja-web.net/event2025_12himeji_Episode_Novel_TwelveKingdoms_Illustration.pdf#page=4)
+
+沿用 BOOK9。上下两段合为一幅，出版色。展目指向《青阳之曲》26 页，未验画集原页。出版社说明李斋赴庆向阳子求援，众麒麟搜寻泰麒。组合构图不能证明众人当时已见到泰麒，也不能给第 43 页幼年回忆直接配色。
+
+- BOOK9 [李斋](../characters/C023/) · 画面中央向左俯身，红棕长卷发飘向右侧，暗甲、紫红宽袖、护腕与斜向左上的剑可辨。下身受群像遮挡，鞋不可见。
+- BOOK9-C021 [泰麒](../characters/C021/) · 出版社明示背影。上部偏右，深色长发垂背，灰蓝衣背与翼形重叠，面部及脚不可见，不能据此归属羽翼。
+- BOOK9-C001 [中岛阳子](../characters/C001/) · 左上红发后束，向画左回望，蓝绿领肩局部可见，躯干与脚未展示。不能判作行旅装、初敕或冠服。
+
+[飞燕、氾麟、廉麟、玉叶位置待核](design-review.md#黄昏之岸位置待核)
+
 ## 魔性之子初版对照
 
 [新潮社对照图](https://www.shinchosha.co.jp/12kokuki/log/17.html)左侧为 1991 年初版，右侧为已收录的 2012 年版。上下两段合看，只新增左侧一幅。[姬路展览整理表](https://yamadakawaraban.ninja-web.net/event2025_12himeji_Episode_Novel_TwelveKingdoms_Illustration.pdf#page=1)第 4 项列出初版五名角色，对应《久远之庭》第 5 页。画集原页未验，名单未注明各人位置。

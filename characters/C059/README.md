@@ -18,4 +18,8 @@
 
 R059 · 魔性の子（1991） · 未采纳，位置待核。姬路展目4，《久远之庭》5页。左封左下可见浅金发人物，局部受书腰遮挡，未见足部。 展目仅在初版列廉麟。能否确认左下浅金发人物为廉麟？
 
+<a href="https://www.shinchosha.co.jp/12kokuki/log/62.html"><img src="https://www.shinchosha.co.jp/12kokuki/img/log/20140227_1.png" width="339" alt="黄昏の岸 暁の天（上）"><br><img src="https://www.shinchosha.co.jp/12kokuki/img/log/20140227_2.png" width="339" alt="黄昏の岸 暁の天（下）"></a>
+
+R059B · 黄昏の岸 暁の天 · 未采纳，位置待核。姬路展目143，《青阳之曲》26页。卷封群像未见完整足部，位置待核。 上方阳子左下的浅发侧脸是否为廉麟？多名麒麟同画，发色不足以定位。
+
 候选集号　15

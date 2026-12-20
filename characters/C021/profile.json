@@ -49,6 +49,12 @@
       "title": "蓬莱 · 《魔性之子》1991 初版",
       "note": "仅初版出版色，不与新版或 TV 互用。",
       "frame_ids": []
+    },
+    {
+      "id": "twilight_cover",
+      "title": "出版 · 黄昏之岸卷封",
+      "note": "失踪与搜寻阶段的组合构图，不能据此认定同场或回戴造型。",
+      "frame_ids": []
     }
   ],
   "frames": [
@@ -298,6 +304,18 @@
       "variant": "cover_1991"
     },
     {
+      "id": "BOOK9-C021",
+      "work": "黄昏の岸 暁の天",
+      "type": "彩色卷封",
+      "notes": "姬路展目143，《青阳之曲》26页。出版社明示背影。上部偏右，深色长发垂背，灰蓝衣背与翼形重叠，面部及脚不可见，不能据此归属羽翼。",
+      "source": "https://www.shinchosha.co.jp/12kokuki/log/62.html",
+      "image": "https://www.shinchosha.co.jp/12kokuki/img/log/20140227_1.png",
+      "status": "出版色，已核出版社图，未验画集原页",
+      "date": "2026-12-20",
+      "image_bottom": "https://www.shinchosha.co.jp/12kokuki/img/log/20140227_2.png",
+      "variant": "twilight_cover"
+    },
+    {
       "id": "BOOK3",
       "work": "风之海 迷宫之岸",
       "type": "卷封",
@@ -429,7 +447,7 @@
     20,
     21
   ],
-  "artbook_pages": "高里要60、61，幼年62、63，白银卷1封面（青阳之曲 28），DVD 封绘 10，DVD 封绘 11，DVD 封绘 12，魔性の子封面（青阳之曲 6），《風の海 迷宮の岸》147页（出版局部），《黄昏の岸 暁の天》43页（出版局部），初版《魔性之子》久远之庭5（已核封面）",
+  "artbook_pages": "高里要60、61，幼年62、63，白银卷1封面（青阳之曲 28），DVD 封绘 10，DVD 封绘 11，DVD 封绘 12，魔性の子封面（青阳之曲 6），《風の海 迷宮の岸》147页（出版局部），《黄昏の岸 暁の天》43页（出版局部），初版《魔性之子》久远之庭5（已核封面），黄昏卷封（青阳之曲26，已核出版社图）",
   "turnaround": "未核齐",
   "missing": "蓬山左侧衣层可见，缺同装平视含鞋三面及回戴独立依据",
   "production_ready": false,

@@ -4,7 +4,7 @@
 
 戴国麒麟　｜　戴国与蓬山　｜　检索名 高里要
 
-**4 张电视画面**　蓬莱学生、蓬山幼年、回戴和麒麟形态分别建档。画集查页 高里要60、61，幼年62、63，白银卷1封面（青阳之曲 28），DVD 封绘 10，DVD 封绘 11，DVD 封绘 12，魔性の子封面（青阳之曲 6），《風の海 迷宮の岸》147页（出版局部），《黄昏の岸 暁の天》43页（出版局部），初版《魔性之子》久远之庭5（已核封面）。待补 蓬山左侧衣层可见，缺同装平视含鞋三面及回戴独立依据。
+**4 张电视画面**　蓬莱学生、蓬山幼年、回戴和麒麟形态分别建档。画集查页 高里要60、61，幼年62、63，白银卷1封面（青阳之曲 28），DVD 封绘 10，DVD 封绘 11，DVD 封绘 12，魔性の子封面（青阳之曲 6），《風の海 迷宮の岸》147页（出版局部），《黄昏の岸 暁の天》43页（出版局部），初版《魔性之子》久远之庭5（已核封面），黄昏卷封（青阳之曲26，已核出版社图）。待补 蓬山左侧衣层可见，缺同装平视含鞋三面及回戴独立依据。
 
 ![第 18 集 04:04 · 幼年正面](../../assets/stills/ep18/04-04.jpg)
 
@@ -23,6 +23,8 @@
 **戴国 · 失踪前的幼年泰麒与李斋** `tai_before`　《黄昏之岸》第一章插画，按画面年龄隔离，勿作回戴寻王造型。　暂无已归类镜头
 
 **蓬莱 · 《魔性之子》1991 初版** `cover_1991`　仅初版出版色，不与新版或 TV 互用。　暂无已归类镜头
+
+**出版 · 黄昏之岸卷封** `twilight_cover`　失踪与搜寻阶段的组合构图，不能据此认定同场或回戴造型。　暂无已归类镜头
 
 ## 人物关系与发生时点
 
@@ -179,6 +181,10 @@ AC14550 · 正面 · 见鞋 · 项目已采纳（child）　蓬山幼年，黑�
 <a href="https://www.shinchosha.co.jp/12kokuki/log/17.html"><img src="https://www.shinchosha.co.jp/12kokuki/img/log/20120622_1.png" width="650" alt="左初版，右新版（上）"><br><img src="https://www.shinchosha.co.jp/12kokuki/img/log/20120622_2.png" width="650" alt="左初版，右新版（下）"></a>
 
 [BOOK1V1991-C021 魔性の子（1991） · 初版卷封](https://www.shinchosha.co.jp/12kokuki/log/17.html)　姬路展目4，《久远之庭》5页。高里要在左封中部，短黑发，俯身向画左下看。白衬衫配浅蓝领带，腰间深色皮带，下方露出灰蓝裤腰。前景遮挡下身，脚不可见。 · [初版出版色，已核出版社对照图，未验画集原页](https://www.shinchosha.co.jp/12kokuki/img/log/20120622_1.png)
+
+<a href="https://www.shinchosha.co.jp/12kokuki/log/62.html"><img src="https://www.shinchosha.co.jp/12kokuki/img/log/20140227_1.png" width="339" alt="黄昏の岸 暁の天（上）"><br><img src="https://www.shinchosha.co.jp/12kokuki/img/log/20140227_2.png" width="339" alt="黄昏の岸 暁の天（下）"></a>
+
+[BOOK9-C021 黄昏の岸 暁の天 · 彩色卷封](https://www.shinchosha.co.jp/12kokuki/log/62.html)　姬路展目143，《青阳之曲》26页。出版社明示背影。上部偏右，深色长发垂背，灰蓝衣背与翼形重叠，面部及脚不可见，不能据此归属羽翼。 · [出版色，已核出版社图，未验画集原页](https://www.shinchosha.co.jp/12kokuki/img/log/20140227_1.png)
 
 ![风之海 迷宫之岸 卷封](https://www.shinchosha.co.jp/12kokuki/img/common/book/124054/pc_book.png)
 
