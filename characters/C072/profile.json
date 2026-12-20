@@ -1,0 +1,55 @@
+{
+  "schema": 1,
+  "id": "C072",
+  "name": "沃飞",
+  "aliases": [
+    "沃飛",
+    "白沃飛",
+    "白沃飞"
+  ],
+  "group": "雁国",
+  "role": "延麒女怪（次级资料待核）",
+  "focus": "翼根、羽层、爪足及尾部",
+  "variants": [],
+  "frames": [],
+  "colors": [],
+  "publications": [],
+  "relations": [
+    {
+      "subject": "C072",
+      "object": "C031",
+      "subject_name": "沃飞",
+      "object_name": "六太",
+      "relation": "待核 · 女怪护持延麒",
+      "period": "蓬莱幼年，不能据此认定 R072 的场次",
+      "source": "二手人物条目，待核原文与正片",
+      "url": "https://renote.net/articles/9630/page/7",
+      "evidence": "provisional"
+    }
+  ],
+  "candidate_episodes": [
+    11,
+    43
+  ],
+  "artbook_pages": "90（AG09c）全身、背面及表情共3态",
+  "turnaround": "未核齐",
+  "missing": "首张可辨认正片图",
+  "production_ready": false,
+  "review_candidates": [
+    {
+      "id": "R072",
+      "source": "https://renote.net/articles/9630/page/7",
+      "image": "https://renote.net/files/blobs/proxy/eyJfcmFpbHMiOnsiZGF0YSI6MTA5MTg2LCJwdXIiOiJibG9iX2lkIn19--96295b0177683753b72bb84787d4442698c097ed/11615c6e3751c398fbd12ee435bd11df.png",
+      "work": "RENOTE 第7页",
+      "notes": "近正面低头坐姿，浅色双翼上缘局部裁切，一侧爪足可见。右侧金鬃兽形卧伏，身体出右框。",
+      "status": "未采纳，时期、集号与时间码待核",
+      "date": "2026-12-20",
+      "review_question": "图中是兽形同伴，原站说明却提蓬莱濒危时段。仅待核翼者是不是沃飞，不绑定集号或六太时期。",
+      "project_approved": false,
+      "evidence": "third_party",
+      "variant": null,
+      "episode": null,
+      "time": null
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "C079",
+  "name": "勇前",
+  "aliases": [],
+  "group": "雁国",
+  "role": "元州篇人物",
+  "focus": "与第44集另署名的勇前の仲間分开",
+  "variants": [],
+  "frames": [],
+  "colors": [],
+  "publications": [],
+  "relations": [],
+  "candidate_episodes": [
+    43,
+    44
+  ],
+  "artbook_pages": "",
+  "turnaround": "未核齐",
+  "missing": "首张可辨认正片图",
+  "production_ready": false
+}

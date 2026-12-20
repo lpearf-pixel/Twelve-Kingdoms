@@ -28,6 +28,10 @@
 
 - [斡由](../C036/) → [六太](../C031/)　扣留 · TV 第43集，元州之乱　[TV 第43集 · d动画商城剧情简介](https://animestore.docomo.ne.jp/animestore/ci_pc?workId=11296&partId=11296043)
 
+- [沃飞](../C072/) → [六太](../C031/)　待核 · 女怪护持延麒 · 蓬莱幼年，不能据此认定 R072 的场次　[二手人物条目，待核原文与正片](https://renote.net/articles/9630/page/7)
+
+- [悧角](../C073/) → [六太](../C031/)　待核 · 延麒的使令 · 元州之乱，骑乘画面待核　[二手人物条目，待核原文与正片](https://renote.net/articles/9630/page/7)
+
 ## 镜头色样
 
 ![镜头色值与坐标](colors.svg)

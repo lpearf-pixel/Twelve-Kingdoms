@@ -44,6 +44,7 @@ sources['F41'] = ('TV 41 · 09:16', raw + 'assets/stills/ep41/09-16.jpg')
 sources['F01'] = ('TV 01 · 课堂同框', raw + 'assets/stills/ep01/10-36.jpg')
 sources['AG13'] = ('动画原案展目 54 页', 'https://yamadakawaraban.ninja-web.net/TVanimationTwelveKingdomsCharacterBlueprintList_osaka20240502.pdf')
 sources['AG59'] = ('动画原案大阪展目 59 页', 'https://yamadakawaraban.ninja-web.net/TVanimationTwelveKingdomsCharacterBlueprintList_osaka20240502.pdf#page=1')
+sources['EN7'] = ('二手人物条目，待核原文与正片', 'https://renote.net/articles/9630/page/7')
 sources['K23'] = ('二手人物资料，待核原文', 'https://renote.net/articles/9630/page/10')
 sources['T03'] = ('TV 03 · 分集配图，时间待核', next(r[5] for r in read('portrait-index') if r[0]=='EP03-C057'))
 sources['D40'] = ('TV 第40集 · d动画商城剧情简介', 'https://animestore.docomo.ne.jp/animestore/ci_pc?partId=11296040&workId=11296')
@@ -56,7 +57,7 @@ for a, b, label, period, key in data['edges']:
     title, url = sources[key]
     edges.append(dict(subject=ids[a], object=ids[b], subject_name=a, object_name=b,
                       relation=label, period=period, source=title, url=url,
-                      evidence='tv_synopsis' if key in data.get('tv_sources', {}) else {'D39':'tv_synopsis','D43':'tv_synopsis','D40':'tv_synopsis','T03':'tv_preview','K23':'provisional','R':'provisional','TV':'tv','F41':'tv','F01':'tv','AG13':'catalog','AG59':'catalog'}.get(key,'publisher_synopsis')))
+                      evidence='tv_synopsis' if key in data.get('tv_sources', {}) else {'D39':'tv_synopsis','D43':'tv_synopsis','D40':'tv_synopsis','T03':'tv_preview','EN7':'provisional','K23':'provisional','R':'provisional','TV':'tv','F41':'tv','F01':'tv','AG13':'catalog','AG59':'catalog'}.get(key,'publisher_synopsis')))
 save(out / 'relations.json', edges)
 colors = read('character-colors') + data['extra_colors']
 refs = read('portrait-index')

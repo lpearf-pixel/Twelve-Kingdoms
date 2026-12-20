@@ -1,5 +1,16 @@
 # 造型确认记录
 
+## 雁国四张待核外链
+
+已查看构图，来源为第三方整理页。集号、时间码及时期均未证实。各图独立待核，禁作取色和正片计数。
+
+图号与档案 | 原站配图 | 可见范围 | 疑点
+---|---|---|---
+[R072 沃飞](../characters/C072/) | [<img src="https://renote.net/files/blobs/proxy/eyJfcmFpbHMiOnsiZGF0YSI6MTA5MTg2LCJwdXIiOiJibG9iX2lkIn19--96295b0177683753b72bb84787d4442698c097ed/11615c6e3751c398fbd12ee435bd11df.png" width="150" alt="沃飞候选图">](https://renote.net/articles/9630/page/7) [RENOTE](https://renote.net/articles/9630/page/7) | 近正面低头坐姿，浅色双翼上缘局部裁切，一侧爪足可见。右侧金鬃兽形卧伏，身体出右框。 | 图中是兽形同伴，原站说明却提蓬莱濒危时段。仅待核翼者是不是沃飞，不绑定集号或六太时期。
+[R073 悧角](../characters/C073/) | [<img src="https://renote.net/files/blobs/proxy/eyJfcmFpbHMiOnsiZGF0YSI6MTYzMzk2LCJwdXIiOiJibG9iX2lkIn19--4a2c1c94cc62acb3ba93a002d031f0eb70be9f4e/CXT9hDGUoAE_NmR.jpg" width="150" alt="悧角候选图">](https://renote.net/articles/9630/page/7) [RENOTE](https://renote.net/articles/9630/page/7) | 夜空中灰色兽身斜向腾跃，白额纹、足端和分叉尾影入画，背上金发人物局部遮挡。底部有外语字幕。 | 尾部重叠，骑乘者身份与场次待核。是否仅供比对悧角动态轮廓？不计标准侧身。
+[R074 鸣贤](../characters/C074/) | [<img src="https://renote.net/files/blobs/proxy/eyJfcmFpbHMiOnsiZGF0YSI6MTA3ODAxLCJwdXIiOiJibG9iX2lkIn19--94a535fbf16bc9e4f0db5039c42818fe34c61306/Meiken.PNG.png" width="150" alt="鸣贤候选图">](https://renote.net/articles/9630/page/7) [RENOTE](https://renote.net/articles/9630/page/7) | 前景近正面张口，棕发、浅色束带、蓝黑交领与浅青衣缘。发顶与肩以下裁切，脚不可见。 | 多人同框，能否确认前景人物为鸣贤？不据后排人物推断大学场次。
+[R075 蛛枕](../characters/C075/) | [<img src="https://renote.net/files/blobs/proxy/eyJfcmFpbHMiOnsiZGF0YSI6MTA3ODAyLCJwdXIiOiJibG9iX2lkIn19--501d3c595d6e4e26481829f994cd7d0501d3e52d/Chuchin.PNG.png" width="150" alt="蛛枕候选图">](https://renote.net/articles/9630/page/7) [RENOTE](https://renote.net/articles/9630/page/7) | 偏向画左低头，青灰额发、深色交领和棕色外衣。髻顶及胸以下裁切，脚不可见。 | 画面缺少乐俊同框，能否仅作蛛枕额发与交领参考？
+
 ## 七张待核外链
 
 仅核看了第三方页面展示的构图。人物名沿用该站标注，时期、集号和时间码均未核实。除班渠外均为局部，未见足部。逐张按 R 编号确认前，不用于造型、取色、正片统计或同装三视图。

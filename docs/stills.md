@@ -1,5 +1,7 @@
 # 按角色查动画画面
 
+[雁国四张待核外链](design-review.md#雁国四张待核外链) · 沃飞、悧角、鸣贤、蛛枕。仅供逐图核对，未采纳。
+
 [七张待核外链](design-review.md#七张待核外链) · 班渠、冗祐、佳花、浩瀚、靖共、柴望、迅雷。档案单列为 `review_candidates`，不计入正片或已采纳造型。
 
 [31 张第三方站姿参考 · 29 人](design-references.md)　含 7 名尚无截图人物。项目已采纳 11 张造型图，用于核对相应时期的发型、服装、配饰、身形和可见表情。其余图仍作辅助。
@@ -18,7 +20,7 @@
 
 先按人物找图。每张图都可点击放大，集号链接打开 Tubi 正片，时间按该版播放器读到秒，采集与读数有短暂时差，复查可前后找约 2 秒。部分画面裁去控件，只保留人物所在区域。图片权利归原权利人。
 
-**71 个角色档案中，32 个已有截图，35 个有候选集待截图，4 个先查出版资料。** 同框图按角色分别标注，66 个 JPG 对应 105 条图中人物记录。截到局部也会展示，完整三视图须同套衣装、站姿、头脚入画且方向可辨。
+**79 个角色档案中，32 个已有截图，43 个有候选集待截图，4 个先查出版资料。** 同框图按角色分别标注，66 个 JPG 对应 105 条图中人物记录。截到局部也会展示，完整三视图须同套衣装、站姿、头脚入画且方向可辨。
 
 候选集来自[第 1–13 集](https://www.mau2.com/anime/juunikokuki/casts)、[14–26 集](https://www.mau2.com/anime/juunikokuki/casts?page=2)、[27–39 集](https://www.mau2.com/anime/juunikokuki/casts?page=3)及[40–45 集](https://www.mau2.com/anime/juunikokuki/casts?page=4)的配音记录。仅用于找镜头，可能包含回顾或画外音。未列名也不能据此断言没有出镜。当前名单覆盖原图册人物并扩展到部分配角，仍可增加。
 
@@ -447,7 +449,7 @@ BOOK10V4-C029 · 白銀の墟 玄の月（四） · 出版色。向画面右侧�
 
 ## 雁国
 
-[尚隆](#尚隆) · [六太](#六太) · [朱衡](#朱衡) · [帷湍](#帷湍) · [成笙](#成笙) · [更夜](#更夜) · [斡由](#斡由) · [骊媚](#骊媚) · [天犬](#天犬) · [铭心](#铭心) · [元魁](#元魁) · [壁落人](#壁落人)
+[尚隆](#尚隆) · [六太](#六太) · [朱衡](#朱衡) · [帷湍](#帷湍) · [成笙](#成笙) · [更夜](#更夜) · [斡由](#斡由) · [骊媚](#骊媚) · [天犬](#天犬) · [铭心](#铭心) · [元魁](#元魁) · [壁落人](#壁落人) · [沃飞](#沃飞) · [悧角](#悧角) · [鸣贤](#鸣贤) · [蛛枕](#蛛枕) · [亦信](#亦信) · [白泽](#白泽) · [毛旋](#毛旋) · [勇前](#勇前)
 
 ### 尚隆
 
@@ -570,6 +572,38 @@ DVD020-C036 · DVD 封绘，出版色。动画设定画集 20 页，姬路展目
 ### 壁落人
 
 [阳子到雁国后登场的角色](../characters/C064/) · 田中秀幸，候选第 9、10、12、14 集。正背轮廓与表情。 [大阪展目](https://yamadakawaraban.ninja-web.net/TVanimationTwelveKingdomsCharacterBlueprintList_osaka20240502.pdf#page=1) 与 [姬路展目](https://yamadakawaraban.ninja-web.net/event2025_12himeji_Extra1_TVanimation_TwelveKingdoms_Illustration.pdf#page=1) 可定位 58a 全身及背面，58b 六种表情，未验原图。
+
+### 沃飞
+
+[C072 · 沃飞](../characters/C072/) · 日高奈留美，候选第 [11](https://www.mau2.com/anime/juunikokuki/casts)、[43](https://www.mau2.com/anime/juunikokuki/ep/43) 集。翼根、羽层、爪足及尾部。 [大阪展目](https://yamadakawaraban.ninja-web.net/TVanimationTwelveKingdomsCharacterBlueprintList_osaka20240502.pdf)列 90（AG09c）全身、背面及表情共3态，[姬路展目](https://yamadakawaraban.ninja-web.net/event2025_12himeji_Extra1_TVanimation_TwelveKingdoms_Illustration.pdf#page=3)第 305 项可对照。未验原页。 [R072 候选外链](../characters/C072/#待核图片)，暂未采纳。
+
+### 悧角
+
+[C073 · 悧角](../characters/C073/) · 肥後誠，候选第 [41](https://www.mau2.com/anime/juunikokuki/ep/41)、[43](https://www.mau2.com/anime/juunikokuki/ep/43)、[44](https://www.mau2.com/anime/juunikokuki/ep/44) 集。分辨三尾与重叠尾影，核四足和背负姿势。 [R073 候选外链](../characters/C073/#待核图片)，暂未采纳。
+
+### 鸣贤
+
+[C074 · 鸣贤](../characters/C074/) · 風間勇刀，候选第 [22](https://www.mau2.com/anime/juunikokuki/casts?page=2)、[28](https://www.mau2.com/anime/juunikokuki/casts?page=3)、[39](https://www.mau2.com/anime/juunikokuki/casts?page=3) 集。发带、领口与乐俊同框。 [R074 候选外链](../characters/C074/#待核图片)，暂未采纳。
+
+### 蛛枕
+
+[C075 · 蛛枕](../characters/C075/) · 中井和哉，候选第 [22](https://www.mau2.com/anime/juunikokuki/casts?page=2) 集。额发、束发及衣襟。 [R075 候选外链](../characters/C075/#待核图片)，暂未采纳。
+
+### 亦信
+
+[C076 · 亦信](../characters/C076/) · 小形満，候选第 [41](https://www.mau2.com/anime/juunikokuki/ep/41) 集。护卫场景、佩兵与全身。
+
+### 白泽
+
+[C077 · 白泽](../characters/C077/) · 有本欽隆，候选第 [42](https://www.mau2.com/anime/juunikokuki/ep/42)、[43](https://www.mau2.com/anime/juunikokuki/ep/43)、[44](https://www.mau2.com/anime/juunikokuki/ep/44) 集。官服、发冠与表情。 [大阪展目](https://yamadakawaraban.ninja-web.net/TVanimationTwelveKingdomsCharacterBlueprintList_osaka20240502.pdf)列 95a 全身及背面、95b 表情4态，[姬路展目](https://yamadakawaraban.ninja-web.net/event2025_12himeji_Extra1_TVanimation_TwelveKingdoms_Illustration.pdf#page=3)第 301、307 项可对照。未验原页。
+
+### 毛旋
+
+[C078 · 毛旋](../characters/C078/) · 肥後誠，候选第 [42](https://www.mau2.com/anime/juunikokuki/ep/42) 集。先辨人形与衣饰，不按同声优合并悧角。 [大阪展目](https://yamadakawaraban.ninja-web.net/TVanimationTwelveKingdomsCharacterBlueprintList_osaka20240502.pdf)列 97a 全身及背面、97b 表情5态，[姬路展目](https://yamadakawaraban.ninja-web.net/event2025_12himeji_Extra1_TVanimation_TwelveKingdoms_Illustration.pdf#page=3)第 303、308 项可对照。未验原页。
+
+### 勇前
+
+[C079 · 勇前](../characters/C079/) · 石野竜三，候选第 [43](https://www.mau2.com/anime/juunikokuki/ep/43)、[44](https://www.mau2.com/anime/juunikokuki/ep/44) 集。与第44集另署名的勇前の仲間分开。
 
 ## 蓬莱
 

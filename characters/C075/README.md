@@ -1,0 +1,23 @@
+# 蛛枕 · C075
+
+[人物目录](../) · [读取 JSON](profile.json) · [画集索引](../../docs/model-sheets.md)
+
+雁国大学人物（次级资料待核）　｜　雁国　｜　检索名 ちゅちん
+
+**0 张电视画面**　额发、束发及衣襟。画集查页 待查。待补 首张可辨认正片图。
+
+暂无电视截图。候选集号仅作检索线索。
+
+## 人物关系与发生时点
+
+- [蛛枕](../C075/) → [乐俊](../C003/)　待核 · 大学友人 · 雁国求学期间　[二手人物条目，待核原文与正片](https://renote.net/articles/9630/page/7)
+
+## 待核图片
+
+[逐张确认](../../docs/design-review.md) · 未采纳，不用于制作或取色。
+
+[![R075 蛛枕](https://renote.net/files/blobs/proxy/eyJfcmFpbHMiOnsiZGF0YSI6MTA3ODAyLCJwdXIiOiJibG9iX2lkIn19--501d3c595d6e4e26481829f994cd7d0501d3e52d/Chuchin.PNG.png)](https://renote.net/articles/9630/page/7)
+
+R075 · RENOTE 第7页 · 未采纳，时期、集号与时间码待核。偏向画左低头，青灰额发、深色交领和棕色外衣。髻顶及胸以下裁切，脚不可见。 画面缺少乐俊同框，能否仅作蛛枕额发与交领参考？
+
+候选集号　22

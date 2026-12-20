@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "C078",
+  "name": "毛旋",
+  "aliases": [
+    "もうせん"
+  ],
+  "group": "雁国",
+  "role": "元州篇人物",
+  "focus": "先辨人形与衣饰，不按同声优合并悧角",
+  "variants": [],
+  "frames": [],
+  "colors": [],
+  "publications": [],
+  "relations": [],
+  "candidate_episodes": [
+    42
+  ],
+  "artbook_pages": "97a 全身及背面、97b 表情5态",
+  "turnaround": "未核齐",
+  "missing": "首张可辨认正片图",
+  "production_ready": false
+}

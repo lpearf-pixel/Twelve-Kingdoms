@@ -1,0 +1,52 @@
+{
+  "schema": 1,
+  "id": "C075",
+  "name": "蛛枕",
+  "aliases": [
+    "ちゅちん"
+  ],
+  "group": "雁国",
+  "role": "雁国大学人物（次级资料待核）",
+  "focus": "额发、束发及衣襟",
+  "variants": [],
+  "frames": [],
+  "colors": [],
+  "publications": [],
+  "relations": [
+    {
+      "subject": "C075",
+      "object": "C003",
+      "subject_name": "蛛枕",
+      "object_name": "乐俊",
+      "relation": "待核 · 大学友人",
+      "period": "雁国求学期间",
+      "source": "二手人物条目，待核原文与正片",
+      "url": "https://renote.net/articles/9630/page/7",
+      "evidence": "provisional"
+    }
+  ],
+  "candidate_episodes": [
+    22
+  ],
+  "artbook_pages": "",
+  "turnaround": "未核齐",
+  "missing": "首张可辨认正片图",
+  "production_ready": false,
+  "review_candidates": [
+    {
+      "id": "R075",
+      "source": "https://renote.net/articles/9630/page/7",
+      "image": "https://renote.net/files/blobs/proxy/eyJfcmFpbHMiOnsiZGF0YSI6MTA3ODAyLCJwdXIiOiJibG9iX2lkIn19--501d3c595d6e4e26481829f994cd7d0501d3e52d/Chuchin.PNG.png",
+      "work": "RENOTE 第7页",
+      "notes": "偏向画左低头，青灰额发、深色交领和棕色外衣。髻顶及胸以下裁切，脚不可见。",
+      "status": "未采纳，时期、集号与时间码待核",
+      "date": "2026-12-20",
+      "review_question": "画面缺少乐俊同框，能否仅作蛛枕额发与交领参考？",
+      "project_approved": false,
+      "evidence": "third_party",
+      "variant": null,
+      "episode": null,
+      "time": null
+    }
+  ]
+}

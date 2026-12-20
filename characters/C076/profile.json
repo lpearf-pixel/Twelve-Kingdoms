@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "C076",
+  "name": "亦信",
+  "aliases": [
+    "えきしん"
+  ],
+  "group": "雁国",
+  "role": "护卫（次级资料待核）",
+  "focus": "护卫场景、佩兵与全身",
+  "variants": [],
+  "frames": [],
+  "colors": [],
+  "publications": [],
+  "relations": [],
+  "candidate_episodes": [
+    41
+  ],
+  "artbook_pages": "",
+  "turnaround": "未核齐",
+  "missing": "首张可辨认正片图",
+  "production_ready": false
+}

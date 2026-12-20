@@ -1,0 +1,55 @@
+{
+  "schema": 1,
+  "id": "C074",
+  "name": "鸣贤",
+  "aliases": [
+    "鳴賢",
+    "めいけん"
+  ],
+  "group": "雁国",
+  "role": "雁国大学人物（次级资料待核）",
+  "focus": "发带、领口与乐俊同框",
+  "variants": [],
+  "frames": [],
+  "colors": [],
+  "publications": [],
+  "relations": [
+    {
+      "subject": "C074",
+      "object": "C003",
+      "subject_name": "鸣贤",
+      "object_name": "乐俊",
+      "relation": "待核 · 大学友人",
+      "period": "雁国求学期间",
+      "source": "二手人物条目，待核原文与正片",
+      "url": "https://renote.net/articles/9630/page/7",
+      "evidence": "provisional"
+    }
+  ],
+  "candidate_episodes": [
+    22,
+    28,
+    39
+  ],
+  "artbook_pages": "",
+  "turnaround": "未核齐",
+  "missing": "首张可辨认正片图",
+  "production_ready": false,
+  "review_candidates": [
+    {
+      "id": "R074",
+      "source": "https://renote.net/articles/9630/page/7",
+      "image": "https://renote.net/files/blobs/proxy/eyJfcmFpbHMiOnsiZGF0YSI6MTA3ODAxLCJwdXIiOiJibG9iX2lkIn19--94a535fbf16bc9e4f0db5039c42818fe34c61306/Meiken.PNG.png",
+      "work": "RENOTE 第7页",
+      "notes": "前景近正面张口，棕发、浅色束带、蓝黑交领与浅青衣缘。发顶与肩以下裁切，脚不可见。",
+      "status": "未采纳，时期、集号与时间码待核",
+      "date": "2026-12-20",
+      "review_question": "多人同框，能否确认前景人物为鸣贤？不据后排人物推断大学场次。",
+      "project_approved": false,
+      "evidence": "third_party",
+      "variant": null,
+      "episode": null,
+      "time": null
+    }
+  ]
+}

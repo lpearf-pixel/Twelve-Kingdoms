@@ -1,0 +1,54 @@
+{
+  "schema": 1,
+  "id": "C073",
+  "name": "悧角",
+  "aliases": [
+    "りかく"
+  ],
+  "group": "雁国",
+  "role": "延麒使令（次级资料待核）",
+  "focus": "分辨三尾与重叠尾影，核四足和背负姿势",
+  "variants": [],
+  "frames": [],
+  "colors": [],
+  "publications": [],
+  "relations": [
+    {
+      "subject": "C073",
+      "object": "C031",
+      "subject_name": "悧角",
+      "object_name": "六太",
+      "relation": "待核 · 延麒的使令",
+      "period": "元州之乱，骑乘画面待核",
+      "source": "二手人物条目，待核原文与正片",
+      "url": "https://renote.net/articles/9630/page/7",
+      "evidence": "provisional"
+    }
+  ],
+  "candidate_episodes": [
+    41,
+    43,
+    44
+  ],
+  "artbook_pages": "",
+  "turnaround": "未核齐",
+  "missing": "首张可辨认正片图",
+  "production_ready": false,
+  "review_candidates": [
+    {
+      "id": "R073",
+      "source": "https://renote.net/articles/9630/page/7",
+      "image": "https://renote.net/files/blobs/proxy/eyJfcmFpbHMiOnsiZGF0YSI6MTYzMzk2LCJwdXIiOiJibG9iX2lkIn19--4a2c1c94cc62acb3ba93a002d031f0eb70be9f4e/CXT9hDGUoAE_NmR.jpg",
+      "work": "RENOTE 第7页",
+      "notes": "夜空中灰色兽身斜向腾跃，白额纹、足端和分叉尾影入画，背上金发人物局部遮挡。底部有外语字幕。",
+      "status": "未采纳，时期、集号与时间码待核",
+      "date": "2026-12-20",
+      "review_question": "尾部重叠，骑乘者身份与场次待核。是否仅供比对悧角动态轮廓？不计标准侧身。",
+      "project_approved": false,
+      "evidence": "third_party",
+      "variant": null,
+      "episode": null,
+      "time": null
+    }
+  ]
+}

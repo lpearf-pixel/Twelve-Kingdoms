@@ -178,6 +178,28 @@
       "source": "TV 第43集 · d动画商城剧情简介",
       "url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=11296&partId=11296043",
       "evidence": "tv_synopsis"
+    },
+    {
+      "subject": "C072",
+      "object": "C031",
+      "subject_name": "沃飞",
+      "object_name": "六太",
+      "relation": "待核 · 女怪护持延麒",
+      "period": "蓬莱幼年，不能据此认定 R072 的场次",
+      "source": "二手人物条目，待核原文与正片",
+      "url": "https://renote.net/articles/9630/page/7",
+      "evidence": "provisional"
+    },
+    {
+      "subject": "C073",
+      "object": "C031",
+      "subject_name": "悧角",
+      "object_name": "六太",
+      "relation": "待核 · 延麒的使令",
+      "period": "元州之乱，骑乘画面待核",
+      "source": "二手人物条目，待核原文与正片",
+      "url": "https://renote.net/articles/9630/page/7",
+      "evidence": "provisional"
     }
   ],
   "candidate_episodes": [

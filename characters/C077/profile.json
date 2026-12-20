@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "id": "C077",
+  "name": "白泽",
+  "aliases": [
+    "白沢",
+    "院白沢",
+    "院白泽",
+    "白澤"
+  ],
+  "group": "雁国",
+  "role": "元州人物，展目作院白沢",
+  "focus": "官服、发冠与表情",
+  "variants": [],
+  "frames": [],
+  "colors": [],
+  "publications": [],
+  "relations": [],
+  "candidate_episodes": [
+    42,
+    43,
+    44
+  ],
+  "artbook_pages": "95a 全身及背面、95b 表情4态",
+  "turnaround": "未核齐",
+  "missing": "首张可辨认正片图",
+  "production_ready": false
+}

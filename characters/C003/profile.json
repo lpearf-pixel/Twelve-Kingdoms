@@ -160,6 +160,28 @@
       "source": "TV 第32集 · Hulu 日本分集简介",
       "url": "https://www.hulu.jp/watch/60740253",
       "evidence": "tv_synopsis"
+    },
+    {
+      "subject": "C074",
+      "object": "C003",
+      "subject_name": "鸣贤",
+      "object_name": "乐俊",
+      "relation": "待核 · 大学友人",
+      "period": "雁国求学期间",
+      "source": "二手人物条目，待核原文与正片",
+      "url": "https://renote.net/articles/9630/page/7",
+      "evidence": "provisional"
+    },
+    {
+      "subject": "C075",
+      "object": "C003",
+      "subject_name": "蛛枕",
+      "object_name": "乐俊",
+      "relation": "待核 · 大学友人",
+      "period": "雁国求学期间",
+      "source": "二手人物条目，待核原文与正片",
+      "url": "https://renote.net/articles/9630/page/7",
+      "evidence": "provisional"
     }
   ],
   "candidate_episodes": [
