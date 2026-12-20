@@ -23,6 +23,12 @@
         "TV18-08",
         "TV18-10"
       ]
+    },
+    {
+      "id": "horai",
+      "title": "蓬莱 · 魔性之子",
+      "note": "仅据新潮文库封面，未核同场正片。",
+      "frame_ids": []
     }
   ],
   "frames": [
@@ -101,6 +107,17 @@
       "image": "https://cdn.suruga-ya.jp/database/pics_webp/game/128008664.jpg.webp",
       "status": "出版色，已看包装缩图，非正片",
       "date": "2026-12-20"
+    },
+    {
+      "id": "BOOK1-C024",
+      "work": "魔性の子",
+      "type": "新潮文库卷封",
+      "notes": "姬路展目5，《青阳之曲》6页。画左白色长发垂落，侧脸朝左，手臂搭在高里肩前，身体掩在人物之后，未见四足。与蓬山幼年场次分开。",
+      "source": "https://www.shinchosha.co.jp/12kokuki/series/1.html",
+      "image": "https://www.shinchosha.co.jp/12kokuki/img/common/book/124051/pc_book.png",
+      "status": "出版色，已核出版社封面缩图，未验画集原页",
+      "date": "2026-12-20",
+      "variant": "horai"
     }
   ],
   "relations": [
@@ -124,7 +141,7 @@
     19,
     21
   ],
-  "artbook_pages": "DVD 封绘 10",
+  "artbook_pages": "DVD 封绘 10，魔性の子封面（青阳之曲 6）",
   "turnaround": "未核齐",
   "missing": "左侧躯干斑纹可见，缺完整四足及正背面",
   "production_ready": false,

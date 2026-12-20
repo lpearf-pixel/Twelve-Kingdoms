@@ -125,6 +125,15 @@
         338
       ],
       "frame": "TV18-09"
+    },
+    {
+      "part": "幼年襟扣",
+      "hex": "#DBD99B",
+      "xy": [
+        324,
+        372
+      ],
+      "frame": "TV18-09"
     }
   ],
   "publications": [
@@ -221,6 +230,17 @@
       "status": "出版色，已看包装缩图，非正片",
       "date": "2026-12-20",
       "variant": "beast"
+    },
+    {
+      "id": "BOOK1-C021",
+      "work": "魔性の子",
+      "type": "新潮文库卷封",
+      "notes": "姬路展目5，《青阳之曲》6页。前景高里向画面左侧低头，黑色短发、白色长袖衬衫、松开的赭色领带和灰裤。小腿以下被裁，肩上浅色手臂属于身后人物。",
+      "source": "https://www.shinchosha.co.jp/12kokuki/series/1.html",
+      "image": "https://www.shinchosha.co.jp/12kokuki/img/common/book/124051/pc_book.png",
+      "status": "出版色，已核出版社封面缩图，未验画集原页",
+      "date": "2026-12-20",
+      "variant": "student"
     },
     {
       "id": "BOOK3",
@@ -343,7 +363,7 @@
     20,
     21
   ],
-  "artbook_pages": "高里要60、61，幼年62、63，白银卷1封面（青阳之曲 28），DVD 封绘 10，DVD 封绘 11，DVD 封绘 12",
+  "artbook_pages": "高里要60、61，幼年62、63，白银卷1封面（青阳之曲 28），DVD 封绘 10，DVD 封绘 11，DVD 封绘 12，魔性の子封面（青阳之曲 6）",
   "turnaround": "未核齐",
   "missing": "蓬山左侧衣层可见，缺同装平视含鞋三面及回戴独立依据",
   "production_ready": false,

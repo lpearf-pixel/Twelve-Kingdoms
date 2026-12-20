@@ -4,7 +4,7 @@
 
 泰麒的女怪　｜　戴国与蓬山　｜　检索名 白仙子
 
-**2 张电视画面**　白发、兽身、四足与尾部。画集查页 DVD 封绘 10。待补 左侧躯干斑纹可见，缺完整四足及正背面。
+**2 张电视画面**　白发、兽身、四足与尾部。画集查页 DVD 封绘 10，魔性の子封面（青阳之曲 6）。待补 左侧躯干斑纹可见，缺完整四足及正背面。
 
 ![第 18 集 04:04 · 斜正面](../../assets/stills/ep18/04-04.jpg)
 
@@ -15,6 +15,8 @@
 **蓬山 · 守卵** `egg`　第15集护卵。　暂无已归类镜头
 
 **蓬山 · 照护幼年泰麒** `child`　斑纹兽身与人形上身相连，四足待补。　TV18-08 / TV18-10
+
+**蓬莱 · 魔性之子** `horai`　仅据新潮文库封面，未核同场正片。　暂无已归类镜头
 
 ## 人物关系与发生时点
 
@@ -59,5 +61,9 @@ Apple TV 日本 第 18 集 · AT18-C024　左向侧身。右侧白发俯身，�
 ![风之海 迷宫之岸 1 DVD 封绘](https://cdn.suruga-ya.jp/database/pics_webp/game/128008664.jpg.webp)
 
 [DVD010-C024 风之海 迷宫之岸 1 · DVD 封绘](https://www.suruga-ya.jp/product/detail/128008664)　动画设定画集 10 页，姬路展目 236。上方浅色长发、侧脸、环抱的手臂及下方斑纹，兽身不全。未见完整双鞋或四足。 · [出版色，已看包装缩图，非正片](https://cdn.suruga-ya.jp/database/pics_webp/game/128008664.jpg.webp)
+
+![魔性の子 新潮文库卷封](https://www.shinchosha.co.jp/12kokuki/img/common/book/124051/pc_book.png)
+
+[BOOK1-C024 魔性の子 · 新潮文库卷封](https://www.shinchosha.co.jp/12kokuki/series/1.html)　姬路展目5，《青阳之曲》6页。画左白色长发垂落，侧脸朝左，手臂搭在高里肩前，身体掩在人物之后，未见四足。与蓬山幼年场次分开。 · [出版色，已核出版社封面缩图，未验画集原页](https://www.shinchosha.co.jp/12kokuki/img/common/book/124051/pc_book.png)
 
 候选集号　15 16 17 18 19 21

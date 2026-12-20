@@ -8,7 +8,14 @@
   "group": "蓬莱",
   "role": "《魔性之子》教育实习生",
   "focus": "先核出版图，勿用其他教师代替",
-  "variants": [],
+  "variants": [
+    {
+      "id": "intern",
+      "title": "蓬莱 · 教育实习",
+      "note": "仅据新潮文库封面，未核同场正片。",
+      "frame_ids": []
+    }
+  ],
   "frames": [],
   "colors": [],
   "publications": [
@@ -21,6 +28,17 @@
       "image": "https://www.shinchosha.co.jp/12kokuki/img/common/chara/chara_thumb_11.jpg",
       "status": "已查看",
       "date": "2026-12-18"
+    },
+    {
+      "id": "BOOK1-C040",
+      "work": "魔性の子",
+      "type": "新潮文库卷封",
+      "notes": "姬路展目5，《青阳之曲》6页。后景短发，脸朝画面右上，灰绿色西装、白衬衫和斜纹领带。前景高里遮住躯干，下半身与脚未见。",
+      "source": "https://www.shinchosha.co.jp/12kokuki/series/1.html",
+      "image": "https://www.shinchosha.co.jp/12kokuki/img/common/book/124051/pc_book.png",
+      "status": "出版色，已核出版社封面缩图，未验画集原页",
+      "date": "2026-12-20",
+      "variant": "intern"
     }
   ],
   "relations": [
@@ -37,7 +55,7 @@
     }
   ],
   "candidate_episodes": [],
-  "artbook_pages": "",
+  "artbook_pages": "魔性の子封面（青阳之曲 6）",
   "turnaround": "未核齐",
   "missing": "全身出版图与动画出处",
   "production_ready": false

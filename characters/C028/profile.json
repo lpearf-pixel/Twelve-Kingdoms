@@ -8,7 +8,14 @@
   "group": "戴国与蓬山",
   "role": "泰麒的使令",
   "focus": "兽身轮廓",
-  "variants": [],
+  "variants": [
+    {
+      "id": "horai",
+      "title": "蓬莱 · 魔性之子",
+      "note": "仅据新潮文库封面，未核同场正片。",
+      "frame_ids": []
+    }
+  ],
   "frames": [
     {
       "id": "G1901",
@@ -34,7 +41,19 @@
       "frame": "G1901"
     }
   ],
-  "publications": [],
+  "publications": [
+    {
+      "id": "BOOK1-C028",
+      "work": "魔性の子",
+      "type": "新潮文库卷封",
+      "notes": "姬路展目5，《青阳之曲》6页。右下角棕黑兽首露出一只亮眼和上下獠牙，前景灰裤遮住部分口鼻。躯干和足部未见，不用于第19集红眼核色。",
+      "source": "https://www.shinchosha.co.jp/12kokuki/series/1.html",
+      "image": "https://www.shinchosha.co.jp/12kokuki/img/common/book/124051/pc_book.png",
+      "status": "出版色，已核出版社封面缩图，未验画集原页",
+      "date": "2026-12-20",
+      "variant": "horai"
+    }
+  ],
   "relations": [
     {
       "subject": "C028",
@@ -52,7 +71,7 @@
     19,
     21
   ],
-  "artbook_pages": "",
+  "artbook_pages": "魔性の子封面（青阳之曲 6），封底7，风之海新版265（青阳之曲53）、旧版下80–81（久远之庭40–41），仅展目",
   "turnaround": "未核齐",
   "missing": "完整兽身轮廓",
   "production_ready": false

@@ -4,7 +4,7 @@
 
 戴国麒麟　｜　戴国与蓬山　｜　检索名 高里要
 
-**4 张电视画面**　蓬莱学生、蓬山幼年、回戴和麒麟形态分别建档。画集查页 高里要60、61，幼年62、63，白银卷1封面（青阳之曲 28），DVD 封绘 10，DVD 封绘 11，DVD 封绘 12。待补 蓬山左侧衣层可见，缺同装平视含鞋三面及回戴独立依据。
+**4 张电视画面**　蓬莱学生、蓬山幼年、回戴和麒麟形态分别建档。画集查页 高里要60、61，幼年62、63，白银卷1封面（青阳之曲 28），DVD 封绘 10，DVD 封绘 11，DVD 封绘 12，魔性の子封面（青阳之曲 6）。待补 蓬山左侧衣层可见，缺同装平视含鞋三面及回戴独立依据。
 
 ![第 18 集 04:04 · 幼年正面](../../assets/stills/ep18/04-04.jpg)
 
@@ -157,6 +157,10 @@ AC14550 · 正面 · 见鞋 · 项目已采纳（child）　蓬山幼年，黑�
 ![月之影 影之海 转章 DVD 封绘](https://cdn.suruga-ya.jp/database/pics_webp/game/128009024.jpg.webp)
 
 [DVD012-C021 月之影 影之海 转章 · DVD 封绘](https://www.suruga-ya.jp/product/detail/128009024)　动画设定画集 12 页，姬路展目 238。上部黑麒麟，深色鬃毛与侧向头颈，身体和四足不全。未见完整双鞋或四足。 · [出版色，已看包装缩图，非正片](https://cdn.suruga-ya.jp/database/pics_webp/game/128009024.jpg.webp)
+
+![魔性の子 新潮文库卷封](https://www.shinchosha.co.jp/12kokuki/img/common/book/124051/pc_book.png)
+
+[BOOK1-C021 魔性の子 · 新潮文库卷封](https://www.shinchosha.co.jp/12kokuki/series/1.html)　姬路展目5，《青阳之曲》6页。前景高里向画面左侧低头，黑色短发、白色长袖衬衫、松开的赭色领带和灰裤。小腿以下被裁，肩上浅色手臂属于身后人物。 · [出版色，已核出版社封面缩图，未验画集原页](https://www.shinchosha.co.jp/12kokuki/img/common/book/124051/pc_book.png)
 
 ![风之海 迷宫之岸 卷封](https://www.shinchosha.co.jp/12kokuki/img/common/book/124054/pc_book.png)
 

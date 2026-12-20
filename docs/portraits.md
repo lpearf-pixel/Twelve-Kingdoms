@@ -74,6 +74,30 @@
 
 [两人的分版本记录与书页定位](tonan.md) · [立牌系列介绍](https://note.com/shincho_shop/n/n9ae528d125b1)
 
+## 新潮文库彩色封面分人核对
+
+两张封面，五条人物标注。仅作出版色参考，不计入正片数。原站缩略图可点击查看出处。
+
+### 華胥の幽夢
+
+[<img width="145" src="https://www.shinchosha.co.jp/12kokuki/img/common/book/124060/pc_book.png" alt="華胥の幽夢封面">](https://www.shinchosha.co.jp/12kokuki/log/60.html)
+
+[姬路展目123，《青阳之曲》24页](https://yamadakawaraban.ninja-web.net/event2025_12himeji_Episode_Novel_TwelveKingdoms_Illustration.pdf#page=3)。 [新潮社对花枝和采麟的说明](https://www.shinchosha.co.jp/12kokuki/log/61.html)。
+
+- [BOOK8-C046 · 采麒](../characters/C046/)　侧倚座前，闭目枕臂，金色长发披肩，一手持粉花枝。白色宽袖与长衣堆叠，两条浅色布带垂过台阶。衣摆遮足，不作第27集站姿。
+### 魔性の子
+
+[<img width="145" src="https://www.shinchosha.co.jp/12kokuki/img/common/book/124051/pc_book.png" alt="魔性の子封面">](https://www.shinchosha.co.jp/12kokuki/series/1.html)
+
+[姬路展目5，《青阳之曲》6页](https://yamadakawaraban.ninja-web.net/event2025_12himeji_Episode_Novel_TwelveKingdoms_Illustration.pdf#page=1)。
+
+- [BOOK1-C040 · 广濑](../characters/C040/)　后景短发，脸朝画面右上，灰绿色西装、白衬衫和斜纹领带。前景高里遮住躯干，下半身与脚未见。
+- [BOOK1-C021 · 泰麒](../characters/C021/)　前景高里向画面左侧低头，黑色短发、白色长袖衬衫、松开的赭色领带和灰裤。小腿以下被裁，肩上浅色手臂属于身后人物。
+- [BOOK1-C024 · 白汕子](../characters/C024/)　画左白色长发垂落，侧脸朝左，手臂搭在高里肩前，身体掩在人物之后，未见四足。与蓬山幼年场次分开。
+- [BOOK1-C028 · 傲滥](../characters/C028/)　右下角棕黑兽首露出一只亮眼和上下獠牙，前景灰裤遮住部分口鼻。躯干和足部未见，不用于第19集红眼核色。
+
+《魔性之子》此处只对照 2012 年版。展目第 4 项为 1991 年版，另列廉麟，不据此将廉麟标入新版。第 8 项为新版封底的饕餮，尚未核看。
+
 ## 《月之影 影之海》下卷封面
 
 [![舒荣所在的下卷群像](https://www.shinchosha.co.jp/12kokuki/img/common/book/124053/pc_book.png)](https://www.shinchosha.co.jp/book/124053/)

@@ -333,6 +333,10 @@
 
 ### 泰麒
 
+[<img width="145" src="https://www.shinchosha.co.jp/12kokuki/img/common/book/124051/pc_book.png" alt="魔性の子封面">](https://www.shinchosha.co.jp/12kokuki/series/1.html)
+
+[BOOK1-C021 · 出版色](../characters/C021/)　前景高里向画面左侧低头，黑色短发、白色长袖衬衫、松开的赭色领带和灰裤。小腿以下被裁，肩上浅色手臂属于身后人物。
+
 [![第 18 集](https://is1-ssl.mzstatic.com/image/thumb/jninUW9UaKRoaRLxAgwcIA/340x261KF.TVALC02.webp?color=356B52&style=l)](https://tv.apple.com/jp/episode/%E9%A2%A8%E3%81%AE%E6%B5%B7-%E8%BF%B7%E5%AE%AE%E3%81%AE%E5%B2%B8--%E5%9B%9B%E7%AB%A0/umc.cmc.5khuhsnm2tvtc7fkvay8asqjp?showId=umc.cmc.2dietkwrdddpedk32ar757bd5)
 
 [AT18-C021](../characters/C021/) · 左向侧身。中间伸手，黑发垂肩，深色宽袖、浅色褶边。足部不清。 配图下缘模糊，未见完整足部。时间码待核。
@@ -387,6 +391,10 @@ BOOK10V3-C023 · 白銀の墟 玄の月（三） · 出版色。面向画面左�
 
 ### 白汕子
 
+[<img width="145" src="https://www.shinchosha.co.jp/12kokuki/img/common/book/124051/pc_book.png" alt="魔性の子封面">](https://www.shinchosha.co.jp/12kokuki/series/1.html)
+
+[BOOK1-C024 · 出版色](../characters/C024/)　画左白色长发垂落，侧脸朝左，手臂搭在高里肩前，身体掩在人物之后，未见四足。与蓬山幼年场次分开。
+
 [![第 18 集](https://is1-ssl.mzstatic.com/image/thumb/jninUW9UaKRoaRLxAgwcIA/340x261KF.TVALC02.webp?color=356B52&style=l)](https://tv.apple.com/jp/episode/%E9%A2%A8%E3%81%AE%E6%B5%B7-%E8%BF%B7%E5%AE%AE%E3%81%AE%E5%B2%B8--%E5%9B%9B%E7%AB%A0/umc.cmc.5khuhsnm2tvtc7fkvay8asqjp?showId=umc.cmc.2dietkwrdddpedk32ar757bd5)
 
 [AT18-C024](../characters/C024/) · 左向侧身。右侧白发俯身，手搭泰麒肩部，浅褐兽身有深色斑纹。左侧白兽另计，未认定身份。 配图下缘模糊，未见完整足部。时间码待核。
@@ -415,6 +423,8 @@ BOOK10V3-C023 · 白銀の墟 玄の月（三） · 出版色。面向画面左�
 
 ### 祯卫
 
+[姬路动画展目第 242、243 项](https://yamadakawaraban.ninja-web.net/event2025_12himeji_Extra1_TVanimation_TwelveKingdoms_Illustration.pdf#page=2)对应 70a 全身和背面、70b 六种表情，旧指南依次为 AG26e、AG26d。仅核目录。
+
 蓬山女仙 · 发髻、衣领与袖型  
 待截图，先查第 11、15、16、17、18、19、21 集。
 
@@ -426,6 +436,12 @@ BOOK10V3-C023 · 白銀の墟 玄の月（三） · 出版色。面向画面左�
 同名排查见[卖糖玉叶](#卖糖玉叶)。第 22、24、33、39 集的玉葉署名寺内よりえ，暂不归入两人，需按场景核实。
 
 ### 傲滥
+
+[<img width="145" src="https://www.shinchosha.co.jp/12kokuki/img/common/book/124051/pc_book.png" alt="魔性の子封面">](https://www.shinchosha.co.jp/12kokuki/series/1.html)
+
+[BOOK1-C028 · 出版色](../characters/C028/)　右下角棕黑兽首露出一只亮眼和上下獠牙，前景灰裤遮住部分口鼻。躯干和足部未见，不用于第19集红眼核色。
+
+[姬路展目第 8、55、56 项](https://yamadakawaraban.ninja-web.net/event2025_12himeji_Episode_Novel_TwelveKingdoms_Illustration.pdf)列新版《魔性之子》封底和《风之海》第九章。新版第 265 页对应《青阳之曲》53 页，旧版下册第 80–81 页对应《久远之庭》40–41 页。均未验内页。
 
 泰麒的使令 · 兽身轮廓  
 [返回戴国与蓬山](#戴国与蓬山)
@@ -634,7 +650,11 @@ DVD020-C036 · DVD 封绘，出版色。动画设定画集 20 页，姬路展目
 
 ### 广濑
 
-《魔性之子》教师 · 先核出版图，勿用其他教师代替  
+[<img width="145" src="https://www.shinchosha.co.jp/12kokuki/img/common/book/124051/pc_book.png" alt="魔性の子封面">](https://www.shinchosha.co.jp/12kokuki/series/1.html)
+
+[BOOK1-C040 · 出版色](../characters/C040/)　后景短发，脸朝画面右上，灰绿色西装、白衬衫和斜纹领带。前景高里遮住躯干，下半身与脚未见。
+
+《魔性之子》教育实习生 · 先核出版图，勿用其他教师代替  
 配音表未定位到同名记录。[查出版图与原著线索](portraits.md) 。
 
 ### 渡边老师
@@ -707,6 +727,10 @@ DVD020-C036 · DVD 封绘，出版色。动画设定画集 20 页，姬路展目
 |[![采王 正面至领口](../assets/stills/ep27/10-39.jpg)](../assets/stills/ep27/10-39.jpg)|[第 27 集](https://tubitv.com/tv-shows/556891/s01-e27-a-great-distance-in-the-wind-the-sky-at-dawn-pt-5) **10:39** · M27-02<br>**正面至领口**<br>金簪、灰发、垂珠、蓝灰领边和金色滚边。可与低眉表情对照|
 
 ### 采麒
+
+[<img width="145" src="https://www.shinchosha.co.jp/12kokuki/img/common/book/124060/pc_book.png" alt="華胥の幽夢封面">](https://www.shinchosha.co.jp/12kokuki/log/60.html)
+
+[BOOK8-C046 · 出版色](../characters/C046/)　侧倚座前，闭目枕臂，金色长发披肩，一手持粉花枝。白色宽袖与长衣堆叠，两条浅色布带垂过台阶。衣摆遮足，不作第27集站姿。
 
 [![BOX3 盒内总览](https://www.nbcuni.co.jp/rondorobe/anime/blu-ray/12kokuki/images/tokutenBox3.png)](https://www.nbcuni.co.jp/rondorobe/anime/blu-ray/12kokuki/)
 

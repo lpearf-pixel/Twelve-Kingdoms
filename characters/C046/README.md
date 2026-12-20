@@ -4,9 +4,13 @@
 
 才国麒麟，画集索引作采麟　｜　其他国家与使令　｜　检索名 采麟、揺籃
 
-**0 张电视画面**　人形和兽形。画集查页 81。待补 首张可辨认正片图。
+**0 张电视画面**　人形和兽形。画集查页 81a 全身与背面、81b 表情4态，華胥の幽夢封面（青阳之曲 24）。待补 首张可辨认正片图。
 
 暂无电视截图。候选集号仅作检索线索。
+
+## 剧情阶段与造型判断（含剧透）
+
+**《华胥幽梦》封面** `kasho`　仅据新潮文库封面，未核同场正片。　暂无已归类镜头
 
 ## 人物关系与发生时点
 
@@ -17,5 +21,9 @@
 ![BOX3 盒内总览 发行方包装缩图](https://www.nbcuni.co.jp/rondorobe/anime/blu-ray/12kokuki/images/tokutenBox3.png)
 
 [BX3I-C046 BOX3 盒内总览 · 发行方包装缩图](https://www.nbcuni.co.jp/rondorobe/anime/blu-ray/12kokuki/)　121页对应供王与供麒，124页对应采王与采麟。只见内容物合照，不能分离核对人像、鞋履或定色。 · [已核商品图，人物依展目](https://www.nbcuni.co.jp/rondorobe/anime/blu-ray/12kokuki/images/tokutenBox3.png)
+
+![華胥の幽夢 新潮文库卷封](https://www.shinchosha.co.jp/12kokuki/img/common/book/124060/pc_book.png)
+
+[BOOK8-C046 華胥の幽夢 · 新潮文库卷封](https://www.shinchosha.co.jp/12kokuki/log/60.html)　姬路展目123，《青阳之曲》24页。侧倚座前，闭目枕臂，金色长发披肩，一手持粉花枝。白色宽袖与长衣堆叠，两条浅色布带垂过台阶。衣摆遮足，不作第27集站姿。 · [出版色，已核出版社封面缩图，未验画集原页](https://www.shinchosha.co.jp/12kokuki/img/common/book/124060/pc_book.png)
 
 候选集号　27
