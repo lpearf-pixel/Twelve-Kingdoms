@@ -1,5 +1,17 @@
 # 造型确认记录
 
+## 巧国与雁国待核图
+
+逐张查看了外链。配音集数不代表图源集数。五图均未采纳，不能用于正片统计、三视图或核色。
+
+图号与档案 | 原站配图 | 可见范围 | 疑点
+---|---|---|---
+[R047 塙王](../characters/C047/) | [<img src="https://renote.net/files/blobs/proxy/eyJfcmFpbHMiOnsiZGF0YSI6ODExMzQsInB1ciI6ImJsb2JfaWQifX0=--45e95de4fd3d30536c316a1c07dda413b1ada376/f_11902568_1.png" width="150" alt="塙王候选图">](https://renote.net/articles/9630/page/9) [RENOTE](https://renote.net/articles/9630/page/9) | 近正面脸部特写，深色兜帽、灰须，单眼受光。裁脚，有片中文字及角标。 | 画内标有塙王，具体集号未核，不能由兜帽推定朝服。
+[R080 尹洒](../characters/C080/) | [<img src="https://renote.net/files/blobs/proxy/eyJfcmFpbHMiOnsiZGF0YSI6MTIwMTIzLCJwdXIiOiJibG9iX2lkIn19--71f39d72c6eff2d1dd3c5563487e56fdd4417c96/Isai_Nyokai.png" width="150" alt="尹洒候选图">](https://renote.net/articles/9630/page/9) [RENOTE](https://renote.net/articles/9630/page/9) | 近正面偏向画左，浅色翼身、粉褐翼尖、斑尾，双足入画，尾巴遮小腿。 | 条目标为白尹灑，单体图的原始绘制者及版本未核。
+[R077 白泽](../characters/C077/) | [<img src="https://renote.net/files/blobs/proxy/eyJfcmFpbHMiOnsiZGF0YSI6MTIwMDIzLCJwdXIiOiJibG9iX2lkIn19--27225b615c01fb2953c58275abba04907459039f/0d387a52c7dcc16871198ae04befdc43.png" width="150" alt="白泽候选图">](https://renote.net/articles/9630/page/8) [RENOTE](https://renote.net/articles/9630/page/8) | 近正面胸像，黑冠、长灰须、深色交领，裁脚。 | 条目署院白沢，缺同场称呼，冠服与原案95a尚未对照。
+[R078 毛旋](../characters/C078/) | [<img src="https://renote.net/files/blobs/proxy/eyJfcmFpbHMiOnsiZGF0YSI6MTIwMDI3LCJwdXIiOiJibG9iX2lkIn19--b717aa5defb43a9a72376f2df140314da642cac9/a04f882b4dbc7adfedbdc0e7da04514c.png" width="150" alt="毛旋候选图">](https://renote.net/articles/9630/page/8) [RENOTE](https://renote.net/articles/9630/page/8) | 右向斜侧胸像，束发、淡紫衣，额边汗珠，手持深色长物，裁脚。 | 缺第42集同场身份依据，不能凭配音演员与悧角互认。
+[R081 丰老师](../characters/C081/) | [<img src="https://renote.net/files/blobs/proxy/eyJfcmFpbHMiOnsiZGF0YSI6MTA3ODI1LCJwdXIiOiJibG9iX2lkIn19--c5478a14f4612fd84f17eab4296d94b59c091d8e/Hou_roushi.png" width="150" alt="丰老师候选图">](https://renote.net/articles/9630/page/8) [RENOTE](https://renote.net/articles/9630/page/8) | 近正面胸像，灰白长发、分叉髭及尖长须，深色立领，头顶及脚裁切。 | 条目署豊老師，尚未在第22集核对与乐俊的对话及同框。
+
 ## 雁国四张待核外链
 
 已查看构图，来源为第三方整理页。集号、时间码及时期均未证实。各图独立待核，禁作取色和正片计数。

@@ -1,5 +1,7 @@
 # 人物模型资产总览
 
+[巧国与雁国待核图](design-review.md#巧国与雁国待核图) · 塙王、尹洒、白泽、毛旋、丰老师。五张外链均未采纳。
+
 [雁国四张待核外链](design-review.md#雁国四张待核外链) · 沃飞、悧角、鸣贤、蛛枕。仅供逐图核对，未采纳。
 
 [七张待核外链](design-review.md#七张待核外链) · 班渠、冗祐、佳花、浩瀚、靖共、柴望、迅雷。档案单列为 `review_candidates`，不计入正片或已采纳造型。
@@ -18,7 +20,7 @@
 
 [逐镜看图](stills.md) · [按人物筛选](../data/character-assets.csv) · [取色坐标](../data/character-colors.csv) · [画集查页](model-sheets.md)
 
-首批 51 人中 30 人已有正片截图。扩展后共 79 个角色，其中 32 个有截图，4 个先查出版资料，43 个有候选集待核正片。包装群像不计入个人截图。每行的图片链接通往该角色的全部镜头。画集页码据[大阪展清单](https://yamadakawaraban.ninja-web.net/TVanimationTwelveKingdomsCharacterBlueprintList_osaka20240502.pdf)对照，供查阅纸本使用。未取得的页图不计入可用视角。
+首批 51 人中 30 人已有正片截图。扩展后共 81 个角色，其中 32 个有截图，4 个先查出版资料，45 个有候选集待核正片。包装群像不计入个人截图。每行的图片链接通往该角色的全部镜头。画集页码据[大阪展清单](https://yamadakawaraban.ninja-web.net/TVanimationTwelveKingdomsCharacterBlueprintList_osaka20240502.pdf)对照，供查阅纸本使用。未取得的页图不计入可用视角。
 
 ![人物色卡](../assets/character-colors.svg)
 
@@ -108,6 +110,7 @@
 |[**白泽**](stills.md#白泽)<br>待截图|官服、发冠与表情<br>第 42、43、44 集|95a 全身及背面、95b 表情4态（仅查页）|
 |[**毛旋**](stills.md#毛旋)<br>待截图|先辨人形与衣饰，不按同声优合并悧角<br>第 42 集|97a 全身及背面、97b 表情5态（仅查页）|
 |[**勇前**](stills.md#勇前)<br>待截图|与第44集另署名的勇前の仲間分开<br>第 43、44 集|首张可辨认正片图待补|
+|[**丰老师**](stills.md#丰老师)<br>待截图|发须、领口及站姿<br>第 22 集|首张可辨认正片图待补|
 
 ## 蓬莱
 
@@ -130,7 +133,7 @@
 |[**梨耀**](stills.md#梨耀)<br>[![梨耀](../assets/stills/ep27/09-41.jpg)](stills.md#梨耀)<br>27 集 09:41|发饰和常服<br>高髻两侧有深粉花饰，双金簪横穿，耳环下垂长坠。高髻上缘出画|98<br>待补同装全身正侧背核验|
 |[**采王**](stills.md#采王)<br>[![采王](../assets/stills/ep27/10-39.jpg)](stills.md#采王)<br>27 集 10:39|朝服<br>金簪、灰发、垂珠、蓝灰领边和金色滚边。可与低眉表情对照|80<br>待补同装全身正侧背核验|
 |[**采麒**](stills.md#采麒)<br>[包装线索](../characters/C046/) · 待截图|人形和兽形<br>优先查第 27 集|81a、81b · [出版封面](../characters/C046/)<br>待补首张可辨认正片图|
-|[**塙王**](stills.md#塙王)<br>待截图|朝服<br>优先查第 3、4、5 集|57a<br>待补首张可辨认正片图|
+|[**塙王**](stills.md#塙王)<br>待截图|朝服<br>优先查第 3、4、5 集|[57a](https://yamadakawaraban.ninja-web.net/TVanimationTwelveKingdomsCharacterBlueprintList_osaka20240502.pdf) 全身、表情与鹦鹉共4态，仅见展目<br>待补首张可辨认正片图|
 |[**塙麟**](stills.md#塙麟)<br>[第 5 集配图](../characters/C048/)，待截图|人形和兽形<br>优先查第 3、4、5 集|57b<br>待补首张可辨认正片图|
 |[**苍猿**](stills.md#苍猿)<br>[已采纳造型](../characters/C049/) · [DVD 封绘](portraits.md#动画-dvd-封绘) · [包装线索](../characters/C049/) · 待截图|面部与体态<br>优先查第 1、3、4 集|少年39a着彩、39b背面及表情<br>待补首张可辨认正片图|
 |[**班渠**](stills.md#班渠)<br>待截图|兽形<br>优先查第 2、27、33 集|页码待核<br>待补首张可辨认正片图|
@@ -143,3 +146,4 @@
 |[**微真**](stills.md#微真)<br>待截图|发髻、衣领与母女同框<br>第 5、7、8、27、28 集|59，母女合列，未验图|
 |[**黄铁**](stills.md#黄铁)<br>待截图|头巾、侧脸与旅装|第 7、8、28 集待核|
 |[**冗祐**](stills.md#冗祐)<br>待截图|单体与附身分开|第 12、13 集待核|
+|[**尹洒**](stills.md#尹洒)<br>待截图|翼端、尾部、四肢与足爪<br>第 10、12 集|首张可辨认正片图待补|

@@ -77,8 +77,25 @@
     13,
     14
   ],
-  "artbook_pages": "57a",
+  "artbook_pages": "57a 全身、表情与鹦鹉共4态（目录）",
   "turnaround": "未核齐",
   "missing": "首张可辨认正片图",
-  "production_ready": false
+  "production_ready": false,
+  "review_candidates": [
+    {
+      "id": "R047",
+      "source": "https://renote.net/articles/9630/page/9",
+      "image": "https://renote.net/files/blobs/proxy/eyJfcmFpbHMiOnsiZGF0YSI6ODExMzQsInB1ciI6ImJsb2JfaWQifX0=--45e95de4fd3d30536c316a1c07dda413b1ada376/f_11902568_1.png",
+      "work": "RENOTE 第9页",
+      "notes": "近正面脸部特写，深色兜帽、灰须，单眼受光。裁脚，有片中文字及角标。",
+      "status": "未采纳，时期、集号与时间码待核",
+      "date": "2026-12-20",
+      "review_question": "画内标有塙王，具体集号未核，不能由兜帽推定朝服。",
+      "project_approved": false,
+      "evidence": "third_party",
+      "variant": null,
+      "episode": null,
+      "time": null
+    }
+  ]
 }

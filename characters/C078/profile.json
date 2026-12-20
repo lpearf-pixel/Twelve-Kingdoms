@@ -19,5 +19,22 @@
   "artbook_pages": "97a 全身及背面、97b 表情5态",
   "turnaround": "未核齐",
   "missing": "首张可辨认正片图",
-  "production_ready": false
+  "production_ready": false,
+  "review_candidates": [
+    {
+      "id": "R078",
+      "source": "https://renote.net/articles/9630/page/8",
+      "image": "https://renote.net/files/blobs/proxy/eyJfcmFpbHMiOnsiZGF0YSI6MTIwMDI3LCJwdXIiOiJibG9iX2lkIn19--b717aa5defb43a9a72376f2df140314da642cac9/a04f882b4dbc7adfedbdc0e7da04514c.png",
+      "work": "RENOTE 第8页",
+      "notes": "右向斜侧胸像，束发、淡紫衣，额边汗珠，手持深色长物，裁脚。",
+      "status": "未采纳，时期、集号与时间码待核",
+      "date": "2026-12-20",
+      "review_question": "缺第42集同场身份依据，不能凭配音演员与悧角互认。",
+      "project_approved": false,
+      "evidence": "third_party",
+      "variant": null,
+      "episode": null,
+      "time": null
+    }
+  ]
 }

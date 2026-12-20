@@ -1,5 +1,7 @@
 # 按角色查动画画面
 
+[巧国与雁国待核图](design-review.md#巧国与雁国待核图) · 塙王、尹洒、白泽、毛旋、丰老师。五张外链均未采纳。
+
 [雁国四张待核外链](design-review.md#雁国四张待核外链) · 沃飞、悧角、鸣贤、蛛枕。仅供逐图核对，未采纳。
 
 [七张待核外链](design-review.md#七张待核外链) · 班渠、冗祐、佳花、浩瀚、靖共、柴望、迅雷。档案单列为 `review_candidates`，不计入正片或已采纳造型。
@@ -20,7 +22,7 @@
 
 先按人物找图。每张图都可点击放大，集号链接打开 Tubi 正片，时间按该版播放器读到秒，采集与读数有短暂时差，复查可前后找约 2 秒。部分画面裁去控件，只保留人物所在区域。图片权利归原权利人。
 
-**79 个角色档案中，32 个已有截图，43 个有候选集待截图，4 个先查出版资料。** 同框图按角色分别标注，66 个 JPG 对应 105 条图中人物记录。截到局部也会展示，完整三视图须同套衣装、站姿、头脚入画且方向可辨。
+**81 个角色档案中，32 个已有截图，45 个有候选集待截图，4 个先查出版资料。** 同框图按角色分别标注，66 个 JPG 对应 105 条图中人物记录。截到局部也会展示，完整三视图须同套衣装、站姿、头脚入画且方向可辨。
 
 候选集来自[第 1–13 集](https://www.mau2.com/anime/juunikokuki/casts)、[14–26 集](https://www.mau2.com/anime/juunikokuki/casts?page=2)、[27–39 集](https://www.mau2.com/anime/juunikokuki/casts?page=3)及[40–45 集](https://www.mau2.com/anime/juunikokuki/casts?page=4)的配音记录。仅用于找镜头，可能包含回顾或画外音。未列名也不能据此断言没有出镜。当前名单覆盖原图册人物并扩展到部分配角，仍可增加。
 
@@ -611,15 +613,25 @@ DVD020-C036 · DVD 封绘，出版色。动画设定画集 20 页，姬路展目
 
 ### 白泽
 
+[R077 第三方候选图，待核](../characters/C077/#待核图片) · 条目署院白沢，缺同场称呼，冠服与原案95a尚未对照。
+
 [C077 · 白泽](../characters/C077/) · 有本欽隆，候选第 [42](https://www.mau2.com/anime/juunikokuki/ep/42)、[43](https://www.mau2.com/anime/juunikokuki/ep/43)、[44](https://www.mau2.com/anime/juunikokuki/ep/44) 集。官服、发冠与表情。 [大阪展目](https://yamadakawaraban.ninja-web.net/TVanimationTwelveKingdomsCharacterBlueprintList_osaka20240502.pdf)列 95a 全身及背面、95b 表情4态，[姬路展目](https://yamadakawaraban.ninja-web.net/event2025_12himeji_Extra1_TVanimation_TwelveKingdoms_Illustration.pdf#page=3)第 301、307 项可对照。未验原页。
 
 ### 毛旋
+
+[R078 第三方候选图，待核](../characters/C078/#待核图片) · 缺第42集同场身份依据，不能凭配音演员与悧角互认。
 
 [C078 · 毛旋](../characters/C078/) · 肥後誠，候选第 [42](https://www.mau2.com/anime/juunikokuki/ep/42) 集。先辨人形与衣饰，不按同声优合并悧角。 [大阪展目](https://yamadakawaraban.ninja-web.net/TVanimationTwelveKingdomsCharacterBlueprintList_osaka20240502.pdf)列 97a 全身及背面、97b 表情5态，[姬路展目](https://yamadakawaraban.ninja-web.net/event2025_12himeji_Extra1_TVanimation_TwelveKingdoms_Illustration.pdf#page=3)第 303、308 项可对照。未验原页。
 
 ### 勇前
 
 [C079 · 勇前](../characters/C079/) · 石野竜三，候选第 [43](https://www.mau2.com/anime/juunikokuki/ep/43)、[44](https://www.mau2.com/anime/juunikokuki/ep/44) 集。与第44集另署名的勇前の仲間分开。
+
+### 丰老师
+
+[R081 第三方候选图，待核](../characters/C081/#待核图片) · 条目署豊老師，尚未在第22集核对与乐俊的对话及同框。
+
+[丰老师 · C081](../characters/C081/) · [第 22 集配音表](https://www.mau2.com/anime/juunikokuki/casts?page=2)列豊老師（たてかべ和也）。待核发须、领口及站姿。配音集数只用于找片。
 
 ## 蓬莱
 
@@ -743,6 +755,8 @@ DVD020-C036 · DVD 封绘，出版色。动画设定画集 20 页，姬路展目
 
 ### 塙王
 
+[R047 第三方候选图，待核](../characters/C047/#待核图片) · 画内标有塙王，具体集号未核，不能由兜帽推定朝服。
+
 巧国之王 · 朝服  
 待截图，先查第 3、4、5、6、8、12、13、14 集。
 
@@ -834,3 +848,9 @@ DVD007-C049 · DVD 封绘，出版色。动画设定画集 7 页，姬路展目 
 [R068 第三方候选图，待核](../characters/C068/#待核图片)
 
 [冗祐 · C068](../characters/C068/) · [第 12、13 集配音表](https://www.mau2.com/anime/juunikokuki/casts)列堀川仁。[人物索引](https://hensan.sakura.ne.jp/db/database/12kokuki/data/jinbutsu/johyu.htm)记作景麒的使令、宾满，原文待对页。待核单体出镜，附身时宿主的外观不能作为冗祐造型。[第 8 集简介](https://www.video.unext.jp/title/SID0002220)只提宾满，不能锁定个体。
+
+### 尹洒
+
+[R080 第三方候选图，待核](../characters/C080/#待核图片) · 条目标为白尹灑，透明底单体图的原始绘制者及版本未核。
+
+[尹洒 · C080](../characters/C080/) · [第 10、12 集配音表](https://www.mau2.com/anime/juunikokuki/casts)列尹灑（川崎恵理子）。待核翼端、尾部、四肢与足爪。配音集数只用于找片。

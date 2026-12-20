@@ -1,0 +1,53 @@
+{
+  "schema": 1,
+  "id": "C081",
+  "name": "丰老师",
+  "aliases": [
+    "豊老師",
+    "豐老師"
+  ],
+  "group": "雁国",
+  "role": "雁国大学相关，配音署名豊老師",
+  "focus": "发须、领口及站姿",
+  "variants": [],
+  "frames": [],
+  "colors": [],
+  "publications": [],
+  "relations": [
+    {
+      "subject": "C081",
+      "object": "C003",
+      "subject_name": "丰老师",
+      "object_name": "乐俊",
+      "relation": "待核 · 向乐俊转告奖学金申请结果",
+      "period": "《书简》相关二手叙述，待核第22集对白，不外推至小说",
+      "source": "二手人物条目，待核正片",
+      "url": "https://renote.net/articles/9630/page/8",
+      "evidence": "provisional"
+    }
+  ],
+  "candidate_episodes": [
+    22
+  ],
+  "artbook_pages": "",
+  "turnaround": "未核齐",
+  "missing": "首张可辨认正片图",
+  "production_ready": false,
+  "review_candidates": [
+    {
+      "id": "R081",
+      "source": "https://renote.net/articles/9630/page/8",
+      "image": "https://renote.net/files/blobs/proxy/eyJfcmFpbHMiOnsiZGF0YSI6MTA3ODI1LCJwdXIiOiJibG9iX2lkIn19--c5478a14f4612fd84f17eab4296d94b59c091d8e/Hou_roushi.png",
+      "work": "RENOTE 第8页",
+      "notes": "近正面胸像，灰白长发、分叉髭及尖长须，深色立领，头顶及脚裁切。",
+      "status": "未采纳，时期、集号与时间码待核",
+      "date": "2026-12-20",
+      "review_question": "条目署豊老師，尚未在第22集核对与乐俊的对话及同框。",
+      "project_approved": false,
+      "evidence": "third_party",
+      "variant": null,
+      "episode": null,
+      "time": null
+    }
+  ]
+}

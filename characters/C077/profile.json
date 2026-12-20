@@ -24,5 +24,22 @@
   "artbook_pages": "95a 全身及背面、95b 表情4态",
   "turnaround": "未核齐",
   "missing": "首张可辨认正片图",
-  "production_ready": false
+  "production_ready": false,
+  "review_candidates": [
+    {
+      "id": "R077",
+      "source": "https://renote.net/articles/9630/page/8",
+      "image": "https://renote.net/files/blobs/proxy/eyJfcmFpbHMiOnsiZGF0YSI6MTIwMDIzLCJwdXIiOiJibG9iX2lkIn19--27225b615c01fb2953c58275abba04907459039f/0d387a52c7dcc16871198ae04befdc43.png",
+      "work": "RENOTE 第8页",
+      "notes": "近正面胸像，黑冠、长灰须、深色交领，裁脚。",
+      "status": "未采纳，时期、集号与时间码待核",
+      "date": "2026-12-20",
+      "review_question": "条目署院白沢，缺同场称呼，冠服与原案95a尚未对照。",
+      "project_approved": false,
+      "evidence": "third_party",
+      "variant": null,
+      "episode": null,
+      "time": null
+    }
+  ]
 }

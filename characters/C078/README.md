@@ -10,4 +10,12 @@
 
 人物关系待核，空表不代表没有交集。
 
+## 待核图片
+
+[逐张确认](../../docs/design-review.md) · 未采纳，不用于制作或取色。
+
+[![R078 毛旋](https://renote.net/files/blobs/proxy/eyJfcmFpbHMiOnsiZGF0YSI6MTIwMDI3LCJwdXIiOiJibG9iX2lkIn19--b717aa5defb43a9a72376f2df140314da642cac9/a04f882b4dbc7adfedbdc0e7da04514c.png)](https://renote.net/articles/9630/page/8)
+
+R078 · RENOTE 第8页 · 未采纳，时期、集号与时间码待核。右向斜侧胸像，束发、淡紫衣，额边汗珠，手持深色长物，裁脚。 缺第42集同场身份依据，不能凭配音演员与悧角互认。
+
 候选集号　42

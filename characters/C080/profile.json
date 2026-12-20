@@ -1,0 +1,55 @@
+{
+  "schema": 1,
+  "id": "C080",
+  "name": "尹洒",
+  "aliases": [
+    "尹灑",
+    "白尹灑",
+    "白尹洒"
+  ],
+  "group": "其他国家与使令",
+  "role": "巧国相关，配音署名尹灑",
+  "focus": "翼端、尾部、四肢与足爪",
+  "variants": [],
+  "frames": [],
+  "colors": [],
+  "publications": [],
+  "relations": [
+    {
+      "subject": "C080",
+      "object": "C048",
+      "subject_name": "尹洒",
+      "object_name": "塙麟",
+      "relation": "待核 · 塙麟的女怪",
+      "period": "巧国篇，图中时期及知情范围未核",
+      "source": "二手人物条目，待核原文与正片",
+      "url": "https://renote.net/articles/9630/page/9",
+      "evidence": "provisional"
+    }
+  ],
+  "candidate_episodes": [
+    10,
+    12
+  ],
+  "artbook_pages": "",
+  "turnaround": "未核齐",
+  "missing": "首张可辨认正片图",
+  "production_ready": false,
+  "review_candidates": [
+    {
+      "id": "R080",
+      "source": "https://renote.net/articles/9630/page/9",
+      "image": "https://renote.net/files/blobs/proxy/eyJfcmFpbHMiOnsiZGF0YSI6MTIwMTIzLCJwdXIiOiJibG9iX2lkIn19--71f39d72c6eff2d1dd3c5563487e56fdd4417c96/Isai_Nyokai.png",
+      "work": "RENOTE 第9页",
+      "notes": "近正面偏向画左，浅色翼身、粉褐翼尖、斑尾，双足入画，尾巴遮小腿。",
+      "status": "未采纳，时期、集号与时间码待核",
+      "date": "2026-12-20",
+      "review_question": "条目标为白尹灑，单体图的原始绘制者及版本未核。",
+      "project_approved": false,
+      "evidence": "third_party",
+      "variant": null,
+      "episode": null,
+      "time": null
+    }
+  ]
+}

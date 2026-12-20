@@ -10,4 +10,12 @@
 
 人物关系待核，空表不代表没有交集。
 
+## 待核图片
+
+[逐张确认](../../docs/design-review.md) · 未采纳，不用于制作或取色。
+
+[![R077 白泽](https://renote.net/files/blobs/proxy/eyJfcmFpbHMiOnsiZGF0YSI6MTIwMDIzLCJwdXIiOiJibG9iX2lkIn19--27225b615c01fb2953c58275abba04907459039f/0d387a52c7dcc16871198ae04befdc43.png)](https://renote.net/articles/9630/page/8)
+
+R077 · RENOTE 第8页 · 未采纳，时期、集号与时间码待核。近正面胸像，黑冠、长灰须、深色交领，裁脚。 条目署院白沢，缺同场称呼，冠服与原案95a尚未对照。
+
 候选集号　42 43 44

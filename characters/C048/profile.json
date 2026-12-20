@@ -56,6 +56,17 @@
       "source": "TV 第8集 · U-NEXT 分集简介",
       "url": "https://www.video.unext.jp/title/SID0002220",
       "evidence": "tv_synopsis"
+    },
+    {
+      "subject": "C080",
+      "object": "C048",
+      "subject_name": "尹洒",
+      "object_name": "塙麟",
+      "relation": "待核 · 塙麟的女怪",
+      "period": "巧国篇，图中时期及知情范围未核",
+      "source": "二手人物条目，待核原文与正片",
+      "url": "https://renote.net/articles/9630/page/9",
+      "evidence": "provisional"
     }
   ],
   "candidate_episodes": [
