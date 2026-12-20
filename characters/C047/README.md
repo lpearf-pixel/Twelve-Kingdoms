@@ -16,4 +16,8 @@
 
 - [塙王](../C047/) → [舒荣](../C063/)　扶立为庆国伪王 · TV《月之影 影之海》篇，阳子夺回景麒前　[TV《月之影 影之海》篇 · d动画商城剧情简介](https://animestore.docomo.ne.jp/animestore/ci_pc?workId=11296)
 
+- [塙王](../C047/) → [杉本优香](../C038/)　召见并告知阳子仍然活着 · TV 第8集，杉本再次请求出手前　[TV 第8集 · U-NEXT 分集简介](https://www.video.unext.jp/title/SID0002220)
+
+- [塙王](../C047/) → [塙麟](../C048/)　命她安排宾满注入生命 · TV 第8集，杉本再次请求出手后。简介未点明宾满个体　[TV 第8集 · U-NEXT 分集简介](https://www.video.unext.jp/title/SID0002220)
+
 候选集号　3 4 5 6 8 12 13 14

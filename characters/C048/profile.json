@@ -6,7 +6,20 @@
   "group": "其他国家与使令",
   "role": "巧国麒麟",
   "focus": "人形和兽形",
-  "variants": [],
+  "variants": [
+    {
+      "id": "human",
+      "title": "巧国 · 人形",
+      "note": "第5集逆光和夜色分别记录。",
+      "frame_ids": []
+    },
+    {
+      "id": "beast",
+      "title": "麒麟形",
+      "note": "待核独立画面。",
+      "frame_ids": []
+    }
+  ],
   "frames": [],
   "colors": [],
   "publications": [],
@@ -32,6 +45,17 @@
       "source": "TV 第13集 · Hulu 日本分集简介",
       "url": "https://www.hulu.jp/watch/60740296",
       "evidence": "tv_synopsis"
+    },
+    {
+      "subject": "C047",
+      "object": "C048",
+      "subject_name": "塙王",
+      "object_name": "塙麟",
+      "relation": "命她安排宾满注入生命",
+      "period": "TV 第8集，杉本再次请求出手后。简介未点明宾满个体",
+      "source": "TV 第8集 · U-NEXT 分集简介",
+      "url": "https://www.video.unext.jp/title/SID0002220",
+      "evidence": "tv_synopsis"
     }
   ],
   "candidate_episodes": [
@@ -47,7 +71,7 @@
   ],
   "artbook_pages": "57b",
   "turnaround": "未核齐",
-  "missing": "首张带时间码正片图、全身与形态",
+  "missing": "人形仅有逆光和夜景配图，缺带时间码正片、全身与兽形",
   "production_ready": false,
   "episode_images": [
     {
@@ -58,7 +82,7 @@
       "image": "https://cs1.animestore.docomo.ne.jp/anime/1/12/96/dYyHew/005/mtquUg/11296005_1_6.png?1427216400000",
       "sha256": "1a2879d6a1a1b1d0ce338a726ec9105ab5c46d3c1e3c77b5d0b3499b5e4abf7c",
       "view": "人形正面",
-      "variant": null,
+      "variant": "human",
       "notes": "人形正面，足部未完整显示。浅色长发侧分，垂耳饰、深衣浅滚边，肩旁有鸟。逆光，不能据此定常光发色。",
       "status": "已验图，时间码待核",
       "date": "2026-12-19",
@@ -69,6 +93,35 @@
       "size": [
         208,
         117
+      ],
+      "supplemental_view": false
+    },
+    {
+      "id": "UN05-C048",
+      "episode": 5,
+      "time": null,
+      "source": "https://www.video.unext.jp/title/SID0002220",
+      "image": "https://imgc.nxtv.jp/img/info/eps/00004/ED00004741.png?p=W700&q=L&f=webp",
+      "sha256": "0f6f936a0b2c00f508562d72016edc5b0475ecd362144fa9afbe4c619f2cbfa2",
+      "view": "人形正面",
+      "variant": "human",
+      "notes": "人形正面。夜景头肩，浅色侧分长发，垂耳饰，深色高领有浅色滚边。腰脚出画，不据夜色定常光色。",
+      "status": "已验图，时间码待核",
+      "date": "2026-12-20",
+      "feet_visible": false,
+      "full_body": false,
+      "preview_sample": {
+        "part": "长发暗部",
+        "xy": [
+          535,
+          470
+        ],
+        "hex": "#70766D"
+      },
+      "provider": "U-NEXT",
+      "size": [
+        1200,
+        675
       ],
       "supplemental_view": false
     }

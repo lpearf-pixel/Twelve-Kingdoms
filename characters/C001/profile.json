@@ -66,6 +66,18 @@
       "title": "庆国 · 武装",
       "note": "第36集配图可辨甲片、绑腿与鞋。与行旅灰衣和初敕礼服分开。",
       "frame_ids": []
+    },
+    {
+      "id": "early_pink",
+      "title": "渡海早期 · 散发粉衣",
+      "note": "第4、6集散发造型。与戴头巾及束发灰衣分查。",
+      "frame_ids": []
+    },
+    {
+      "id": "headscarf",
+      "title": "渡海早期 · 粉色头巾",
+      "note": "只依据可见头巾与上衣分组，裤鞋待核。",
+      "frame_ids": []
     }
   ],
   "frames": [
@@ -810,7 +822,7 @@
   ],
   "artbook_pages": "校服29、30ab，袍31，武装45，DVD 封绘 7，DVD 封绘 8，DVD 封绘 2，DVD 封绘 14，DVD 封绘 18",
   "turnaround": "未核齐",
-  "missing": "行旅装严格侧背、初敕朝服含鞋站姿与侧背",
+  "missing": "行旅装平视正侧与正背全身（UN06 仅侧面局部）、初敕朝服含鞋站姿与侧背",
   "production_ready": false,
   "episode_images": [
     {
@@ -837,7 +849,7 @@
       "image": "https://canvas-lb.tubitv.com/opts/d1GbvRjwBjGOfQ==/4e0ae01c-8df9-4b41-ab99-70a783d46ad2/CIAFEOgCOgUxLjEuOQ==",
       "sha256": "54b79087c0493ea961b602f225507d494cbdee08f94e7efdd58fcd36abc6dcaf",
       "view": "斜正面",
-      "variant": null,
+      "variant": "early_pink",
       "notes": "斜正面，脚部出画。渡海早期，散发、浅色颈布、粉红外衣，深色斜缘。与灰紫行旅装分开。",
       "status": "已验图，时间码待核",
       "date": "2026-12-19",
@@ -860,7 +872,7 @@
       "image": "https://canvas-lb.tubitv.com/opts/3q79MHIwe96Vsg==/e696d86b-c7ed-48b5-a84e-47b6381c4896/CIAFEOgCOgUxLjEuOQ==",
       "sha256": "41fc99fab57b134db28c9ac16e5702aeeebb0deff8aa3d483e6cec56053bf2f4",
       "view": "近正面",
-      "variant": null,
+      "variant": "headscarf",
       "notes": "近正面，脚部出画。渡海早期，粉色头巾遮发，颈侧有结，灰紫颈布与深红衣缘可辨。",
       "status": "已验图，时间码待核",
       "date": "2026-12-19",
@@ -883,7 +895,7 @@
       "image": "https://canvas-lb.tubitv.com/opts/hp-k_XvC-l_6BA==/47e9972f-f4fe-4682-afe3-aac43f1f0866/CIAFEOgCOgUxLjEuOQ==",
       "sha256": "dd184096ab5f4e864a2a1c3ed823f0a22b3f7a9a15416cb33762e84eb911aa13",
       "view": "斜正面",
-      "variant": null,
+      "variant": "early_pink",
       "notes": "斜正面，脚部出画。渡海早期，长发散下，粉红衣身，眉头收紧。与同集后段束发灰衣分开。",
       "status": "已验图，时间码待核",
       "date": "2026-12-19",
@@ -1046,7 +1058,7 @@
       "image": "https://cs1.animestore.docomo.ne.jp/anime/1/12/96/dYyHew/003/B_-ttA/11296003_1_6.png?1427216400000",
       "sha256": "5135f98dd4ad15ac76926bf752316facc1c2e929dd901d916a92a23141923ce0",
       "view": "近正面",
-      "variant": null,
+      "variant": "headscarf",
       "notes": "近正面，足部未完整显示。初期行旅，粉色包头巾、交领，斜带自肩向胸前延伸。与灰紫束发行旅装分开。",
       "status": "已验图，时间码待核",
       "date": "2026-12-19",
@@ -1321,6 +1333,93 @@
       "size": [
         208,
         117
+      ],
+      "supplemental_view": false
+    },
+    {
+      "id": "UN04-C001",
+      "episode": 4,
+      "time": null,
+      "source": "https://www.video.unext.jp/title/SID0002220",
+      "image": "https://imgc.nxtv.jp/img/info/eps/00004/ED00004740.png?p=W700&q=L&f=webp",
+      "sha256": "5e737e30408d16b7a5e82ddec0e74545635eabc02ce9b76ccde83091419febda",
+      "view": "俯视回首",
+      "variant": "early_pink",
+      "notes": "俯视回首。左侧散发，粉红外衣束深色腰带，双手持剑，裙摆下缘及鞋出画。",
+      "status": "已验图，时间码待核",
+      "date": "2026-12-20",
+      "feet_visible": false,
+      "full_body": false,
+      "preview_sample": {
+        "part": "外衣",
+        "xy": [
+          495,
+          410
+        ],
+        "hex": "#CA6953"
+      },
+      "provider": "U-NEXT",
+      "size": [
+        1200,
+        675
+      ],
+      "supplemental_view": false
+    },
+    {
+      "id": "UN06-C001",
+      "episode": 6,
+      "time": null,
+      "source": "https://www.video.unext.jp/title/SID0002220",
+      "image": "https://imgc.nxtv.jp/img/info/eps/00004/ED00004742.png?p=W700&q=L&f=webp",
+      "sha256": "5baabd1ac351c4d060e9df6785a31cae4e9bf04c5315931a6fda7b3902f1268f",
+      "view": "右向侧面",
+      "variant": "journey",
+      "notes": "右向侧面。右侧高束红发，背后露包布剑柄，灰紫立领上衣、胸前细带与浅色腰片可辨。腰片下缘至鞋出画。",
+      "status": "已验图，时间码待核",
+      "date": "2026-12-20",
+      "feet_visible": false,
+      "full_body": false,
+      "preview_sample": {
+        "part": "行旅上衣",
+        "xy": [
+          757,
+          490
+        ],
+        "hex": "#4B464A"
+      },
+      "provider": "U-NEXT",
+      "size": [
+        1200,
+        675
+      ],
+      "supplemental_view": false
+    },
+    {
+      "id": "UN07-C001",
+      "episode": 7,
+      "time": null,
+      "source": "https://www.video.unext.jp/title/SID0002220",
+      "image": "https://imgc.nxtv.jp/img/info/eps/00004/ED00004743.png?p=W700&q=L&f=webp",
+      "sha256": "fac3d34b21c39c2d5a26699e5db0ef0f1e7bf5a61378823868059678c99f657e",
+      "view": "仰视左向侧面",
+      "variant": "journey",
+      "notes": "仰视左向侧面。俯身持剑，发束后扬，翻袖、浅色腰片与深裤可辨。腿部截断，未见鞋，不能作平视站姿。",
+      "status": "已验图，时间码待核",
+      "date": "2026-12-20",
+      "feet_visible": false,
+      "full_body": false,
+      "preview_sample": {
+        "part": "行旅上衣",
+        "xy": [
+          640,
+          355
+        ],
+        "hex": "#656064"
+      },
+      "provider": "U-NEXT",
+      "size": [
+        1200,
+        675
       ],
       "supplemental_view": false
     }

@@ -43,6 +43,28 @@
       "source": "TV《月之影 影之海》篇 · d动画商城剧情简介",
       "url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=11296",
       "evidence": "tv_synopsis"
+    },
+    {
+      "subject": "C047",
+      "object": "C038",
+      "subject_name": "塙王",
+      "object_name": "杉本优香",
+      "relation": "召见并告知阳子仍然活着",
+      "period": "TV 第8集，杉本再次请求出手前",
+      "source": "TV 第8集 · U-NEXT 分集简介",
+      "url": "https://www.video.unext.jp/title/SID0002220",
+      "evidence": "tv_synopsis"
+    },
+    {
+      "subject": "C047",
+      "object": "C048",
+      "subject_name": "塙王",
+      "object_name": "塙麟",
+      "relation": "命她安排宾满注入生命",
+      "period": "TV 第8集，杉本再次请求出手后。简介未点明宾满个体",
+      "source": "TV 第8集 · U-NEXT 分集简介",
+      "url": "https://www.video.unext.jp/title/SID0002220",
+      "evidence": "tv_synopsis"
     }
   ],
   "candidate_episodes": [

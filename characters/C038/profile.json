@@ -80,6 +80,17 @@
       "source": "TV 03 · 分集配图，时间待核",
       "url": "https://tubitv.com/tv-shows/556867/s01-e03-shadow-of-the-moon-sea-of-the-shadow-pt-3",
       "evidence": "tv_preview"
+    },
+    {
+      "subject": "C047",
+      "object": "C038",
+      "subject_name": "塙王",
+      "object_name": "杉本优香",
+      "relation": "召见并告知阳子仍然活着",
+      "period": "TV 第8集，杉本再次请求出手前",
+      "source": "TV 第8集 · U-NEXT 分集简介",
+      "url": "https://www.video.unext.jp/title/SID0002220",
+      "evidence": "tv_synopsis"
     }
   ],
   "candidate_episodes": [
@@ -180,6 +191,35 @@
         117
       ],
       "supplemental_view": false
+    },
+    {
+      "id": "UN09-C038",
+      "episode": 9,
+      "time": null,
+      "source": "https://www.video.unext.jp/title/SID0002220",
+      "image": "https://imgc.nxtv.jp/img/info/eps/00004/ED00004745.png?p=W700&q=L&f=webp",
+      "sha256": "11f231470450dce68109723780abacf70abf97d047267ba79016536bca840b92",
+      "view": "左向斜面",
+      "variant": null,
+      "notes": "左向斜面。右侧短黑发，眉头收紧，回首露红褐高领和肩带。左缘另有人物，腰脚出画。",
+      "status": "已验图，时间码待核",
+      "date": "2026-12-20",
+      "feet_visible": false,
+      "full_body": false,
+      "preview_sample": {
+        "part": "衣领",
+        "xy": [
+          735,
+          600
+        ],
+        "hex": "#5B413A"
+      },
+      "provider": "U-NEXT",
+      "size": [
+        1200,
+        675
+      ],
+      "supplemental_view": false
     }
   ],
   "design_references": [
@@ -202,6 +242,14 @@
       "evidence": "third_party",
       "official_color": false,
       "turnaround_verified": false
+    }
+  ],
+  "knowledge_notes": [
+    {
+      "source": "TV 第8集 · U-NEXT 分集简介",
+      "url": "https://www.video.unext.jp/title/SID0002220",
+      "kind": "知情时点",
+      "notes": "受召时得知阳子尚在人世。不能据此推定已知阳子的王位或塙王的动机。"
     }
   ]
 }

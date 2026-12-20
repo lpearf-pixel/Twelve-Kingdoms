@@ -10,7 +10,11 @@
 
 [![阳子骑乘景麒](https://cs1.animestore.docomo.ne.jp/anime/1/12/96/dYyHew/039/81vtww/11296039_1_6.png?1427216400000)](https://animestore.docomo.ne.jp/animestore/cd_pc?partId=11296039) 第 39 集 · 武装阳子与兽形景麒，非初敕站姿。
 
-[67 张分集配图，涉及 23 人、84 条人物标注（含 1 条补充视野）](docs/episode-images.md)。外链配图单列，不计作带时间码截图或三视图验收。
+[![阳子与乐俊侧面](https://imgc.nxtv.jp/img/info/eps/00004/ED00004742.png?p=W700&q=L&f=webp)](https://www.video.unext.jp/title/SID0002220)
+
+第 6 集 · 阳子行旅装与鼠形乐俊。侧面局部，腿脚未入画。
+
+[72 张分集配图，涉及 23 人、90 条人物标注（含 1 条补充视野）](docs/episode-images.md)。外链配图单列，不计作带时间码截图或三视图验收。
 
 |芥瑚与阳子 · 第 2 集|塙麟 · 第 5 集|阳子武装站姿 · 第 36 集|
 |---|---|---|
@@ -66,11 +70,11 @@
 
 [白银四卷封面核对](docs/portraits.md#白银四卷封面) · 出版色，均未见鞋。
 
-67 个角色中 32 个已有电视动画截图。按角色查图、服装、表情、画集页码与实测配色。完整三视图仍待核验。
+68 个角色中 32 个已有电视动画截图。按角色查图、服装、表情、画集页码与实测配色。完整三视图仍待核验。
 
 ## [按人物查截图与缺图清单](docs/stills.md)
 
-[67 个角色档案与候选集](data/characters.csv) · [按时间查画面](data/tv-frames.csv)
+[68 个角色档案与候选集](data/characters.csv) · [按时间查画面](data/tv-frames.csv)
 
 |分组|已收录截图|待补图或核对片源|
 |---|---|---|
@@ -79,7 +83,7 @@
 |戴国与蓬山|[泰麒](docs/stills.md#泰麒) · [骁宗](docs/stills.md#骁宗) · [李斋](docs/stills.md#李斋) · [白汕子](docs/stills.md#白汕子) · [蓉可](docs/stills.md#蓉可) · [傲滥](docs/stills.md#傲滥)|祯卫、[玉叶（碧霞玄君）](characters/C027/)、[阿选（卷四封面）](characters/C029/)|
 |雁国|[尚隆](docs/stills.md#尚隆) · [六太](docs/stills.md#六太) · [朱衡](docs/stills.md#朱衡) · [帷湍](docs/stills.md#帷湍) · [成笙](docs/stills.md#成笙) · [更夜](docs/stills.md#更夜) · [天犬](docs/stills.md#天犬)|[斡由](characters/C036/)、[骊媚](characters/C037/)、[铭心](characters/C060/)、[元魁](characters/C061/)、[壁落人](characters/C064/)|
 |蓬莱|[杉本优香](docs/stills.md#杉本优香) · [浅野郁也](docs/stills.md#浅野郁也) · [渡边老师](docs/stills.md#渡边老师)|广濑、中岛正志、中岛律子|
-|其他国家与使令|[月溪](docs/stills.md#月溪) · [仲鞑](docs/stills.md#仲鞑) · [梨耀](docs/stills.md#梨耀) · [采王](docs/stills.md#采王)|峰麟、采麒、塙王、[塙麟](characters/C048/)（有配图）、[苍猿](characters/C049/)、班渠、[芥瑚](characters/C051/)（有配图）、骠骑、[达姐](characters/C057/)（有配图）、[佳花](characters/C058/)、[廉麟](characters/C059/)、[卖糖玉叶](characters/C065/)、[微真](characters/C066/)、[黄铁](characters/C067/)|
+|其他国家与使令|[月溪](docs/stills.md#月溪) · [仲鞑](docs/stills.md#仲鞑) · [梨耀](docs/stills.md#梨耀) · [采王](docs/stills.md#采王)|峰麟、采麒、塙王、[塙麟](characters/C048/)（有配图）、[苍猿](characters/C049/)、班渠、[芥瑚](characters/C051/)（有配图）、骠骑、[达姐](characters/C057/)（有配图）、[佳花](characters/C058/)、[廉麟](characters/C059/)、[卖糖玉叶](characters/C065/)、[微真](characters/C066/)、[黄铁](characters/C067/)、[冗祐](characters/C068/)|
 
 |景麒 · 01 集 11:52|李斋 · 18 集 20:05|雁国朝臣 · 41 集 03:49|
 |---|---|---|

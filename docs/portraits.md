@@ -8,7 +8,11 @@
 
 [![阳子骑乘景麒](https://cs1.animestore.docomo.ne.jp/anime/1/12/96/dYyHew/039/81vtww/11296039_1_6.png?1427216400000)](https://animestore.docomo.ne.jp/animestore/cd_pc?partId=11296039) 第 39 集 · 武装阳子与兽形景麒，非初敕站姿。
 
-[67 张分集配图，涉及 23 人、84 条人物标注（含 1 条补充视野）](episode-images.md)。外链配图单列，不计作带时间码截图或三视图验收。
+[![阳子与乐俊侧面](https://imgc.nxtv.jp/img/info/eps/00004/ED00004742.png?p=W700&q=L&f=webp)](https://www.video.unext.jp/title/SID0002220)
+
+第 6 集 · 阳子行旅装与鼠形乐俊。侧面局部，腿脚未入画。
+
+[72 张分集配图，涉及 23 人、90 条人物标注（含 1 条补充视野）](episode-images.md)。外链配图单列，不计作带时间码截图或三视图验收。
 
 |芥瑚与阳子 · 第 2 集|塙麟 · 第 5 集|阳子武装站姿 · 第 36 集|
 |---|---|---|

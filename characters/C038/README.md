@@ -16,6 +16,12 @@
 
 - [杉本优香](../C038/) → [达姐](../C057/)　从后方抓住对方 · TV 第3集初遇，不能据此断定已知对方后续计划　[TV 03 · 分集配图，时间待核](https://tubitv.com/tv-shows/556867/s01-e03-shadow-of-the-moon-sea-of-the-shadow-pt-3)
 
+- [塙王](../C047/) → [杉本优香](../C038/)　召见并告知阳子仍然活着 · TV 第8集，杉本再次请求出手前　[TV 第8集 · U-NEXT 分集简介](https://www.video.unext.jp/title/SID0002220)
+
+## 当时所知与行动
+
+**知情时点** · [TV 第8集 · U-NEXT 分集简介](https://www.video.unext.jp/title/SID0002220)　受召时得知阳子尚在人世。不能据此推定已知阳子的王位或塙王的动机。
+
 ## 其余电视画面
 
 ![第 1 集 19:02 · 斜背上身](../../assets/stills/ep01/19-02.jpg)
@@ -39,6 +45,10 @@ dアニメストア 第 9 集 · DA09-C038　俯拍近正面，足部未完整�
 [![dアニメストア 第 12 集 · DA12-C038](https://cs1.animestore.docomo.ne.jp/anime/1/12/96/dYyHew/012/24o3Pg/11296012_1_6.png?1427216400000)](https://animestore.docomo.ne.jp/animestore/cd_pc?partId=11296012)
 
 dアニメストア 第 12 集 · DA12-C038　右向斜面，足部未完整显示。前景短发，俯身持剑，手腕与衣袖可辨，下身被裁。
+
+[![U-NEXT 第 9 集 · UN09-C038](https://imgc.nxtv.jp/img/info/eps/00004/ED00004745.png?p=W700&q=L&f=webp)](https://www.video.unext.jp/title/SID0002220)
+
+U-NEXT 第 9 集 · UN09-C038　左向斜面。右侧短黑发，眉头收紧，回首露红褐高领和肩带。左缘另有人物，腰脚出画。 配图取色 衣领 `#5B413A` [735, 600]
 
 ## [第三方造型参考](../../docs/design-references.md) · 原稿及官方颜色待核
 

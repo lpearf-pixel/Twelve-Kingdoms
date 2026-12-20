@@ -62,6 +62,10 @@ dアニメストア 第 22 集 · DA22-C003　右向侧面，足部未完整显�
 
 dアニメストア 第 31 集 · DA31-C003　斜正面，足部未完整显示。左侧鼠形，浅色腹毛和橙色颈巾，前爪抬起。
 
+[![U-NEXT 第 6 集 · UN06-C003](https://imgc.nxtv.jp/img/info/eps/00004/ED00004742.png?p=W700&q=L&f=webp)](https://www.video.unext.jp/title/SID0002220)
+
+U-NEXT 第 6 集 · UN06-C003　右向仰头。左侧鼠形，口衔草叶，圆耳与背负绳结可辨，下身及脚出画。 配图取色 耳内 `#816F6C` [337, 453]
+
 ## 出版图与辅助线索 · 外链可能失效
 
 ![月の影 影の海 头像](https://www.shinchosha.co.jp/12kokuki/img/common/chara/chara_thumb_22.jpg)

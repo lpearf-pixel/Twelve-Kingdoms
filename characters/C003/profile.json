@@ -292,6 +292,35 @@
         117
       ],
       "supplemental_view": false
+    },
+    {
+      "id": "UN06-C003",
+      "episode": 6,
+      "time": null,
+      "source": "https://www.video.unext.jp/title/SID0002220",
+      "image": "https://imgc.nxtv.jp/img/info/eps/00004/ED00004742.png?p=W700&q=L&f=webp",
+      "sha256": "5baabd1ac351c4d060e9df6785a31cae4e9bf04c5315931a6fda7b3902f1268f",
+      "view": "右向仰头",
+      "variant": "rat",
+      "notes": "右向仰头。左侧鼠形，口衔草叶，圆耳与背负绳结可辨，下身及脚出画。",
+      "status": "已验图，时间码待核",
+      "date": "2026-12-20",
+      "feet_visible": false,
+      "full_body": false,
+      "preview_sample": {
+        "part": "耳内",
+        "xy": [
+          337,
+          453
+        ],
+        "hex": "#816F6C"
+      },
+      "provider": "U-NEXT",
+      "size": [
+        1200,
+        675
+      ],
+      "supplemental_view": false
     }
   ]
 }

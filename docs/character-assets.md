@@ -2,11 +2,15 @@
 
 [31 张第三方站姿参考 · 29 人](design-references.md)　含 7 名尚无截图人物。项目已采纳 11 张造型图，用于核对相应时期的发型、服装、配饰、身形和可见表情。其余图仍作辅助。
 
-[67 张分集配图，涉及 23 人、84 条人物标注（含 1 条补充视野）](episode-images.md)。外链配图单列，不计作带时间码截图或三视图验收。
+[![阳子与乐俊侧面](https://imgc.nxtv.jp/img/info/eps/00004/ED00004742.png?p=W700&q=L&f=webp)](https://www.video.unext.jp/title/SID0002220)
+
+第 6 集 · 阳子行旅装与鼠形乐俊。侧面局部，腿脚未入画。
+
+[72 张分集配图，涉及 23 人、90 条人物标注（含 1 条补充视野）](episode-images.md)。外链配图单列，不计作带时间码截图或三视图验收。
 
 [逐镜看图](stills.md) · [按人物筛选](../data/character-assets.csv) · [取色坐标](../data/character-colors.csv) · [画集查页](model-sheets.md)
 
-首批 51 人中 30 人已有正片截图。扩展后共 67 个角色，其中 32 个有截图，4 个先查出版资料，31 个有候选集待核正片。包装群像不计入个人截图。每行的图片链接通往该角色的全部镜头。画集页码据[大阪展清单](https://yamadakawaraban.ninja-web.net/TVanimationTwelveKingdomsCharacterBlueprintList_osaka20240502.pdf)对照，供查阅纸本使用。未取得的页图不计入可用视角。
+首批 51 人中 30 人已有正片截图。扩展后共 68 个角色，其中 32 个有截图，4 个先查出版资料，32 个有候选集待核正片。包装群像不计入个人截图。每行的图片链接通往该角色的全部镜头。画集页码据[大阪展清单](https://yamadakawaraban.ninja-web.net/TVanimationTwelveKingdomsCharacterBlueprintList_osaka20240502.pdf)对照，供查阅纸本使用。未取得的页图不计入可用视角。
 
 ![人物色卡](../assets/character-colors.svg)
 
@@ -114,3 +118,4 @@
 |[**卖糖玉叶**](stills.md#卖糖玉叶)<br>待截图|发饰、衣袖与糖艺道具<br>第 3、5、7、8、27、28 集|59，母女合列，未验图|
 |[**微真**](stills.md#微真)<br>待截图|发髻、衣领与母女同框<br>第 5、7、8、27、28 集|59，母女合列，未验图|
 |[**黄铁**](stills.md#黄铁)<br>待截图|头巾、侧脸与旅装|第 7、8、28 集待核|
+|[**冗祐**](stills.md#冗祐)<br>待截图|单体与附身分开|第 12、13 集待核|

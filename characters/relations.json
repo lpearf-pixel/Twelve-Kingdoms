@@ -680,5 +680,27 @@
     "source": "动画原案大阪展目 59 页",
     "url": "https://yamadakawaraban.ninja-web.net/TVanimationTwelveKingdomsCharacterBlueprintList_osaka20240502.pdf#page=1",
     "evidence": "catalog"
+  },
+  {
+    "subject": "C047",
+    "object": "C038",
+    "subject_name": "塙王",
+    "object_name": "杉本优香",
+    "relation": "召见并告知阳子仍然活着",
+    "period": "TV 第8集，杉本再次请求出手前",
+    "source": "TV 第8集 · U-NEXT 分集简介",
+    "url": "https://www.video.unext.jp/title/SID0002220",
+    "evidence": "tv_synopsis"
+  },
+  {
+    "subject": "C047",
+    "object": "C048",
+    "subject_name": "塙王",
+    "object_name": "塙麟",
+    "relation": "命她安排宾满注入生命",
+    "period": "TV 第8集，杉本再次请求出手后。简介未点明宾满个体",
+    "source": "TV 第8集 · U-NEXT 分集简介",
+    "url": "https://www.video.unext.jp/title/SID0002220",
+    "evidence": "tv_synopsis"
   }
 ]

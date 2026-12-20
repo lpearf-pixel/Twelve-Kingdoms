@@ -1,5 +1,17 @@
 # 分集彩色参考
 
+## U-NEXT · 2026-12-20
+
+第 1 至 9 集中选入 5 张独立配图，4 人共 6 条标注。第 6 集同框分别记录。无时间码，均未见完整双脚。取色按 1200×675 WebP 原画幅（含黑边）左上角为原点，取 5×5 像素各通道中位数，仅代表该配图光照。
+
+|点图看来源|角度、同框位置和限制|
+|---|---|
+|[![第 4 集](https://imgc.nxtv.jp/img/info/eps/00004/ED00004740.png?p=W700&q=L&f=webp)](https://www.video.unext.jp/title/SID0002220)|[中岛阳子](../characters/C001/) · UN04-C001 · 俯视回首。左侧散发，粉红外衣束深色腰带，双手持剑，裙摆下缘及鞋出画。|
+|[![第 5 集](https://imgc.nxtv.jp/img/info/eps/00004/ED00004741.png?p=W700&q=L&f=webp)](https://www.video.unext.jp/title/SID0002220)|[塙麟](../characters/C048/) · UN05-C048 · 人形正面。夜景头肩，浅色侧分长发，垂耳饰，深色高领有浅色滚边。腰脚出画，不据夜色定常光色。|
+|[![第 6 集](https://imgc.nxtv.jp/img/info/eps/00004/ED00004742.png?p=W700&q=L&f=webp)](https://www.video.unext.jp/title/SID0002220)|[中岛阳子](../characters/C001/) · UN06-C001 · 右向侧面。右侧高束红发，背后露包布剑柄，灰紫立领上衣、胸前细带与浅色腰片可辨。腰片下缘至鞋出画。<br>[乐俊](../characters/C003/) · UN06-C003 · 右向仰头。左侧鼠形，口衔草叶，圆耳与背负绳结可辨，下身及脚出画。|
+|[![第 7 集](https://imgc.nxtv.jp/img/info/eps/00004/ED00004743.png?p=W700&q=L&f=webp)](https://www.video.unext.jp/title/SID0002220)|[中岛阳子](../characters/C001/) · UN07-C001 · 仰视左向侧面。俯身持剑，发束后扬，翻袖、浅色腰片与深裤可辨。腿部截断，未见鞋，不能作平视站姿。|
+|[![第 9 集](https://imgc.nxtv.jp/img/info/eps/00004/ED00004745.png?p=W700&q=L&f=webp)](https://www.video.unext.jp/title/SID0002220)|[杉本优香](../characters/C038/) · UN09-C038 · 左向斜面。右侧短黑发，眉头收紧，回首露红褐高领和肩带。左缘另有人物，腰脚出画。|
+
 ## d 动画商城 · 2026-12-19
 
 [平台分集页](https://animestore.docomo.ne.jp/animestore/ci_pc?partId=11296040&workId=11296) · [配图数据](../data/episode-images.csv) · [按人物查看](../characters/)
