@@ -52,8 +52,25 @@
   "candidate_episodes": [
     13
   ],
-  "artbook_pages": "56a 全身及衣结，56b 表情及耳饰",
+  "artbook_pages": "56a 全身及衣结共2态，56b 表情及耳饰共4态（仅展目）",
   "turnaround": "未核齐",
   "missing": "首张可辨认正片图",
-  "production_ready": false
+  "production_ready": false,
+  "review_candidates": [
+    {
+      "id": "R063",
+      "source": "https://renote.net/articles/9630/page/3",
+      "image": "https://renote.net/files/blobs/proxy/eyJfcmFpbHMiOnsiZGF0YSI6MTAxMzY5LCJwdXIiOiJibG9iX2lkIn19--2cc16fa7cc3e9aad58f92d1d1ca02e8469b7c019/4abac4172fc69d43239edccb30fc1da7.png",
+      "work": "RENOTE 第3页",
+      "notes": "近正面张口，紫色高髻、金饰、垂珠耳饰、绿领，下身出画。",
+      "status": "未采纳，时期、集号与时间码待核",
+      "date": "2026-12-20",
+      "review_question": "需与第13集伪王及原案56b耳饰对照，不能套给舒觉。",
+      "project_approved": false,
+      "evidence": "third_party",
+      "variant": null,
+      "episode": null,
+      "time": null
+    }
+  ]
 }

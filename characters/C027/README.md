@@ -12,4 +12,12 @@
 
 - [玉叶](../C027/) → [景麒](../C002/)　为帮助泰麒而请他前来 · TV 第18集，泰麒尚未掌握转变和收伏使令的方法　[TV 第18集 · Apple TV 日本分集简介](https://tv.apple.com/jp/episode/%E9%A2%A8%E3%81%AE%E6%B5%B7-%E8%BF%B7%E5%AE%AE%E3%81%AE%E5%B2%B8--%E5%9B%9B%E7%AB%A0/umc.cmc.5khuhsnm2tvtc7fkvay8asqjp?showId=umc.cmc.2dietkwrdddpedk32ar757bd5)
 
+## 待核图片
+
+[逐张确认](../../docs/design-review.md) · 未采纳，不用于制作或取色。
+
+[![R027 玉叶](https://renote.net/files/blobs/proxy/eyJfcmFpbHMiOnsiZGF0YSI6ODk5MjcsInB1ciI6ImJsb2JfaWQifX0=--a5a6672ff5ce6dba67fd4544e1e359347530a208/50a5929014f01b129ed666b916089d1a.png)](https://renote.net/articles/9630/page/16)
+
+R027 · RENOTE 第16页 · 未采纳，时期、集号与时间码待核。近正面面部特写，深紫发、金色发饰、绿色圆耳坠、白立领。裁冠顶和脚。 条目指碧霞玄君。需与原案71b及蓬山正片对照，勿归入卖糖玉叶。
+
 候选集号　15 17 18 20 21

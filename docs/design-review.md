@@ -1,5 +1,20 @@
 # 造型确认记录
 
+## 芳国等八张待核图
+
+每张均为原站外链，已逐图查看。仅依据页面标题归入候选，集号、时间码、具体时期未核，均未采纳，不用于核色或正片统计。
+
+图号与档案 | 原站配图 | 可见范围 | 疑点
+---|---|---|---
+[R043 峰麟](../characters/C043/) | [<img src="https://renote.net/files/blobs/proxy/eyJfcmFpbHMiOnsiZGF0YSI6ODExMzEsInB1ciI6ImJsb2JfaWQifX0=--d35d3f7390a4e6aaa55b374160fc22fb33319df7/Hourin.png" width="150" alt="峰麟候选图">](https://renote.net/articles/9630/page/11) [RENOTE](https://renote.net/articles/9630/page/11) | 近正面低头，金发散落遮面，浅绿交领，裁脚。 | 条目署峯麟，需对照第23集失道场面。面部暗斑不能当常态肤色。
+[R083 沍姆](../characters/C083/) | [<img src="https://renote.net/files/blobs/proxy/eyJfcmFpbHMiOnsiZGF0YSI6MTA3Nzk3LCJwdXIiOiJibG9iX2lkIn19--e553ee2e3bea18ec38f7c62b97fa11d58c7c0e93/Gobo.PNG.png" width="150" alt="沍姆候选图">](https://renote.net/articles/9630/page/11) [RENOTE](https://renote.net/articles/9630/page/11) | 面向画右，灰发高髻、蓝色头巾、褐衣、手持长柄。下身与足部出画。 | 缺同框称呼，待在第24至26集里家段核认身份及手持物。
+[R028 傲滥](../characters/C028/) | [<img src="https://renote.net/files/blobs/proxy/eyJfcmFpbHMiOnsiZGF0YSI6NzI0NjEsInB1ciI6ImJsb2JfaWQifX0=--cf6b102bd408c6538687253493f3995f902c1277/main-qimg-ec62bcbe80ee90f0912d9a51660190fb.png" width="150" alt="傲滥候选图">](https://renote.net/articles/9630/page/11) [RENOTE](https://renote.net/articles/9630/page/11) | 侧卧转头近正面，暗红褐毛、竖耳、红眼、浅爪。近侧后足及尾部截断，前肢重叠。 | 原站转引 Quora。第19集眼部不足以确认同一兽形，待核第19、21集。卧姿不能推断站立比例。
+[R062 舒觉](../characters/C062/) | [<img src="https://renote.net/files/blobs/proxy/eyJfcmFpbHMiOnsiZGF0YSI6MTAxMzY4LCJwdXIiOiJibG9iX2lkIn19--692b9718e69d9072d544473f1cccf7d17d22d073/Jokaku.PNG.png" width="150" alt="舒觉候选图">](https://renote.net/articles/9630/page/3) [RENOTE](https://renote.net/articles/9630/page/3) | 近正面低头，棕发后收，流苏发饰、浅蓝交领，裁脚。 | 待查予王回忆场次，头饰不足以区分登基前后。
+[R063 舒荣](../characters/C063/) | [<img src="https://renote.net/files/blobs/proxy/eyJfcmFpbHMiOnsiZGF0YSI6MTAxMzY5LCJwdXIiOiJibG9iX2lkIn19--2cc16fa7cc3e9aad58f92d1d1ca02e8469b7c019/4abac4172fc69d43239edccb30fc1da7.png" width="150" alt="舒荣候选图">](https://renote.net/articles/9630/page/3) [RENOTE](https://renote.net/articles/9630/page/3) | 近正面张口，紫色高髻、金饰、垂珠耳饰、绿领，下身出画。 | 需与第13集伪王及原案56b耳饰对照，不能套给舒觉。
+[R064 壁落人](../characters/C064/) | [<img src="https://renote.net/files/blobs/proxy/eyJfcmFpbHMiOnsiZGF0YSI6MTA3ODAwLCJwdXIiOiJibG9iX2lkIn19--cac26bcd773d113eefec8c1b6dc8a4d523422a2b/Heki_Rakujin.png" width="150" alt="壁落人候选图">](https://renote.net/articles/9630/page/16) [RENOTE](https://renote.net/articles/9630/page/16) | 右向斜侧胸像，圆眼镜、灰发、短须、深青交领，裁脚。 | 第12集简介可定位与杉本谈话，未证实此图来自该场。
+[R027 玉叶](../characters/C027/) | [<img src="https://renote.net/files/blobs/proxy/eyJfcmFpbHMiOnsiZGF0YSI6ODk5MjcsInB1ciI6ImJsb2JfaWQifX0=--a5a6672ff5ce6dba67fd4544e1e359347530a208/50a5929014f01b129ed666b916089d1a.png" width="150" alt="玉叶候选图">](https://renote.net/articles/9630/page/16) [RENOTE](https://renote.net/articles/9630/page/16) | 近正面面部特写，深紫发、金色发饰、绿色圆耳坠、白立领。裁冠顶和脚。 | 条目指碧霞玄君。需与原案71b及蓬山正片对照，勿归入卖糖玉叶。
+[R082 高里卓](../characters/C082/) | [<img src="https://renote.net/files/blobs/proxy/eyJfcmFpbHMiOnsiZGF0YSI6OTgyNzcsInB1ciI6ImJsb2JfaWQifX0=--e2077fc9a1e3b44dc0060745c9f2e582bd5975cd/Suguru_smiling.png" width="150" alt="高里卓候选图">](https://renote.net/articles/9630/page/16) [RENOTE](https://renote.net/articles/9630/page/16) | 面向画右的斜正面上身，棕色短发、耳环、白圆领，微笑，裁脚。 | 待核第15、16、20集年长阶段，不得套给幼少の卓。
+
 ## 蓬山与蓬莱待核图
 
 外链均为局部。已看图，身份和场次待与正片核对，未采纳，不作核色。

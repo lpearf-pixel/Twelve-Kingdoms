@@ -31,5 +31,22 @@
   "artbook_pages": "",
   "turnaround": "未核齐",
   "missing": "首张可辨认正片图",
-  "production_ready": false
+  "production_ready": false,
+  "review_candidates": [
+    {
+      "id": "R043",
+      "source": "https://renote.net/articles/9630/page/11",
+      "image": "https://renote.net/files/blobs/proxy/eyJfcmFpbHMiOnsiZGF0YSI6ODExMzEsInB1ciI6ImJsb2JfaWQifX0=--d35d3f7390a4e6aaa55b374160fc22fb33319df7/Hourin.png",
+      "work": "RENOTE 第11页",
+      "notes": "近正面低头，金发散落遮面，浅绿交领，裁脚。",
+      "status": "未采纳，时期、集号与时间码待核",
+      "date": "2026-12-20",
+      "review_question": "条目署峯麟，需对照第23集失道场面。面部暗斑不能当常态肤色。",
+      "project_approved": false,
+      "evidence": "third_party",
+      "variant": null,
+      "episode": null,
+      "time": null
+    }
+  ]
 }

@@ -44,7 +44,7 @@
 
 ![第 27 集 05:23 · 正面上身](../../assets/stills/ep27/05-23.jpg)
 
-[第 27 集 05:23 · 正面上身](https://tubitv.com/tv-shows/556891/s01-e27-a-great-distance-in-the-wind-the-sky-at-dawn-pt-5) · K2704 · court　高领至腰上，灰青门襟沿白边转折，四处扣件可见。前景手属于珠晶。
+[第 27 集 05:23 · 正面上身](https://tubitv.com/tv-shows/556891/s01-e27-a-great-distance-in-the-wind-the-sky-at-dawn-pt-5) · K2704 · court　高领至腰上，灰青门襟沿白边转折，四处扣件可见。前景手属于珠晶。眉头内抬，嘴角向下。领扣下白边在胸前收成尖角，领扣与下方三枚横扣分列。
 
 ![第 27 集 05:42 · 背面站姿](../../assets/stills/ep27/05-42.jpg)
 

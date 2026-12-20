@@ -16,6 +16,12 @@
       "frame_ids": []
     },
     {
+      "id": "village",
+      "title": "失位后 · 芳国里家",
+      "note": "第26集里人已知其公主身份，不能据此外推为此前人人知情。",
+      "frame_ids": []
+    },
+    {
       "id": "kyou",
       "title": "失位后 · 恭国",
       "note": "关注身份落差。侧面神情不能单独证明动机。",
@@ -127,6 +133,17 @@
       "source": "TV 第32集 · Hulu 日本分集简介",
       "url": "https://www.hulu.jp/watch/60740253",
       "evidence": "tv_synopsis"
+    },
+    {
+      "subject": "C083",
+      "object": "C005",
+      "subject_name": "沍姆",
+      "object_name": "祥琼",
+      "relation": "待核 · 在里家管理祥琼",
+      "period": "芳国失位后。沍姆本人何时得知公主身份仍待核。",
+      "source": "二手人物条目，待核原文与正片",
+      "url": "https://renote.net/articles/9630/page/11",
+      "evidence": "provisional"
     }
   ],
   "candidate_episodes": [
@@ -395,6 +412,14 @@
       "evidence": "third_party",
       "official_color": false,
       "turnaround_verified": false
+    }
+  ],
+  "knowledge_notes": [
+    {
+      "source": "TV 第26集 · Hulu 日本分集简介",
+      "url": "https://www.hulu.jp/watch/60740254?sc=1",
+      "kind": "TV 分集简介",
+      "notes": "第26集里人已知她的身份，州师制止私刑。不能据此将知情时点提前到她刚到里家时。"
     }
   ]
 }

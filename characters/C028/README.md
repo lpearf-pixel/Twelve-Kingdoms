@@ -24,6 +24,14 @@
 
 原图左上为原点，5×5 像素中位数。保留环境光偏色，不作官方标准色。
 
+## 待核图片
+
+[逐张确认](../../docs/design-review.md) · 未采纳，不用于制作或取色。
+
+[![R028 傲滥](https://renote.net/files/blobs/proxy/eyJfcmFpbHMiOnsiZGF0YSI6NzI0NjEsInB1ciI6ImJsb2JfaWQifX0=--cf6b102bd408c6538687253493f3995f902c1277/main-qimg-ec62bcbe80ee90f0912d9a51660190fb.png)](https://renote.net/articles/9630/page/11)
+
+R028 · RENOTE 第11页 · 未采纳，时期、集号与时间码待核。侧卧转头近正面，暗红褐毛、竖耳、红眼、浅爪。近侧后足及尾部截断，前肢重叠。 原站转引 Quora。第19集眼部不足以确认同一兽形，待核第19、21集。卧姿不能推断站立比例。
+
 ## 出版图与辅助线索 · 外链可能失效
 
 ![魔性の子 新潮文库卷封](https://www.shinchosha.co.jp/12kokuki/img/common/book/124051/pc_book.png)

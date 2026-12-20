@@ -834,5 +834,27 @@
     "source": "分集配音资料 · 要の弟 卓",
     "url": "https://www.mau2.com/anime/juunikokuki/casts?page=2",
     "evidence": "cast_credit"
+  },
+  {
+    "subject": "C064",
+    "object": "C038",
+    "subject_name": "壁落人",
+    "object_name": "杉本优香",
+    "relation": "收留杉本并讲述自己的经历",
+    "period": "TV 第12集，杉本反思语言与交流。不能由此推断她已知阳子的身份。",
+    "source": "TV 第12集 · Apple TV 日本分集简介",
+    "url": "https://tv.apple.com/jp/episode/%E6%9C%88%E3%81%AE%E5%BD%B1-%E5%BD%B1%E3%81%AE%E6%B5%B7--%E5%8D%81%E4%BA%8C%E7%AB%A0/umc.cmc.448294lh64tnc4igl2ujwzo0v?showId=umc.cmc.2dietkwrdddpedk32ar757bd5",
+    "evidence": "tv_synopsis"
+  },
+  {
+    "subject": "C083",
+    "object": "C005",
+    "subject_name": "沍姆",
+    "object_name": "祥琼",
+    "relation": "待核 · 在里家管理祥琼",
+    "period": "芳国失位后。沍姆本人何时得知公主身份仍待核。",
+    "source": "二手人物条目，待核原文与正片",
+    "url": "https://renote.net/articles/9630/page/11",
+    "evidence": "provisional"
   }
 ]

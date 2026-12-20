@@ -10,15 +10,44 @@
   "frames": [],
   "colors": [],
   "publications": [],
-  "relations": [],
+  "relations": [
+    {
+      "subject": "C064",
+      "object": "C038",
+      "subject_name": "壁落人",
+      "object_name": "杉本优香",
+      "relation": "收留杉本并讲述自己的经历",
+      "period": "TV 第12集，杉本反思语言与交流。不能由此推断她已知阳子的身份。",
+      "source": "TV 第12集 · Apple TV 日本分集简介",
+      "url": "https://tv.apple.com/jp/episode/%E6%9C%88%E3%81%AE%E5%BD%B1-%E5%BD%B1%E3%81%AE%E6%B5%B7--%E5%8D%81%E4%BA%8C%E7%AB%A0/umc.cmc.448294lh64tnc4igl2ujwzo0v?showId=umc.cmc.2dietkwrdddpedk32ar757bd5",
+      "evidence": "tv_synopsis"
+    }
+  ],
   "candidate_episodes": [
     9,
     10,
     12,
     14
   ],
-  "artbook_pages": "58a 全身及背面，58b 六种表情",
+  "artbook_pages": "58a 全身及背面（AG21c），58b 六种表情（AG21b，仅展目）",
   "turnaround": "未核齐",
   "missing": "首张可辨认正片图",
-  "production_ready": false
+  "production_ready": false,
+  "review_candidates": [
+    {
+      "id": "R064",
+      "source": "https://renote.net/articles/9630/page/16",
+      "image": "https://renote.net/files/blobs/proxy/eyJfcmFpbHMiOnsiZGF0YSI6MTA3ODAwLCJwdXIiOiJibG9iX2lkIn19--cac26bcd773d113eefec8c1b6dc8a4d523422a2b/Heki_Rakujin.png",
+      "work": "RENOTE 第16页",
+      "notes": "右向斜侧胸像，圆眼镜、灰发、短须、深青交领，裁脚。",
+      "status": "未采纳，时期、集号与时间码待核",
+      "date": "2026-12-20",
+      "review_question": "第12集简介可定位与杉本谈话，未证实此图来自该场。",
+      "project_approved": false,
+      "evidence": "third_party",
+      "variant": null,
+      "episode": null,
+      "time": null
+    }
+  ]
 }

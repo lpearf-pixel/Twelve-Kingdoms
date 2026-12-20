@@ -108,7 +108,7 @@
 
 ![第 6 集 16:00 · 正面服装细节](../../assets/stills/ep06/16-00.jpg)
 
-[第 6 集 16:00 · 正面服装细节](https://tubitv.com/tv-shows/556870/s01-e06-shadow-of-the-moon-sea-of-the-shadow-pt-6) · Y0602 · journey　包布剑柄露于画面左肩上，细带斜过胸前。翻袖、腰间浅色褶片与正中系结清楚，小腿下段出画。
+[第 6 集 16:00 · 正面服装细节](https://tubitv.com/tv-shows/556870/s01-e06-shadow-of-the-moon-sea-of-the-shadow-pt-6) · Y0602 · journey　包布剑柄露于画面左肩上，细带斜过胸前。翻袖、腰间浅色褶片与正中系结清楚，小腿下段出画。高束发髻，两侧各留一缕卷发垂至胸前。斜带自画左肩延至画右腰，腰结下分两条垂带。
 
 ![第 6 集 22:16 · 右向斜背全身](../../assets/stills/ep06/22-16.jpg)
 
@@ -120,7 +120,7 @@
 
 ![第 39 集 20:39 · 初敕左侧脸](../../assets/stills/ep39/20-39.jpg)
 
-[第 39 集 20:39 · 初敕左侧脸](https://tubitv.com/tv-shows/556903/s01-e39-a-great-distance-in-the-wind-the-sky-at-dawn-the-final-chapter) · Y3902 · edict　金色发饰、束起的长发、紫色立领和金色斜襟。仅见头肩。
+[第 39 集 20:39 · 初敕左侧脸](https://tubitv.com/tv-shows/556903/s01-e39-a-great-distance-in-the-wind-the-sky-at-dawn-the-final-chapter) · Y3902 · edict　金色发饰、束起的长发、紫色立领和金色斜襟。仅见头肩。眉头压低，唇微启。鬓发收至耳后，马尾根部有金色束饰，发尾出画。
 
 ![第 39 集 22:56 · 初敕近正面站姿](../../assets/stills/ep39/22-56.jpg)
 

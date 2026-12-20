@@ -18,6 +18,8 @@
 
 - [塙王](../C047/) → [杉本优香](../C038/)　召见并告知阳子仍然活着 · TV 第8集，杉本再次请求出手前　[TV 第8集 · U-NEXT 分集简介](https://www.video.unext.jp/title/SID0002220)
 
+- [壁落人](../C064/) → [杉本优香](../C038/)　收留杉本并讲述自己的经历 · TV 第12集，杉本反思语言与交流。不能由此推断她已知阳子的身份。　[TV 第12集 · Apple TV 日本分集简介](https://tv.apple.com/jp/episode/%E6%9C%88%E3%81%AE%E5%BD%B1-%E5%BD%B1%E3%81%AE%E6%B5%B7--%E5%8D%81%E4%BA%8C%E7%AB%A0/umc.cmc.448294lh64tnc4igl2ujwzo0v?showId=umc.cmc.2dietkwrdddpedk32ar757bd5)
+
 ## 当时所知与行动
 
 **知情时点** · [TV 第8集 · U-NEXT 分集简介](https://www.video.unext.jp/title/SID0002220)　受召时得知阳子尚在人世。不能据此推定已知阳子的王位或塙王的动机。

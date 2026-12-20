@@ -91,6 +91,17 @@
       "source": "TV 第8集 · U-NEXT 分集简介",
       "url": "https://www.video.unext.jp/title/SID0002220",
       "evidence": "tv_synopsis"
+    },
+    {
+      "subject": "C064",
+      "object": "C038",
+      "subject_name": "壁落人",
+      "object_name": "杉本优香",
+      "relation": "收留杉本并讲述自己的经历",
+      "period": "TV 第12集，杉本反思语言与交流。不能由此推断她已知阳子的身份。",
+      "source": "TV 第12集 · Apple TV 日本分集简介",
+      "url": "https://tv.apple.com/jp/episode/%E6%9C%88%E3%81%AE%E5%BD%B1-%E5%BD%B1%E3%81%AE%E6%B5%B7--%E5%8D%81%E4%BA%8C%E7%AB%A0/umc.cmc.448294lh64tnc4igl2ujwzo0v?showId=umc.cmc.2dietkwrdddpedk32ar757bd5",
+      "evidence": "tv_synopsis"
     }
   ],
   "candidate_episodes": [

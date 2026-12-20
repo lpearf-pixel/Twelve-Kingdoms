@@ -74,5 +74,22 @@
   "artbook_pages": "魔性の子封面（青阳之曲 6），封底7，风之海新版265（青阳之曲53）、旧版下80–81（久远之庭40–41），仅展目",
   "turnaround": "未核齐",
   "missing": "完整兽身轮廓",
-  "production_ready": false
+  "production_ready": false,
+  "review_candidates": [
+    {
+      "id": "R028",
+      "source": "https://renote.net/articles/9630/page/11",
+      "image": "https://renote.net/files/blobs/proxy/eyJfcmFpbHMiOnsiZGF0YSI6NzI0NjEsInB1ciI6ImJsb2JfaWQifX0=--cf6b102bd408c6538687253493f3995f902c1277/main-qimg-ec62bcbe80ee90f0912d9a51660190fb.png",
+      "work": "RENOTE 第11页",
+      "notes": "侧卧转头近正面，暗红褐毛、竖耳、红眼、浅爪。近侧后足及尾部截断，前肢重叠。",
+      "status": "未采纳，时期、集号与时间码待核",
+      "date": "2026-12-20",
+      "review_question": "原站转引 Quora。第19集眼部不足以确认同一兽形，待核第19、21集。卧姿不能推断站立比例。",
+      "project_approved": false,
+      "evidence": "third_party",
+      "variant": null,
+      "episode": null,
+      "time": null
+    }
+  ]
 }

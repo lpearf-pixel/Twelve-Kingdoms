@@ -38,5 +38,22 @@
   "artbook_pages": "71a 全身与背面，71b 四种表情（展目），新潮文库《风之海 迷宫之岸》55页，展目49与泰麒、白汕子同图（仅目录）",
   "turnaround": "未核齐",
   "missing": "首张可辨认正片图",
-  "production_ready": false
+  "production_ready": false,
+  "review_candidates": [
+    {
+      "id": "R027",
+      "source": "https://renote.net/articles/9630/page/16",
+      "image": "https://renote.net/files/blobs/proxy/eyJfcmFpbHMiOnsiZGF0YSI6ODk5MjcsInB1ciI6ImJsb2JfaWQifX0=--a5a6672ff5ce6dba67fd4544e1e359347530a208/50a5929014f01b129ed666b916089d1a.png",
+      "work": "RENOTE 第16页",
+      "notes": "近正面面部特写，深紫发、金色发饰、绿色圆耳坠、白立领。裁冠顶和脚。",
+      "status": "未采纳，时期、集号与时间码待核",
+      "date": "2026-12-20",
+      "review_question": "条目指碧霞玄君。需与原案71b及蓬山正片对照，勿归入卖糖玉叶。",
+      "project_approved": false,
+      "evidence": "third_party",
+      "variant": null,
+      "episode": null,
+      "time": null
+    }
+  ]
 }

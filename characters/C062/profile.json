@@ -25,5 +25,22 @@
   "artbook_pages": "",
   "turnaround": "未核齐",
   "missing": "首张可辨认正片图",
-  "production_ready": false
+  "production_ready": false,
+  "review_candidates": [
+    {
+      "id": "R062",
+      "source": "https://renote.net/articles/9630/page/3",
+      "image": "https://renote.net/files/blobs/proxy/eyJfcmFpbHMiOnsiZGF0YSI6MTAxMzY4LCJwdXIiOiJibG9iX2lkIn19--692b9718e69d9072d544473f1cccf7d17d22d073/Jokaku.PNG.png",
+      "work": "RENOTE 第3页",
+      "notes": "近正面低头，棕发后收，流苏发饰、浅蓝交领，裁脚。",
+      "status": "未采纳，时期、集号与时间码待核",
+      "date": "2026-12-20",
+      "review_question": "待查予王回忆场次，头饰不足以区分登基前后。",
+      "project_approved": false,
+      "evidence": "third_party",
+      "variant": null,
+      "episode": null,
+      "time": null
+    }
+  ]
 }

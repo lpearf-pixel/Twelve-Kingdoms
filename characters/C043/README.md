@@ -12,4 +12,12 @@
 
 - [峰麟](../C043/) → [仲鞑](../C042/)　麒麟与王 · 芳国　[待逐章复核 · 项目工作表](https://raw.githubusercontent.com/lpearf-pixel/Twelve-Kingdoms/main/data/characters.csv)
 
+## 待核图片
+
+[逐张确认](../../docs/design-review.md) · 未采纳，不用于制作或取色。
+
+[![R043 峰麟](https://renote.net/files/blobs/proxy/eyJfcmFpbHMiOnsiZGF0YSI6ODExMzEsInB1ciI6ImJsb2JfaWQifX0=--d35d3f7390a4e6aaa55b374160fc22fb33319df7/Hourin.png)](https://renote.net/articles/9630/page/11)
+
+R043 · RENOTE 第11页 · 未采纳，时期、集号与时间码待核。近正面低头，金发散落遮面，浅绿交领，裁脚。 条目署峯麟，需对照第23集失道场面。面部暗斑不能当常态肤色。
+
 候选集号　23

@@ -48,5 +48,22 @@
   "artbook_pages": "",
   "turnaround": "未核齐",
   "missing": "分年龄补首张可辨认正片图",
-  "production_ready": false
+  "production_ready": false,
+  "review_candidates": [
+    {
+      "id": "R082",
+      "source": "https://renote.net/articles/9630/page/16",
+      "image": "https://renote.net/files/blobs/proxy/eyJfcmFpbHMiOnsiZGF0YSI6OTgyNzcsInB1ciI6ImJsb2JfaWQifX0=--e2077fc9a1e3b44dc0060745c9f2e582bd5975cd/Suguru_smiling.png",
+      "work": "RENOTE 第16页",
+      "notes": "面向画右的斜正面上身，棕色短发、耳环、白圆领，微笑，裁脚。",
+      "status": "未采纳，时期、集号与时间码待核",
+      "date": "2026-12-20",
+      "review_question": "待核第15、16、20集年长阶段，不得套给幼少の卓。",
+      "project_approved": false,
+      "evidence": "third_party",
+      "variant": null,
+      "episode": null,
+      "time": null
+    }
+  ]
 }

@@ -10,7 +10,7 @@
 
 ![第 28 集 18:47 · 偏正面站姿](../../assets/stills/ep28/18-47.jpg)
 
-[第 28 集 18:47 · 偏正面站姿](https://tubitv.com/tv-shows/556892/s01-e28-a-great-distance-in-the-wind-the-sky-at-dawn-pt-6) · Z2805 · court　冠至粉紫裙下缘。金色腰结与双环垂带清楚，鞋被前景挡住
+[第 28 集 18:47 · 偏正面站姿](https://tubitv.com/tv-shows/556892/s01-e28-a-great-distance-in-the-wind-the-sky-at-dawn-pt-6) · Z2805 · court　冠至粉紫裙下缘。金色腰结与双环垂带清楚，鞋被前景挡住。张口，头向画右偏转。中央金饰下垂绿珠，腰结两侧各有一枚圆环接棕色垂带。
 
 ## 剧情阶段与造型判断（含剧透）
 
@@ -58,7 +58,7 @@
 
 ![第 27 集 05:25 · 正面指向](../../assets/stills/ep27/05-25.jpg)
 
-[第 27 集 05:25 · 正面指向](https://tubitv.com/tv-shows/556891/s01-e27-a-great-distance-in-the-wind-the-sky-at-dawn-pt-5) · Z2707 · court　双眉压低，正面额发、发冠、项链及肩穗。手部近大远小，不能据此推算比例。
+[第 27 集 05:25 · 正面指向](https://tubitv.com/tv-shows/556891/s01-e27-a-great-distance-in-the-wind-the-sky-at-dawn-pt-5) · Z2707 · court　双眉压低，正面额发、发冠、项链及肩穗。手部近大远小，不能据此推算比例。闭口，双眼直视前方。额前中央发束呈水滴形，两侧红绳绕成环，绿色长珠之间串小圆珠。
 
 ![第 27 集 05:36 · 袖缘与垂带](../../assets/stills/ep27/05-36.jpg)
 
