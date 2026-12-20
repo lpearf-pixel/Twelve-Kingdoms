@@ -68,7 +68,7 @@
 
 ![第 39 集 22:56 · 左向侧身](../../assets/stills/ep39/22-56.jpg)
 
-[第 39 集 22:56 · 左向侧身](https://tubitv.com/tv-shows/556903/s01-e39-a-great-distance-in-the-wind-the-sky-at-dawn-the-final-chapter) · J3901 · edict　右侧白金长发垂至小腿，黑袍白色袖边与下摆可见，身体前倾，鞋被台阶遮挡。
+[第 39 集 22:56 · 左向侧身](https://tubitv.com/tv-shows/556903/s01-e39-a-great-distance-in-the-wind-the-sky-at-dawn-the-final-chapter) · J3901 · edict　右侧白金长发垂至小腿，黑袍白色袖边与下摆可见，身体前倾，鞋被台阶遮挡。发尾呈数束尖角，外袍侧片与黑色袖身明暗分开。
 
 ## [分集配图](../../docs/episode-images.md) · 平台外链，时间码待核
 

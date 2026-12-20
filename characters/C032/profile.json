@@ -57,7 +57,7 @@
       "time": "06:16",
       "source": "https://tubitv.com/tv-shows/556905/s01-e41-sea-god-of-the-east-azure-sea-of-the-west-pt-1",
       "view": "右向侧脸",
-      "notes": "左侧高黑冠配白色垂巾，与帷湍的低冠对照",
+      "notes": "左侧高黑冠配白色垂巾，与帷湍的低冠对照。闭眼、唇合，白巾在耳侧折向肩后，胸以下出画。",
       "variant": "present",
       "path": "assets/stills/ep41/06-16.jpg",
       "url": "https://raw.githubusercontent.com/lpearf-pixel/Twelve-Kingdoms/main/assets/stills/ep41/06-16.jpg",
@@ -69,7 +69,7 @@
       "time": "21:16",
       "source": "https://tubitv.com/tv-shows/556905/s01-e41-sea-god-of-the-east-azure-sea-of-the-west-pt-1",
       "view": "近正面",
-      "notes": "右起第二，白巾垂至肩，暗色腰封",
+      "notes": "右起第二，白巾垂至肩，暗色腰封。高冠下两条白巾夹脸，画右衣袖受帷湍遮挡，脚出画。",
       "variant": "past",
       "path": "assets/stills/ep41/21-16.jpg",
       "url": "https://raw.githubusercontent.com/lpearf-pixel/Twelve-Kingdoms/main/assets/stills/ep41/21-16.jpg",
@@ -85,6 +85,24 @@
         336
       ],
       "frame": "H4001"
+    },
+    {
+      "part": "高冠",
+      "hex": "#444444",
+      "xy": [
+        145,
+        70
+      ],
+      "frame": "TV41-20"
+    },
+    {
+      "part": "垂巾",
+      "hex": "#C8C8C8",
+      "xy": [
+        108,
+        211
+      ],
+      "frame": "TV41-20"
     }
   ],
   "publications": [],

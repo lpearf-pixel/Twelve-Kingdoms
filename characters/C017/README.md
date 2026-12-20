@@ -78,7 +78,7 @@
 
 ![第 28 集 18:13 · 右向斜背](../../assets/stills/ep28/18-13.jpg)
 
-[第 28 集 18:13 · 右向斜背](https://tubitv.com/tv-shows/556892/s01-e28-a-great-distance-in-the-wind-the-sky-at-dawn-pt-6) · Z2808 · court　左侧髻后红绳、白领、红色肩穗与浅色宽袖可辨，下半身出画。
+[第 28 集 18:13 · 右向斜背](https://tubitv.com/tv-shows/556892/s01-e28-a-great-distance-in-the-wind-the-sky-at-dawn-pt-6) · Z2808 · court　左侧髻后红绳、白领、红色肩穗与浅色宽袖可辨，下半身出画。髻后绳结横展成双环，颈侧另见红色坠饰，肩穗上缘为白色弧边。
 
 ![第 28 集 18:40 · 背面站姿](../../assets/stills/ep28/18-40-shushou.jpg)
 

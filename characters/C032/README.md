@@ -34,11 +34,11 @@
 
 ![第 41 集 06:16 · 右向侧脸](../../assets/stills/ep41/06-16.jpg)
 
-[第 41 集 06:16 · 右向侧脸](https://tubitv.com/tv-shows/556905/s01-e41-sea-god-of-the-east-azure-sea-of-the-west-pt-1) · TV41-20 · present　左侧高黑冠配白色垂巾，与帷湍的低冠对照
+[第 41 集 06:16 · 右向侧脸](https://tubitv.com/tv-shows/556905/s01-e41-sea-god-of-the-east-azure-sea-of-the-west-pt-1) · TV41-20 · present　左侧高黑冠配白色垂巾，与帷湍的低冠对照。闭眼、唇合，白巾在耳侧折向肩后，胸以下出画。
 
 ![第 41 集 21:16 · 近正面](../../assets/stills/ep41/21-16.jpg)
 
-[第 41 集 21:16 · 近正面](https://tubitv.com/tv-shows/556905/s01-e41-sea-god-of-the-east-azure-sea-of-the-west-pt-1) · TV41-29 · past　右起第二，白巾垂至肩，暗色腰封
+[第 41 集 21:16 · 近正面](https://tubitv.com/tv-shows/556905/s01-e41-sea-god-of-the-east-azure-sea-of-the-west-pt-1) · TV41-29 · past　右起第二，白巾垂至肩，暗色腰封。高冠下两条白巾夹脸，画右衣袖受帷湍遮挡，脚出画。
 
 ## [第三方造型参考](../../docs/design-references.md) · 原稿及官方颜色待核
 

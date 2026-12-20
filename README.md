@@ -1,5 +1,7 @@
 # 十二国记｜原著与动画补完研究
 
+[雁国官服与李斋升山装](docs/character-assets.md#雁国官服与李斋升山装) · 帷湍、成笙和李斋首次有镜头色卡。第 28 集 18:13 的珠晶与供麒仅用于在位期，阳子第 6 集行旅装和第 39 集初敕分开取色。
+
 [黄昏之岸卷封](docs/portraits.md#黄昏之岸卷封) · 用 `twilight_cover` 查询阳子、李斋、泰麒。飞燕和氾麟先查出版资料。
 
 [吕迫与少春待核](docs/design-review.md#吕迫与少春待核) · R084、R086 只列入待审区，仍缺带时间码的正片图。
@@ -70,7 +72,7 @@
 
 [景麒](characters/C002/) · [乐俊](characters/C003/) · [铃](characters/C004/) · [祥琼](characters/C005/) · [泰麒](characters/C021/) · [骁宗](characters/C022/) · [李斋](characters/C023/) · [尚隆](characters/C030/) · [六太](characters/C031/)
 
-[姓名查询](characters/index.json) · [关系表](characters/relations.json) · [单人数据示例](characters/C001/profile.json)。个人页包含同框补注和新增取色，[66 张正片截图、105 条人物标注](docs/stills.md)与[124 个实测取色点](docs/character-assets.md)分开计数。
+[姓名查询](characters/index.json) · [关系表](characters/relations.json) · [单人数据示例](characters/C001/profile.json)。个人页包含同框补注和新增取色，[66 张正片截图、105 条人物标注](docs/stills.md)与[144 个实测取色点](docs/character-assets.md)分开计数。
 
 |[渡边老师](characters/C053/) · 01 集 10:36|[天犬](characters/C052/)与更夜 · 41 集 09:16|
 |---|---|

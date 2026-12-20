@@ -6,7 +6,26 @@
   "group": "雁国",
   "role": "雁国武官",
   "focus": "披肩、铠甲和护腿",
-  "variants": [],
+  "variants": [
+    {
+      "id": "present",
+      "title": "雁国 · 阳子即位后",
+      "note": "03:49 可辨靴，06:16 可辨冠。",
+      "frame_ids": [
+        "TV41-19",
+        "TV41-22"
+      ]
+    },
+    {
+      "id": "past",
+      "title": "雁国 · 往事",
+      "note": "21:06 看后脑与冠，21:16 看披肩。不能与当下的正面拼作同装三视图。",
+      "frame_ids": [
+        "TV41-26",
+        "TV41-28"
+      ]
+    }
+  ],
   "frames": [
     {
       "id": "TV41-19",
@@ -15,7 +34,7 @@
       "source": "https://tubitv.com/tv-shows/556905/s01-e41-sea-god-of-the-east-azure-sea-of-the-west-pt-1",
       "view": "偏正面全身",
       "notes": "右侧抱臂，赭黄披肩、深蓝护甲、护腿和靴子均可见。远景",
-      "variant": null,
+      "variant": "present",
       "path": "assets/stills/ep41/03-49.jpg",
       "url": "https://raw.githubusercontent.com/lpearf-pixel/Twelve-Kingdoms/main/assets/stills/ep41/03-49.jpg",
       "sha256": "92024e8a1639c80b1af4a4f53ef0aba7a5b23c205a63a4137fba1b0d393bb104"
@@ -26,8 +45,8 @@
       "time": "06:16",
       "source": "https://tubitv.com/tv-shows/556905/s01-e41-sea-god-of-the-east-azure-sea-of-the-west-pt-1",
       "view": "正面低头",
-      "notes": "右侧黑金小冠，赭黄披肩",
-      "variant": null,
+      "notes": "右侧黑金小冠，赭黄披肩。双眼闭合，冠身上宽下窄，颈侧露青灰领，胸以下出画。",
+      "variant": "present",
       "path": "assets/stills/ep41/06-16.jpg",
       "url": "https://raw.githubusercontent.com/lpearf-pixel/Twelve-Kingdoms/main/assets/stills/ep41/06-16.jpg",
       "sha256": "10459dd222a217e134420ba72c4edb4aa0f91856faf795d3d491b6a2503ac72e"
@@ -38,8 +57,8 @@
       "time": "21:06",
       "source": "https://tubitv.com/tv-shows/556905/s01-e41-sea-god-of-the-east-azure-sea-of-the-west-pt-1",
       "view": "背面头部",
-      "notes": "左侧束髻和黑金小冠，后颈可见绿领",
-      "variant": null,
+      "notes": "左侧后脑、耳缘和黑金小冠，冠底有金带与圆饰。后颈及衣领未入画，不能据此判为绿领。",
+      "variant": "past",
       "path": "assets/stills/ep41/21-06.jpg",
       "url": "https://raw.githubusercontent.com/lpearf-pixel/Twelve-Kingdoms/main/assets/stills/ep41/21-06.jpg",
       "sha256": "0b849d3bef70607207816996856c23902bc9893c34d766a2840e38a92ea6d671"
@@ -50,14 +69,51 @@
       "time": "21:16",
       "source": "https://tubitv.com/tv-shows/556905/s01-e41-sea-god-of-the-east-azure-sea-of-the-west-pt-1",
       "view": "背面至腰",
-      "notes": "左侧赭黄披肩后缘呈尖角，腰下裁切",
-      "variant": null,
+      "notes": "左侧赭黄披肩后缘呈尖角，下身不全。暗腰带横穿背部，腰下蓝灰衣片向外展开，腿脚出画。",
+      "variant": "past",
       "path": "assets/stills/ep41/21-16.jpg",
       "url": "https://raw.githubusercontent.com/lpearf-pixel/Twelve-Kingdoms/main/assets/stills/ep41/21-16.jpg",
       "sha256": "95441347c3159342e04ec59171524e3bf37f0cba23b31f11534ae78b21bd4fe2"
     }
   ],
-  "colors": [],
+  "colors": [
+    {
+      "part": "束发",
+      "hex": "#3F4545",
+      "xy": [
+        538,
+        199
+      ],
+      "frame": "TV41-22"
+    },
+    {
+      "part": "披肩",
+      "hex": "#C99964",
+      "xy": [
+        482,
+        315
+      ],
+      "frame": "TV41-22"
+    },
+    {
+      "part": "回忆披肩",
+      "hex": "#CB9963",
+      "xy": [
+        394,
+        188
+      ],
+      "frame": "TV41-28"
+    },
+    {
+      "part": "回忆腰下衣片",
+      "hex": "#454D5A",
+      "xy": [
+        397,
+        267
+      ],
+      "frame": "TV41-28"
+    }
+  ],
   "publications": [],
   "relations": [
     {

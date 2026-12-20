@@ -4,6 +4,7 @@
   "name": "六太",
   "aliases": [
     "延麒六太",
+    "幼少の六太",
     "延麒"
   ],
   "group": "雁国",
@@ -375,6 +376,14 @@
       "evidence": "third_party",
       "official_color": false,
       "turnaround_verified": false
+    }
+  ],
+  "knowledge_notes": [
+    {
+      "source": "第 11 集配音表",
+      "url": "https://www.mau2.com/anime/juunikokuki/casts",
+      "kind": "TV 配音定位",
+      "notes": "第11集另列幼少の六太（石津彩）。归六太本人，不与天犬ろくた合并，不据此指定镜头。"
     }
   ]
 }

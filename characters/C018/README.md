@@ -60,7 +60,7 @@
 
 ![第 28 集 18:13 · 斜正面屈膝](../../assets/stills/ep28/18-13.jpg)
 
-[第 28 集 18:13 · 斜正面屈膝](https://tubitv.com/tv-shows/556892/s01-e28-a-great-distance-in-the-wind-the-sky-at-dawn-pt-6) · K2805 · court　右侧抬头，脸颊红痕、白袖口、门襟扣件与手背可见。非站姿。
+[第 28 集 18:13 · 斜正面屈膝](https://tubitv.com/tv-shows/556892/s01-e28-a-great-distance-in-the-wind-the-sky-at-dawn-pt-6) · K2805 · court　右侧抬头，脸颊红痕、白袖口、门襟扣件与手背可见。非站姿。眉梢下垂，口微张。额发向后分束，耳旁发梢转红棕，脚出画。
 
 ![第 28 集 18:40 · 屈膝姿态局部](../../assets/stills/ep28/18-40-kyouki.jpg)
 

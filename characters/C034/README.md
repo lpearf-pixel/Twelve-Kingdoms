@@ -8,24 +8,36 @@
 
 ![第 41 集 03:49 · 偏正面全身](../../assets/stills/ep41/03-49.jpg)
 
-[第 41 集 03:49 · 偏正面全身](https://tubitv.com/tv-shows/556905/s01-e41-sea-god-of-the-east-azure-sea-of-the-west-pt-1) · TV41-19 · 阶段待核　右侧抱臂，赭黄披肩、深蓝护甲、护腿和靴子均可见。远景
+[第 41 集 03:49 · 偏正面全身](https://tubitv.com/tv-shows/556905/s01-e41-sea-god-of-the-east-azure-sea-of-the-west-pt-1) · TV41-19 · present　右侧抱臂，赭黄披肩、深蓝护甲、护腿和靴子均可见。远景
+
+## 剧情阶段与造型判断（含剧透）
+
+**雁国 · 阳子即位后** `present`　03:49 可辨靴，06:16 可辨冠。　TV41-19 / TV41-22
+
+**雁国 · 往事** `past`　21:06 看后脑与冠，21:16 看披肩。不能与当下的正面拼作同装三视图。　TV41-26 / TV41-28
 
 ## 人物关系与发生时点
 
 - [成笙](../C034/) → [尚隆](../C030/)　武官 · 雁国　[待逐章复核 · 项目工作表](https://raw.githubusercontent.com/lpearf-pixel/Twelve-Kingdoms/main/data/characters.csv)
 
+## 镜头色样
+
+![镜头色值与坐标](colors.svg)
+
+原图左上为原点，5×5 像素中位数。保留环境光偏色，不作官方标准色。
+
 ## 其余电视画面
 
 ![第 41 集 06:16 · 正面低头](../../assets/stills/ep41/06-16.jpg)
 
-[第 41 集 06:16 · 正面低头](https://tubitv.com/tv-shows/556905/s01-e41-sea-god-of-the-east-azure-sea-of-the-west-pt-1) · TV41-22 · 阶段待核　右侧黑金小冠，赭黄披肩
+[第 41 集 06:16 · 正面低头](https://tubitv.com/tv-shows/556905/s01-e41-sea-god-of-the-east-azure-sea-of-the-west-pt-1) · TV41-22 · present　右侧黑金小冠，赭黄披肩。双眼闭合，冠身上宽下窄，颈侧露青灰领，胸以下出画。
 
 ![第 41 集 21:06 · 背面头部](../../assets/stills/ep41/21-06.jpg)
 
-[第 41 集 21:06 · 背面头部](https://tubitv.com/tv-shows/556905/s01-e41-sea-god-of-the-east-azure-sea-of-the-west-pt-1) · TV41-26 · 阶段待核　左侧束髻和黑金小冠，后颈可见绿领
+[第 41 集 21:06 · 背面头部](https://tubitv.com/tv-shows/556905/s01-e41-sea-god-of-the-east-azure-sea-of-the-west-pt-1) · TV41-26 · past　左侧后脑、耳缘和黑金小冠，冠底有金带与圆饰。后颈及衣领未入画，不能据此判为绿领。
 
 ![第 41 集 21:16 · 背面至腰](../../assets/stills/ep41/21-16.jpg)
 
-[第 41 集 21:16 · 背面至腰](https://tubitv.com/tv-shows/556905/s01-e41-sea-god-of-the-east-azure-sea-of-the-west-pt-1) · TV41-28 · 阶段待核　左侧赭黄披肩后缘呈尖角，腰下裁切
+[第 41 集 21:16 · 背面至腰](https://tubitv.com/tv-shows/556905/s01-e41-sea-god-of-the-east-azure-sea-of-the-west-pt-1) · TV41-28 · past　左侧赭黄披肩后缘呈尖角，下身不全。暗腰带横穿背部，腰下蓝灰衣片向外展开，腿脚出画。
 
 候选集号　41 42 44

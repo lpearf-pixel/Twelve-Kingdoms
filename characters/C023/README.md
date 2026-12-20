@@ -8,7 +8,7 @@
 
 ![第 18 集 20:05 · 正面至腰](../../assets/stills/ep18/20-05.jpg)
 
-[第 18 集 20:05 · 正面至腰](https://tubitv.com/tv-shows/556882/s01-e18-sea-of-the-wind-shore-of-the-labyrinth-pt-4) · TV18-16 · candidate　红棕长发，青领紫衣、金色扣饰与深红腰带
+[第 18 集 20:05 · 正面至腰](https://tubitv.com/tv-shows/556882/s01-e18-sea-of-the-wind-shore-of-the-labyrinth-pt-4) · TV18-16 · candidate　红棕长发，青领紫衣、金色扣饰与深红腰带。内领灰白，青领外叠斜向滚边，画左锁骨下有两枚圆扣，腰带下缘另有金饰。双脚出画。
 
 ## 剧情阶段与造型判断（含剧透）
 
@@ -27,6 +27,12 @@
 - [李斋](../C023/) → [中岛阳子](../C001/)　赴庆求援 · 戴王失踪约六年后　[黄昏之岸 晓之天](https://www.shinchosha.co.jp/12kokuki/series/9.html)
 
 - [李斋](../C023/) → [泰麒](../C021/)　同行寻找骁宗 · 回戴　[白银之墟 玄之月](https://www.shinchosha.co.jp/12kokuki/series/10.html)
+
+## 镜头色样
+
+![镜头色值与坐标](colors.svg)
+
+原图左上为原点，5×5 像素中位数。保留环境光偏色，不作官方标准色。
 
 ## [第三方造型参考](../../docs/design-references.md) · 原稿及官方颜色待核
 

@@ -49,14 +49,51 @@
       "time": "20:05",
       "source": "https://tubitv.com/tv-shows/556882/s01-e18-sea-of-the-wind-shore-of-the-labyrinth-pt-4",
       "view": "正面至腰",
-      "notes": "红棕长发，青领紫衣、金色扣饰与深红腰带",
+      "notes": "红棕长发，青领紫衣、金色扣饰与深红腰带。内领灰白，青领外叠斜向滚边，画左锁骨下有两枚圆扣，腰带下缘另有金饰。双脚出画。",
       "variant": "candidate",
       "path": "assets/stills/ep18/20-05.jpg",
       "url": "https://raw.githubusercontent.com/lpearf-pixel/Twelve-Kingdoms/main/assets/stills/ep18/20-05.jpg",
       "sha256": "cd3238834d9dd643f2f9bf5f87749ee7f296ecaab0fcdad7d4d6037bf283dfcb"
     }
   ],
-  "colors": [],
+  "colors": [
+    {
+      "part": "升山紫袖",
+      "hex": "#9484AC",
+      "xy": [
+        131,
+        301
+      ],
+      "frame": "TV18-16"
+    },
+    {
+      "part": "升山交领",
+      "hex": "#496161",
+      "xy": [
+        223,
+        230
+      ],
+      "frame": "TV18-16"
+    },
+    {
+      "part": "升山腰带",
+      "hex": "#7C454B",
+      "xy": [
+        232,
+        382
+      ],
+      "frame": "TV18-16"
+    },
+    {
+      "part": "升山发束",
+      "hex": "#3D2E31",
+      "xy": [
+        169,
+        181
+      ],
+      "frame": "TV18-16"
+    }
+  ],
   "publications": [
     {
       "id": "P19",

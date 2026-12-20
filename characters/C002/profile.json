@@ -128,7 +128,7 @@
       "time": "22:56",
       "source": "https://tubitv.com/tv-shows/556903/s01-e39-a-great-distance-in-the-wind-the-sky-at-dawn-the-final-chapter",
       "view": "左向侧身",
-      "notes": "右侧白金长发垂至小腿，黑袍白色袖边与下摆可见，身体前倾，鞋被台阶遮挡。",
+      "notes": "右侧白金长发垂至小腿，黑袍白色袖边与下摆可见，身体前倾，鞋被台阶遮挡。发尾呈数束尖角，外袍侧片与黑色袖身明暗分开。",
       "variant": "edict",
       "path": "assets/stills/ep39/22-56.jpg",
       "url": "https://raw.githubusercontent.com/lpearf-pixel/Twelve-Kingdoms/main/assets/stills/ep39/22-56.jpg",
@@ -189,6 +189,24 @@
         167
       ],
       "frame": "J0103"
+    },
+    {
+      "part": "初敕长发",
+      "hex": "#A8A093",
+      "xy": [
+        345,
+        223
+      ],
+      "frame": "J3901"
+    },
+    {
+      "part": "初敕袍侧",
+      "hex": "#4C4A58",
+      "xy": [
+        263,
+        317
+      ],
+      "frame": "J3901"
     }
   ],
   "publications": [
