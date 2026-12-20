@@ -14,4 +14,12 @@
 
 - [班渠](../C050/) → [中岛阳子](../C001/)　与另一使令一同告知升纮所在 · TV 第37集，突入乡城后、找到升纮前　[TV 第37集 · Apple TV 日本分集简介](https://tv.apple.com/jp/episode/%E9%A2%A8%E3%81%AE%E4%B8%87%E9%87%8C-%E9%BB%8E%E6%98%8E%E3%81%AE%E7%A9%BA--%E5%8D%81%E5%9B%9B%E7%AB%A0/umc.cmc.1wwc8r03osjy1uae9mjfusabj?showId=umc.cmc.2dietkwrdddpedk32ar757bd5)
 
+## 待核图片
+
+[逐张确认](../../docs/design-review.md) · 未采纳，不用于制作或取色。
+
+[![R050 班渠](https://renote.net/files/blobs/proxy/eyJfcmFpbHMiOnsiZGF0YSI6MTA4OTYxLCJwdXIiOiJibG9iX2lkIn19--c4e2fed92b069d45bd18a4c7432d194ded8f0b9c/Hankyo_Shirei.png)](https://renote.net/articles/9630/page/2)
+
+R050 · RENOTE 第2页 · 未采纳，时期、集号与时间码待核。兽形朝左侧立，长耳、白鬃、灰背、分叉状长尾，四足可见，耳尖和尾端贴边。 去背景图缺少景麒同框，能否只作班渠兽形轮廓参考？
+
 候选集号　2 27 33 34 36 37 38

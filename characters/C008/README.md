@@ -10,4 +10,12 @@
 
 人物关系待核，空表不代表没有交集。
 
+## 待核图片
+
+[逐张确认](../../docs/design-review.md) · 未采纳，不用于制作或取色。
+
+[![R008 浩瀚](https://renote.net/files/blobs/proxy/eyJfcmFpbHMiOnsiZGF0YSI6MTA1NzE3LCJwdXIiOiJibG9iX2lkIn19--35d83706668c51e2fbc3e909bf347596692f020b/Koukan.jpg)](https://renote.net/articles/9630/page/4)
+
+R008 · RENOTE 第4页 · 未采纳，时期、集号与时间码待核。近正面，眉心微蹙，紫黑高冠顶端裁切，浅色内领、黑色交领可见。 缺少任职场景，能否仅作浩瀚脸部与冠沿参考，不指定官职时期？
+
 候选集号　39 40

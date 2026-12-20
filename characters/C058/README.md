@@ -14,4 +14,12 @@
 
 - [佳花](../C058/) → [仲鞑](../C042/)　妻子（待核原文） · 芳国在位期　[二手人物资料，待核原文](https://renote.net/articles/9630/page/10)
 
+## 待核图片
+
+[逐张确认](../../docs/design-review.md) · 未采纳，不用于制作或取色。
+
+[![R058 佳花](https://renote.net/files/blobs/proxy/eyJfcmFpbHMiOnsiZGF0YSI6MTA3Nzk4LCJwdXIiOiJibG9iX2lkIn19--614b9eccd5d6a6e3d6db2ed884aacdb33cf23ed9/Kaka.jpg)](https://renote.net/articles/9630/page/10)
+
+R058 · RENOTE 第10页 · 未采纳，时期、集号与时间码待核。近正面垂眼，深色高髻上部被裁，浅色圆耳饰、白立领与黄色垂饰可见。 缺乏王宫同框证据，能否仅作佳花头饰和衣领参考？不指认第23集右侧人物。
+
 候选集号　23

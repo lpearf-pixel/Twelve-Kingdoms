@@ -12,4 +12,12 @@
 
 - [中岛阳子](../C001/) → [靖共](../C016/)　察觉其在幕后支持呀峰、升纮 · TV 第39集禁军出现后。此前不预设阳子已知　[TV 第39集 · d动画商城剧情简介](https://animestore.docomo.ne.jp/animestore/ci_pc?workId=11296&partId=11296039)
 
+## 待核图片
+
+[逐张确认](../../docs/design-review.md) · 未采纳，不用于制作或取色。
+
+[![R016 靖共](https://renote.net/files/blobs/proxy/eyJfcmFpbHMiOnsiZGF0YSI6MTE3OTI3LCJwdXIiOiJibG9iX2lkIn19--ff854201391271ebf7d03bd8c3a691ff4424bd77/Seikyou01.jpg)](https://renote.net/articles/9630/page/4)
+
+R016 · RENOTE 第4页 · 未采纳，时期、集号与时间码待核。斜正面，冠顶被裁，短须、白领、颏下交叠的手指可见。 缺少朝议上下镜头，能否确认此人为靖共，仅参考表情和手势？
+
 候选集号　22 23 24 25 26 32 33 36 38 39

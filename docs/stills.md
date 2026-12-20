@@ -1,5 +1,7 @@
 # 按角色查动画画面
 
+[七张待核外链](design-review.md#七张待核外链) · 班渠、冗祐、佳花、浩瀚、靖共、柴望、迅雷。档案单列为 `review_candidates`，不计入正片或已采纳造型。
+
 [31 张第三方站姿参考 · 29 人](design-references.md)　含 7 名尚无截图人物。项目已采纳 11 张造型图，用于核对相应时期的发型、服装、配饰、身形和可见表情。其余图仍作辅助。
 
 [![阳子与乐俊侧面](https://imgc.nxtv.jp/img/info/eps/00004/ED00004742.png?p=W700&q=L&f=webp)](https://www.video.unext.jp/title/SID0002220)
@@ -175,6 +177,8 @@
 
 ### 浩瀚
 
+[R008 第三方候选图，待核](../characters/C008/#待核图片)
+
 庆国官员 · 官服冠帽  
 待截图，先查第 39、40 集。
 
@@ -240,6 +244,8 @@
 
 ### 靖共
 
+[R016 第三方候选图，待核](../characters/C016/#待核图片)
+
 庆国官员 · 朝服  
 待截图，先查第 22、23、24、25、26、32、33、36、38、39 集。
 
@@ -257,9 +263,13 @@
 
 ### 柴望
 
+[R070 第三方候选图，待核](../characters/C070/#待核图片)
+
 [柴望 · C070](../characters/C070/) · [第 35、37 集配音表](https://www.mau2.com/anime/juunikokuki/casts?page=3)列堀川仁。[小说人物索引](https://hensan.sakura.ne.jp/db/database/12kokuki/data/jinbutsu/saiboh.htm)列新潮《风之万里》下册第 194、195、354 页。仅作查页线索，未核正文。 待补可辨正片图。
 
 ### 迅雷
+
+[R071 第三方候选图，待核](../characters/C071/#待核图片)
 
 [迅雷 · C071](../characters/C071/) · [第 38、39 集配音表](https://www.mau2.com/anime/juunikokuki/casts?page=3)列大滝進矢。第 39 集明确署名「左将軍迅雷」。第 38 集同一声优署名「左将軍」，暂作候选，不以官职或声优单独认人。 待补可辨正片图。
 
@@ -708,6 +718,8 @@ DVD007-C049 · DVD 封绘，出版色。动画设定画集 7 页，姬路展目 
 
 ### 班渠
 
+[R050 第三方候选图，待核](../characters/C050/#待核图片)
+
 景麒使令 · 兽形  
 待截图，先查第 2、27、33、34、36、37、38 集。
 
@@ -739,6 +751,8 @@ DVD007-C049 · DVD 封绘，出版色。动画设定画集 7 页，姬路展目 
 
 ### 佳花
 
+[R058 第三方候选图，待核](../characters/C058/#待核图片)
+
 [芳国王室人物](../characters/C058/) · 第 23 集配音列名。右侧人物待核，暂不计图。
 
 ### 廉麟
@@ -758,5 +772,7 @@ DVD007-C049 · DVD 封绘，出版色。动画设定画集 7 页，姬路展目 
 [黄鉄 · C067](../characters/C067/) · [第 7、8 集](https://www.mau2.com/anime/juunikokuki/casts)及[第 28 集](https://www.mau2.com/anime/juunikokuki/casts?page=3)列中田譲治。先核旅艺人一行的同框和声音，回顾片段另记。[R067 待核](design-review.md#旅艺人黄铁待核)，不计入正片。
 
 ### 冗祐
+
+[R068 第三方候选图，待核](../characters/C068/#待核图片)
 
 [冗祐 · C068](../characters/C068/) · [第 12、13 集配音表](https://www.mau2.com/anime/juunikokuki/casts)列堀川仁。[人物索引](https://hensan.sakura.ne.jp/db/database/12kokuki/data/jinbutsu/johyu.htm)记作景麒的使令、宾满，原文待对页。待核单体出镜，附身时宿主的外观不能作为冗祐造型。[第 8 集简介](https://www.video.unext.jp/title/SID0002220)只提宾满，不能锁定个体。

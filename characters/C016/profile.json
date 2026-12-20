@@ -38,5 +38,22 @@
   "artbook_pages": "",
   "turnaround": "未核齐",
   "missing": "首张可辨认正片图",
-  "production_ready": false
+  "production_ready": false,
+  "review_candidates": [
+    {
+      "id": "R016",
+      "source": "https://renote.net/articles/9630/page/4",
+      "image": "https://renote.net/files/blobs/proxy/eyJfcmFpbHMiOnsiZGF0YSI6MTE3OTI3LCJwdXIiOiJibG9iX2lkIn19--ff854201391271ebf7d03bd8c3a691ff4424bd77/Seikyou01.jpg",
+      "work": "RENOTE 第4页",
+      "notes": "斜正面，冠顶被裁，短须、白领、颏下交叠的手指可见。",
+      "status": "未采纳，时期、集号与时间码待核",
+      "date": "2026-12-20",
+      "review_question": "缺少朝议上下镜头，能否确认此人为靖共，仅参考表情和手势？",
+      "project_approved": false,
+      "evidence": "third_party",
+      "variant": null,
+      "episode": null,
+      "time": null
+    }
+  ]
 }

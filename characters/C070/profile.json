@@ -20,5 +20,22 @@
   "artbook_pages": "",
   "turnaround": "未核齐",
   "missing": "首张可辨认正片图",
-  "production_ready": false
+  "production_ready": false,
+  "review_candidates": [
+    {
+      "id": "R070",
+      "source": "https://renote.net/articles/9630/page/5",
+      "image": "https://renote.net/files/blobs/proxy/eyJfcmFpbHMiOnsiZGF0YSI6MTIwMDI0LCJwdXIiOiJibG9iX2lkIn19--00f3b5ae70e29aed5f0ffe46bdb4a34616633843/b56e9646891d73b553ae5b77b77bef25.png",
+      "work": "RENOTE 第5页",
+      "notes": "正面托腮，灰发高髻、浅黄髻饰、灰蓝袖口和白交领可见。",
+      "status": "未采纳，时期、集号与时间码待核",
+      "date": "2026-12-20",
+      "review_question": "画面没有官职标记，是否仅参考柴望发髻与领口，不归入州宰官服？",
+      "project_approved": false,
+      "evidence": "third_party",
+      "variant": null,
+      "episode": null,
+      "time": null
+    }
+  ]
 }

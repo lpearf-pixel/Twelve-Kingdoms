@@ -80,7 +80,19 @@ for key, cid, phase, angle, foot, digest, width, height in read('design-referenc
     if key in data.get('review_designs', {}):
         assert key not in data.get('approved_designs', {})
         designs[cid][-1].update(project_approved=False, review_question=data['review_designs'][key])
-assert set(data.get('review_designs', {})) <= seen_designs
+pending = {}
+candidate_ids = set()
+for k, who, work, kind, notes, url, image, status, date in refs:
+    if kind != '第三方待核':
+        continue
+    cid = ids[who]
+    assert k.startswith('R') and k not in candidate_ids and k not in data['approved_designs']
+    assert sum(r[0] == k for r in refs) == 1
+    candidate_ids.add(k)
+    pending.setdefault(cid, []).append(dict(id=k, source=url, image=image, work=work,
+        notes=notes, status=status, date=date, review_question=data['review_designs'][k],
+        project_approved=False, evidence='third_party', variant=None, episode=None, time=None))
+assert set(data.get('review_designs', {})) <= seen_designs | candidate_ids
 assert seen_designs == set(design_index)
 assert set(data.get('approved_designs', {})) <= seen_designs
 previews = {}
@@ -138,7 +150,7 @@ for name, group, alt, role, focus, episodes, *_ in people:
             assert frames[key][3] == name and frames[key][-1] == path
             palette.append(dict(part=area, hex=color, xy=[int(x),int(y)], frame=key))
     pub = [dict(id=k, work=w, type=t, notes=n, source=u, image=img, status=status, date=date)
-           for k, who, w, t, n, u, img, status, date in refs if names.get(who)==cid and k not in frames and k not in external and k not in design_index]
+           for k, who, w, t, n, u, img, status, date in refs if names.get(who)==cid and k not in frames and k not in external and k not in design_index and k not in candidate_ids]
     covers = {'C001':[2,5], 'C021':[3], 'C022':[3], 'C023':[9], 'C030':[4], 'C031':[4]}
     for vol in covers.get(cid, []):
         title, url = sources[str(vol)]
@@ -155,6 +167,8 @@ for name, group, alt, role, focus, episodes, *_ in people:
                    variants=versions, frames=shots, colors=palette, publications=pub, relations=links,
                    candidate_episodes=list(map(int,episodes.split())), artbook_pages=pages,
                    turnaround=views, missing=gap, production_ready=False)
+    if cid in pending:
+        profile['review_candidates'] = pending[cid]
     if cid in previews:
         profile['episode_images'] = previews[cid]
     if cid in designs:
@@ -207,6 +221,8 @@ for name, group, alt, role, focus, episodes, *_ in people:
     for s in shots:
         if not s['path']:
             md.append(f"仅定位 · [{s['id']} 第 {s['episode']} 集 {s['time']}]({s['source']})　{s['notes']}")
+    if cid in pending:
+        profile['review_candidates'] = pending[cid]
     if cid in previews:
         md.append('## [分集配图](../../docs/episode-images.md) · 平台外链，时间码待核')
         for item in previews[cid]:
@@ -223,6 +239,12 @@ for name, group, alt, role, focus, episodes, *_ in people:
             if d.get('review_question'):
                 caption += ' · 待逐图确认，暂不采纳'
             md.append(f"[![{caption}]({d['image']})]({d['source']})\n\n{caption}　{d['notes']}")
+    if cid in pending:
+        md.append('## 待核图片')
+        md.append('[逐张确认](../../docs/design-review.md) · 未采纳，不用于制作或取色。')
+        for item in pending[cid]:
+            md.append(f"[![{item['id']} {name}]({item['image']})]({item['source']})")
+            md.append(f"{item['id']} · {item['work']} · {item['status']}。{item['notes']} {item['review_question']}")
     if pub:
         md.append('## 出版图与辅助线索 · 外链可能失效')
         for p in pub:

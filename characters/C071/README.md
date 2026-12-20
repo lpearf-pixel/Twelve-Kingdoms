@@ -10,4 +10,12 @@
 
 人物关系待核，空表不代表没有交集。
 
+## 待核图片
+
+[逐张确认](../../docs/design-review.md) · 未采纳，不用于制作或取色。
+
+[![R071 迅雷](https://renote.net/files/blobs/proxy/eyJfcmFpbHMiOnsiZGF0YSI6MTIwMTE5LCJwdXIiOiJibG9iX2lkIn19--0911d21c158e2c9bf991f60ed6f2ca6c49c5dc63/Jinrai.PNG.png)](https://renote.net/articles/9630/page/5)
+
+R071 · RENOTE 第5页 · 未采纳，时期、集号与时间码待核。斜正面回望，发髻上缘被裁，黑须、紫色披布和绿领可见。 背景另有戴盔者，能否确认前景留须者为迅雷？不将后方头盔归给他。
+
 候选集号　38 39

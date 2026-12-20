@@ -10,4 +10,12 @@
 
 人物关系待核，空表不代表没有交集。
 
+## 待核图片
+
+[逐张确认](../../docs/design-review.md) · 未采纳，不用于制作或取色。
+
+[![R070 柴望](https://renote.net/files/blobs/proxy/eyJfcmFpbHMiOnsiZGF0YSI6MTIwMDI0LCJwdXIiOiJibG9iX2lkIn19--00f3b5ae70e29aed5f0ffe46bdb4a34616633843/b56e9646891d73b553ae5b77b77bef25.png)](https://renote.net/articles/9630/page/5)
+
+R070 · RENOTE 第5页 · 未采纳，时期、集号与时间码待核。正面托腮，灰发高髻、浅黄髻饰、灰蓝袖口和白交领可见。 画面没有官职标记，是否仅参考柴望发髻与领口，不归入州宰官服？
+
 候选集号　35 37

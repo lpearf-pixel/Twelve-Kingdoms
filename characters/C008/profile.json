@@ -18,5 +18,22 @@
   "artbook_pages": "85",
   "turnaround": "未核齐",
   "missing": "首张可辨认正片图",
-  "production_ready": false
+  "production_ready": false,
+  "review_candidates": [
+    {
+      "id": "R008",
+      "source": "https://renote.net/articles/9630/page/4",
+      "image": "https://renote.net/files/blobs/proxy/eyJfcmFpbHMiOnsiZGF0YSI6MTA1NzE3LCJwdXIiOiJibG9iX2lkIn19--35d83706668c51e2fbc3e909bf347596692f020b/Koukan.jpg",
+      "work": "RENOTE 第4页",
+      "notes": "近正面，眉心微蹙，紫黑高冠顶端裁切，浅色内领、黑色交领可见。",
+      "status": "未采纳，时期、集号与时间码待核",
+      "date": "2026-12-20",
+      "review_question": "缺少任职场景，能否仅作浩瀚脸部与冠沿参考，不指定官职时期？",
+      "project_approved": false,
+      "evidence": "third_party",
+      "variant": null,
+      "episode": null,
+      "time": null
+    }
+  ]
 }

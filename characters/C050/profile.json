@@ -46,5 +46,22 @@
   "artbook_pages": "",
   "turnaround": "未核齐",
   "missing": "首张可辨认正片图",
-  "production_ready": false
+  "production_ready": false,
+  "review_candidates": [
+    {
+      "id": "R050",
+      "source": "https://renote.net/articles/9630/page/2",
+      "image": "https://renote.net/files/blobs/proxy/eyJfcmFpbHMiOnsiZGF0YSI6MTA4OTYxLCJwdXIiOiJibG9iX2lkIn19--c4e2fed92b069d45bd18a4c7432d194ded8f0b9c/Hankyo_Shirei.png",
+      "work": "RENOTE 第2页",
+      "notes": "兽形朝左侧立，长耳、白鬃、灰背、分叉状长尾，四足可见，耳尖和尾端贴边。",
+      "status": "未采纳，时期、集号与时间码待核",
+      "date": "2026-12-20",
+      "review_question": "去背景图缺少景麒同框，能否只作班渠兽形轮廓参考？",
+      "project_approved": false,
+      "evidence": "third_party",
+      "variant": null,
+      "episode": null,
+      "time": null
+    }
+  ]
 }
