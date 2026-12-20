@@ -1,5 +1,7 @@
 # 十二国记｜原著与动画补完研究
 
+[蓬山衣饰与转章对谈](docs/character-assets.md#蓬山衣饰与转章对谈) · 泰麒背徽、蓉可披帛和阳子分期查询。第 20 集六太双臂交叠，已更正手势。
+
 [正片取色覆盖](docs/character-assets.md#正片取色覆盖) · 32 名有截图的角色均有镜头色样。全库 93 人中尚有 61 人缺首张正片图，同装三视图另行核验。
 
 [雁国官服与李斋升山装](docs/character-assets.md#雁国官服与李斋升山装) · 帷湍、成笙和李斋首次有镜头色卡。第 28 集 18:13 的珠晶与供麒仅用于在位期，阳子第 6 集行旅装和第 39 集初敕分开取色。
@@ -74,7 +76,7 @@
 
 [景麒](characters/C002/) · [乐俊](characters/C003/) · [铃](characters/C004/) · [祥琼](characters/C005/) · [泰麒](characters/C021/) · [骁宗](characters/C022/) · [李斋](characters/C023/) · [尚隆](characters/C030/) · [六太](characters/C031/)
 
-[姓名查询](characters/index.json) · [关系表](characters/relations.json) · [单人数据示例](characters/C001/profile.json)。个人页包含同框补注和新增取色，[66 张正片截图、105 条人物标注](docs/stills.md)与[168 个实测取色点](docs/character-assets.md)分开计数。
+[姓名查询](characters/index.json) · [关系表](characters/relations.json) · [单人数据示例](characters/C001/profile.json)。个人页包含同框补注和新增取色，[66 张正片截图、105 条人物标注](docs/stills.md)与[176 个实测取色点](docs/character-assets.md)分开计数。
 
 |[渡边老师](characters/C053/) · 01 集 10:36|[天犬](characters/C052/)与更夜 · 41 集 09:16|
 |---|---|

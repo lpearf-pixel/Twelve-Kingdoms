@@ -22,6 +22,8 @@
 
 **蓬山 · 与幼年泰麒同场** `houzan`　仅出版插画，不回填蓬莱、受缚或初敕场景。　暂无已归类镜头
 
+**第20集 · 与六太同框** `ep20`　仅人形上身，不与出版插画共用取色。　暂无已归类镜头
+
 ## 人物关系与发生时点
 
 - [景麒](../C002/) → [中岛阳子](../C001/)　选定并立誓效忠 · 蓬莱初遇　[月之影 影之海](https://www.shinchosha.co.jp/12kokuki/series/2.html)
@@ -37,6 +39,8 @@
 - [玉叶](../C027/) → [景麒](../C002/)　为帮助泰麒而请他前来 · TV 第18集，泰麒尚未掌握转变和收伏使令的方法　[TV 第18集 · Apple TV 日本分集简介](https://tv.apple.com/jp/episode/%E9%A2%A8%E3%81%AE%E6%B5%B7-%E8%BF%B7%E5%AE%AE%E3%81%AE%E5%B2%B8--%E5%9B%9B%E7%AB%A0/umc.cmc.5khuhsnm2tvtc7fkvay8asqjp?showId=umc.cmc.2dietkwrdddpedk32ar757bd5)
 
 - [景麒](../C002/) → [泰麒](../C021/)　约定在泰麒选王后再见 · TV 第18集，离开蓬山前。约定不证明当时已选王　[TV 第18集 · Apple TV 日本分集简介](https://tv.apple.com/jp/episode/%E9%A2%A8%E3%81%AE%E6%B5%B7-%E8%BF%B7%E5%AE%AE%E3%81%AE%E5%B2%B8--%E5%9B%9B%E7%AB%A0/umc.cmc.5khuhsnm2tvtc7fkvay8asqjp?showId=umc.cmc.2dietkwrdddpedk32ar757bd5)
+
+- [景麒](../C002/) → [蓉可](../C025/)　在蓬山重逢 · TV 第15集，阳子受位之行。与随后讲述的泰麒幼年往事分开。　[TV 第15集 · Apple TV 日本分集简介](https://tv.apple.com/jp/episode/%E9%A2%A8%E3%81%AE%E6%B5%B7-%E8%BF%B7%E5%AE%AE%E3%81%AE%E5%B2%B8--%E4%B8%80%E7%AB%A0/umc.cmc.2qphjurjahltdqei68sell06t?showId=umc.cmc.2dietkwrdddpedk32ar757bd5)
 
 ## 镜头色样
 

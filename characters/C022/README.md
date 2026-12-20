@@ -16,6 +16,8 @@
 
 **登极后** `king`　即位半年后失踪，失踪不等于死亡。　暂无已归类镜头
 
+**第19集 · 披挂** `hunt`　按银发、灰色披挂与红色绑带查找。单独保留，勿与第18集金边深袍拼接。　暂无已归类镜头
+
 ## 人物关系与发生时点
 
 - [泰麒](../C021/) → [骁宗](../C022/)　面对威势而畏惧 · 升山相见　[风之海 迷宫之岸](https://www.shinchosha.co.jp/12kokuki/series/3.html)
@@ -23,6 +25,8 @@
 - [泰麒](../C021/) → [骁宗](../C022/)　寻找失踪的王 · 重返戴国　[白银之墟 玄之月](https://www.shinchosha.co.jp/12kokuki/series/10.html)
 
 - [阿选](../C029/) → [骁宗](../C022/)　同为将领，处于竞争关系 · 戴国　[白银之墟 玄之月](https://www.shinchosha.co.jp/12kokuki/series/10.html)
+
+- [泰麒](../C021/) → [骁宗](../C022/)　选为戴王 · TV 第20集，授天敕之前已经选定。泰麒仍担心自己误判，不能据此认定骁宗遭受天罚。　[TV 第20集 · Apple TV 日本分集简介](https://tv.apple.com/jp/episode/%E9%A2%A8%E3%81%AE%E6%B5%B7-%E8%BF%B7%E5%AE%AE%E3%81%AE%E5%B2%B8--%E7%B5%82%E7%AB%A0/umc.cmc.6s4959vyngfrtenaae5y20kl6?showId=umc.cmc.2dietkwrdddpedk32ar757bd5)
 
 ## 镜头色样
 

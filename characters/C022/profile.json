@@ -23,6 +23,12 @@
       "title": "登极后",
       "note": "即位半年后失踪，失踪不等于死亡。",
       "frame_ids": []
+    },
+    {
+      "id": "hunt",
+      "title": "第19集 · 披挂",
+      "note": "按银发、灰色披挂与红色绑带查找。单独保留，勿与第18集金边深袍拼接。",
+      "frame_ids": []
     }
   ],
   "frames": [
@@ -181,6 +187,17 @@
       "source": "白银之墟 玄之月",
       "url": "https://www.shinchosha.co.jp/12kokuki/series/10.html",
       "evidence": "publisher_synopsis"
+    },
+    {
+      "subject": "C021",
+      "object": "C022",
+      "subject_name": "泰麒",
+      "object_name": "骁宗",
+      "relation": "选为戴王",
+      "period": "TV 第20集，授天敕之前已经选定。泰麒仍担心自己误判，不能据此认定骁宗遭受天罚。",
+      "source": "TV 第20集 · Apple TV 日本分集简介",
+      "url": "https://tv.apple.com/jp/episode/%E9%A2%A8%E3%81%AE%E6%B5%B7-%E8%BF%B7%E5%AE%AE%E3%81%AE%E5%B2%B8--%E7%B5%82%E7%AB%A0/umc.cmc.6s4959vyngfrtenaae5y20kl6?showId=umc.cmc.2dietkwrdddpedk32ar757bd5",
+      "evidence": "tv_synopsis"
     }
   ],
   "candidate_episodes": [
@@ -202,7 +219,7 @@
       "image": "https://cs1.animestore.docomo.ne.jp/anime/1/12/96/dYyHew/019/B8E45A/11296019_1_6.png?1427216400000",
       "sha256": "1fbdf5a968f5d66331fe9534ccc899e1d66c6b30f3827217275d19fc1025a636",
       "view": "右向侧面",
-      "variant": null,
+      "variant": "hunt",
       "notes": "右向侧面，足部未完整显示。右侧银发，深色披挂，红色绑带与肩部轮廓可见。",
       "status": "已验图，时间码待核",
       "date": "2026-12-19",

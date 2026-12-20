@@ -6,7 +6,17 @@
   "group": "戴国与蓬山",
   "role": "照料泰麒的蓬山女仙",
   "focus": "双环髻、花饰与披帛",
-  "variants": [],
+  "variants": [
+    {
+      "id": "houzan",
+      "title": "蓬山 · 幼年泰麒时期",
+      "note": "双环髻与浅青衣层。与第15集景麒重访蓬山的时间分开。",
+      "frame_ids": [
+        "TV18-11",
+        "TV18-12"
+      ]
+    }
+  ],
   "frames": [
     {
       "id": "TV18-11",
@@ -15,7 +25,7 @@
       "source": "https://tubitv.com/tv-shows/556882/s01-e18-sea-of-the-wind-shore-of-the-labyrinth-pt-4",
       "view": "低头近景",
       "notes": "右侧双鬓粉花、齐刘海和碧色衣领",
-      "variant": null,
+      "variant": "houzan",
       "path": "assets/stills/ep18/11-45.jpg",
       "url": "https://raw.githubusercontent.com/lpearf-pixel/Twelve-Kingdoms/main/assets/stills/ep18/11-45.jpg",
       "sha256": "9e798fb821cb6376779a68360cf9ce1500bfbf2b3e864392cb6b76b50b07528e"
@@ -26,8 +36,8 @@
       "time": "16:45",
       "source": "https://tubitv.com/tv-shows/556882/s01-e18-sea-of-the-wind-shore-of-the-labyrinth-pt-4",
       "view": "正面",
-      "notes": "中间双环髻，浅青宽袖配白色披帛。下摆有遮挡",
-      "variant": null,
+      "notes": "中间双环髻，浅青宽袖配白色披帛。下摆有遮挡。两侧长鬓垂过胸前，深青交领压在浅青衣身上，白色披帛环绕两臂。前景遮脚。",
+      "variant": "houzan",
       "path": "assets/stills/ep18/16-45.jpg",
       "url": "https://raw.githubusercontent.com/lpearf-pixel/Twelve-Kingdoms/main/assets/stills/ep18/16-45.jpg",
       "sha256": "81f87398c54582ec70c27b5f54b86f27b1c657f3da1158550de6b5b9cc147ce7"
@@ -49,6 +59,42 @@
       "xy": [
         369,
         254
+      ],
+      "frame": "TV18-12"
+    },
+    {
+      "part": "交领",
+      "hex": "#419C8D",
+      "xy": [
+        368,
+        204
+      ],
+      "frame": "TV18-12"
+    },
+    {
+      "part": "披帛",
+      "hex": "#E9E9E9",
+      "xy": [
+        344,
+        315
+      ],
+      "frame": "TV18-12"
+    },
+    {
+      "part": "环髻下发",
+      "hex": "#484D47",
+      "xy": [
+        361,
+        104
+      ],
+      "frame": "TV18-12"
+    },
+    {
+      "part": "袖缘青带",
+      "hex": "#429C90",
+      "xy": [
+        355,
+        287
       ],
       "frame": "TV18-12"
     }
@@ -76,6 +122,17 @@
       "source": "TV 第16集 · Hulu 日本分集简介",
       "url": "https://www.hulu.jp/watch/60740240",
       "evidence": "tv_synopsis"
+    },
+    {
+      "subject": "C002",
+      "object": "C025",
+      "subject_name": "景麒",
+      "object_name": "蓉可",
+      "relation": "在蓬山重逢",
+      "period": "TV 第15集，阳子受位之行。与随后讲述的泰麒幼年往事分开。",
+      "source": "TV 第15集 · Apple TV 日本分集简介",
+      "url": "https://tv.apple.com/jp/episode/%E9%A2%A8%E3%81%AE%E6%B5%B7-%E8%BF%B7%E5%AE%AE%E3%81%AE%E5%B2%B8--%E4%B8%80%E7%AB%A0/umc.cmc.2qphjurjahltdqei68sell06t?showId=umc.cmc.2dietkwrdddpedk32ar757bd5",
+      "evidence": "tv_synopsis"
     }
   ],
   "candidate_episodes": [
@@ -87,7 +144,7 @@
     20,
     21
   ],
-  "artbook_pages": "",
+  "artbook_pages": "《风之海》白心下25页（展目54），与泰麒、李斋、飞燕同列，仅目录",
   "turnaround": "未核齐",
   "missing": "同装全身正侧背核验",
   "production_ready": false,

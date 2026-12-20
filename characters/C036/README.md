@@ -22,6 +22,10 @@
 
 - [更夜](../C035/) → [斡由](../C036/)　担任其麾下射士 · TV 元州之乱，不能由此推定更夜认同斡由的一切主张　[TV《东之海神 西之沧海》· 发行方简介](https://www.nbcuni.co.jp/rondorobe/anime/blu-ray/12kokuki/)
 
+## 当时所知与行动
+
+**TV 转述** · [TV 第45集 · Apple TV 日本分集简介](https://tv.apple.com/jp/episode/%E6%9D%B1%E3%81%AE%E6%B5%B7%E7%A5%9E-%E8%A5%BF%E3%81%AE%E6%BB%84%E6%B5%B7--%E8%BB%A2%E7%AB%A0/umc.cmc.2z50uifhf34c13qcv7xzf9053?showId=umc.cmc.2dietkwrdddpedk32ar757bd5)　尚隆以斡由比照自己，这是尚隆的评价。不能据此推定斡由本人抱有相同看法。
+
 ## [第三方造型参考](../../docs/design-references.md) · 原稿及官方颜色待核
 
 [![AC14524 · 近正面 · 遮足 · 项目已采纳（yuan）](https://ami.animecharactersdatabase.com/images/TwelveKingdoms/Atsuyu_thumb.jpg)](https://www.animecharactersdatabase.com/characters.php?id=14524)

@@ -38,6 +38,10 @@
 
 **出版 · 黄昏之岸卷封** `twilight_cover`　失踪与搜寻阶段的组合构图，不能据此认定同场或回戴造型。　暂无已归类镜头
 
+**第6集 · 与乐俊对弈** `board`　红衣坐姿，桌沿遮挡，与后段灰紫行旅装分开。　暂无已归类镜头
+
+**第45集 · 瀑布旁对谈** `waterfall`　束发、灰紫外衣和浅色怀中物。缺鞋，不能代替行旅装侧身全身。　暂无已归类镜头
+
 ## 人物关系与发生时点
 
 - [景麒](../C002/) → [中岛阳子](../C001/)　选定并立誓效忠 · 蓬莱初遇　[月之影 影之海](https://www.shinchosha.co.jp/12kokuki/series/2.html)
@@ -76,11 +80,15 @@
 
 - [骠骑](../C056/) → [中岛阳子](../C001/)　与另一使令一同告知升纮所在 · TV 第37集，突入乡城后、找到升纮前　[TV 第37集 · Apple TV 日本分集简介](https://tv.apple.com/jp/episode/%E9%A2%A8%E3%81%AE%E4%B8%87%E9%87%8C-%E9%BB%8E%E6%98%8E%E3%81%AE%E7%A9%BA--%E5%8D%81%E5%9B%9B%E7%AB%A0/umc.cmc.1wwc8r03osjy1uae9mjfusabj?showId=umc.cmc.2dietkwrdddpedk32ar757bd5)
 
+- [尚隆](../C030/) → [中岛阳子](../C001/)　向阳子讲述斡由的往事 · TV 第45集转章，阳子回想尚隆讲述的内容。阳子没有亲历元州之乱。　[TV 第45集 · Apple TV 日本分集简介](https://tv.apple.com/jp/episode/%E6%9D%B1%E3%81%AE%E6%B5%B7%E7%A5%9E-%E8%A5%BF%E3%81%AE%E6%BB%84%E6%B5%B7--%E8%BB%A2%E7%AB%A0/umc.cmc.2z50uifhf34c13qcv7xzf9053?showId=umc.cmc.2dietkwrdddpedk32ar757bd5)
+
 ## 当时所知与行动
 
 **行动** · [TV 第33集 · Hulu 日本分集简介](https://www.hulu.jp/watch/60740282)　与景麒前往明郭调查和州情况。此时不能预设她已经掌握第39集的幕后线索。
 
 **知情时点** · [TV《月之影 影之海》篇 · d动画商城剧情简介](https://animestore.docomo.ne.jp/animestore/ci_pc?workId=11296)　篇末已知塙王扶立舒荣的动机。不能据此推定初到异界时已经知情。
+
+**TV 转章** · [TV 第45集 · Apple TV 日本分集简介](https://tv.apple.com/jp/episode/%E6%9D%B1%E3%81%AE%E6%B5%B7%E7%A5%9E-%E8%A5%BF%E3%81%AE%E6%BB%84%E6%B5%B7--%E8%BB%A2%E7%AB%A0/umc.cmc.2z50uifhf34c13qcv7xzf9053?showId=umc.cmc.2dietkwrdddpedk32ar757bd5)　阳子担忧自己也会因怀疑天而重蹈升纮覆辙。这是她的忧虑，不能据此把两人的行动等同。
 
 ## 镜头色样
 
@@ -194,11 +202,11 @@ dアニメストア 第 3 集 · DA03-C001　近正面，足部未完整显示�
 
 [![dアニメストア 第 6 集 · DA06-C001](https://cs1.animestore.docomo.ne.jp/anime/1/12/96/dYyHew/006/3yzIGQ/11296006_1_6.png?1427216400000)](https://animestore.docomo.ne.jp/animestore/cd_pc?partId=11296006)
 
-dアニメストア 第 6 集 · DA06-C001　右向侧坐，足部未完整显示。左侧对弈，桌沿挡腰，腿部可见。坐姿、暖光，无法确认同装平视站姿。
+dアニメストア 第 6 集 · DA06-C001　右向侧坐，足部未完整显示。左侧穿红色上衣，前倾伸手对弈。桌沿挡腰，腿部可见。暖光坐姿，不能补灰紫行旅装侧身。
 
 [![dアニメストア 第 7 集 · DA07-C001](https://cs1.animestore.docomo.ne.jp/anime/1/12/96/dYyHew/007/7PNNng/11296007_1_6.png?1427216400000)](https://animestore.docomo.ne.jp/animestore/cd_pc?partId=11296007)
 
-dアニメストア 第 7 集 · DA07-C001　仰视斜正面，足部未完整显示。黄昏逆光，灰上衣、深色高领，右肩后有长发，腰以下缺失。
+dアニメストア 第 7 集 · DA07-C001　仰视斜正面，足部未完整显示。黄昏逆光，灰上衣、深色高领，长发向画右扬起，画左一绺红发垂至胸前。仅作行旅装上身参考，腰以下缺失。
 
 [![dアニメストア 第 8 集 · DA08-C001](https://cs1.animestore.docomo.ne.jp/anime/1/12/96/dYyHew/008/NvpRlQ/11296008_1_6.png?1427216400000)](https://animestore.docomo.ne.jp/animestore/cd_pc?partId=11296008)
 
@@ -238,7 +246,7 @@ dアニメストア 第 39 集 · DA39-C001　仰视骑姿，足部未完整显�
 
 [![dアニメストア 第 45 集 · DA45-C001](https://cs1.animestore.docomo.ne.jp/anime/1/12/96/dYyHew/045/g_CEsw/11296045_1_6.png?1427216400000)](https://animestore.docomo.ne.jp/animestore/cd_pc?partId=11296045)
 
-dアニメストア 第 45 集 · DA45-C001　右向侧面，足部未完整显示。左侧红发束起，胸前抱物，非灰紫行旅装全身。
+dアニメストア 第 45 集 · DA45-C001　右向侧面，足部未完整显示。瀑布前画左，红发高束，怀抱浅色物件，下摆出画。与第6集行旅装分开。
 
 [![U-NEXT 第 4 集 · UN04-C001](https://imgc.nxtv.jp/img/info/eps/00004/ED00004740.png?p=W700&q=L&f=webp)](https://www.video.unext.jp/title/SID0002220)
 

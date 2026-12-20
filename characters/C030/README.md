@@ -16,6 +16,8 @@
 
 **小说插画 · 树下** `novel_tree`　仅出版插画，页码按展目推定，不对应 TV 服装。　暂无已归类镜头
 
+**第45集 · 瀑布旁对谈** `waterfall`　与阳子同框。蓝灰外衣、浅色领巾和佩剑，与第41集回忆分开。　暂无已归类镜头
+
 ## 人物关系与发生时点
 
 - [六太](../C031/) → [尚隆](../C030/)　选王 · 雁国往事　[东之海神 西之沧海](https://www.shinchosha.co.jp/12kokuki/series/4.html)
@@ -27,6 +29,8 @@
 - [帷湍](../C033/) → [尚隆](../C030/)　臣属 · 雁国　[待逐章复核 · 项目工作表](https://raw.githubusercontent.com/lpearf-pixel/Twelve-Kingdoms/main/data/characters.csv)
 
 - [成笙](../C034/) → [尚隆](../C030/)　武官 · 雁国　[待逐章复核 · 项目工作表](https://raw.githubusercontent.com/lpearf-pixel/Twelve-Kingdoms/main/data/characters.csv)
+
+- [尚隆](../C030/) → [中岛阳子](../C001/)　向阳子讲述斡由的往事 · TV 第45集转章，阳子回想尚隆讲述的内容。阳子没有亲历元州之乱。　[TV 第45集 · Apple TV 日本分集简介](https://tv.apple.com/jp/episode/%E6%9D%B1%E3%81%AE%E6%B5%B7%E7%A5%9E-%E8%A5%BF%E3%81%AE%E6%BB%84%E6%B5%B7--%E8%BB%A2%E7%AB%A0/umc.cmc.2z50uifhf34c13qcv7xzf9053?showId=umc.cmc.2dietkwrdddpedk32ar757bd5)
 
 ## 镜头色样
 
@@ -60,7 +64,7 @@ Tubi 第 45 集 · EP45-C030　正面，脚部出画。雁国，黑发中分、�
 
 [![dアニメストア 第 45 集 · DA45-C030](https://cs1.animestore.docomo.ne.jp/anime/1/12/96/dYyHew/045/g_CEsw/11296045_1_6.png?1427216400000)](https://animestore.docomo.ne.jp/animestore/cd_pc?partId=11296045)
 
-dアニメストア 第 45 集 · DA45-C030　斜正面，足部未完整显示。右侧蓝灰外衣、浅色领巾与佩剑，转章对谈。
+dアニメストア 第 45 集 · DA45-C030　斜正面，足部未完整显示。瀑布前画右，蓝灰外衣、浅色领巾，腰间佩剑，转章对谈。
 
 ## [第三方造型参考](../../docs/design-references.md) · 原稿及官方颜色待核
 

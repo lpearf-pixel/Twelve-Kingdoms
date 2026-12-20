@@ -856,5 +856,38 @@
     "source": "二手人物条目，待核原文与正片",
     "url": "https://renote.net/articles/9630/page/11",
     "evidence": "provisional"
+  },
+  {
+    "subject": "C002",
+    "object": "C025",
+    "subject_name": "景麒",
+    "object_name": "蓉可",
+    "relation": "在蓬山重逢",
+    "period": "TV 第15集，阳子受位之行。与随后讲述的泰麒幼年往事分开。",
+    "source": "TV 第15集 · Apple TV 日本分集简介",
+    "url": "https://tv.apple.com/jp/episode/%E9%A2%A8%E3%81%AE%E6%B5%B7-%E8%BF%B7%E5%AE%AE%E3%81%AE%E5%B2%B8--%E4%B8%80%E7%AB%A0/umc.cmc.2qphjurjahltdqei68sell06t?showId=umc.cmc.2dietkwrdddpedk32ar757bd5",
+    "evidence": "tv_synopsis"
+  },
+  {
+    "subject": "C021",
+    "object": "C022",
+    "subject_name": "泰麒",
+    "object_name": "骁宗",
+    "relation": "选为戴王",
+    "period": "TV 第20集，授天敕之前已经选定。泰麒仍担心自己误判，不能据此认定骁宗遭受天罚。",
+    "source": "TV 第20集 · Apple TV 日本分集简介",
+    "url": "https://tv.apple.com/jp/episode/%E9%A2%A8%E3%81%AE%E6%B5%B7-%E8%BF%B7%E5%AE%AE%E3%81%AE%E5%B2%B8--%E7%B5%82%E7%AB%A0/umc.cmc.6s4959vyngfrtenaae5y20kl6?showId=umc.cmc.2dietkwrdddpedk32ar757bd5",
+    "evidence": "tv_synopsis"
+  },
+  {
+    "subject": "C030",
+    "object": "C001",
+    "subject_name": "尚隆",
+    "object_name": "中岛阳子",
+    "relation": "向阳子讲述斡由的往事",
+    "period": "TV 第45集转章，阳子回想尚隆讲述的内容。阳子没有亲历元州之乱。",
+    "source": "TV 第45集 · Apple TV 日本分集简介",
+    "url": "https://tv.apple.com/jp/episode/%E6%9D%B1%E3%81%AE%E6%B5%B7%E7%A5%9E-%E8%A5%BF%E3%81%AE%E6%BB%84%E6%B5%B7--%E8%BB%A2%E7%AB%A0/umc.cmc.2z50uifhf34c13qcv7xzf9053?showId=umc.cmc.2dietkwrdddpedk32ar757bd5",
+    "evidence": "tv_synopsis"
   }
 ]

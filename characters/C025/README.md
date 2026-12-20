@@ -4,17 +4,23 @@
 
 照料泰麒的蓬山女仙　｜　戴国与蓬山　｜　检索名 蓉可
 
-**2 张电视画面**　双环髻、花饰与披帛。画集查页 待查。待补 同装全身正侧背核验。
+**2 张电视画面**　双环髻、花饰与披帛。画集查页 《风之海》白心下25页（展目54），与泰麒、李斋、飞燕同列，仅目录。待补 同装全身正侧背核验。
 
 ![第 18 集 11:45 · 低头近景](../../assets/stills/ep18/11-45.jpg)
 
-[第 18 集 11:45 · 低头近景](https://tubitv.com/tv-shows/556882/s01-e18-sea-of-the-wind-shore-of-the-labyrinth-pt-4) · TV18-11 · 阶段待核　右侧双鬓粉花、齐刘海和碧色衣领
+[第 18 集 11:45 · 低头近景](https://tubitv.com/tv-shows/556882/s01-e18-sea-of-the-wind-shore-of-the-labyrinth-pt-4) · TV18-11 · houzan　右侧双鬓粉花、齐刘海和碧色衣领
+
+## 剧情阶段与造型判断（含剧透）
+
+**蓬山 · 幼年泰麒时期** `houzan`　双环髻与浅青衣层。与第15集景麒重访蓬山的时间分开。　TV18-11 / TV18-12
 
 ## 人物关系与发生时点
 
 - [蓉可](../C025/) → [泰麒](../C021/)　照料 · 蓬山　[待逐章复核 · 项目工作表](https://raw.githubusercontent.com/lpearf-pixel/Twelve-Kingdoms/main/data/characters.csv)
 
 - [蓉可](../C025/) → [中岛阳子](../C001/)　与景麒一同向阳子讲述泰麒幼年的经历 · TV 第16集，阳子听到的是转述，未亲历往事　[TV 第16集 · Hulu 日本分集简介](https://www.hulu.jp/watch/60740240)
+
+- [景麒](../C002/) → [蓉可](../C025/)　在蓬山重逢 · TV 第15集，阳子受位之行。与随后讲述的泰麒幼年往事分开。　[TV 第15集 · Apple TV 日本分集简介](https://tv.apple.com/jp/episode/%E9%A2%A8%E3%81%AE%E6%B5%B7-%E8%BF%B7%E5%AE%AE%E3%81%AE%E5%B2%B8--%E4%B8%80%E7%AB%A0/umc.cmc.2qphjurjahltdqei68sell06t?showId=umc.cmc.2dietkwrdddpedk32ar757bd5)
 
 ## 镜头色样
 
@@ -26,7 +32,7 @@
 
 ![第 18 集 16:45 · 正面](../../assets/stills/ep18/16-45.jpg)
 
-[第 18 集 16:45 · 正面](https://tubitv.com/tv-shows/556882/s01-e18-sea-of-the-wind-shore-of-the-labyrinth-pt-4) · TV18-12 · 阶段待核　中间双环髻，浅青宽袖配白色披帛。下摆有遮挡
+[第 18 集 16:45 · 正面](https://tubitv.com/tv-shows/556882/s01-e18-sea-of-the-wind-shore-of-the-labyrinth-pt-4) · TV18-12 · houzan　中间双环髻，浅青宽袖配白色披帛。下摆有遮挡。两侧长鬓垂过胸前，深青交领压在浅青衣身上，白色披帛环绕两臂。前景遮脚。
 
 ## [分集配图](../../docs/episode-images.md) · 平台外链，时间码待核
 

@@ -108,6 +108,18 @@
       "title": "出版 · 黄昏之岸卷封",
       "note": "失踪与搜寻阶段的组合构图，不能据此认定同场或回戴造型。",
       "frame_ids": []
+    },
+    {
+      "id": "board",
+      "title": "第6集 · 与乐俊对弈",
+      "note": "红衣坐姿，桌沿遮挡，与后段灰紫行旅装分开。",
+      "frame_ids": []
+    },
+    {
+      "id": "waterfall",
+      "title": "第45集 · 瀑布旁对谈",
+      "note": "束发、灰紫外衣和浅色怀中物。缺鞋，不能代替行旅装侧身全身。",
+      "frame_ids": []
     }
   ],
   "frames": [
@@ -979,6 +991,17 @@
       "source": "TV 第37集 · Apple TV 日本分集简介",
       "url": "https://tv.apple.com/jp/episode/%E9%A2%A8%E3%81%AE%E4%B8%87%E9%87%8C-%E9%BB%8E%E6%98%8E%E3%81%AE%E7%A9%BA--%E5%8D%81%E5%9B%9B%E7%AB%A0/umc.cmc.1wwc8r03osjy1uae9mjfusabj?showId=umc.cmc.2dietkwrdddpedk32ar757bd5",
       "evidence": "tv_synopsis"
+    },
+    {
+      "subject": "C030",
+      "object": "C001",
+      "subject_name": "尚隆",
+      "object_name": "中岛阳子",
+      "relation": "向阳子讲述斡由的往事",
+      "period": "TV 第45集转章，阳子回想尚隆讲述的内容。阳子没有亲历元州之乱。",
+      "source": "TV 第45集 · Apple TV 日本分集简介",
+      "url": "https://tv.apple.com/jp/episode/%E6%9D%B1%E3%81%AE%E6%B5%B7%E7%A5%9E-%E8%A5%BF%E3%81%AE%E6%BB%84%E6%B5%B7--%E8%BB%A2%E7%AB%A0/umc.cmc.2z50uifhf34c13qcv7xzf9053?showId=umc.cmc.2dietkwrdddpedk32ar757bd5",
+      "evidence": "tv_synopsis"
     }
   ],
   "candidate_episodes": [
@@ -1286,10 +1309,10 @@
       "image": "https://cs1.animestore.docomo.ne.jp/anime/1/12/96/dYyHew/006/3yzIGQ/11296006_1_6.png?1427216400000",
       "sha256": "114f790128af2b9c61dfc26cf6d20b05a364ed1ca8f47c8b817432be37336f9f",
       "view": "右向侧坐",
-      "variant": null,
-      "notes": "右向侧坐，足部未完整显示。左侧对弈，桌沿挡腰，腿部可见。坐姿、暖光，无法确认同装平视站姿。",
+      "variant": "board",
+      "notes": "右向侧坐，足部未完整显示。左侧穿红色上衣，前倾伸手对弈。桌沿挡腰，腿部可见。暖光坐姿，不能补灰紫行旅装侧身。",
       "status": "已验图，时间码待核",
-      "date": "2026-12-19",
+      "date": "2026-12-21",
       "feet_visible": false,
       "full_body": false,
       "preview_sample": null,
@@ -1308,10 +1331,10 @@
       "image": "https://cs1.animestore.docomo.ne.jp/anime/1/12/96/dYyHew/007/7PNNng/11296007_1_6.png?1427216400000",
       "sha256": "061221403027a2180de73797f120f007aafdb95f40e58fdf74b63d2d38b606bd",
       "view": "仰视斜正面",
-      "variant": null,
-      "notes": "仰视斜正面，足部未完整显示。黄昏逆光，灰上衣、深色高领，右肩后有长发，腰以下缺失。",
+      "variant": "journey",
+      "notes": "仰视斜正面，足部未完整显示。黄昏逆光，灰上衣、深色高领，长发向画右扬起，画左一绺红发垂至胸前。仅作行旅装上身参考，腰以下缺失。",
       "status": "已验图，时间码待核",
-      "date": "2026-12-19",
+      "date": "2026-12-21",
       "feet_visible": false,
       "full_body": false,
       "preview_sample": null,
@@ -1528,10 +1551,10 @@
       "image": "https://cs1.animestore.docomo.ne.jp/anime/1/12/96/dYyHew/045/g_CEsw/11296045_1_6.png?1427216400000",
       "sha256": "b12bedf9ed1456cebe6cef5589e658ab3bd8f4e31ec98a1628d17c15e60764be",
       "view": "右向侧面",
-      "variant": null,
-      "notes": "右向侧面，足部未完整显示。左侧红发束起，胸前抱物，非灰紫行旅装全身。",
+      "variant": "waterfall",
+      "notes": "右向侧面，足部未完整显示。瀑布前画左，红发高束，怀抱浅色物件，下摆出画。与第6集行旅装分开。",
       "status": "已验图，时间码待核",
-      "date": "2026-12-19",
+      "date": "2026-12-21",
       "feet_visible": false,
       "full_body": false,
       "preview_sample": null,
@@ -1774,6 +1797,12 @@
       "url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=11296",
       "kind": "知情时点",
       "notes": "篇末已知塙王扶立舒荣的动机。不能据此推定初到异界时已经知情。"
+    },
+    {
+      "source": "TV 第45集 · Apple TV 日本分集简介",
+      "url": "https://tv.apple.com/jp/episode/%E6%9D%B1%E3%81%AE%E6%B5%B7%E7%A5%9E-%E8%A5%BF%E3%81%AE%E6%BB%84%E6%B5%B7--%E8%BB%A2%E7%AB%A0/umc.cmc.2z50uifhf34c13qcv7xzf9053?showId=umc.cmc.2dietkwrdddpedk32ar757bd5",
+      "kind": "TV 转章",
+      "notes": "阳子担忧自己也会因怀疑天而重蹈升纮覆辙。这是她的忧虑，不能据此把两人的行动等同。"
     }
   ]
 }

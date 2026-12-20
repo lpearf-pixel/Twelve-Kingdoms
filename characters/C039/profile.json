@@ -14,6 +14,12 @@
       "frame_ids": [
         "TV01-04"
       ]
+    },
+    {
+      "id": "headband",
+      "title": "第28集 · 额带与围巾",
+      "note": "与蓬莱校服分开，低照度近景不能判断下装。",
+      "frame_ids": []
     }
   ],
   "frames": [
@@ -127,7 +133,7 @@
       "image": "https://cs1.animestore.docomo.ne.jp/anime/1/12/96/dYyHew/028/CZZDZg/11296028_1_6.png?1427216400000",
       "sha256": "002b88c59f00bf6216243462825b7a1cc64a5ecc2394483f940c5eb7666a5ec8",
       "view": "近正面",
-      "variant": null,
+      "variant": "headband",
       "notes": "近正面，足部未完整显示。额头布带，短发、浅色围巾，面部处在阴影中。",
       "status": "已验图，时间码待核",
       "date": "2026-12-19",

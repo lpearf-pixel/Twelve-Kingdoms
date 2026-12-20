@@ -36,6 +36,17 @@
 
 首批 51 人中 30 人已有正片截图。扩展后共 93 个角色，其中 32 个有截图，6 个先查出版资料，55 个有候选集待核正片。包装群像不计入个人截图。每行的图片链接通往该角色的全部镜头。画集页码据[大阪展清单](https://yamadakawaraban.ninja-web.net/TVanimationTwelveKingdomsCharacterBlueprintList_osaka20240502.pdf)对照，供查阅纸本使用。未取得的页图不计入可用视角。
 
+## 蓬山衣饰与转章对谈
+
+|第18集 16:45 · [蓉可](../characters/C025/)|第18集 18:45 · [幼年泰麒](../characters/C021/)|
+|---|---|
+|![蓉可交领与披帛](../assets/stills/ep18/16-45.jpg)|![泰麒背徽](../assets/stills/ep18/18-45.jpg)|
+|深青交领 #419C8D，披帛 #E9E9E9。双臂收在身前，下摆被遮。|后发盖住圆徽上缘。背袍 #29282E，仰拍、腰下出画。不能补回戴时期。|
+
+[19:16](../assets/stills/ep18/19-16.jpg) 另可查泰麒微笑。三幅均为已有画面，取色坐标见[实测表](../data/character-colors.csv)。[姬路小说展目](https://yamadakawaraban.ninja-web.net/event2025_12himeji_Episode_Novel_TwelveKingdoms_Illustration.pdf)列白心版《风之海》上 103 页（51，泰麒、白汕子、醐孙）、下 25 页（54，泰麒、李斋、飞燕、蓉可）和《黄昏之岸》下 177 页（157，玉叶、李斋）。原页未见，不能判断裁脚和配色。
+
+[分集配图](episode-images.md)按人物筛选。阳子第 6 集对弈用 `board`，第 7 集灰紫高领上身用 `journey`。第 45 集阳子和尚隆用 `waterfall`，不归入初敕、冠服或元州往事。骁宗第 19 集披挂用 `hunt`，景麒和六太第 20 集同框用 `ep20`，浅野第 28 集额带用 `headband`。这些配图均无时间码，不计正片截图。
+
 ## 正片取色覆盖
 
 [总色卡](../assets/character-colors.svg)按截图原尺寸记录坐标。以下五人首次有镜头色样。雨夜、窗边与室内的明暗差异保留在样本中，不据此确定日光标准色。
@@ -83,7 +94,7 @@
 
 第 28 集 18:13 同框分取珠晶髻后发亮面和供麒白袖口。阳子行旅裤亮褶取自第 6 集 16:00，初敕额发高光取自第 39 集 20:39。亮面只反映当时受光。
 
-168 个截图取色点中，阳子的剑柄包布来自行旅装 Y0602，束发饰来自初敕 Y3902。珠晶冠饰亮面取自在位 Z2705。供麒 K2802 的青色只用于临时覆布，常服高领另查 K2804。
+176 个截图取色点中，阳子的剑柄包布来自行旅装 Y0602，束发饰来自初敕 Y3902。珠晶冠饰亮面取自在位 Z2705。供麒 K2802 的青色只用于临时覆布，常服高领另查 K2804。
 
 [动画 DVD 封绘](portraits.md#动画-dvd-封绘)覆盖 14 人。斡由与苍猿可核侧脸，阳子行旅装为屈腿持剑，武装为骑乘，均不能补站姿缺口。
 
@@ -136,9 +147,9 @@
 |[**骁宗**](stills.md#骁宗)<br>[![骁宗](../assets/stills/ep18/11-35.jpg)](stills.md#骁宗)<br>18 集 11:35|升山服、军装和王服<br>白发后束，两侧长鬓。青色内领外罩金边深袍。内领在喉下交叠，浅金宽边横过胸前，画右细杆遮住部分领缘。|64、65<br>待补同装全身正侧背核验|
 |[**李斋**](stills.md#李斋)<br>[![李斋](../assets/stills/ep18/20-05.jpg)](stills.md#李斋)<br>18 集 20:05|升山装、骑装与铠甲<br>红棕长发，青领紫衣、金色扣饰与深红腰带。内领灰白，青领外叠斜向滚边，画左锁骨下有两枚圆扣，腰带下缘另有金饰。双脚出画。|66、67<br>待补同装全身正侧背核验|
 |[**白汕子**](stills.md#白汕子)<br>[![白汕子](../assets/stills/ep18/04-04.jpg)](stills.md#白汕子)<br>18 集 04:04|白发、兽身、四足与尾部<br>左侧白色长发，左下可见豹纹兽身，四足未入画|页码待核<br>待补同装全身正侧背核验|
-|[**蓉可**](stills.md#蓉可)<br>[![蓉可](../assets/stills/ep18/11-45.jpg)](stills.md#蓉可)<br>18 集 11:45|双环髻、花饰与披帛<br>右侧双鬓粉花、齐刘海和碧色衣领|页码待核<br>待补同装全身正侧背核验|
+|[**蓉可**](stills.md#蓉可)<br>[![蓉可](../assets/stills/ep18/11-45.jpg)](stills.md#蓉可)<br>18 集 11:45|双环髻、花饰与披帛<br>右侧双鬓粉花、齐刘海和碧色衣领|白心《风之海》下25页（仅展目）<br>待补同装全身正侧背核验|
 |[**祯卫**](stills.md#祯卫)<br>待截图|发髻、衣领与袖型<br>优先查第 11、15、16 集|70a 全身与背面、70b 表情6态（仅展目）<br>待补首张可辨认正片图|
-|[**玉叶**](stills.md#玉叶)<br>待截图|碧霞玄君的冠饰与礼服<br>第 15、17、18、20、21 集|71a、71b<br>[新潮文库《风之海 迷宫之岸》55页，展目49与泰麒、白汕子同图](https://yamadakawaraban.ninja-web.net/event2025_12himeji_Episode_Novel_TwelveKingdoms_Illustration.pdf#page=2)，仅目录<br>待补首张可辨认正片图|
+|[**玉叶**](stills.md#玉叶)<br>待截图|碧霞玄君的冠饰与礼服<br>第 15、17、18、20、21 集|71a、71b，白心《黄昏之岸》下177页（仅展目）<br>[新潮文库《风之海 迷宫之岸》55页，展目49与泰麒、白汕子同图](https://yamadakawaraban.ninja-web.net/event2025_12himeji_Episode_Novel_TwelveKingdoms_Illustration.pdf#page=2)，仅目录<br>待补首张可辨认正片图|
 |[**傲滥**](stills.md#傲滥)<br>[正片](../assets/stills/ep19/11-01.jpg)|兽身轮廓<br>第 19 集 11:01，待查完整兽身|[《青阳之曲》6、7、53 页查页](stills.md#傲滥)<br>泰麒降伏饕餮段，黑暗中一对大红眼与周边小眼。仅作局部参考，不能推断兽身外形。|
 |[**阿选**](stills.md#阿选)<br>[![阿选](https://www.shinchosha.co.jp/12kokuki/img/common/book/124065/pc_book.png)](https://www.shinchosha.co.jp/12kokuki/series/10.html)|出版卷封，肩部可见，鞋未入画|白银卷四<br>待补军装全身与侧背|
 |[**醐孙**](stills.md#醐孙)<br>待截图|锁链与同行者分辨|第 16 至 18 集待核<br>[讲谈社白心版《风之海 迷宫之岸》上卷103页，展目51与泰麒、白汕子同图](https://yamadakawaraban.ninja-web.net/event2025_12himeji_Episode_Novel_TwelveKingdoms_Illustration.pdf#page=2)，仅目录|

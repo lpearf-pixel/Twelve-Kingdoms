@@ -20,6 +20,8 @@
 
 **小说插画 · 树下** `novel_tree`　仅出版插画，页码按展目推定，不对应 TV 服装。　暂无已归类镜头
 
+**第20集 · 与景麒同框** `ep20`　双臂交叠，不套用元州往事的衣装。　暂无已归类镜头
+
 ## 人物关系与发生时点
 
 - [六太](../C031/) → [尚隆](../C030/)　选王 · 雁国往事　[东之海神 西之沧海](https://www.shinchosha.co.jp/12kokuki/series/4.html)
@@ -66,7 +68,7 @@ dアニメストア 第 11 集 · DA11-C031　左向侧面，足部未完整显�
 
 [![dアニメストア 第 20 集 · DA20-C031](https://cs1.animestore.docomo.ne.jp/anime/1/12/96/dYyHew/020/rRSFog/11296020_1_6.png?1427216400000)](https://animestore.docomo.ne.jp/animestore/cd_pc?partId=11296020)
 
-dアニメストア 第 20 集 · DA20-C031　斜正面，足部未完整显示。右侧金发人形，手靠面部，深色衣层和浅色袖口可辨。
+dアニメストア 第 20 集 · DA20-C031　斜正面，足部未完整显示。右侧金发人形，双臂交叠在胸前，深色衣层和浅色袖口可辨。
 
 [![dアニメストア 第 41 集 · DA41-C031](https://cs1.animestore.docomo.ne.jp/anime/1/12/96/dYyHew/041/t9Umow/11296041_1_6.png?1427216400000)](https://animestore.docomo.ne.jp/animestore/cd_pc?partId=11296041)
 

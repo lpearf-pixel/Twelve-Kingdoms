@@ -88,7 +88,7 @@
       "time": "18:45",
       "source": "https://tubitv.com/tv-shows/556882/s01-e18-sea-of-the-wind-shore-of-the-labyrinth-pt-4",
       "view": "幼年背面",
-      "notes": "黑发下露出金色圆徽，深色袖口有细金边。腰以下出画",
+      "notes": "黑发下露出金色圆徽，深色袖口有细金边。腰以下出画。低角度仰拍，后发斜落遮住圆徽上缘，徽内可见放射状瓣纹。不能据此量平视背长。",
       "variant": "child",
       "path": "assets/stills/ep18/18-45.jpg",
       "url": "https://raw.githubusercontent.com/lpearf-pixel/Twelve-Kingdoms/main/assets/stills/ep18/18-45.jpg",
@@ -100,7 +100,7 @@
       "time": "19:16",
       "source": "https://tubitv.com/tv-shows/556882/s01-e18-sea-of-the-wind-shore-of-the-labyrinth-pt-4",
       "view": "幼年偏正面",
-      "notes": "黑发中分，眼睛和嘴角可作微笑参考",
+      "notes": "黑发中分，眼睛和嘴角可作微笑参考。眉峰舒展，嘴角略上扬，额顶、下身出画。画右只有浅青衣袖和披帛局部，不凭衣色认人。",
       "variant": "child",
       "path": "assets/stills/ep18/19-16.jpg",
       "url": "https://raw.githubusercontent.com/lpearf-pixel/Twelve-Kingdoms/main/assets/stills/ep18/19-16.jpg",
@@ -161,6 +161,42 @@
         304
       ],
       "frame": "TV18-14"
+    },
+    {
+      "part": "幼年背袍",
+      "hex": "#29282E",
+      "xy": [
+        262,
+        273
+      ],
+      "frame": "TV18-14"
+    },
+    {
+      "part": "幼年发亮部",
+      "hex": "#596267",
+      "xy": [
+        283,
+        115
+      ],
+      "frame": "TV18-14"
+    },
+    {
+      "part": "幼年颊部",
+      "hex": "#E9C4B1",
+      "xy": [
+        393,
+        233
+      ],
+      "frame": "TV18-15"
+    },
+    {
+      "part": "幼年鬓发",
+      "hex": "#212123",
+      "xy": [
+        466,
+        223
+      ],
+      "frame": "TV18-15"
     }
   ],
   "publications": [
@@ -435,6 +471,17 @@
       "source": "分集配音资料 · 要の弟 卓",
       "url": "https://www.mau2.com/anime/juunikokuki/casts?page=2",
       "evidence": "cast_credit"
+    },
+    {
+      "subject": "C021",
+      "object": "C022",
+      "subject_name": "泰麒",
+      "object_name": "骁宗",
+      "relation": "选为戴王",
+      "period": "TV 第20集，授天敕之前已经选定。泰麒仍担心自己误判，不能据此认定骁宗遭受天罚。",
+      "source": "TV 第20集 · Apple TV 日本分集简介",
+      "url": "https://tv.apple.com/jp/episode/%E9%A2%A8%E3%81%AE%E6%B5%B7-%E8%BF%B7%E5%AE%AE%E3%81%AE%E5%B2%B8--%E7%B5%82%E7%AB%A0/umc.cmc.6s4959vyngfrtenaae5y20kl6?showId=umc.cmc.2dietkwrdddpedk32ar757bd5",
+      "evidence": "tv_synopsis"
     }
   ],
   "candidate_episodes": [
@@ -447,7 +494,7 @@
     20,
     21
   ],
-  "artbook_pages": "高里要60、61，幼年62、63，白银卷1封面（青阳之曲 28），DVD 封绘 10，DVD 封绘 11，DVD 封绘 12，魔性の子封面（青阳之曲 6），《風の海 迷宮の岸》147页（出版局部），《黄昏の岸 暁の天》43页（出版局部），初版《魔性之子》久远之庭5（已核封面），黄昏卷封（青阳之曲26，已核出版社图）",
+  "artbook_pages": "高里要60、61，幼年62、63，白银卷1封面（青阳之曲 28），DVD 封绘 10，DVD 封绘 11，DVD 封绘 12，魔性の子封面（青阳之曲 6），《風の海 迷宮の岸》147页（出版局部），《黄昏の岸 暁の天》43页（出版局部），初版《魔性之子》久远之庭5（已核封面），黄昏卷封（青阳之曲26，已核出版社图），白心《风之海》上103页（51）、下25页（54），仅展目",
   "turnaround": "未核齐",
   "missing": "蓬山左侧衣层可见，缺同装平视含鞋三面及回戴独立依据",
   "production_ready": false,
