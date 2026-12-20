@@ -313,6 +313,35 @@
         261
       ],
       "supplemental_view": false
+    },
+    {
+      "id": "UN44-C035",
+      "episode": 44,
+      "time": null,
+      "source": "https://video.unext.jp/episode/SID0002220/ED00004780",
+      "image": "https://imgc.nxtv.jp/img/info/eps/00004/ED00004780.png?f=jpg&q=H&p=W320",
+      "sha256": "d33600c4a29f37ccd7771bdb07bc7aa4d673f98fb7a6fed0039f92d1a801f4a6",
+      "view": "近正面",
+      "variant": "youth",
+      "notes": "近正面。画右，束发、白翻领、浅色宽袖、褐色外层和深色腰结可辨。手握栏杆，腿脚出画。",
+      "status": "已验图，时间码待核",
+      "date": "2026-12-21",
+      "feet_visible": false,
+      "full_body": false,
+      "preview_sample": {
+        "part": "外衣",
+        "xy": [
+          198,
+          108
+        ],
+        "hex": "#564B35"
+      },
+      "provider": "U-NEXT",
+      "size": [
+        320,
+        180
+      ],
+      "supplemental_view": false
     }
   ],
   "design_references": [

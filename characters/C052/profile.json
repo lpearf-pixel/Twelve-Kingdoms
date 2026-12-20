@@ -152,6 +152,35 @@
         261
       ],
       "supplemental_view": false
+    },
+    {
+      "id": "UN44-C052",
+      "episode": 44,
+      "time": null,
+      "source": "https://video.unext.jp/episode/SID0002220/ED00004780",
+      "image": "https://imgc.nxtv.jp/img/info/eps/00004/ED00004780.png?f=jpg&q=H&p=W320",
+      "sha256": "d33600c4a29f37ccd7771bdb07bc7aa4d673f98fb7a6fed0039f92d1a801f4a6",
+      "view": "隔栏斜面",
+      "variant": "yuan",
+      "notes": "隔栏斜面。画左，红色长耳与浅色斑点可辨，面部被栏杆分割，躯干隐在暗处，四足不清。",
+      "status": "已验图，时间码待核",
+      "date": "2026-12-21",
+      "feet_visible": false,
+      "full_body": false,
+      "preview_sample": {
+        "part": "耳部",
+        "xy": [
+          106,
+          66
+        ],
+        "hex": "#502723"
+      },
+      "provider": "U-NEXT",
+      "size": [
+        320,
+        180
+      ],
+      "supplemental_view": false
     }
   ]
 }

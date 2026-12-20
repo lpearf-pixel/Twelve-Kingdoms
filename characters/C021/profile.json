@@ -744,6 +744,35 @@
         261
       ],
       "supplemental_view": false
+    },
+    {
+      "id": "UN18-C021",
+      "episode": 18,
+      "time": null,
+      "source": "https://video.unext.jp/episode/SID0002220/ED00004754",
+      "image": "https://imgc.nxtv.jp/img/info/eps/00004/ED00004754.png?f=jpg&q=H&p=W320",
+      "sha256": "5503d2183f4a7f1ce4e1857cab4804b40425d859144b27dcb0380cef7cfd2a1d",
+      "view": "俯视斜背",
+      "variant": "child",
+      "notes": "俯视斜背。幼年人形，黑发散在肩背，深紫宽袖向两侧展开。背部金色圆纹内有花瓣状图案，腰以下出画。",
+      "status": "已验图，时间码待核",
+      "date": "2026-12-21",
+      "feet_visible": false,
+      "full_body": false,
+      "preview_sample": {
+        "part": "背部圆纹底色",
+        "xy": [
+          93,
+          123
+        ],
+        "hex": "#947A2E"
+      },
+      "provider": "U-NEXT",
+      "size": [
+        320,
+        180
+      ],
+      "supplemental_view": false
     }
   ],
   "design_references": [

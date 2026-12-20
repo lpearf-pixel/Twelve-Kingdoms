@@ -36,7 +36,7 @@
 
 第 6 集 · 阳子行旅装与鼠形乐俊。侧面局部，腿脚未入画。
 
-[89 张分集配图，涉及 25 人、116 条人物标注（含 1 条补充视野）](episode-images.md)。外链配图单列，不计作带时间码截图或三视图验收。
+[93 张分集配图，涉及 25 人、121 条人物标注（含 1 条补充视野）](episode-images.md)。外链配图单列，不计作带时间码截图或三视图验收。
 
 [人物模型资产总览](character-assets.md) · [实测取色](../data/character-colors.csv)
 
@@ -57,6 +57,10 @@
 [中岛阳子](#中岛阳子) · [景麒](#景麒) · [乐俊](#乐俊) · [大木铃](#大木铃) · [祥琼](#祥琼) · [清秀](#清秀) · [远甫](#远甫) · [浩瀚](#浩瀚) · [桓魋](#桓魋) · [虎啸](#虎啸) · [夕晖](#夕晖) · [兰玉](#兰玉) · [桂桂](#桂桂) · [升纮](#升纮) · [呀峰](#呀峰) · [靖共](#靖共) · [舒觉](#舒觉) · [舒荣](#舒荣) · [柴望](#柴望) · [迅雷](#迅雷) · [劳蕃生](#劳蕃生) · [革牛](#革牛) · [凯之](#凯之)
 
 ### 中岛阳子
+
+[![U-NEXT 第14集](https://imgc.nxtv.jp/img/info/eps/00004/ED00004750.png?f=jpg&q=H&p=W320)](https://video.unext.jp/episode/SID0002220/ED00004750)
+
+分集配图 · 时间码待核 · UN14-C001 中岛阳子 · 正面头肩。红发向上束起，眉间收紧，嘴微张，深色内领外叠浅衣。头顶和胸以下出画，未见鞋，暂不归入行旅或朝服。 额发亮部 142,27 取样 #BA879E。
 
 [![U-NEXT 第25集](https://imgc.nxtv.jp/img/info/eps/00004/ED00004761.png?f=avif&q=M&p=W320)](https://video.unext.jp/episode/SID0002220/ED00004761)
 
@@ -432,6 +436,10 @@
 
 ### 泰麒
 
+[![U-NEXT 第18集](https://imgc.nxtv.jp/img/info/eps/00004/ED00004754.png?f=jpg&q=H&p=W320)](https://video.unext.jp/episode/SID0002220/ED00004754)
+
+分集配图 · 时间码待核 · UN18-C021 泰麒 · 俯视斜背。幼年人形，黑发散在肩背，深紫宽袖向两侧展开。背部金色圆纹内有花瓣状图案，腰以下出画。 背部圆纹底色 93,123 取样 #947A2E。
+
 [BOOK1V1991-C021 初版出版色](portraits.md#魔性之子初版对照) · 不计正片。
 
 [<img src="https://www.shinchosha.co.jp/12kokuki/img/log/20140314.png" width="160" alt="BOOK9P43-C021">](https://www.shinchosha.co.jp/12kokuki/log/63.html) [BOOK9P43-C021 · 新潮文库43页，姬路展目145，《青阳之曲》85页](portraits.md#幼年泰麒的两处出版插画) · 画左朝右上方仰视，短发、交领，张口抬手，腰以下及脚裁切。 黑白出版局部，颜色待定。
@@ -667,6 +675,10 @@ BOOK10V4-C029 · 白銀の墟 玄の月（四） · 出版色。向画面右侧�
 
 ### 更夜
 
+[![U-NEXT 第44集](https://imgc.nxtv.jp/img/info/eps/00004/ED00004780.png?f=jpg&q=H&p=W320)](https://video.unext.jp/episode/SID0002220/ED00004780)
+
+分集配图 · 时间码待核 · UN44-C035 更夜 · 近正面。画右，束发、白翻领、浅色宽袖、褐色外层和深色腰结可辨。手握栏杆，腿脚出画。 外衣 198,108 取样 #564B35。
+
 [![第 17 集](https://is1-ssl.mzstatic.com/image/thumb/Q3dpNC2kSZvbMBAdMrsQkw/340x261KF.TVALC02.webp?color=969085&style=l)](https://tv.apple.com/jp/episode/%E9%A2%A8%E3%81%AE%E6%B5%B7-%E8%BF%B7%E5%AE%AE%E3%81%AE%E5%B2%B8--%E4%B8%89%E7%AB%A0/umc.cmc.4anx44yz8pwp8nf2jbanzoq4o?showId=umc.cmc.2dietkwrdddpedk32ar757bd5)
 
 [AT17-C035](../characters/C035/) · 正面。左侧浅色兜帽与层叠围布，颊侧有短发，肩下宽披布。 配图下缘模糊，未见完整足部。时间码待核。
@@ -706,6 +718,10 @@ DVD020-C036 · DVD 封绘，出版色。动画设定画集 20 页，姬路展目
 待截图，先查第 42 集与六太同囚段，再查第 11、41 集。[分集简介](https://filmarks.com/animes/324/486)只定位情节。
 
 ### 天犬
+
+[![U-NEXT 第44集](https://imgc.nxtv.jp/img/info/eps/00004/ED00004780.png?f=jpg&q=H&p=W320)](https://video.unext.jp/episode/SID0002220/ED00004780)
+
+分集配图 · 时间码待核 · UN44-C052 天犬 · 隔栏斜面。画左，红色长耳与浅色斑点可辨，面部被栏杆分割，躯干隐在暗处，四足不清。 耳部 106,66 取样 #502723。
 
 [![第 17 集](https://is1-ssl.mzstatic.com/image/thumb/Q3dpNC2kSZvbMBAdMrsQkw/340x261KF.TVALC02.webp?color=969085&style=l)](https://tv.apple.com/jp/episode/%E9%A2%A8%E3%81%AE%E6%B5%B7-%E8%BF%B7%E5%AE%AE%E3%81%AE%E5%B2%B8--%E4%B8%89%E7%AB%A0/umc.cmc.4anx44yz8pwp8nf2jbanzoq4o?showId=umc.cmc.2dietkwrdddpedk32ar757bd5)
 
@@ -779,6 +795,10 @@ DVD020-C036 · DVD 封绘，出版色。动画设定画集 20 页，姬路展目
 [杉本优香](#杉本优香) · [浅野郁也](#浅野郁也) · [广濑](#广濑) · [渡边老师](#渡边老师) · [中岛正志](#中岛正志) · [中岛律子](#中岛律子) · [高里卓](#高里卓) · [生田老师](#生田老师)
 
 ### 杉本优香
+
+[![U-NEXT 第12集](https://imgc.nxtv.jp/img/info/eps/00004/ED00004748.png?f=jpg&q=H&p=W320)](https://video.unext.jp/episode/SID0002220/ED00004748)
+
+分集配图 · 时间码待核 · UN12-C038 杉本优香 · 左向侧脸。短黑发贴颊，侧目，唇微张，褐色高领只露一角，肩以下及脚出画。 耳前短发 233,108 取样 #14100F。
 
 [![UN09-C038](https://imgc.nxtv.jp/img/info/eps/00004/ED00004745.png?p=W700&q=L&f=webp)](https://www.video.unext.jp/title/SID0002220)
 

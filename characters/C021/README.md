@@ -120,6 +120,10 @@ Apple TV 日本 第 16 集 · AT16-C021　左向低头。右下黑发与侧脸�
 
 Apple TV 日本 第 18 集 · AT18-C021　左向侧身。中间伸手，黑发垂肩，深色宽袖、浅色褶边。足部不清。 配图下缘模糊，未见完整足部。 配图取色 外衣 `#27232D` [219, 103]
 
+[![U-NEXT 第 18 集 · UN18-C021](https://imgc.nxtv.jp/img/info/eps/00004/ED00004754.png?f=jpg&q=H&p=W320)](https://video.unext.jp/episode/SID0002220/ED00004754)
+
+U-NEXT 第 18 集 · UN18-C021　俯视斜背。幼年人形，黑发散在肩背，深紫宽袖向两侧展开。背部金色圆纹内有花瓣状图案，腰以下出画。 配图取色 背部圆纹底色 `#947A2E` [93, 123]
+
 ## [第三方造型参考](../../docs/design-references.md) · 原稿及官方颜色待核
 
 [![AC14529 · 正面 · 见鞋 · 项目已采纳（student）](https://ami.animecharactersdatabase.com/images/TwelveKingdoms/Kaname_Takasato_thumb.jpg)](https://www.animecharactersdatabase.com/characters.php?id=14529)

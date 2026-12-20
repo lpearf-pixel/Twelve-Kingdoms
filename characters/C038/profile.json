@@ -269,6 +269,35 @@
         675
       ],
       "supplemental_view": false
+    },
+    {
+      "id": "UN12-C038",
+      "episode": 12,
+      "time": null,
+      "source": "https://video.unext.jp/episode/SID0002220/ED00004748",
+      "image": "https://imgc.nxtv.jp/img/info/eps/00004/ED00004748.png?f=jpg&q=H&p=W320",
+      "sha256": "0929267aa7244e40eb77ef6777f407e8091aad82c36826efa3a87ddbcb069dc5",
+      "view": "左向侧脸",
+      "variant": null,
+      "notes": "左向侧脸。短黑发贴颊，侧目，唇微张，褐色高领只露一角，肩以下及脚出画。",
+      "status": "已验图，时间码待核",
+      "date": "2026-12-21",
+      "feet_visible": false,
+      "full_body": false,
+      "preview_sample": {
+        "part": "耳前短发",
+        "xy": [
+          233,
+          108
+        ],
+        "hex": "#14100F"
+      },
+      "provider": "U-NEXT",
+      "size": [
+        320,
+        180
+      ],
+      "supplemental_view": false
     }
   ],
   "design_references": [

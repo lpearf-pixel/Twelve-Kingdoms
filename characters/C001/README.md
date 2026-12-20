@@ -282,6 +282,10 @@ Apple TV 日本 第 38 集 · AT38-C001　左向侧面。左后方红发，眉�
 
 U-NEXT 第 25 集 · UN25-C001　斜正面坐姿。左侧高冠、红发、黑金交领与红腰带，白色褶层垂至膝下。前缘挡住足部，不能作站姿。 配图取色 红腰带 `#A14D3D` [118, 86]
 
+[![U-NEXT 第 14 集 · UN14-C001](https://imgc.nxtv.jp/img/info/eps/00004/ED00004750.png?f=jpg&q=H&p=W320)](https://video.unext.jp/episode/SID0002220/ED00004750)
+
+U-NEXT 第 14 集 · UN14-C001　正面头肩。红发向上束起，眉间收紧，嘴微张，深色内领外叠浅衣。头顶和胸以下出画，未见鞋，暂不归入行旅或朝服。 配图取色 额发亮部 `#BA879E` [142, 27]
+
 ## [第三方造型参考](../../docs/design-references.md) · 原稿及官方颜色待核
 
 [![AC14552 · 正面 · 见鞋 · 项目已采纳（school）](https://ami.animecharactersdatabase.com/images/TwelveKingdoms/Youko_Nakajima_thumb.jpg)](https://www.animecharactersdatabase.com/characters.php?id=14552)

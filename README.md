@@ -1,5 +1,7 @@
 # 十二国记｜原著与动画补完研究
 
+[泰麒背纹与更夜隔栏同框](docs/episode-images.md#泰麒背纹与更夜隔栏同框) · 第 18 集可查幼年泰麒背部圆纹，第 44 集更夜和天犬分列。阳子、杉本补表情，均未计入全身图。
+
 [珠晶宫装与景麒兽形](docs/episode-images.md#珠晶宫装与景麒兽形) · 第 27 集仰视可对照珠晶腰结、垂带与袖口，鞋未入画，限在位期。第 25 集阳子戴冠坐姿与初敕站姿分查。
 
 [更夜与元州往事](docs/character-assets.md#更夜与元州往事) · 更夜幼年与青年分开取色。骊媚、斡由、悧角仍缺首张正片截图。
@@ -52,7 +54,7 @@
 |---|---|
 |[![第 17 集](https://is1-ssl.mzstatic.com/image/thumb/Q3dpNC2kSZvbMBAdMrsQkw/340x261KF.TVALC02.webp?color=969085&style=l)](https://tv.apple.com/jp/episode/%E9%A2%A8%E3%81%AE%E6%B5%B7-%E8%BF%B7%E5%AE%AE%E3%81%AE%E5%B2%B8--%E4%B8%89%E7%AB%A0/umc.cmc.4anx44yz8pwp8nf2jbanzoq4o?showId=umc.cmc.2dietkwrdddpedk32ar757bd5)|[![第 18 集](https://is1-ssl.mzstatic.com/image/thumb/jninUW9UaKRoaRLxAgwcIA/340x261KF.TVALC02.webp?color=356B52&style=l)](https://tv.apple.com/jp/episode/%E9%A2%A8%E3%81%AE%E6%B5%B7-%E8%BF%B7%E5%AE%AE%E3%81%AE%E5%B2%B8--%E5%9B%9B%E7%AB%A0/umc.cmc.5khuhsnm2tvtc7fkvay8asqjp?showId=umc.cmc.2dietkwrdddpedk32ar757bd5)|
 
-[89 张分集配图，涉及 25 人、116 条人物标注（含 1 条补充视野）](docs/episode-images.md)。外链配图单列，不计作带时间码截图或三视图验收。
+[93 张分集配图，涉及 25 人、121 条人物标注（含 1 条补充视野）](docs/episode-images.md)。外链配图单列，不计作带时间码截图或三视图验收。
 
 |芥瑚与阳子 · 第 2 集|塙麟 · 第 5 集|阳子武装站姿 · 第 36 集|
 |---|---|---|

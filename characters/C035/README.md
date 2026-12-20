@@ -64,6 +64,10 @@ Apple TV 日本 第 16 集 · AT16-C035　右向侧面。左侧浅褐兜帽连�
 
 Apple TV 日本 第 17 集 · AT17-C035　正面。左侧浅色兜帽与层叠围布，颊侧有短发，肩下宽披布。 配图下缘模糊，未见完整足部。 配图取色 披布 `#A9A297` [88, 111]
 
+[![U-NEXT 第 44 集 · UN44-C035](https://imgc.nxtv.jp/img/info/eps/00004/ED00004780.png?f=jpg&q=H&p=W320)](https://video.unext.jp/episode/SID0002220/ED00004780)
+
+U-NEXT 第 44 集 · UN44-C035　近正面。画右，束发、白翻领、浅色宽袖、褐色外层和深色腰结可辨。手握栏杆，腿脚出画。 配图取色 外衣 `#564B35` [198, 108]
+
 ## [第三方造型参考](../../docs/design-references.md) · 原稿及官方颜色待核
 
 [![AC14544 · 近正面 · 见鞋](https://ami.animecharactersdatabase.com/images/TwelveKingdoms/Shinroushinkun_thumb.jpg)](https://www.animecharactersdatabase.com/characters.php?id=14544)

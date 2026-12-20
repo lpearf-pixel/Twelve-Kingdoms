@@ -1,5 +1,11 @@
 # 造型确认记录
 
+## 高里宅门前背影待核
+
+[![UN20 门前背影](https://imgc.nxtv.jp/img/info/eps/00004/ED00004756.png?f=jpg&q=H&p=W320)](https://video.unext.jp/episode/SID0002220/ED00004756)
+
+UN20 · U-NEXT 第 20 集。白短袖、灰裤，腿脚被裁。门牌只能确认地点，[本集配音表](https://www.mau2.com/anime/juunikokuki/ep/20)同时列高里要与卓。缺正脸或连续镜头，暂不归人、不取色、不计数。
+
 ## 黄昏之岸位置待核
 
 <a href="https://www.shinchosha.co.jp/12kokuki/log/62.html"><img src="https://www.shinchosha.co.jp/12kokuki/img/log/20140227_1.png" width="339" alt="黄昏之岸卷封上部"><br><img src="https://www.shinchosha.co.jp/12kokuki/img/log/20140227_2.png" width="339" alt="黄昏之岸卷封下部"></a>

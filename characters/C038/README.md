@@ -62,6 +62,10 @@ dアニメストア 第 12 集 · DA12-C038　右向斜面，足部未完整显�
 
 U-NEXT 第 9 集 · UN09-C038　左向斜面。右侧短黑发，眉头收紧，回首露红褐高领和肩带。左缘另有人物，腰脚出画。 配图取色 衣领 `#5B413A` [735, 600]
 
+[![U-NEXT 第 12 集 · UN12-C038](https://imgc.nxtv.jp/img/info/eps/00004/ED00004748.png?f=jpg&q=H&p=W320)](https://video.unext.jp/episode/SID0002220/ED00004748)
+
+U-NEXT 第 12 集 · UN12-C038　左向侧脸。短黑发贴颊，侧目，唇微张，褐色高领只露一角，肩以下及脚出画。 配图取色 耳前短发 `#14100F` [233, 108]
+
 ## [第三方造型参考](../../docs/design-references.md) · 原稿及官方颜色待核
 
 [![AC14553 · 斜正 · 见鞋](https://ami.animecharactersdatabase.com/images/TwelveKingdoms/Yuka_Sugimoto_thumb.jpg)](https://www.animecharactersdatabase.com/characters.php?id=14553)
