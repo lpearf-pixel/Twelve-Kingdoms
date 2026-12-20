@@ -56,6 +56,7 @@ for number in (39,43):
     sources[f'D{number}'] = (f'TV 第{number}集 · d动画商城剧情简介',
         f'https://animestore.docomo.ne.jp/animestore/ci_pc?workId=11296&partId=11296{number:03}')
 sources.update(data.get('tv_sources', {}))
+sources.update(data.get('credit_sources', {}))
 edges = []
 for a, b, label, period, key in data['edges']:
     title, url = sources[key]
@@ -209,7 +210,7 @@ for name, group, alt, role, focus, episodes, *_ in people:
     else:
         md.append('人物关系待核，空表不代表没有交集。')
     if knowledge:
-        md.append('## 当时所知与行动')
+        md.append('## 配音与辨认线索' if all(item['kind'] == 'TV 配音定位' for item in knowledge) else '## 当时所知与行动')
         for item in knowledge:
             md.append(f"**{item['kind']}** · [{item['source']}]({item['url']})　{item['notes']}")
     if palette:

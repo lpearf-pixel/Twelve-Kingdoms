@@ -38,5 +38,22 @@
   "artbook_pages": "59 母女全身及表情共四态（展目）",
   "turnaround": "未核齐",
   "missing": "首张可辨认正片图",
-  "production_ready": false
+  "production_ready": false,
+  "review_candidates": [
+    {
+      "id": "R065",
+      "source": "https://renote.net/articles/9630/page/3",
+      "image": "https://renote.net/files/blobs/proxy/eyJfcmFpbHMiOnsiZGF0YSI6MTAxMzcwLCJwdXIiOiJibG9iX2lkIn19--596a2010aee6dac8b46246c66fb36d8066eea62e/5ed2dc77846c2d9fd699f9c5e66efbbe.png",
+      "work": "RENOTE 第3页，标注来自 NeoApo",
+      "notes": "已有待核页外链，本轮未重新加载图像。",
+      "status": "未采纳，集号、时间码与时期待核",
+      "date": "2026-12-20",
+      "review_question": "双髻、额饰及红衣是否对应卖糖少女？需排除同名的碧霞玄君。",
+      "project_approved": false,
+      "evidence": "third_party",
+      "variant": null,
+      "episode": null,
+      "time": null
+    }
+  ]
 }

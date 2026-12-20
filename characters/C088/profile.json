@@ -1,0 +1,32 @@
+{
+  "schema": 1,
+  "id": "C088",
+  "name": "劳蕃生",
+  "aliases": [
+    "労蕃生",
+    "勞蕃生"
+  ],
+  "group": "庆国及庆国相关人物",
+  "role": "庆国篇，配音署名労蕃生",
+  "focus": "发型、外衣及携带物",
+  "variants": [],
+  "frames": [],
+  "colors": [],
+  "publications": [],
+  "relations": [],
+  "candidate_episodes": [
+    30
+  ],
+  "artbook_pages": "",
+  "turnaround": "未核齐",
+  "missing": "首张可辨认正片图",
+  "production_ready": false,
+  "knowledge_notes": [
+    {
+      "source": "第 30 集配音表",
+      "url": "https://www.mau2.com/anime/juunikokuki/casts?page=3",
+      "kind": "TV 配音定位",
+      "notes": "労蕃生 · 斉藤次郎。第35集仅署労且声优相同，待称呼或连续场景确认，暂不合并。"
+    }
+  ]
+}

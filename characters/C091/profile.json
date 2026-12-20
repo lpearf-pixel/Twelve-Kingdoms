@@ -1,0 +1,31 @@
+{
+  "schema": 1,
+  "id": "C091",
+  "name": "小庸",
+  "aliases": [
+    "しょうよう"
+  ],
+  "group": "其他国家与使令",
+  "role": "芳国相关，配音署名小庸",
+  "focus": "冠帽、发须与官服",
+  "variants": [],
+  "frames": [],
+  "colors": [],
+  "publications": [],
+  "relations": [],
+  "candidate_episodes": [
+    40
+  ],
+  "artbook_pages": "",
+  "turnaround": "未核齐",
+  "missing": "首张可辨认正片图",
+  "production_ready": false,
+  "knowledge_notes": [
+    {
+      "source": "第 40 集配音表",
+      "url": "https://www.mau2.com/anime/juunikokuki/ep/40",
+      "kind": "TV 配音定位",
+      "notes": "しょうよう · 子安武人。与景麒同声优。未确认画中人物前，不把月溪、桓魋同框的右侧人物改名。"
+    }
+  ]
+}

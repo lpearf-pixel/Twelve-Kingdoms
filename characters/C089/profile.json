@@ -1,0 +1,31 @@
+{
+  "schema": 1,
+  "id": "C089",
+  "name": "革牛",
+  "aliases": [],
+  "group": "庆国及庆国相关人物",
+  "role": "庆国篇，配音署名革牛",
+  "focus": "体态、服饰与同框位置",
+  "variants": [],
+  "frames": [],
+  "colors": [],
+  "publications": [],
+  "relations": [],
+  "candidate_episodes": [
+    32,
+    37,
+    38
+  ],
+  "artbook_pages": "",
+  "turnaround": "未核齐",
+  "missing": "首张可辨认正片图",
+  "production_ready": false,
+  "knowledge_notes": [
+    {
+      "source": "第 32、37、38 集配音表",
+      "url": "https://www.mau2.com/anime/juunikokuki/casts?page=3",
+      "kind": "TV 配音定位",
+      "notes": "革牛 · 室園丈裕。第39集州师将军虽为相同声优，不能据此认定是革牛。"
+    }
+  ]
+}

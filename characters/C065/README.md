@@ -12,4 +12,12 @@
 
 - [微真](../C066/) → [卖糖玉叶](../C065/)　母亲 · TV 旅艺人一行，展目列母女，非蓬山碧霞玄君　[动画原案大阪展目 59 页](https://yamadakawaraban.ninja-web.net/TVanimationTwelveKingdomsCharacterBlueprintList_osaka20240502.pdf#page=1)
 
+## 待核图片
+
+[逐张确认](../../docs/design-review.md) · 未采纳，不用于制作或取色。
+
+[![R065 卖糖玉叶](https://renote.net/files/blobs/proxy/eyJfcmFpbHMiOnsiZGF0YSI6MTAxMzcwLCJwdXIiOiJibG9iX2lkIn19--596a2010aee6dac8b46246c66fb36d8066eea62e/5ed2dc77846c2d9fd699f9c5e66efbbe.png)](https://renote.net/articles/9630/page/3)
+
+R065 · RENOTE 第3页，标注来自 NeoApo · 未采纳，集号、时间码与时期待核。已有待核页外链，本轮未重新加载图像。 双髻、额饰及红衣是否对应卖糖少女？需排除同名的碧霞玄君。
+
 候选集号　3 5 7 8 27 28

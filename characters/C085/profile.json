@@ -1,0 +1,33 @@
+{
+  "schema": 1,
+  "id": "C085",
+  "name": "岩赵",
+  "aliases": [
+    "巌趙",
+    "巖趙",
+    "岩趙"
+  ],
+  "group": "戴国与蓬山",
+  "role": "戴国相关，配音署名巌趙",
+  "focus": "发须、领缘和全身站姿",
+  "variants": [],
+  "frames": [],
+  "colors": [],
+  "publications": [],
+  "relations": [],
+  "candidate_episodes": [
+    19
+  ],
+  "artbook_pages": "",
+  "turnaround": "未核齐",
+  "missing": "首张可辨认正片图",
+  "production_ready": false,
+  "knowledge_notes": [
+    {
+      "source": "第 19 集配音表",
+      "url": "https://www.mau2.com/anime/juunikokuki/casts?page=2",
+      "kind": "TV 配音定位",
+      "notes": "巌趙 · 立木文彦。先核蓬山段称呼，不套用后期戴国军职与衣甲。"
+    }
+  ]
+}

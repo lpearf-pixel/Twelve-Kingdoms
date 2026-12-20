@@ -88,6 +88,8 @@ R056B · [RENOTE 图注](https://renote.net/articles/9630/page/2) · 暗红背�
 
 ## 旅艺人母女待核
 
+R065、R066、R067 已同步到[卖糖玉叶](../characters/C065/)、[微真](../characters/C066/)和[黄铁](../characters/C067/)的待核栏。外链本轮未能重新加载，均保持未采纳。
+
 [RENOTE 人物条目](https://renote.net/articles/9630/page/3) 标注图片来自 NeoApo。以下两图没有正片时间码，仅供辨认，不进已采纳造型、配色或截图统计。
 
 |候选编号|来源缩略图|待核内容|

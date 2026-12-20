@@ -38,8 +38,8 @@ class ServiceTests(unittest.TestCase):
             self.assertEqual(task["status"], "SUCCESS")
             self.assertTrue(task["result_path"].endswith(f"visual-gaps-{task_id}.json"))
             report = json.loads(Path(task["result_path"]).read_text())
-            self.assertEqual(report["roster_count"], 83)
-            self.assertEqual(report["missing_count"], 51)
+            self.assertEqual(report["roster_count"], 91)
+            self.assertEqual(report["missing_count"], 59)
 
     def test_daily_discovery_is_idempotent_for_gap_reports(self):
         with tempfile.TemporaryDirectory() as temp:

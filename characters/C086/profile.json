@@ -1,0 +1,31 @@
+{
+  "schema": 1,
+  "id": "C086",
+  "name": "少春",
+  "aliases": [
+    "しょうしゅん"
+  ],
+  "group": "戴国与蓬山",
+  "role": "蓬山女仙，六太回忆相关",
+  "focus": "女仙发式、衣袖与六太同框",
+  "variants": [],
+  "frames": [],
+  "colors": [],
+  "publications": [],
+  "relations": [],
+  "candidate_episodes": [
+    11
+  ],
+  "artbook_pages": "",
+  "turnaround": "未核齐",
+  "missing": "首张可辨认正片图",
+  "production_ready": false,
+  "knowledge_notes": [
+    {
+      "source": "第 11 集配音表",
+      "url": "https://www.mau2.com/anime/juunikokuki/casts",
+      "kind": "TV 配音定位",
+      "notes": "しょうしゅん · 釘宮理恵。与泰麒同声优，不能把声音相似当作同一人物。"
+    }
+  ]
+}

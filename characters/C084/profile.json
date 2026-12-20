@@ -1,0 +1,33 @@
+{
+  "schema": 1,
+  "id": "C084",
+  "name": "吕迫",
+  "aliases": [
+    "呂迫",
+    "ろはく"
+  ],
+  "group": "戴国与蓬山",
+  "role": "升山者，配音署名呂迫",
+  "focus": "进香时服装、发式和鞋履",
+  "variants": [],
+  "frames": [],
+  "colors": [],
+  "publications": [],
+  "relations": [],
+  "candidate_episodes": [
+    18,
+    19
+  ],
+  "artbook_pages": "",
+  "turnaround": "未核齐",
+  "missing": "首张可辨认正片图",
+  "production_ready": false,
+  "knowledge_notes": [
+    {
+      "source": "第 18、19 集配音表",
+      "url": "https://www.mau2.com/anime/juunikokuki/casts?page=2",
+      "kind": "TV 配音定位",
+      "notes": "呂迫 · 島香裕。第18集另列醐孙，不把持链者或同行者归作吕迫。"
+    }
+  ]
+}

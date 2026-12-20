@@ -12,4 +12,12 @@
 
 - [微真](../C066/) → [卖糖玉叶](../C065/)　母亲 · TV 旅艺人一行，展目列母女，非蓬山碧霞玄君　[动画原案大阪展目 59 页](https://yamadakawaraban.ninja-web.net/TVanimationTwelveKingdomsCharacterBlueprintList_osaka20240502.pdf#page=1)
 
+## 待核图片
+
+[逐张确认](../../docs/design-review.md) · 未采纳，不用于制作或取色。
+
+[![R066 微真](https://renote.net/files/blobs/proxy/eyJfcmFpbHMiOnsiZGF0YSI6MTIwMDI2LCJwdXIiOiJibG9iX2lkIn19--09907630080446cd610ad533ba843f2784d83b5f/3431167ddf627ee36e6f970ec9d31baf.png)](https://renote.net/articles/9630/page/3)
+
+R066 · RENOTE 第3页，标注来自 NeoApo · 未采纳，集号、时间码与时期待核。已有待核页外链，本轮未重新加载图像。 盘髻、浅色衣领的女性是否为微真？缺母女同框或场景标记。
+
 候选集号　5 7 8 27 28

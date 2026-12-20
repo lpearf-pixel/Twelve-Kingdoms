@@ -1,0 +1,32 @@
+{
+  "schema": 1,
+  "id": "C087",
+  "name": "生田老师",
+  "aliases": [
+    "生田先生",
+    "生田老師"
+  ],
+  "group": "蓬莱",
+  "role": "蓬莱教师，配音署名生田先生",
+  "focus": "校内场景、领口和人物站位",
+  "variants": [],
+  "frames": [],
+  "colors": [],
+  "publications": [],
+  "relations": [],
+  "candidate_episodes": [
+    20
+  ],
+  "artbook_pages": "",
+  "turnaround": "未核齐",
+  "missing": "首张可辨认正片图",
+  "production_ready": false,
+  "knowledge_notes": [
+    {
+      "source": "第 20 集配音表",
+      "url": "https://www.mau2.com/anime/juunikokuki/casts?page=2",
+      "kind": "TV 配音定位",
+      "notes": "生田先生 · 小西克幸。要与阳子所在学校的渡边老师及其他教师分开。"
+    }
+  ]
+}

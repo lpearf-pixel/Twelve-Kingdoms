@@ -4,6 +4,8 @@
   "name": "大木铃",
   "aliases": [
     "鈴",
+    "木鈴",
+    "木铃",
     "铃",
     "大木鈴"
   ],
@@ -175,6 +177,8 @@
     }
   ],
   "candidate_episodes": [
+    17,
+    21,
     23,
     24,
     25,
@@ -193,7 +197,7 @@
     38,
     39
   ],
-  "artbook_pages": "74",
+  "artbook_pages": "74a全身与背面、74b表情（木鈴）",
   "turnaround": "未核齐",
   "missing": "同装全身正侧背核验",
   "production_ready": false,

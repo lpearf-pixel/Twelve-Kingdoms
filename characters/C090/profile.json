@@ -1,0 +1,35 @@
+{
+  "schema": 1,
+  "id": "C090",
+  "name": "凯之",
+  "aliases": [
+    "凱之"
+  ],
+  "group": "庆国及庆国相关人物",
+  "role": "庆国篇，配音署名凱之",
+  "focus": "头部轮廓、衣领与群像站位",
+  "variants": [],
+  "frames": [],
+  "colors": [],
+  "publications": [],
+  "relations": [],
+  "candidate_episodes": [
+    33,
+    34,
+    36,
+    37,
+    38
+  ],
+  "artbook_pages": "",
+  "turnaround": "未核齐",
+  "missing": "首张可辨认正片图",
+  "production_ready": false,
+  "knowledge_notes": [
+    {
+      "source": "第 33、34、36、37、38 集配音表",
+      "url": "https://www.mau2.com/anime/juunikokuki/casts?page=3",
+      "kind": "TV 配音定位",
+      "notes": "凱之 · 中井和哉。第30集半兽同伴由同一声优配音，未证实为凯之。"
+    }
+  ]
+}
