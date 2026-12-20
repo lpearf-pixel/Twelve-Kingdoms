@@ -4,13 +4,15 @@
 
 《魔性之子》教育实习生　｜　蓬莱　｜　检索名 広瀬
 
-**0 张电视画面**　先核出版图，勿用其他教师代替。画集查页 魔性の子封面（青阳之曲 6）。待补 全身出版图与动画出处。
+**0 张电视画面**　先核出版图，勿用其他教师代替。画集查页 魔性の子封面（青阳之曲 6），初版《魔性之子》久远之庭5（已核封面）。待补 全身出版图与动画出处。
 
 暂无电视截图。候选集号仅作检索线索。
 
 ## 剧情阶段与造型判断（含剧透）
 
 **蓬莱 · 教育实习** `intern`　仅据新潮文库封面，未核同场正片。　暂无已归类镜头
+
+**蓬莱 · 《魔性之子》1991 初版** `cover_1991`　仅初版出版色，不与新版或 TV 互用。　暂无已归类镜头
 
 ## 人物关系与发生时点
 
@@ -25,5 +27,9 @@
 ![魔性の子 新潮文库卷封](https://www.shinchosha.co.jp/12kokuki/img/common/book/124051/pc_book.png)
 
 [BOOK1-C040 魔性の子 · 新潮文库卷封](https://www.shinchosha.co.jp/12kokuki/series/1.html)　姬路展目5，《青阳之曲》6页。后景短发，脸朝画面右上，灰绿色西装、白衬衫和斜纹领带。前景高里遮住躯干，下半身与脚未见。 · [出版色，已核出版社封面缩图，未验画集原页](https://www.shinchosha.co.jp/12kokuki/img/common/book/124051/pc_book.png)
+
+<a href="https://www.shinchosha.co.jp/12kokuki/log/17.html"><img src="https://www.shinchosha.co.jp/12kokuki/img/log/20120622_1.png" width="650" alt="左初版，右新版（上）"><br><img src="https://www.shinchosha.co.jp/12kokuki/img/log/20120622_2.png" width="650" alt="左初版，右新版（下）"></a>
+
+[BOOK1V1991-C040 魔性の子（1991） · 初版卷封](https://www.shinchosha.co.jp/12kokuki/log/17.html)　姬路展目4，《久远之庭》5页。左封右下前景，短发蓬松，接近正面，白领、红领带、浅绿色西装。橙色书腰遮住胸下，未见腿脚。 · [初版出版色，已核出版社对照图，未验画集原页](https://www.shinchosha.co.jp/12kokuki/img/log/20120622_1.png)
 
 候选集号　待查

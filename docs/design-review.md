@@ -1,5 +1,19 @@
 # 造型确认记录
 
+## 初版封面位置待核
+
+[新潮社对照图](https://www.shinchosha.co.jp/12kokuki/log/17.html)左侧为 1991 年初版，右侧为已收录的 2012 年版。上下两段合看，只新增左侧一幅。[姬路展览整理表](https://yamadakawaraban.ninja-web.net/event2025_12himeji_Episode_Novel_TwelveKingdoms_Illustration.pdf#page=1)第 4 项列出初版五名角色，对应《久远之庭》第 5 页。画集原页未验，名单未注明各人位置。
+
+<a href="https://www.shinchosha.co.jp/12kokuki/log/17.html"><img src="https://www.shinchosha.co.jp/12kokuki/img/log/20120622_1.png" width="650" alt="初版在左，新版在右，上部"><br><img src="https://www.shinchosha.co.jp/12kokuki/img/log/20120622_2.png" width="650" alt="初版在左，新版在右，下部"></a>
+
+**R059 · 廉麟**　左封左下可见浅金发人物，局部受书腰遮挡，未见足部。展目仅在初版列廉麟。能否确认左下浅金发人物为廉麟？
+
+**R024 · 白汕子**　左封左上为深发、红唇的大幅面部，未见全身。图上没有姓名标识。能否确认左上大幅面部为白汕子？
+
+**R028B · 傲滥**　左封高里肩旁可见棕色兽首、露齿与爪，躯干与四足不全。同画还有其他兽面。能否确认高里肩旁露齿的兽首为傲滥？
+
+三项均未采纳，不取色。R028B 与 R028 分开审核。
+
 ## 骠骑头肩待核
 
 [![R056B](https://renote.net/files/blobs/proxy/eyJfcmFpbHMiOnsiZGF0YSI6MTA4OTYyLCJwdXIiOiJibG9iX2lkIn19--07d865432ee15934f078bdbc60e6b622966f8888/20180912232811cb9.jpg)](https://renote.net/articles/9630/page/2)

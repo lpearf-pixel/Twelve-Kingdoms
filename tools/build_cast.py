@@ -86,10 +86,14 @@ for key, cid, phase, angle, foot, digest, width, height in read('design-referenc
     if key in data.get('review_designs', {}):
         assert key not in data.get('approved_designs', {})
         designs[cid][-1].update(project_approved=False, review_question=data['review_designs'][key])
+def panel_html(item):
+    return (f'<a href="{item["source"]}"><img src="{item["image"]}" width="650" alt="左初版，右新版（上）"><br>'
+            f'<img src="{item["image_bottom"]}" width="650" alt="左初版，右新版（下）"></a>')
+
 pending = {}
 candidate_ids = set()
 for k, who, work, kind, notes, url, image, status, date in refs:
-    if kind != '第三方待核':
+    if kind not in ('第三方待核', '出版待核'):
         continue
     cid = ids[who]
     assert k.startswith('R') and k not in candidate_ids and k not in data['approved_designs']
@@ -97,7 +101,7 @@ for k, who, work, kind, notes, url, image, status, date in refs:
     candidate_ids.add(k)
     pending.setdefault(cid, []).append(dict(id=k, source=url, image=image, work=work,
         notes=notes, status=status, date=date, review_question=data['review_designs'][k],
-        project_approved=False, evidence='third_party', variant=None, episode=None, time=None))
+        project_approved=False, evidence='publisher_cover' if kind == '出版待核' else 'third_party', variant=None, episode=None, time=None))
 assert set(data.get('review_designs', {})) <= seen_designs | candidate_ids
 assert seen_designs == set(design_index)
 assert set(data.get('approved_designs', {})) <= seen_designs
@@ -163,6 +167,9 @@ for name, group, alt, role, focus, episodes, *_ in people:
         book = {2:52,3:54,4:55,5:56,9:61,10:62}[vol]
         pub.append(dict(id='BOOK'+str(vol), work=title, type='卷封', notes='作品整体用色，仅作篇章参考，不认定画中每个人的身份',
                         source=url, image=base+f'img/common/book/1240{book}/pc_book.png',status='外链'))
+    for item in pub + pending.get(cid, []):
+        if item['id'] in data.get('publication_panels', {}):
+            item['image_bottom'] = data['publication_panels'][item['id']]
     phases = data.get('publication_variants', {}).get(name, {})
     assert set(phases) <= {p['id'] for p in pub}
     for p in pub:
@@ -249,12 +256,14 @@ for name, group, alt, role, focus, episodes, *_ in people:
         md.append('## 待核图片')
         md.append('[逐张确认](../../docs/design-review.md) · 未采纳，不用于制作或取色。')
         for item in pending[cid]:
-            md.append(f"[![{item['id']} {name}]({item['image']})]({item['source']})")
+            md.append(panel_html(item) if item.get("image_bottom") else f"[![{item['id']} {name}]({item['image']})]({item['source']})")
             md.append(f"{item['id']} · {item['work']} · {item['status']}。{item['notes']} {item['review_question']}")
     if pub:
         md.append('## 出版图与辅助线索 · 外链可能失效')
         for p in pub:
-            if p['id'].startswith(('P','BOOK','BX','DVD')) or p['id']=='Z01':
+            if p.get('image_bottom'):
+                md.append(panel_html(p))
+            elif p['id'].startswith(('P','BOOK','BX','DVD')) or p['id']=='Z01':
                 md.append(f"![{p['work']} {p['type']}]({p['image']})")
             md.append(f"[{p['id']} {p['work']} · {p['type']}]({p['source']})　{p['notes']} · [{p['status']}]({p['image']})")
     md.append('候选集号　' + (episodes or '待查'))

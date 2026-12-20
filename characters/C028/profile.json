@@ -71,7 +71,7 @@
     19,
     21
   ],
-  "artbook_pages": "魔性の子封面（青阳之曲 6），封底7，风之海新版265（青阳之曲53）、旧版下80–81（久远之庭40–41），仅展目",
+  "artbook_pages": "魔性の子封面（青阳之曲 6），封底7，风之海新版265（青阳之曲53）、旧版下80–81（久远之庭40–41），仅展目，初版《魔性之子》久远之庭5（位置待核）",
   "turnaround": "未核齐",
   "missing": "完整兽身轮廓",
   "production_ready": false,
@@ -90,6 +90,22 @@
       "variant": null,
       "episode": null,
       "time": null
+    },
+    {
+      "id": "R028B",
+      "source": "https://www.shinchosha.co.jp/12kokuki/log/17.html",
+      "image": "https://www.shinchosha.co.jp/12kokuki/img/log/20120622_1.png",
+      "work": "魔性の子（1991）",
+      "notes": "姬路展目4，《久远之庭》5页。左封高里肩旁可见棕色兽首、露齿与爪，躯干与四足不全。",
+      "status": "未采纳，位置待核",
+      "date": "2026-12-20",
+      "review_question": "同画还有其他兽面。能否确认高里肩旁露齿的兽首为傲滥？",
+      "project_approved": false,
+      "evidence": "publisher_cover",
+      "variant": null,
+      "episode": null,
+      "time": null,
+      "image_bottom": "https://www.shinchosha.co.jp/12kokuki/img/log/20120622_2.png"
     }
   ]
 }

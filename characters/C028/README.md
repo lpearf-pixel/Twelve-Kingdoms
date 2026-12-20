@@ -4,7 +4,7 @@
 
 泰麒的使令　｜　戴国与蓬山　｜　检索名 傲濫
 
-**1 张电视画面**　兽身轮廓。画集查页 魔性の子封面（青阳之曲 6），封底7，风之海新版265（青阳之曲53）、旧版下80–81（久远之庭40–41），仅展目。待补 完整兽身轮廓。
+**1 张电视画面**　兽身轮廓。画集查页 魔性の子封面（青阳之曲 6），封底7，风之海新版265（青阳之曲53）、旧版下80–81（久远之庭40–41），仅展目，初版《魔性之子》久远之庭5（位置待核）。待补 完整兽身轮廓。
 
 ![第 19 集 11:01 · 暗处眼部](../../assets/stills/ep19/11-01.jpg)
 
@@ -31,6 +31,10 @@
 [![R028 傲滥](https://renote.net/files/blobs/proxy/eyJfcmFpbHMiOnsiZGF0YSI6NzI0NjEsInB1ciI6ImJsb2JfaWQifX0=--cf6b102bd408c6538687253493f3995f902c1277/main-qimg-ec62bcbe80ee90f0912d9a51660190fb.png)](https://renote.net/articles/9630/page/11)
 
 R028 · RENOTE 第11页 · 未采纳，时期、集号与时间码待核。侧卧转头近正面，暗红褐毛、竖耳、红眼、浅爪。近侧后足及尾部截断，前肢重叠。 原站转引 Quora。第19集眼部不足以确认同一兽形，待核第19、21集。卧姿不能推断站立比例。
+
+<a href="https://www.shinchosha.co.jp/12kokuki/log/17.html"><img src="https://www.shinchosha.co.jp/12kokuki/img/log/20120622_1.png" width="650" alt="左初版，右新版（上）"><br><img src="https://www.shinchosha.co.jp/12kokuki/img/log/20120622_2.png" width="650" alt="左初版，右新版（下）"></a>
+
+R028B · 魔性の子（1991） · 未采纳，位置待核。姬路展目4，《久远之庭》5页。左封高里肩旁可见棕色兽首、露齿与爪，躯干与四足不全。 同画还有其他兽面。能否确认高里肩旁露齿的兽首为傲滥？
 
 ## 出版图与辅助线索 · 外链可能失效
 

@@ -4,7 +4,7 @@
 
 泰麒的女怪　｜　戴国与蓬山　｜　检索名 白仙子
 
-**2 张电视画面**　白发、兽身、四足与尾部。画集查页 DVD 封绘 10，魔性の子封面（青阳之曲 6）。待补 左侧躯干斑纹可见，缺完整四足及正背面。
+**2 张电视画面**　白发、兽身、四足与尾部。画集查页 DVD 封绘 10，魔性の子封面（青阳之曲 6），初版《魔性之子》久远之庭5（位置待核）。待补 左侧躯干斑纹可见，缺完整四足及正背面。
 
 ![第 18 集 04:04 · 斜正面](../../assets/stills/ep18/04-04.jpg)
 
@@ -47,6 +47,14 @@ dアニメストア 第 18 集 · DA18-C024　斜背局部，足部未完整显�
 [![Apple TV 日本 第 18 集 · AT18-C024](https://is1-ssl.mzstatic.com/image/thumb/jninUW9UaKRoaRLxAgwcIA/340x261KF.TVALC02.webp?color=356B52&style=l)](https://tv.apple.com/jp/episode/%E9%A2%A8%E3%81%AE%E6%B5%B7-%E8%BF%B7%E5%AE%AE%E3%81%AE%E5%B2%B8--%E5%9B%9B%E7%AB%A0/umc.cmc.5khuhsnm2tvtc7fkvay8asqjp?showId=umc.cmc.2dietkwrdddpedk32ar757bd5)
 
 Apple TV 日本 第 18 集 · AT18-C024　左向侧身。右侧白发俯身，手搭泰麒肩部，浅褐兽身有深色斑纹。左侧白兽另计，未认定身份。 配图下缘模糊，未见完整足部。 配图取色 白发 `#E0DAD3` [253, 47]
+
+## 待核图片
+
+[逐张确认](../../docs/design-review.md) · 未采纳，不用于制作或取色。
+
+<a href="https://www.shinchosha.co.jp/12kokuki/log/17.html"><img src="https://www.shinchosha.co.jp/12kokuki/img/log/20120622_1.png" width="650" alt="左初版，右新版（上）"><br><img src="https://www.shinchosha.co.jp/12kokuki/img/log/20120622_2.png" width="650" alt="左初版，右新版（下）"></a>
+
+R024 · 魔性の子（1991） · 未采纳，位置待核。姬路展目4，《久远之庭》5页。左封左上为深发、红唇的大幅面部，未见全身。 图上没有姓名标识。能否确认左上大幅面部为白汕子？
 
 ## 出版图与辅助线索 · 外链可能失效
 

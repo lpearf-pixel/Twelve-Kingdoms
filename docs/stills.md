@@ -1,5 +1,7 @@
 # 按角色查动画画面
 
+[《魔性之子》初版对照](portraits.md#魔性之子初版对照) · 新增 1 幅出版外链，按 `cover_1991` 查高里要和广濑。[廉麟、白汕子、傲滥位置待核](design-review.md#初版封面位置待核)。
+
 [三幅出版插画](portraits.md#三幅出版插画) · 阳子与骠骑、尚隆与六太、顽丘与利广。另有[骠骑头肩待核](design-review.md#骠骑头肩待核)。均不计正片。
 
 [芳国等八张待核图](design-review.md#芳国等八张待核图) · 含沍姆、峰麟及傲滥卧姿候选。未采纳。
@@ -365,6 +367,8 @@
 
 ### 泰麒
 
+[BOOK1V1991-C021 初版出版色](portraits.md#魔性之子初版对照) · 不计正片。
+
 [<img src="https://www.shinchosha.co.jp/12kokuki/img/log/20140314.png" width="160" alt="BOOK9P43-C021">](https://www.shinchosha.co.jp/12kokuki/log/63.html) [BOOK9P43-C021 · 新潮文库43页，姬路展目145，《青阳之曲》85页](portraits.md#幼年泰麒的两处出版插画) · 画左朝右上方仰视，短发、交领，张口抬手，腰以下及脚裁切。 黑白出版局部，颜色待定。
 
 [<img src="https://www.shinchosha.co.jp/12kokuki/img/log/20121005_1.png" width="160" alt="BOOK3P147-C021">](https://www.shinchosha.co.jp/12kokuki/log/28.html) [BOOK3P147-C021 · 新潮文库147页，姬路展目52，《青阳之曲》52页](portraits.md#幼年泰麒的两处出版插画) · 画左面向右，低头坐在高处，宽袖垂下，双足赤裸悬空，脚趾可辨。非含鞋站姿。 黑白出版局部，颜色待定。
@@ -429,6 +433,8 @@ BOOK10V3-C023 · 白銀の墟 玄の月（三） · 出版色。面向画面左�
 
 ### 白汕子
 
+[R024 初版位置待核](design-review.md#初版封面位置待核) · 不计正片。
+
 [<img width="145" src="https://www.shinchosha.co.jp/12kokuki/img/common/book/124051/pc_book.png" alt="魔性の子封面">](https://www.shinchosha.co.jp/12kokuki/series/1.html)
 
 [BOOK1-C024 · 出版色](../characters/C024/)　画左白色长发垂落，侧脸朝左，手臂搭在高里肩前，身体掩在人物之后，未见四足。与蓬山幼年场次分开。
@@ -480,6 +486,8 @@ BOOK10V3-C023 · 白銀の墟 玄の月（三） · 出版色。面向画面左�
 同名排查见[卖糖玉叶](#卖糖玉叶)。第 22、24、33、39 集的玉葉署名寺内よりえ，暂不归入两人，需按场景核实。
 
 ### 傲滥
+
+[R028B 初版位置待核](design-review.md#初版封面位置待核) · 不计正片。
 
 [R028 第三方候选图](../characters/C028/#待核图片) · 原站转引 Quora。第19集眼部不足以确认同一兽形，待核第19、21集。卧姿不能推断站立比例。
 
@@ -722,6 +730,8 @@ DVD020-C036 · DVD 封绘，出版色。动画设定画集 20 页，姬路展目
 
 ### 广濑
 
+[BOOK1V1991-C040 初版出版色](portraits.md#魔性之子初版对照) · 不计正片。
+
 [<img width="145" src="https://www.shinchosha.co.jp/12kokuki/img/common/book/124051/pc_book.png" alt="魔性の子封面">](https://www.shinchosha.co.jp/12kokuki/series/1.html)
 
 [BOOK1-C040 · 出版色](../characters/C040/)　后景短发，脸朝画面右上，灰绿色西装、白衬衫和斜纹领带。前景高里遮住躯干，下半身与脚未见。
@@ -906,6 +916,8 @@ DVD007-C049 · DVD 封绘，出版色。动画设定画集 7 页，姬路展目 
 [芳国王室人物](../characters/C058/) · 第 23 集配音列名。右侧人物待核，暂不计图。
 
 ### 廉麟
+
+[R059 初版位置待核](design-review.md#初版封面位置待核) · 不计正片。
 
 [动画展目 317、310](https://yamadakawaraban.ninja-web.net/event2025_12himeji_Extra1_TVanimation_TwelveKingdoms_Illustration.pdf#page=3)与[大阪目录](https://yamadakawaraban.ninja-web.net/TVanimationTwelveKingdomsCharacterBlueprintList_osaka20240502.pdf#page=2)对应原案 99a 全身、背面和 99b 四种表情。[小说展目 125、127](https://yamadakawaraban.ninja-web.net/event2025_12himeji_Episode_Novel_TwelveKingdoms_Illustration.pdf#page=3)另查《冬荣》新潮 9 页、旧版 55 页。均仅核目录。
 

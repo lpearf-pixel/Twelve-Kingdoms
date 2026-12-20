@@ -100,6 +100,18 @@
 - [BOOK9P43-C021 泰麒](../characters/C021/) · 画左朝右上方仰视，短发、交领，张口抬手，腰以下及脚裁切。
 - [BOOK9P43-C023 李斋](../characters/C023/) · 画右向左下方低头，束发、肩部甲片与纹饰可见，手搭剑柄，腿脚裁切。
 
+## 魔性之子初版对照
+
+[新潮社对照图](https://www.shinchosha.co.jp/12kokuki/log/17.html)左侧为 1991 年初版，右侧为已收录的 2012 年版。上下两段合看，只新增左侧一幅。[姬路展览整理表](https://yamadakawaraban.ninja-web.net/event2025_12himeji_Episode_Novel_TwelveKingdoms_Illustration.pdf#page=1)第 4 项列出初版五名角色，对应《久远之庭》第 5 页。画集原页未验，名单未注明各人位置。
+
+<a href="https://www.shinchosha.co.jp/12kokuki/log/17.html"><img src="https://www.shinchosha.co.jp/12kokuki/img/log/20120622_1.png" width="650" alt="初版在左，新版在右，上部"><br><img src="https://www.shinchosha.co.jp/12kokuki/img/log/20120622_2.png" width="650" alt="初版在左，新版在右，下部"></a>
+
+[BOOK1V1991-C021 · 泰麒](../characters/C021/)　高里要在左封中部，短黑发，俯身向画左下看。白衬衫配浅蓝领带，腰间深色皮带，下方露出灰蓝裤腰。前景遮挡下身，脚不可见。
+
+[BOOK1V1991-C040 · 广濑](../characters/C040/)　左封右下前景，短发蓬松，接近正面，白领、红领带、浅绿色西装。橙色书腰遮住胸下，未见腿脚。
+
+查询用 `cover_1991`。新版高里要在前景，广濑在后景，两版领带颜色不可混用。[另三处位置待核](design-review.md#初版封面位置待核)。
+
 ## 新潮文库彩色封面分人核对
 
 两张封面，五条人物标注。仅作出版色参考，不计入正片数。原站缩略图可点击查看出处。

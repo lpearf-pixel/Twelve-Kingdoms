@@ -14,6 +14,12 @@
       "title": "蓬莱 · 教育实习",
       "note": "仅据新潮文库封面，未核同场正片。",
       "frame_ids": []
+    },
+    {
+      "id": "cover_1991",
+      "title": "蓬莱 · 《魔性之子》1991 初版",
+      "note": "仅初版出版色，不与新版或 TV 互用。",
+      "frame_ids": []
     }
   ],
   "frames": [],
@@ -39,6 +45,18 @@
       "status": "出版色，已核出版社封面缩图，未验画集原页",
       "date": "2026-12-20",
       "variant": "intern"
+    },
+    {
+      "id": "BOOK1V1991-C040",
+      "work": "魔性の子（1991）",
+      "type": "初版卷封",
+      "notes": "姬路展目4，《久远之庭》5页。左封右下前景，短发蓬松，接近正面，白领、红领带、浅绿色西装。橙色书腰遮住胸下，未见腿脚。",
+      "source": "https://www.shinchosha.co.jp/12kokuki/log/17.html",
+      "image": "https://www.shinchosha.co.jp/12kokuki/img/log/20120622_1.png",
+      "status": "初版出版色，已核出版社对照图，未验画集原页",
+      "date": "2026-12-20",
+      "image_bottom": "https://www.shinchosha.co.jp/12kokuki/img/log/20120622_2.png",
+      "variant": "cover_1991"
     }
   ],
   "relations": [
@@ -55,7 +73,7 @@
     }
   ],
   "candidate_episodes": [],
-  "artbook_pages": "魔性の子封面（青阳之曲 6）",
+  "artbook_pages": "魔性の子封面（青阳之曲 6），初版《魔性之子》久远之庭5（已核封面）",
   "turnaround": "未核齐",
   "missing": "全身出版图与动画出处",
   "production_ready": false

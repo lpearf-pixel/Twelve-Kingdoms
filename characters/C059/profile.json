@@ -14,8 +14,26 @@
   "candidate_episodes": [
     15
   ],
-  "artbook_pages": "原案99a全身背面、99b表情，冬荣新9旧55",
+  "artbook_pages": "原案99a全身背面、99b表情，冬荣新9旧55，初版《魔性之子》久远之庭5（位置待核）",
   "turnaround": "未核齐",
   "missing": "第15集首张可辨认正片图",
-  "production_ready": false
+  "production_ready": false,
+  "review_candidates": [
+    {
+      "id": "R059",
+      "source": "https://www.shinchosha.co.jp/12kokuki/log/17.html",
+      "image": "https://www.shinchosha.co.jp/12kokuki/img/log/20120622_1.png",
+      "work": "魔性の子（1991）",
+      "notes": "姬路展目4，《久远之庭》5页。左封左下可见浅金发人物，局部受书腰遮挡，未见足部。",
+      "status": "未采纳，位置待核",
+      "date": "2026-12-20",
+      "review_question": "展目仅在初版列廉麟。能否确认左下浅金发人物为廉麟？",
+      "project_approved": false,
+      "evidence": "publisher_cover",
+      "variant": null,
+      "episode": null,
+      "time": null,
+      "image_bottom": "https://www.shinchosha.co.jp/12kokuki/img/log/20120622_2.png"
+    }
+  ]
 }
