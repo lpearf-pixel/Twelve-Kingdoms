@@ -1,5 +1,7 @@
 # 十二国记｜原著与动画补完研究
 
+[吕迫与少春待核](docs/design-review.md#吕迫与少春待核) · R084、R086 只列入待审区，仍缺带时间码的正片图。
+
 [风之万里封面与插画](docs/portraits.md#风之万里封面与插画) · 2 幅彩封、2 幅黑白插画，6 人 9 条标注。上卷彩封沿用 BOOK5。查询用 `wind_cover`、`wind_cliff`、`wind_battle`，均为出版参考。
 
 [《魔性之子》初版对照](docs/portraits.md#魔性之子初版对照) · 新增 1 幅出版外链，按 `cover_1991` 查高里要和广濑。[廉麟、白汕子、傲滥位置待核](docs/design-review.md#初版封面位置待核)。
@@ -102,7 +104,7 @@
 |---|---|---|
 |庆国及庆国相关人物|[中岛阳子](docs/stills.md#中岛阳子) · [景麒](docs/stills.md#景麒) · [乐俊](docs/stills.md#乐俊) · [大木铃](docs/stills.md#大木铃) · [祥琼](docs/stills.md#祥琼) · [清秀](docs/stills.md#清秀) · [桓魋](docs/stills.md#桓魋) · [虎啸](docs/stills.md#虎啸) · [夕晖](docs/stills.md#夕晖) · [远甫](docs/stills.md#远甫)|浩瀚、[兰玉](characters/C012/)、[桂桂](characters/C013/)、[升纮](characters/C014/)、[呀峰](characters/C015/)、靖共、[舒觉](characters/C062/)、[舒荣](characters/C063/)（出版群像）、[柴望](characters/C070/)、[迅雷](characters/C071/)、[劳蕃生](characters/C088/)、[革牛](characters/C089/)、[凯之](characters/C090/)|
 |恭国与升山|[珠晶](docs/stills.md#珠晶) · [供麒](docs/stills.md#供麒)|顽丘、利广|
-|戴国与蓬山|[泰麒](docs/stills.md#泰麒) · [骁宗](docs/stills.md#骁宗) · [李斋](docs/stills.md#李斋) · [白汕子](docs/stills.md#白汕子) · [蓉可](docs/stills.md#蓉可) · [傲滥](docs/stills.md#傲滥)|祯卫、[玉叶（碧霞玄君）](characters/C027/)、[阿选（卷四封面）](characters/C029/)、[醐孙](characters/C069/)、[吕迫](characters/C084/)、[岩赵](characters/C085/)、[少春](characters/C086/)|
+|戴国与蓬山|[泰麒](docs/stills.md#泰麒) · [骁宗](docs/stills.md#骁宗) · [李斋](docs/stills.md#李斋) · [白汕子](docs/stills.md#白汕子) · [蓉可](docs/stills.md#蓉可) · [傲滥](docs/stills.md#傲滥)|祯卫、[玉叶（碧霞玄君）](characters/C027/)、[阿选（卷四封面）](characters/C029/)、[醐孙](characters/C069/)、[吕迫（R084 待核）](characters/C084/)、[岩赵](characters/C085/)、[少春（R086 待核）](characters/C086/)|
 |雁国|[尚隆](docs/stills.md#尚隆) · [六太](docs/stills.md#六太) · [朱衡](docs/stills.md#朱衡) · [帷湍](docs/stills.md#帷湍) · [成笙](docs/stills.md#成笙) · [更夜](docs/stills.md#更夜) · [天犬](docs/stills.md#天犬)|[斡由](characters/C036/)、[骊媚](characters/C037/)、[铭心](characters/C060/)、[元魁](characters/C061/)、[壁落人](characters/C064/)、[沃飞](characters/C072/)、[悧角](characters/C073/)、[鸣贤](characters/C074/)、[蛛枕](characters/C075/)、[亦信](characters/C076/)、[白泽](characters/C077/)、[毛旋](characters/C078/)、[勇前](characters/C079/)、[丰老师](characters/C081/)|
 |蓬莱|[杉本优香](docs/stills.md#杉本优香) · [浅野郁也](docs/stills.md#浅野郁也) · [渡边老师](docs/stills.md#渡边老师)|[广濑](characters/C040/)、[中岛正志](characters/C054/)、[中岛律子](characters/C055/)、[高里卓](characters/C082/)、[生田老师](characters/C087/)|
 |其他国家与使令|[月溪](docs/stills.md#月溪) · [仲鞑](docs/stills.md#仲鞑) · [梨耀](docs/stills.md#梨耀) · [采王](docs/stills.md#采王)|峰麟、[采麒](characters/C046/)、塙王、[塙麟](characters/C048/)（有配图）、[苍猿](characters/C049/)、班渠、[芥瑚](characters/C051/)（有配图）、骠骑、[达姐](characters/C057/)（有配图）、[佳花](characters/C058/)、[廉麟](characters/C059/)、[卖糖玉叶](characters/C065/)、[微真](characters/C066/)、[黄铁](characters/C067/)、[冗祐](characters/C068/)、[尹洒](characters/C080/)、[沍姆](characters/C083/)、[小庸](characters/C091/)|

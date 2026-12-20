@@ -18,8 +18,25 @@
   ],
   "artbook_pages": "",
   "turnaround": "未核齐",
-  "missing": "首张可辨认正片图",
+  "missing": "第 11 集首张可辨认正片图，R086 仅待核",
   "production_ready": false,
+  "review_candidates": [
+    {
+      "id": "R086",
+      "source": "https://renote.net/articles/9630/page/16",
+      "image": "https://renote.net/files/blobs/proxy/eyJfcmFpbHMiOnsiZGF0YSI6OTgzNDQsInB1ciI6ImJsb2JfaWQifX0=--8314b17821410fffc3731bc5aa41248dbb7c14ce/dff4669f64adc8170dd12ba48fc066b1.png",
+      "work": "RENOTE 第16页",
+      "notes": "斜正面俯身，视线向画右下。齐刘海、双侧发髻，画左发髻绕白珠，鬓侧垂发。浅青外层叠深蓝交领，袖口和腰以下均出画。",
+      "status": "未采纳，身份、时期与时间码待核",
+      "date": "2026-12-20",
+      "review_question": "图注转引 NeoApo。画中未见六太，需核对第 11 集回忆段的同框称呼，勿凭发髻与其他女仙混认。",
+      "project_approved": false,
+      "evidence": "third_party",
+      "variant": null,
+      "episode": null,
+      "time": null
+    }
+  ],
   "knowledge_notes": [
     {
       "source": "第 11 集配音表",

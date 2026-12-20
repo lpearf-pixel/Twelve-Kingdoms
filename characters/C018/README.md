@@ -48,7 +48,7 @@
 
 ![第 27 集 05:42 · 背面站姿](../../assets/stills/ep27/05-42.jpg)
 
-[第 27 集 05:42 · 背面站姿](https://tubitv.com/tv-shows/556891/s01-e27-a-great-distance-in-the-wind-the-sky-at-dawn-pt-5) · K2705 · court　左侧金发末端渐深，发尖高于袍摆，宽袖、束脚裤和脚踝可辨。鞋底被截，后领被发遮挡。
+[第 27 集 05:42 · 背面站姿](https://tubitv.com/tv-shows/556891/s01-e27-a-great-distance-in-the-wind-the-sky-at-dawn-pt-5) · K2705 · court　左侧金发末端渐深，发尖高于袍摆，宽袖、束脚裤和脚踝可辨。鞋底被截，后领被发遮挡。背面两袖下端呈尖角，发尾在背中分成数束，低于袖中段、高于袍摆。深色宽裤在踝上束口，右鞋只露上缘。
 
 ![第 28 集 17:41 · 近正面上身](../../assets/stills/ep28/17-41.jpg)
 

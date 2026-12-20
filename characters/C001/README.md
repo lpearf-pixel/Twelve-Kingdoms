@@ -8,7 +8,7 @@
 
 ![第 6 集 21:34 · 正面全身](../../assets/stills/ep06/21-34.jpg)
 
-[第 6 集 21:34 · 正面全身](https://tubitv.com/tv-shows/556870/s01-e06-shadow-of-the-moon-sea-of-the-shadow-pt-6) · Y0601 · journey　右侧头顶至双鞋入画。灰紫上衣、浅色腰片、收脚裤和黑鞋，双手在腹前横持包裹的剑，手臂挡腰。
+[第 6 集 21:34 · 正面全身](https://tubitv.com/tv-shows/556870/s01-e06-shadow-of-the-moon-sea-of-the-shadow-pt-6) · Y0601 · journey　右侧头顶至双鞋入画。灰紫上衣、浅色腰片、收脚裤和黑鞋，双手在腹前横持包裹的剑，手臂挡腰。双脚鞋尖分向两侧，裤口收在踝上，裤脚与低口鞋之间露出一段脚踝。剑带在画右垂成弧。
 
 ## 剧情阶段与造型判断（含剧透）
 
@@ -130,7 +130,7 @@
 
 ![第 39 集 22:56 · 初敕近正面站姿](../../assets/stills/ep39/22-56.jpg)
 
-[第 39 集 22:56 · 初敕近正面站姿](https://tubitv.com/tv-shows/556903/s01-e39-a-great-distance-in-the-wind-the-sky-at-dawn-the-final-chapter) · Y3901 · edict　左侧从头顶至白色下层可见，黑色外袍金边交领、金腰带、紫袖白袖口、浅紫褶层。台阶遮脚，不能推断鞋型。
+[第 39 集 22:56 · 初敕近正面站姿](https://tubitv.com/tv-shows/556903/s01-e39-a-great-distance-in-the-wind-the-sky-at-dawn-the-final-chapter) · Y3901 · edict　左侧从头顶至白色下层可见，黑色外袍金边交领、金腰带、紫袖白袖口、浅紫褶层。台阶遮脚，不能推断鞋型。黑色外袍下缘有一条窄金边，浅紫褶层下另露白层。画右袖口下垂的浅紫布片末端斜收。
 
 ![第 40 集 04:14 · 右向侧坐](../../assets/stills/ep40/04-14.jpg)
 

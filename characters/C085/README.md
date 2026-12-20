@@ -12,6 +12,6 @@
 
 ## 配音与辨认线索
 
-**TV 配音定位** · [第 19 集配音表](https://www.mau2.com/anime/juunikokuki/casts?page=2)　巌趙 · 立木文彦。先核蓬山段称呼，不套用后期戴国军职与衣甲。
+**TV 配音定位** · [第 19 集配音表](https://www.mau2.com/anime/juunikokuki/casts?page=2)　巌趙 · 立木文彦。第 19 集配音表列巌趙，RENOTE 第 12 页称动画未登场。保留配音线索，出镜与否待核，不能据此认定服装或军职。
 
 候选集号　19

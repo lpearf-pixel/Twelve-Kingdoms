@@ -1,5 +1,7 @@
 # 人物模型资产总览
 
+[吕迫与少春待核](design-review.md#吕迫与少春待核) · R084、R086 只列入待审区，仍缺带时间码的正片图。
+
 [风之万里封面与插画](portraits.md#风之万里封面与插画) · 2 幅彩封、2 幅黑白插画，6 人 9 条标注。上卷彩封沿用 BOOK5。查询用 `wind_cover`、`wind_cliff`、`wind_battle`，均为出版参考。
 
 [《魔性之子》初版对照](portraits.md#魔性之子初版对照) · 新增 1 幅出版外链，按 `cover_1991` 查高里要和广濑。[廉麟、白汕子、傲滥位置待核](design-review.md#初版封面位置待核)。
@@ -104,9 +106,9 @@
 |[**傲滥**](stills.md#傲滥)<br>[正片](../assets/stills/ep19/11-01.jpg)|兽身轮廓<br>第 19 集 11:01，待查完整兽身|[《青阳之曲》6、7、53 页查页](stills.md#傲滥)<br>泰麒降伏饕餮段，黑暗中一对大红眼与周边小眼。仅作局部参考，不能推断兽身外形。|
 |[**阿选**](stills.md#阿选)<br>[![阿选](https://www.shinchosha.co.jp/12kokuki/img/common/book/124065/pc_book.png)](https://www.shinchosha.co.jp/12kokuki/series/10.html)|出版卷封，肩部可见，鞋未入画|白银卷四<br>待补军装全身与侧背|
 |[**醐孙**](stills.md#醐孙)<br>待截图|锁链与同行者分辨|第 16 至 18 集待核<br>[讲谈社白心版《风之海 迷宫之岸》上卷103页，展目51与泰麒、白汕子同图](https://yamadakawaraban.ninja-web.net/event2025_12himeji_Episode_Novel_TwelveKingdoms_Illustration.pdf#page=2)，仅目录|
-|[**吕迫**](stills.md#吕迫)<br>待截图|进香时服装、发式和鞋履|[第 18、19 集](https://www.mau2.com/anime/juunikokuki/casts?page=2)，仅配音定位|
+|[**吕迫**](stills.md#吕迫)<br>[R084 待核](../characters/C084/#待核图片)|进香时服装、发式和鞋履|[第 18、19 集](https://www.mau2.com/anime/juunikokuki/casts?page=2)，仅配音定位|
 |[**岩赵**](stills.md#岩赵)<br>待截图|发须、领缘和全身站姿|[第 19 集](https://www.mau2.com/anime/juunikokuki/casts?page=2)，仅配音定位|
-|[**少春**](stills.md#少春)<br>待截图|女仙发式、衣袖与六太同框|[第 11 集](https://www.mau2.com/anime/juunikokuki/casts)，仅配音定位|
+|[**少春**](stills.md#少春)<br>[R086 待核](../characters/C086/#待核图片)|女仙发式、衣袖与六太同框|[第 11 集](https://www.mau2.com/anime/juunikokuki/casts)，仅配音定位|
 
 ## 雁国
 

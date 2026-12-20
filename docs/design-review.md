@@ -1,5 +1,14 @@
 # 造型确认记录
 
+## 吕迫与少春待核
+
+已查看两张转引图。下列集数只用于查找正片。两图均未采纳，无时间码，不用于取色或推算身高。
+
+|角色与图号|缩略图|可见细节|待核依据|
+|---|---|---|---|
+|[R084 吕迫](../characters/C084/)|[<img src="https://renote.net/files/blobs/proxy/eyJfcmFpbHMiOnsiZGF0YSI6MTEwMTY4LCJwdXIiOiJibG9iX2lkIn19--48a4b8d78466884464c9e58d2846bf079c411cec/Rohaku_of_Tai.png" width="180" alt="R084">](https://renote.net/articles/9630/page/12)|俯拍近景，红棕发束在浅色布结下，抬眼露齿，一手撑地。灰绿衣身、紫色领缘和金色腕饰可见。下身与双脚出画。|[RENOTE 第12页](https://renote.net/articles/9630/page/12) · [所引条目](https://12kingdoms.fandom.com/wiki/Rohaku)。图注转引 12 Kingdoms Wiki，未标集数。第 18 集另有醐孙及随从，需核对进香段称呼和第 19 集服装连续性。|
+|[R086 少春](../characters/C086/)|[<img src="https://renote.net/files/blobs/proxy/eyJfcmFpbHMiOnsiZGF0YSI6OTgzNDQsInB1ciI6ImJsb2JfaWQifX0=--8314b17821410fffc3731bc5aa41248dbb7c14ce/dff4669f64adc8170dd12ba48fc066b1.png" width="180" alt="R086">](https://renote.net/articles/9630/page/16)|斜正面俯身，视线向画右下。齐刘海、双侧发髻，画左发髻绕白珠，鬓侧垂发。浅青外层叠深蓝交领，袖口和腰以下均出画。|[RENOTE 第16页](https://renote.net/articles/9630/page/16) · [所引条目](https://neoapo.com/characters/9940)。图注转引 NeoApo。画中未见六太，需核对第 11 集回忆段的同框称呼，勿凭发髻与其他女仙混认。|
+
 ## 初版封面位置待核
 
 [新潮社对照图](https://www.shinchosha.co.jp/12kokuki/log/17.html)左侧为 1991 年初版，右侧为已收录的 2012 年版。上下两段合看，只新增左侧一幅。[姬路展览整理表](https://yamadakawaraban.ninja-web.net/event2025_12himeji_Episode_Novel_TwelveKingdoms_Illustration.pdf#page=1)第 4 项列出初版五名角色，对应《久远之庭》第 5 页。画集原页未验，名单未注明各人位置。

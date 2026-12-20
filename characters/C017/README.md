@@ -62,7 +62,7 @@
 
 ![第 27 集 05:36 · 袖缘与垂带](../../assets/stills/ep27/05-36.jpg)
 
-[第 27 集 05:36 · 袖缘与垂带](https://tubitv.com/tv-shows/556891/s01-e27-a-great-distance-in-the-wind-the-sky-at-dawn-pt-5) · Z2708 · court　画面右侧深色衣层镶白边，金环下接棕黄长带，粉紫裙层局部可见。
+[第 27 集 05:36 · 袖缘与垂带](https://tubitv.com/tv-shows/556891/s01-e27-a-great-distance-in-the-wind-the-sky-at-dawn-pt-5) · Z2708 · court　画面右侧深色衣层镶白边，金环下接棕黄长带，粉紫裙层局部可见。椭圆金饰中央有方孔，棕色细绳穿孔后在下缘打结，接窄长垂带。左上仅露指尖，无法据此确定站姿。
 
 ![第 27 集 05:42 · 正面坐姿](../../assets/stills/ep27/05-42.jpg)
 

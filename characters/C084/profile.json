@@ -20,8 +20,25 @@
   ],
   "artbook_pages": "",
   "turnaround": "未核齐",
-  "missing": "首张可辨认正片图",
+  "missing": "第 18、19 集首张可辨认正片图，R084 仅待核",
   "production_ready": false,
+  "review_candidates": [
+    {
+      "id": "R084",
+      "source": "https://renote.net/articles/9630/page/12",
+      "image": "https://renote.net/files/blobs/proxy/eyJfcmFpbHMiOnsiZGF0YSI6MTEwMTY4LCJwdXIiOiJibG9iX2lkIn19--48a4b8d78466884464c9e58d2846bf079c411cec/Rohaku_of_Tai.png",
+      "work": "RENOTE 第12页",
+      "notes": "俯拍近景，红棕发束在浅色布结下，抬眼露齿，一手撑地。灰绿衣身、紫色领缘和金色腕饰可见。下身与双脚出画。",
+      "status": "未采纳，身份、时期与时间码待核",
+      "date": "2026-12-20",
+      "review_question": "图注转引 12 Kingdoms Wiki，未标集数。第 18 集另有醐孙及随从，需核对进香段称呼和第 19 集服装连续性。",
+      "project_approved": false,
+      "evidence": "third_party",
+      "variant": null,
+      "episode": null,
+      "time": null
+    }
+  ],
   "knowledge_notes": [
     {
       "source": "第 18、19 集配音表",
