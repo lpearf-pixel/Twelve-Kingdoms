@@ -42,6 +42,8 @@
 
 **第45集 · 瀑布旁对谈** `waterfall`　束发、灰紫外衣和浅色怀中物。缺鞋，不能代替行旅装侧身全身。　暂无已归类镜头
 
+**庆国 · 第25集戴冠坐姿** `throne25`　高冠、红腰带、黑金外层与白色褶层。与初敕及第40集冠服分查，同装待核。　暂无已归类镜头
+
 ## 人物关系与发生时点
 
 - [景麒](../C002/) → [中岛阳子](../C001/)　选定并立誓效忠 · 蓬莱初遇　[月之影 影之海](https://www.shinchosha.co.jp/12kokuki/series/2.html)
@@ -275,6 +277,10 @@ Apple TV 日本 第 27 集 · AT27-C001　俯身骑乘。高束红发、包布�
 [![Apple TV 日本 第 38 集 · AT38-C001](https://is1-ssl.mzstatic.com/image/thumb/EPfemha2cdJA4u4p1qOuaw/340x261KF.TVALC02.webp?color=050811&style=l)](https://tv.apple.com/jp/episode/%E9%A2%A8%E3%81%AE%E4%B8%87%E9%87%8C-%E9%BB%8E%E6%98%8E%E3%81%AE%E7%A9%BA--%E5%8D%81%E4%BA%94%E7%AB%A0/umc.cmc.485bqut1zsuuwd32ygvu5ucfd?showId=umc.cmc.2dietkwrdddpedk32ar757bd5)
 
 Apple TV 日本 第 38 集 · AT38-C001　左向侧面。左后方红发，眉头压低，深色立领与浅色领缘。头顶与衣身不全。 配图下缘模糊，未见完整足部。
+
+[![U-NEXT 第 25 集 · UN25-C001](https://imgc.nxtv.jp/img/info/eps/00004/ED00004761.png?f=avif&q=M&p=W320)](https://video.unext.jp/episode/SID0002220/ED00004761)
+
+U-NEXT 第 25 集 · UN25-C001　斜正面坐姿。左侧高冠、红发、黑金交领与红腰带，白色褶层垂至膝下。前缘挡住足部，不能作站姿。 配图取色 红腰带 `#A14D3D` [118, 86]
 
 ## [第三方造型参考](../../docs/design-references.md) · 原稿及官方颜色待核
 

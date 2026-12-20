@@ -8,7 +8,7 @@
   ],
   "group": "恭国与升山",
   "role": "供王",
-  "focus": "宫装正侧背与升山服分开",
+  "focus": "在位宫装追平视正背、严格侧身与鞋履，升山另核",
   "variants": [
     {
       "id": "ascent",
@@ -592,8 +592,39 @@
   ],
   "artbook_pages": "78",
   "turnaround": "未核齐",
-  "missing": "严格侧身及正背足部",
+  "missing": "仰视已见腰结与袖口，缺平视三面含鞋站姿",
   "production_ready": false,
+  "episode_images": [
+    {
+      "id": "UN27-C017",
+      "episode": 27,
+      "time": null,
+      "source": "https://video.unext.jp/episode/SID0002220/ED00004763",
+      "image": "https://imgc.nxtv.jp/img/info/eps/00004/ED00004763.png?f=avif&q=M&p=W320",
+      "sha256": "9c7d0be771e4befc73e58eea8d79513f09b94201f2fd928dfa1c6cc974b6b7e5",
+      "view": "仰视斜正面",
+      "variant": "court",
+      "notes": "仰视斜正面。在位宫装。低头，红肩穗、深色前幅白边、浅黄绿宽袖和指尖可辨。金结两侧垂带覆在粉紫裙层上。左下有前景遮挡，裙摆与鞋出画。",
+      "status": "已验图，时间码待核",
+      "date": "2026-12-21",
+      "feet_visible": false,
+      "full_body": false,
+      "preview_sample": {
+        "part": "宽袖",
+        "xy": [
+          239,
+          108
+        ],
+        "hex": "#E1E1C5"
+      },
+      "provider": "U-NEXT",
+      "size": [
+        320,
+        180
+      ],
+      "supplemental_view": false
+    }
+  ],
   "design_references": [
     {
       "id": "AC14535",

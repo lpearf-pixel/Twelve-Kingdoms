@@ -1,5 +1,7 @@
 # 人物模型资产总览
 
+[珠晶宫装与景麒兽形](episode-images.md#珠晶宫装与景麒兽形) · 第 27 集仰视可对照珠晶腰结、垂带与袖口，鞋未入画，限在位期。第 25 集阳子戴冠坐姿与初敕站姿分查。
+
 [黄昏之岸卷封](portraits.md#黄昏之岸卷封) · 用 `twilight_cover` 查询阳子、李斋、泰麒。飞燕和氾麟先查出版资料。
 
 [吕迫与少春待核](design-review.md#吕迫与少春待核) · R084、R086 只列入待审区，仍缺带时间码的正片图。
@@ -30,7 +32,7 @@
 |---|---|
 |[![第 17 集](https://is1-ssl.mzstatic.com/image/thumb/Q3dpNC2kSZvbMBAdMrsQkw/340x261KF.TVALC02.webp?color=969085&style=l)](https://tv.apple.com/jp/episode/%E9%A2%A8%E3%81%AE%E6%B5%B7-%E8%BF%B7%E5%AE%AE%E3%81%AE%E5%B2%B8--%E4%B8%89%E7%AB%A0/umc.cmc.4anx44yz8pwp8nf2jbanzoq4o?showId=umc.cmc.2dietkwrdddpedk32ar757bd5)|[![第 18 集](https://is1-ssl.mzstatic.com/image/thumb/jninUW9UaKRoaRLxAgwcIA/340x261KF.TVALC02.webp?color=356B52&style=l)](https://tv.apple.com/jp/episode/%E9%A2%A8%E3%81%AE%E6%B5%B7-%E8%BF%B7%E5%AE%AE%E3%81%AE%E5%B2%B8--%E5%9B%9B%E7%AB%A0/umc.cmc.5khuhsnm2tvtc7fkvay8asqjp?showId=umc.cmc.2dietkwrdddpedk32ar757bd5)|
 
-[83 张分集配图，涉及 24 人、109 条人物标注（含 1 条补充视野）](episode-images.md)。外链配图单列，不计作带时间码截图或三视图验收。
+[89 张分集配图，涉及 25 人、116 条人物标注（含 1 条补充视野）](episode-images.md)。外链配图单列，不计作带时间码截图或三视图验收。
 
 [逐镜看图](stills.md) · [按人物筛选](../data/character-assets.csv) · [取色坐标](../data/character-colors.csv) · [画集查页](model-sheets.md)
 
@@ -154,7 +156,7 @@
 
 |人物与参考图|可见特征与版本|画集页码与待补项|
 |---|---|---|
-|[**珠晶**](stills.md#珠晶)<br>[![珠晶](../assets/stills/ep28/18-47.jpg)](stills.md#珠晶)<br>28 集 18:47|宫装正侧背与升山服分开<br>冠至粉紫裙下缘。金色腰结与双环垂带清楚，鞋被前景挡住|78<br>待补严格侧身及正背足部|
+|[**珠晶**](stills.md#珠晶)<br>[![珠晶](../assets/stills/ep28/18-47.jpg)](stills.md#珠晶)<br>28 集 18:47|在位宫装追平视正背、严格侧身与鞋履，升山另核<br>冠至粉紫裙下缘。金色腰结与双环垂带清楚，鞋被前景挡住|78<br>待补仰视已见腰结与袖口，缺平视三面含鞋站姿|
 |[**供麒**](stills.md#供麒)<br>[![供麒](../assets/stills/ep27/04-40.jpg)](stills.md#供麒)<br>27 集 04:40|正面、严格侧面、背面与兽形<br>左侧灰青门襟镶白边，五道金扣。桌面挡住下摆。白边沿领口折成尖角，最上方一扣位于喉下，其余四扣沿中线排列。|79<br>[背面 05:42](../assets/stills/ep27/05-42.jpg)，[俯拍背面含鞋](../assets/stills/ep28/17-36.jpg)，待补严格侧面与清晰正面全身|
 |[**顽丘**](stills.md#顽丘)<br>[![顽丘](https://www.shinchosha.co.jp/12kokuki/img/common/chara/chara_thumb_17.jpg)](stills.md#顽丘)<br>[升山插画](portraits.md#三幅出版插画)|黄海旅装<br>头巾、侧脸|新潮图南169、305<br>待补全身出版图与动画出处|
 |[**利广**](stills.md#利广)<br>[![利广](https://www.shinchosha.co.jp/12kokuki/img/common/chara/chara_thumb_18.jpg)](stills.md#利广)<br>[升山插画](portraits.md#三幅出版插画)|旅装和随行装备<br>短发、笑容|新潮图南305，旧版123<br>待补全身出版图与动画出处|

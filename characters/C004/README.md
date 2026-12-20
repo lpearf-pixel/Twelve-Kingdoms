@@ -22,6 +22,10 @@
 
 **出版 · 风之万里 上卷第 111 页** `wind_cliff`　待定色，未见同画彩稿。不与 TV 共用。　暂无已归类镜头
 
+**第23集 · 雪中近景** `snow23`　白色内领与深色交领可辨，未见下装。　暂无已归类镜头
+
+**第26集 · 绳索旁** `rope26`　白色宽袖和深色交领。不能从相似领口确定与第23集同装。　暂无已归类镜头
+
 ## 人物关系与发生时点
 
 - [大木铃](../C004/) → [中岛阳子](../C001/)　希望求见 · 脱离役使后，尚非相识　[风之万里 黎明之空](https://www.shinchosha.co.jp/12kokuki/series/5.html)
@@ -83,6 +87,14 @@ Tubi 第 37 集 · EP37-C004　正面，脚部出画。束发，眼睛睁大，�
 [![Apple TV 日本 第 38 集 · AT38-C004](https://is1-ssl.mzstatic.com/image/thumb/EPfemha2cdJA4u4p1qOuaw/340x261KF.TVALC02.webp?color=050811&style=l)](https://tv.apple.com/jp/episode/%E9%A2%A8%E3%81%AE%E4%B8%87%E9%87%8C-%E9%BB%8E%E6%98%8E%E3%81%AE%E7%A9%BA--%E5%8D%81%E4%BA%94%E7%AB%A0/umc.cmc.485bqut1zsuuwd32ygvu5ucfd?showId=umc.cmc.2dietkwrdddpedk32ar757bd5)
 
 Apple TV 日本 第 38 集 · AT38-C004　左向侧面。右侧束发，耳前碎发下垂，眉头紧锁。 配图下缘模糊，未见完整足部。 配图取色 头发 `#514844` [272, 36]
+
+[![U-NEXT 第 23 集 · UN23-C004](https://imgc.nxtv.jp/img/info/eps/00004/ED00004759.png?f=avif&q=M&p=W320)](https://video.unext.jp/episode/SID0002220/ED00004759)
+
+U-NEXT 第 23 集 · UN23-C004　近正面。雪中眉心抬起，双唇微开。中分发束收在耳后，白内领叠深交领。胸下出画。 配图取色 深色交领 `#3A383B` [229, 163]
+
+[![U-NEXT 第 26 集 · UN26-C004](https://imgc.nxtv.jp/img/info/eps/00004/ED00004762.png?f=avif&q=M&p=W320)](https://video.unext.jp/episode/SID0002220/ED00004762)
+
+U-NEXT 第 26 集 · UN26-C004　仰视斜正面。低束发甩向画左，脸部半明半暗，白色宽袖向右上伸展，深交领和斜绳可见。腰以下出画。 配图取色 宽袖暗面 `#61615F` [213, 70]
 
 ## [第三方造型参考](../../docs/design-references.md) · 原稿及官方颜色待核
 

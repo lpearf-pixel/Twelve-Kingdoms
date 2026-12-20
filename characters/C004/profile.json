@@ -48,6 +48,18 @@
       "title": "出版 · 风之万里 上卷第 111 页",
       "note": "待定色，未见同画彩稿。不与 TV 共用。",
       "frame_ids": []
+    },
+    {
+      "id": "snow23",
+      "title": "第23集 · 雪中近景",
+      "note": "白色内领与深色交领可辨，未见下装。",
+      "frame_ids": []
+    },
+    {
+      "id": "rope26",
+      "title": "第26集 · 绳索旁",
+      "note": "白色宽袖和深色交领。不能从相似领口确定与第23集同装。",
+      "frame_ids": []
     }
   ],
   "frames": [
@@ -377,6 +389,64 @@
       "size": [
         340,
         261
+      ],
+      "supplemental_view": false
+    },
+    {
+      "id": "UN23-C004",
+      "episode": 23,
+      "time": null,
+      "source": "https://video.unext.jp/episode/SID0002220/ED00004759",
+      "image": "https://imgc.nxtv.jp/img/info/eps/00004/ED00004759.png?f=avif&q=M&p=W320",
+      "sha256": "b939d44877a01234bcd9cfb0592a80d45c486cc53c1386b1317415f82a92f3d5",
+      "view": "近正面",
+      "variant": "snow23",
+      "notes": "近正面。雪中眉心抬起，双唇微开。中分发束收在耳后，白内领叠深交领。胸下出画。",
+      "status": "已验图，时间码待核",
+      "date": "2026-12-21",
+      "feet_visible": false,
+      "full_body": false,
+      "preview_sample": {
+        "part": "深色交领",
+        "xy": [
+          229,
+          163
+        ],
+        "hex": "#3A383B"
+      },
+      "provider": "U-NEXT",
+      "size": [
+        320,
+        180
+      ],
+      "supplemental_view": false
+    },
+    {
+      "id": "UN26-C004",
+      "episode": 26,
+      "time": null,
+      "source": "https://video.unext.jp/episode/SID0002220/ED00004762",
+      "image": "https://imgc.nxtv.jp/img/info/eps/00004/ED00004762.png?f=avif&q=M&p=W320",
+      "sha256": "7518e9b6f2a5426a34c452d8c633e506cb4997afd092835984ffdfcb0c99fa29",
+      "view": "仰视斜正面",
+      "variant": "rope26",
+      "notes": "仰视斜正面。低束发甩向画左，脸部半明半暗，白色宽袖向右上伸展，深交领和斜绳可见。腰以下出画。",
+      "status": "已验图，时间码待核",
+      "date": "2026-12-21",
+      "feet_visible": false,
+      "full_body": false,
+      "preview_sample": {
+        "part": "宽袖暗面",
+        "xy": [
+          213,
+          70
+        ],
+        "hex": "#61615F"
+      },
+      "provider": "U-NEXT",
+      "size": [
+        320,
+        180
       ],
       "supplemental_view": false
     }

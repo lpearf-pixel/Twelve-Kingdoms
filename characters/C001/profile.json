@@ -120,6 +120,12 @@
       "title": "第45集 · 瀑布旁对谈",
       "note": "束发、灰紫外衣和浅色怀中物。缺鞋，不能代替行旅装侧身全身。",
       "frame_ids": []
+    },
+    {
+      "id": "throne25",
+      "title": "庆国 · 第25集戴冠坐姿",
+      "note": "高冠、红腰带、黑金外层与白色褶层。与初敕及第40集冠服分查，同装待核。",
+      "frame_ids": []
     }
   ],
   "frames": [
@@ -1776,6 +1782,35 @@
       "size": [
         340,
         261
+      ],
+      "supplemental_view": false
+    },
+    {
+      "id": "UN25-C001",
+      "episode": 25,
+      "time": null,
+      "source": "https://video.unext.jp/episode/SID0002220/ED00004761",
+      "image": "https://imgc.nxtv.jp/img/info/eps/00004/ED00004761.png?f=avif&q=M&p=W320",
+      "sha256": "5542676efee91ed649942bba40b471a8cfb32c59fa06065d789b06a7da8e9f81",
+      "view": "斜正面坐姿",
+      "variant": "throne25",
+      "notes": "斜正面坐姿。左侧高冠、红发、黑金交领与红腰带，白色褶层垂至膝下。前缘挡住足部，不能作站姿。",
+      "status": "已验图，时间码待核",
+      "date": "2026-12-21",
+      "feet_visible": false,
+      "full_body": false,
+      "preview_sample": {
+        "part": "红腰带",
+        "xy": [
+          118,
+          86
+        ],
+        "hex": "#A14D3D"
+      },
+      "provider": "U-NEXT",
+      "size": [
+        320,
+        180
       ],
       "supplemental_view": false
     }

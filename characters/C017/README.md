@@ -4,7 +4,7 @@
 
 供王　｜　恭国与升山　｜　检索名 供王、供王珠晶
 
-**13 张电视画面**　宫装正侧背与升山服分开。画集查页 78。待补 严格侧身及正背足部。
+**13 张电视画面**　在位宫装追平视正背、严格侧身与鞋履，升山另核。画集查页 78。待补 仰视已见腰结与袖口，缺平视三面含鞋站姿。
 
 [升山时期的服装证据与画集页码](../../docs/tonan.md)
 
@@ -91,6 +91,12 @@
 仅定位 · [Z2803 第 28 集 18:10](https://tubitv.com/tv-shows/556892/s01-e28-a-great-distance-in-the-wind-the-sky-at-dawn-pt-6)　画面左下可见发髻后方的红绳结、两条垂穗与白领，腰背不全
 
 仅定位 · [Z2804 第 28 集 18:43](https://tubitv.com/tv-shows/556892/s01-e28-a-great-distance-in-the-wind-the-sky-at-dawn-pt-6)　左缘粉紫裙层下露出白色长褶层，结合下一站姿辨认，足部不可见
+
+## [分集配图](../../docs/episode-images.md) · 平台外链，时间码待核
+
+[![U-NEXT 第 27 集 · UN27-C017](https://imgc.nxtv.jp/img/info/eps/00004/ED00004763.png?f=avif&q=M&p=W320)](https://video.unext.jp/episode/SID0002220/ED00004763)
+
+U-NEXT 第 27 集 · UN27-C017　仰视斜正面。在位宫装。低头，红肩穗、深色前幅白边、浅黄绿宽袖和指尖可辨。金结两侧垂带覆在粉紫裙层上。左下有前景遮挡，裙摆与鞋出画。 配图取色 宽袖 `#E1E1C5` [239, 108]
 
 ## [第三方造型参考](../../docs/design-references.md) · 原稿及官方颜色待核
 

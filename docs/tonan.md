@@ -1,5 +1,7 @@
 # 珠晶与供麒｜《图南之翼》服装和视图
 
+[珠晶宫装与景麒兽形](episode-images.md#珠晶宫装与景麒兽形) · 第 27 集仰视可对照珠晶腰结、垂带与袖口，鞋未入画，限在位期。第 25 集阳子戴冠坐姿与初敕站姿分查。
+
 2026-12-18 · [17 条定位记录](../data/tonan-evidence.csv) · [通用设定表](model-sheets.md)
 
 [打开人物图册](portraits.md) · [按图号查询](../data/portrait-index.csv)

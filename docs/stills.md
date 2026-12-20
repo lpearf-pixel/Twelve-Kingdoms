@@ -36,7 +36,7 @@
 
 第 6 集 · 阳子行旅装与鼠形乐俊。侧面局部，腿脚未入画。
 
-[83 张分集配图，涉及 24 人、109 条人物标注（含 1 条补充视野）](episode-images.md)。外链配图单列，不计作带时间码截图或三视图验收。
+[89 张分集配图，涉及 25 人、116 条人物标注（含 1 条补充视野）](episode-images.md)。外链配图单列，不计作带时间码截图或三视图验收。
 
 [人物模型资产总览](character-assets.md) · [实测取色](../data/character-colors.csv)
 
@@ -57,6 +57,10 @@
 [中岛阳子](#中岛阳子) · [景麒](#景麒) · [乐俊](#乐俊) · [大木铃](#大木铃) · [祥琼](#祥琼) · [清秀](#清秀) · [远甫](#远甫) · [浩瀚](#浩瀚) · [桓魋](#桓魋) · [虎啸](#虎啸) · [夕晖](#夕晖) · [兰玉](#兰玉) · [桂桂](#桂桂) · [升纮](#升纮) · [呀峰](#呀峰) · [靖共](#靖共) · [舒觉](#舒觉) · [舒荣](#舒荣) · [柴望](#柴望) · [迅雷](#迅雷) · [劳蕃生](#劳蕃生) · [革牛](#革牛) · [凯之](#凯之)
 
 ### 中岛阳子
+
+[![U-NEXT 第25集](https://imgc.nxtv.jp/img/info/eps/00004/ED00004761.png?f=avif&q=M&p=W320)](https://video.unext.jp/episode/SID0002220/ED00004761)
+
+分集配图 · 时间码待核 · UN25-C001 中岛阳子 · 斜正面坐姿。左侧高冠、红发、黑金交领与红腰带，白色褶层垂至膝下。前缘挡住足部，不能作站姿。 红腰带 118,86 取样 #A14D3D。
 
 [出版参考 · BOOK5 上卷彩封、BOOK5P266-C001 下卷第 266 页](portraits.md#风之万里封面与插画) · 不计正片。
 
@@ -109,6 +113,10 @@
 
 ### 景麒
 
+[![U-NEXT 第25集](https://imgc.nxtv.jp/img/info/eps/00004/ED00004761.png?f=avif&q=M&p=W320)](https://video.unext.jp/episode/SID0002220/ED00004761)
+
+分集配图 · 时间码待核 · UN25-C002 景麒 · 兽形左向侧面。右侧角和耳朵靠近上缘，浅色长鬃沿胸前下垂。后躯出右框，蹄被前缘遮挡。与人形 DA25-C002 分开。 躯干 240,89 取样 #BEB6AF。
+
 [<img src="https://www.shinchosha.co.jp/12kokuki/img/log/20121005_1.png" width="160" alt="BOOK3P147-C002">](https://www.shinchosha.co.jp/12kokuki/log/28.html) [BOOK3P147-C002 · 新潮文库147页，姬路展目52，《青阳之曲》52页](portraits.md#幼年泰麒的两处出版插画) · 画右长发垂落，向左下方俯视，手臂交叠，袍褶可见，脚在画外。 黑白出版局部，颜色待定。
 
 [![第 13 集](https://is1-ssl.mzstatic.com/image/thumb/qCjtYHayngUZQN2K-0u22w/340x261KF.TVALC02.webp?color=1E2025&style=l)](https://tv.apple.com/jp/episode/%E6%9C%88%E3%81%AE%E5%BD%B1-%E5%BD%B1%E3%81%AE%E6%B5%B7--%E7%B5%82%E7%AB%A0/umc.cmc.6zcin3fqqzp8stdx129yh0dwz?showId=umc.cmc.2dietkwrdddpedk32ar757bd5)
@@ -129,6 +137,10 @@
 |[![景麒 左前景肩背](../assets/stills/ep01/12-15.jpg)](../assets/stills/ep01/12-15.jpg)|[第 1 集](https://tubitv.com/tv-shows/556865/s01-e01-shadow-of-the-moon-sea-of-the-shadow-pt-1) **12:15** · J0103<br>**左前景肩背**<br>左侧逆光长发、灰紫肩袖与黑色衣身。头脸和脚出画，右侧阳子另见 Y0105。|
 
 ### 乐俊
+
+[![U-NEXT 第29集](https://imgc.nxtv.jp/img/info/eps/00004/ED00004765.png?f=avif&q=M&p=W320)](https://video.unext.jp/episode/SID0002220/ED00004765)
+
+分集配图 · 时间码待核 · UN29-C003 乐俊 · 鼠形右向斜面。圆耳上缘出画，黑亮眼睛、浅色口鼻、长须和灰蓝胸毛可辨。腹部以下出画。 额毛 140,38 取样 #808E8F。
 
 [![第 31 集](https://is1-ssl.mzstatic.com/image/thumb/D-5wWlbQuDw8ZniHD0YQmA/340x261KF.TVALC02.webp?color=B2D4F2&style=l)](https://tv.apple.com/jp/episode/%E9%A2%A8%E3%81%AE%E4%B8%87%E9%87%8C-%E9%BB%8E%E6%98%8E%E3%81%AE%E7%A9%BA--%E8%BB%A2%E7%AB%A0/umc.cmc.6yop6n3hh05a1wv70hk8nfbwt?showId=umc.cmc.2dietkwrdddpedk32ar757bd5)
 
@@ -157,6 +169,14 @@
 
 ### 大木铃
 
+[![U-NEXT 第26集](https://imgc.nxtv.jp/img/info/eps/00004/ED00004762.png?f=avif&q=M&p=W320)](https://video.unext.jp/episode/SID0002220/ED00004762)
+
+分集配图 · 时间码待核 · UN26-C004 大木铃 · 仰视斜正面。低束发甩向画左，脸部半明半暗，白色宽袖向右上伸展，深交领和斜绳可见。腰以下出画。 宽袖暗面 213,70 取样 #61615F。
+
+[![U-NEXT 第23集](https://imgc.nxtv.jp/img/info/eps/00004/ED00004759.png?f=avif&q=M&p=W320)](https://video.unext.jp/episode/SID0002220/ED00004759)
+
+分集配图 · 时间码待核 · UN23-C004 大木铃 · 近正面。雪中眉心抬起，双唇微开。中分发束收在耳后，白内领叠深交领。胸下出画。 深色交领 229,163 取样 #3A383B。
+
 [出版参考 · BOOK5U-C004 上卷彩封、BOOK5P111-C004 上卷第 111 页](portraits.md#风之万里封面与插画) · 不计正片。
 
 [第17、21集署名木鈴](https://www.mau2.com/anime/juunikokuki/casts?page=2)，与[原案目录74a、74b](https://yamadakawaraban.ninja-web.net/TVanimationTwelveKingdomsCharacterBlueprintList_osaka20240502.pdf#page=1)的大木鈴对应。新增候选集，尚未验图。
@@ -177,6 +197,10 @@
 |[![大木铃 后景局部](../assets/stills/ep28/06-18.jpg)](../assets/stills/ep28/06-18.jpg)|[第 28 集](https://tubitv.com/tv-shows/556892/s01-e28-a-great-distance-in-the-wind-the-sky-at-dawn-pt-6) **06:18** · S2802<br>**后景局部**<br>清秀身后可见中分深发、灰紫肩部和白袖，脸被马尾遮住。与 S2801 对看，不据此定表情或鞋履。|
 
 ### 祥琼
+
+[![U-NEXT 第24集](https://imgc.nxtv.jp/img/info/eps/00004/ED00004760.png?f=avif&q=M&p=W320)](https://video.unext.jp/episode/SID0002220/ED00004760)
+
+分集配图 · 时间码待核 · UN24-C005 祥琼 · 左向侧脸。雪中压眉向下看，浅色头巾下露出蓝紫长发，颈侧浅色衣缘可见。肩以下出画。 发束 243,94 取样 #545B76。
 
 [出版参考 · BOOK5U-C005 上卷彩封](portraits.md#风之万里封面与插画) · 不计正片。
 
@@ -342,7 +366,11 @@
 
 ### 珠晶
 
-供王 · 宫装正侧背与升山服分开  
+[![U-NEXT 第27集](https://imgc.nxtv.jp/img/info/eps/00004/ED00004763.png?f=avif&q=M&p=W320)](https://video.unext.jp/episode/SID0002220/ED00004763)
+
+分集配图 · 时间码待核 · UN27-C017 珠晶 · 仰视斜正面。在位宫装。低头，红肩穗、深色前幅白边、浅黄绿宽袖和指尖可辨。金结两侧垂带覆在粉紫裙层上。左下有前景遮挡，裙摆与鞋出画。 宽袖 239,108 取样 #E1E1C5。
+
+供王 · 在位宫装追平视正背、严格侧身与鞋履，升山另核  
 [返回恭国与升山](#恭国与升山)
 
 |画面|出处与可见范围|

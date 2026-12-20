@@ -92,6 +92,10 @@ Apple TV 日本 第 31 集 · AT31-C005　斜正面。左侧蓝紫长发，灰�
 
 Apple TV 日本 第 38 集 · AT38-C005　左向侧面。中间蓝紫卷发与粉色领缘，下颌和肩线部分受挡。 配图下缘模糊，未见完整足部。
 
+[![U-NEXT 第 24 集 · UN24-C005](https://imgc.nxtv.jp/img/info/eps/00004/ED00004760.png?f=avif&q=M&p=W320)](https://video.unext.jp/episode/SID0002220/ED00004760)
+
+U-NEXT 第 24 集 · UN24-C005　左向侧脸。雪中压眉向下看，浅色头巾下露出蓝紫长发，颈侧浅色衣缘可见。肩以下出画。 配图取色 发束 `#545B76` [243, 94]
+
 ## [第三方造型参考](../../docs/design-references.md) · 原稿及官方颜色待核
 
 [![AC14545 · 斜正 · 见鞋](https://ami.animecharactersdatabase.com/images/TwelveKingdoms/Shoukei_thumb.jpg)](https://www.animecharactersdatabase.com/characters.php?id=14545)

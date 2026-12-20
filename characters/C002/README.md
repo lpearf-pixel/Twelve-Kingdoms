@@ -96,6 +96,10 @@ dアニメストア 第 39 集 · DA39-C002　正面兽形，足部未完整显�
 
 Apple TV 日本 第 13 集 · AT13-C002　受缚近正面。浅色长发，额面有交叉束带，深色织物包裹肩部。 配图下缘模糊，未见完整足部。 配图取色 浅发夜景 `#827F75` [118, 23]
 
+[![U-NEXT 第 25 集 · UN25-C002](https://imgc.nxtv.jp/img/info/eps/00004/ED00004761.png?f=avif&q=M&p=W320)](https://video.unext.jp/episode/SID0002220/ED00004761)
+
+U-NEXT 第 25 集 · UN25-C002　兽形左向侧面。右侧角和耳朵靠近上缘，浅色长鬃沿胸前下垂。后躯出右框，蹄被前缘遮挡。与人形 DA25-C002 分开。 配图取色 躯干 `#BEB6AF` [240, 89]
+
 ## [第三方造型参考](../../docs/design-references.md) · 原稿及官方颜色待核
 
 [![AC14532 · 近正面 · 见鞋](https://ami.animecharactersdatabase.com/images/TwelveKingdoms/Keiki_thumb.jpg)](https://www.animecharactersdatabase.com/characters.php?id=14532)

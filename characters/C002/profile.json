@@ -531,6 +531,35 @@
         261
       ],
       "supplemental_view": false
+    },
+    {
+      "id": "UN25-C002",
+      "episode": 25,
+      "time": null,
+      "source": "https://video.unext.jp/episode/SID0002220/ED00004761",
+      "image": "https://imgc.nxtv.jp/img/info/eps/00004/ED00004761.png?f=avif&q=M&p=W320",
+      "sha256": "5542676efee91ed649942bba40b471a8cfb32c59fa06065d789b06a7da8e9f81",
+      "view": "兽形左向侧面",
+      "variant": "beast",
+      "notes": "兽形左向侧面。右侧角和耳朵靠近上缘，浅色长鬃沿胸前下垂。后躯出右框，蹄被前缘遮挡。与人形 DA25-C002 分开。",
+      "status": "已验图，时间码待核",
+      "date": "2026-12-21",
+      "feet_visible": false,
+      "full_body": false,
+      "preview_sample": {
+        "part": "躯干",
+        "xy": [
+          240,
+          89
+        ],
+        "hex": "#BEB6AF"
+      },
+      "provider": "U-NEXT",
+      "size": [
+        320,
+        180
+      ],
+      "supplemental_view": false
     }
   ],
   "design_references": [

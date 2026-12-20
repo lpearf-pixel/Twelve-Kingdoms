@@ -434,6 +434,35 @@
         261
       ],
       "supplemental_view": false
+    },
+    {
+      "id": "UN29-C003",
+      "episode": 29,
+      "time": null,
+      "source": "https://video.unext.jp/episode/SID0002220/ED00004765",
+      "image": "https://imgc.nxtv.jp/img/info/eps/00004/ED00004765.png?f=avif&q=M&p=W320",
+      "sha256": "b7d440c7448afcc96c34314e98a062c337e11840236501936f5937b61147abf2",
+      "view": "鼠形右向斜面",
+      "variant": "rat",
+      "notes": "鼠形右向斜面。圆耳上缘出画，黑亮眼睛、浅色口鼻、长须和灰蓝胸毛可辨。腹部以下出画。",
+      "status": "已验图，时间码待核",
+      "date": "2026-12-21",
+      "feet_visible": false,
+      "full_body": false,
+      "preview_sample": {
+        "part": "额毛",
+        "xy": [
+          140,
+          38
+        ],
+        "hex": "#808E8F"
+      },
+      "provider": "U-NEXT",
+      "size": [
+        320,
+        180
+      ],
+      "supplemental_view": false
     }
   ]
 }
