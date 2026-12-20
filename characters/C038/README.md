@@ -8,7 +8,11 @@
 
 ![第 1 集 18:13 · 俯身全身](../../assets/stills/ep01/18-13.jpg)
 
-[第 1 集 18:13 · 俯身全身](https://tubitv.com/tv-shows/556865/s01-e01-shadow-of-the-moon-sea-of-the-shadow-pt-1) · TV01-03 · 阶段待核　左侧双手撑膝，深色百褶裙、白袜和黑鞋。雨夜远景，不能作直立比例
+[第 1 集 18:13 · 俯身全身](https://tubitv.com/tv-shows/556865/s01-e01-shadow-of-the-moon-sea-of-the-shadow-pt-1) · TV01-03 · ep01_rain　左侧双手撑膝，深色百褶裙、白袜和黑鞋。雨夜远景，不能作直立比例
+
+## 剧情阶段与造型判断（含剧透）
+
+**第1集 · 雨夜校服** `ep01_rain`　俯身远景仅看鞋袜位置，后领和短发取自斜背近景。　TV01-03 / TV01-05
 
 ## 人物关系与发生时点
 
@@ -24,11 +28,17 @@
 
 **知情时点** · [TV 第8集 · U-NEXT 分集简介](https://www.video.unext.jp/title/SID0002220)　受召时得知阳子尚在人世。不能据此推定已知阳子的王位或塙王的动机。
 
+## 镜头色样
+
+![镜头色值与坐标](colors.svg)
+
+原图左上为原点，5×5 像素中位数。保留环境光偏色，不作官方标准色。
+
 ## 其余电视画面
 
 ![第 1 集 19:02 · 斜背上身](../../assets/stills/ep01/19-02.jpg)
 
-[第 1 集 19:02 · 斜背上身](https://tubitv.com/tv-shows/556865/s01-e01-shadow-of-the-moon-sea-of-the-shadow-pt-1) · TV01-05 · 阶段待核　左侧齐颈短发，水手服后领有白线
+[第 1 集 19:02 · 斜背上身](https://tubitv.com/tv-shows/556865/s01-e01-shadow-of-the-moon-sea-of-the-shadow-pt-1) · TV01-05 · ep01_rain　左侧齐颈短发，水手服后领有白线。后领白线在画右沿肩折向上，发尾露出后颈，腰以下出画。
 
 ## [分集配图](../../docs/episode-images.md) · 平台外链，时间码待核
 

@@ -58,14 +58,78 @@
       "time": "21:48",
       "source": "https://tubitv.com/tv-shows/556905/s01-e41-sea-god-of-the-east-azure-sea-of-the-west-pt-1",
       "view": "斜背上身",
-      "notes": "后脑红色系绳与金色回纹领边，发尾出画",
+      "notes": "后脑红色系绳与金色回纹领边，发尾出画。白色高领高出金边，马尾垂在画左，遮住部分后领纹样。",
       "variant": "early",
       "path": "assets/stills/ep41/21-48.jpg",
       "url": "https://raw.githubusercontent.com/lpearf-pixel/Twelve-Kingdoms/main/assets/stills/ep41/21-48.jpg",
       "sha256": "a93c1ee7fd466f94fd3bc3bdae924fe0c963729a873ee55242c96d4ed433ff21"
     }
   ],
-  "colors": [],
+  "colors": [
+    {
+      "part": "雁国额",
+      "hex": "#D9AB93",
+      "xy": [
+        490,
+        119
+      ],
+      "frame": "TV41-25"
+    },
+    {
+      "part": "雁国高领",
+      "hex": "#E9E9E9",
+      "xy": [
+        568,
+        287
+      ],
+      "frame": "TV41-25"
+    },
+    {
+      "part": "雁国袍袖",
+      "hex": "#313A3F",
+      "xy": [
+        471,
+        197
+      ],
+      "frame": "TV41-27"
+    },
+    {
+      "part": "雁国马尾",
+      "hex": "#353B37",
+      "xy": [
+        182,
+        210
+      ],
+      "frame": "TV41-31"
+    },
+    {
+      "part": "雁国领纹",
+      "hex": "#B68531",
+      "xy": [
+        292,
+        338
+      ],
+      "frame": "TV41-31"
+    },
+    {
+      "part": "雁国领底",
+      "hex": "#D6AE59",
+      "xy": [
+        268,
+        321
+      ],
+      "frame": "TV41-31"
+    },
+    {
+      "part": "雁国袍背",
+      "hex": "#303B3D",
+      "xy": [
+        321,
+        401
+      ],
+      "frame": "TV41-31"
+    }
+  ],
   "publications": [
     {
       "id": "P09",

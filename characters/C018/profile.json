@@ -75,7 +75,7 @@
       "time": "04:40",
       "source": "https://tubitv.com/tv-shows/556891/s01-e27-a-great-distance-in-the-wind-the-sky-at-dawn-pt-5",
       "view": "正面站姿",
-      "notes": "左侧灰青门襟镶白边，五道金扣。桌面挡住下摆",
+      "notes": "左侧灰青门襟镶白边，五道金扣。桌面挡住下摆。白边沿领口折成尖角，最上方一扣位于喉下，其余四扣沿中线排列。",
       "variant": "court",
       "path": "assets/stills/ep27/04-40.jpg",
       "url": "https://raw.githubusercontent.com/lpearf-pixel/Twelve-Kingdoms/main/assets/stills/ep27/04-40.jpg",
@@ -337,6 +337,15 @@
         307
       ],
       "frame": "K2805"
+    },
+    {
+      "part": "左袖内褶",
+      "hex": "#201F24",
+      "xy": [
+        260,
+        350
+      ],
+      "frame": "K2703"
     }
   ],
   "publications": [

@@ -8,7 +8,17 @@
   "group": "蓬莱",
   "role": "阳子的同学",
   "focus": "水手服和异世界装束",
-  "variants": [],
+  "variants": [
+    {
+      "id": "ep01_rain",
+      "title": "第1集 · 雨夜校服",
+      "note": "俯身远景仅看鞋袜位置，后领和短发取自斜背近景。",
+      "frame_ids": [
+        "TV01-03",
+        "TV01-05"
+      ]
+    }
+  ],
   "frames": [
     {
       "id": "TV01-03",
@@ -17,7 +27,7 @@
       "source": "https://tubitv.com/tv-shows/556865/s01-e01-shadow-of-the-moon-sea-of-the-shadow-pt-1",
       "view": "俯身全身",
       "notes": "左侧双手撑膝，深色百褶裙、白袜和黑鞋。雨夜远景，不能作直立比例",
-      "variant": null,
+      "variant": "ep01_rain",
       "path": "assets/stills/ep01/18-13.jpg",
       "url": "https://raw.githubusercontent.com/lpearf-pixel/Twelve-Kingdoms/main/assets/stills/ep01/18-13.jpg",
       "sha256": "91b8b8bf5313d10807f9230b0415aae2967154d5d77475bb10914e69e3e47c1e"
@@ -28,14 +38,42 @@
       "time": "19:02",
       "source": "https://tubitv.com/tv-shows/556865/s01-e01-shadow-of-the-moon-sea-of-the-shadow-pt-1",
       "view": "斜背上身",
-      "notes": "左侧齐颈短发，水手服后领有白线",
-      "variant": null,
+      "notes": "左侧齐颈短发，水手服后领有白线。后领白线在画右沿肩折向上，发尾露出后颈，腰以下出画。",
+      "variant": "ep01_rain",
       "path": "assets/stills/ep01/19-02.jpg",
       "url": "https://raw.githubusercontent.com/lpearf-pixel/Twelve-Kingdoms/main/assets/stills/ep01/19-02.jpg",
       "sha256": "19d0dc5d894d6a923d54c462d8034c88e96eed85cfbcc854ccacf533c4e7b3fe"
     }
   ],
-  "colors": [],
+  "colors": [
+    {
+      "part": "雨夜短发",
+      "hex": "#323031",
+      "xy": [
+        202,
+        96
+      ],
+      "frame": "TV01-05"
+    },
+    {
+      "part": "雨夜后领",
+      "hex": "#3D3D3D",
+      "xy": [
+        132,
+        221
+      ],
+      "frame": "TV01-05"
+    },
+    {
+      "part": "雨夜发亮部",
+      "hex": "#5A5555",
+      "xy": [
+        238,
+        75
+      ],
+      "frame": "TV01-05"
+    }
+  ],
   "publications": [
     {
       "id": "BX1-C038",

@@ -28,6 +28,12 @@
 
 - [成笙](../C034/) → [尚隆](../C030/)　武官 · 雁国　[待逐章复核 · 项目工作表](https://raw.githubusercontent.com/lpearf-pixel/Twelve-Kingdoms/main/data/characters.csv)
 
+## 镜头色样
+
+![镜头色值与坐标](colors.svg)
+
+原图左上为原点，5×5 像素中位数。保留环境光偏色，不作官方标准色。
+
 ## 其余电视画面
 
 ![第 41 集 21:16 · 左向站姿](../../assets/stills/ep41/21-16.jpg)
@@ -36,7 +42,7 @@
 
 ![第 41 集 21:48 · 斜背上身](../../assets/stills/ep41/21-48.jpg)
 
-[第 41 集 21:48 · 斜背上身](https://tubitv.com/tv-shows/556905/s01-e41-sea-god-of-the-east-azure-sea-of-the-west-pt-1) · TV41-31 · early　后脑红色系绳与金色回纹领边，发尾出画
+[第 41 集 21:48 · 斜背上身](https://tubitv.com/tv-shows/556905/s01-e41-sea-god-of-the-east-azure-sea-of-the-west-pt-1) · TV41-31 · early　后脑红色系绳与金色回纹领边，发尾出画。白色高领高出金边，马尾垂在画左，遮住部分后领纹样。
 
 ## [分集配图](../../docs/episode-images.md) · 平台外链，时间码待核
 

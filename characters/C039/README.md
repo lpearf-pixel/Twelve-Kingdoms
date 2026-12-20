@@ -8,11 +8,21 @@
 
 ![第 1 集 18:13 · 坐姿全身](../../assets/stills/ep01/18-13.jpg)
 
-[第 1 集 18:13 · 坐姿全身](https://tubitv.com/tv-shows/556865/s01-e01-shadow-of-the-moon-sea-of-the-shadow-pt-1) · TV01-04 · 阶段待核　中间向后支撑，外套敞开，双脚可见。远景
+[第 1 集 18:13 · 坐姿全身](https://tubitv.com/tv-shows/556865/s01-e01-shadow-of-the-moon-sea-of-the-shadow-pt-1) · TV01-04 · ep01_rain　中间向后支撑，外套敞开，双脚可见。远景。画左一膝抬高，另一腿横屈，浅色鞋尖朝画左。
+
+## 剧情阶段与造型判断（含剧透）
+
+**第1集 · 雨夜校服** `ep01_rain`　坐姿远景，雨夜偏色明显，不可推定日光下的服色。　TV01-04
 
 ## 人物关系与发生时点
 
 - [浅野郁也](../C039/) → [中岛阳子](../C001/)　同学，被卷入渡海 · 电视版第2集　[TV 限定 · Tubi](https://tubitv.com/tv-shows/556866/s01-e02-shadow-of-the-moon-sea-of-the-shadow-pt-2)
+
+## 镜头色样
+
+![镜头色值与坐标](colors.svg)
+
+原图左上为原点，5×5 像素中位数。保留环境光偏色，不作官方标准色。
 
 ## [分集配图](../../docs/episode-images.md) · 平台外链，时间码待核
 

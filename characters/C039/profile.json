@@ -6,7 +6,16 @@
   "group": "蓬莱",
   "role": "阳子的同学",
   "focus": "校服和旅装",
-  "variants": [],
+  "variants": [
+    {
+      "id": "ep01_rain",
+      "title": "第1集 · 雨夜校服",
+      "note": "坐姿远景，雨夜偏色明显，不可推定日光下的服色。",
+      "frame_ids": [
+        "TV01-04"
+      ]
+    }
+  ],
   "frames": [
     {
       "id": "TV01-04",
@@ -14,14 +23,42 @@
       "time": "18:13",
       "source": "https://tubitv.com/tv-shows/556865/s01-e01-shadow-of-the-moon-sea-of-the-shadow-pt-1",
       "view": "坐姿全身",
-      "notes": "中间向后支撑，外套敞开，双脚可见。远景",
-      "variant": null,
+      "notes": "中间向后支撑，外套敞开，双脚可见。远景。画左一膝抬高，另一腿横屈，浅色鞋尖朝画左。",
+      "variant": "ep01_rain",
       "path": "assets/stills/ep01/18-13.jpg",
       "url": "https://raw.githubusercontent.com/lpearf-pixel/Twelve-Kingdoms/main/assets/stills/ep01/18-13.jpg",
       "sha256": "91b8b8bf5313d10807f9230b0415aae2967154d5d77475bb10914e69e3e47c1e"
     }
   ],
-  "colors": [],
+  "colors": [
+    {
+      "part": "雨夜裤膝",
+      "hex": "#403F3F",
+      "xy": [
+        248,
+        192
+      ],
+      "frame": "TV01-04"
+    },
+    {
+      "part": "雨夜裤腿",
+      "hex": "#3C3E3C",
+      "xy": [
+        279,
+        226
+      ],
+      "frame": "TV01-04"
+    },
+    {
+      "part": "雨夜外套",
+      "hex": "#39373C",
+      "xy": [
+        310,
+        196
+      ],
+      "frame": "TV01-04"
+    }
+  ],
   "publications": [
     {
       "id": "BX1-C039",

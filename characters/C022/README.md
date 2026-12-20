@@ -8,7 +8,7 @@
 
 ![第 18 集 11:35 · 正面上身](../../assets/stills/ep18/11-35.jpg)
 
-[第 18 集 11:35 · 正面上身](https://tubitv.com/tv-shows/556882/s01-e18-sea-of-the-wind-shore-of-the-labyrinth-pt-4) · TV18-13 · candidate　白发后束，两侧长鬓。青色内领外罩金边深袍
+[第 18 集 11:35 · 正面上身](https://tubitv.com/tv-shows/556882/s01-e18-sea-of-the-wind-shore-of-the-labyrinth-pt-4) · TV18-13 · candidate　白发后束，两侧长鬓。青色内领外罩金边深袍。内领在喉下交叠，浅金宽边横过胸前，画右细杆遮住部分领缘。
 
 ## 剧情阶段与造型判断（含剧透）
 
@@ -23,6 +23,12 @@
 - [泰麒](../C021/) → [骁宗](../C022/)　寻找失踪的王 · 重返戴国　[白银之墟 玄之月](https://www.shinchosha.co.jp/12kokuki/series/10.html)
 
 - [阿选](../C029/) → [骁宗](../C022/)　同为将领，处于竞争关系 · 戴国　[白银之墟 玄之月](https://www.shinchosha.co.jp/12kokuki/series/10.html)
+
+## 镜头色样
+
+![镜头色值与坐标](colors.svg)
+
+原图左上为原点，5×5 像素中位数。保留环境光偏色，不作官方标准色。
 
 ## [分集配图](../../docs/episode-images.md) · 平台外链，时间码待核
 

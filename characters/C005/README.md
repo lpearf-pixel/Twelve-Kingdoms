@@ -8,7 +8,7 @@
 
 ![第 27 集 03:00 · 右向低头](../../assets/stills/ep27/03-00.jpg)
 
-[第 27 集 03:00 · 右向低头](https://tubitv.com/tv-shows/556891/s01-e27-a-great-distance-in-the-wind-the-sky-at-dawn-pt-5) · X2701 · kyou　侧脸近特写。眉眼下压、露齿，适合核对表情
+[第 27 集 03:00 · 右向低头](https://tubitv.com/tv-shows/556891/s01-e27-a-great-distance-in-the-wind-the-sky-at-dawn-pt-5) · X2701 · kyou　侧脸近特写。眉眼下压、露齿，适合核对表情。蓝灰额发斜压眉梢，紫色虹膜只露一小段，衣领未入画。
 
 ## 剧情阶段与造型判断（含剧透）
 
@@ -39,6 +39,12 @@
 ## 当时所知与行动
 
 **TV 分集简介** · [TV 第26集 · Hulu 日本分集简介](https://www.hulu.jp/watch/60740254?sc=1)　第26集里人已知她的身份，州师制止私刑。不能据此将知情时点提前到她刚到里家时。
+
+## 镜头色样
+
+![镜头色值与坐标](colors.svg)
+
+原图左上为原点，5×5 像素中位数。保留环境光偏色，不作官方标准色。
 
 ## [分集配图](../../docs/episode-images.md) · 平台外链，时间码待核
 

@@ -43,14 +43,42 @@
       "time": "03:00",
       "source": "https://tubitv.com/tv-shows/556891/s01-e27-a-great-distance-in-the-wind-the-sky-at-dawn-pt-5",
       "view": "右向低头",
-      "notes": "侧脸近特写。眉眼下压、露齿，适合核对表情",
+      "notes": "侧脸近特写。眉眼下压、露齿，适合核对表情。蓝灰额发斜压眉梢，紫色虹膜只露一小段，衣领未入画。",
       "variant": "kyou",
       "path": "assets/stills/ep27/03-00.jpg",
       "url": "https://raw.githubusercontent.com/lpearf-pixel/Twelve-Kingdoms/main/assets/stills/ep27/03-00.jpg",
       "sha256": "5c9261123956d41a3389eceb53bab8bb4e9b4e11ee0844e83a31c3d696531e65"
     }
   ],
-  "colors": [],
+  "colors": [
+    {
+      "part": "恭国发亮部",
+      "hex": "#555A77",
+      "xy": [
+        61,
+        54
+      ],
+      "frame": "X2701"
+    },
+    {
+      "part": "恭国发暗部",
+      "hex": "#2D313D",
+      "xy": [
+        146,
+        331
+      ],
+      "frame": "X2701"
+    },
+    {
+      "part": "恭国颊",
+      "hex": "#D8B1A0",
+      "xy": [
+        392,
+        360
+      ],
+      "frame": "X2701"
+    }
+  ],
   "publications": [
     {
       "id": "P13",

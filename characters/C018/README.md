@@ -40,7 +40,7 @@
 
 ![第 27 集 04:40 · 正面站姿](../../assets/stills/ep27/04-40.jpg)
 
-[第 27 集 04:40 · 正面站姿](https://tubitv.com/tv-shows/556891/s01-e27-a-great-distance-in-the-wind-the-sky-at-dawn-pt-5) · K2703 · court　左侧灰青门襟镶白边，五道金扣。桌面挡住下摆
+[第 27 集 04:40 · 正面站姿](https://tubitv.com/tv-shows/556891/s01-e27-a-great-distance-in-the-wind-the-sky-at-dawn-pt-5) · K2703 · court　左侧灰青门襟镶白边，五道金扣。桌面挡住下摆。白边沿领口折成尖角，最上方一扣位于喉下，其余四扣沿中线排列。
 
 ![第 27 集 05:23 · 正面上身](../../assets/stills/ep27/05-23.jpg)
 
