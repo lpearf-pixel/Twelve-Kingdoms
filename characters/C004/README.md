@@ -64,6 +64,10 @@ Tubi 第 33 集 · EP33-C004　近正面，脚部出画。束发，白色内领�
 
 Tubi 第 37 集 · EP37-C004　正面，脚部出画。束发，眼睛睁大，浅色围布覆盖双肩。夜景偏蓝。
 
+[![Apple TV 日本 第 38 集 · AT38-C004](https://is1-ssl.mzstatic.com/image/thumb/EPfemha2cdJA4u4p1qOuaw/340x261KF.TVALC02.webp?color=050811&style=l)](https://tv.apple.com/jp/episode/%E9%A2%A8%E3%81%AE%E4%B8%87%E9%87%8C-%E9%BB%8E%E6%98%8E%E3%81%AE%E7%A9%BA--%E5%8D%81%E4%BA%94%E7%AB%A0/umc.cmc.485bqut1zsuuwd32ygvu5ucfd?showId=umc.cmc.2dietkwrdddpedk32ar757bd5)
+
+Apple TV 日本 第 38 集 · AT38-C004　左向侧面。右侧束发，耳前碎发下垂，眉头紧锁。 配图下缘模糊，未见完整足部。 配图取色 头发 `#514844` [272, 36]
+
 ## [第三方造型参考](../../docs/design-references.md) · 原稿及官方颜色待核
 
 [![AC14549 · 近正面 · 见鞋](https://ami.animecharactersdatabase.com/images/TwelveKingdoms/Suzu_thumb.jpg)](https://www.animecharactersdatabase.com/characters.php?id=14549)

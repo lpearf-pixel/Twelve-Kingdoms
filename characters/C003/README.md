@@ -66,6 +66,18 @@ dアニメストア 第 31 集 · DA31-C003　斜正面，足部未完整显示�
 
 U-NEXT 第 6 集 · UN06-C003　右向仰头。左侧鼠形，口衔草叶，圆耳与背负绳结可辨，下身及脚出画。 配图取色 耳内 `#816F6C` [337, 453]
 
+[![Apple TV 日本 第 6 集 · AT06-C003](https://is1-ssl.mzstatic.com/image/thumb/ORj_GmMSAFdeRwyCcSkivA/340x261KF.TVALC02.webp?color=574B43&style=l)](https://tv.apple.com/jp/episode/%E6%9C%88%E3%81%AE%E5%BD%B1-%E5%BD%B1%E3%81%AE%E6%B5%B7--%E5%85%AD%E7%AB%A0/umc.cmc.4f1yx28ogydxmrh8kqf74ew1x?showId=umc.cmc.2dietkwrdddpedk32ar757bd5)
+
+Apple TV 日本 第 6 集 · AT06-C003　右向斜面。右下圆耳、浅色口鼻与胡须，前肢不清。 配图下缘模糊，未见完整足部。 配图取色 额毛 `#928F8D` [233, 115]
+
+[![Apple TV 日本 第 10 集 · AT10-C003](https://is1-ssl.mzstatic.com/image/thumb/hUZ5eCE6oVUQIHf8geLdIg/340x261KF.TVALC02.webp?color=8E5C00&style=l)](https://tv.apple.com/jp/episode/%E6%9C%88%E3%81%AE%E5%BD%B1-%E5%BD%B1%E3%81%AE%E6%B5%B7--%E5%8D%81%E7%AB%A0/umc.cmc.333th5fzyrbg1q2o22kqrxn6z?showId=umc.cmc.2dietkwrdddpedk32ar757bd5)
+
+Apple TV 日本 第 10 集 · AT10-C003　仰头局部。左下只见鼠形头部，鼻尖朝上，耳、胡须可辨。 配图下缘模糊，未见完整足部。
+
+[![Apple TV 日本 第 31 集 · AT31-C003](https://is1-ssl.mzstatic.com/image/thumb/D-5wWlbQuDw8ZniHD0YQmA/340x261KF.TVALC02.webp?color=B2D4F2&style=l)](https://tv.apple.com/jp/episode/%E9%A2%A8%E3%81%AE%E4%B8%87%E9%87%8C-%E9%BB%8E%E6%98%8E%E3%81%AE%E7%A9%BA--%E8%BB%A2%E7%AB%A0/umc.cmc.6yop6n3hh05a1wv70hk8nfbwt?showId=umc.cmc.2dietkwrdddpedk32ar757bd5)
+
+Apple TV 日本 第 31 集 · AT31-C003　左向侧面。右前景鼠形，近侧耳廓和眼睛清楚，颈下有橙色布料。 配图下缘模糊，未见完整足部。 配图取色 耳内 `#7F6C6E` [288, 72]
+
 ## 出版图与辅助线索 · 外链可能失效
 
 ![月の影 影の海 头像](https://www.shinchosha.co.jp/12kokuki/img/common/chara/chara_thumb_22.jpg)

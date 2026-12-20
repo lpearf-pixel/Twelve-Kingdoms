@@ -14,7 +14,11 @@
 
 第 6 集 · 阳子行旅装与鼠形乐俊。侧面局部，腿脚未入画。
 
-[72 张分集配图，涉及 23 人、90 条人物标注（含 1 条补充视野）](docs/episode-images.md)。外链配图单列，不计作带时间码截图或三视图验收。
+|犬狼真君与天犬 · 第 17 集|幼年泰麒与白汕子 · 第 18 集|
+|---|---|
+|[![第 17 集](https://is1-ssl.mzstatic.com/image/thumb/Q3dpNC2kSZvbMBAdMrsQkw/340x261KF.TVALC02.webp?color=969085&style=l)](https://tv.apple.com/jp/episode/%E9%A2%A8%E3%81%AE%E6%B5%B7-%E8%BF%B7%E5%AE%AE%E3%81%AE%E5%B2%B8--%E4%B8%89%E7%AB%A0/umc.cmc.4anx44yz8pwp8nf2jbanzoq4o?showId=umc.cmc.2dietkwrdddpedk32ar757bd5)|[![第 18 集](https://is1-ssl.mzstatic.com/image/thumb/jninUW9UaKRoaRLxAgwcIA/340x261KF.TVALC02.webp?color=356B52&style=l)](https://tv.apple.com/jp/episode/%E9%A2%A8%E3%81%AE%E6%B5%B7-%E8%BF%B7%E5%AE%AE%E3%81%AE%E5%B2%B8--%E5%9B%9B%E7%AB%A0/umc.cmc.5khuhsnm2tvtc7fkvay8asqjp?showId=umc.cmc.2dietkwrdddpedk32ar757bd5)|
+
+[83 张分集配图，涉及 24 人、109 条人物标注（含 1 条补充视野）](docs/episode-images.md)。外链配图单列，不计作带时间码截图或三视图验收。
 
 |芥瑚与阳子 · 第 2 集|塙麟 · 第 5 集|阳子武装站姿 · 第 36 集|
 |---|---|---|
@@ -70,17 +74,17 @@
 
 [白银四卷封面核对](docs/portraits.md#白银四卷封面) · 出版色，均未见鞋。
 
-68 个角色中 32 个已有电视动画截图。按角色查图、服装、表情、画集页码与实测配色。完整三视图仍待核验。
+69 个角色中 32 个已有电视动画截图。按角色查图、服装、表情、画集页码与实测配色。完整三视图仍待核验。
 
 ## [按人物查截图与缺图清单](docs/stills.md)
 
-[68 个角色档案与候选集](data/characters.csv) · [按时间查画面](data/tv-frames.csv)
+[69 个角色档案与候选集](data/characters.csv) · [按时间查画面](data/tv-frames.csv)
 
 |分组|已收录截图|待补图或核对片源|
 |---|---|---|
 |庆国及庆国相关人物|[中岛阳子](docs/stills.md#中岛阳子) · [景麒](docs/stills.md#景麒) · [乐俊](docs/stills.md#乐俊) · [大木铃](docs/stills.md#大木铃) · [祥琼](docs/stills.md#祥琼) · [清秀](docs/stills.md#清秀) · [桓魋](docs/stills.md#桓魋) · [虎啸](docs/stills.md#虎啸) · [夕晖](docs/stills.md#夕晖) · [远甫](docs/stills.md#远甫)|浩瀚、[兰玉](characters/C012/)、[桂桂](characters/C013/)、[升纮](characters/C014/)、[呀峰](characters/C015/)、靖共、[舒觉](characters/C062/)、[舒荣](characters/C063/)（出版群像）|
 |恭国与升山|[珠晶](docs/stills.md#珠晶) · [供麒](docs/stills.md#供麒)|顽丘、利广|
-|戴国与蓬山|[泰麒](docs/stills.md#泰麒) · [骁宗](docs/stills.md#骁宗) · [李斋](docs/stills.md#李斋) · [白汕子](docs/stills.md#白汕子) · [蓉可](docs/stills.md#蓉可) · [傲滥](docs/stills.md#傲滥)|祯卫、[玉叶（碧霞玄君）](characters/C027/)、[阿选（卷四封面）](characters/C029/)|
+|戴国与蓬山|[泰麒](docs/stills.md#泰麒) · [骁宗](docs/stills.md#骁宗) · [李斋](docs/stills.md#李斋) · [白汕子](docs/stills.md#白汕子) · [蓉可](docs/stills.md#蓉可) · [傲滥](docs/stills.md#傲滥)|祯卫、[玉叶（碧霞玄君）](characters/C027/)、[阿选（卷四封面）](characters/C029/)、[醐孙](characters/C069/)|
 |雁国|[尚隆](docs/stills.md#尚隆) · [六太](docs/stills.md#六太) · [朱衡](docs/stills.md#朱衡) · [帷湍](docs/stills.md#帷湍) · [成笙](docs/stills.md#成笙) · [更夜](docs/stills.md#更夜) · [天犬](docs/stills.md#天犬)|[斡由](characters/C036/)、[骊媚](characters/C037/)、[铭心](characters/C060/)、[元魁](characters/C061/)、[壁落人](characters/C064/)|
 |蓬莱|[杉本优香](docs/stills.md#杉本优香) · [浅野郁也](docs/stills.md#浅野郁也) · [渡边老师](docs/stills.md#渡边老师)|广濑、中岛正志、中岛律子|
 |其他国家与使令|[月溪](docs/stills.md#月溪) · [仲鞑](docs/stills.md#仲鞑) · [梨耀](docs/stills.md#梨耀) · [采王](docs/stills.md#采王)|峰麟、采麒、塙王、[塙麟](characters/C048/)（有配图）、[苍猿](characters/C049/)、班渠、[芥瑚](characters/C051/)（有配图）、骠骑、[达姐](characters/C057/)（有配图）、[佳花](characters/C058/)、[廉麟](characters/C059/)、[卖糖玉叶](characters/C065/)、[微真](characters/C066/)、[黄铁](characters/C067/)、[冗祐](characters/C068/)|

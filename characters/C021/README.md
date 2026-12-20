@@ -4,7 +4,7 @@
 
 戴国麒麟　｜　戴国与蓬山　｜　检索名 高里要
 
-**3 张电视画面**　蓬莱学生、蓬山幼年、回戴和麒麟形态分别建档。画集查页 高里要60、61，幼年62、63，白银卷1封面（青阳之曲 28），DVD 封绘 10，DVD 封绘 11，DVD 封绘 12。待补 同装全身正侧背核验。
+**3 张电视画面**　蓬莱学生、蓬山幼年、回戴和麒麟形态分别建档。画集查页 高里要60、61，幼年62、63，白银卷1封面（青阳之曲 28），DVD 封绘 10，DVD 封绘 11，DVD 封绘 12。待补 蓬山左侧衣层可见，缺同装平视含鞋三面及回戴独立依据。
 
 ![第 18 集 04:04 · 幼年正面](../../assets/stills/ep18/04-04.jpg)
 
@@ -35,6 +35,14 @@
 - [蓉可](../C025/) → [泰麒](../C021/)　照料 · 蓬山　[待逐章复核 · 项目工作表](https://raw.githubusercontent.com/lpearf-pixel/Twelve-Kingdoms/main/data/characters.csv)
 
 - [傲滥](../C028/) → [泰麒](../C021/)　使令 · 收服后　[待逐章复核 · 项目工作表](https://raw.githubusercontent.com/lpearf-pixel/Twelve-Kingdoms/main/data/characters.csv)
+
+- [醐孙](../C069/) → [泰麒](../C021/)　自报姓名，位于锁住泰麒手腕的锁链另一端 · TV 第17集，泰麒被拖出蓬庐宫后，不能据此认定为王　[TV 第17集 · Apple TV 日本分集简介](https://tv.apple.com/jp/episode/%E9%A2%A8%E3%81%AE%E6%B5%B7-%E8%BF%B7%E5%AE%AE%E3%81%AE%E5%B2%B8--%E4%B8%89%E7%AB%A0/umc.cmc.4anx44yz8pwp8nf2jbanzoq4o?showId=umc.cmc.2dietkwrdddpedk32ar757bd5)
+
+- [景麒](../C002/) → [泰麒](../C021/)　约定在泰麒选王后再见 · TV 第18集，离开蓬山前。约定不证明当时已选王　[TV 第18集 · Apple TV 日本分集简介](https://tv.apple.com/jp/episode/%E9%A2%A8%E3%81%AE%E6%B5%B7-%E8%BF%B7%E5%AE%AE%E3%81%AE%E5%B2%B8--%E5%9B%9B%E7%AB%A0/umc.cmc.5khuhsnm2tvtc7fkvay8asqjp?showId=umc.cmc.2dietkwrdddpedk32ar757bd5)
+
+## 当时所知与行动
+
+**知情时点** · [TV 第16集 · Apple TV 日本分集简介](https://tv.apple.com/jp/episode/%E9%A2%A8%E3%81%AE%E6%B5%B7-%E8%BF%B7%E5%AE%AE%E3%81%AE%E5%B2%B8--%E4%BA%8C%E7%AB%A0/umc.cmc.4165dpf209up8zpptt6xlxfcw?showId=umc.cmc.2dietkwrdddpedk32ar757bd5)　蓬山幼年听过身世说明，接受与故乡离别。不得把此时所知回填蓬莱更早的经历。
 
 ## 镜头色样
 
@@ -85,6 +93,18 @@ dアニメストア 第 18 集 · DA18-C021　远景背面，鞋入画。临崖�
 [![dアニメストア 第 19 集 · DA19-C021](https://cs1.animestore.docomo.ne.jp/anime/1/12/96/dYyHew/019/B8E45A/11296019_1_6.png?1427216400000)](https://animestore.docomo.ne.jp/animestore/cd_pc?partId=11296019)
 
 dアニメストア 第 19 集 · DA19-C021　右向侧面，足部未完整显示。左侧幼年低头，黑发、深色外衣，冷光，腰下出画。
+
+[![Apple TV 日本 第 15 集 · AT15-C021](https://is1-ssl.mzstatic.com/image/thumb/_84BUTE1nlCHdZ4NT1LM1g/340x261KF.TVALC02.webp?color=495C90&style=l)](https://tv.apple.com/jp/episode/%E9%A2%A8%E3%81%AE%E6%B5%B7-%E8%BF%B7%E5%AE%AE%E3%81%AE%E5%B2%B8--%E4%B8%80%E7%AB%A0/umc.cmc.2qphjurjahltdqei68sell06t?showId=umc.cmc.2dietkwrdddpedk32ar757bd5)
+
+Apple TV 日本 第 15 集 · AT15-C021　近正面。黑发中分，眉头抬起，嘴微张。只取头部和右侧可见的手。 配图下缘模糊，未见完整足部。 配图取色 黑发 `#1B1917` [105, 56]
+
+[![Apple TV 日本 第 16 集 · AT16-C021](https://is1-ssl.mzstatic.com/image/thumb/ssxQJKb4NmRfrBXz-pb8Ww/340x261KF.TVALC02.webp?color=000000&style=l)](https://tv.apple.com/jp/episode/%E9%A2%A8%E3%81%AE%E6%B5%B7-%E8%BF%B7%E5%AE%AE%E3%81%AE%E5%B2%B8--%E4%BA%8C%E7%AB%A0/umc.cmc.4165dpf209up8zpptt6xlxfcw?showId=umc.cmc.2dietkwrdddpedk32ar757bd5)
+
+Apple TV 日本 第 16 集 · AT16-C021　左向低头。右下黑发与侧脸，身体被模糊区遮住。 配图下缘模糊，未见完整足部。
+
+[![Apple TV 日本 第 18 集 · AT18-C021](https://is1-ssl.mzstatic.com/image/thumb/jninUW9UaKRoaRLxAgwcIA/340x261KF.TVALC02.webp?color=356B52&style=l)](https://tv.apple.com/jp/episode/%E9%A2%A8%E3%81%AE%E6%B5%B7-%E8%BF%B7%E5%AE%AE%E3%81%AE%E5%B2%B8--%E5%9B%9B%E7%AB%A0/umc.cmc.5khuhsnm2tvtc7fkvay8asqjp?showId=umc.cmc.2dietkwrdddpedk32ar757bd5)
+
+Apple TV 日本 第 18 集 · AT18-C021　左向侧身。中间伸手，黑发垂肩，深色宽袖、浅色褶边。足部不清。 配图下缘模糊，未见完整足部。 配图取色 外衣 `#27232D` [219, 103]
 
 ## [第三方造型参考](../../docs/design-references.md) · 原稿及官方颜色待核
 

@@ -6,7 +6,7 @@
 
 第 6 集 · 阳子行旅装与鼠形乐俊。侧面局部，腿脚未入画。
 
-[72 张分集配图，涉及 23 人、90 条人物标注（含 1 条补充视野）](episode-images.md)。外链配图单列，不计作带时间码截图或三视图验收。
+[83 张分集配图，涉及 24 人、109 条人物标注（含 1 条补充视野）](episode-images.md)。外链配图单列，不计作带时间码截图或三视图验收。
 
 [人物模型资产总览](character-assets.md) · [实测取色](../data/character-colors.csv)
 
@@ -16,7 +16,7 @@
 
 先按人物找图。每张图都可点击放大，集号链接打开 Tubi 正片，时间按该版播放器读到秒，采集与读数有短暂时差，复查可前后找约 2 秒。部分画面裁去控件，只保留人物所在区域。图片权利归原权利人。
 
-**68 个角色档案中，32 个已有截图，32 个有候选集待截图，4 个先查出版资料。** 同框图按角色分别标注，66 个 JPG 对应 99 条图中人物记录。截到局部也会展示，完整三视图须同套衣装、站姿、头脚入画且方向可辨。
+**69 个角色档案中，32 个已有截图，33 个有候选集待截图，4 个先查出版资料。** 同框图按角色分别标注，66 个 JPG 对应 99 条图中人物记录。截到局部也会展示，完整三视图须同套衣装、站姿、头脚入画且方向可辨。
 
 候选集来自[第 1–13 集](https://www.mau2.com/anime/juunikokuki/casts)、[14–26 集](https://www.mau2.com/anime/juunikokuki/casts?page=2)、[27–39 集](https://www.mau2.com/anime/juunikokuki/casts?page=3)及[40–45 集](https://www.mau2.com/anime/juunikokuki/casts?page=4)的配音记录。仅用于找镜头，可能包含回顾或画外音。未列名也不能据此断言没有出镜。当前名单覆盖原图册人物并扩展到部分配角，仍可增加。
 
@@ -27,6 +27,22 @@
 [中岛阳子](#中岛阳子) · [景麒](#景麒) · [乐俊](#乐俊) · [大木铃](#大木铃) · [祥琼](#祥琼) · [清秀](#清秀) · [远甫](#远甫) · [浩瀚](#浩瀚) · [桓魋](#桓魋) · [虎啸](#虎啸) · [夕晖](#夕晖) · [兰玉](#兰玉) · [桂桂](#桂桂) · [升纮](#升纮) · [呀峰](#呀峰) · [靖共](#靖共) · [舒觉](#舒觉) · [舒荣](#舒荣)
 
 ### 中岛阳子
+
+[![第 38 集](https://is1-ssl.mzstatic.com/image/thumb/EPfemha2cdJA4u4p1qOuaw/340x261KF.TVALC02.webp?color=050811&style=l)](https://tv.apple.com/jp/episode/%E9%A2%A8%E3%81%AE%E4%B8%87%E9%87%8C-%E9%BB%8E%E6%98%8E%E3%81%AE%E7%A9%BA--%E5%8D%81%E4%BA%94%E7%AB%A0/umc.cmc.485bqut1zsuuwd32ygvu5ucfd?showId=umc.cmc.2dietkwrdddpedk32ar757bd5)
+
+[AT38-C001](../characters/C001/) · 左向侧面。左后方红发，眉头压低，深色立领与浅色领缘。头顶与衣身不全。 配图下缘模糊，未见完整足部。时间码待核。
+
+[![第 27 集](https://is1-ssl.mzstatic.com/image/thumb/jxXQFUHzirTSjQi0SPRyQQ/340x261KF.TVALC02.webp?color=000000&style=l)](https://tv.apple.com/jp/episode/%E9%A2%A8%E3%81%AE%E4%B8%87%E9%87%8C-%E9%BB%8E%E6%98%8E%E3%81%AE%E7%A9%BA--%E4%BA%94%E7%AB%A0/umc.cmc.1lnom9to1gpxs02mjkotr2zzp?showId=umc.cmc.2dietkwrdddpedk32ar757bd5)
+
+[AT27-C001](../characters/C001/) · 俯身骑乘。高束红发、包布剑柄、灰紫上衣及浅色腰片。坐骑身份待核，不混入早期步行。 配图下缘模糊，未见完整足部。时间码待核。
+
+[![第 10 集](https://is1-ssl.mzstatic.com/image/thumb/hUZ5eCE6oVUQIHf8geLdIg/340x261KF.TVALC02.webp?color=8E5C00&style=l)](https://tv.apple.com/jp/episode/%E6%9C%88%E3%81%AE%E5%BD%B1-%E5%BD%B1%E3%81%AE%E6%B5%B7--%E5%8D%81%E7%AB%A0/umc.cmc.333th5fzyrbg1q2o22kqrxn6z?showId=umc.cmc.2dietkwrdddpedk32ar757bd5)
+
+[AT10-C001](../characters/C001/) · 仰视斜正面。中间灰紫高领，深色细带斜过胸前，包布剑柄露出，腰以下不清。 配图下缘模糊，未见完整足部。时间码待核。
+
+[![第 6 集](https://is1-ssl.mzstatic.com/image/thumb/ORj_GmMSAFdeRwyCcSkivA/340x261KF.TVALC02.webp?color=574B43&style=l)](https://tv.apple.com/jp/episode/%E6%9C%88%E3%81%AE%E5%BD%B1-%E5%BD%B1%E3%81%AE%E6%B5%B7--%E5%85%AD%E7%AB%A0/umc.cmc.4f1yx28ogydxmrh8kqf74ew1x?showId=umc.cmc.2dietkwrdddpedk32ar757bd5)
+
+[AT06-C001](../characters/C001/) · 斜正面持剑。左侧散发、粉衣深缘、宽腰带，剑身斜向右上。 配图下缘模糊，未见完整足部。时间码待核。
 
 [![UN04-C001](https://imgc.nxtv.jp/img/info/eps/00004/ED00004740.png?p=W700&q=L&f=webp)](https://www.video.unext.jp/title/SID0002220)
 
@@ -61,6 +77,10 @@
 
 ### 景麒
 
+[![第 13 集](https://is1-ssl.mzstatic.com/image/thumb/qCjtYHayngUZQN2K-0u22w/340x261KF.TVALC02.webp?color=1E2025&style=l)](https://tv.apple.com/jp/episode/%E6%9C%88%E3%81%AE%E5%BD%B1-%E5%BD%B1%E3%81%AE%E6%B5%B7--%E7%B5%82%E7%AB%A0/umc.cmc.6zcin3fqqzp8stdx129yh0dwz?showId=umc.cmc.2dietkwrdddpedk32ar757bd5)
+
+[AT13-C002](../characters/C002/) · 受缚近正面。浅色长发，额面有交叉束带，深色织物包裹肩部。 配图下缘模糊，未见完整足部。时间码待核。
+
 庆国麒麟 · 人形长袍与麒麟形态分开  
 [返回庆国及庆国相关人物](#庆国及庆国相关人物)
 
@@ -74,6 +94,18 @@
 |[![景麒 偏正面](../assets/stills/ep01/19-02.jpg)](../assets/stills/ep01/19-02.jpg)|[第 1 集](https://tubitv.com/tv-shows/556865/s01-e01-shadow-of-the-moon-sea-of-the-shadow-pt-1) **19:02** · TV01-06<br>**偏正面**<br>右侧长发垂胸，白边斜襟。雨中光线偏暗|
 
 ### 乐俊
+
+[![第 31 集](https://is1-ssl.mzstatic.com/image/thumb/D-5wWlbQuDw8ZniHD0YQmA/340x261KF.TVALC02.webp?color=B2D4F2&style=l)](https://tv.apple.com/jp/episode/%E9%A2%A8%E3%81%AE%E4%B8%87%E9%87%8C-%E9%BB%8E%E6%98%8E%E3%81%AE%E7%A9%BA--%E8%BB%A2%E7%AB%A0/umc.cmc.6yop6n3hh05a1wv70hk8nfbwt?showId=umc.cmc.2dietkwrdddpedk32ar757bd5)
+
+[AT31-C003](../characters/C003/) · 左向侧面。右前景鼠形，近侧耳廓和眼睛清楚，颈下有橙色布料。 配图下缘模糊，未见完整足部。时间码待核。
+
+[![第 10 集](https://is1-ssl.mzstatic.com/image/thumb/hUZ5eCE6oVUQIHf8geLdIg/340x261KF.TVALC02.webp?color=8E5C00&style=l)](https://tv.apple.com/jp/episode/%E6%9C%88%E3%81%AE%E5%BD%B1-%E5%BD%B1%E3%81%AE%E6%B5%B7--%E5%8D%81%E7%AB%A0/umc.cmc.333th5fzyrbg1q2o22kqrxn6z?showId=umc.cmc.2dietkwrdddpedk32ar757bd5)
+
+[AT10-C003](../characters/C003/) · 仰头局部。左下只见鼠形头部，鼻尖朝上，耳、胡须可辨。 配图下缘模糊，未见完整足部。时间码待核。
+
+[![第 6 集](https://is1-ssl.mzstatic.com/image/thumb/ORj_GmMSAFdeRwyCcSkivA/340x261KF.TVALC02.webp?color=574B43&style=l)](https://tv.apple.com/jp/episode/%E6%9C%88%E3%81%AE%E5%BD%B1-%E5%BD%B1%E3%81%AE%E6%B5%B7--%E5%85%AD%E7%AB%A0/umc.cmc.4f1yx28ogydxmrh8kqf74ew1x?showId=umc.cmc.2dietkwrdddpedk32ar757bd5)
+
+[AT06-C003](../characters/C003/) · 右向斜面。右下圆耳、浅色口鼻与胡须，前肢不清。 配图下缘模糊，未见完整足部。时间码待核。
 
 [![UN06-C003](https://imgc.nxtv.jp/img/info/eps/00004/ED00004742.png?p=W700&q=L&f=webp)](https://www.video.unext.jp/title/SID0002220)
 
@@ -90,6 +122,10 @@
 
 ### 大木铃
 
+[![第 38 集](https://is1-ssl.mzstatic.com/image/thumb/EPfemha2cdJA4u4p1qOuaw/340x261KF.TVALC02.webp?color=050811&style=l)](https://tv.apple.com/jp/episode/%E9%A2%A8%E3%81%AE%E4%B8%87%E9%87%8C-%E9%BB%8E%E6%98%8E%E3%81%AE%E7%A9%BA--%E5%8D%81%E4%BA%94%E7%AB%A0/umc.cmc.485bqut1zsuuwd32ygvu5ucfd?showId=umc.cmc.2dietkwrdddpedk32ar757bd5)
+
+[AT38-C004](../characters/C004/) · 左向侧面。右侧束发，耳前碎发下垂，眉头紧锁。 配图下缘模糊，未见完整足部。时间码待核。
+
 铃，蓬莱出身 · 仙籍时期与旅装分开  
 [返回庆国及庆国相关人物](#庆国及庆国相关人物)
 
@@ -100,6 +136,14 @@
 |[![大木铃 近正面](../assets/stills/ep34/15-07.jpg)](../assets/stills/ep34/15-07.jpg)|[第 34 集](https://tubitv.com/tv-shows/556898/s01-e34-a-great-distance-in-the-wind-the-sky-at-dawn-pt-11) **15:07** · M34-07<br>**近正面**<br>低束发与银灰发绳，眉心抬起，嘴微张|
 
 ### 祥琼
+
+[![第 38 集](https://is1-ssl.mzstatic.com/image/thumb/EPfemha2cdJA4u4p1qOuaw/340x261KF.TVALC02.webp?color=050811&style=l)](https://tv.apple.com/jp/episode/%E9%A2%A8%E3%81%AE%E4%B8%87%E9%87%8C-%E9%BB%8E%E6%98%8E%E3%81%AE%E7%A9%BA--%E5%8D%81%E4%BA%94%E7%AB%A0/umc.cmc.485bqut1zsuuwd32ygvu5ucfd?showId=umc.cmc.2dietkwrdddpedk32ar757bd5)
+
+[AT38-C005](../characters/C005/) · 左向侧面。中间蓝紫卷发与粉色领缘，下颌和肩线部分受挡。 配图下缘模糊，未见完整足部。时间码待核。
+
+[![第 31 集](https://is1-ssl.mzstatic.com/image/thumb/D-5wWlbQuDw8ZniHD0YQmA/340x261KF.TVALC02.webp?color=B2D4F2&style=l)](https://tv.apple.com/jp/episode/%E9%A2%A8%E3%81%AE%E4%B8%87%E9%87%8C-%E9%BB%8E%E6%98%8E%E3%81%AE%E7%A9%BA--%E8%BB%A2%E7%AB%A0/umc.cmc.6yop6n3hh05a1wv70hk8nfbwt?showId=umc.cmc.2dietkwrdddpedk32ar757bd5)
+
+[AT31-C005](../characters/C005/) · 斜正面。左侧蓝紫长发，灰绿外层与淡粉交领，衣摆不清。 配图下缘模糊，未见完整足部。时间码待核。
 
 芳国公主 · 公主装、恭国服役装和旅装分开  
 [返回庆国及庆国相关人物](#庆国及庆国相关人物)
@@ -260,9 +304,21 @@
 
 ## 戴国与蓬山
 
-[泰麒](#泰麒) · [骁宗](#骁宗) · [李斋](#李斋) · [白汕子](#白汕子) · [蓉可](#蓉可) · [祯卫](#祯卫) · [玉叶](#玉叶) · [傲滥](#傲滥) · [阿选](#阿选)
+[泰麒](#泰麒) · [骁宗](#骁宗) · [李斋](#李斋) · [白汕子](#白汕子) · [蓉可](#蓉可) · [祯卫](#祯卫) · [玉叶](#玉叶) · [傲滥](#傲滥) · [阿选](#阿选) · [醐孙](#醐孙)
 
 ### 泰麒
+
+[![第 18 集](https://is1-ssl.mzstatic.com/image/thumb/jninUW9UaKRoaRLxAgwcIA/340x261KF.TVALC02.webp?color=356B52&style=l)](https://tv.apple.com/jp/episode/%E9%A2%A8%E3%81%AE%E6%B5%B7-%E8%BF%B7%E5%AE%AE%E3%81%AE%E5%B2%B8--%E5%9B%9B%E7%AB%A0/umc.cmc.5khuhsnm2tvtc7fkvay8asqjp?showId=umc.cmc.2dietkwrdddpedk32ar757bd5)
+
+[AT18-C021](../characters/C021/) · 左向侧身。中间伸手，黑发垂肩，深色宽袖、浅色褶边。足部不清。 配图下缘模糊，未见完整足部。时间码待核。
+
+[![第 16 集](https://is1-ssl.mzstatic.com/image/thumb/ssxQJKb4NmRfrBXz-pb8Ww/340x261KF.TVALC02.webp?color=000000&style=l)](https://tv.apple.com/jp/episode/%E9%A2%A8%E3%81%AE%E6%B5%B7-%E8%BF%B7%E5%AE%AE%E3%81%AE%E5%B2%B8--%E4%BA%8C%E7%AB%A0/umc.cmc.4165dpf209up8zpptt6xlxfcw?showId=umc.cmc.2dietkwrdddpedk32ar757bd5)
+
+[AT16-C021](../characters/C021/) · 左向低头。右下黑发与侧脸，身体被模糊区遮住。 配图下缘模糊，未见完整足部。时间码待核。
+
+[![第 15 集](https://is1-ssl.mzstatic.com/image/thumb/_84BUTE1nlCHdZ4NT1LM1g/340x261KF.TVALC02.webp?color=495C90&style=l)](https://tv.apple.com/jp/episode/%E9%A2%A8%E3%81%AE%E6%B5%B7-%E8%BF%B7%E5%AE%AE%E3%81%AE%E5%B2%B8--%E4%B8%80%E7%AB%A0/umc.cmc.2qphjurjahltdqei68sell06t?showId=umc.cmc.2dietkwrdddpedk32ar757bd5)
+
+[AT15-C021](../characters/C021/) · 近正面。黑发中分，眉头抬起，嘴微张。只取头部和右侧可见的手。 配图下缘模糊，未见完整足部。时间码待核。
 
 [![泰麒](https://www.shinchosha.co.jp/12kokuki/img/common/book/124062/pc_book.png)](https://www.shinchosha.co.jp/12kokuki/series/10.html)
 
@@ -305,6 +361,10 @@ BOOK10V3-C023 · 白銀の墟 玄の月（三） · 出版色。面向画面左�
 
 ### 白汕子
 
+[![第 18 集](https://is1-ssl.mzstatic.com/image/thumb/jninUW9UaKRoaRLxAgwcIA/340x261KF.TVALC02.webp?color=356B52&style=l)](https://tv.apple.com/jp/episode/%E9%A2%A8%E3%81%AE%E6%B5%B7-%E8%BF%B7%E5%AE%AE%E3%81%AE%E5%B2%B8--%E5%9B%9B%E7%AB%A0/umc.cmc.5khuhsnm2tvtc7fkvay8asqjp?showId=umc.cmc.2dietkwrdddpedk32ar757bd5)
+
+[AT18-C024](../characters/C024/) · 左向侧身。右侧白发俯身，手搭泰麒肩部，浅褐兽身有深色斑纹。左侧白兽另计，未认定身份。 配图下缘模糊，未见完整足部。时间码待核。
+
 泰麒的女怪 · 白发、兽身、四足与尾部  
 [返回戴国与蓬山](#戴国与蓬山)
 
@@ -314,6 +374,10 @@ BOOK10V3-C023 · 白銀の墟 玄の月（三） · 出版色。面向画面左�
 |[![白汕子 俯身近景](../assets/stills/ep18/11-45.jpg)](../assets/stills/ep18/11-45.jpg)|[第 18 集](https://tubitv.com/tv-shows/556882/s01-e18-sea-of-the-wind-shore-of-the-labyrinth-pt-4) **11:45** · TV18-10<br>**俯身近景**<br>左侧白发和青绿眼睛，前景遮面|
 
 ### 蓉可
+
+[![第 20 集](https://is1-ssl.mzstatic.com/image/thumb/HKAzzJvHmxW0thIjBFk5rA/340x261KF.TVALC02.webp?color=E1D1D1&style=l)](https://tv.apple.com/jp/episode/%E9%A2%A8%E3%81%AE%E6%B5%B7-%E8%BF%B7%E5%AE%AE%E3%81%AE%E5%B2%B8--%E7%B5%82%E7%AB%A0/umc.cmc.6s4959vyngfrtenaae5y20kl6?showId=umc.cmc.2dietkwrdddpedk32ar757bd5)
+
+[AT20-C025](../characters/C025/) · 闭眼斜面。上方双环髻、短齐刘海，闭眼蹙眉，前景黑发挡住下半脸。 配图下缘模糊，未见完整足部。时间码待核。
 
 照料泰麒的蓬山女仙 · 双环髻、花饰与披帛  
 [返回戴国与蓬山](#戴国与蓬山)
@@ -352,6 +416,10 @@ BOOK10V4-C029 · 白銀の墟 玄の月（四） · 出版色。向画面右侧�
 
 戴国将领 · 军装，优先查出版资料  
 配音表未定位到同名记录。[查出版图与原著线索](portraits.md) 。
+
+### 醐孙
+
+[醐孫 · C069](../characters/C069/) · [第 16 至 18 集配音](https://www.mau2.com/anime/juunikokuki/casts?page=2)列江川央生。[第 17 集简介](https://tv.apple.com/jp/episode/%E9%A2%A8%E3%81%AE%E6%B5%B7-%E8%BF%B7%E5%AE%AE%E3%81%AE%E5%B2%B8--%E4%B8%89%E7%AB%A0/umc.cmc.4anx44yz8pwp8nf2jbanzoq4o?showId=umc.cmc.2dietkwrdddpedk32ar757bd5)将自报姓名者定位在锁链另一端。同集配图里的兜帽人物是犬狼真君，不能作醐孙首图。仍需核对持链者与同行者。
 
 ## 雁国
 
@@ -416,7 +484,15 @@ BOOK10V4-C029 · 白銀の墟 玄の月（四） · 出版色。向画面右侧�
 
 ### 更夜
 
-与六太相识的少年 · 幼年与青年分开  
+[![第 17 集](https://is1-ssl.mzstatic.com/image/thumb/Q3dpNC2kSZvbMBAdMrsQkw/340x261KF.TVALC02.webp?color=969085&style=l)](https://tv.apple.com/jp/episode/%E9%A2%A8%E3%81%AE%E6%B5%B7-%E8%BF%B7%E5%AE%AE%E3%81%AE%E5%B2%B8--%E4%B8%89%E7%AB%A0/umc.cmc.4anx44yz8pwp8nf2jbanzoq4o?showId=umc.cmc.2dietkwrdddpedk32ar757bd5)
+
+[AT17-C035](../characters/C035/) · 正面。左侧浅色兜帽与层叠围布，颊侧有短发，肩下宽披布。 配图下缘模糊，未见完整足部。时间码待核。
+
+[![第 16 集](https://is1-ssl.mzstatic.com/image/thumb/ssxQJKb4NmRfrBXz-pb8Ww/340x261KF.TVALC02.webp?color=000000&style=l)](https://tv.apple.com/jp/episode/%E9%A2%A8%E3%81%AE%E6%B5%B7-%E8%BF%B7%E5%AE%AE%E3%81%AE%E5%B2%B8--%E4%BA%8C%E7%AB%A0/umc.cmc.4165dpf209up8zpptt6xlxfcw?showId=umc.cmc.2dietkwrdddpedk32ar757bd5)
+
+[AT16-C035](../characters/C035/) · 右向侧面。左侧浅褐兜帽连披肩，灰蓝袖，手握长条物。 配图下缘模糊，未见完整足部。时间码待核。
+
+与六太相识的少年 · 幼年、青年与犬狼真君分开  
 [返回雁国](#雁国)
 
 |画面|出处与可见范围|
@@ -448,7 +524,11 @@ DVD020-C036 · DVD 封绘，出版色。动画设定画集 20 页，姬路展目
 
 ### 天犬
 
-更夜幼年同行的妖魔 · 喙、耳、斑纹与四足  
+[![第 17 集](https://is1-ssl.mzstatic.com/image/thumb/Q3dpNC2kSZvbMBAdMrsQkw/340x261KF.TVALC02.webp?color=969085&style=l)](https://tv.apple.com/jp/episode/%E9%A2%A8%E3%81%AE%E6%B5%B7-%E8%BF%B7%E5%AE%AE%E3%81%AE%E5%B2%B8--%E4%B8%89%E7%AB%A0/umc.cmc.4anx44yz8pwp8nf2jbanzoq4o?showId=umc.cmc.2dietkwrdddpedk32ar757bd5)
+
+[AT17-C052](../characters/C052/) · 正面头部。右侧尖耳，红紫毛、浅斑、黄眼及深色喙。仅记天犬形貌，个体待核。 配图下缘模糊，未见完整足部。时间码待核。
+
+与更夜同行的天犬，跨时期个体待核 · 喙、耳、斑纹与四足  
 [返回雁国](#雁国)
 
 |画面|出处与可见范围|
@@ -627,6 +707,8 @@ DVD007-C049 · DVD 封绘，出版色。动画设定画集 7 页，姬路展目 
 待截图，先查第 1、2 集。
 
 ### 骠骑
+
+[R056 骑兽待核](design-review.md#第27集骑兽待核) · 仅标注骑乘的阳子。
 
 景麒使令 · 头部和兽身轮廓  
 待截图，先查第 1、2、29、35、37 集。

@@ -68,6 +68,14 @@ dアニメストア 第 31 集 · DA31-C005　斜正面，足部未完整显示�
 
 dアニメストア 第 33 集 · DA33-C005　左向侧面，足部未完整显示。左侧长发披散，灰绿外层、粉色交领，腰下被裁。
 
+[![Apple TV 日本 第 31 集 · AT31-C005](https://is1-ssl.mzstatic.com/image/thumb/D-5wWlbQuDw8ZniHD0YQmA/340x261KF.TVALC02.webp?color=B2D4F2&style=l)](https://tv.apple.com/jp/episode/%E9%A2%A8%E3%81%AE%E4%B8%87%E9%87%8C-%E9%BB%8E%E6%98%8E%E3%81%AE%E7%A9%BA--%E8%BB%A2%E7%AB%A0/umc.cmc.6yop6n3hh05a1wv70hk8nfbwt?showId=umc.cmc.2dietkwrdddpedk32ar757bd5)
+
+Apple TV 日本 第 31 集 · AT31-C005　斜正面。左侧蓝紫长发，灰绿外层与淡粉交领，衣摆不清。 配图下缘模糊，未见完整足部。 配图取色 头发 `#545873` [158, 48]
+
+[![Apple TV 日本 第 38 集 · AT38-C005](https://is1-ssl.mzstatic.com/image/thumb/EPfemha2cdJA4u4p1qOuaw/340x261KF.TVALC02.webp?color=050811&style=l)](https://tv.apple.com/jp/episode/%E9%A2%A8%E3%81%AE%E4%B8%87%E9%87%8C-%E9%BB%8E%E6%98%8E%E3%81%AE%E7%A9%BA--%E5%8D%81%E4%BA%94%E7%AB%A0/umc.cmc.485bqut1zsuuwd32ygvu5ucfd?showId=umc.cmc.2dietkwrdddpedk32ar757bd5)
+
+Apple TV 日本 第 38 集 · AT38-C005　左向侧面。中间蓝紫卷发与粉色领缘，下颌和肩线部分受挡。 配图下缘模糊，未见完整足部。
+
 ## [第三方造型参考](../../docs/design-references.md) · 原稿及官方颜色待核
 
 [![AC14545 · 斜正 · 见鞋](https://ami.animecharactersdatabase.com/images/TwelveKingdoms/Shoukei_thumb.jpg)](https://www.animecharactersdatabase.com/characters.php?id=14545)

@@ -702,5 +702,60 @@
     "source": "TV 第8集 · U-NEXT 分集简介",
     "url": "https://www.video.unext.jp/title/SID0002220",
     "evidence": "tv_synopsis"
+  },
+  {
+    "subject": "C069",
+    "object": "C021",
+    "subject_name": "醐孙",
+    "object_name": "泰麒",
+    "relation": "自报姓名，位于锁住泰麒手腕的锁链另一端",
+    "period": "TV 第17集，泰麒被拖出蓬庐宫后，不能据此认定为王",
+    "source": "TV 第17集 · Apple TV 日本分集简介",
+    "url": "https://tv.apple.com/jp/episode/%E9%A2%A8%E3%81%AE%E6%B5%B7-%E8%BF%B7%E5%AE%AE%E3%81%AE%E5%B2%B8--%E4%B8%89%E7%AB%A0/umc.cmc.4anx44yz8pwp8nf2jbanzoq4o?showId=umc.cmc.2dietkwrdddpedk32ar757bd5",
+    "evidence": "tv_synopsis"
+  },
+  {
+    "subject": "C027",
+    "object": "C002",
+    "subject_name": "玉叶",
+    "object_name": "景麒",
+    "relation": "为帮助泰麒而请他前来",
+    "period": "TV 第18集，泰麒尚未掌握转变和收伏使令的方法",
+    "source": "TV 第18集 · Apple TV 日本分集简介",
+    "url": "https://tv.apple.com/jp/episode/%E9%A2%A8%E3%81%AE%E6%B5%B7-%E8%BF%B7%E5%AE%AE%E3%81%AE%E5%B2%B8--%E5%9B%9B%E7%AB%A0/umc.cmc.5khuhsnm2tvtc7fkvay8asqjp?showId=umc.cmc.2dietkwrdddpedk32ar757bd5",
+    "evidence": "tv_synopsis"
+  },
+  {
+    "subject": "C002",
+    "object": "C021",
+    "subject_name": "景麒",
+    "object_name": "泰麒",
+    "relation": "约定在泰麒选王后再见",
+    "period": "TV 第18集，离开蓬山前。约定不证明当时已选王",
+    "source": "TV 第18集 · Apple TV 日本分集简介",
+    "url": "https://tv.apple.com/jp/episode/%E9%A2%A8%E3%81%AE%E6%B5%B7-%E8%BF%B7%E5%AE%AE%E3%81%AE%E5%B2%B8--%E5%9B%9B%E7%AB%A0/umc.cmc.5khuhsnm2tvtc7fkvay8asqjp?showId=umc.cmc.2dietkwrdddpedk32ar757bd5",
+    "evidence": "tv_synopsis"
+  },
+  {
+    "subject": "C050",
+    "object": "C001",
+    "subject_name": "班渠",
+    "object_name": "中岛阳子",
+    "relation": "与另一使令一同告知升纮所在",
+    "period": "TV 第37集，突入乡城后、找到升纮前",
+    "source": "TV 第37集 · Apple TV 日本分集简介",
+    "url": "https://tv.apple.com/jp/episode/%E9%A2%A8%E3%81%AE%E4%B8%87%E9%87%8C-%E9%BB%8E%E6%98%8E%E3%81%AE%E7%A9%BA--%E5%8D%81%E5%9B%9B%E7%AB%A0/umc.cmc.1wwc8r03osjy1uae9mjfusabj?showId=umc.cmc.2dietkwrdddpedk32ar757bd5",
+    "evidence": "tv_synopsis"
+  },
+  {
+    "subject": "C056",
+    "object": "C001",
+    "subject_name": "骠骑",
+    "object_name": "中岛阳子",
+    "relation": "与另一使令一同告知升纮所在",
+    "period": "TV 第37集，突入乡城后、找到升纮前",
+    "source": "TV 第37集 · Apple TV 日本分集简介",
+    "url": "https://tv.apple.com/jp/episode/%E9%A2%A8%E3%81%AE%E4%B8%87%E9%87%8C-%E9%BB%8E%E6%98%8E%E3%81%AE%E7%A9%BA--%E5%8D%81%E5%9B%9B%E7%AB%A0/umc.cmc.1wwc8r03osjy1uae9mjfusabj?showId=umc.cmc.2dietkwrdddpedk32ar757bd5",
+    "evidence": "tv_synopsis"
   }
 ]

@@ -4,7 +4,7 @@
 
 与六太相识的少年　｜　雁国　｜　检索名 幼少の更夜、駁更夜、犬狼真君、犬狼神君
 
-**2 张电视画面**　幼年与青年分开。画集查页 幼年91，犬狼神君68、69，DVD 封绘 19。待补 同装全身正侧背核验。
+**2 张电视画面**　幼年、青年与犬狼真君分开。画集查页 幼年91，犬狼神君68、69，DVD 封绘 19。待补 犬狼真君已有兜帽正侧局部，缺露足站姿与背面。
 
 ![第 41 集 09:16 · 幼年右侧面](../../assets/stills/ep41/09-16.jpg)
 
@@ -47,6 +47,14 @@ dアニメストア 第 41 集 · DA41-C035　斜侧，足部未完整显示。�
 [![dアニメストア 第 44 集 · DA44-C035](https://cs1.animestore.docomo.ne.jp/anime/1/12/96/dYyHew/044/AwJA6g/11296044_1_6.png?1427216400000)](https://animestore.docomo.ne.jp/animestore/cd_pc?partId=11296044)
 
 dアニメストア 第 44 集 · DA44-C035　左向侧面，足部未完整显示。右侧长发束起，浅色宽袖，手抚天犬。
+
+[![Apple TV 日本 第 16 集 · AT16-C035](https://is1-ssl.mzstatic.com/image/thumb/ssxQJKb4NmRfrBXz-pb8Ww/340x261KF.TVALC02.webp?color=000000&style=l)](https://tv.apple.com/jp/episode/%E9%A2%A8%E3%81%AE%E6%B5%B7-%E8%BF%B7%E5%AE%AE%E3%81%AE%E5%B2%B8--%E4%BA%8C%E7%AB%A0/umc.cmc.4165dpf209up8zpptt6xlxfcw?showId=umc.cmc.2dietkwrdddpedk32ar757bd5)
+
+Apple TV 日本 第 16 集 · AT16-C035　右向侧面。左侧浅褐兜帽连披肩，灰蓝袖，手握长条物。 配图下缘模糊，未见完整足部。 配图取色 兜帽暗部 `#928F83` [112, 39]
+
+[![Apple TV 日本 第 17 集 · AT17-C035](https://is1-ssl.mzstatic.com/image/thumb/Q3dpNC2kSZvbMBAdMrsQkw/340x261KF.TVALC02.webp?color=969085&style=l)](https://tv.apple.com/jp/episode/%E9%A2%A8%E3%81%AE%E6%B5%B7-%E8%BF%B7%E5%AE%AE%E3%81%AE%E5%B2%B8--%E4%B8%89%E7%AB%A0/umc.cmc.4anx44yz8pwp8nf2jbanzoq4o?showId=umc.cmc.2dietkwrdddpedk32ar757bd5)
+
+Apple TV 日本 第 17 集 · AT17-C035　正面。左侧浅色兜帽与层叠围布，颊侧有短发，肩下宽披布。 配图下缘模糊，未见完整足部。 配图取色 披布 `#A9A297` [88, 111]
 
 ## [第三方造型参考](../../docs/design-references.md) · 原稿及官方颜色待核
 

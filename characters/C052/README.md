@@ -2,9 +2,9 @@
 
 [人物目录](../) · [读取 JSON](profile.json) · [画集索引](../../docs/model-sheets.md)
 
-更夜幼年同行的妖魔　｜　雁国　｜　检索名 ろくた、大きいの、天犬ろくた
+与更夜同行的天犬，跨时期个体待核　｜　雁国　｜　检索名 ろくた、大きいの、天犬ろくた
 
-**1 张电视画面**　喙、耳、斑纹与四足。画集查页 插画19，小说背封，DVD 封绘 19。待补 兽身全貌、四足及正背面。
+**1 张电视画面**　喙、耳、斑纹与四足。画集查页 插画19，小说背封，DVD 封绘 19。待补 蓬山正面喙部可见，缺完整四足、侧背和跨期个体依据。
 
 ![第 41 集 09:16 · 右向头部侧面](../../assets/stills/ep41/09-16.jpg)
 
@@ -15,6 +15,8 @@
 **雁国 · 更夜幼年** `child_companion`　ろくた指天犬。六太是延麒，另查 C031。　D4101
 
 **元州之乱** `yuan`　第44集头部近景与幼年同行分开。　暂无已归类镜头
+
+**蓬山 · 犬狼真君同行** `guardian`　仅按第17集天犬外形和场面分组，无法据此证明与雁国或升山故事中的天犬为同一个体。　暂无已归类镜头
 
 ## 人物关系与发生时点
 
@@ -32,10 +34,14 @@
 
 dアニメストア 第 44 集 · DA44-C052　右向侧面，足部未完整显示。左侧红紫毛、浅色斑纹及眼部，吻部受手掌遮挡。
 
+[![Apple TV 日本 第 17 集 · AT17-C052](https://is1-ssl.mzstatic.com/image/thumb/Q3dpNC2kSZvbMBAdMrsQkw/340x261KF.TVALC02.webp?color=969085&style=l)](https://tv.apple.com/jp/episode/%E9%A2%A8%E3%81%AE%E6%B5%B7-%E8%BF%B7%E5%AE%AE%E3%81%AE%E5%B2%B8--%E4%B8%89%E7%AB%A0/umc.cmc.4anx44yz8pwp8nf2jbanzoq4o?showId=umc.cmc.2dietkwrdddpedk32ar757bd5)
+
+Apple TV 日本 第 17 集 · AT17-C052　正面头部。右侧尖耳，红紫毛、浅斑、黄眼及深色喙。仅记天犬形貌，个体待核。 配图下缘模糊，未见完整足部。 配图取色 额毛 `#81434F` [266, 91]
+
 ## 出版图与辅助线索 · 外链可能失效
 
 ![东之海神 西之沧海 1 DVD 封绘](https://cdn.suruga-ya.jp/pics_webp/boxart_m/128010747m.jpg.webp)
 
 [DVD019-C052 东之海神 西之沧海 1 · DVD 封绘](https://www.suruga-ya.jp/kaitori/kaitori_detail/128010747)　动画设定画集 19 页，姬路展目 291。下方蜷卧，长喙朝左，紫红色斑纹，四足不全。未见完整双鞋或四足。 · [出版色，已看包装缩图，非正片](https://cdn.suruga-ya.jp/pics_webp/boxart_m/128010747m.jpg.webp)
 
-候选集号　41 44
+候选集号　17 41 44

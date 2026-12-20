@@ -28,3 +28,9 @@
 [![R067 黄铁候选图](https://renote.net/files/blobs/proxy/eyJfcmFpbHMiOnsiZGF0YSI6MTIwMDI1LCJwdXIiOiJibG9iX2lkIn19--ffa3ed806337b798f99f852ec77aecc98be461f0/7171d58d6dc7a0a6d83412af4a2e1b5d.png)](https://renote.net/articles/9630/page/3)
 
 R067 · [RENOTE 黄鉄条目](https://renote.net/articles/9630/page/3) 标注来自 NeoApo。戴深色头巾的男性侧脸，仅见头肩，无原集时间码。尚不能凭此图核实是黄铁本人，暂不纳入 [C067](../characters/C067/) 可用造型。
+
+## 第27集骑兽待核
+
+[![第 27 集](https://is1-ssl.mzstatic.com/image/thumb/jxXQFUHzirTSjQi0SPRyQQ/340x261KF.TVALC02.webp?color=000000&style=l)](https://tv.apple.com/jp/episode/%E9%A2%A8%E3%81%AE%E4%B8%87%E9%87%8C-%E9%BB%8E%E6%98%8E%E3%81%AE%E7%A9%BA--%E4%BA%94%E7%AB%A0/umc.cmc.1lnom9to1gpxs02mjkotr2zzp?showId=umc.cmc.2dietkwrdddpedk32ar757bd5)
+
+R056 · [Apple TV 第 27 集](https://tv.apple.com/jp/episode/%E9%A2%A8%E3%81%AE%E4%B8%87%E9%87%8C-%E9%BB%8E%E6%98%8E%E3%81%AE%E7%A9%BA--%E4%BA%94%E7%AB%A0/umc.cmc.1lnom9to1gpxs02mjkotr2zzp?showId=umc.cmc.2dietkwrdddpedk32ar757bd5)。骑乘者阳子已记为 AT27-C001。兽背黑底白纹，腿部偏红，头脸被下缘模糊遮挡。[RENOTE 驃騎与班渠条目](https://renote.net/articles/9630/page/2)的头部参照无法单独确认此构图中的个体。第 27 集配音出现班渠也不足以指认坐骑。暂不归入[骠骑](../characters/C056/)或[班渠](../characters/C050/)，不作取色与新增人物首图。

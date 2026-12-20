@@ -78,6 +78,12 @@
       "title": "渡海早期 · 粉色头巾",
       "note": "只依据可见头巾与上衣分组，裤鞋待核。",
       "frame_ids": []
+    },
+    {
+      "id": "kei_ride",
+      "title": "庆国 · 离宫骑乘",
+      "note": "第27集灰衣高束发，按在位时期存放。骑乘不作行旅站姿。",
+      "frame_ids": []
     }
   ],
   "frames": [
@@ -773,6 +779,28 @@
       "source": "TV 第32集 · Hulu 日本分集简介",
       "url": "https://www.hulu.jp/watch/60740253",
       "evidence": "tv_synopsis"
+    },
+    {
+      "subject": "C050",
+      "object": "C001",
+      "subject_name": "班渠",
+      "object_name": "中岛阳子",
+      "relation": "与另一使令一同告知升纮所在",
+      "period": "TV 第37集，突入乡城后、找到升纮前",
+      "source": "TV 第37集 · Apple TV 日本分集简介",
+      "url": "https://tv.apple.com/jp/episode/%E9%A2%A8%E3%81%AE%E4%B8%87%E9%87%8C-%E9%BB%8E%E6%98%8E%E3%81%AE%E7%A9%BA--%E5%8D%81%E5%9B%9B%E7%AB%A0/umc.cmc.1wwc8r03osjy1uae9mjfusabj?showId=umc.cmc.2dietkwrdddpedk32ar757bd5",
+      "evidence": "tv_synopsis"
+    },
+    {
+      "subject": "C056",
+      "object": "C001",
+      "subject_name": "骠骑",
+      "object_name": "中岛阳子",
+      "relation": "与另一使令一同告知升纮所在",
+      "period": "TV 第37集，突入乡城后、找到升纮前",
+      "source": "TV 第37集 · Apple TV 日本分集简介",
+      "url": "https://tv.apple.com/jp/episode/%E9%A2%A8%E3%81%AE%E4%B8%87%E9%87%8C-%E9%BB%8E%E6%98%8E%E3%81%AE%E7%A9%BA--%E5%8D%81%E5%9B%9B%E7%AB%A0/umc.cmc.1wwc8r03osjy1uae9mjfusabj?showId=umc.cmc.2dietkwrdddpedk32ar757bd5",
+      "evidence": "tv_synopsis"
     }
   ],
   "candidate_episodes": [
@@ -1420,6 +1448,115 @@
       "size": [
         1200,
         675
+      ],
+      "supplemental_view": false
+    },
+    {
+      "id": "AT06-C001",
+      "episode": 6,
+      "time": null,
+      "source": "https://tv.apple.com/jp/episode/%E6%9C%88%E3%81%AE%E5%BD%B1-%E5%BD%B1%E3%81%AE%E6%B5%B7--%E5%85%AD%E7%AB%A0/umc.cmc.4f1yx28ogydxmrh8kqf74ew1x?showId=umc.cmc.2dietkwrdddpedk32ar757bd5",
+      "image": "https://is1-ssl.mzstatic.com/image/thumb/ORj_GmMSAFdeRwyCcSkivA/340x261KF.TVALC02.webp?color=574B43&style=l",
+      "sha256": "8834cd9ff862182c608292b5b3300e6ff1dc5fe543ea58c35e72a1d34cb67dea",
+      "view": "斜正面持剑",
+      "variant": "early_pink",
+      "notes": "斜正面持剑。左侧散发、粉衣深缘、宽腰带，剑身斜向右上。 配图下缘模糊，未见完整足部。",
+      "status": "已验图，时间码待核",
+      "date": "2026-12-20",
+      "feet_visible": false,
+      "full_body": false,
+      "preview_sample": {
+        "part": "外衣",
+        "xy": [
+          65,
+          90
+        ],
+        "hex": "#B55D5A"
+      },
+      "provider": "Apple TV 日本",
+      "size": [
+        340,
+        261
+      ],
+      "supplemental_view": false
+    },
+    {
+      "id": "AT10-C001",
+      "episode": 10,
+      "time": null,
+      "source": "https://tv.apple.com/jp/episode/%E6%9C%88%E3%81%AE%E5%BD%B1-%E5%BD%B1%E3%81%AE%E6%B5%B7--%E5%8D%81%E7%AB%A0/umc.cmc.333th5fzyrbg1q2o22kqrxn6z?showId=umc.cmc.2dietkwrdddpedk32ar757bd5",
+      "image": "https://is1-ssl.mzstatic.com/image/thumb/hUZ5eCE6oVUQIHf8geLdIg/340x261KF.TVALC02.webp?color=8E5C00&style=l",
+      "sha256": "caf17da33065111577b9f51e016dbb2bf1537606376202ff3ff0e9867c697921",
+      "view": "仰视斜正面",
+      "variant": "journey",
+      "notes": "仰视斜正面。中间灰紫高领，深色细带斜过胸前，包布剑柄露出，腰以下不清。 配图下缘模糊，未见完整足部。",
+      "status": "已验图，时间码待核",
+      "date": "2026-12-20",
+      "feet_visible": false,
+      "full_body": false,
+      "preview_sample": {
+        "part": "上衣",
+        "xy": [
+          142,
+          119
+        ],
+        "hex": "#4A4846"
+      },
+      "provider": "Apple TV 日本",
+      "size": [
+        340,
+        261
+      ],
+      "supplemental_view": false
+    },
+    {
+      "id": "AT27-C001",
+      "episode": 27,
+      "time": null,
+      "source": "https://tv.apple.com/jp/episode/%E9%A2%A8%E3%81%AE%E4%B8%87%E9%87%8C-%E9%BB%8E%E6%98%8E%E3%81%AE%E7%A9%BA--%E4%BA%94%E7%AB%A0/umc.cmc.1lnom9to1gpxs02mjkotr2zzp?showId=umc.cmc.2dietkwrdddpedk32ar757bd5",
+      "image": "https://is1-ssl.mzstatic.com/image/thumb/jxXQFUHzirTSjQi0SPRyQQ/340x261KF.TVALC02.webp?color=000000&style=l",
+      "sha256": "7220f7496321d613357d48948b804f9f82c25c71ed269e6a70418f4e8a191593",
+      "view": "俯身骑乘",
+      "variant": "kei_ride",
+      "notes": "俯身骑乘。高束红发、包布剑柄、灰紫上衣及浅色腰片。坐骑身份待核，不混入早期步行。 配图下缘模糊，未见完整足部。",
+      "status": "已验图，时间码待核",
+      "date": "2026-12-20",
+      "feet_visible": false,
+      "full_body": false,
+      "preview_sample": {
+        "part": "上衣",
+        "xy": [
+          192,
+          83
+        ],
+        "hex": "#5B5759"
+      },
+      "provider": "Apple TV 日本",
+      "size": [
+        340,
+        261
+      ],
+      "supplemental_view": false
+    },
+    {
+      "id": "AT38-C001",
+      "episode": 38,
+      "time": null,
+      "source": "https://tv.apple.com/jp/episode/%E9%A2%A8%E3%81%AE%E4%B8%87%E9%87%8C-%E9%BB%8E%E6%98%8E%E3%81%AE%E7%A9%BA--%E5%8D%81%E4%BA%94%E7%AB%A0/umc.cmc.485bqut1zsuuwd32ygvu5ucfd?showId=umc.cmc.2dietkwrdddpedk32ar757bd5",
+      "image": "https://is1-ssl.mzstatic.com/image/thumb/EPfemha2cdJA4u4p1qOuaw/340x261KF.TVALC02.webp?color=050811&style=l",
+      "sha256": "fc4f8749f7a1aa44be3f87e45e7a83034d37c6b36c59b976121b48e8106a0414",
+      "view": "左向侧面",
+      "variant": null,
+      "notes": "左向侧面。左后方红发，眉头压低，深色立领与浅色领缘。头顶与衣身不全。 配图下缘模糊，未见完整足部。",
+      "status": "已验图，时间码待核",
+      "date": "2026-12-20",
+      "feet_visible": false,
+      "full_body": false,
+      "preview_sample": null,
+      "provider": "Apple TV 日本",
+      "size": [
+        340,
+        261
       ],
       "supplemental_view": false
     }

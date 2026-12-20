@@ -8,6 +8,8 @@
 
 暂无电视截图。候选集号仅作检索线索。
 
-人物关系待核，空表不代表没有交集。
+## 人物关系与发生时点
+
+- [玉叶](../C027/) → [景麒](../C002/)　为帮助泰麒而请他前来 · TV 第18集，泰麒尚未掌握转变和收伏使令的方法　[TV 第18集 · Apple TV 日本分集简介](https://tv.apple.com/jp/episode/%E9%A2%A8%E3%81%AE%E6%B5%B7-%E8%BF%B7%E5%AE%AE%E3%81%AE%E5%B2%B8--%E5%9B%9B%E7%AB%A0/umc.cmc.5khuhsnm2tvtc7fkvay8asqjp?showId=umc.cmc.2dietkwrdddpedk32ar757bd5)
 
 候选集号　15 17 18 20 21

@@ -287,6 +287,28 @@
       "source": "待逐章复核 · 项目工作表",
       "url": "https://raw.githubusercontent.com/lpearf-pixel/Twelve-Kingdoms/main/data/characters.csv",
       "evidence": "provisional"
+    },
+    {
+      "subject": "C069",
+      "object": "C021",
+      "subject_name": "醐孙",
+      "object_name": "泰麒",
+      "relation": "自报姓名，位于锁住泰麒手腕的锁链另一端",
+      "period": "TV 第17集，泰麒被拖出蓬庐宫后，不能据此认定为王",
+      "source": "TV 第17集 · Apple TV 日本分集简介",
+      "url": "https://tv.apple.com/jp/episode/%E9%A2%A8%E3%81%AE%E6%B5%B7-%E8%BF%B7%E5%AE%AE%E3%81%AE%E5%B2%B8--%E4%B8%89%E7%AB%A0/umc.cmc.4anx44yz8pwp8nf2jbanzoq4o?showId=umc.cmc.2dietkwrdddpedk32ar757bd5",
+      "evidence": "tv_synopsis"
+    },
+    {
+      "subject": "C002",
+      "object": "C021",
+      "subject_name": "景麒",
+      "object_name": "泰麒",
+      "relation": "约定在泰麒选王后再见",
+      "period": "TV 第18集，离开蓬山前。约定不证明当时已选王",
+      "source": "TV 第18集 · Apple TV 日本分集简介",
+      "url": "https://tv.apple.com/jp/episode/%E9%A2%A8%E3%81%AE%E6%B5%B7-%E8%BF%B7%E5%AE%AE%E3%81%AE%E5%B2%B8--%E5%9B%9B%E7%AB%A0/umc.cmc.5khuhsnm2tvtc7fkvay8asqjp?showId=umc.cmc.2dietkwrdddpedk32ar757bd5",
+      "evidence": "tv_synopsis"
     }
   ],
   "candidate_episodes": [
@@ -301,7 +323,7 @@
   ],
   "artbook_pages": "高里要60、61，幼年62、63，白银卷1封面（青阳之曲 28），DVD 封绘 10，DVD 封绘 11，DVD 封绘 12",
   "turnaround": "未核齐",
-  "missing": "同装全身正侧背核验",
+  "missing": "蓬山左侧衣层可见，缺同装平视含鞋三面及回戴独立依据",
   "production_ready": false,
   "episode_images": [
     {
@@ -469,6 +491,86 @@
         117
       ],
       "supplemental_view": false
+    },
+    {
+      "id": "AT15-C021",
+      "episode": 15,
+      "time": null,
+      "source": "https://tv.apple.com/jp/episode/%E9%A2%A8%E3%81%AE%E6%B5%B7-%E8%BF%B7%E5%AE%AE%E3%81%AE%E5%B2%B8--%E4%B8%80%E7%AB%A0/umc.cmc.2qphjurjahltdqei68sell06t?showId=umc.cmc.2dietkwrdddpedk32ar757bd5",
+      "image": "https://is1-ssl.mzstatic.com/image/thumb/_84BUTE1nlCHdZ4NT1LM1g/340x261KF.TVALC02.webp?color=495C90&style=l",
+      "sha256": "9f7ee06e3180bf0fa3668507394e90b078cd59644e0d013f1cabe761ee9750de",
+      "view": "近正面",
+      "variant": "child",
+      "notes": "近正面。黑发中分，眉头抬起，嘴微张。只取头部和右侧可见的手。 配图下缘模糊，未见完整足部。",
+      "status": "已验图，时间码待核",
+      "date": "2026-12-20",
+      "feet_visible": false,
+      "full_body": false,
+      "preview_sample": {
+        "part": "黑发",
+        "xy": [
+          105,
+          56
+        ],
+        "hex": "#1B1917"
+      },
+      "provider": "Apple TV 日本",
+      "size": [
+        340,
+        261
+      ],
+      "supplemental_view": false
+    },
+    {
+      "id": "AT16-C021",
+      "episode": 16,
+      "time": null,
+      "source": "https://tv.apple.com/jp/episode/%E9%A2%A8%E3%81%AE%E6%B5%B7-%E8%BF%B7%E5%AE%AE%E3%81%AE%E5%B2%B8--%E4%BA%8C%E7%AB%A0/umc.cmc.4165dpf209up8zpptt6xlxfcw?showId=umc.cmc.2dietkwrdddpedk32ar757bd5",
+      "image": "https://is1-ssl.mzstatic.com/image/thumb/ssxQJKb4NmRfrBXz-pb8Ww/340x261KF.TVALC02.webp?color=000000&style=l",
+      "sha256": "1b09fc4318c3753cfacd04eeef5037faa2fa7e29ed05ffa491e2e7f5d3c793c9",
+      "view": "左向低头",
+      "variant": "child",
+      "notes": "左向低头。右下黑发与侧脸，身体被模糊区遮住。 配图下缘模糊，未见完整足部。",
+      "status": "已验图，时间码待核",
+      "date": "2026-12-20",
+      "feet_visible": false,
+      "full_body": false,
+      "preview_sample": null,
+      "provider": "Apple TV 日本",
+      "size": [
+        340,
+        261
+      ],
+      "supplemental_view": false
+    },
+    {
+      "id": "AT18-C021",
+      "episode": 18,
+      "time": null,
+      "source": "https://tv.apple.com/jp/episode/%E9%A2%A8%E3%81%AE%E6%B5%B7-%E8%BF%B7%E5%AE%AE%E3%81%AE%E5%B2%B8--%E5%9B%9B%E7%AB%A0/umc.cmc.5khuhsnm2tvtc7fkvay8asqjp?showId=umc.cmc.2dietkwrdddpedk32ar757bd5",
+      "image": "https://is1-ssl.mzstatic.com/image/thumb/jninUW9UaKRoaRLxAgwcIA/340x261KF.TVALC02.webp?color=356B52&style=l",
+      "sha256": "a69da921ce7b90e879185f82f551843bbb526f0da890b2041332c3e0d42084ef",
+      "view": "左向侧身",
+      "variant": "child",
+      "notes": "左向侧身。中间伸手，黑发垂肩，深色宽袖、浅色褶边。足部不清。 配图下缘模糊，未见完整足部。",
+      "status": "已验图，时间码待核",
+      "date": "2026-12-20",
+      "feet_visible": false,
+      "full_body": false,
+      "preview_sample": {
+        "part": "外衣",
+        "xy": [
+          219,
+          103
+        ],
+        "hex": "#27232D"
+      },
+      "provider": "Apple TV 日本",
+      "size": [
+        340,
+        261
+      ],
+      "supplemental_view": false
     }
   ],
   "design_references": [
@@ -513,6 +615,14 @@
       "official_color": false,
       "turnaround_verified": false,
       "project_approved": true
+    }
+  ],
+  "knowledge_notes": [
+    {
+      "source": "TV 第16集 · Apple TV 日本分集简介",
+      "url": "https://tv.apple.com/jp/episode/%E9%A2%A8%E3%81%AE%E6%B5%B7-%E8%BF%B7%E5%AE%AE%E3%81%AE%E5%B2%B8--%E4%BA%8C%E7%AB%A0/umc.cmc.4165dpf209up8zpptt6xlxfcw?showId=umc.cmc.2dietkwrdddpedk32ar757bd5",
+      "kind": "知情时点",
+      "notes": "蓬山幼年听过身世说明，接受与故乡离别。不得把此时所知回填蓬莱更早的经历。"
     }
   ]
 }

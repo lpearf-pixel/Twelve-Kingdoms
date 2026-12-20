@@ -6,11 +6,15 @@
 
 第 6 集 · 阳子行旅装与鼠形乐俊。侧面局部，腿脚未入画。
 
-[72 张分集配图，涉及 23 人、90 条人物标注（含 1 条补充视野）](episode-images.md)。外链配图单列，不计作带时间码截图或三视图验收。
+|犬狼真君与天犬 · 第 17 集|幼年泰麒与白汕子 · 第 18 集|
+|---|---|
+|[![第 17 集](https://is1-ssl.mzstatic.com/image/thumb/Q3dpNC2kSZvbMBAdMrsQkw/340x261KF.TVALC02.webp?color=969085&style=l)](https://tv.apple.com/jp/episode/%E9%A2%A8%E3%81%AE%E6%B5%B7-%E8%BF%B7%E5%AE%AE%E3%81%AE%E5%B2%B8--%E4%B8%89%E7%AB%A0/umc.cmc.4anx44yz8pwp8nf2jbanzoq4o?showId=umc.cmc.2dietkwrdddpedk32ar757bd5)|[![第 18 集](https://is1-ssl.mzstatic.com/image/thumb/jninUW9UaKRoaRLxAgwcIA/340x261KF.TVALC02.webp?color=356B52&style=l)](https://tv.apple.com/jp/episode/%E9%A2%A8%E3%81%AE%E6%B5%B7-%E8%BF%B7%E5%AE%AE%E3%81%AE%E5%B2%B8--%E5%9B%9B%E7%AB%A0/umc.cmc.5khuhsnm2tvtc7fkvay8asqjp?showId=umc.cmc.2dietkwrdddpedk32ar757bd5)|
+
+[83 张分集配图，涉及 24 人、109 条人物标注（含 1 条补充视野）](episode-images.md)。外链配图单列，不计作带时间码截图或三视图验收。
 
 [逐镜看图](stills.md) · [按人物筛选](../data/character-assets.csv) · [取色坐标](../data/character-colors.csv) · [画集查页](model-sheets.md)
 
-首批 51 人中 30 人已有正片截图。扩展后共 68 个角色，其中 32 个有截图，4 个先查出版资料，32 个有候选集待核正片。包装群像不计入个人截图。每行的图片链接通往该角色的全部镜头。画集页码据[大阪展清单](https://yamadakawaraban.ninja-web.net/TVanimationTwelveKingdomsCharacterBlueprintList_osaka20240502.pdf)对照，供查阅纸本使用。未取得的页图不计入可用视角。
+首批 51 人中 30 人已有正片截图。扩展后共 69 个角色，其中 32 个有截图，4 个先查出版资料，33 个有候选集待核正片。包装群像不计入个人截图。每行的图片链接通往该角色的全部镜头。画集页码据[大阪展清单](https://yamadakawaraban.ninja-web.net/TVanimationTwelveKingdomsCharacterBlueprintList_osaka20240502.pdf)对照，供查阅纸本使用。未取得的页图不计入可用视角。
 
 ![人物色卡](../assets/character-colors.svg)
 
@@ -68,6 +72,8 @@
 |[**玉叶**](stills.md#玉叶)<br>待截图|碧霞玄君的冠饰与礼服<br>第 15、17、18、20、21 集|71a、71b<br>待补首张可辨认正片图|
 |[**傲滥**](stills.md#傲滥)<br>[正片](../assets/stills/ep19/11-01.jpg)|兽身轮廓<br>第 19 集 11:01，待查完整兽身|页码待核<br>泰麒降伏饕餮段，黑暗中一对大红眼与周边小眼。仅作局部参考，不能推断兽身外形。|
 |[**阿选**](stills.md#阿选)<br>[![阿选](https://www.shinchosha.co.jp/12kokuki/img/common/book/124065/pc_book.png)](https://www.shinchosha.co.jp/12kokuki/series/10.html)|出版卷封，肩部可见，鞋未入画|白银卷四<br>待补军装全身与侧背|
+|[**醐孙**](stills.md#醐孙)<br>待截图|锁链与同行者分辨|第 16 至 18 集待核|
+
 ## 雁国
 
 |人物与参考图|可见特征与版本|画集页码与待补项|
@@ -77,7 +83,7 @@
 |[**朱衡**](stills.md#朱衡)<br>[![朱衡](../assets/stills/ep41/03-49.jpg)](stills.md#朱衡)<br>41 集 03:49|高冠、白巾及衣摆<br>最左高冠白巾，紫灰外袍，椅背遮住部分下摆|96<br>待补同装全身正侧背核验|
 |[**帷湍**](stills.md#帷湍)<br>[![帷湍](../assets/stills/ep41/03-49.jpg)](stills.md#帷湍)<br>41 集 03:49|低冠、垂绳和胡须<br>中间灰紫外袍、浅绿内层与白褶下摆，鞋被衣摆挡住|93<br>待补同装全身正侧背核验|
 |[**成笙**](stills.md#成笙)<br>[![成笙](../assets/stills/ep41/03-49.jpg)](stills.md#成笙)<br>41 集 03:49|披肩、铠甲和护腿<br>右侧抱臂，赭黄披肩、深蓝护甲、护腿和靴子均可见。远景|94<br>待补近距离侧面与背面|
-|[**更夜**](stills.md#更夜)<br>[![更夜](../assets/stills/ep41/09-16.jpg)](stills.md#更夜)<br>41 集 09:16|幼年与青年分开<br>月下与妖魔同行。短发，浅色披布在肩头打结|幼年91，犬狼神君68、69<br>待补同装全身正侧背核验|
+|[**更夜**](stills.md#更夜)<br>[![更夜](../assets/stills/ep41/09-16.jpg)](stills.md#更夜)<br>41 集 09:16|[犬狼真君正侧局部](../characters/C035/)与幼年、青年分开<br>月下与妖魔同行。短发，浅色披布在肩头打结|幼年91，犬狼神君68、69<br>待补同装全身正侧背核验|
 |[**斡由**](stills.md#斡由)<br>[已采纳造型](../characters/C036/) · [DVD 封绘](portraits.md#动画-dvd-封绘) · [包装线索](../characters/C036/) · 待截图|官服与冠饰<br>优先查第 41、42、43 集|92<br>待补首张可辨认正片图|
 |[**骊媚**](stills.md#骊媚)<br>[已采纳造型](../characters/C037/) · 待截图|发饰与额饰<br>优先查第 11、41、42 集|页码待核<br>待补首张可辨认正片图|
 |[**天犬**](stills.md#天犬)<br>[![天犬](../assets/stills/ep41/09-16.jpg)](stills.md#天犬)<br>41 集 09:16|喙、耳、斑纹与四足<br>月光下画左的尖耳、浅色眼、斑点和深色长喙。颈后与四足出画，体色受夜景影响。|插画19，小说背封<br>待补兽身全貌、四足及正背面|

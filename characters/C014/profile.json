@@ -67,5 +67,13 @@
       "turnaround_verified": false,
       "project_approved": true
     }
+  ],
+  "knowledge_notes": [
+    {
+      "source": "TV 第37集 · Apple TV 日本分集简介",
+      "url": "https://tv.apple.com/jp/episode/%E9%A2%A8%E3%81%AE%E4%B8%87%E9%87%8C-%E9%BB%8E%E6%98%8E%E3%81%AE%E7%A9%BA--%E5%8D%81%E5%9B%9B%E7%AB%A0/umc.cmc.1wwc8r03osjy1uae9mjfusabj?showId=umc.cmc.2dietkwrdddpedk32ar757bd5",
+      "kind": "知情时点",
+      "notes": "见到阳子的红发后认出身份，不能前推至她进入乡城前。"
+    }
   ]
 }

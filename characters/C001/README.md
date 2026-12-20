@@ -28,6 +28,8 @@
 
 **渡海早期 · 粉色头巾** `headscarf`　只依据可见头巾与上衣分组，裤鞋待核。　暂无已归类镜头
 
+**庆国 · 离宫骑乘** `kei_ride`　第27集灰衣高束发，按在位时期存放。骑乘不作行旅站姿。　暂无已归类镜头
+
 ## 人物关系与发生时点
 
 - [景麒](../C002/) → [中岛阳子](../C001/)　选定并立誓效忠 · 蓬莱初遇　[月之影 影之海](https://www.shinchosha.co.jp/12kokuki/series/2.html)
@@ -61,6 +63,10 @@
 - [蓉可](../C025/) → [中岛阳子](../C001/)　与景麒一同向阳子讲述泰麒幼年的经历 · TV 第16集，阳子听到的是转述，未亲历往事　[TV 第16集 · Hulu 日本分集简介](https://www.hulu.jp/watch/60740240)
 
 - [兰玉](../C012/) → [中岛阳子](../C001/)　向阳子讲述止水乡长升纮的情况 · TV 第32集，仅确认消息传递，不推定兰玉知道阳子的身份　[TV 第32集 · Hulu 日本分集简介](https://www.hulu.jp/watch/60740253)
+
+- [班渠](../C050/) → [中岛阳子](../C001/)　与另一使令一同告知升纮所在 · TV 第37集，突入乡城后、找到升纮前　[TV 第37集 · Apple TV 日本分集简介](https://tv.apple.com/jp/episode/%E9%A2%A8%E3%81%AE%E4%B8%87%E9%87%8C-%E9%BB%8E%E6%98%8E%E3%81%AE%E7%A9%BA--%E5%8D%81%E5%9B%9B%E7%AB%A0/umc.cmc.1wwc8r03osjy1uae9mjfusabj?showId=umc.cmc.2dietkwrdddpedk32ar757bd5)
+
+- [骠骑](../C056/) → [中岛阳子](../C001/)　与另一使令一同告知升纮所在 · TV 第37集，突入乡城后、找到升纮前　[TV 第37集 · Apple TV 日本分集简介](https://tv.apple.com/jp/episode/%E9%A2%A8%E3%81%AE%E4%B8%87%E9%87%8C-%E9%BB%8E%E6%98%8E%E3%81%AE%E7%A9%BA--%E5%8D%81%E5%9B%9B%E7%AB%A0/umc.cmc.1wwc8r03osjy1uae9mjfusabj?showId=umc.cmc.2dietkwrdddpedk32ar757bd5)
 
 ## 当时所知与行动
 
@@ -237,6 +243,22 @@ U-NEXT 第 6 集 · UN06-C001　右向侧面。右侧高束红发，背后露包
 [![U-NEXT 第 7 集 · UN07-C001](https://imgc.nxtv.jp/img/info/eps/00004/ED00004743.png?p=W700&q=L&f=webp)](https://www.video.unext.jp/title/SID0002220)
 
 U-NEXT 第 7 集 · UN07-C001　仰视左向侧面。俯身持剑，发束后扬，翻袖、浅色腰片与深裤可辨。腿部截断，未见鞋，不能作平视站姿。 配图取色 行旅上衣 `#656064` [640, 355]
+
+[![Apple TV 日本 第 6 集 · AT06-C001](https://is1-ssl.mzstatic.com/image/thumb/ORj_GmMSAFdeRwyCcSkivA/340x261KF.TVALC02.webp?color=574B43&style=l)](https://tv.apple.com/jp/episode/%E6%9C%88%E3%81%AE%E5%BD%B1-%E5%BD%B1%E3%81%AE%E6%B5%B7--%E5%85%AD%E7%AB%A0/umc.cmc.4f1yx28ogydxmrh8kqf74ew1x?showId=umc.cmc.2dietkwrdddpedk32ar757bd5)
+
+Apple TV 日本 第 6 集 · AT06-C001　斜正面持剑。左侧散发、粉衣深缘、宽腰带，剑身斜向右上。 配图下缘模糊，未见完整足部。 配图取色 外衣 `#B55D5A` [65, 90]
+
+[![Apple TV 日本 第 10 集 · AT10-C001](https://is1-ssl.mzstatic.com/image/thumb/hUZ5eCE6oVUQIHf8geLdIg/340x261KF.TVALC02.webp?color=8E5C00&style=l)](https://tv.apple.com/jp/episode/%E6%9C%88%E3%81%AE%E5%BD%B1-%E5%BD%B1%E3%81%AE%E6%B5%B7--%E5%8D%81%E7%AB%A0/umc.cmc.333th5fzyrbg1q2o22kqrxn6z?showId=umc.cmc.2dietkwrdddpedk32ar757bd5)
+
+Apple TV 日本 第 10 集 · AT10-C001　仰视斜正面。中间灰紫高领，深色细带斜过胸前，包布剑柄露出，腰以下不清。 配图下缘模糊，未见完整足部。 配图取色 上衣 `#4A4846` [142, 119]
+
+[![Apple TV 日本 第 27 集 · AT27-C001](https://is1-ssl.mzstatic.com/image/thumb/jxXQFUHzirTSjQi0SPRyQQ/340x261KF.TVALC02.webp?color=000000&style=l)](https://tv.apple.com/jp/episode/%E9%A2%A8%E3%81%AE%E4%B8%87%E9%87%8C-%E9%BB%8E%E6%98%8E%E3%81%AE%E7%A9%BA--%E4%BA%94%E7%AB%A0/umc.cmc.1lnom9to1gpxs02mjkotr2zzp?showId=umc.cmc.2dietkwrdddpedk32ar757bd5)
+
+Apple TV 日本 第 27 集 · AT27-C001　俯身骑乘。高束红发、包布剑柄、灰紫上衣及浅色腰片。坐骑身份待核，不混入早期步行。 配图下缘模糊，未见完整足部。 配图取色 上衣 `#5B5759` [192, 83]
+
+[![Apple TV 日本 第 38 集 · AT38-C001](https://is1-ssl.mzstatic.com/image/thumb/EPfemha2cdJA4u4p1qOuaw/340x261KF.TVALC02.webp?color=050811&style=l)](https://tv.apple.com/jp/episode/%E9%A2%A8%E3%81%AE%E4%B8%87%E9%87%8C-%E9%BB%8E%E6%98%8E%E3%81%AE%E7%A9%BA--%E5%8D%81%E4%BA%94%E7%AB%A0/umc.cmc.485bqut1zsuuwd32ygvu5ucfd?showId=umc.cmc.2dietkwrdddpedk32ar757bd5)
+
+Apple TV 日本 第 38 集 · AT38-C001　左向侧面。左后方红发，眉头压低，深色立领与浅色领缘。头顶与衣身不全。 配图下缘模糊，未见完整足部。
 
 ## [第三方造型参考](../../docs/design-references.md) · 原稿及官方颜色待核
 

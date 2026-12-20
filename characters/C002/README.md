@@ -18,6 +18,8 @@
 
 **初敕 · 人形** `edict`　鞋被台阶挡住。　J3901
 
+**庆国 · 受缚** `bound`　第13集额面覆索与深色包覆限此场景，不作常服。　暂无已归类镜头
+
 ## 人物关系与发生时点
 
 - [景麒](../C002/) → [中岛阳子](../C001/)　选定并立誓效忠 · 蓬莱初遇　[月之影 影之海](https://www.shinchosha.co.jp/12kokuki/series/2.html)
@@ -29,6 +31,10 @@
 - [骠骑](../C056/) → [景麒](../C002/)　使令 · 庆国 · 待逐章确认　[待逐章复核 · 项目工作表](https://raw.githubusercontent.com/lpearf-pixel/Twelve-Kingdoms/main/data/characters.csv)
 
 - [舒荣](../C063/) → [景麒](../C002/)　拘禁景麒 · TV《月之影 影之海》篇，景麒获救前　[TV《月之影 影之海》篇 · d动画商城剧情简介](https://animestore.docomo.ne.jp/animestore/ci_pc?workId=11296)
+
+- [玉叶](../C027/) → [景麒](../C002/)　为帮助泰麒而请他前来 · TV 第18集，泰麒尚未掌握转变和收伏使令的方法　[TV 第18集 · Apple TV 日本分集简介](https://tv.apple.com/jp/episode/%E9%A2%A8%E3%81%AE%E6%B5%B7-%E8%BF%B7%E5%AE%AE%E3%81%AE%E5%B2%B8--%E5%9B%9B%E7%AB%A0/umc.cmc.5khuhsnm2tvtc7fkvay8asqjp?showId=umc.cmc.2dietkwrdddpedk32ar757bd5)
+
+- [景麒](../C002/) → [泰麒](../C021/)　约定在泰麒选王后再见 · TV 第18集，离开蓬山前。约定不证明当时已选王　[TV 第18集 · Apple TV 日本分集简介](https://tv.apple.com/jp/episode/%E9%A2%A8%E3%81%AE%E6%B5%B7-%E8%BF%B7%E5%AE%AE%E3%81%AE%E5%B2%B8--%E5%9B%9B%E7%AB%A0/umc.cmc.5khuhsnm2tvtc7fkvay8asqjp?showId=umc.cmc.2dietkwrdddpedk32ar757bd5)
 
 ## 镜头色样
 
@@ -75,6 +81,10 @@ dアニメストア 第 25 集 · DA25-C002　左向侧面，足部未完整显�
 [![dアニメストア 第 39 集 · DA39-C002](https://cs1.animestore.docomo.ne.jp/anime/1/12/96/dYyHew/039/81vtww/11296039_1_6.png?1427216400000)](https://animestore.docomo.ne.jp/animestore/cd_pc?partId=11296039)
 
 dアニメストア 第 39 集 · DA39-C002　正面兽形，足部未完整显示。前景独角、长耳、浅金鬃毛，胸以下出画。与人形分开。
+
+[![Apple TV 日本 第 13 集 · AT13-C002](https://is1-ssl.mzstatic.com/image/thumb/qCjtYHayngUZQN2K-0u22w/340x261KF.TVALC02.webp?color=1E2025&style=l)](https://tv.apple.com/jp/episode/%E6%9C%88%E3%81%AE%E5%BD%B1-%E5%BD%B1%E3%81%AE%E6%B5%B7--%E7%B5%82%E7%AB%A0/umc.cmc.6zcin3fqqzp8stdx129yh0dwz?showId=umc.cmc.2dietkwrdddpedk32ar757bd5)
+
+Apple TV 日本 第 13 集 · AT13-C002　受缚近正面。浅色长发，额面有交叉束带，深色织物包裹肩部。 配图下缘模糊，未见完整足部。 配图取色 浅发夜景 `#827F75` [118, 23]
 
 ## [第三方造型参考](../../docs/design-references.md) · 原稿及官方颜色待核
 

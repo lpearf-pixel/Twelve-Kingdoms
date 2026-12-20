@@ -89,7 +89,7 @@ seen = set()
 for key, ep, cid, view, phase, digest, part, x, y, rgb, feet, body, supplement in read('episode-images'):
     _, who, _, _, notes, source, image, status, date = external[key]
     prefix = key[:2]
-    assert prefix in ('EP', 'DA', 'UN')
+    assert prefix in ('EP', 'DA', 'UN', 'AT')
     assert key == f'{prefix}{int(ep):02}-{cid}' and ids[who] == cid and key not in seen
     assert not phase or phase in {v[0] for v in data['variants'][who]}
     seen.add(key)
@@ -103,6 +103,9 @@ for key, ep, cid, view, phase, digest, part, x, y, rgb, feet, body, supplement i
             supplemental_view=(supplement == '1'))
     elif prefix == 'UN':
         previews[cid][-1].update(provider='U-NEXT', size=[1200,675],
+            supplemental_view=(supplement == '1'))
+    elif prefix == 'AT':
+        previews[cid][-1].update(provider='Apple TV 日本', size=[340,261],
             supplemental_view=(supplement == '1'))
 assert seen == set(external)
 table = []

@@ -4,11 +4,17 @@
 
 泰麒的女怪　｜　戴国与蓬山　｜　检索名 白仙子
 
-**2 张电视画面**　白发、兽身、四足与尾部。画集查页 DVD 封绘 10。待补 同装全身正侧背核验。
+**2 张电视画面**　白发、兽身、四足与尾部。画集查页 DVD 封绘 10。待补 左侧躯干斑纹可见，缺完整四足及正背面。
 
 ![第 18 集 04:04 · 斜正面](../../assets/stills/ep18/04-04.jpg)
 
-[第 18 集 04:04 · 斜正面](https://tubitv.com/tv-shows/556882/s01-e18-sea-of-the-wind-shore-of-the-labyrinth-pt-4) · TV18-08 · 阶段待核　左侧白色长发，左下可见豹纹兽身，四足未入画
+[第 18 集 04:04 · 斜正面](https://tubitv.com/tv-shows/556882/s01-e18-sea-of-the-wind-shore-of-the-labyrinth-pt-4) · TV18-08 · child　左侧白色长发，左下可见豹纹兽身，四足未入画
+
+## 剧情阶段与造型判断（含剧透）
+
+**蓬山 · 守卵** `egg`　第15集护卵。　暂无已归类镜头
+
+**蓬山 · 照护幼年泰麒** `child`　斑纹兽身与人形上身相连，四足待补。　TV18-08 / TV18-10
 
 ## 人物关系与发生时点
 
@@ -18,7 +24,7 @@
 
 ![第 18 集 11:45 · 俯身近景](../../assets/stills/ep18/11-45.jpg)
 
-[第 18 集 11:45 · 俯身近景](https://tubitv.com/tv-shows/556882/s01-e18-sea-of-the-wind-shore-of-the-labyrinth-pt-4) · TV18-10 · 阶段待核　左侧白发和青绿眼睛，前景遮面
+[第 18 集 11:45 · 俯身近景](https://tubitv.com/tv-shows/556882/s01-e18-sea-of-the-wind-shore-of-the-labyrinth-pt-4) · TV18-10 · child　左侧白发和青绿眼睛，前景遮面
 
 ## [分集配图](../../docs/episode-images.md) · 平台外链，时间码待核
 
@@ -29,6 +35,10 @@ dアニメストア 第 15 集 · DA15-C024　闭眼侧面，足部未完整显�
 [![dアニメストア 第 18 集 · DA18-C024](https://cs1.animestore.docomo.ne.jp/anime/1/12/96/dYyHew/018/JqQw1A/11296018_1_6.png?1427216400000)](https://animestore.docomo.ne.jp/animestore/cd_pc?partId=11296018)
 
 dアニメストア 第 18 集 · DA18-C024　斜背局部，足部未完整显示。右侧白发垂在斑纹兽身上，后躯及四足不完整。
+
+[![Apple TV 日本 第 18 集 · AT18-C024](https://is1-ssl.mzstatic.com/image/thumb/jninUW9UaKRoaRLxAgwcIA/340x261KF.TVALC02.webp?color=356B52&style=l)](https://tv.apple.com/jp/episode/%E9%A2%A8%E3%81%AE%E6%B5%B7-%E8%BF%B7%E5%AE%AE%E3%81%AE%E5%B2%B8--%E5%9B%9B%E7%AB%A0/umc.cmc.5khuhsnm2tvtc7fkvay8asqjp?showId=umc.cmc.2dietkwrdddpedk32ar757bd5)
+
+Apple TV 日本 第 18 集 · AT18-C024　左向侧身。右侧白发俯身，手搭泰麒肩部，浅褐兽身有深色斑纹。左侧白兽另计，未认定身份。 配图下缘模糊，未见完整足部。 配图取色 白发 `#E0DAD3` [253, 47]
 
 ## 出版图与辅助线索 · 外链可能失效
 

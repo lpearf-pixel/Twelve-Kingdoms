@@ -34,6 +34,12 @@
       "frame_ids": [
         "J3901"
       ]
+    },
+    {
+      "id": "bound",
+      "title": "庆国 · 受缚",
+      "note": "第13集额面覆索与深色包覆限此场景，不作常服。",
+      "frame_ids": []
     }
   ],
   "frames": [
@@ -277,6 +283,28 @@
       "source": "TV《月之影 影之海》篇 · d动画商城剧情简介",
       "url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=11296",
       "evidence": "tv_synopsis"
+    },
+    {
+      "subject": "C027",
+      "object": "C002",
+      "subject_name": "玉叶",
+      "object_name": "景麒",
+      "relation": "为帮助泰麒而请他前来",
+      "period": "TV 第18集，泰麒尚未掌握转变和收伏使令的方法",
+      "source": "TV 第18集 · Apple TV 日本分集简介",
+      "url": "https://tv.apple.com/jp/episode/%E9%A2%A8%E3%81%AE%E6%B5%B7-%E8%BF%B7%E5%AE%AE%E3%81%AE%E5%B2%B8--%E5%9B%9B%E7%AB%A0/umc.cmc.5khuhsnm2tvtc7fkvay8asqjp?showId=umc.cmc.2dietkwrdddpedk32ar757bd5",
+      "evidence": "tv_synopsis"
+    },
+    {
+      "subject": "C002",
+      "object": "C021",
+      "subject_name": "景麒",
+      "object_name": "泰麒",
+      "relation": "约定在泰麒选王后再见",
+      "period": "TV 第18集，离开蓬山前。约定不证明当时已选王",
+      "source": "TV 第18集 · Apple TV 日本分集简介",
+      "url": "https://tv.apple.com/jp/episode/%E9%A2%A8%E3%81%AE%E6%B5%B7-%E8%BF%B7%E5%AE%AE%E3%81%AE%E5%B2%B8--%E5%9B%9B%E7%AB%A0/umc.cmc.5khuhsnm2tvtc7fkvay8asqjp?showId=umc.cmc.2dietkwrdddpedk32ar757bd5",
+      "evidence": "tv_synopsis"
     }
   ],
   "candidate_episodes": [
@@ -389,6 +417,35 @@
       "size": [
         208,
         117
+      ],
+      "supplemental_view": false
+    },
+    {
+      "id": "AT13-C002",
+      "episode": 13,
+      "time": null,
+      "source": "https://tv.apple.com/jp/episode/%E6%9C%88%E3%81%AE%E5%BD%B1-%E5%BD%B1%E3%81%AE%E6%B5%B7--%E7%B5%82%E7%AB%A0/umc.cmc.6zcin3fqqzp8stdx129yh0dwz?showId=umc.cmc.2dietkwrdddpedk32ar757bd5",
+      "image": "https://is1-ssl.mzstatic.com/image/thumb/qCjtYHayngUZQN2K-0u22w/340x261KF.TVALC02.webp?color=1E2025&style=l",
+      "sha256": "29f8a3c0b621d16b5e3a1b0bda3c0b2f2dcfc8065d440cbe83224ccfe6ae4375",
+      "view": "受缚近正面",
+      "variant": "bound",
+      "notes": "受缚近正面。浅色长发，额面有交叉束带，深色织物包裹肩部。 配图下缘模糊，未见完整足部。",
+      "status": "已验图，时间码待核",
+      "date": "2026-12-20",
+      "feet_visible": false,
+      "full_body": false,
+      "preview_sample": {
+        "part": "浅发夜景",
+        "xy": [
+          118,
+          23
+        ],
+        "hex": "#827F75"
+      },
+      "provider": "Apple TV 日本",
+      "size": [
+        340,
+        261
       ],
       "supplemental_view": false
     }

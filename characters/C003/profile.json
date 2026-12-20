@@ -321,6 +321,86 @@
         675
       ],
       "supplemental_view": false
+    },
+    {
+      "id": "AT06-C003",
+      "episode": 6,
+      "time": null,
+      "source": "https://tv.apple.com/jp/episode/%E6%9C%88%E3%81%AE%E5%BD%B1-%E5%BD%B1%E3%81%AE%E6%B5%B7--%E5%85%AD%E7%AB%A0/umc.cmc.4f1yx28ogydxmrh8kqf74ew1x?showId=umc.cmc.2dietkwrdddpedk32ar757bd5",
+      "image": "https://is1-ssl.mzstatic.com/image/thumb/ORj_GmMSAFdeRwyCcSkivA/340x261KF.TVALC02.webp?color=574B43&style=l",
+      "sha256": "8834cd9ff862182c608292b5b3300e6ff1dc5fe543ea58c35e72a1d34cb67dea",
+      "view": "右向斜面",
+      "variant": "rat",
+      "notes": "右向斜面。右下圆耳、浅色口鼻与胡须，前肢不清。 配图下缘模糊，未见完整足部。",
+      "status": "已验图，时间码待核",
+      "date": "2026-12-20",
+      "feet_visible": false,
+      "full_body": false,
+      "preview_sample": {
+        "part": "额毛",
+        "xy": [
+          233,
+          115
+        ],
+        "hex": "#928F8D"
+      },
+      "provider": "Apple TV 日本",
+      "size": [
+        340,
+        261
+      ],
+      "supplemental_view": false
+    },
+    {
+      "id": "AT10-C003",
+      "episode": 10,
+      "time": null,
+      "source": "https://tv.apple.com/jp/episode/%E6%9C%88%E3%81%AE%E5%BD%B1-%E5%BD%B1%E3%81%AE%E6%B5%B7--%E5%8D%81%E7%AB%A0/umc.cmc.333th5fzyrbg1q2o22kqrxn6z?showId=umc.cmc.2dietkwrdddpedk32ar757bd5",
+      "image": "https://is1-ssl.mzstatic.com/image/thumb/hUZ5eCE6oVUQIHf8geLdIg/340x261KF.TVALC02.webp?color=8E5C00&style=l",
+      "sha256": "caf17da33065111577b9f51e016dbb2bf1537606376202ff3ff0e9867c697921",
+      "view": "仰头局部",
+      "variant": "rat",
+      "notes": "仰头局部。左下只见鼠形头部，鼻尖朝上，耳、胡须可辨。 配图下缘模糊，未见完整足部。",
+      "status": "已验图，时间码待核",
+      "date": "2026-12-20",
+      "feet_visible": false,
+      "full_body": false,
+      "preview_sample": null,
+      "provider": "Apple TV 日本",
+      "size": [
+        340,
+        261
+      ],
+      "supplemental_view": false
+    },
+    {
+      "id": "AT31-C003",
+      "episode": 31,
+      "time": null,
+      "source": "https://tv.apple.com/jp/episode/%E9%A2%A8%E3%81%AE%E4%B8%87%E9%87%8C-%E9%BB%8E%E6%98%8E%E3%81%AE%E7%A9%BA--%E8%BB%A2%E7%AB%A0/umc.cmc.6yop6n3hh05a1wv70hk8nfbwt?showId=umc.cmc.2dietkwrdddpedk32ar757bd5",
+      "image": "https://is1-ssl.mzstatic.com/image/thumb/D-5wWlbQuDw8ZniHD0YQmA/340x261KF.TVALC02.webp?color=B2D4F2&style=l",
+      "sha256": "be435bd944ccd94a173189539dc7761d4acf543f950140bd2461ea64f9e15e14",
+      "view": "左向侧面",
+      "variant": "rat",
+      "notes": "左向侧面。右前景鼠形，近侧耳廓和眼睛清楚，颈下有橙色布料。 配图下缘模糊，未见完整足部。",
+      "status": "已验图，时间码待核",
+      "date": "2026-12-20",
+      "feet_visible": false,
+      "full_body": false,
+      "preview_sample": {
+        "part": "耳内",
+        "xy": [
+          288,
+          72
+        ],
+        "hex": "#7F6C6E"
+      },
+      "provider": "Apple TV 日本",
+      "size": [
+        340,
+        261
+      ],
+      "supplemental_view": false
     }
   ]
 }

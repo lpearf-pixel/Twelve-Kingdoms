@@ -1,0 +1,37 @@
+{
+  "schema": 1,
+  "id": "C069",
+  "name": "醐孙",
+  "aliases": [
+    "醐孫"
+  ],
+  "group": "戴国与蓬山",
+  "role": "在蓬庐宫外向泰麒自报姓名的男子",
+  "focus": "锁链持有者与同行者分辨",
+  "variants": [],
+  "frames": [],
+  "colors": [],
+  "publications": [],
+  "relations": [
+    {
+      "subject": "C069",
+      "object": "C021",
+      "subject_name": "醐孙",
+      "object_name": "泰麒",
+      "relation": "自报姓名，位于锁住泰麒手腕的锁链另一端",
+      "period": "TV 第17集，泰麒被拖出蓬庐宫后，不能据此认定为王",
+      "source": "TV 第17集 · Apple TV 日本分集简介",
+      "url": "https://tv.apple.com/jp/episode/%E9%A2%A8%E3%81%AE%E6%B5%B7-%E8%BF%B7%E5%AE%AE%E3%81%AE%E5%B2%B8--%E4%B8%89%E7%AB%A0/umc.cmc.4anx44yz8pwp8nf2jbanzoq4o?showId=umc.cmc.2dietkwrdddpedk32ar757bd5",
+      "evidence": "tv_synopsis"
+    }
+  ],
+  "candidate_episodes": [
+    16,
+    17,
+    18
+  ],
+  "artbook_pages": "",
+  "turnaround": "未核齐",
+  "missing": "首张可辨认正片图",
+  "production_ready": false
+}

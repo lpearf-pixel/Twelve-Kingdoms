@@ -16,6 +16,10 @@
 
 - [升纮](../C014/) → [清秀](../C006/)　其车轧死清秀 · TV 第32集，铃获知相关消息后决意复仇　[TV 第32集 · Hulu 日本分集简介](https://www.hulu.jp/watch/60740253)
 
+## 当时所知与行动
+
+**知情时点** · [TV 第37集 · Apple TV 日本分集简介](https://tv.apple.com/jp/episode/%E9%A2%A8%E3%81%AE%E4%B8%87%E9%87%8C-%E9%BB%8E%E6%98%8E%E3%81%AE%E7%A9%BA--%E5%8D%81%E5%9B%9B%E7%AB%A0/umc.cmc.1wwc8r03osjy1uae9mjfusabj?showId=umc.cmc.2dietkwrdddpedk32ar757bd5)　见到阳子的红发后认出身份，不能前推至她进入乡城前。
+
 ## [第三方造型参考](../../docs/design-references.md) · 原稿及官方颜色待核
 
 [![AC14546 · 近正面 · 遮足 · 项目已采纳（official）](https://ami.animecharactersdatabase.com/images/TwelveKingdoms/Shoukou_thumb.jpg)](https://www.animecharactersdatabase.com/characters.php?id=14546)

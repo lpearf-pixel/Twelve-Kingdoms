@@ -8,7 +8,7 @@
     "天犬ろくた"
   ],
   "group": "雁国",
-  "role": "更夜幼年同行的妖魔",
+  "role": "与更夜同行的天犬，跨时期个体待核",
   "focus": "喙、耳、斑纹与四足",
   "variants": [
     {
@@ -23,6 +23,12 @@
       "id": "yuan",
       "title": "元州之乱",
       "note": "第44集头部近景与幼年同行分开。",
+      "frame_ids": []
+    },
+    {
+      "id": "guardian",
+      "title": "蓬山 · 犬狼真君同行",
+      "note": "仅按第17集天犬外形和场面分组，无法据此证明与雁国或升山故事中的天犬为同一个体。",
       "frame_ids": []
     }
   ],
@@ -87,12 +93,13 @@
     }
   ],
   "candidate_episodes": [
+    17,
     41,
     44
   ],
   "artbook_pages": "插画19，小说背封，DVD 封绘 19",
   "turnaround": "未核齐",
-  "missing": "兽身全貌、四足及正背面",
+  "missing": "蓬山正面喙部可见，缺完整四足、侧背和跨期个体依据",
   "production_ready": false,
   "episode_images": [
     {
@@ -114,6 +121,35 @@
       "size": [
         208,
         117
+      ],
+      "supplemental_view": false
+    },
+    {
+      "id": "AT17-C052",
+      "episode": 17,
+      "time": null,
+      "source": "https://tv.apple.com/jp/episode/%E9%A2%A8%E3%81%AE%E6%B5%B7-%E8%BF%B7%E5%AE%AE%E3%81%AE%E5%B2%B8--%E4%B8%89%E7%AB%A0/umc.cmc.4anx44yz8pwp8nf2jbanzoq4o?showId=umc.cmc.2dietkwrdddpedk32ar757bd5",
+      "image": "https://is1-ssl.mzstatic.com/image/thumb/Q3dpNC2kSZvbMBAdMrsQkw/340x261KF.TVALC02.webp?color=969085&style=l",
+      "sha256": "64622998e690da33f53a97ef8244a33ef7d3dbeaf2ae188fcd84d5184e70c769",
+      "view": "正面头部",
+      "variant": "guardian",
+      "notes": "正面头部。右侧尖耳，红紫毛、浅斑、黄眼及深色喙。仅记天犬形貌，个体待核。 配图下缘模糊，未见完整足部。",
+      "status": "已验图，时间码待核",
+      "date": "2026-12-20",
+      "feet_visible": false,
+      "full_body": false,
+      "preview_sample": {
+        "part": "额毛",
+        "xy": [
+          266,
+          91
+        ],
+        "hex": "#81434F"
+      },
+      "provider": "Apple TV 日本",
+      "size": [
+        340,
+        261
       ],
       "supplemental_view": false
     }
