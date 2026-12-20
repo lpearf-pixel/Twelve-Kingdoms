@@ -16,7 +16,7 @@
 
 先按人物找图。每张图都可点击放大，集号链接打开 Tubi 正片，时间按该版播放器读到秒，采集与读数有短暂时差，复查可前后找约 2 秒。部分画面裁去控件，只保留人物所在区域。图片权利归原权利人。
 
-**69 个角色档案中，32 个已有截图，33 个有候选集待截图，4 个先查出版资料。** 同框图按角色分别标注，66 个 JPG 对应 99 条图中人物记录。截到局部也会展示，完整三视图须同套衣装、站姿、头脚入画且方向可辨。
+**71 个角色档案中，32 个已有截图，35 个有候选集待截图，4 个先查出版资料。** 同框图按角色分别标注，66 个 JPG 对应 105 条图中人物记录。截到局部也会展示，完整三视图须同套衣装、站姿、头脚入画且方向可辨。
 
 候选集来自[第 1–13 集](https://www.mau2.com/anime/juunikokuki/casts)、[14–26 集](https://www.mau2.com/anime/juunikokuki/casts?page=2)、[27–39 集](https://www.mau2.com/anime/juunikokuki/casts?page=3)及[40–45 集](https://www.mau2.com/anime/juunikokuki/casts?page=4)的配音记录。仅用于找镜头，可能包含回顾或画外音。未列名也不能据此断言没有出镜。当前名单覆盖原图册人物并扩展到部分配角，仍可增加。
 
@@ -24,7 +24,7 @@
 
 ## 庆国及庆国相关人物
 
-[中岛阳子](#中岛阳子) · [景麒](#景麒) · [乐俊](#乐俊) · [大木铃](#大木铃) · [祥琼](#祥琼) · [清秀](#清秀) · [远甫](#远甫) · [浩瀚](#浩瀚) · [桓魋](#桓魋) · [虎啸](#虎啸) · [夕晖](#夕晖) · [兰玉](#兰玉) · [桂桂](#桂桂) · [升纮](#升纮) · [呀峰](#呀峰) · [靖共](#靖共) · [舒觉](#舒觉) · [舒荣](#舒荣)
+[中岛阳子](#中岛阳子) · [景麒](#景麒) · [乐俊](#乐俊) · [大木铃](#大木铃) · [祥琼](#祥琼) · [清秀](#清秀) · [远甫](#远甫) · [浩瀚](#浩瀚) · [桓魋](#桓魋) · [虎啸](#虎啸) · [夕晖](#夕晖) · [兰玉](#兰玉) · [桂桂](#桂桂) · [升纮](#升纮) · [呀峰](#呀峰) · [靖共](#靖共) · [舒觉](#舒觉) · [舒荣](#舒荣) · [柴望](#柴望) · [迅雷](#迅雷)
 
 ### 中岛阳子
 
@@ -92,6 +92,7 @@
 |[![景麒 向右站立](../assets/stills/ep01/11-52.jpg)](../assets/stills/ep01/11-52.jpg)|[第 1 集](https://tubitv.com/tv-shows/556865/s01-e01-shadow-of-the-moon-sea-of-the-shadow-pt-1) **11:52** · TV01-02<br>**向右站立**<br>紫黑长衣、白色袖边与腰侧系绳，足部出画|
 |[![景麒 侧面屈膝](../assets/stills/ep01/12-24.jpg)](../assets/stills/ep01/12-24.jpg)|[第 1 集](https://tubitv.com/tv-shows/556865/s01-e01-shadow-of-the-moon-sea-of-the-shadow-pt-1) **12:24** · TV01-01<br>**侧面屈膝**<br>蓬莱教室。浅金长发盖住大半背部，膝下裁切|
 |[![景麒 偏正面](../assets/stills/ep01/19-02.jpg)](../assets/stills/ep01/19-02.jpg)|[第 1 集](https://tubitv.com/tv-shows/556865/s01-e01-shadow-of-the-moon-sea-of-the-shadow-pt-1) **19:02** · TV01-06<br>**偏正面**<br>右侧长发垂胸，白边斜襟。雨中光线偏暗|
+|[![景麒 左前景肩背](../assets/stills/ep01/12-15.jpg)](../assets/stills/ep01/12-15.jpg)|[第 1 集](https://tubitv.com/tv-shows/556865/s01-e01-shadow-of-the-moon-sea-of-the-shadow-pt-1) **12:15** · J0103<br>**左前景肩背**<br>左侧逆光长发、灰紫肩袖与黑色衣身。头脸和脚出画，右侧阳子另见 Y0105。|
 
 ### 乐俊
 
@@ -134,6 +135,7 @@
 |[![大木铃 斜正面](../assets/stills/ep27/08-08.jpg)](../assets/stills/ep27/08-08.jpg)|[第 27 集](https://tubitv.com/tv-shows/556891/s01-e27-a-great-distance-in-the-wind-the-sky-at-dawn-pt-5) **08:08** · M27-05<br>**斜正面**<br>长发披肩，深色交领内露白边。右侧裁切|
 |[![大木铃 斜背](../assets/stills/ep28/06-16.jpg)](../assets/stills/ep28/06-16.jpg)|[第 28 集](https://tubitv.com/tv-shows/556892/s01-e28-a-great-distance-in-the-wind-the-sky-at-dawn-pt-6) **06:16** · S2801<br>**斜背**<br>低马尾绕灰色发绳，后颈露出浅色内领和粉色系带|
 |[![大木铃 近正面](../assets/stills/ep34/15-07.jpg)](../assets/stills/ep34/15-07.jpg)|[第 34 集](https://tubitv.com/tv-shows/556898/s01-e34-a-great-distance-in-the-wind-the-sky-at-dawn-pt-11) **15:07** · M34-07<br>**近正面**<br>低束发与银灰发绳，眉心抬起，嘴微张|
+|[![大木铃 后景局部](../assets/stills/ep28/06-18.jpg)](../assets/stills/ep28/06-18.jpg)|[第 28 集](https://tubitv.com/tv-shows/556892/s01-e28-a-great-distance-in-the-wind-the-sky-at-dawn-pt-6) **06:18** · S2802<br>**后景局部**<br>清秀身后可见中分深发、灰紫肩部和白袖，脸被马尾遮住。与 S2801 对看，不据此定表情或鞋履。|
 
 ### 祥琼
 
@@ -160,6 +162,7 @@
 |画面|出处与可见范围|
 |---|---|
 |[![清秀 左向侧面](../assets/stills/ep28/06-18.jpg)](../assets/stills/ep28/06-18.jpg)|[第 28 集](https://tubitv.com/tv-shows/556892/s01-e28-a-great-distance-in-the-wind-the-sky-at-dawn-pt-6) **06:18** · C2801<br>**左向侧面**<br>前景橙红马尾、灰色束发圈及雀斑清晰，身躯出画|
+|[![清秀 画面右缘局部](../assets/stills/ep28/06-16.jpg)](../assets/stills/ep28/06-16.jpg)|[第 28 集](https://tubitv.com/tv-shows/556892/s01-e28-a-great-distance-in-the-wind-the-sky-at-dawn-pt-6) **06:16** · C2802<br>**画面右缘局部**<br>右缘橙红额发、单眼和灰色衣袖局部，左侧为铃。对照两秒后的 C2801，身躯不全，脚出画。|
 
 ### 远甫
 
@@ -194,6 +197,7 @@
 |---|---|
 |[![虎啸 上身局部](../assets/stills/ep34/14-56.jpg)](../assets/stills/ep34/14-56.jpg)|[第 34 集](https://tubitv.com/tv-shows/556898/s01-e34-a-great-distance-in-the-wind-the-sky-at-dawn-pt-11) **14:56** · M34-10<br>**上身局部**<br>后方裸臂、橄榄褐无袖衣、浅黄领巾。脸部和下身出画|
 |[![虎啸 后颈与肩背](../assets/stills/ep34/15-12.jpg)](../assets/stills/ep34/15-12.jpg)|[第 34 集](https://tubitv.com/tv-shows/556898/s01-e34-a-great-distance-in-the-wind-the-sky-at-dawn-pt-11) **15:12** · M34-11<br>**后颈与肩背**<br>后脑白色系带垂至颈后，浅黄领巾横跨肩背|
+|[![虎啸 后景肩臂](../assets/stills/ep34/15-00.jpg)](../assets/stills/ep34/15-00.jpg)|[第 34 集](https://tubitv.com/tv-shows/556898/s01-e34-a-great-distance-in-the-wind-the-sky-at-dawn-pt-11) **15:00** · M34-12<br>**后景肩臂**<br>左侧裸上臂，右上露橄榄褐衣身和浅黄领巾。夕晖发髻在前，与 14:56 对照。脸与脚出画。|
 
 ### 夕晖
 
@@ -204,6 +208,7 @@
 |---|---|
 |[![夕晖 右侧面](../assets/stills/ep34/14-56.jpg)](../assets/stills/ep34/14-56.jpg)|[第 34 集](https://tubitv.com/tv-shows/556898/s01-e34-a-great-distance-in-the-wind-the-sky-at-dawn-pt-11) **14:56** · M34-09<br>**右侧面**<br>中间黑发，浅蓝发带与淡黄领巾。可见侧脸和领结|
 |[![夕晖 右侧局部](../assets/stills/ep34/15-00.jpg)](../assets/stills/ep34/15-00.jpg)|[第 34 集](https://tubitv.com/tv-shows/556898/s01-e34-a-great-distance-in-the-wind-the-sky-at-dawn-pt-11) **15:00** · M34-08<br>**右侧局部**<br>浅蓝布包发髻，两条飘带下垂。鼻下出画|
+|[![夕晖 右下角头部](../assets/stills/ep34/15-12.jpg)](../assets/stills/ep34/15-12.jpg)|[第 34 集](https://tubitv.com/tv-shows/556898/s01-e34-a-great-distance-in-the-wind-the-sky-at-dawn-pt-11) **15:12** · M34-13<br>**右下角头部**<br>右下只有额发、眉眼上缘和浅蓝发髻包布，左边为虎啸肩背。下半脸、衣身与脚出画。|
 
 ### 兰玉
 
@@ -249,6 +254,14 @@
 [![舒荣所在的下卷群像](https://www.shinchosha.co.jp/12kokuki/img/common/book/124053/pc_book.png)](https://www.shinchosha.co.jp/book/124053/)
 
 **BOOK2L-C063** · [姬路展目 17](https://yamadakawaraban.ninja-web.net/event2025_12himeji_Episode_Novel_TwelveKingdoms_Illustration.pdf#page=1) · 展目 17 列阳子、景麒、舒荣。封面下方可见横卧人物的黑发、浅色衣层与红带，题字遮挡，鞋履不可辨。仅作出版群像参考，不能提取独立站姿或 TV 配色。
+
+### 柴望
+
+[柴望 · C070](../characters/C070/) · [第 35、37 集配音表](https://www.mau2.com/anime/juunikokuki/casts?page=3)列堀川仁。[小说人物索引](https://hensan.sakura.ne.jp/db/database/12kokuki/data/jinbutsu/saiboh.htm)列新潮《风之万里》下册第 194、195、354 页。仅作查页线索，未核正文。 待补可辨正片图。
+
+### 迅雷
+
+[迅雷 · C071](../characters/C071/) · [第 38、39 集配音表](https://www.mau2.com/anime/juunikokuki/casts?page=3)列大滝進矢。第 39 集明确署名「左将軍迅雷」。第 38 集同一声优署名「左将軍」，暂作候选，不以官职或声优单独认人。 待补可辨正片图。
 
 ## 恭国与升山
 
@@ -332,6 +345,7 @@ BOOK10 · 白銀の墟 玄の月（一） · 出版色。回戴寻王。向画�
 |[![泰麒 幼年正面](../assets/stills/ep18/04-04.jpg)](../assets/stills/ep18/04-04.jpg)|[第 18 集](https://tubitv.com/tv-shows/556882/s01-e18-sea-of-the-wind-shore-of-the-labyrinth-pt-4) **04:04** · TV18-09<br>**幼年正面**<br>右侧黑发、灰白交领和金色双扣，前景遮住腰部|
 |[![泰麒 幼年背面](../assets/stills/ep18/18-45.jpg)](../assets/stills/ep18/18-45.jpg)|[第 18 集](https://tubitv.com/tv-shows/556882/s01-e18-sea-of-the-wind-shore-of-the-labyrinth-pt-4) **18:45** · TV18-14<br>**幼年背面**<br>黑发下露出金色圆徽，深色袖口有细金边。腰以下出画|
 |[![泰麒 幼年偏正面](../assets/stills/ep18/19-16.jpg)](../assets/stills/ep18/19-16.jpg)|[第 18 集](https://tubitv.com/tv-shows/556882/s01-e18-sea-of-the-wind-shore-of-the-labyrinth-pt-4) **19:16** · TV18-15<br>**幼年偏正面**<br>黑发中分，眼睛和嘴角可作微笑参考|
+|[![泰麒 低头局部](../assets/stills/ep18/11-45.jpg)](../assets/stills/ep18/11-45.jpg)|[第 18 集](https://tubitv.com/tv-shows/556882/s01-e18-sea-of-the-wind-shore-of-the-labyrinth-pt-4) **11:45** · T1801<br>**低头局部**<br>前景黑发遮住白汕子下半脸，右下露眉眼，头顶横向高光可辨。衣身和脚出画。|
 
 ### 骁宗
 

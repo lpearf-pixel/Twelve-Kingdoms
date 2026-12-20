@@ -18,7 +18,8 @@
         "TV01-01",
         "TV01-06",
         "J0101",
-        "J0102"
+        "J0102",
+        "J0103"
       ]
     },
     {
@@ -66,6 +67,18 @@
       "path": "assets/stills/ep01/11-28.jpg",
       "url": "https://raw.githubusercontent.com/lpearf-pixel/Twelve-Kingdoms/main/assets/stills/ep01/11-28.jpg",
       "sha256": "09d28272d48136f1593db5a56bf457050d7f81e6b82a4b7b965c03e4c04ae0d3"
+    },
+    {
+      "id": "J0103",
+      "episode": 1,
+      "time": "12:15",
+      "source": "https://tubitv.com/tv-shows/556865/s01-e01-shadow-of-the-moon-sea-of-the-shadow-pt-1",
+      "view": "左前景肩背",
+      "notes": "左侧逆光长发、灰紫肩袖与黑色衣身。头脸和脚出画，右侧阳子另见 Y0105。",
+      "variant": "school",
+      "path": "assets/stills/ep01/12-15.jpg",
+      "url": "https://raw.githubusercontent.com/lpearf-pixel/Twelve-Kingdoms/main/assets/stills/ep01/12-15.jpg",
+      "sha256": "cb09511951559efa7a8c6fe0267b4850ad1224885eb3aedbf22a8daa687d825d"
     },
     {
       "id": "TV01-01",
@@ -152,6 +165,24 @@
         235
       ],
       "frame": "J0101"
+    },
+    {
+      "part": "初敕袍摆暗部",
+      "hex": "#0A0A0A",
+      "xy": [
+        322,
+        393
+      ],
+      "frame": "J3901"
+    },
+    {
+      "part": "教室肩袖",
+      "hex": "#6C6B7B",
+      "xy": [
+        194,
+        167
+      ],
+      "frame": "J0103"
     }
   ],
   "publications": [

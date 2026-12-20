@@ -33,7 +33,26 @@
       "sha256": "81f87398c54582ec70c27b5f54b86f27b1c657f3da1158550de6b5b9cc147ce7"
     }
   ],
-  "colors": [],
+  "colors": [
+    {
+      "part": "鬓花",
+      "hex": "#D99BB8",
+      "xy": [
+        665,
+        66
+      ],
+      "frame": "TV18-11"
+    },
+    {
+      "part": "宽袖",
+      "hex": "#ABCED2",
+      "xy": [
+        369,
+        254
+      ],
+      "frame": "TV18-12"
+    }
+  ],
   "publications": [],
   "relations": [
     {

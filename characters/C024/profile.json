@@ -51,7 +51,26 @@
       "sha256": "9e798fb821cb6376779a68360cf9ce1500bfbf2b3e864392cb6b76b50b07528e"
     }
   ],
-  "colors": [],
+  "colors": [
+    {
+      "part": "兽身底毛",
+      "hex": "#A07B5E",
+      "xy": [
+        28,
+        374
+      ],
+      "frame": "TV18-08"
+    },
+    {
+      "part": "眼虹膜",
+      "hex": "#185D56",
+      "xy": [
+        67,
+        78
+      ],
+      "frame": "TV18-10"
+    }
+  ],
   "publications": [
     {
       "id": "P08",

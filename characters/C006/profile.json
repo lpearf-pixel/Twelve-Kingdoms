@@ -6,7 +6,17 @@
   "group": "庆国及庆国相关人物",
   "role": "铃的旅伴",
   "focus": "马尾、领口与鞋履",
-  "variants": [],
+  "variants": [
+    {
+      "id": "voyage",
+      "title": "赴庆 · 船上",
+      "note": "与铃同框，不能仅凭镜头判断双方已经相识或互知身世。",
+      "frame_ids": [
+        "C2801",
+        "C2802"
+      ]
+    }
+  ],
   "frames": [
     {
       "id": "C2801",
@@ -15,13 +25,44 @@
       "source": "https://tubitv.com/tv-shows/556892/s01-e28-a-great-distance-in-the-wind-the-sky-at-dawn-pt-6",
       "view": "左向侧面",
       "notes": "前景橙红马尾、灰色束发圈及雀斑清晰，身躯出画",
-      "variant": null,
+      "variant": "voyage",
       "path": "assets/stills/ep28/06-18.jpg",
       "url": "https://raw.githubusercontent.com/lpearf-pixel/Twelve-Kingdoms/main/assets/stills/ep28/06-18.jpg",
       "sha256": "45ea9dee4dcaf5c75fe3c26ad9367629f3cba782ef15d47826afcba486373443"
+    },
+    {
+      "id": "C2802",
+      "episode": 28,
+      "time": "06:16",
+      "source": "https://tubitv.com/tv-shows/556892/s01-e28-a-great-distance-in-the-wind-the-sky-at-dawn-pt-6",
+      "view": "画面右缘局部",
+      "notes": "右缘橙红额发、单眼和灰色衣袖局部，左侧为铃。对照两秒后的 C2801，身躯不全，脚出画。",
+      "variant": "voyage",
+      "path": "assets/stills/ep28/06-16.jpg",
+      "url": "https://raw.githubusercontent.com/lpearf-pixel/Twelve-Kingdoms/main/assets/stills/ep28/06-16.jpg",
+      "sha256": "dbd1ab9089bb826c9c4280a9da5cbe34b50d8df23f14493b49279eb602245ddb"
     }
   ],
-  "colors": [],
+  "colors": [
+    {
+      "part": "马尾",
+      "hex": "#8E5133",
+      "xy": [
+        450,
+        126
+      ],
+      "frame": "C2801"
+    },
+    {
+      "part": "束发圈",
+      "hex": "#A29F98",
+      "xy": [
+        383,
+        115
+      ],
+      "frame": "C2801"
+    }
+  ],
   "publications": [],
   "relations": [
     {
@@ -30,7 +71,7 @@
       "subject_name": "清秀",
       "object_name": "大木铃",
       "relation": "在赴庆的船上与铃相识",
-      "period": "TV 第29集，初识时态度冷淡，后来关系另记",
+      "period": "TV 第29集简介回述船上相识及冷淡态度。第28集06:16已同框，初识的确切秒数待核",
       "source": "TV 第29集 · Hulu 日本分集简介",
       "url": "https://www.hulu.jp/watch/60740258",
       "evidence": "tv_synopsis"

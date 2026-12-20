@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "C071",
+  "name": "迅雷",
+  "aliases": [
+    "じんらい",
+    "左将軍迅雷"
+  ],
+  "group": "庆国及庆国相关人物",
+  "role": "庆国左将军",
+  "focus": "冠盔、甲胄与军职辨认",
+  "variants": [],
+  "frames": [],
+  "colors": [],
+  "publications": [],
+  "relations": [],
+  "candidate_episodes": [
+    38,
+    39
+  ],
+  "artbook_pages": "",
+  "turnaround": "未核齐",
+  "missing": "首张可辨认正片图",
+  "production_ready": false
+}

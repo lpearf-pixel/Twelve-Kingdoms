@@ -22,7 +22,8 @@
       "title": "旅途",
       "note": "与清秀同行。",
       "frame_ids": [
-        "S2801"
+        "S2801",
+        "S2802"
       ]
     }
   ],
@@ -62,6 +63,18 @@
       "path": "assets/stills/ep28/06-16.jpg",
       "url": "https://raw.githubusercontent.com/lpearf-pixel/Twelve-Kingdoms/main/assets/stills/ep28/06-16.jpg",
       "sha256": "dbd1ab9089bb826c9c4280a9da5cbe34b50d8df23f14493b49279eb602245ddb"
+    },
+    {
+      "id": "S2802",
+      "episode": 28,
+      "time": "06:18",
+      "source": "https://tubitv.com/tv-shows/556892/s01-e28-a-great-distance-in-the-wind-the-sky-at-dawn-pt-6",
+      "view": "后景局部",
+      "notes": "清秀身后可见中分深发、灰紫肩部和白袖，脸被马尾遮住。与 S2801 对看，不据此定表情或鞋履。",
+      "variant": "travel",
+      "path": "assets/stills/ep28/06-18.jpg",
+      "url": "https://raw.githubusercontent.com/lpearf-pixel/Twelve-Kingdoms/main/assets/stills/ep28/06-18.jpg",
+      "sha256": "45ea9dee4dcaf5c75fe3c26ad9367629f3cba782ef15d47826afcba486373443"
     }
   ],
   "colors": [
@@ -82,6 +95,15 @@
         265
       ],
       "frame": "M34-07"
+    },
+    {
+      "part": "肩部粉带",
+      "hex": "#C29DA4",
+      "xy": [
+        158,
+        395
+      ],
+      "frame": "S2801"
     }
   ],
   "publications": [
@@ -124,7 +146,7 @@
       "subject_name": "清秀",
       "object_name": "大木铃",
       "relation": "在赴庆的船上与铃相识",
-      "period": "TV 第29集，初识时态度冷淡，后来关系另记",
+      "period": "TV 第29集简介回述船上相识及冷淡态度。第28集06:16已同框，初识的确切秒数待核",
       "source": "TV 第29集 · Hulu 日本分集简介",
       "url": "https://www.hulu.jp/watch/60740258",
       "evidence": "tv_synopsis"

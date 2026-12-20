@@ -4,11 +4,15 @@
 
 虎啸之弟　｜　庆国及庆国相关人物　｜　检索名 夕暉
 
-**2 张电视画面**　兄弟同框比例。画集查页 76。待补 正面、背面及足部。
+**3 张电视画面**　兄弟同框比例。画集查页 76。待补 正面、背面及足部。
 
 ![第 34 集 14:56 · 右侧面](../../assets/stills/ep34/14-56.jpg)
 
-[第 34 集 14:56 · 右侧面](https://tubitv.com/tv-shows/556898/s01-e34-a-great-distance-in-the-wind-the-sky-at-dawn-pt-11) · M34-09 · 阶段待核　中间黑发，浅蓝发带与淡黄领巾。可见侧脸和领结
+[第 34 集 14:56 · 右侧面](https://tubitv.com/tv-shows/556898/s01-e34-a-great-distance-in-the-wind-the-sky-at-dawn-pt-11) · M34-09 · takuhou　中间黑发，浅蓝发带与淡黄领巾。可见侧脸和领结
+
+## 剧情阶段与造型判断（含剧透）
+
+**拓峰 · 第34集** `takuhou`　仅按连续镜头归组，裁切影响兄弟身高比较。　M34-09 / M34-08 / M34-13
 
 ## 人物关系与发生时点
 
@@ -24,7 +28,11 @@
 
 ![第 34 集 15:00 · 右侧局部](../../assets/stills/ep34/15-00.jpg)
 
-[第 34 集 15:00 · 右侧局部](https://tubitv.com/tv-shows/556898/s01-e34-a-great-distance-in-the-wind-the-sky-at-dawn-pt-11) · M34-08 · 阶段待核　浅蓝布包发髻，两条飘带下垂。鼻下出画
+[第 34 集 15:00 · 右侧局部](https://tubitv.com/tv-shows/556898/s01-e34-a-great-distance-in-the-wind-the-sky-at-dawn-pt-11) · M34-08 · takuhou　浅蓝布包发髻，两条飘带下垂。鼻下出画
+
+![第 34 集 15:12 · 右下角头部](../../assets/stills/ep34/15-12.jpg)
+
+[第 34 集 15:12 · 右下角头部](https://tubitv.com/tv-shows/556898/s01-e34-a-great-distance-in-the-wind-the-sky-at-dawn-pt-11) · M34-13 · takuhou　右下只有额发、眉眼上缘和浅蓝发髻包布，左边为虎啸肩背。下半脸、衣身与脚出画。
 
 ## [第三方造型参考](../../docs/design-references.md) · 原稿及官方颜色待核
 

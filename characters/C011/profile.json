@@ -8,7 +8,18 @@
   "group": "庆国及庆国相关人物",
   "role": "虎啸之弟",
   "focus": "兄弟同框比例",
-  "variants": [],
+  "variants": [
+    {
+      "id": "takuhou",
+      "title": "拓峰 · 第34集",
+      "note": "仅按连续镜头归组，裁切影响兄弟身高比较。",
+      "frame_ids": [
+        "M34-09",
+        "M34-08",
+        "M34-13"
+      ]
+    }
+  ],
   "frames": [
     {
       "id": "M34-09",
@@ -17,7 +28,7 @@
       "source": "https://tubitv.com/tv-shows/556898/s01-e34-a-great-distance-in-the-wind-the-sky-at-dawn-pt-11",
       "view": "右侧面",
       "notes": "中间黑发，浅蓝发带与淡黄领巾。可见侧脸和领结",
-      "variant": null,
+      "variant": "takuhou",
       "path": "assets/stills/ep34/14-56.jpg",
       "url": "https://raw.githubusercontent.com/lpearf-pixel/Twelve-Kingdoms/main/assets/stills/ep34/14-56.jpg",
       "sha256": "9dfece294e47e17f5f256702eea8e8c30146dd97175244866adc9251781a6ed7"
@@ -29,10 +40,22 @@
       "source": "https://tubitv.com/tv-shows/556898/s01-e34-a-great-distance-in-the-wind-the-sky-at-dawn-pt-11",
       "view": "右侧局部",
       "notes": "浅蓝布包发髻，两条飘带下垂。鼻下出画",
-      "variant": null,
+      "variant": "takuhou",
       "path": "assets/stills/ep34/15-00.jpg",
       "url": "https://raw.githubusercontent.com/lpearf-pixel/Twelve-Kingdoms/main/assets/stills/ep34/15-00.jpg",
       "sha256": "f495b326a4f54eaf82c71c215438f1982014b323be04068e301c8f375feda118"
+    },
+    {
+      "id": "M34-13",
+      "episode": 34,
+      "time": "15:12",
+      "source": "https://tubitv.com/tv-shows/556898/s01-e34-a-great-distance-in-the-wind-the-sky-at-dawn-pt-11",
+      "view": "右下角头部",
+      "notes": "右下只有额发、眉眼上缘和浅蓝发髻包布，左边为虎啸肩背。下半脸、衣身与脚出画。",
+      "variant": "takuhou",
+      "path": "assets/stills/ep34/15-12.jpg",
+      "url": "https://raw.githubusercontent.com/lpearf-pixel/Twelve-Kingdoms/main/assets/stills/ep34/15-12.jpg",
+      "sha256": "bc120264dd05a47124aca1984766b6eb091d23aabfa2b97b7857197cdda119d7"
     }
   ],
   "colors": [
@@ -44,6 +67,15 @@
         193
       ],
       "frame": "M34-09"
+    },
+    {
+      "part": "发髻包布",
+      "hex": "#A3B9CE",
+      "xy": [
+        204,
+        54
+      ],
+      "frame": "M34-08"
     }
   ],
   "publications": [

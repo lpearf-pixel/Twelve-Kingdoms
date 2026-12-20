@@ -4,11 +4,15 @@
 
 夕晖之兄　｜　庆国及庆国相关人物　｜　检索名 虎嘯
 
-**2 张电视画面**　旅店与起事时期。画集查页 77。待补 完整正脸与全身。
+**3 张电视画面**　旅店与起事时期。画集查页 77。待补 完整正脸与全身。
 
 ![第 34 集 14:56 · 上身局部](../../assets/stills/ep34/14-56.jpg)
 
-[第 34 集 14:56 · 上身局部](https://tubitv.com/tv-shows/556898/s01-e34-a-great-distance-in-the-wind-the-sky-at-dawn-pt-11) · M34-10 · 阶段待核　后方裸臂、橄榄褐无袖衣、浅黄领巾。脸部和下身出画
+[第 34 集 14:56 · 上身局部](https://tubitv.com/tv-shows/556898/s01-e34-a-great-distance-in-the-wind-the-sky-at-dawn-pt-11) · M34-10 · takuhou　后方裸臂、橄榄褐无袖衣、浅黄领巾。脸部和下身出画
+
+## 剧情阶段与造型判断（含剧透）
+
+**拓峰 · 第34集** `takuhou`　仅按连续镜头归组，裁切影响兄弟身高比较。　M34-10 / M34-11 / M34-12
 
 ## 人物关系与发生时点
 
@@ -22,9 +26,13 @@
 
 ## 其余电视画面
 
+![第 34 集 15:00 · 后景肩臂](../../assets/stills/ep34/15-00.jpg)
+
+[第 34 集 15:00 · 后景肩臂](https://tubitv.com/tv-shows/556898/s01-e34-a-great-distance-in-the-wind-the-sky-at-dawn-pt-11) · M34-12 · takuhou　左侧裸上臂，右上露橄榄褐衣身和浅黄领巾。夕晖发髻在前，与 14:56 对照。脸与脚出画。
+
 ![第 34 集 15:12 · 后颈与肩背](../../assets/stills/ep34/15-12.jpg)
 
-[第 34 集 15:12 · 后颈与肩背](https://tubitv.com/tv-shows/556898/s01-e34-a-great-distance-in-the-wind-the-sky-at-dawn-pt-11) · M34-11 · 阶段待核　后脑白色系带垂至颈后，浅黄领巾横跨肩背
+[第 34 集 15:12 · 后颈与肩背](https://tubitv.com/tv-shows/556898/s01-e34-a-great-distance-in-the-wind-the-sky-at-dawn-pt-11) · M34-11 · takuhou　后脑白色系带垂至颈后，浅黄领巾横跨肩背
 
 ## [第三方造型参考](../../docs/design-references.md) · 原稿及官方颜色待核
 

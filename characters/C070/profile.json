@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "C070",
+  "name": "柴望",
+  "aliases": [
+    "さいぼう"
+  ],
+  "group": "庆国及庆国相关人物",
+  "role": "曾任麦州州宰（二手索引）",
+  "focus": "联络时期与官服分开",
+  "variants": [],
+  "frames": [],
+  "colors": [],
+  "publications": [],
+  "relations": [],
+  "candidate_episodes": [
+    35,
+    37
+  ],
+  "artbook_pages": "",
+  "turnaround": "未核齐",
+  "missing": "首张可辨认正片图",
+  "production_ready": false
+}
