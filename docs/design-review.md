@@ -1,5 +1,11 @@
 # 造型确认记录
 
+## 骠骑头肩待核
+
+[![R056B](https://renote.net/files/blobs/proxy/eyJfcmFpbHMiOnsiZGF0YSI6MTA4OTYyLCJwdXIiOiJibG9iX2lkIn19--07d865432ee15934f078bdbc60e6b622966f8888/20180912232811cb9.jpg)](https://renote.net/articles/9630/page/2)
+
+R056B · [RENOTE 图注](https://renote.net/articles/9630/page/2) · 暗红背景，前景兽首斜向画左，黄眼、露齿、肩部浅纹，足爪和尾部不全。后方可见红发校服人物。红光偏色，禁作标准色。 图注称驃騎，缺少连续镜头与原始出处。是否仅采纳作兽形头肩参考？ 未采纳。与下方第 27 集的 R056 分开，不能据此给另一只骑兽定名。
+
 ## 芳国等八张待核图
 
 每张均为原站外链，已逐图查看。仅依据页面标题归入候选，集号、时间码、具体时期未核，均未采纳，不用于核色或正片统计。

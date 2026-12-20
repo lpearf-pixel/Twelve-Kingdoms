@@ -409,6 +409,15 @@
         63
       ],
       "frame": "Z2708"
+    },
+    {
+      "part": "坐姿白褶",
+      "hex": "#EBE9EB",
+      "xy": [
+        487,
+        398
+      ],
+      "frame": "Z2709"
     }
   ],
   "publications": [
@@ -436,12 +445,12 @@
     {
       "id": "Z02",
       "work": "图南之翼",
-      "type": "局部",
-      "notes": "发饰和领口",
+      "type": "历史索引",
+      "notes": "发布页点名顽丘和利广。直链在不同读取中分别显示面部和驮兽旁人物局部，无法稳定对应珠晶。撤回发饰、领口判断，保留旧编号待核。",
       "source": "https://www.shinchosha.co.jp/12kokuki/log/56.html",
       "image": "https://www.shinchosha.co.jp/12kokuki/img/log/20131018_2.png",
-      "status": "此前可见本次未加载",
-      "date": "2026-12-18"
+      "status": "身份待核，禁作造型依据",
+      "date": "2026-12-20"
     },
     {
       "id": "B02-Z",

@@ -14,6 +14,8 @@
 
 **雁国往事** `early`　约早于阳子故事五百年。回忆发生时间与讲述时间分别记录。　TV41-25 / TV41-27 / TV41-31
 
+**小说插画 · 树下** `novel_tree`　仅出版插画，页码按展目推定，不对应 TV 服装。　暂无已归类镜头
+
 ## 人物关系与发生时点
 
 - [六太](../C031/) → [尚隆](../C030/)　选王 · 雁国往事　[东之海神 西之沧海](https://www.shinchosha.co.jp/12kokuki/series/4.html)
@@ -73,6 +75,10 @@ AC14547 · 正面 · 遮足　深青王服，金色领缘和浅色褶摆，手�
 ![东之海神 西之沧海 2 DVD 封绘](https://cdn.suruga-ya.jp/database/pics_webp/game/128010899.jpg.webp)
 
 [DVD020-C030 东之海神 西之沧海 2 · DVD 封绘](https://www.suruga-ya.jp/product/detail/128010899)　动画设定画集 20 页，姬路展目 292。前景向右转头，长黑发、赭色外衣与浅色领缘，露出一侧肩臂。未见完整双鞋或四足。 · [出版色，已看包装缩图，非正片](https://cdn.suruga-ya.jp/database/pics_webp/game/128010899.jpg.webp)
+
+![東の海神 西の滄海 黑白插画局部](https://www.shinchosha.co.jp/12kokuki/img/log/20130118_1.png)
+
+[BOOK4P333-C030 東の海神 西の滄海 · 黑白插画局部](https://www.shinchosha.co.jp/12kokuki/log/35.html)　新潮文库候选第333页，展目73，《青阳之曲》60页。右侧倚树而坐，长发披肩，宽袍敞领，屈膝，露出一侧赤足。 · [出版局部已看，页码据展目推定，颜色待定](https://www.shinchosha.co.jp/12kokuki/img/log/20130118_1.png)
 
 ![东之海神 西之沧海 卷封](https://www.shinchosha.co.jp/12kokuki/img/common/book/124055/pc_book.png)
 

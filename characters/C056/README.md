@@ -4,14 +4,32 @@
 
 景麒使令　｜　其他国家与使令　｜　检索名 驃騎、ヒョウキ
 
-**0 张电视画面**　头部和兽身轮廓。画集查页 40。待补 首张可辨认正片图。
+**0 张电视画面**　头部和兽身轮廓。画集查页 原案40，月影上67（推定）。待补 首张可辨认正片图。
 
 暂无电视截图。候选集号仅作检索线索。
+
+## 剧情阶段与造型判断（含剧透）
+
+**小说插画 · 渡海** `novel_crossing`　仅出版插画，页码按展目推定，不对应 TV 服装。　暂无已归类镜头
 
 ## 人物关系与发生时点
 
 - [骠骑](../C056/) → [景麒](../C002/)　使令 · 庆国 · 待逐章确认　[待逐章复核 · 项目工作表](https://raw.githubusercontent.com/lpearf-pixel/Twelve-Kingdoms/main/data/characters.csv)
 
 - [骠骑](../C056/) → [中岛阳子](../C001/)　与另一使令一同告知升纮所在 · TV 第37集，突入乡城后、找到升纮前　[TV 第37集 · Apple TV 日本分集简介](https://tv.apple.com/jp/episode/%E9%A2%A8%E3%81%AE%E4%B8%87%E9%87%8C-%E9%BB%8E%E6%98%8E%E3%81%AE%E7%A9%BA--%E5%8D%81%E5%9B%9B%E7%AB%A0/umc.cmc.1wwc8r03osjy1uae9mjfusabj?showId=umc.cmc.2dietkwrdddpedk32ar757bd5)
+
+## 待核图片
+
+[逐张确认](../../docs/design-review.md) · 未采纳，不用于制作或取色。
+
+[![R056B 骠骑](https://renote.net/files/blobs/proxy/eyJfcmFpbHMiOnsiZGF0YSI6MTA4OTYyLCJwdXIiOiJibG9iX2lkIn19--07d865432ee15934f078bdbc60e6b622966f8888/20180912232811cb9.jpg)](https://renote.net/articles/9630/page/2)
+
+R056B · RENOTE 第2页 · 未采纳，集号、时间码和时期待核。暗红背景，前景兽首斜向画左，黄眼、露齿、肩部浅纹，足爪和尾部不全。后方可见红发校服人物。红光偏色，禁作标准色。 图注称驃騎，缺少连续镜头与原始出处。是否仅采纳作兽形头肩参考？
+
+## 出版图与辅助线索 · 外链可能失效
+
+![月の影 影の海（上） 黑白插画局部](https://www.shinchosha.co.jp/12kokuki/img/log/20120628_1.png)
+
+[BOOK2P067-C056 月の影 影の海（上） · 黑白插画局部](https://www.shinchosha.co.jp/12kokuki/log/19.html)　新潮文库候选第67页，展目26，《青阳之曲》42页。豹形侧向画左跃出，头颈、肩背斑纹可见，足爪和长尾分在下半图，非静立全身。兽名据展目。 · [出版局部已看，页码据展目推定，颜色待定](https://www.shinchosha.co.jp/12kokuki/img/log/20120628_1.png)
 
 候选集号　1 2 29 35 37

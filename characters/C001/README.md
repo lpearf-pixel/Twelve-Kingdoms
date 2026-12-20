@@ -30,6 +30,8 @@
 
 **庆国 · 离宫骑乘** `kei_ride`　第27集灰衣高束发，按在位时期存放。骑乘不作行旅站姿。　暂无已归类镜头
 
+**小说插画 · 渡海** `novel_crossing`　仅出版插画，页码按展目推定，不对应 TV 服装。　暂无已归类镜头
+
 ## 人物关系与发生时点
 
 - [景麒](../C002/) → [中岛阳子](../C001/)　选定并立誓效忠 · 蓬莱初遇　[月之影 影之海](https://www.shinchosha.co.jp/12kokuki/series/2.html)
@@ -311,6 +313,10 @@ AC14552 · 正面 · 见鞋 · 项目已采纳（school）　蓬莱校服，深�
 ![风之万里 黎明之空 6 DVD 封绘](https://cdn.suruga-ya.jp/database/pics_webp/game/128010221.jpg.webp)
 
 [DVD018-C001 风之万里 黎明之空 6 · DVD 封绘](https://www.suruga-ya.jp/product/detail/128010221)　动画设定画集 18 页，姬路展目 258。上方高束发，侧脸朝右，肩甲与护臂可辨，俯身骑乘。不可作初敕或冠服。未见完整双鞋或四足。 · [出版色，已看包装缩图，非正片](https://cdn.suruga-ya.jp/database/pics_webp/game/128010221.jpg.webp)
+
+![月の影 影の海（上） 黑白插画局部](https://www.shinchosha.co.jp/12kokuki/img/log/20120628_1.png)
+
+[BOOK2P067-C001 月の影 影の海（上） · 黑白插画局部](https://www.shinchosha.co.jp/12kokuki/log/19.html)　新潮文库候选第67页，展目26，《青阳之曲》42页。侧向俯身伏在兽背上，头发与衣摆向右飘，脚部不清。不能用来补 TV 行旅装。 · [出版局部已看，页码据展目推定，颜色待定](https://www.shinchosha.co.jp/12kokuki/img/log/20120628_1.png)
 
 ![月之影 影之海 卷封](https://www.shinchosha.co.jp/12kokuki/img/common/book/124052/pc_book.png)
 

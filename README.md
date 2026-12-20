@@ -1,5 +1,7 @@
 # 十二国记｜原著与动画补完研究
 
+[三幅出版插画](docs/portraits.md#三幅出版插画) · 阳子与骠骑、尚隆与六太、顽丘与利广。另有[骠骑头肩待核](docs/design-review.md#骠骑头肩待核)。均不计正片。
+
 [新潮文库封面分人图册](docs/portraits.md#新潮文库彩色封面分人核对) · 采麒、广濑、高里要、白汕子与傲滥，按出版时期查询。
 
 [芳国等八张待核图](docs/design-review.md#芳国等八张待核图) · 含沍姆、峰麟及傲滥卧姿候选。未采纳。
@@ -60,7 +62,7 @@
 
 [景麒](characters/C002/) · [乐俊](characters/C003/) · [铃](characters/C004/) · [祥琼](characters/C005/) · [泰麒](characters/C021/) · [骁宗](characters/C022/) · [李斋](characters/C023/) · [尚隆](characters/C030/) · [六太](characters/C031/)
 
-[姓名查询](characters/index.json) · [关系表](characters/relations.json) · [单人数据示例](characters/C001/profile.json)。个人页包含同框补注和新增取色，[66 张正片截图、105 条人物标注](docs/stills.md)与[112 个实测取色点](docs/character-assets.md)分开计数。
+[姓名查询](characters/index.json) · [关系表](characters/relations.json) · [单人数据示例](characters/C001/profile.json)。个人页包含同框补注和新增取色，[66 张正片截图、105 条人物标注](docs/stills.md)与[116 个实测取色点](docs/character-assets.md)分开计数。
 
 |[渡边老师](characters/C053/) · 01 集 10:36|[天犬](characters/C052/)与更夜 · 41 集 09:16|
 |---|---|

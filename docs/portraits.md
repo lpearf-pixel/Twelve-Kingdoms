@@ -1,5 +1,7 @@
 # 人物定装与造型参考
 
+[三幅出版插画](portraits.md#三幅出版插画) · 阳子与骠骑、尚隆与六太、顽丘与利广。另有[骠骑头肩待核](design-review.md#骠骑头肩待核)。均不计正片。
+
 [芳国等八张待核图](design-review.md#芳国等八张待核图) · 含沍姆、峰麟及傲滥卧姿候选。未采纳。
 
 [幼年泰麒与景麒、李斋的两张出版插画](portraits.md#幼年泰麒的两处出版插画) · [祯卫及中岛夫妇三张待核图](design-review.md#蓬山与蓬莱待核图)
@@ -65,7 +67,7 @@
 
 [Z10 · 《图南之翼》单品照片](https://cdn.suruga-ya.jp/database/pics_webp/game/560430396.jpg.webp) · [商品出处](https://www.suruga-ya.jp/product/detail/560430396)。仅核对出版图案的展示方式，不计新视角。
 
-![Z02 试配色](../assets/tonan-provisional.svg)
+![Z01 试配色](../assets/tonan-provisional.svg)
 
 [可导入的试配色板](../assets/tonan-provisional.gpl) · 尚未完成原图上色。
 
@@ -74,7 +76,7 @@
 |编号|人物及版本|可辨认的造型信息|尚需确认|
 |---|---|---|---|
 |Z01|珠晶 · 小说封面|浅色宽袖、深色花纹衣层、红色长带、靴|后背结法、旅途中是否换装|
-|Z02|珠晶 · [黑白插图发布页](https://www.shinchosha.co.jp/12kokuki/log/56.html) · [原图](https://www.shinchosha.co.jp/12kokuki/img/log/20131018_2.png)|此前可见束发、花饰与领口。本次直链未加载|颜色与下装|
+|Z02|[原发布页](https://www.shinchosha.co.jp/12kokuki/log/56.html) · [旧直链](https://www.shinchosha.co.jp/12kokuki/img/log/20131018_2.png)|发布页点名顽丘和利广。直链在不同读取中分别显示面部和驮兽旁人物局部，无法稳定对应珠晶。撤回发饰、领口判断，保留旧编号待核。|身份、页码、服色|
 |B02-Z|珠晶 · 立牌|发饰、浅色袖、深色下摆、手持扇形物|不能从周边推定升山服装|
 |B02-K|供麒 · 立牌|浅金色长发、宽袖长袍、腰部束带|衣背、袖缘纹样、初遇时服装|
 
@@ -140,6 +142,37 @@
 - BOOK10V2-C022 · 骁宗　正面略低头，白发披散，暗色衣层。仅上身，未见鞋。
 - BOOK10V3-C023 · 李斋　面向画面左侧，褐发向右飘，浅色领缘。上身局部，未见鞋，不能判定完整甲胄。
 - BOOK10V4-C029 · 阿选　向画面右侧转头，深色长发、暗色肩部与棕金色衣缘。上身局部，未见鞋。
+
+## 三幅出版插画
+
+三幅黑白图，六条人物记录。点图看新潮社发布页。页码按[姬路小说展目](https://yamadakawaraban.ninja-web.net/event2025_12himeji_Episode_Novel_TwelveKingdoms_Illustration.pdf)的人物与场景比对，未见印刷整页。颜色待定。分片、不同裁切均不另计。若直链显示不同局部，以发布页为准。
+
+### 月の影 影の海（上）
+
+[![月の影 影の海（上） 上部](https://www.shinchosha.co.jp/12kokuki/img/log/20120628_1.png)](https://www.shinchosha.co.jp/12kokuki/log/19.html)<br>[![月の影 影の海（上） 下部](https://www.shinchosha.co.jp/12kokuki/img/log/20120628_2.png)](https://www.shinchosha.co.jp/12kokuki/log/19.html)
+
+[新潮社](https://www.shinchosha.co.jp/12kokuki/log/19.html) · 新潮文库候选第 67 页，展目26，《青阳之曲》42页。
+
+- [中岛阳子](../characters/C001/) · BOOK2P067-C001 · 侧向俯身伏在兽背上，头发与衣摆向右飘，脚部不清。不能用来补 TV 行旅装。
+- [骠骑](../characters/C056/) · BOOK2P067-C056 · 豹形侧向画左跃出，头颈、肩背斑纹可见，足爪和长尾分在下半图，非静立全身。兽名据展目。
+
+### 東の海神 西の滄海
+
+[![東の海神 西の滄海 上部](https://www.shinchosha.co.jp/12kokuki/img/log/20130118_1.png)](https://www.shinchosha.co.jp/12kokuki/log/35.html)
+
+[新潮社](https://www.shinchosha.co.jp/12kokuki/log/35.html) · 新潮文库候选第 333 页，展目73，《青阳之曲》60页。
+
+- [尚隆](../characters/C030/) · BOOK4P333-C030 · 右侧倚树而坐，长发披肩，宽袍敞领，屈膝，露出一侧赤足。
+- [六太](../characters/C031/) · BOOK4P333-C031 · 横卧在尚隆身前，短发，侧脸仰起，衣褶和腿部可辨，双足不全。
+
+### 図南の翼
+
+[![図南の翼 上部](https://www.shinchosha.co.jp/12kokuki/img/log/20131018_1.png)](https://www.shinchosha.co.jp/12kokuki/log/56.html)<br>[![図南の翼 下部](https://www.shinchosha.co.jp/12kokuki/img/log/20131018_2.png)](https://www.shinchosha.co.jp/12kokuki/log/56.html)
+
+[新潮社](https://www.shinchosha.co.jp/12kokuki/log/56.html) · 新潮文库候选第 305 页，展目118，《青阳之曲》78页。
+
+- [顽丘](../characters/C019/) · BOOK7P305-C019 · 左下蹲姿，头巾、肩部方形纹片、护腕及靴尖可见，双脚不全。
+- [利广](../characters/C020/) · BOOK7P305-C020 · 右上站姿，侧向回首，短发、围巾、肩部纹片与腰绳可辨，下身受遮挡。
 
 ## 人物头像
 

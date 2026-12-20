@@ -1,5 +1,7 @@
 # 按角色查动画画面
 
+[三幅出版插画](portraits.md#三幅出版插画) · 阳子与骠骑、尚隆与六太、顽丘与利广。另有[骠骑头肩待核](design-review.md#骠骑头肩待核)。均不计正片。
+
 [芳国等八张待核图](design-review.md#芳国等八张待核图) · 含沍姆、峰麟及傲滥卧姿候选。未采纳。
 
 [幼年泰麒与景麒、李斋的两张出版插画](portraits.md#幼年泰麒的两处出版插画) · [祯卫及中岛夫妇三张待核图](design-review.md#蓬山与蓬莱待核图)
@@ -331,10 +333,14 @@
 
 ### 顽丘
 
+[出版插画 BOOK7P305-C019](portraits.md#三幅出版插画) · 左下蹲姿，头巾、肩部方形纹片、护腕及靴尖可见，双脚不全。
+
 朱氏，珠晶的升山旅伴 · 黄海旅装  
 配音表未定位到同名记录。[查出版图与原著线索](portraits.md) 。
 
 ### 利广
+
+[出版插画 BOOK7P305-C020](portraits.md#三幅出版插画) · 右上站姿，侧向回首，短发、围巾、肩部纹片与腰绳可辨，下身受遮挡。
 
 奏国二王子，升山途中相识 · 旅装和随行装备  
 配音表未定位到同名记录。[查出版图与原著线索](portraits.md) 。
@@ -846,6 +852,8 @@ DVD007-C049 · DVD 封绘，出版色。动画设定画集 7 页，姬路展目 
 
 ### 骠骑
 
+[渡海插画](portraits.md#三幅出版插画) · [R056B 待核](design-review.md#骠骑头肩待核) · [第 1、2 集](https://www.mau2.com/anime/juunikokuki/casts)与[第 29、35、37 集](https://www.mau2.com/anime/juunikokuki/casts?page=3)分开查。[展目 230](https://yamadakawaraban.ninja-web.net/event2025_12himeji_Extra1_TVanimation_TwelveKingdoms_Illustration.pdf#page=1)原案 40 页是四种使令合计六态，未核骠骑单独数量。
+
 [R056 骑兽待核](design-review.md#第27集骑兽待核) · 仅标注骑乘的阳子。
 
 景麒使令 · 头部和兽身轮廓  
@@ -868,6 +876,8 @@ DVD007-C049 · DVD 封绘，出版色。动画设定画集 7 页，姬路展目 
 [芳国王室人物](../characters/C058/) · 第 23 集配音列名。右侧人物待核，暂不计图。
 
 ### 廉麟
+
+[动画展目 317、310](https://yamadakawaraban.ninja-web.net/event2025_12himeji_Extra1_TVanimation_TwelveKingdoms_Illustration.pdf#page=3)与[大阪目录](https://yamadakawaraban.ninja-web.net/TVanimationTwelveKingdomsCharacterBlueprintList_osaka20240502.pdf#page=2)对应原案 99a 全身、背面和 99b 四种表情。[小说展目 125、127](https://yamadakawaraban.ninja-web.net/event2025_12himeji_Episode_Novel_TwelveKingdoms_Illustration.pdf#page=3)另查《冬荣》新潮 9 页、旧版 55 页。均仅核目录。
 
 [涟国麒麟](../characters/C059/) · [第 15 集配音表](https://www.mau2.com/anime/juunikokuki/casts?page=2)列冬馬由美。守护卵果的白发女怪归白汕子，廉麟另查正片。
 

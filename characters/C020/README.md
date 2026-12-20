@@ -10,6 +10,10 @@
 
 暂无电视截图。候选集号仅作检索线索。
 
+## 剧情阶段与造型判断（含剧透）
+
+**小说插画 · 升山途中** `ascent`　仅出版插画，页码按展目推定，不对应 TV 服装。　暂无已归类镜头
+
 ## 人物关系与发生时点
 
 - [利广](../C020/) → [珠晶](../C017/)　旅途相助 · 黄海重逢　[图南之翼](https://www.shinchosha.co.jp/12kokuki/series/7.html)
@@ -19,5 +23,9 @@
 ![図南の翼 头像](https://www.shinchosha.co.jp/12kokuki/img/common/chara/chara_thumb_18.jpg)
 
 [P16 図南の翼 · 头像](https://www.shinchosha.co.jp/12kokuki/series/7.html)　短发、笑容 · [已查看](https://www.shinchosha.co.jp/12kokuki/img/common/chara/chara_thumb_18.jpg)
+
+![図南の翼 黑白插画局部](https://www.shinchosha.co.jp/12kokuki/img/log/20131018_1.png)
+
+[BOOK7P305-C020 図南の翼 · 黑白插画局部](https://www.shinchosha.co.jp/12kokuki/log/56.html)　新潮文库候选第305页，展目118，《青阳之曲》78页。右上站姿，侧向回首，短发、围巾、肩部纹片与腰绳可辨，下身受遮挡。 · [出版局部已看，页码据展目推定，颜色待定](https://www.shinchosha.co.jp/12kokuki/img/log/20131018_1.png)
 
 候选集号　待查

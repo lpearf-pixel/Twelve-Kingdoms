@@ -108,7 +108,7 @@ AC14535 · 近正面 · 遮足 · 项目已采纳（court）　供王在位宫�
 
 [Z01 图南之翼 · 封面](https://www.shinchosha.co.jp/12kokuki/log/53.html)　动态全身 · [已查看](https://www.shinchosha.co.jp/12kokuki/img/log/20130905_2.png)
 
-[Z02 图南之翼 · 局部](https://www.shinchosha.co.jp/12kokuki/log/56.html)　发饰和领口 · [此前可见本次未加载](https://www.shinchosha.co.jp/12kokuki/img/log/20131018_2.png)
+[Z02 图南之翼 · 历史索引](https://www.shinchosha.co.jp/12kokuki/log/56.html)　发布页点名顽丘和利广。直链在不同读取中分别显示面部和驮兽旁人物局部，无法稳定对应珠晶。撤回发饰、领口判断，保留旧编号待核。 · [身份待核，禁作造型依据](https://www.shinchosha.co.jp/12kokuki/img/log/20131018_2.png)
 
 [B02-Z 周边 · Q版](https://store.shopping.yahoo.co.jp/kdmbz/p157631.html)　扇与衣袖 · [已查看](https://item-shopping.c.yimg.jp/i/n/kdmbz_p157631)
 

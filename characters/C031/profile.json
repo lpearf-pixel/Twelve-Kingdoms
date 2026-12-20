@@ -31,6 +31,12 @@
       "title": "雁国往事",
       "note": "第41集回忆与第42集扣留期间分列，不能混用服装。",
       "frame_ids": []
+    },
+    {
+      "id": "novel_tree",
+      "title": "小说插画 · 树下",
+      "note": "仅出版插画，页码按展目推定，不对应 TV 服装。",
+      "frame_ids": []
     }
   ],
   "frames": [
@@ -123,6 +129,17 @@
       "status": "出版色，已看包装缩图，非正片",
       "date": "2026-12-20",
       "variant": "yuan"
+    },
+    {
+      "id": "BOOK4P333-C031",
+      "work": "東の海神 西の滄海",
+      "type": "黑白插画局部",
+      "notes": "新潮文库候选第333页，展目73，《青阳之曲》60页。横卧在尚隆身前，短发，侧脸仰起，衣褶和腿部可辨，双足不全。",
+      "source": "https://www.shinchosha.co.jp/12kokuki/log/35.html",
+      "image": "https://www.shinchosha.co.jp/12kokuki/img/log/20130118_1.png",
+      "status": "出版局部已看，页码据展目推定，颜色待定",
+      "date": "2026-12-20",
+      "variant": "novel_tree"
     },
     {
       "id": "BOOK4",

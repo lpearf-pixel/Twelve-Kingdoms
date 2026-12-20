@@ -8,7 +8,14 @@
   "group": "恭国与升山",
   "role": "朱氏，珠晶的升山旅伴",
   "focus": "黄海旅装",
-  "variants": [],
+  "variants": [
+    {
+      "id": "ascent",
+      "title": "小说插画 · 升山途中",
+      "note": "仅出版插画，页码按展目推定，不对应 TV 服装。",
+      "frame_ids": []
+    }
+  ],
   "frames": [],
   "colors": [],
   "publications": [
@@ -21,6 +28,17 @@
       "image": "https://www.shinchosha.co.jp/12kokuki/img/common/chara/chara_thumb_17.jpg",
       "status": "已查看",
       "date": "2026-12-18"
+    },
+    {
+      "id": "BOOK7P305-C019",
+      "work": "図南の翼",
+      "type": "黑白插画局部",
+      "notes": "新潮文库候选第305页，展目118，《青阳之曲》78页。左下蹲姿，头巾、肩部方形纹片、护腕及靴尖可见，双脚不全。",
+      "source": "https://www.shinchosha.co.jp/12kokuki/log/56.html",
+      "image": "https://www.shinchosha.co.jp/12kokuki/img/log/20131018_2.png",
+      "status": "出版局部已看，页码据展目推定，颜色待定",
+      "date": "2026-12-20",
+      "variant": "ascent"
     }
   ],
   "relations": [

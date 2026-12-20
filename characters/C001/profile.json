@@ -84,6 +84,12 @@
       "title": "庆国 · 离宫骑乘",
       "note": "第27集灰衣高束发，按在位时期存放。骑乘不作行旅站姿。",
       "frame_ids": []
+    },
+    {
+      "id": "novel_crossing",
+      "title": "小说插画 · 渡海",
+      "note": "仅出版插画，页码按展目推定，不对应 TV 服装。",
+      "frame_ids": []
     }
   ],
   "frames": [
@@ -505,6 +511,24 @@
         238
       ],
       "frame": "Y3901"
+    },
+    {
+      "part": "行旅胸襟",
+      "hex": "#645E60",
+      "xy": [
+        439,
+        245
+      ],
+      "frame": "Y0601"
+    },
+    {
+      "part": "初敕袖垂片",
+      "hex": "#978A93",
+      "xy": [
+        165,
+        366
+      ],
+      "frame": "Y3901"
     }
   ],
   "publications": [
@@ -619,6 +643,17 @@
       "status": "出版色，已看包装缩图，非正片",
       "date": "2026-12-20",
       "variant": "armor"
+    },
+    {
+      "id": "BOOK2P067-C001",
+      "work": "月の影 影の海（上）",
+      "type": "黑白插画局部",
+      "notes": "新潮文库候选第67页，展目26，《青阳之曲》42页。侧向俯身伏在兽背上，头发与衣摆向右飘，脚部不清。不能用来补 TV 行旅装。",
+      "source": "https://www.shinchosha.co.jp/12kokuki/log/19.html",
+      "image": "https://www.shinchosha.co.jp/12kokuki/img/log/20120628_1.png",
+      "status": "出版局部已看，页码据展目推定，颜色待定",
+      "date": "2026-12-20",
+      "variant": "novel_crossing"
     },
     {
       "id": "BOOK2",

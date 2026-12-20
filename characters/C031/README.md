@@ -18,6 +18,8 @@
 
 **雁国往事** `yuan`　第41集回忆与第42集扣留期间分列，不能混用服装。　暂无已归类镜头
 
+**小说插画 · 树下** `novel_tree`　仅出版插画，页码按展目推定，不对应 TV 服装。　暂无已归类镜头
+
 ## 人物关系与发生时点
 
 - [六太](../C031/) → [尚隆](../C030/)　选王 · 雁国往事　[东之海神 西之沧海](https://www.shinchosha.co.jp/12kokuki/series/4.html)
@@ -93,6 +95,10 @@ AC14540 · 近正面 · 见鞋　人形金发束起，黑白袖层、系带与�
 ![东之海神 西之沧海 1 DVD 封绘](https://cdn.suruga-ya.jp/pics_webp/boxart_m/128010747m.jpg.webp)
 
 [DVD019-C031 东之海神 西之沧海 1 · DVD 封绘](https://www.suruga-ya.jp/kaitori/kaitori_detail/128010747)　动画设定画集 19 页，姬路展目 291。右上金发少年侧向俯视，披红布，屈膝坐姿，脚被衣褶遮挡。未见完整双鞋或四足。 · [出版色，已看包装缩图，非正片](https://cdn.suruga-ya.jp/pics_webp/boxart_m/128010747m.jpg.webp)
+
+![東の海神 西の滄海 黑白插画局部](https://www.shinchosha.co.jp/12kokuki/img/log/20130118_1.png)
+
+[BOOK4P333-C031 東の海神 西の滄海 · 黑白插画局部](https://www.shinchosha.co.jp/12kokuki/log/35.html)　新潮文库候选第333页，展目73，《青阳之曲》60页。横卧在尚隆身前，短发，侧脸仰起，衣褶和腿部可辨，双足不全。 · [出版局部已看，页码据展目推定，颜色待定](https://www.shinchosha.co.jp/12kokuki/img/log/20130118_1.png)
 
 ![东之海神 西之沧海 卷封](https://www.shinchosha.co.jp/12kokuki/img/common/book/124055/pc_book.png)
 
