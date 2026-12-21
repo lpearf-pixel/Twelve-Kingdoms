@@ -51,7 +51,7 @@
       "time": "17:36",
       "source": "https://tubitv.com/tv-shows/556892/s01-e28-a-great-distance-in-the-wind-the-sky-at-dawn-pt-6",
       "view": "俯拍背面全身",
-      "notes": "左侧金发至发梢、宽袖、深色袍摆和双鞋完整入画。长发遮后领，俯视透视缩短身高。发尾分束偏向画面右侧，在袍摆之上结束，两侧袖口垂在身侧。",
+      "notes": "左侧金发至发梢、宽袖、深色袍摆和双鞋完整入画。长发遮后领，俯视透视缩短身高。发尾分束偏向画面右侧，在袍摆之上结束，两侧袖口垂在身侧。画左袖外缘近竖直，袖下部向内收。发束与袖之间可见窄暗缝，后领仍被遮。",
       "variant": "court",
       "path": "assets/stills/ep28/17-36.jpg",
       "url": "https://raw.githubusercontent.com/lpearf-pixel/Twelve-Kingdoms/main/assets/stills/ep28/17-36.jpg",
@@ -364,6 +364,15 @@
         163
       ],
       "frame": "K2801"
+    },
+    {
+      "part": "背面画左袖",
+      "hex": "#4C4B55",
+      "xy": [
+        272,
+        400
+      ],
+      "frame": "K2803"
     }
   ],
   "publications": [

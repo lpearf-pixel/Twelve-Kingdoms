@@ -44,7 +44,7 @@
       "time": "11:35",
       "source": "https://tubitv.com/tv-shows/556882/s01-e18-sea-of-the-wind-shore-of-the-labyrinth-pt-4",
       "view": "正面上身",
-      "notes": "白发后束，两侧长鬓。青色内领外罩金边深袍。内领在喉下交叠，浅金宽边横过胸前，画右细杆遮住部分领缘。",
+      "notes": "白发后束，两侧长鬓。青色内领外罩金边深袍。内领在喉下交叠，浅金宽边横过胸前，画右细杆遮住部分领缘。眉头内收，双唇微分。画左长鬓末端向外折至浅金领边，面颊画左侧有一块边界清楚的阴影。腰以下出画。",
       "variant": "candidate",
       "path": "assets/stills/ep18/11-35.jpg",
       "url": "https://raw.githubusercontent.com/lpearf-pixel/Twelve-Kingdoms/main/assets/stills/ep18/11-35.jpg",
@@ -85,6 +85,15 @@
       "xy": [
         90,
         399
+      ],
+      "frame": "TV18-13"
+    },
+    {
+      "part": "升山颊侧阴影",
+      "hex": "#8B695D",
+      "xy": [
+        239,
+        190
       ],
       "frame": "TV18-13"
     }
@@ -246,7 +255,7 @@
     20,
     21
   ],
-  "artbook_pages": "64、65，白银卷2封面（青阳之曲 30），DVD 封绘 11，风之海新潮卷封（青阳之曲12，展目46），总集篇封绘22（仅列名，位置未核）",
+  "artbook_pages": "64全身与背面 AG24a，65表情6态 AG24b（仅展目），白银卷2封面（青阳之曲 30），DVD 封绘 11，风之海新潮卷封（青阳之曲12，展目46），总集篇封绘22（仅列名，位置未核）",
   "turnaround": "未核齐",
   "missing": "同装全身正侧背核验",
   "production_ready": false,

@@ -1,5 +1,15 @@
 # 人物定装与造型参考
 
+## 蓬山胸扣与领饰
+
+|正片|辨认依据|仍缺|
+|---|---|---|
+|[![幼年泰麒](../assets/stills/ep18/04-04.jpg)](../characters/C021/) 18 集 04:04|中央横扣下垂两道浅色窄条，画右鬓发有灰蓝亮带|腰部受遮，未见鞋|
+|[![骁宗](../assets/stills/ep18/11-35.jpg)](../characters/C022/) 18 集 11:35|白色鬓发末端折向浅金领缘，画左面颊有阴影|仅上身，不能沿用到王服|
+|[![李斋](../assets/stills/ep18/20-05.jpg)](../characters/C023/) 18 集 20:05|两扣偏画左，襟饰斜向下延伸，腰间另有金饰|双脚出画，骑装与铠甲另核|
+
+[大阪目录](https://yamadakawaraban.ninja-web.net/TVanimationTwelveKingdomsCharacterBlueprintList_osaka20240502.pdf#page=1)中，高里要校服在60页，幼年泰麒人形胸扣在62页。骁宗与李斋的全身、背面分别查64和66页。[姬路目录](https://yamadakawaraban.ninja-web.net/event2025_12himeji_Extra1_TVanimation_TwelveKingdoms_Illustration.pdf#page=2)中，祯卫查242、243，碧霞玄君玉叶查252、247。只核到目录，未见设定原页。三个正片镜头均沿用原图，色值见[镜头色卡](../assets/character-colors.svg)。
+
 ## 重朔与同页妖魔
 
 [大阪展目录第52项](https://yamadakawaraban.ninja-web.net/TVanimationTwelveKingdomsCharacterBlueprintList_osaka20240502.pdf#page=1)把蠱雕、芥瑚、[重朔](../characters/C098/)和驃騎合列于动画原案第40页。六态是整页总数。目录注明着彩版，本轮未见原图，不能分配各自的视角、颜色或鞋足可见性。第1集只作检索入口。
