@@ -1,5 +1,17 @@
 # 人物定装与造型参考
 
+## 月之影上卷阳子
+
+<a href="https://www.shinchosha.co.jp/12kokuki/log/9.html"><img src="https://www.shinchosha.co.jp/12kokuki/img/log/20120518_1.png" width="339" alt="阳子持剑，上半幅"><br><img src="https://www.shinchosha.co.jp/12kokuki/img/log/20120518_2.png" width="339" alt="阳子屈腿与鞋履，下半幅"></a>
+
+[BOOK2U-C001 · 新潮社公开稿](https://www.shinchosha.co.jp/12kokuki/log/9.html)对应[姬路展目16](https://yamadakawaraban.ninja-web.net/event2025_12himeji_Episode_Novel_TwelveKingdoms_Illustration.pdf#page=1)，《青阳之曲》第8页。沿用 BOOK2 的上卷构图，上下两段合计一幅，新增一条人物标注。
+
+阳子面向画面左侧，躯干斜转，红色长发散开，双手持剑。灰褐色宽袖上衣束深色腰带，浅色裤腿在小腿处收束。屈腿腾空，深色鞋和浅色鞋底可见，双脚均未裁出画面。
+
+[中岛阳子](../characters/C001/) 可用 `moon_cover` 单查。仅作出版色与动态参考，不能据此补 TV 行旅装的平视站姿或初敕朝服鞋色。
+
+[呀峰 R015 与升纮 R014](design-review.md#和州近景待核)另列待审。
+
 ## 东之海神卷封
 
 <a href="https://www.shinchosha.co.jp/12kokuki/log/29.html"><img src="https://www.shinchosha.co.jp/12kokuki/img/log/20121130_1.png" width="339" alt="东之海神卷封上部"><br><img src="https://www.shinchosha.co.jp/12kokuki/img/log/20121130_2.png" width="339" alt="东之海神卷封下部"></a>

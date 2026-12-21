@@ -1,5 +1,21 @@
 # 造型确认记录
 
+## 和州近景待核
+
+[RENOTE 第4页](https://renote.net/articles/9630/page/4) 标注图片来自 12kingdoms.fandom.com。两张近景均缺集号与时间码，保留 AC14526 和 AC14546 的原有采纳范围。
+
+### R015 呀峰
+
+[![R015 呀峰候选](https://renote.net/files/blobs/proxy/eyJfcmFpbHMiOnsiZGF0YSI6MTA4MjA5LCJwdXIiOiJibG9iX2lkIn19--3211de4b68ff211e1edd40334457425141ea585e/01_gahou.png)](https://renote.net/articles/9630/page/4)
+
+近正面，黑发向上收束，眉头紧锁，眼下有折线，上唇短须与下巴尖须分开。发顶、肩下及鞋出画。条目标为呀峰，画面缺少完整官服和发髻，人物身份及第24、33集归属待核。
+
+### R014 升纮
+
+[![R014 升纮候选](https://renote.net/files/blobs/proxy/eyJfcmFpbHMiOnsiZGF0YSI6MTA4MjEwLCJwdXIiOiJibG9iX2lkIn19--cf4415cf76be34c2c184eb041557d95774c4247a/Shoko.png)](https://renote.net/articles/9630/page/4)
+
+脸偏向画面右侧，张口露齿，双眉上挑，黑色冠帽两边伸出横饰，红色衣领外叠深色衣层。冠顶和胸下出画，鞋不可见。条目标为升纮，缺相邻镜头。身份和服装场次待核，不能凭表情指定为第37集认出阳子。
+
 ## 雁国近景待核
 
 [RENOTE 第8页](https://renote.net/articles/9630/page/8) 标注图片来自 12kingdoms.fandom.com。以下两图仅供逐张确认，不改变 AC14537 和 AC14524 的采纳状态。均无时间码，不计入正片、三视图或核色。

@@ -1,5 +1,7 @@
 # 人物模型资产总览
 
+[阳子持剑与鞋履](portraits.md#月之影上卷阳子) · `moon_cover` 只查上卷出版色。[呀峰、升纮近景](design-review.md#和州近景待核)待核，均缺首张正片。
+
 [东之海神卷封](portraits.md#东之海神卷封) · 尚隆、六太可用 `en_cover` 分查。另有[骊媚和斡由近景](design-review.md#雁国近景待核)待核，均缺首张正片。
 
 [风之海卷封](portraits.md#风之海卷封) · 泰麒、白汕子、骁宗可用 `sea_cover` 分查。新增[计都 C095](stills.md#计都)，仅有出版目录线索。

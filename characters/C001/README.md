@@ -4,7 +4,7 @@
 
 景王，蓬莱出身　｜　庆国及庆国相关人物　｜　检索名 阳子、中嶋陽子、陽子、景王阳子、中島陽子
 
-**13 张电视画面**　校服、行旅装、朝服分开。画集查页 校服29、30ab，袍31，武装45，DVD 封绘 7，DVD 封绘 8，DVD 封绘 2，DVD 封绘 14，DVD 封绘 18，青阳之曲16、69（据展目，已核出版社缩图），黄昏卷封（青阳之曲26，已核出版社图）。待补 行旅装平视正侧与正背全身（UN06 仅侧面局部）、初敕朝服含鞋站姿与侧背。
+**13 张电视画面**　校服、行旅装、朝服分开。画集查页 校服29、30ab，袍31，武装45，DVD 封绘 7，DVD 封绘 8，DVD 封绘 2，DVD 封绘 14，DVD 封绘 18，青阳之曲16、69（据展目，已核出版社缩图），黄昏卷封（青阳之曲26，已核出版社图），《青阳之曲》8页（月之影上卷封画已核，内页未验）。待补 行旅装平视正侧与正背全身（UN06 仅侧面局部）、初敕朝服含鞋站姿与侧背。
 
 ![第 6 集 21:34 · 正面全身](../../assets/stills/ep06/21-34.jpg)
 
@@ -43,6 +43,8 @@
 **第45集 · 瀑布旁对谈** `waterfall`　束发、灰紫外衣和浅色怀中物。缺鞋，不能代替行旅装侧身全身。　暂无已归类镜头
 
 **庆国 · 第25集戴冠坐姿** `throne25`　高冠、红腰带、黑金外层与白色褶层。与初敕及第40集冠服分查，同装待核。　暂无已归类镜头
+
+**出版 · 月之影上卷持剑** `moon_cover`　仅限新潮文库上卷封画。屈腿腾空，鞋履可见，不能向 TV 行旅或朝服移用。　暂无已归类镜头
 
 ## 人物关系与发生时点
 
@@ -85,6 +87,8 @@
 - [尚隆](../C030/) → [中岛阳子](../C001/)　向阳子讲述斡由的往事 · TV 第45集转章，阳子回想尚隆讲述的内容。阳子没有亲历元州之乱。　[TV 第45集 · Apple TV 日本分集简介](https://tv.apple.com/jp/episode/%E6%9D%B1%E3%81%AE%E6%B5%B7%E7%A5%9E-%E8%A5%BF%E3%81%AE%E6%BB%84%E6%B5%B7--%E8%BB%A2%E7%AB%A0/umc.cmc.2z50uifhf34c13qcv7xzf9053?showId=umc.cmc.2dietkwrdddpedk32ar757bd5)
 
 - [女官玉叶](../C094/) → [中岛阳子](../C001/)　侍奉（待正片核实） · 阳子即位初期。不可由职务推定她知晓阳子微服出行的计划。　[二手人物条目，待核正片与原文](https://renote.net/articles/9630/page/2)
+
+- [升纮](../C014/) → [中岛阳子](../C001/)　凭红发认出阳子的身份 · TV 第37集，班渠与骠骑告知藏身处、阳子找到升纮之后。只确认升纮此时认出她。　[TV 第37集 · Apple TV 日本分集简介](https://tv.apple.com/jp/episode/%E9%A2%A8%E3%81%AE%E4%B8%87%E9%87%8C-%E9%BB%8E%E6%98%8E%E3%81%AE%E7%A9%BA--%E5%8D%81%E5%9B%9B%E7%AB%A0/umc.cmc.1wwc8r03osjy1uae9mjfusabj?showId=umc.cmc.2dietkwrdddpedk32ar757bd5)
 
 ## 当时所知与行动
 
@@ -355,6 +359,10 @@ AC14552 · 正面 · 见鞋 · 项目已采纳（school）　蓬莱校服，深�
 <a href="https://www.shinchosha.co.jp/12kokuki/log/62.html"><img src="https://www.shinchosha.co.jp/12kokuki/img/log/20140227_1.png" width="339" alt="黄昏の岸 暁の天（上）"><br><img src="https://www.shinchosha.co.jp/12kokuki/img/log/20140227_2.png" width="339" alt="黄昏の岸 暁の天（下）"></a>
 
 [BOOK9-C001 黄昏の岸 暁の天 · 彩色卷封](https://www.shinchosha.co.jp/12kokuki/log/62.html)　姬路展目143，《青阳之曲》26页。左上红发后束，向画左回望，蓝绿领肩局部可见，躯干与脚未展示。不能判作行旅装、初敕或冠服。 · [出版色，已核出版社图，未验画集原页](https://www.shinchosha.co.jp/12kokuki/img/log/20140227_1.png)
+
+<a href="https://www.shinchosha.co.jp/12kokuki/log/9.html"><img src="https://www.shinchosha.co.jp/12kokuki/img/log/20120518_1.png" width="339" alt="月の影 影の海（上）（上）"><br><img src="https://www.shinchosha.co.jp/12kokuki/img/log/20120518_2.png" width="339" alt="月の影 影の海（上）（下）"></a>
+
+[BOOK2U-C001 月の影 影の海（上） · 新潮文库彩色卷封](https://www.shinchosha.co.jp/12kokuki/log/9.html)　姬路展目16，《青阳之曲》8页。阳子面向画面左侧，躯干斜转，红色长发散开，双手持剑。灰褐色宽袖上衣束深色腰带，浅色裤腿在小腿处收束。屈腿腾空，深色鞋和浅色鞋底可见，双脚均未裁出画面。 · [出版色，已核出版社上下图，未验画集内页](https://www.shinchosha.co.jp/12kokuki/img/log/20120518_1.png)
 
 ![月之影 影之海 卷封](https://www.shinchosha.co.jp/12kokuki/img/common/book/124052/pc_book.png)
 

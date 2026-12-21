@@ -24,8 +24,25 @@
   ],
   "artbook_pages": "",
   "turnaround": "未核齐",
-  "missing": "首张可辨认正片图",
+  "missing": "首张可辨认正片图，R015 仅待核",
   "production_ready": false,
+  "review_candidates": [
+    {
+      "id": "R015",
+      "source": "https://renote.net/articles/9630/page/4",
+      "image": "https://renote.net/files/blobs/proxy/eyJfcmFpbHMiOnsiZGF0YSI6MTA4MjA5LCJwdXIiOiJibG9iX2lkIn19--3211de4b68ff211e1edd40334457425141ea585e/01_gahou.png",
+      "work": "RENOTE 第4页，标注来自 12kingdoms.fandom.com",
+      "notes": "近正面，黑发向上收束，眉头紧锁，眼下有折线，上唇短须与下巴尖须分开。发顶、肩下及鞋出画。",
+      "status": "未采纳，集号、时间码与时期待核",
+      "date": "2026-12-21",
+      "review_question": "条目标为呀峰，画面缺少完整官服和发髻，人物身份及第24、33集归属待核。",
+      "project_approved": false,
+      "evidence": "third_party",
+      "variant": null,
+      "episode": null,
+      "time": null
+    }
+  ],
   "design_references": [
     {
       "id": "AC14526",

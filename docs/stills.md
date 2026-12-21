@@ -62,6 +62,8 @@
 
 ### 中岛阳子
 
+[BOOK2U-C001 出版色](portraits.md#月之影上卷阳子) · 屈腿持剑，双鞋入画，未计入 TV 站姿。
+
 [![U-NEXT 第14集](https://imgc.nxtv.jp/img/info/eps/00004/ED00004750.png?f=jpg&q=H&p=W320)](https://video.unext.jp/episode/SID0002220/ED00004750)
 
 分集配图 · 时间码待核 · UN14-C001 中岛阳子 · 正面头肩。红发向上束起，眉间收紧，嘴微张，深色内领外叠浅衣。头顶和胸以下出画，未见鞋，暂不归入行旅或朝服。 额发亮部 142,27 取样 #BA879E。
@@ -307,12 +309,18 @@
 
 ### 升纮
 
+[第37集简介](https://tv.apple.com/jp/episode/%E9%A2%A8%E3%81%AE%E4%B8%87%E9%87%8C-%E9%BB%8E%E6%98%8E%E3%81%AE%E7%A9%BA--%E5%8D%81%E5%9B%9B%E7%AB%A0/umc.cmc.1wwc8r03osjy1uae9mjfusabj?showId=umc.cmc.2dietkwrdddpedk32ar757bd5)定位到阳子找到升纮、升纮凭红发认出她的场景。未核时间码。
+
+[R014 近景候选](design-review.md#和州近景待核) 缺集号与时间码。
+
 [AC14546 · 已采纳的第三方造型](../characters/C014/)，遮足，未核正片。
 
 止水乡长 · 官服与车驾  
 待截图，先查第 30、31、32、33、34、36、37 集。
 
 ### 呀峰
+
+[R015 近景候选](design-review.md#和州近景待核) 缺集号与时间码。
 
 [AC14526 · 已采纳的第三方造型](../characters/C015/)，遮足，未核正片。
 

@@ -4,7 +4,7 @@
 
 止水乡长　｜　庆国及庆国相关人物　｜　检索名 昇紘
 
-**0 张电视画面**　官服与车驾。画集查页 86a 初稿与87a 修改稿均列全身及背面，86b 表情5态、87b 表情4态（目录）。待补 首张可辨认正片图。
+**0 张电视画面**　官服与车驾。画集查页 86a 初稿与87a 修改稿均列全身及背面，86b 表情5态、87b 表情4态（目录）。待补 首张可辨认正片图，R014 仅待核。
 
 暂无电视截图。候选集号仅作检索线索。
 
@@ -18,6 +18,8 @@
 
 - [大木铃](../C004/) → [升纮](../C014/)　得知清秀死因后决意找升纮报仇 · TV 第32集，简介仅确认铃的意图，不能据此认定双方已见面或升纮知情　[TV 第32集 · Apple TV 日本分集简介](https://tv.apple.com/jp/episode/%E9%A2%A8%E3%81%AE%E4%B8%87%E9%87%8C-%E9%BB%8E%E6%98%8E%E3%81%AE%E7%A9%BA--%E4%B9%9D%E7%AB%A0/umc.cmc.2nd9qaoeuj0ik0i1zbhapf32t?showId=umc.cmc.2dietkwrdddpedk32ar757bd5)
 
+- [升纮](../C014/) → [中岛阳子](../C001/)　凭红发认出阳子的身份 · TV 第37集，班渠与骠骑告知藏身处、阳子找到升纮之后。只确认升纮此时认出她。　[TV 第37集 · Apple TV 日本分集简介](https://tv.apple.com/jp/episode/%E9%A2%A8%E3%81%AE%E4%B8%87%E9%87%8C-%E9%BB%8E%E6%98%8E%E3%81%AE%E7%A9%BA--%E5%8D%81%E5%9B%9B%E7%AB%A0/umc.cmc.1wwc8r03osjy1uae9mjfusabj?showId=umc.cmc.2dietkwrdddpedk32ar757bd5)
+
 ## 当时所知与行动
 
 **知情时点** · [TV 第37集 · Apple TV 日本分集简介](https://tv.apple.com/jp/episode/%E9%A2%A8%E3%81%AE%E4%B8%87%E9%87%8C-%E9%BB%8E%E6%98%8E%E3%81%AE%E7%A9%BA--%E5%8D%81%E5%9B%9B%E7%AB%A0/umc.cmc.1wwc8r03osjy1uae9mjfusabj?showId=umc.cmc.2dietkwrdddpedk32ar757bd5)　见到阳子的红发后认出身份，不能前推至她进入乡城前。
@@ -27,5 +29,13 @@
 [![AC14546 · 近正面 · 遮足 · 项目已采纳（official）](https://ami.animecharactersdatabase.com/images/TwelveKingdoms/Shoukou_thumb.jpg)](https://www.animecharactersdatabase.com/characters.php?id=14546)
 
 AC14546 · 近正面 · 遮足 · 项目已采纳（official）　高冠、红色交领、深色上衣、宽腰带与浅色下摆。
+
+## 待核图片
+
+[逐张确认](../../docs/design-review.md) · 未采纳，不用于制作或取色。
+
+[![R014 升纮](https://renote.net/files/blobs/proxy/eyJfcmFpbHMiOnsiZGF0YSI6MTA4MjEwLCJwdXIiOiJibG9iX2lkIn19--cf4415cf76be34c2c184eb041557d95774c4247a/Shoko.png)](https://renote.net/articles/9630/page/4)
+
+R014 · RENOTE 第4页，标注来自 12kingdoms.fandom.com · 未采纳，集号、时间码与时期待核。脸偏向画面右侧，张口露齿，双眉上挑，黑色冠帽两边伸出横饰，红色衣领外叠深色衣层。冠顶和胸下出画，鞋不可见。 条目标为升纮，缺相邻镜头。身份和服装场次待核，不能凭表情指定为第37集认出阳子。
 
 候选集号　30 31 32 33 34 36 37

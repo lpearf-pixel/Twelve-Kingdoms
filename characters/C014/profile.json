@@ -41,6 +41,17 @@
       "source": "TV 第32集 · Apple TV 日本分集简介",
       "url": "https://tv.apple.com/jp/episode/%E9%A2%A8%E3%81%AE%E4%B8%87%E9%87%8C-%E9%BB%8E%E6%98%8E%E3%81%AE%E7%A9%BA--%E4%B9%9D%E7%AB%A0/umc.cmc.2nd9qaoeuj0ik0i1zbhapf32t?showId=umc.cmc.2dietkwrdddpedk32ar757bd5",
       "evidence": "tv_synopsis"
+    },
+    {
+      "subject": "C014",
+      "object": "C001",
+      "subject_name": "升纮",
+      "object_name": "中岛阳子",
+      "relation": "凭红发认出阳子的身份",
+      "period": "TV 第37集，班渠与骠骑告知藏身处、阳子找到升纮之后。只确认升纮此时认出她。",
+      "source": "TV 第37集 · Apple TV 日本分集简介",
+      "url": "https://tv.apple.com/jp/episode/%E9%A2%A8%E3%81%AE%E4%B8%87%E9%87%8C-%E9%BB%8E%E6%98%8E%E3%81%AE%E7%A9%BA--%E5%8D%81%E5%9B%9B%E7%AB%A0/umc.cmc.1wwc8r03osjy1uae9mjfusabj?showId=umc.cmc.2dietkwrdddpedk32ar757bd5",
+      "evidence": "tv_synopsis"
     }
   ],
   "candidate_episodes": [
@@ -54,8 +65,25 @@
   ],
   "artbook_pages": "86a 初稿与87a 修改稿均列全身及背面，86b 表情5态、87b 表情4态（目录）",
   "turnaround": "未核齐",
-  "missing": "首张可辨认正片图",
+  "missing": "首张可辨认正片图，R014 仅待核",
   "production_ready": false,
+  "review_candidates": [
+    {
+      "id": "R014",
+      "source": "https://renote.net/articles/9630/page/4",
+      "image": "https://renote.net/files/blobs/proxy/eyJfcmFpbHMiOnsiZGF0YSI6MTA4MjEwLCJwdXIiOiJibG9iX2lkIn19--cf4415cf76be34c2c184eb041557d95774c4247a/Shoko.png",
+      "work": "RENOTE 第4页，标注来自 12kingdoms.fandom.com",
+      "notes": "脸偏向画面右侧，张口露齿，双眉上挑，黑色冠帽两边伸出横饰，红色衣领外叠深色衣层。冠顶和胸下出画，鞋不可见。",
+      "status": "未采纳，集号、时间码与时期待核",
+      "date": "2026-12-21",
+      "review_question": "条目标为升纮，缺相邻镜头。身份和服装场次待核，不能凭表情指定为第37集认出阳子。",
+      "project_approved": false,
+      "evidence": "third_party",
+      "variant": null,
+      "episode": null,
+      "time": null
+    }
+  ],
   "design_references": [
     {
       "id": "AC14546",

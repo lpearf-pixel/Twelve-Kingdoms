@@ -87,7 +87,7 @@ for key, cid, phase, angle, foot, digest, width, height in read('design-referenc
         assert key not in data.get('approved_designs', {})
         designs[cid][-1].update(project_approved=False, review_question=data['review_designs'][key])
 def panel_html(item):
-    width, label = (339, item['work']) if (item['id'].startswith(('BOOK5P','BOOK3-','BOOK4-')) or item['work'] == '黄昏の岸 暁の天') else (650, '左初版，右新版')
+    width, label = (339, item['work']) if (item['id'].startswith(('BOOK5P','BOOK3-','BOOK4-','BOOK2U-')) or item['work'] == '黄昏の岸 暁の天') else (650, '左初版，右新版')
     return (f'<a href="{item["source"]}"><img src="{item["image"]}" width="{width}" alt="{label}（上）"><br>'
             f'<img src="{item["image_bottom"]}" width="{width}" alt="{label}（下）"></a>')
 
