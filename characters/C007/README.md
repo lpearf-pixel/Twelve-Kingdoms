@@ -8,7 +8,11 @@
 
 ![第 39 集 21:06 · 朝堂跪坐](../../assets/stills/ep39/21-06.jpg)
 
-[第 39 集 21:06 · 朝堂跪坐](https://tubitv.com/tv-shows/556903/s01-e39-a-great-distance-in-the-wind-the-sky-at-dawn-the-final-chapter) · E3901 · 阶段待核　白髻长须、深色交领、青蓝腰带与白袖口，跪坐遮住脚部。
+[第 39 集 21:06 · 朝堂跪坐](https://tubitv.com/tv-shows/556903/s01-e39-a-great-distance-in-the-wind-the-sky-at-dawn-the-final-chapter) · E3901 · edict　白髻长须、深色交领、青蓝腰带与白袖口，跪坐遮住脚部。双手收在身前宽袖中，青蓝腰间垂下一条棕红窄带，末端有两道横边。白须在胸前分叉。
+
+## 剧情阶段与造型判断（含剧透）
+
+**庆国 · 初敕朝堂** `edict`　跪坐，袖口与腰间垂带可查，常服另核。　E3901
 
 ## 人物关系与发生时点
 

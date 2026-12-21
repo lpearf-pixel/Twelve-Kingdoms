@@ -8,7 +8,17 @@
   "group": "其他国家与使令",
   "role": "芳国前王",
   "focus": "王服",
-  "variants": [],
+  "variants": [
+    {
+      "id": "flashback40",
+      "title": "芳国 · 王座前回忆",
+      "note": "金冠近景和伸臂远景。保留回忆画面的偏色。",
+      "frame_ids": [
+        "M40-16",
+        "M40-15"
+      ]
+    }
+  ],
   "frames": [
     {
       "id": "M40-15",
@@ -16,8 +26,8 @@
       "time": "13:49",
       "source": "https://tubitv.com/tv-shows/556904/s01-e40-ally-of-the-moon",
       "view": "朝服远景",
-      "notes": "画面右上。冠至袍摆可见，伸臂宽袖，逆光回忆镜头不宜定色",
-      "variant": null,
+      "notes": "画面右上。冠至袍摆可见，伸臂宽袖，逆光回忆镜头不宜定色。画左伸出的宽袖露深色内面，前幅有交叉金边，白褶下层触地，鞋被衣摆遮住。",
+      "variant": "flashback40",
       "path": "assets/stills/ep40/13-49.jpg",
       "url": "https://raw.githubusercontent.com/lpearf-pixel/Twelve-Kingdoms/main/assets/stills/ep40/13-49.jpg",
       "sha256": "24a00475567d9e65d4f38c3f4b3ac89faaa1f96512cc6362ec5e8087b3968804"
@@ -28,8 +38,8 @@
       "time": "13:47",
       "source": "https://tubitv.com/tv-shows/556904/s01-e40-ally-of-the-moon",
       "view": "正面特写",
-      "notes": "金色高冠、浓眉与连鬓胡须。回忆画面，冠顶被截",
-      "variant": null,
+      "notes": "金色高冠、浓眉与连鬓胡须。回忆画面，冠顶被截。冠身正中有菱形线框，下接两条竖线。双眉内压，嘴角向下，胡须下缘及肩以下出画。",
+      "variant": "flashback40",
       "path": "assets/stills/ep40/13-47.jpg",
       "url": "https://raw.githubusercontent.com/lpearf-pixel/Twelve-Kingdoms/main/assets/stills/ep40/13-47.jpg",
       "sha256": "608ce2d13f3b32a933bb7ca039216a6ee7a443c5dfc900cd15c7ee2db2076528"
@@ -51,6 +61,24 @@
       "xy": [
         355,
         302
+      ],
+      "frame": "M40-16"
+    },
+    {
+      "part": "冠身暗面",
+      "hex": "#666048",
+      "xy": [
+        439,
+        83
+      ],
+      "frame": "M40-16"
+    },
+    {
+      "part": "回忆颊部",
+      "hex": "#D6C4B8",
+      "xy": [
+        323,
+        216
       ],
       "frame": "M40-16"
     }

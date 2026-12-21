@@ -180,7 +180,7 @@
       "time": "17:49",
       "source": "https://tubitv.com/tv-shows/556892/s01-e28-a-great-distance-in-the-wind-the-sky-at-dawn-pt-6",
       "view": "近正面抬手",
-      "notes": "左侧冠饰、额发和颈圈可见，裁至领口",
+      "notes": "左侧冠饰、额发和颈圈可见，裁至领口。眉峰向内下压，口微张，画左手指伸至鬓发旁。冠中央有深色圆点，额前一束发向下弯成环。鞋出画。",
       "variant": "court",
       "path": "assets/stills/ep28/17-49.jpg",
       "url": "https://raw.githubusercontent.com/lpearf-pixel/Twelve-Kingdoms/main/assets/stills/ep28/17-49.jpg",
@@ -463,6 +463,15 @@
         412
       ],
       "frame": "Z2807"
+    },
+    {
+      "part": "冠饰内侧棕层",
+      "hex": "#836B4F",
+      "xy": [
+        294,
+        74
+      ],
+      "frame": "Z2801"
     }
   ],
   "publications": [

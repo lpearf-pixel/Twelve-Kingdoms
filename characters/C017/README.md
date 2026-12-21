@@ -74,7 +74,7 @@
 
 ![第 28 集 17:49 · 近正面抬手](../../assets/stills/ep28/17-49.jpg)
 
-[第 28 集 17:49 · 近正面抬手](https://tubitv.com/tv-shows/556892/s01-e28-a-great-distance-in-the-wind-the-sky-at-dawn-pt-6) · Z2801 · court　左侧冠饰、额发和颈圈可见，裁至领口
+[第 28 集 17:49 · 近正面抬手](https://tubitv.com/tv-shows/556892/s01-e28-a-great-distance-in-the-wind-the-sky-at-dawn-pt-6) · Z2801 · court　左侧冠饰、额发和颈圈可见，裁至领口。眉峰向内下压，口微张，画左手指伸至鬓发旁。冠中央有深色圆点，额前一束发向下弯成环。鞋出画。
 
 ![第 28 集 18:13 · 右向斜背](../../assets/stills/ep28/18-13.jpg)
 

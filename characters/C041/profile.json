@@ -8,7 +8,17 @@
   "group": "其他国家与使令",
   "role": "芳国人物",
   "focus": "军装与朝服",
-  "variants": [],
+  "variants": [
+    {
+      "id": "visit40",
+      "title": "芳国 · 桓魋来访",
+      "note": "室内绿袍与披风。仅按场次分组，不能凭服装判定已受假王之位。",
+      "frame_ids": [
+        "M40-13",
+        "M40-14"
+      ]
+    }
+  ],
   "frames": [
     {
       "id": "M40-14",
@@ -16,8 +26,8 @@
       "time": "11:57",
       "source": "https://tubitv.com/tv-shows/556904/s01-e40-ally-of-the-moon",
       "view": "转身全身",
-      "notes": "左侧人物回头，发髻至鞋履入画，披风近地。远景斜向",
-      "variant": null,
+      "notes": "左侧人物回头，发髻至鞋履入画，披风近地。远景斜向。画左披风垂至足旁，白色前幅盖在绿袍上，袍下可见浅灰束裤与深鞋。下方桌角挡住部分衣缘，不能分辨鞋面纹样。",
+      "variant": "visit40",
       "path": "assets/stills/ep40/11-57.jpg",
       "url": "https://raw.githubusercontent.com/lpearf-pixel/Twelve-Kingdoms/main/assets/stills/ep40/11-57.jpg",
       "sha256": "aaad9190f0e3c652fa711a15aa91232169d7a0a5072e68e80731705f990f70bb"
@@ -28,8 +38,8 @@
       "time": "11:40",
       "source": "https://tubitv.com/tv-shows/556904/s01-e40-ally-of-the-moon",
       "view": "右侧站姿",
-      "notes": "灰黑披风、浅绿袍、深色束带和白色前幅。脚部出画",
-      "variant": null,
+      "notes": "灰黑披风、浅绿袍、深色束带和白色前幅。脚部出画。黑发向后收至浅灰色圆形髻饰，鬓角呈折线。上臂浅绿袖外有窄边，肘前露棕红色镶边，下摆出画。",
+      "variant": "visit40",
       "path": "assets/stills/ep40/11-40.jpg",
       "url": "https://raw.githubusercontent.com/lpearf-pixel/Twelve-Kingdoms/main/assets/stills/ep40/11-40.jpg",
       "sha256": "a17644c7b9a8c6c3118a9e3d445ad471263d14f1c0b3d7222f2ec9ba482abe8e"
@@ -60,6 +70,24 @@
       "xy": [
         148,
         331
+      ],
+      "frame": "M40-13"
+    },
+    {
+      "part": "前幅",
+      "hex": "#CACBD6",
+      "xy": [
+        175,
+        391
+      ],
+      "frame": "M40-13"
+    },
+    {
+      "part": "披风翻褶",
+      "hex": "#4F525B",
+      "xy": [
+        114,
+        205
       ],
       "frame": "M40-13"
     }

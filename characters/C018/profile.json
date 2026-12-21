@@ -135,7 +135,7 @@
       "time": "17:49",
       "source": "https://tubitv.com/tv-shows/556892/s01-e28-a-great-distance-in-the-wind-the-sky-at-dawn-pt-6",
       "view": "左向侧脸",
-      "notes": "右侧金发向后梳，脸颊有红痕。下颌出画",
+      "notes": "右侧金发向后梳，脸颊有红痕。下颌出画。眉头压低，眼角外侧见一滴亮色汗珠，颊部多条斜红痕限此场次。肩以下出画，不能用作侧身全身。",
       "variant": "court",
       "path": "assets/stills/ep28/17-49.jpg",
       "url": "https://raw.githubusercontent.com/lpearf-pixel/Twelve-Kingdoms/main/assets/stills/ep28/17-49.jpg",
@@ -355,6 +355,15 @@
         308
       ],
       "frame": "K2803"
+    },
+    {
+      "part": "侧脸发亮带",
+      "hex": "#E9D1AB",
+      "xy": [
+        689,
+        163
+      ],
+      "frame": "K2801"
     }
   ],
   "publications": [

@@ -1,5 +1,7 @@
 # 十二国记｜原著与动画补完研究
 
+[芳国与庆国场次查询](docs/character-assets.md#芳国与庆国场次查询) · 月溪、仲鞑和远甫可按场次查询。第 28 集 17:49 珠晶与供麒补记表情，仍缺同装平视全身。
+
 [泰麒背纹与更夜隔栏同框](docs/episode-images.md#泰麒背纹与更夜隔栏同框) · 第 18 集可查幼年泰麒背部圆纹，第 44 集更夜和天犬分列。阳子、杉本补表情，均未计入全身图。
 
 [珠晶宫装与景麒兽形](docs/episode-images.md#珠晶宫装与景麒兽形) · 第 27 集仰视可对照珠晶腰结、垂带与袖口，鞋未入画，限在位期。第 25 集阳子戴冠坐姿与初敕站姿分查。
@@ -84,7 +86,7 @@
 
 [景麒](characters/C002/) · [乐俊](characters/C003/) · [铃](characters/C004/) · [祥琼](characters/C005/) · [泰麒](characters/C021/) · [骁宗](characters/C022/) · [李斋](characters/C023/) · [尚隆](characters/C030/) · [六太](characters/C031/)
 
-[姓名查询](characters/index.json) · [关系表](characters/relations.json) · [单人数据示例](characters/C001/profile.json)。个人页包含同框补注和新增取色，[66 张正片截图、106 条人物标注](docs/stills.md)与[188 个实测取色点](docs/character-assets.md)分开计数。
+[姓名查询](characters/index.json) · [关系表](characters/relations.json) · [单人数据示例](characters/C001/profile.json)。个人页包含同框补注和新增取色，[66 张正片截图、106 条人物标注](docs/stills.md)与[196 个实测取色点](docs/character-assets.md)分开计数。
 
 |[渡边老师](characters/C053/) · 01 集 10:36|[天犬](characters/C052/)与更夜 · 41 集 09:16|
 |---|---|

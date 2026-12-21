@@ -8,7 +8,16 @@
   "group": "庆国及庆国相关人物",
   "role": "阳子的老师",
   "focus": "常服、侧面与背面",
-  "variants": [],
+  "variants": [
+    {
+      "id": "edict",
+      "title": "庆国 · 初敕朝堂",
+      "note": "跪坐，袖口与腰间垂带可查，常服另核。",
+      "frame_ids": [
+        "E3901"
+      ]
+    }
+  ],
   "frames": [
     {
       "id": "E3901",
@@ -16,8 +25,8 @@
       "time": "21:06",
       "source": "https://tubitv.com/tv-shows/556903/s01-e39-a-great-distance-in-the-wind-the-sky-at-dawn-the-final-chapter",
       "view": "朝堂跪坐",
-      "notes": "白髻长须、深色交领、青蓝腰带与白袖口，跪坐遮住脚部。",
-      "variant": null,
+      "notes": "白髻长须、深色交领、青蓝腰带与白袖口，跪坐遮住脚部。双手收在身前宽袖中，青蓝腰间垂下一条棕红窄带，末端有两道横边。白须在胸前分叉。",
+      "variant": "edict",
       "path": "assets/stills/ep39/21-06.jpg",
       "url": "https://raw.githubusercontent.com/lpearf-pixel/Twelve-Kingdoms/main/assets/stills/ep39/21-06.jpg",
       "sha256": "242b8f6df48fb17d0cf054c14a7d9eb664e1b4392e893d191da100ee9a962aba"
@@ -39,6 +48,24 @@
       "xy": [
         157,
         260
+      ],
+      "frame": "E3901"
+    },
+    {
+      "part": "朝堂外袍",
+      "hex": "#343434",
+      "xy": [
+        52,
+        182
+      ],
+      "frame": "E3901"
+    },
+    {
+      "part": "朝堂白袖口",
+      "hex": "#EAEAEA",
+      "xy": [
+        111,
+        236
       ],
       "frame": "E3901"
     }

@@ -240,7 +240,7 @@
 
 |画面|出处与可见范围|
 |---|---|
-|[![远甫 朝堂跪坐](../assets/stills/ep39/21-06.jpg)](../assets/stills/ep39/21-06.jpg)|[第 39 集](https://tubitv.com/tv-shows/556903/s01-e39-a-great-distance-in-the-wind-the-sky-at-dawn-the-final-chapter) **21:06** · E3901<br>**朝堂跪坐**<br>白髻长须、深色交领、青蓝腰带与白袖口，跪坐遮住脚部。|
+|[![远甫 朝堂跪坐](../assets/stills/ep39/21-06.jpg)](../assets/stills/ep39/21-06.jpg)|[第 39 集](https://tubitv.com/tv-shows/556903/s01-e39-a-great-distance-in-the-wind-the-sky-at-dawn-the-final-chapter) **21:06** · E3901<br>**朝堂跪坐**<br>白髻长须、深色交领、青蓝腰带与白袖口，跪坐遮住脚部。双手收在身前宽袖中，青蓝腰间垂下一条棕红窄带，末端有两道横边。白须在胸前分叉。|
 
 ### 浩瀚
 
@@ -389,7 +389,7 @@
 |[![珠晶 斜正面说话](../assets/stills/ep27/03-49.jpg)](../assets/stills/ep27/03-49.jpg)|[第 27 集](https://tubitv.com/tv-shows/556891/s01-e27-a-great-distance-in-the-wind-the-sky-at-dawn-pt-5) **03:49** · Z2704<br>**斜正面说话**<br>金冠、红绳环和耳坠可见，观察立领和肩部层次|
 |[![珠晶 远景坐姿](../assets/stills/ep27/04-36.jpg)](../assets/stills/ep27/04-36.jpg)|[第 27 集](https://tubitv.com/tv-shows/556891/s01-e27-a-great-distance-in-the-wind-the-sky-at-dawn-pt-5) **04:36** · Z2701<br>**远景坐姿**<br>桌右坐姿，衣裙部分遮挡|
 |[![珠晶 左向托腮](../assets/stills/ep27/04-40.jpg)](../assets/stills/ep27/04-40.jpg)|[第 27 集](https://tubitv.com/tv-shows/556891/s01-e27-a-great-distance-in-the-wind-the-sky-at-dawn-pt-5) **04:40** · Z2703<br>**左向托腮**<br>右侧坐姿。看发髻、耳坠、白袖口和胸前绿坠|
-|[![珠晶 近正面抬手](../assets/stills/ep28/17-49.jpg)](../assets/stills/ep28/17-49.jpg)|[第 28 集](https://tubitv.com/tv-shows/556892/s01-e28-a-great-distance-in-the-wind-the-sky-at-dawn-pt-6) **17:49** · Z2801<br>**近正面抬手**<br>左侧冠饰、额发和颈圈可见，裁至领口|
+|[![珠晶 近正面抬手](../assets/stills/ep28/17-49.jpg)](../assets/stills/ep28/17-49.jpg)|[第 28 集](https://tubitv.com/tv-shows/556892/s01-e28-a-great-distance-in-the-wind-the-sky-at-dawn-pt-6) **17:49** · Z2801<br>**近正面抬手**<br>左侧冠饰、额发和颈圈可见，裁至领口。眉峰向内下压，口微张，画左手指伸至鬓发旁。冠中央有深色圆点，额前一束发向下弯成环。鞋出画。|
 |[![珠晶 背面站姿](../assets/stills/ep28/18-40-shushou.jpg)](../assets/stills/ep28/18-40-shushou.jpg)|[第 28 集](https://tubitv.com/tv-shows/556892/s01-e28-a-great-distance-in-the-wind-the-sky-at-dawn-pt-6) **18:40** · Z2806<br>**背面站姿**<br>深灰背片镶白边，红色肩穗下接浅黄绿袖。腰后两对细带穿金环，头顶和脚出画|
 |[![珠晶 偏正面站姿](../assets/stills/ep28/18-47.jpg)](../assets/stills/ep28/18-47.jpg)|[第 28 集](https://tubitv.com/tv-shows/556892/s01-e28-a-great-distance-in-the-wind-the-sky-at-dawn-pt-6) **18:47** · Z2805<br>**偏正面站姿**<br>冠至粉紫裙下缘。金色腰结与双环垂带清楚，鞋被前景挡住。张口，头向画右偏转。中央金饰下垂绿珠，腰结两侧各有一枚圆环接棕色垂带。|
 
@@ -407,7 +407,7 @@
 |[![供麒 背面站姿](../assets/stills/ep27/05-42.jpg)](../assets/stills/ep27/05-42.jpg)|[第 27 集](https://tubitv.com/tv-shows/556891/s01-e27-a-great-distance-in-the-wind-the-sky-at-dawn-pt-5) **05:42** · K2705<br>**背面站姿**<br>左侧金发末端渐深，发尖高于袍摆，宽袖、束脚裤和脚踝可辨。鞋底被截，后领被发遮挡。背面两袖下端呈尖角，发尾在背中分成数束，低于袖中段、高于袍摆。深色宽裤在踝上束口，右鞋只露上缘。|
 |[![供麒 站姿远景](../assets/stills/ep27/04-36.jpg)](../assets/stills/ep27/04-36.jpg)|[第 27 集](https://tubitv.com/tv-shows/556891/s01-e27-a-great-distance-in-the-wind-the-sky-at-dawn-pt-5) **04:36** · K2701<br>**站姿远景**<br>桌左头脚入画。可看袍长，朝向与鞋形难辨|
 |[![供麒 正面站姿](../assets/stills/ep27/04-40.jpg)](../assets/stills/ep27/04-40.jpg)|[第 27 集](https://tubitv.com/tv-shows/556891/s01-e27-a-great-distance-in-the-wind-the-sky-at-dawn-pt-5) **04:40** · K2703<br>**正面站姿**<br>左侧灰青门襟镶白边，五道金扣。桌面挡住下摆。白边沿领口折成尖角，最上方一扣位于喉下，其余四扣沿中线排列。|
-|[![供麒 左向侧脸](../assets/stills/ep28/17-49.jpg)](../assets/stills/ep28/17-49.jpg)|[第 28 集](https://tubitv.com/tv-shows/556892/s01-e28-a-great-distance-in-the-wind-the-sky-at-dawn-pt-6) **17:49** · K2801<br>**左向侧脸**<br>右侧金发向后梳，脸颊有红痕。下颌出画|
+|[![供麒 左向侧脸](../assets/stills/ep28/17-49.jpg)](../assets/stills/ep28/17-49.jpg)|[第 28 集](https://tubitv.com/tv-shows/556892/s01-e28-a-great-distance-in-the-wind-the-sky-at-dawn-pt-6) **17:49** · K2801<br>**左向侧脸**<br>右侧金发向后梳，脸颊有红痕。下颌出画。眉头压低，眼角外侧见一滴亮色汗珠，颊部多条斜红痕限此场次。肩以下出画，不能用作侧身全身。|
 |[![供麒 屈膝姿态局部](../assets/stills/ep28/18-40-kyouki.jpg)](../assets/stills/ep28/18-40-kyouki.jpg)|[第 28 集](https://tubitv.com/tv-shows/556892/s01-e28-a-great-distance-in-the-wind-the-sky-at-dawn-pt-6) **18:40** · K2802<br>**屈膝姿态局部**<br>青绿色织物搭在头肩。截图仅保留上身，勿当作常服领片|
 
 ### 顽丘
@@ -883,8 +883,8 @@ DVD020-C036 · DVD 封绘，出版色。动画设定画集 20 页，姬路展目
 
 |画面|出处与可见范围|
 |---|---|
-|[![月溪 右侧站姿](../assets/stills/ep40/11-40.jpg)](../assets/stills/ep40/11-40.jpg)|[第 40 集](https://tubitv.com/tv-shows/556904/s01-e40-ally-of-the-moon) **11:40** · M40-13<br>**右侧站姿**<br>灰黑披风、浅绿袍、深色束带和白色前幅。脚部出画|
-|[![月溪 转身全身](../assets/stills/ep40/11-57.jpg)](../assets/stills/ep40/11-57.jpg)|[第 40 集](https://tubitv.com/tv-shows/556904/s01-e40-ally-of-the-moon) **11:57** · M40-14<br>**转身全身**<br>左侧人物回头，发髻至鞋履入画，披风近地。远景斜向|
+|[![月溪 右侧站姿](../assets/stills/ep40/11-40.jpg)](../assets/stills/ep40/11-40.jpg)|[第 40 集](https://tubitv.com/tv-shows/556904/s01-e40-ally-of-the-moon) **11:40** · M40-13<br>**右侧站姿**<br>灰黑披风、浅绿袍、深色束带和白色前幅。脚部出画。黑发向后收至浅灰色圆形髻饰，鬓角呈折线。上臂浅绿袖外有窄边，肘前露棕红色镶边，下摆出画。|
+|[![月溪 转身全身](../assets/stills/ep40/11-57.jpg)](../assets/stills/ep40/11-57.jpg)|[第 40 集](https://tubitv.com/tv-shows/556904/s01-e40-ally-of-the-moon) **11:57** · M40-14<br>**转身全身**<br>左侧人物回头，发髻至鞋履入画，披风近地。远景斜向。画左披风垂至足旁，白色前幅盖在绿袍上，袍下可见浅灰束裤与深鞋。下方桌角挡住部分衣缘，不能分辨鞋面纹样。|
 
 ### 仲鞑
 
@@ -893,8 +893,8 @@ DVD020-C036 · DVD 封绘，出版色。动画设定画集 20 页，姬路展目
 
 |画面|出处与可见范围|
 |---|---|
-|[![仲鞑 正面特写](../assets/stills/ep40/13-47.jpg)](../assets/stills/ep40/13-47.jpg)|[第 40 集](https://tubitv.com/tv-shows/556904/s01-e40-ally-of-the-moon) **13:47** · M40-16<br>**正面特写**<br>金色高冠、浓眉与连鬓胡须。回忆画面，冠顶被截|
-|[![仲鞑 朝服远景](../assets/stills/ep40/13-49.jpg)](../assets/stills/ep40/13-49.jpg)|[第 40 集](https://tubitv.com/tv-shows/556904/s01-e40-ally-of-the-moon) **13:49** · M40-15<br>**朝服远景**<br>画面右上。冠至袍摆可见，伸臂宽袖，逆光回忆镜头不宜定色|
+|[![仲鞑 正面特写](../assets/stills/ep40/13-47.jpg)](../assets/stills/ep40/13-47.jpg)|[第 40 集](https://tubitv.com/tv-shows/556904/s01-e40-ally-of-the-moon) **13:47** · M40-16<br>**正面特写**<br>金色高冠、浓眉与连鬓胡须。回忆画面，冠顶被截。冠身正中有菱形线框，下接两条竖线。双眉内压，嘴角向下，胡须下缘及肩以下出画。|
+|[![仲鞑 朝服远景](../assets/stills/ep40/13-49.jpg)](../assets/stills/ep40/13-49.jpg)|[第 40 集](https://tubitv.com/tv-shows/556904/s01-e40-ally-of-the-moon) **13:49** · M40-15<br>**朝服远景**<br>画面右上。冠至袍摆可见，伸臂宽袖，逆光回忆镜头不宜定色。画左伸出的宽袖露深色内面，前幅有交叉金边，白褶下层触地，鞋被衣摆遮住。|
 
 ### 峰麟
 
