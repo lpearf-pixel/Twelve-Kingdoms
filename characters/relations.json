@@ -1164,5 +1164,16 @@
     "source": "TV 第42集 · Filmarks 分集简介（二手）",
     "url": "https://filmarks.com/animes/324/486",
     "evidence": "tv_synopsis"
+  },
+  {
+    "subject": "C001",
+    "object": "C057",
+    "subject_name": "中岛阳子",
+    "object_name": "达姐",
+    "relation": "得知被骗后举剑指向达姐",
+    "period": "TV 第4集，抵达旅店后。不能据此认定第3集已知其意图。",
+    "source": "TV 第4集 · Filmarks 分集简介（二手）",
+    "url": "https://filmarks.com/animes/324/486/episodes/11320",
+    "evidence": "tv_synopsis"
   }
 ]

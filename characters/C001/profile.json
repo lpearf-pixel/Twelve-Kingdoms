@@ -157,6 +157,18 @@
       "title": "第38集 · 三人左向侧面",
       "note": "左后方红发和深色立领，独立于初敕与冠服。仅有分集配图，不能核对鞋履或对话时间。",
       "frame_ids": []
+    },
+    {
+      "id": "day01",
+      "title": "蓬莱 · 第1集粉衣白尖领",
+      "note": "头顶与脚部裁切，单列常服线索，不补校服。",
+      "frame_ids": []
+    },
+    {
+      "id": "collar09",
+      "title": "第9集 · 束发灰立领",
+      "note": "与鼠形乐俊同框。腰下出画，未确认与第6集行旅装同套。",
+      "frame_ids": []
     }
   ],
   "frames": [
@@ -1177,6 +1189,17 @@
       "source": "TV 第38集 · Apple TV 日本分集简介",
       "url": "https://tv.apple.com/jp/episode/%E9%A2%A8%E3%81%AE%E4%B8%87%E9%87%8C-%E9%BB%8E%E6%98%8E%E3%81%AE%E7%A9%BA--%E5%8D%81%E4%BA%94%E7%AB%A0/umc.cmc.485bqut1zsuuwd32ygvu5ucfd?showId=umc.cmc.2dietkwrdddpedk32ar757bd5",
       "evidence": "tv_synopsis"
+    },
+    {
+      "subject": "C001",
+      "object": "C057",
+      "subject_name": "中岛阳子",
+      "object_name": "达姐",
+      "relation": "得知被骗后举剑指向达姐",
+      "period": "TV 第4集，抵达旅店后。不能据此认定第3集已知其意图。",
+      "source": "TV 第4集 · Filmarks 分集简介（二手）",
+      "url": "https://filmarks.com/animes/324/486/episodes/11320",
+      "evidence": "tv_synopsis"
     }
   ],
   "candidate_episodes": [
@@ -1224,7 +1247,7 @@
     44,
     45
   ],
-  "artbook_pages": "校服29、30ab，袍31，武装45，DVD 封绘 7，DVD 封绘 8，DVD 封绘 2，DVD 封绘 14，DVD 封绘 18，青阳之曲16、69（据展目，已核出版社缩图），黄昏卷封（青阳之曲26，已核出版社图），《青阳之曲》8页（月之影上卷封画已核，内页未验），总集篇封绘21（已核包装），总集篇封绘23（仅列名，位置未核）",
+  "artbook_pages": "校服29（全身与背面两态着彩），蚀前30a与蚀后30b表情各8态（30b有2态着彩），袍姿31（着彩全身，第6集线索），破损校服41，登校、睡衣与常服42，着物与围巾44，武装45（以上仅据展目），DVD 封绘 7，DVD 封绘 8，DVD 封绘 2，DVD 封绘 14，DVD 封绘 18，青阳之曲16、69（据展目，已核出版社缩图），黄昏卷封（青阳之曲26，已核出版社图），《青阳之曲》8页（月之影上卷封画已核，内页未验），总集篇封绘21（已核包装），总集篇封绘23（仅列名，位置未核）",
   "turnaround": "未核齐",
   "missing": "行旅装平视正侧与正背全身（UN06 仅侧面局部）、初敕朝服含鞋站姿与侧背",
   "production_ready": false,
@@ -1237,7 +1260,7 @@
       "image": "https://canvas-lb.tubitv.com/opts/a-4MqGNzmR_wfA==/077f3ab8-6005-42f9-ab2e-bdee8f5c0ee3/CIAFEOgCOgUxLjEuOQ==",
       "sha256": "645954f5bcecf52df8e2b7808e16aae9a4651eef0177951f3e645ca866fb3d48",
       "view": "正面偏转",
-      "variant": null,
+      "variant": "day01",
       "notes": "正面偏转，脚部出画。蓬莱，粉色上衣、白尖领，头顶裁切。不能据此补校服裙装。",
       "status": "已验图，时间码待核",
       "date": "2026-12-19",
@@ -1322,7 +1345,7 @@
       "image": "https://canvas-lb.tubitv.com/opts/ev6whMf2t4leTQ==/00592504-a793-4f2d-8bfc-d524d5a4d14e/CIAFEOgCOgUxLjEuOQ==",
       "sha256": "a578ec3ff7e83ac9036233549ddca490a46d35ce4e1c1063024177b8383d6d09",
       "view": "正面",
-      "variant": null,
+      "variant": "collar09",
       "notes": "正面，脚部出画。中间，红发高束，灰色立领，视线向前。腰下未见，整套服装待比对。",
       "status": "已验图，时间码待核",
       "date": "2026-12-19",
@@ -2036,6 +2059,12 @@
       "url": "https://tv.apple.com/jp/episode/%E6%9D%B1%E3%81%AE%E6%B5%B7%E7%A5%9E-%E8%A5%BF%E3%81%AE%E6%BB%84%E6%B5%B7--%E8%BB%A2%E7%AB%A0/umc.cmc.2z50uifhf34c13qcv7xzf9053?showId=umc.cmc.2dietkwrdddpedk32ar757bd5",
       "kind": "TV 转章",
       "notes": "阳子担忧自己也会因怀疑天而重蹈升纮覆辙。这是她的忧虑，不能据此把两人的行动等同。"
+    },
+    {
+      "source": "TV 第4集 · Filmarks 分集简介（二手）",
+      "url": "https://filmarks.com/animes/324/486/episodes/11320",
+      "kind": "知情时点",
+      "notes": "第4集到旅店后才得知达姐打算卖掉一行人。第3集杉本的戒备不能代替阳子的判断。"
     }
   ]
 }

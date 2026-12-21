@@ -7,8 +7,15 @@
   ],
   "group": "其他国家与使令",
   "role": "阳子早期旅途遇到的人物",
-  "focus": "旅装与随身物品",
-  "variants": [],
+  "focus": "包头巾、深紫领与全身旅装",
+  "variants": [
+    {
+      "id": "home03",
+      "title": "第3集 · 初遇",
+      "note": "左前包头巾，杉本从后抓住她。肩部受遮，脚部出画。",
+      "frame_ids": []
+    }
+  ],
   "frames": [],
   "colors": [],
   "publications": [],
@@ -23,6 +30,17 @@
       "source": "TV 03 · 分集配图，时间待核",
       "url": "https://tubitv.com/tv-shows/556867/s01-e03-shadow-of-the-moon-sea-of-the-shadow-pt-3",
       "evidence": "tv_preview"
+    },
+    {
+      "subject": "C001",
+      "object": "C057",
+      "subject_name": "中岛阳子",
+      "object_name": "达姐",
+      "relation": "得知被骗后举剑指向达姐",
+      "period": "TV 第4集，抵达旅店后。不能据此认定第3集已知其意图。",
+      "source": "TV 第4集 · Filmarks 分集简介（二手）",
+      "url": "https://filmarks.com/animes/324/486/episodes/11320",
+      "evidence": "tv_synopsis"
     }
   ],
   "candidate_episodes": [
@@ -42,7 +60,7 @@
       "image": "https://canvas-lb.tubitv.com/opts/1lNfjQEtj5s20A==/4c4e1934-73b0-41ad-846b-09beab57ea7a/CIAFEOgCOgUxLjEuOQ==",
       "sha256": "4537c1e4ff0b3e6860198185c0bfe560be700ae237e3f42404e80079fdabc65a",
       "view": "近正面",
-      "variant": null,
+      "variant": "home03",
       "notes": "近正面，脚部出画。左前，紫粉包头巾、深紫领、土黄外衣，肩头被杉本手臂遮挡。",
       "status": "已验图，时间码待核",
       "date": "2026-12-19",

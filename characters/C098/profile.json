@@ -1,0 +1,29 @@
+{
+  "schema": 1,
+  "id": "C098",
+  "name": "重朔",
+  "aliases": [],
+  "group": "其他国家与使令",
+  "role": "动画原案第40页列名的妖魔",
+  "focus": "头面、四肢与整体轮廓",
+  "variants": [],
+  "frames": [],
+  "colors": [],
+  "publications": [],
+  "relations": [],
+  "candidate_episodes": [
+    1
+  ],
+  "artbook_pages": "动画原案40（大阪展目52，四者合计六态，仅目录）",
+  "turnaround": "未核齐",
+  "missing": "首张可辨正片图与全身正侧背",
+  "production_ready": false,
+  "knowledge_notes": [
+    {
+      "source": "大阪展目录第52项 · 动画原案 P040",
+      "url": "https://yamadakawaraban.ninja-web.net/TVanimationTwelveKingdomsCharacterBlueprintList_osaka20240502.pdf#page=1",
+      "kind": "目录列名",
+      "notes": "与蠱雕、芥瑚、驃騎合计六态。第1集为整张设定的查找线索，个体形态、出场时间及从属关系待核。"
+    }
+  ]
+}
