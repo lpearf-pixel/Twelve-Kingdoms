@@ -1065,5 +1065,16 @@
     "source": "TV 第6集 · MyVideo 分集简介",
     "url": "https://www.myvideo.net.tw/details/0/328617",
     "evidence": "tv_synopsis"
+  },
+  {
+    "subject": "C001",
+    "object": "C003",
+    "subject_name": "中岛阳子",
+    "object_name": "乐俊",
+    "relation": "送乐俊回雁国",
+    "period": "TV 第40集，途中同访玄英宫，从六太处得知延王去向。",
+    "source": "TV 第40集 · MyVideo 分集简介",
+    "url": "https://www.myvideo.net.tw/details/amp/0/330245",
+    "evidence": "tv_synopsis"
   }
 ]

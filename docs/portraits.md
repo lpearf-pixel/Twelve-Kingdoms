@@ -1,5 +1,11 @@
 # 人物定装与造型参考
 
+## 乐俊人形同框
+
+[![乐俊人形](../assets/stills/ep40/04-14.jpg)](https://tubitv.com/tv-shows/556904/s01-e40-ally-of-the-moon)
+
+TV 第 40 集 04:14 · L4001 · 左起第二，身体斜向前，脸转向画面右侧，闭口平视。深灰短发向两侧分开，耳侧发梢外翘，灰绿交领露出白边，外袍蓝灰。桌沿遮腰，脚出画。 同图另见阳子 Y4001、朱衡 H4001、六太 R4002。[分集简介](https://www.myvideo.net.tw/details/amp/0/330245)仅佐证同行场景。四处取色只用于[乐俊](../characters/C003/)人形这一镜，鼠形毛色另列。
+
 ## 乐俊鼠形仰视
 
 [![乐俊鼠形](https://www.shinchosha.co.jp/12kokuki/img/log/20120803_1.png)](https://www.shinchosha.co.jp/12kokuki/log/24.html)

@@ -46,7 +46,7 @@
 
 先按人物找图。每张图都可点击放大，集号链接打开 Tubi 正片，时间按该版播放器读到秒，采集与读数有短暂时差，复查可前后找约 2 秒。部分画面裁去控件，只保留人物所在区域。图片权利归原权利人。
 
-**97 个角色档案中，32 个已有截图，56 个有候选集待截图，9 个先查出版资料。** 同框图按角色分别标注，66 个 JPG 对应 106 条图中人物记录。截到局部也会展示，完整三视图须同套衣装、站姿、头脚入画且方向可辨。
+**97 个角色档案中，32 个已有截图，56 个有候选集待截图，9 个先查出版资料。** 同框图按角色分别标注，66 个 JPG 对应 107 条图中人物记录。截到局部也会展示，完整三视图须同套衣装、站姿、头脚入画且方向可辨。
 
 候选集来自[第 1–13 集](https://www.mau2.com/anime/juunikokuki/casts)、[14–26 集](https://www.mau2.com/anime/juunikokuki/casts?page=2)、[27–39 集](https://www.mau2.com/anime/juunikokuki/casts?page=3)及[40–45 集](https://www.mau2.com/anime/juunikokuki/casts?page=4)的配音记录。仅用于找镜头，可能包含回顾或画外音。未列名也不能据此断言没有出镜。当前名单覆盖原图册人物并扩展到部分配角，仍可增加。
 
@@ -189,9 +189,10 @@ BOOK2R-C003 · 鼠形仰望阳子，圆耳、眼周深浅毛色分界、口鼻�
 
 |画面|出处与可见范围|
 |---|---|
+|[![乐俊 人形右向侧坐](../assets/stills/ep40/04-14.jpg)](../assets/stills/ep40/04-14.jpg)|[第 40 集](https://tubitv.com/tv-shows/556904/s01-e40-ally-of-the-moon) **04:14** · L4001<br>**人形右向侧坐**<br>左起第二，身体斜向前，脸转向画面右侧，闭口平视。深灰短发向两侧分开，耳侧发梢外翘，灰绿交领露出白边，外袍蓝灰。桌沿遮腰，脚出画。 [同访玄英宫的剧情依据](https://www.myvideo.net.tw/details/amp/0/330245)|
 |[![乐俊 鼠形斜背远景](../assets/stills/ep06/22-16.jpg)](../assets/stills/ep06/22-16.jpg)|[第 6 集](https://tubitv.com/tv-shows/556870/s01-e06-shadow-of-the-moon-sea-of-the-shadow-pt-6) **22:16** · R0602<br>**鼠形斜背远景**<br>左侧背着浅色包裹，腰带斜过背部。双脚可见，尾端出左边界。|
 |[![乐俊 鼠形正面全身](../assets/stills/ep06/21-34.jpg)](../assets/stills/ep06/21-34.jpg)|[第 6 集](https://tubitv.com/tv-shows/556870/s01-e06-shadow-of-the-moon-sea-of-the-shadow-pt-6) **21:34** · R0601<br>**鼠形正面全身**<br>左侧低头，颈巾、肩带、腹毛、脚爪和横伸的尾巴均可见。|
-|[![乐俊 鼠形仰头](../assets/stills/ep06/05-39.jpg)](../assets/stills/ep06/05-39.jpg)|[第 6 集](https://tubitv.com/tv-shows/556870/s01-e06-shadow-of-the-moon-sea-of-the-shadow-pt-6) **05:39** · TV06-07<br>**鼠形仰头**<br>灰色背毛、米白口鼻和粉灰耳内，右耳外缘出画。人形另查|
+|[![乐俊 鼠形仰头](../assets/stills/ep06/05-39.jpg)](../assets/stills/ep06/05-39.jpg)|[第 6 集](https://tubitv.com/tv-shows/556870/s01-e06-shadow-of-the-moon-sea-of-the-shadow-pt-6) **05:39** · TV06-07<br>**鼠形仰头**<br>灰色背毛、米白口鼻和粉灰耳内，右耳外缘出画。|
 
 ### 大木铃
 

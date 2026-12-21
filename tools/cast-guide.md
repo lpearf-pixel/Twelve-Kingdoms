@@ -1,5 +1,7 @@
 # 人物档案库
 
+[乐俊人形同框](../docs/portraits.md#乐俊人形同框) · 第 40 集 04:14 补注 L4001。用 `--variant human` 查看人形坐姿和四处取色，`--variant rat` 单查鼠形。
+
 [总集篇三张封绘](../docs/portraits.md#动画-dvd-封绘) · 仅标注可辨位置。另见[乐俊鼠形仰视](../docs/portraits.md#乐俊鼠形仰视)和[苍猿第6集夜谈线索](../docs/stills.md#苍猿)。
 
 [泰麒年龄对照](../docs/portraits.md#泰麒年龄对照) · `age10` 与 `age11_17` 分查黑白出版图。[项梁](../docs/stills.md#项梁)与[耶利](../docs/stills.md#耶利)只核到插画目录。

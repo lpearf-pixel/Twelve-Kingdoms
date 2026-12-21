@@ -1,5 +1,7 @@
 # 十二国记｜原著与动画补完研究
 
+[乐俊人形同框](docs/portraits.md#乐俊人形同框) · 第 40 集 04:14 补注 L4001。用 `--variant human` 查看人形坐姿和四处取色，`--variant rat` 单查鼠形。
+
 [总集篇三张封绘](docs/portraits.md#动画-dvd-封绘) · 仅标注可辨位置。另见[乐俊鼠形仰视](docs/portraits.md#乐俊鼠形仰视)和[苍猿第6集夜谈线索](docs/stills.md#苍猿)。
 
 [泰麒年龄对照](docs/portraits.md#泰麒年龄对照) · `age10` 与 `age11_17` 分查黑白出版图。[项梁](docs/stills.md#项梁)与[耶利](docs/stills.md#耶利)只核到插画目录。
@@ -104,7 +106,7 @@
 
 [景麒](characters/C002/) · [乐俊](characters/C003/) · [铃](characters/C004/) · [祥琼](characters/C005/) · [泰麒](characters/C021/) · [骁宗](characters/C022/) · [李斋](characters/C023/) · [尚隆](characters/C030/) · [六太](characters/C031/)
 
-[姓名查询](characters/index.json) · [关系表](characters/relations.json) · [单人数据示例](characters/C001/profile.json)。个人页包含同框补注和新增取色，[66 张正片截图、106 条人物标注](docs/stills.md)与[196 个实测取色点](docs/character-assets.md)分开计数。
+[姓名查询](characters/index.json) · [关系表](characters/relations.json) · [单人数据示例](characters/C001/profile.json)。个人页包含同框补注和新增取色，[66 张正片截图、107 条人物标注](docs/stills.md)与[200 个实测取色点](docs/character-assets.md)分开计数。
 
 |[渡边老师](characters/C053/) · 01 集 10:36|[天犬](characters/C052/)与更夜 · 41 集 09:16|
 |---|---|

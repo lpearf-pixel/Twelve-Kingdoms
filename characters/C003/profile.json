@@ -22,8 +22,10 @@
     {
       "id": "human",
       "title": "人形",
-      "note": "人形身高待核。",
-      "frame_ids": []
+      "note": "玄英宫随阳子入座，桌沿遮腰、脚出画。不可据坐姿推算身高。",
+      "frame_ids": [
+        "L4001"
+      ]
     }
   ],
   "frames": [
@@ -33,7 +35,7 @@
       "time": "05:39",
       "source": "https://tubitv.com/tv-shows/556870/s01-e06-shadow-of-the-moon-sea-of-the-shadow-pt-6",
       "view": "鼠形仰头",
-      "notes": "灰色背毛、米白口鼻和粉灰耳内，右耳外缘出画。人形另查",
+      "notes": "灰色背毛、米白口鼻和粉灰耳内，右耳外缘出画。",
       "variant": "rat",
       "path": "assets/stills/ep06/05-39.jpg",
       "url": "https://raw.githubusercontent.com/lpearf-pixel/Twelve-Kingdoms/main/assets/stills/ep06/05-39.jpg",
@@ -62,6 +64,18 @@
       "path": "assets/stills/ep06/22-16.jpg",
       "url": "https://raw.githubusercontent.com/lpearf-pixel/Twelve-Kingdoms/main/assets/stills/ep06/22-16.jpg",
       "sha256": "032fe47ba48f5d88f7d17b5c6fe815fe55c55dd6c0d5eb791f573e829a166162"
+    },
+    {
+      "id": "L4001",
+      "episode": 40,
+      "time": "04:14",
+      "source": "https://tubitv.com/tv-shows/556904/s01-e40-ally-of-the-moon",
+      "view": "人形右向侧坐",
+      "notes": "左起第二，身体斜向前，脸转向画面右侧，闭口平视。深灰短发向两侧分开，耳侧发梢外翘，灰绿交领露出白边，外袍蓝灰。桌沿遮腰，脚出画。",
+      "variant": "human",
+      "path": "assets/stills/ep40/04-14.jpg",
+      "url": "https://raw.githubusercontent.com/lpearf-pixel/Twelve-Kingdoms/main/assets/stills/ep40/04-14.jpg",
+      "sha256": "6a07d01ffafd3eb2effe7749942e66a6d0db7b59a38d331470d6957f9cdbb768"
     }
   ],
   "colors": [
@@ -82,6 +96,42 @@
         169
       ],
       "frame": "TV06-07"
+    },
+    {
+      "part": "人形发亮部",
+      "hex": "#929192",
+      "xy": [
+        122,
+        158
+      ],
+      "frame": "L4001"
+    },
+    {
+      "part": "人形颊部",
+      "hex": "#D4A797",
+      "xy": [
+        140,
+        198
+      ],
+      "frame": "L4001"
+    },
+    {
+      "part": "人形交领",
+      "hex": "#8FA184",
+      "xy": [
+        130,
+        231
+      ],
+      "frame": "L4001"
+    },
+    {
+      "part": "人形外袍",
+      "hex": "#61687A",
+      "xy": [
+        164,
+        302
+      ],
+      "frame": "L4001"
     }
   ],
   "publications": [
@@ -215,6 +265,17 @@
       "source": "TV 第6集 · MyVideo 分集简介",
       "url": "https://www.myvideo.net.tw/details/0/328617",
       "evidence": "tv_synopsis"
+    },
+    {
+      "subject": "C001",
+      "object": "C003",
+      "subject_name": "中岛阳子",
+      "object_name": "乐俊",
+      "relation": "送乐俊回雁国",
+      "period": "TV 第40集，途中同访玄英宫，从六太处得知延王去向。",
+      "source": "TV 第40集 · MyVideo 分集简介",
+      "url": "https://www.myvideo.net.tw/details/amp/0/330245",
+      "evidence": "tv_synopsis"
     }
   ],
   "candidate_episodes": [
@@ -241,7 +302,7 @@
   ],
   "artbook_pages": "鼠形50、51，人形52，DVD 封绘 8，总集篇封绘21（仅列名，位置未核），总集篇封绘23（仅列名，位置未核）",
   "turnaround": "未核齐",
-  "missing": "同装全身正侧背核验",
+  "missing": "人形含鞋站姿、同装正侧背，鼠形严格侧背",
   "production_ready": false,
   "episode_images": [
     {
