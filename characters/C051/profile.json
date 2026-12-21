@@ -6,7 +6,14 @@
   "group": "其他国家与使令",
   "role": "景麒的女怪",
   "focus": "兽形与面部",
-  "variants": [],
+  "variants": [
+    {
+      "id": "crossing02",
+      "title": "第2集 · 渡海途中",
+      "note": "只见翎羽与颊纹，缺翼端、下身和时间码。",
+      "frame_ids": []
+    }
+  ],
   "frames": [],
   "colors": [],
   "publications": [],
@@ -29,7 +36,7 @@
   ],
   "artbook_pages": "40，风之万里下封底，青阳之曲19（仅展目）",
   "turnaround": "未核齐",
-  "missing": "首张带时间码正片图、全身与形态",
+  "missing": "渡海配图缺翼端、下身，待带时间码正片与完整形态",
   "production_ready": false,
   "episode_images": [
     {
@@ -40,7 +47,7 @@
       "image": "https://cs1.animestore.docomo.ne.jp/anime/1/12/96/dYyHew/002/efqVzA/11296002_1_6.png?1427216400000",
       "sha256": "4dc8645d3e027383186f86fac33bc086dab9b855fc0857a5c534ba254d762e8c",
       "view": "左向斜面",
-      "variant": null,
+      "variant": "crossing02",
       "notes": "左向斜面，足部未完整显示。右前白羽环身，额侧翎羽、紫色颊纹和眼妆可见，翼端、下身出画。",
       "status": "已验图，时间码待核",
       "date": "2026-12-19",
@@ -53,6 +60,14 @@
         117
       ],
       "supplemental_view": false
+    }
+  ],
+  "knowledge_notes": [
+    {
+      "source": "第1、2集配音表",
+      "url": "https://www.mau2.com/anime/juunikokuki/casts",
+      "kind": "TV 配音定位",
+      "notes": "芥瑚 · 進藤尚美，第1、2集。第2集分集图仅作渡海造型参考，配音不能确定出镜时间。"
     }
   ]
 }

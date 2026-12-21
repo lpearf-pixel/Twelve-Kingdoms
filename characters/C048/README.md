@@ -24,6 +24,8 @@
 
 - [尹洒](../C080/) → [塙麟](../C048/)　待核 · 塙麟的女怪 · 巧国篇，图中时期及知情范围未核　[二手人物条目，待核原文与正片](https://renote.net/articles/9630/page/9)
 
+- [中岛阳子](../C001/) → [塙麟](../C048/)　在塙王下令后出面制止 · TV 第13集，塙麟劝谏后受命杀阳子。简介只说明阳子介入，未证明塙麟已经动手。　[TV 第13集 · Hulu 日本分集简介](https://www.hulu.jp/watch/60740296)
+
 ## [分集配图](../../docs/episode-images.md) · 平台外链，时间码待核
 
 [![dアニメストア 第 5 集 · DA05-C048](https://cs1.animestore.docomo.ne.jp/anime/1/12/96/dYyHew/005/mtquUg/11296005_1_6.png?1427216400000)](https://animestore.docomo.ne.jp/animestore/cd_pc?partId=11296005)

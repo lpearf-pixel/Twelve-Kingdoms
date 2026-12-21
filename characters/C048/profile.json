@@ -67,6 +67,17 @@
       "source": "二手人物条目，待核原文与正片",
       "url": "https://renote.net/articles/9630/page/9",
       "evidence": "provisional"
+    },
+    {
+      "subject": "C001",
+      "object": "C048",
+      "subject_name": "中岛阳子",
+      "object_name": "塙麟",
+      "relation": "在塙王下令后出面制止",
+      "period": "TV 第13集，塙麟劝谏后受命杀阳子。简介只说明阳子介入，未证明塙麟已经动手。",
+      "source": "TV 第13集 · Hulu 日本分集简介",
+      "url": "https://www.hulu.jp/watch/60740296",
+      "evidence": "tv_synopsis"
     }
   ],
   "candidate_episodes": [

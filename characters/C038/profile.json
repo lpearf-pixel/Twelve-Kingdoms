@@ -17,6 +17,24 @@
         "TV01-03",
         "TV01-05"
       ]
+    },
+    {
+      "id": "uniform",
+      "title": "第2至3集 · 水手服",
+      "note": "短发、水手领和袖口白线。第1集雨夜色样另查 ep01_rain。",
+      "frame_ids": []
+    },
+    {
+      "id": "collar09",
+      "title": "第9集 · 红褐衣领",
+      "note": "俯拍与回首分图，不能由领口补足下装。",
+      "frame_ids": []
+    },
+    {
+      "id": "overlap12",
+      "title": "第12集 · 持剑与侧脸",
+      "note": "持剑同框和侧脸分列。高领仅在侧脸图露出，不能据此认定与第9集整套同装。",
+      "frame_ids": []
     }
   ],
   "frames": [
@@ -72,6 +90,24 @@
         75
       ],
       "frame": "TV01-05"
+    },
+    {
+      "part": "雨夜鞋面",
+      "hex": "#2F2F2D",
+      "xy": [
+        139,
+        244
+      ],
+      "frame": "TV01-03"
+    },
+    {
+      "part": "雨夜袖部",
+      "hex": "#373737",
+      "xy": [
+        162,
+        140
+      ],
+      "frame": "TV01-03"
     }
   ],
   "publications": [
@@ -162,7 +198,7 @@
   ],
   "artbook_pages": "38，DVD 封绘 7，总集篇封绘21（仅列名，位置未核）",
   "turnaround": "未核齐",
-  "missing": "同装全身正侧背核验",
+  "missing": "第2至3集水手服、第9集红褐领及第12集持剑装各缺含鞋正侧背",
   "production_ready": false,
   "episode_images": [
     {
@@ -173,7 +209,7 @@
       "image": "https://canvas-lb.tubitv.com/opts/RJUMjh72BRnE9w==/6ed9c4dc-9d79-4426-a38a-a79c287e0447/CIAFEOgCOgUxLjEuOQ==",
       "sha256": "ddf21830a9464bf55df5fdf161b0092fe8e729075ddf539c53bede6ada9a5877",
       "view": "斜正面",
-      "variant": null,
+      "variant": "uniform",
       "notes": "斜正面，脚部出画。校服，黑短发、深色水手领和浅色双线，视线向侧下方。",
       "status": "已验图，时间码待核",
       "date": "2026-12-19",
@@ -189,7 +225,7 @@
       "image": "https://canvas-lb.tubitv.com/opts/1lNfjQEtj5s20A==/4c4e1934-73b0-41ad-846b-09beab57ea7a/CIAFEOgCOgUxLjEuOQ==",
       "sha256": "4537c1e4ff0b3e6860198185c0bfe560be700ae237e3f42404e80079fdabc65a",
       "view": "斜正面",
-      "variant": null,
+      "variant": "uniform",
       "notes": "斜正面，脚部出画。右后，短发外翻，皱眉，从背后抓住达姐，校服袖口有白线。",
       "status": "已验图，时间码待核",
       "date": "2026-12-19",
@@ -205,7 +241,7 @@
       "image": "https://cs1.animestore.docomo.ne.jp/anime/1/12/96/dYyHew/009/CDUbeg/11296009_1_6.png?1427216400000",
       "sha256": "4fab2afde988b027977840ccfed4b7e0383cc69df102819665b8508fe2d33f3d",
       "view": "俯拍近正面",
-      "variant": null,
+      "variant": "collar09",
       "notes": "俯拍近正面，足部未完整显示。黑短发，暗红衣襟，手收在胸口。与蓬莱水手服分开。",
       "status": "已验图，时间码待核",
       "date": "2026-12-19",
@@ -227,7 +263,7 @@
       "image": "https://cs1.animestore.docomo.ne.jp/anime/1/12/96/dYyHew/012/24o3Pg/11296012_1_6.png?1427216400000",
       "sha256": "a42c21d284dd14616464a54bc50ea70a9092bbeb3818c6274dcbd0098df08b70",
       "view": "右向斜面",
-      "variant": null,
+      "variant": "overlap12",
       "notes": "右向斜面，足部未完整显示。前景短发，俯身持剑，手腕与衣袖可辨，下身被裁。",
       "status": "已验图，时间码待核",
       "date": "2026-12-19",
@@ -249,7 +285,7 @@
       "image": "https://imgc.nxtv.jp/img/info/eps/00004/ED00004745.png?p=W700&q=L&f=webp",
       "sha256": "11f231470450dce68109723780abacf70abf97d047267ba79016536bca840b92",
       "view": "左向斜面",
-      "variant": null,
+      "variant": "collar09",
       "notes": "左向斜面。右侧短黑发，眉头收紧，回首露红褐高领和肩带。左缘另有人物，腰脚出画。",
       "status": "已验图，时间码待核",
       "date": "2026-12-20",
@@ -278,7 +314,7 @@
       "image": "https://imgc.nxtv.jp/img/info/eps/00004/ED00004748.png?f=jpg&q=H&p=W320",
       "sha256": "0929267aa7244e40eb77ef6777f407e8091aad82c36826efa3a87ddbcb069dc5",
       "view": "左向侧脸",
-      "variant": null,
+      "variant": "overlap12",
       "notes": "左向侧脸。短黑发贴颊，侧目，唇微张，褐色高领只露一角，肩以下及脚出画。",
       "status": "已验图，时间码待核",
       "date": "2026-12-21",

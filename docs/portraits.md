@@ -1,5 +1,11 @@
 # 人物定装与造型参考
 
+## 雨夜三人同框
+
+[![杉本、浅野、阳子](../assets/stills/ep01/18-13.jpg)](https://tubitv.com/tv-shows/556865/s01-e01-shadow-of-the-moon-sea-of-the-shadow-pt-1)
+
+第 1 集 18:13 · 画左[杉本](../characters/C038/)俯身撑膝（TV01-03），中间浅野坐地（TV01-04），右缘[阳子](../characters/C001/)俯身（Y0107）。深色鞋面属于杉本，浅色鞋尖属于浅野。阳子鞋未入画。四个新增色样仅记录本镜雨夜光线。
+
 ## 六太的领口与额链
 
 [![六太 R4001](../assets/stills/ep40/04-23.jpg)](https://tubitv.com/tv-shows/556904/s01-e40-ally-of-the-moon)

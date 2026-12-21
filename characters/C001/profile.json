@@ -23,7 +23,8 @@
         "Y0103",
         "Y0104",
         "Y0105",
-        "Y0106"
+        "Y0106",
+        "Y0107"
       ]
     },
     {
@@ -132,6 +133,24 @@
       "title": "出版 · 月之影上卷持剑",
       "note": "仅限新潮文库上卷封画。屈腿腾空，鞋履可见，不能向 TV 行旅或朝服移用。",
       "frame_ids": []
+    },
+    {
+      "id": "crossing02",
+      "title": "第2集 · 渡海途中",
+      "note": "水手领线可见，身体被芥瑚的羽翼遮挡。与蓬莱校内和渡海后换装分查。",
+      "frame_ids": []
+    },
+    {
+      "id": "overlap12",
+      "title": "第12集 · 与杉本同框",
+      "note": "只见斜背束发与部分肩背，不能补行旅装平视背面。",
+      "frame_ids": []
+    },
+    {
+      "id": "outdoor39",
+      "title": "第39集 · 户外高领",
+      "note": "灰绿高领与深色衣缘。不能归入初敕礼服、骑乘武装或第40集冠服。",
+      "frame_ids": []
     }
   ],
   "frames": [
@@ -206,6 +225,18 @@
       "path": "assets/stills/ep01/12-49.jpg",
       "url": "https://raw.githubusercontent.com/lpearf-pixel/Twelve-Kingdoms/main/assets/stills/ep01/12-49.jpg",
       "sha256": "1a5a3f83471b7faf2ed9020ef74267d3c000d9d8f0f1f3feef66800750188285"
+    },
+    {
+      "id": "Y0107",
+      "episode": 1,
+      "time": "18:13",
+      "source": "https://tubitv.com/tv-shows/556865/s01-e01-shadow-of-the-moon-sea-of-the-shadow-pt-1",
+      "view": "雨夜俯身局部",
+      "notes": "画面最右，棕红长发向前垂，脸朝左下，一手撑地。身体被右边缘截断，鞋未见。不可据此定站姿比例或日光发色。",
+      "variant": "school",
+      "path": "assets/stills/ep01/18-13.jpg",
+      "url": "https://raw.githubusercontent.com/lpearf-pixel/Twelve-Kingdoms/main/assets/stills/ep01/18-13.jpg",
+      "sha256": "91b8b8bf5313d10807f9230b0415aae2967154d5d77475bb10914e69e3e47c1e"
     },
     {
       "id": "Y0101",
@@ -652,6 +683,15 @@
         78
       ],
       "frame": "Y0603"
+    },
+    {
+      "part": "雨夜垂发",
+      "hex": "#4D372E",
+      "xy": [
+        345,
+        207
+      ],
+      "frame": "Y0107"
     }
   ],
   "publications": [
@@ -1109,6 +1149,17 @@
       "source": "TV 第40集 · MyVideo 分集简介",
       "url": "https://www.myvideo.net.tw/details/amp/0/330245",
       "evidence": "tv_synopsis"
+    },
+    {
+      "subject": "C001",
+      "object": "C048",
+      "subject_name": "中岛阳子",
+      "object_name": "塙麟",
+      "relation": "在塙王下令后出面制止",
+      "period": "TV 第13集，塙麟劝谏后受命杀阳子。简介只说明阳子介入，未证明塙麟已经动手。",
+      "source": "TV 第13集 · Hulu 日本分集简介",
+      "url": "https://www.hulu.jp/watch/60740296",
+      "evidence": "tv_synopsis"
     }
   ],
   "candidate_episodes": [
@@ -1334,7 +1385,7 @@
       "image": "https://canvas-lb.tubitv.com/opts/bLIK1C4Yfr6nqw==/6a32b92d-8a95-4456-a521-7fea0d3d8537/CIAFEOgCOgUxLjEuOQ==",
       "sha256": "7bbdb97c9ede4ebd59ed5c6acdb608292a99cb0f0dab0e01b7b5311331599baa",
       "view": "斜正面",
-      "variant": null,
+      "variant": "outdoor39",
       "notes": "斜正面，脚部出画。庆国户外，红色高马尾、灰绿高领和深色衣缘。与宣读初敕的礼服分开。",
       "status": "已验图，时间码待核",
       "date": "2026-12-19",
@@ -1372,7 +1423,7 @@
       "image": "https://cs1.animestore.docomo.ne.jp/anime/1/12/96/dYyHew/002/efqVzA/11296002_1_6.png?1427216400000",
       "sha256": "4dc8645d3e027383186f86fac33bc086dab9b855fc0857a5c534ba254d762e8c",
       "view": "左向斜面",
-      "variant": null,
+      "variant": "crossing02",
       "notes": "左向斜面，足部未完整显示。左侧棕红长发，水手服领线露出，身体被羽翼遮挡。渡海途中。",
       "status": "已验图，时间码待核",
       "date": "2026-12-19",
@@ -1504,7 +1555,7 @@
       "image": "https://cs1.animestore.docomo.ne.jp/anime/1/12/96/dYyHew/012/24o3Pg/11296012_1_6.png?1427216400000",
       "sha256": "a42c21d284dd14616464a54bc50ea70a9092bbeb3818c6274dcbd0098df08b70",
       "view": "斜背",
-      "variant": null,
+      "variant": "overlap12",
       "notes": "斜背，足部未完整显示。后方红发高束，肩背与杉本重叠。不能算行旅装背面全身。",
       "status": "已验图，时间码待核",
       "date": "2026-12-19",
