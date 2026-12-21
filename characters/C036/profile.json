@@ -6,8 +6,8 @@
     "元斡由"
   ],
   "group": "雁国",
-  "role": "元州人物",
-  "focus": "官服与冠饰",
+  "role": "元魁之子，元州之乱时扣留六太",
+  "focus": "向六太陈述主张时的官服与冠饰",
   "variants": [
     {
       "id": "yuan",
@@ -117,6 +117,17 @@
       "period": "TV 第43集回述，发生在尚隆即位前。与后来扣留六太的事件分开。",
       "source": "TV 第43集 · d动画商城剧情简介",
       "url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=11296&partId=11296043",
+      "evidence": "tv_synopsis"
+    },
+    {
+      "subject": "C036",
+      "object": "C031",
+      "subject_name": "斡由",
+      "object_name": "六太",
+      "relation": "向六太提出由官员接掌王的全部权力",
+      "period": "TV 第42集，元州囚禁期间。六太是听者，不能把斡由的主张当作六太的意见或已实施的政令。",
+      "source": "TV 第42集 · Filmarks 分集简介（二手）",
+      "url": "https://filmarks.com/animes/324/486",
       "evidence": "tv_synopsis"
     }
   ],

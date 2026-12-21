@@ -8,7 +8,7 @@
 
 ![第 41 集 03:49 · 偏正面全身](../../assets/stills/ep41/03-49.jpg)
 
-[第 41 集 03:49 · 偏正面全身](https://tubitv.com/tv-shows/556905/s01-e41-sea-god-of-the-east-azure-sea-of-the-west-pt-1) · TV41-19 · present　右侧抱臂，赭黄披肩、深蓝护甲、护腿和靴子均可见。远景
+[第 41 集 03:49 · 偏正面全身](https://tubitv.com/tv-shows/556905/s01-e41-sea-god-of-the-east-azure-sea-of-the-west-pt-1) · TV41-19 · present　右侧抱臂，头转向画左。赭黄披肩下是深蓝灰护甲，腰下深色衣片呈梯形，下接灰绿分片与浅色横带。双腿分立，护腿与靴均在画内。远景只能核轮廓。
 
 ## 剧情阶段与造型判断（含剧透）
 

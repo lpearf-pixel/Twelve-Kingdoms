@@ -8,7 +8,7 @@
 
 ![第 41 集 03:49 · 右向站姿](../../assets/stills/ep41/03-49.jpg)
 
-[第 41 集 03:49 · 右向站姿](https://tubitv.com/tv-shows/556905/s01-e41-sea-god-of-the-east-azure-sea-of-the-west-pt-1) · TV41-18 · present　中间灰紫外袍、浅绿内层与白褶下摆，鞋被衣摆挡住
+[第 41 集 03:49 · 右向站姿](https://tubitv.com/tv-shows/556905/s01-e41-sea-god-of-the-east-azure-sea-of-the-west-pt-1) · TV41-18 · present　中间向右站立，灰紫袖下露深色衣片，浅绿层沿前缘下垂，在白褶上方形成横边。衣摆遮足，右下深色小块不足以确定鞋型。
 
 ## 剧情阶段与造型判断（含剧透）
 

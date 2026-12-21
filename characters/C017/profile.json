@@ -48,7 +48,7 @@
       "time": "18:47",
       "source": "https://tubitv.com/tv-shows/556892/s01-e28-a-great-distance-in-the-wind-the-sky-at-dawn-pt-6",
       "view": "偏正面站姿",
-      "notes": "冠至粉紫裙下缘。金色腰结与双环垂带清楚，鞋被前景挡住。张口，头向画右偏转。中央金饰下垂绿珠，腰结两侧各有一枚圆环接棕色垂带。",
+      "notes": "发髻贴上缘，粉紫裙下仅露一窄段浅色褶层。前景遮住左右部分衣摆，画面下缘截断长裙，双脚出画。张口，头向画右偏转。中央金饰下垂绿珠，腰结两侧各有一枚圆环接棕色垂带。",
       "variant": "court",
       "path": "assets/stills/ep28/18-47.jpg",
       "url": "https://raw.githubusercontent.com/lpearf-pixel/Twelve-Kingdoms/main/assets/stills/ep28/18-47.jpg",
@@ -472,6 +472,15 @@
         74
       ],
       "frame": "Z2801"
+    },
+    {
+      "part": "宫装下层窄边",
+      "hex": "#A4A2A3",
+      "xy": [
+        250,
+        515
+      ],
+      "frame": "Z2805"
     }
   ],
   "publications": [

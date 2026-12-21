@@ -1153,5 +1153,16 @@
     "source": "TV 第19集 · Bangumi 分集梗概（二手）",
     "url": "https://bgm.tv/ep/8872",
     "evidence": "tv_synopsis"
+  },
+  {
+    "subject": "C036",
+    "object": "C031",
+    "subject_name": "斡由",
+    "object_name": "六太",
+    "relation": "向六太提出由官员接掌王的全部权力",
+    "period": "TV 第42集，元州囚禁期间。六太是听者，不能把斡由的主张当作六太的意见或已实施的政令。",
+    "source": "TV 第42集 · Filmarks 分集简介（二手）",
+    "url": "https://filmarks.com/animes/324/486",
+    "evidence": "tv_synopsis"
   }
 ]

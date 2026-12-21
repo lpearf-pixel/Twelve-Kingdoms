@@ -421,7 +421,7 @@ BOOK2R-C003 · 鼠形仰望阳子，圆耳、眼周深浅毛色分界、口鼻�
 |[![珠晶 左向托腮](../assets/stills/ep27/04-40.jpg)](../assets/stills/ep27/04-40.jpg)|[第 27 集](https://tubitv.com/tv-shows/556891/s01-e27-a-great-distance-in-the-wind-the-sky-at-dawn-pt-5) **04:40** · Z2703<br>**左向托腮**<br>右侧坐姿。看发髻、耳坠、白袖口和胸前绿坠|
 |[![珠晶 近正面抬手](../assets/stills/ep28/17-49.jpg)](../assets/stills/ep28/17-49.jpg)|[第 28 集](https://tubitv.com/tv-shows/556892/s01-e28-a-great-distance-in-the-wind-the-sky-at-dawn-pt-6) **17:49** · Z2801<br>**近正面抬手**<br>左侧冠饰、额发和颈圈可见，裁至领口。眉峰向内下压，口微张，画左手指伸至鬓发旁。冠中央有深色圆点，额前一束发向下弯成环。鞋出画。|
 |[![珠晶 背面站姿](../assets/stills/ep28/18-40-shushou.jpg)](../assets/stills/ep28/18-40-shushou.jpg)|[第 28 集](https://tubitv.com/tv-shows/556892/s01-e28-a-great-distance-in-the-wind-the-sky-at-dawn-pt-6) **18:40** · Z2806<br>**背面站姿**<br>深灰背片镶白边，红色肩穗下接浅黄绿袖。腰后两对细带穿金环，头顶和脚出画|
-|[![珠晶 偏正面站姿](../assets/stills/ep28/18-47.jpg)](../assets/stills/ep28/18-47.jpg)|[第 28 集](https://tubitv.com/tv-shows/556892/s01-e28-a-great-distance-in-the-wind-the-sky-at-dawn-pt-6) **18:47** · Z2805<br>**偏正面站姿**<br>冠至粉紫裙下缘。金色腰结与双环垂带清楚，鞋被前景挡住。张口，头向画右偏转。中央金饰下垂绿珠，腰结两侧各有一枚圆环接棕色垂带。|
+|[![珠晶 偏正面站姿](../assets/stills/ep28/18-47.jpg)](../assets/stills/ep28/18-47.jpg)|[第 28 集](https://tubitv.com/tv-shows/556892/s01-e28-a-great-distance-in-the-wind-the-sky-at-dawn-pt-6) **18:47** · Z2805<br>**偏正面站姿**<br>发髻贴上缘，粉紫裙下仅露一窄段浅色褶层。前景遮住左右部分衣摆，画面下缘截断长裙，双脚出画。张口，头向画右偏转。中央金饰下垂绿珠，腰结两侧各有一枚圆环接棕色垂带。|
 
 ### 供麒
 
@@ -718,7 +718,7 @@ BOOK10V4-C029 · 白銀の墟 玄の月（四） · 出版色。向画面右侧�
 |画面|出处与可见范围|
 |---|---|
 |[![朱衡 近正面站姿](../assets/stills/ep40/04-14.jpg)](../assets/stills/ep40/04-14.jpg)|[第 40 集](https://tubitv.com/tv-shows/556904/s01-e40-ally-of-the-moon) **04:14** · H4001<br>**近正面站姿**<br>右侧高冠白巾，紫灰宽袍配青色斜襟、黄色菱纹前片。桌沿横过下身，鞋不完整。|
-|[![朱衡 侧后站姿](../assets/stills/ep41/03-49.jpg)](../assets/stills/ep41/03-49.jpg)|[第 41 集](https://tubitv.com/tv-shows/556905/s01-e41-sea-god-of-the-east-azure-sea-of-the-west-pt-1) **03:49** · TV41-17<br>**侧后站姿**<br>最左高冠白巾，紫灰外袍，椅背遮住部分下摆|
+|[![朱衡 侧后站姿](../assets/stills/ep41/03-49.jpg)](../assets/stills/ep41/03-49.jpg)|[第 41 集](https://tubitv.com/tv-shows/556905/s01-e41-sea-god-of-the-east-azure-sea-of-the-west-pt-1) **03:49** · TV41-17<br>**侧后站姿**<br>最左侧后站姿，高冠下白巾垂至肩。紫灰宽袖下露深色衣片，近下摆处有浅绿横边和白褶。椅背遮住部分下摆，鞋形不清。|
 |[![朱衡 右向侧脸](../assets/stills/ep41/06-16.jpg)](../assets/stills/ep41/06-16.jpg)|[第 41 集](https://tubitv.com/tv-shows/556905/s01-e41-sea-god-of-the-east-azure-sea-of-the-west-pt-1) **06:16** · TV41-20<br>**右向侧脸**<br>左侧高黑冠配白色垂巾，与帷湍的低冠对照。闭眼、唇合，白巾在耳侧折向肩后，胸以下出画。|
 |[![朱衡 近正面](../assets/stills/ep41/21-16.jpg)](../assets/stills/ep41/21-16.jpg)|[第 41 集](https://tubitv.com/tv-shows/556905/s01-e41-sea-god-of-the-east-azure-sea-of-the-west-pt-1) **21:16** · TV41-29<br>**近正面**<br>右起第二，白巾垂至肩，暗色腰封。高冠下两条白巾夹脸，画右衣袖受帷湍遮挡，脚出画。|
 
@@ -729,7 +729,7 @@ BOOK10V4-C029 · 白銀の墟 玄の月（四） · 出版色。向画面右侧�
 
 |画面|出处与可见范围|
 |---|---|
-|[![帷湍 右向站姿](../assets/stills/ep41/03-49.jpg)](../assets/stills/ep41/03-49.jpg)|[第 41 集](https://tubitv.com/tv-shows/556905/s01-e41-sea-god-of-the-east-azure-sea-of-the-west-pt-1) **03:49** · TV41-18<br>**右向站姿**<br>中间灰紫外袍、浅绿内层与白褶下摆，鞋被衣摆挡住|
+|[![帷湍 右向站姿](../assets/stills/ep41/03-49.jpg)](../assets/stills/ep41/03-49.jpg)|[第 41 集](https://tubitv.com/tv-shows/556905/s01-e41-sea-god-of-the-east-azure-sea-of-the-west-pt-1) **03:49** · TV41-18<br>**右向站姿**<br>中间向右站立，灰紫袖下露深色衣片，浅绿层沿前缘下垂，在白褶上方形成横边。衣摆遮足，右下深色小块不足以确定鞋型。|
 |[![帷湍 右向侧脸](../assets/stills/ep41/06-16.jpg)](../assets/stills/ep41/06-16.jpg)|[第 41 集](https://tubitv.com/tv-shows/556905/s01-e41-sea-god-of-the-east-azure-sea-of-the-west-pt-1) **06:16** · TV41-21<br>**右向侧脸**<br>中间短须，低冠两侧垂红绳。眉压低，眼向右，耳前绳垂至下颌。胸以下出画。|
 |[![帷湍 左向侧身](../assets/stills/ep41/21-16.jpg)](../assets/stills/ep41/21-16.jpg)|[第 41 集](https://tubitv.com/tv-shows/556905/s01-e41-sea-god-of-the-east-azure-sea-of-the-west-pt-1) **21:16** · TV41-30<br>**左向侧身**<br>最右，灰紫外袍和白袖缘。腕下可见数段白色垂片，浅绿衣层沿腰下垂，脚出画。|
 
@@ -740,7 +740,7 @@ BOOK10V4-C029 · 白銀の墟 玄の月（四） · 出版色。向画面右侧�
 
 |画面|出处与可见范围|
 |---|---|
-|[![成笙 偏正面全身](../assets/stills/ep41/03-49.jpg)](../assets/stills/ep41/03-49.jpg)|[第 41 集](https://tubitv.com/tv-shows/556905/s01-e41-sea-god-of-the-east-azure-sea-of-the-west-pt-1) **03:49** · TV41-19<br>**偏正面全身**<br>右侧抱臂，赭黄披肩、深蓝护甲、护腿和靴子均可见。远景|
+|[![成笙 偏正面全身](../assets/stills/ep41/03-49.jpg)](../assets/stills/ep41/03-49.jpg)|[第 41 集](https://tubitv.com/tv-shows/556905/s01-e41-sea-god-of-the-east-azure-sea-of-the-west-pt-1) **03:49** · TV41-19<br>**偏正面全身**<br>右侧抱臂，头转向画左。赭黄披肩下是深蓝灰护甲，腰下深色衣片呈梯形，下接灰绿分片与浅色横带。双腿分立，护腿与靴均在画内。远景只能核轮廓。|
 |[![成笙 正面低头](../assets/stills/ep41/06-16.jpg)](../assets/stills/ep41/06-16.jpg)|[第 41 集](https://tubitv.com/tv-shows/556905/s01-e41-sea-god-of-the-east-azure-sea-of-the-west-pt-1) **06:16** · TV41-22<br>**正面低头**<br>右侧黑金小冠，赭黄披肩。双眼闭合，冠身上宽下窄，颈侧露青灰领，胸以下出画。|
 |[![成笙 背面头部](../assets/stills/ep41/21-06.jpg)](../assets/stills/ep41/21-06.jpg)|[第 41 集](https://tubitv.com/tv-shows/556905/s01-e41-sea-god-of-the-east-azure-sea-of-the-west-pt-1) **21:06** · TV41-26<br>**背面头部**<br>左侧后脑、耳缘和黑金小冠，冠底有金带与圆饰。后颈及衣领未入画，不能据此判为绿领。|
 |[![成笙 背面至腰](../assets/stills/ep41/21-16.jpg)](../assets/stills/ep41/21-16.jpg)|[第 41 集](https://tubitv.com/tv-shows/556905/s01-e41-sea-god-of-the-east-azure-sea-of-the-west-pt-1) **21:16** · TV41-28<br>**背面至腰**<br>左侧赭黄披肩后缘呈尖角，下身不全。暗腰带横穿背部，腰下蓝灰衣片向外展开，腿脚出画。|
@@ -768,6 +768,8 @@ BOOK10V4-C029 · 白銀の墟 玄の月（四） · 出版色。向画面右侧�
 |[![更夜 青年左侧面](../assets/stills/ep41/14-04.jpg)](../assets/stills/ep41/14-04.jpg)|[第 41 集](https://tubitv.com/tv-shows/556905/s01-e41-sea-god-of-the-east-azure-sea-of-the-west-pt-1) **14:04** · TV41-24<br>**青年左侧面**<br>深青发束起，额前碎发，灰褐外衣。与幼年分开使用。画右上露白色束带一角，鬓发分束贴近耳前，领口有浅色窄边。发尾、腰以下和鞋均出画。|
 
 ### 斡由
+
+[第42集分集梗概](https://filmarks.com/animes/324/486) · 查斡由向六太提出移交王权的谈话，分辨说话者与听者。时间码待核，不能用第43集父子回忆替代。
 
 [R036 近景候选](design-review.md#雁国近景待核) 尚未确认，缺集号与时间码。
 
@@ -811,6 +813,8 @@ DVD020-C036 · DVD 封绘，出版色。动画设定画集 20 页，姬路展目
 |[![天犬 右向头部侧面](../assets/stills/ep41/09-16.jpg)](../assets/stills/ep41/09-16.jpg)|[第 41 集](https://tubitv.com/tv-shows/556905/s01-e41-sea-god-of-the-east-azure-sea-of-the-west-pt-1) **09:16** · D4101<br>**右向头部侧面**<br>月光下画左的尖耳、浅色眼、斑点和深色长喙。颈后与四足出画，体色受夜景影响。|
 
 ### 铭心
+
+[第44集梗概](https://filmarks.com/animes/324/486)只称女官，不能仅凭地下通道情节给铭心追加出镜集数。
 
 [第 43 集剧情定位](https://animestore.docomo.ne.jp/animestore/ci_pc?partId=11296043&workId=11296) · 六太被扣留时，照料他的女官建议走地下通道。优先查建议逃走的对话，不能将同囚的骊媚认作铭心。时间码待核。
 

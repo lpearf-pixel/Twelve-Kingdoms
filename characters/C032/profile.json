@@ -33,7 +33,7 @@
       "time": "03:49",
       "source": "https://tubitv.com/tv-shows/556905/s01-e41-sea-god-of-the-east-azure-sea-of-the-west-pt-1",
       "view": "侧后站姿",
-      "notes": "最左高冠白巾，紫灰外袍，椅背遮住部分下摆",
+      "notes": "最左侧后站姿，高冠下白巾垂至肩。紫灰宽袖下露深色衣片，近下摆处有浅绿横边和白褶。椅背遮住部分下摆，鞋形不清。",
       "variant": "present",
       "path": "assets/stills/ep41/03-49.jpg",
       "url": "https://raw.githubusercontent.com/lpearf-pixel/Twelve-Kingdoms/main/assets/stills/ep41/03-49.jpg",
@@ -103,6 +103,15 @@
         211
       ],
       "frame": "TV41-20"
+    },
+    {
+      "part": "当下宽袖",
+      "hex": "#636177",
+      "xy": [
+        136,
+        251
+      ],
+      "frame": "TV41-17"
     }
   ],
   "publications": [],

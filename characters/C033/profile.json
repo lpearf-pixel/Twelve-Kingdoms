@@ -34,7 +34,7 @@
       "time": "03:49",
       "source": "https://tubitv.com/tv-shows/556905/s01-e41-sea-god-of-the-east-azure-sea-of-the-west-pt-1",
       "view": "右向站姿",
-      "notes": "中间灰紫外袍、浅绿内层与白褶下摆，鞋被衣摆挡住",
+      "notes": "中间向右站立，灰紫袖下露深色衣片，浅绿层沿前缘下垂，在白褶上方形成横边。衣摆遮足，右下深色小块不足以确定鞋型。",
       "variant": "present",
       "path": "assets/stills/ep41/03-49.jpg",
       "url": "https://raw.githubusercontent.com/lpearf-pixel/Twelve-Kingdoms/main/assets/stills/ep41/03-49.jpg",
@@ -101,6 +101,15 @@
         299
       ],
       "frame": "TV41-30"
+    },
+    {
+      "part": "当下外袍",
+      "hex": "#6B5C65",
+      "xy": [
+        219,
+        267
+      ],
+      "frame": "TV41-18"
     }
   ],
   "publications": [],
