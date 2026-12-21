@@ -14,6 +14,14 @@
       "title": "蓬莱 · 魔性之子",
       "note": "仅据新潮文库封面，未核同场正片。",
       "frame_ids": []
+    },
+    {
+      "id": "eyes19",
+      "title": "第19集 · 暗处眼部",
+      "note": "只见两只大眼和分散光点。不能从光点推断兽身、眼数或收服完成的时刻。与蓬莱封面分查。",
+      "frame_ids": [
+        "G1901"
+      ]
     }
   ],
   "frames": [
@@ -24,7 +32,7 @@
       "source": "https://tubitv.com/tv-shows/556883/s01-e19-sea-of-the-wind-shore-of-the-labyrinth-pt-5",
       "view": "暗处眼部",
       "notes": "泰麒降伏饕餮段，黑暗中一对大红眼与周边小眼。仅作局部参考，不能推断兽身外形。两只大眼上部暗红，下部亮红，瞳孔旁各有白色亮点。外围小亮点未见相连的轮廓，不能据此统计眼数。",
-      "variant": null,
+      "variant": "eyes19",
       "path": "assets/stills/ep19/11-01.jpg",
       "url": "https://raw.githubusercontent.com/lpearf-pixel/Twelve-Kingdoms/main/assets/stills/ep19/11-01.jpg",
       "sha256": "06f59eb085e7121549f951af62cecef6b121730a813de3133c1349e6325d53b7"

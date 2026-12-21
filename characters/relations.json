@@ -1131,5 +1131,27 @@
     "source": "TV 第38集 · Apple TV 日本分集简介",
     "url": "https://tv.apple.com/jp/episode/%E9%A2%A8%E3%81%AE%E4%B8%87%E9%87%8C-%E9%BB%8E%E6%98%8E%E3%81%AE%E7%A9%BA--%E5%8D%81%E4%BA%94%E7%AB%A0/umc.cmc.485bqut1zsuuwd32ygvu5ucfd?showId=umc.cmc.2dietkwrdddpedk32ar757bd5",
     "evidence": "tv_synopsis"
+  },
+  {
+    "subject": "C021",
+    "object": "C022",
+    "subject_name": "泰麒",
+    "object_name": "骁宗",
+    "relation": "向对方说明自己还没有使令，也不会转变",
+    "period": "TV 第19集，随行狩猎一事引起误会后。仅据分集梗概，不能把这次告知提前到第18集初见，也不能据此认定对方已知此后降伏的经过。",
+    "source": "TV 第19集 · Bangumi 分集梗概（二手）",
+    "url": "https://bgm.tv/ep/8872",
+    "evidence": "tv_synopsis"
+  },
+  {
+    "subject": "C021",
+    "object": "C023",
+    "subject_name": "泰麒",
+    "object_name": "李斋",
+    "relation": "向对方说明自己还没有使令，也不会转变",
+    "period": "TV 第19集，随行狩猎一事引起误会后。仅据分集梗概，不能把这次告知提前到第18集初见，也不能据此认定对方已知此后降伏的经过。",
+    "source": "TV 第19集 · Bangumi 分集梗概（二手）",
+    "url": "https://bgm.tv/ep/8872",
+    "evidence": "tv_synopsis"
   }
 ]

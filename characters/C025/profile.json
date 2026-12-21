@@ -24,7 +24,7 @@
       "time": "11:45",
       "source": "https://tubitv.com/tv-shows/556882/s01-e18-sea-of-the-wind-shore-of-the-labyrinth-pt-4",
       "view": "低头近景",
-      "notes": "右侧双鬓粉花、齐刘海和碧色衣领",
+      "notes": "画右低头，眉心抬起，眼望左下，双唇微张。齐刘海下两鬓各有一朵粉花，长鬓垂在青绿外领前，内领浅灰。手指露在胸前白袖缘旁，发髻上缘与腰腿出画。",
       "variant": "houzan",
       "path": "assets/stills/ep18/11-45.jpg",
       "url": "https://raw.githubusercontent.com/lpearf-pixel/Twelve-Kingdoms/main/assets/stills/ep18/11-45.jpg",
@@ -97,6 +97,24 @@
         287
       ],
       "frame": "TV18-12"
+    },
+    {
+      "part": "内领",
+      "hex": "#A4A4A4",
+      "xy": [
+        646,
+        232
+      ],
+      "frame": "TV18-11"
+    },
+    {
+      "part": "袖口白边",
+      "hex": "#E9E9E7",
+      "xy": [
+        593,
+        302
+      ],
+      "frame": "TV18-11"
     }
   ],
   "publications": [],
@@ -157,7 +175,7 @@
       "image": "https://is1-ssl.mzstatic.com/image/thumb/HKAzzJvHmxW0thIjBFk5rA/340x261KF.TVALC02.webp?color=E1D1D1&style=l",
       "sha256": "b837530ad654a459a933d2b5b5a9082492871be06e98ecb658a4e8abaac51fdf",
       "view": "闭眼斜面",
-      "variant": null,
+      "variant": "houzan",
       "notes": "闭眼斜面。上方双环髻、短齐刘海，闭眼蹙眉，前景黑发挡住下半脸。 配图下缘模糊，未见完整足部。",
       "status": "已验图，时间码待核",
       "date": "2026-12-20",

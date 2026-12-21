@@ -227,6 +227,17 @@
       "source": "姬路展目47、57 · 仅目录",
       "url": "https://yamadakawaraban.ninja-web.net/event2025_12himeji_Episode_Novel_TwelveKingdoms_Illustration.pdf#page=2",
       "evidence": "catalog"
+    },
+    {
+      "subject": "C021",
+      "object": "C022",
+      "subject_name": "泰麒",
+      "object_name": "骁宗",
+      "relation": "向对方说明自己还没有使令，也不会转变",
+      "period": "TV 第19集，随行狩猎一事引起误会后。仅据分集梗概，不能把这次告知提前到第18集初见，也不能据此认定对方已知此后降伏的经过。",
+      "source": "TV 第19集 · Bangumi 分集梗概（二手）",
+      "url": "https://bgm.tv/ep/8872",
+      "evidence": "tv_synopsis"
     }
   ],
   "candidate_episodes": [

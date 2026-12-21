@@ -62,6 +62,10 @@
 
 - [泰麒](../C021/) → [白汕子](../C024/)　向汕子询问转变方法 · TV 第17集，青阳门前、手腕被锁链缠住之前。此时泰麒仍不知如何转变。　[TV 第17集 · MyVideo 分集简介](https://www.myvideo.net.tw/details/0/329158)
 
+- [泰麒](../C021/) → [骁宗](../C022/)　向对方说明自己还没有使令，也不会转变 · TV 第19集，随行狩猎一事引起误会后。仅据分集梗概，不能把这次告知提前到第18集初见，也不能据此认定对方已知此后降伏的经过。　[TV 第19集 · Bangumi 分集梗概（二手）](https://bgm.tv/ep/8872)
+
+- [泰麒](../C021/) → [李斋](../C023/)　向对方说明自己还没有使令，也不会转变 · TV 第19集，随行狩猎一事引起误会后。仅据分集梗概，不能把这次告知提前到第18集初见，也不能据此认定对方已知此后降伏的经过。　[TV 第19集 · Bangumi 分集梗概（二手）](https://bgm.tv/ep/8872)
+
 ## 当时所知与行动
 
 **知情时点** · [TV 第16集 · Apple TV 日本分集简介](https://tv.apple.com/jp/episode/%E9%A2%A8%E3%81%AE%E6%B5%B7-%E8%BF%B7%E5%AE%AE%E3%81%AE%E5%B2%B8--%E4%BA%8C%E7%AB%A0/umc.cmc.4165dpf209up8zpptt6xlxfcw?showId=umc.cmc.2dietkwrdddpedk32ar757bd5)　蓬山幼年听过身世说明，接受与故乡离别。不得把此时所知回填蓬莱更早的经历。
@@ -76,7 +80,7 @@
 
 ![第 18 集 11:45 · 低头局部](../../assets/stills/ep18/11-45.jpg)
 
-[第 18 集 11:45 · 低头局部](https://tubitv.com/tv-shows/556882/s01-e18-sea-of-the-wind-shore-of-the-labyrinth-pt-4) · T1801 · child　前景黑发遮住白汕子下半脸，右下露眉眼，头顶横向高光可辨。衣身和脚出画。
+[第 18 集 11:45 · 低头局部](https://tubitv.com/tv-shows/556882/s01-e18-sea-of-the-wind-shore-of-the-labyrinth-pt-4) · T1801 · child　前景低头，黑发遮住白汕子下半脸。灰蓝亮带横过头顶，在画右分叉，额前仅露眉与一小段眼部。亮带上方仍有深色发区，衣身和脚出画。
 
 ![第 18 集 18:45 · 幼年背面](../../assets/stills/ep18/18-45.jpg)
 

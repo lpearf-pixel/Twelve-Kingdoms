@@ -30,6 +30,8 @@
 
 - [飞燕](../C092/) → [李斋](../C023/)　与李斋同列于插画目录 · 《白银之墟》第三卷十四章，新潮125页。未验图，不推断动作或装束。　[姬路展目177 · 仅目录](https://yamadakawaraban.ninja-web.net/event2025_12himeji_Episode_Novel_TwelveKingdoms_Illustration.pdf#page=4)
 
+- [泰麒](../C021/) → [李斋](../C023/)　向对方说明自己还没有使令，也不会转变 · TV 第19集，随行狩猎一事引起误会后。仅据分集梗概，不能把这次告知提前到第18集初见，也不能据此认定对方已知此后降伏的经过。　[TV 第19集 · Bangumi 分集梗概（二手）](https://bgm.tv/ep/8872)
+
 ## 镜头色样
 
 ![镜头色值与坐标](colors.svg)

@@ -8,7 +8,7 @@
 
 ![第 18 集 11:45 · 低头近景](../../assets/stills/ep18/11-45.jpg)
 
-[第 18 集 11:45 · 低头近景](https://tubitv.com/tv-shows/556882/s01-e18-sea-of-the-wind-shore-of-the-labyrinth-pt-4) · TV18-11 · houzan　右侧双鬓粉花、齐刘海和碧色衣领
+[第 18 集 11:45 · 低头近景](https://tubitv.com/tv-shows/556882/s01-e18-sea-of-the-wind-shore-of-the-labyrinth-pt-4) · TV18-11 · houzan　画右低头，眉心抬起，眼望左下，双唇微张。齐刘海下两鬓各有一朵粉花，长鬓垂在青绿外领前，内领浅灰。手指露在胸前白袖缘旁，发髻上缘与腰腿出画。
 
 ## 剧情阶段与造型判断（含剧透）
 

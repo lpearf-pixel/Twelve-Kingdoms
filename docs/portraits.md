@@ -1,5 +1,14 @@
 # 人物定装与造型参考
 
+## 蓬山近景与暗处眼部
+
+|第 18 集 11:45|第 19 集 11:01|
+|---|---|
+|[![白汕子、泰麒与蓉可](../assets/stills/ep18/11-45.jpg)](../assets/stills/ep18/11-45.jpg)|[![傲滥眼部](../assets/stills/ep19/11-01.jpg)](../assets/stills/ep19/11-01.jpg)|
+|画左是[白汕子](../characters/C024/)，前景[泰麒](../characters/C021/)的发亮带可与暗部对照。画右[蓉可](../characters/C025/)露出内领和袖口，白袖缘不要算作泰麒衣色。|[傲滥](../characters/C028/)的 `eyes19` 只返回 G1901 和该帧红眼取色。`horai` 单独返回出版封面。两者都缺四足与躯干。|
+
+[第19集梗概](https://bgm.tv/ep/8872)记录泰麒向骁宗、李斋说明自身状况，未给出对话时间。11:01 仅定位眼部画面。
+
 ## 铃的披发与束发
 
 [![铃在第27集的披发与交领](../assets/stills/ep27/08-08.jpg)](https://tubitv.com/tv-shows/556891/s01-e27-a-great-distance-in-the-wind-the-sky-at-dawn-pt-5)

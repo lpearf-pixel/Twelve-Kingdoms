@@ -528,7 +528,7 @@ BOOK10 · 白銀の墟 玄の月（一） · 出版色。回戴寻王。向画�
 |[![泰麒 幼年正面](../assets/stills/ep18/04-04.jpg)](../assets/stills/ep18/04-04.jpg)|[第 18 集](https://tubitv.com/tv-shows/556882/s01-e18-sea-of-the-wind-shore-of-the-labyrinth-pt-4) **04:04** · TV18-09<br>**幼年正面**<br>右侧黑发、灰白交领和金色双扣，前景遮住腰部|
 |[![泰麒 幼年背面](../assets/stills/ep18/18-45.jpg)](../assets/stills/ep18/18-45.jpg)|[第 18 集](https://tubitv.com/tv-shows/556882/s01-e18-sea-of-the-wind-shore-of-the-labyrinth-pt-4) **18:45** · TV18-14<br>**幼年背面**<br>黑发下露出金色圆徽，深色袖口有细金边。腰以下出画。低角度仰拍，后发斜落遮住圆徽上缘，徽内可见放射状瓣纹。不能据此量平视背长。|
 |[![泰麒 幼年偏正面](../assets/stills/ep18/19-16.jpg)](../assets/stills/ep18/19-16.jpg)|[第 18 集](https://tubitv.com/tv-shows/556882/s01-e18-sea-of-the-wind-shore-of-the-labyrinth-pt-4) **19:16** · TV18-15<br>**幼年偏正面**<br>黑发中分，眼睛和嘴角可作微笑参考。眉峰舒展，嘴角略上扬，额顶、下身出画。画右只有浅青衣袖和披帛局部，不凭衣色认人。|
-|[![泰麒 低头局部](../assets/stills/ep18/11-45.jpg)](../assets/stills/ep18/11-45.jpg)|[第 18 集](https://tubitv.com/tv-shows/556882/s01-e18-sea-of-the-wind-shore-of-the-labyrinth-pt-4) **11:45** · T1801<br>**低头局部**<br>前景黑发遮住白汕子下半脸，右下露眉眼，头顶横向高光可辨。衣身和脚出画。|
+|[![泰麒 低头局部](../assets/stills/ep18/11-45.jpg)](../assets/stills/ep18/11-45.jpg)|[第 18 集](https://tubitv.com/tv-shows/556882/s01-e18-sea-of-the-wind-shore-of-the-labyrinth-pt-4) **11:45** · T1801<br>**低头局部**<br>前景低头，黑发遮住白汕子下半脸。灰蓝亮带横过头顶，在画右分叉，额前仅露眉与一小段眼部。亮带上方仍有深色发区，衣身和脚出画。|
 
 ### 骁宗
 
@@ -597,7 +597,7 @@ BOOK10V3-C023 · 白銀の墟 玄の月（三） · 出版色。面向画面左�
 
 |画面|出处与可见范围|
 |---|---|
-|[![蓉可 低头近景](../assets/stills/ep18/11-45.jpg)](../assets/stills/ep18/11-45.jpg)|[第 18 集](https://tubitv.com/tv-shows/556882/s01-e18-sea-of-the-wind-shore-of-the-labyrinth-pt-4) **11:45** · TV18-11<br>**低头近景**<br>右侧双鬓粉花、齐刘海和碧色衣领|
+|[![蓉可 低头近景](../assets/stills/ep18/11-45.jpg)](../assets/stills/ep18/11-45.jpg)|[第 18 集](https://tubitv.com/tv-shows/556882/s01-e18-sea-of-the-wind-shore-of-the-labyrinth-pt-4) **11:45** · TV18-11<br>**低头近景**<br>画右低头，眉心抬起，眼望左下，双唇微张。齐刘海下两鬓各有一朵粉花，长鬓垂在青绿外领前，内领浅灰。手指露在胸前白袖缘旁，发髻上缘与腰腿出画。|
 |[![蓉可 正面](../assets/stills/ep18/16-45.jpg)](../assets/stills/ep18/16-45.jpg)|[第 18 集](https://tubitv.com/tv-shows/556882/s01-e18-sea-of-the-wind-shore-of-the-labyrinth-pt-4) **16:45** · TV18-12<br>**正面**<br>中间双环髻，浅青宽袖配白色披帛。下摆有遮挡。两侧长鬓垂过胸前，深青交领压在浅青衣身上，白色披帛环绕两臂。前景遮脚。|
 
 ### 祯卫

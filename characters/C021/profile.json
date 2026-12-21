@@ -94,7 +94,7 @@
       "time": "11:45",
       "source": "https://tubitv.com/tv-shows/556882/s01-e18-sea-of-the-wind-shore-of-the-labyrinth-pt-4",
       "view": "低头局部",
-      "notes": "前景黑发遮住白汕子下半脸，右下露眉眼，头顶横向高光可辨。衣身和脚出画。",
+      "notes": "前景低头，黑发遮住白汕子下半脸。灰蓝亮带横过头顶，在画右分叉，额前仅露眉与一小段眼部。亮带上方仍有深色发区，衣身和脚出画。",
       "variant": "child",
       "path": "assets/stills/ep18/11-45.jpg",
       "url": "https://raw.githubusercontent.com/lpearf-pixel/Twelve-Kingdoms/main/assets/stills/ep18/11-45.jpg",
@@ -215,6 +215,24 @@
         223
       ],
       "frame": "TV18-15"
+    },
+    {
+      "part": "俯首发亮部",
+      "hex": "#5A6167",
+      "xy": [
+        196,
+        186
+      ],
+      "frame": "T1801"
+    },
+    {
+      "part": "俯首发暗部",
+      "hex": "#212121",
+      "xy": [
+        205,
+        142
+      ],
+      "frame": "T1801"
     }
   ],
   "publications": [
@@ -577,6 +595,28 @@
       "period": "TV 第17集，青阳门前、手腕被锁链缠住之前。此时泰麒仍不知如何转变。",
       "source": "TV 第17集 · MyVideo 分集简介",
       "url": "https://www.myvideo.net.tw/details/0/329158",
+      "evidence": "tv_synopsis"
+    },
+    {
+      "subject": "C021",
+      "object": "C022",
+      "subject_name": "泰麒",
+      "object_name": "骁宗",
+      "relation": "向对方说明自己还没有使令，也不会转变",
+      "period": "TV 第19集，随行狩猎一事引起误会后。仅据分集梗概，不能把这次告知提前到第18集初见，也不能据此认定对方已知此后降伏的经过。",
+      "source": "TV 第19集 · Bangumi 分集梗概（二手）",
+      "url": "https://bgm.tv/ep/8872",
+      "evidence": "tv_synopsis"
+    },
+    {
+      "subject": "C021",
+      "object": "C023",
+      "subject_name": "泰麒",
+      "object_name": "李斋",
+      "relation": "向对方说明自己还没有使令，也不会转变",
+      "period": "TV 第19集，随行狩猎一事引起误会后。仅据分集梗概，不能把这次告知提前到第18集初见，也不能据此认定对方已知此后降伏的经过。",
+      "source": "TV 第19集 · Bangumi 分集梗概（二手）",
+      "url": "https://bgm.tv/ep/8872",
       "evidence": "tv_synopsis"
     }
   ],
