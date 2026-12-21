@@ -149,6 +149,17 @@
       "source": "风之海 迷宫之岸",
       "url": "https://www.shinchosha.co.jp/12kokuki/series/3.html",
       "evidence": "publisher_synopsis"
+    },
+    {
+      "subject": "C024",
+      "object": "C069",
+      "subject_name": "白汕子",
+      "object_name": "醐孙",
+      "relation": "为保护泰麒与醐孙交手",
+      "period": "TV 第17集，泰麒腕部被锁链缠住后。简介未提供招式或服饰细节。",
+      "source": "TV 第17集 · MyVideo 分集简介",
+      "url": "https://www.myvideo.net.tw/details/0/329158",
+      "evidence": "tv_synopsis"
     }
   ],
   "candidate_episodes": [

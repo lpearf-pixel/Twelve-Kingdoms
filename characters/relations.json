@@ -1010,5 +1010,38 @@
     "source": "TV 第37集 · Apple TV 日本分集简介",
     "url": "https://tv.apple.com/jp/episode/%E9%A2%A8%E3%81%AE%E4%B8%87%E9%87%8C-%E9%BB%8E%E6%98%8E%E3%81%AE%E7%A9%BA--%E5%8D%81%E5%9B%9B%E7%AB%A0/umc.cmc.1wwc8r03osjy1uae9mjfusabj?showId=umc.cmc.2dietkwrdddpedk32ar757bd5",
     "evidence": "tv_synopsis"
+  },
+  {
+    "subject": "C096",
+    "object": "C021",
+    "subject_name": "项梁",
+    "object_name": "泰麒",
+    "relation": "与泰麒同列于插画目录",
+    "period": "《白银之墟》卷三第十五章205页，展目178。仅供同图检索，不推断行动和立场。",
+    "source": "姬路展目165、166、169、172、178、179、186 · 仅目录",
+    "url": "https://yamadakawaraban.ninja-web.net/event2025_12himeji_Episode_Novel_TwelveKingdoms_Illustration.pdf#page=4",
+    "evidence": "catalog"
+  },
+  {
+    "subject": "C097",
+    "object": "C021",
+    "subject_name": "耶利",
+    "object_name": "泰麒",
+    "relation": "与泰麒同列于插画目录",
+    "period": "《白银之墟》卷三第十五章205页，展目178。仅供同图检索，不推断行动和立场。",
+    "source": "姬路展目165、166、169、172、178、179、186 · 仅目录",
+    "url": "https://yamadakawaraban.ninja-web.net/event2025_12himeji_Episode_Novel_TwelveKingdoms_Illustration.pdf#page=4",
+    "evidence": "catalog"
+  },
+  {
+    "subject": "C024",
+    "object": "C069",
+    "subject_name": "白汕子",
+    "object_name": "醐孙",
+    "relation": "为保护泰麒与醐孙交手",
+    "period": "TV 第17集，泰麒腕部被锁链缠住后。简介未提供招式或服饰细节。",
+    "source": "TV 第17集 · MyVideo 分集简介",
+    "url": "https://www.myvideo.net.tw/details/0/329158",
+    "evidence": "tv_synopsis"
   }
 ]

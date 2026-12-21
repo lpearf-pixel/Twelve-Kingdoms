@@ -24,6 +24,8 @@
 
 - [白汕子](../C024/) → [泰麒](../C021/)　女怪照护 · 蓬山幼年　[风之海 迷宫之岸](https://www.shinchosha.co.jp/12kokuki/series/3.html)
 
+- [白汕子](../C024/) → [醐孙](../C069/)　为保护泰麒与醐孙交手 · TV 第17集，泰麒腕部被锁链缠住后。简介未提供招式或服饰细节。　[TV 第17集 · MyVideo 分集简介](https://www.myvideo.net.tw/details/0/329158)
+
 ## 镜头色样
 
 ![镜头色值与坐标](colors.svg)

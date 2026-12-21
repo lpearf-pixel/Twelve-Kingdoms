@@ -61,6 +61,18 @@
       "title": "出版 · 风之海新潮卷封",
       "note": "仅限这幅彩色封绘，勿与电视版服装或回戴期拼接。",
       "frame_ids": []
+    },
+    {
+      "id": "age10",
+      "title": "出版 · 10 岁 · 蓬山",
+      "note": "新潮社前作回顾，限年龄段检索。长发垂肩，面向画面左侧抬头，浅色交领和深色衣层可见。下身与脚未入画。",
+      "frame_ids": []
+    },
+    {
+      "id": "age11_17",
+      "title": "出版 · 11–17 岁 · 蓬莱",
+      "note": "新潮社前作回顾，限年龄段检索。短发，侧脸向画面右上方仰起，颈部和肩线局部可辨。躯干与双脚出画，无法据此细分年龄或确定整套校服。",
+      "frame_ids": []
     }
   ],
   "frames": [
@@ -370,6 +382,28 @@
       "variant": "sea_cover"
     },
     {
+      "id": "TAI10-C021",
+      "work": "白銀の墟 玄の月 · 前作回顾",
+      "type": "出版社黑白局部",
+      "notes": "10 岁 · 蓬山。长发垂肩，面向画面左侧抬头，浅色交领和深色衣层可见。下身与脚未入画。",
+      "source": "https://www.shinchosha.co.jp/12kokuki/hakuginnooka/",
+      "image": "https://www.shinchosha.co.jp/12kokuki/img/hakuginnooka/pc_sec1_img1.png",
+      "status": "已看专题，书页未定，颜色待定",
+      "date": "2026-12-21",
+      "variant": "age10"
+    },
+    {
+      "id": "TAI11-17-C021",
+      "work": "白銀の墟 玄の月 · 前作回顾",
+      "type": "出版社黑白局部",
+      "notes": "11–17 岁 · 蓬莱。短发，侧脸向画面右上方仰起，颈部和肩线局部可辨。躯干与双脚出画，无法据此细分年龄或确定整套校服。",
+      "source": "https://www.shinchosha.co.jp/12kokuki/hakuginnooka/",
+      "image": "https://www.shinchosha.co.jp/12kokuki/img/hakuginnooka/pc_sec2_img1.png",
+      "status": "已看专题，书页未定，颜色待定",
+      "date": "2026-12-21",
+      "variant": "age11_17"
+    },
+    {
       "id": "BOOK3",
       "work": "风之海 迷宫之岸",
       "type": "卷封",
@@ -500,6 +534,28 @@
       "source": "TV 第20集 · Apple TV 日本分集简介",
       "url": "https://tv.apple.com/jp/episode/%E9%A2%A8%E3%81%AE%E6%B5%B7-%E8%BF%B7%E5%AE%AE%E3%81%AE%E5%B2%B8--%E7%B5%82%E7%AB%A0/umc.cmc.6s4959vyngfrtenaae5y20kl6?showId=umc.cmc.2dietkwrdddpedk32ar757bd5",
       "evidence": "tv_synopsis"
+    },
+    {
+      "subject": "C096",
+      "object": "C021",
+      "subject_name": "项梁",
+      "object_name": "泰麒",
+      "relation": "与泰麒同列于插画目录",
+      "period": "《白银之墟》卷三第十五章205页，展目178。仅供同图检索，不推断行动和立场。",
+      "source": "姬路展目165、166、169、172、178、179、186 · 仅目录",
+      "url": "https://yamadakawaraban.ninja-web.net/event2025_12himeji_Episode_Novel_TwelveKingdoms_Illustration.pdf#page=4",
+      "evidence": "catalog"
+    },
+    {
+      "subject": "C097",
+      "object": "C021",
+      "subject_name": "耶利",
+      "object_name": "泰麒",
+      "relation": "与泰麒同列于插画目录",
+      "period": "《白银之墟》卷三第十五章205页，展目178。仅供同图检索，不推断行动和立场。",
+      "source": "姬路展目165、166、169、172、178、179、186 · 仅目录",
+      "url": "https://yamadakawaraban.ninja-web.net/event2025_12himeji_Episode_Novel_TwelveKingdoms_Illustration.pdf#page=4",
+      "evidence": "catalog"
     }
   ],
   "candidate_episodes": [
@@ -512,7 +568,7 @@
     20,
     21
   ],
-  "artbook_pages": "高里要60、61，幼年62、63，白银卷1封面（青阳之曲 28），DVD 封绘 10，DVD 封绘 11，DVD 封绘 12，魔性の子封面（青阳之曲 6），《風の海 迷宮の岸》147页（出版局部），《黄昏の岸 暁の天》43页（出版局部），初版《魔性之子》久远之庭5（已核封面），黄昏卷封（青阳之曲26，已核出版社图），白心《风之海》上103页（51）、下25页（54），仅展目，风之海新潮卷封（青阳之曲12，展目46）",
+  "artbook_pages": "高里要60、61，幼年62、63，白银卷1封面（青阳之曲 28），DVD 封绘 10，DVD 封绘 11，DVD 封绘 12，魔性の子封面（青阳之曲 6），《風の海 迷宮の岸》147页（出版局部），《黄昏の岸 暁の天》43页（出版局部），初版《魔性之子》久远之庭5（已核封面），黄昏卷封（青阳之曲26，已核出版社图），白心《风之海》上103页（51）、下25页（54），仅展目，风之海新潮卷封（青阳之曲12，展目46），新潮社年龄专题两图（书页待核），白银卷一215、卷二31与307、卷三205与267、卷四381页（仅目录）",
   "turnaround": "未核齐",
   "missing": "蓬山左侧衣层可见，缺同装平视含鞋三面及回戴独立依据",
   "production_ready": false,

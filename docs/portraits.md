@@ -1,5 +1,17 @@
 # 人物定装与造型参考
 
+## 泰麒年龄对照
+
+[新潮社《白银之墟》专题](https://www.shinchosha.co.jp/12kokuki/hakuginnooka/)按年龄回顾前作。下列两幅只按专题定位，未见原书页码。黑白部分颜色待定，均不可作回戴服装、TV 核色或站姿三视图。
+
+|10 岁 · 蓬山|11–17 岁 · 蓬莱|
+|---|---|
+|[![蓬山](https://www.shinchosha.co.jp/12kokuki/img/hakuginnooka/pc_sec1_img1.png)](https://www.shinchosha.co.jp/12kokuki/hakuginnooka/)|[![蓬莱](https://www.shinchosha.co.jp/12kokuki/img/hakuginnooka/pc_sec2_img1.png)](https://www.shinchosha.co.jp/12kokuki/hakuginnooka/)|
+
+**TAI10-C021** `age10` · 长发垂肩，面向画面左侧抬头，浅色交领和深色衣层可见。下身与脚未入画。
+
+**TAI11-17-C021** `age11_17` · 短发，侧脸向画面右上方仰起，颈部和肩线局部可辨。躯干与双脚出画，无法据此细分年龄或确定整套校服。
+
 ## 月之影上卷阳子
 
 <a href="https://www.shinchosha.co.jp/12kokuki/log/9.html"><img src="https://www.shinchosha.co.jp/12kokuki/img/log/20120518_1.png" width="339" alt="阳子持剑，上半幅"><br><img src="https://www.shinchosha.co.jp/12kokuki/img/log/20120518_2.png" width="339" alt="阳子屈腿与鞋履，下半幅"></a>
@@ -55,7 +67,7 @@
 
 [蓬山衣饰与转章对谈](character-assets.md#蓬山衣饰与转章对谈) · 泰麒背徽、蓉可披帛和阳子分期查询。第 20 集六太双臂交叠，已更正手势。
 
-[正片取色覆盖](character-assets.md#正片取色覆盖) · 32 名有截图的角色均有镜头色样。全库 95 人中尚有 63 人缺首张正片图，同装三视图另行核验。
+[正片取色覆盖](character-assets.md#正片取色覆盖) · 32 名有截图的角色均有镜头色样。全库 97 人中尚有 65 人缺首张正片图，同装三视图另行核验。
 
 [雁国官服与李斋升山装](character-assets.md#雁国官服与李斋升山装) · 帷湍、成笙和李斋首次有镜头色卡。第 28 集 18:13 的珠晶与供麒仅用于在位期，阳子第 6 集行旅装和第 39 集初敕分开取色。
 

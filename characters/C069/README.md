@@ -12,4 +12,6 @@
 
 - [醐孙](../C069/) → [泰麒](../C021/)　自报姓名，位于锁住泰麒手腕的锁链另一端 · TV 第17集，泰麒被拖出蓬庐宫后，不能据此认定为王　[TV 第17集 · Apple TV 日本分集简介](https://tv.apple.com/jp/episode/%E9%A2%A8%E3%81%AE%E6%B5%B7-%E8%BF%B7%E5%AE%AE%E3%81%AE%E5%B2%B8--%E4%B8%89%E7%AB%A0/umc.cmc.4anx44yz8pwp8nf2jbanzoq4o?showId=umc.cmc.2dietkwrdddpedk32ar757bd5)
 
+- [白汕子](../C024/) → [醐孙](../C069/)　为保护泰麒与醐孙交手 · TV 第17集，泰麒腕部被锁链缠住后。简介未提供招式或服饰细节。　[TV 第17集 · MyVideo 分集简介](https://www.myvideo.net.tw/details/0/329158)
+
 候选集号　16 17 18

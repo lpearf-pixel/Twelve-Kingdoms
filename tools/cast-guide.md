@@ -1,5 +1,7 @@
 # 人物档案库
 
+[泰麒年龄对照](../docs/portraits.md#泰麒年龄对照) · `age10` 与 `age11_17` 分查黑白出版图。[项梁](../docs/stills.md#项梁)与[耶利](../docs/stills.md#耶利)只核到插画目录。
+
 [阳子持剑与鞋履](../docs/portraits.md#月之影上卷阳子) · `moon_cover` 只查上卷出版色。[呀峰、升纮近景](../docs/design-review.md#和州近景待核)待核，均缺首张正片。
 
 [东之海神卷封](../docs/portraits.md#东之海神卷封) · 尚隆、六太可用 `en_cover` 分查。另有[骊媚和斡由近景](../docs/design-review.md#雁国近景待核)待核，均缺首张正片。
