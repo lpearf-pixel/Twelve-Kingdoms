@@ -7,7 +7,7 @@
   ],
   "group": "雁国",
   "role": "照料六太的女官",
-  "focus": "元州往事与服装",
+  "focus": "建议六太走地下通道时的发饰与衣领",
   "variants": [],
   "frames": [],
   "colors": [],
@@ -31,5 +31,19 @@
   "artbook_pages": "",
   "turnaround": "未核齐",
   "missing": "首张可辨认正片图",
-  "production_ready": false
+  "production_ready": false,
+  "knowledge_notes": [
+    {
+      "source": "第 43 集配音表",
+      "url": "https://www.mau2.com/anime/juunikokuki/ep/43",
+      "kind": "TV 配音定位",
+      "notes": "銘心 · 玉川紗己子。仅作声音线索，未核镜头。"
+    },
+    {
+      "source": "TV 第43集 · d动画商城剧情简介",
+      "url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=11296&partId=11296043",
+      "kind": "TV 分集简介",
+      "notes": "六太被扣留时，照料他的女官建议走地下通道。优先查建议逃走的对话，不能将同囚的骊媚认作铭心。"
+    }
+  ]
 }

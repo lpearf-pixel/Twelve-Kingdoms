@@ -107,6 +107,17 @@
       "source": "TV 第45集 · Filmarks 分集简介（二手）",
       "url": "https://filmarks.com/animes/324/486",
       "evidence": "tv_synopsis"
+    },
+    {
+      "subject": "C036",
+      "object": "C061",
+      "subject_name": "斡由",
+      "object_name": "元魁",
+      "relation": "夺取父亲的州侯之位",
+      "period": "TV 第43集回述，发生在尚隆即位前。与后来扣留六太的事件分开。",
+      "source": "TV 第43集 · d动画商城剧情简介",
+      "url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=11296&partId=11296043",
+      "evidence": "tv_synopsis"
     }
   ],
   "candidate_episodes": [

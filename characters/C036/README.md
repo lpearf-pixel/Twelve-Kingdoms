@@ -26,6 +26,8 @@
 
 - [尚隆](../C030/) → [斡由](../C036/)　给已濒死的斡由最后一击 · TV 第45集回述元州之乱，分集简介未提供动作时间码。　[TV 第45集 · Filmarks 分集简介（二手）](https://filmarks.com/animes/324/486)
 
+- [斡由](../C036/) → [元魁](../C061/)　夺取父亲的州侯之位 · TV 第43集回述，发生在尚隆即位前。与后来扣留六太的事件分开。　[TV 第43集 · d动画商城剧情简介](https://animestore.docomo.ne.jp/animestore/ci_pc?workId=11296&partId=11296043)
+
 ## 当时所知与行动
 
 **TV 转述** · [TV 第45集 · Apple TV 日本分集简介](https://tv.apple.com/jp/episode/%E6%9D%B1%E3%81%AE%E6%B5%B7%E7%A5%9E-%E8%A5%BF%E3%81%AE%E6%BB%84%E6%B5%B7--%E8%BB%A2%E7%AB%A0/umc.cmc.2z50uifhf34c13qcv7xzf9053?showId=umc.cmc.2dietkwrdddpedk32ar757bd5)　尚隆以斡由比照自己，这是尚隆的评价。不能据此推定斡由本人抱有相同看法。

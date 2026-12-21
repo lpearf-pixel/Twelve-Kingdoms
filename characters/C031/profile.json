@@ -29,8 +29,14 @@
     },
     {
       "id": "yuan",
-      "title": "雁国往事",
-      "note": "第41集回忆与第42集扣留期间分列，不能混用服装。",
+      "title": "雁国往事 · 与幼年更夜同框",
+      "note": "第41集分集图，深衣浅领。第42集额链造型另查 captive。",
+      "frame_ids": []
+    },
+    {
+      "id": "captive",
+      "title": "元州被扣留 · 第42集",
+      "note": "DA42-C031 额前细链与中央珠饰。仅有分集图，不能据此还原脚部或判断第43集是否同装。",
       "frame_ids": []
     },
     {
@@ -59,7 +65,7 @@
       "time": "04:23",
       "source": "https://tubitv.com/tv-shows/556904/s01-e40-ally-of-the-moon",
       "view": "斜面仰视",
-      "notes": "金色发束向外翻，深蓝衣领镶白边",
+      "notes": "金发在额前分束，两侧长发垂过肩。视线朝画左上方，嘴微张。深蓝灰领上有白色折线，红褐细绳从下颌斜过领口。头顶和胸以下出画。",
       "variant": "present",
       "path": "assets/stills/ep40/04-23.jpg",
       "url": "https://raw.githubusercontent.com/lpearf-pixel/Twelve-Kingdoms/main/assets/stills/ep40/04-23.jpg",
@@ -97,6 +103,42 @@
       "xy": [
         556,
         84
+      ],
+      "frame": "R4001"
+    },
+    {
+      "part": "额发亮部",
+      "hex": "#E9DDAD",
+      "xy": [
+        455,
+        49
+      ],
+      "frame": "R4001"
+    },
+    {
+      "part": "颊部",
+      "hex": "#DFB9A6",
+      "xy": [
+        445,
+        262
+      ],
+      "frame": "R4001"
+    },
+    {
+      "part": "领底",
+      "hex": "#494E61",
+      "xy": [
+        463,
+        471
+      ],
+      "frame": "R4001"
+    },
+    {
+      "part": "领白边",
+      "hex": "#EBEBE9",
+      "xy": [
+        460,
+        493
       ],
       "frame": "R4001"
     }
@@ -305,7 +347,7 @@
   ],
   "artbook_pages": "36、37，幼年89，DVD 封绘 12，DVD 封绘 19，《东之海神》新潮81页与更夜、219页与骊媚同列，白心121页与骊媚及斡由、209页与骊媚同列（仅展目），《青阳之曲》14页（卷封已核，内页未验），总集篇封绘22（仅列名，位置未核）",
   "turnaround": "未核齐",
-  "missing": "同装全身正侧背核验",
+  "missing": "元州额链与常服各缺含鞋正侧背",
   "production_ready": false,
   "episode_images": [
     {
@@ -398,7 +440,7 @@
       "image": "https://cs1.animestore.docomo.ne.jp/anime/1/12/96/dYyHew/042/qQASug/11296042_1_6.png?1427216400000",
       "sha256": "85fdd12f06215084a8e9b955e8e1b5378117a2f6815ae6ef82400d72318087ba",
       "view": "近正面",
-      "variant": "yuan",
+      "variant": "captive",
       "notes": "近正面，足部未完整显示。额前细链和中央珠饰，视线向下。与第41集衣饰分开。",
       "status": "已验图，时间码待核",
       "date": "2026-12-19",

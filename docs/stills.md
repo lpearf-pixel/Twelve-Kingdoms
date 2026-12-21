@@ -694,6 +694,8 @@ BOOK10V4-C029 · 白銀の墟 玄の月（四） · 出版色。向画面右侧�
 
 ### 六太
 
+[分期查询](../characters/C031/) · 阳子即位后查 `present`，第 41 集与幼年更夜同框查 `yuan`，第 42 集额链造型查 `captive`。后两项仅有分集图或出版参考，时间码未核。
+
 [BOOK4-C031 出版色](portraits.md#东之海神卷封) · 右上后景，浅金短发，脸朝画面左侧，浅青宽袖、浅色腰带与褐色裤腿可见，屈腿倚靠尚隆。下肢部分被遮，鞋履不清。不计站姿。
 
 [第 11 集配音表](https://www.mau2.com/anime/juunikokuki/casts)另列幼少の六太（石津彩），检索归 C031，区别于天犬ろくた。
@@ -705,7 +707,7 @@ BOOK10V4-C029 · 白銀の墟 玄の月（四） · 出版色。向画面右侧�
 |---|---|
 |[![六太 远景坐姿](../assets/stills/ep41/03-49.jpg)](../assets/stills/ep41/03-49.jpg)|[第 41 集](https://tubitv.com/tv-shows/556905/s01-e41-sea-god-of-the-east-azure-sea-of-the-west-pt-1) **03:49** · R4101<br>**远景坐姿**<br>左侧朱衡身后，可见金发、深色上衣和白袖，人物小且有遮挡。|
 |[![六太 左向侧坐局部](../assets/stills/ep40/04-14.jpg)](../assets/stills/ep40/04-14.jpg)|[第 40 集](https://tubitv.com/tv-shows/556904/s01-e40-ally-of-the-moon) **04:14** · R4002<br>**左向侧坐局部**<br>最右侧仅见部分金发、侧脸、白色袖口与手。脸和下肢均被裁切。|
-|[![六太 斜面仰视](../assets/stills/ep40/04-23.jpg)](../assets/stills/ep40/04-23.jpg)|[第 40 集](https://tubitv.com/tv-shows/556904/s01-e40-ally-of-the-moon) **04:23** · R4001<br>**斜面仰视**<br>金色发束向外翻，深蓝衣领镶白边|
+|[![六太 斜面仰视](../assets/stills/ep40/04-23.jpg)](../assets/stills/ep40/04-23.jpg)|[第 40 集](https://tubitv.com/tv-shows/556904/s01-e40-ally-of-the-moon) **04:23** · R4001<br>**斜面仰视**<br>金发在额前分束，两侧长发垂过肩。视线朝画左上方，嘴微张。深蓝灰领上有白色折线，红褐细绳从下颌斜过领口。头顶和胸以下出画。|
 
 ### 朱衡
 
@@ -809,9 +811,13 @@ DVD020-C036 · DVD 封绘，出版色。动画设定画集 20 页，姬路展目
 
 ### 铭心
 
+[第 43 集剧情定位](https://animestore.docomo.ne.jp/animestore/ci_pc?partId=11296043&workId=11296) · 六太被扣留时，照料他的女官建议走地下通道。优先查建议逃走的对话，不能将同囚的骊媚认作铭心。时间码待核。
+
 [元州女官，照料六太](../characters/C060/) · [第 43 集列名](https://www.mau2.com/anime/juunikokuki/ep/43)，待核正片。
 
 ### 元魁
+
+[第 43 集剧情定位](https://animestore.docomo.ne.jp/animestore/ci_pc?partId=11296043&workId=11296) · 先查尚隆即位前的元州回述。斡由夺取父亲的州侯之位，不能用后来的斡由官服代替元魁服装。时间码待核。
 
 [元州侯，斡由之父](../characters/C061/) · [第 43 集列名](https://www.mau2.com/anime/juunikokuki/ep/43)，待核正片。
 

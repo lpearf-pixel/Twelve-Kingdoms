@@ -5,7 +5,7 @@
   "aliases": [],
   "group": "雁国",
   "role": "元州侯，斡由之父",
-  "focus": "元州往事与服装",
+  "focus": "尚隆即位前回述中的冠服",
   "variants": [],
   "frames": [],
   "colors": [],
@@ -21,6 +21,17 @@
       "source": "TV 第43集 · d动画商城剧情简介",
       "url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=11296&partId=11296043",
       "evidence": "tv_synopsis"
+    },
+    {
+      "subject": "C036",
+      "object": "C061",
+      "subject_name": "斡由",
+      "object_name": "元魁",
+      "relation": "夺取父亲的州侯之位",
+      "period": "TV 第43集回述，发生在尚隆即位前。与后来扣留六太的事件分开。",
+      "source": "TV 第43集 · d动画商城剧情简介",
+      "url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=11296&partId=11296043",
+      "evidence": "tv_synopsis"
     }
   ],
   "candidate_episodes": [
@@ -29,5 +40,19 @@
   "artbook_pages": "",
   "turnaround": "未核齐",
   "missing": "首张可辨认正片图",
-  "production_ready": false
+  "production_ready": false,
+  "knowledge_notes": [
+    {
+      "source": "第 43 集配音表",
+      "url": "https://www.mau2.com/anime/juunikokuki/ep/43",
+      "kind": "TV 配音定位",
+      "notes": "元魁 · 柴田秀勝。仅作声音线索，未核镜头。"
+    },
+    {
+      "source": "TV 第43集 · d动画商城剧情简介",
+      "url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=11296&partId=11296043",
+      "kind": "TV 分集简介",
+      "notes": "先查尚隆即位前的元州回述。斡由夺取父亲的州侯之位，不能用后来的斡由官服代替元魁服装。"
+    }
+  ]
 }

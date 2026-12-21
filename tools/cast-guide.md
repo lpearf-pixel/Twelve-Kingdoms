@@ -1,5 +1,7 @@
 # 人物档案库
 
+[六太的领口与额链](../docs/portraits.md#六太的领口与额链) · `--variant yuan` 查与幼年更夜同框的往事，`--variant captive` 单查第 42 集额链造型。第 40 集领口取色归 `present`。
+
 [白汕子与前景白兽](../docs/portraits.md#白汕子与前景白兽) · 可按“汕子”查询，选 `child` 查看蓬山照护期的两张正片图与六处取色。[祯卫](../docs/stills.md#祯卫)首图仍待核。
 
 [乐俊人形同框](../docs/portraits.md#乐俊人形同框) · 第 40 集 04:14 补注 L4001。用 `--variant human` 查看人形坐姿和四处取色，`--variant rat` 单查鼠形。
