@@ -29,6 +29,12 @@
       "title": "第19集 · 披挂",
       "note": "按银发、灰色披挂与红色绑带查找。单独保留，勿与第18集金边深袍拼接。",
       "frame_ids": []
+    },
+    {
+      "id": "sea_cover",
+      "title": "出版 · 风之海新潮卷封",
+      "note": "仅限这幅彩色封绘，勿与电视版服装或回戴期拼接。",
+      "frame_ids": []
     }
   ],
   "frames": [
@@ -145,6 +151,18 @@
       "date": "2026-12-20"
     },
     {
+      "id": "BOOK3-C022",
+      "work": "風の海 迷宮の岸",
+      "type": "新潮文库彩色卷封",
+      "notes": "姬路展目46，《青阳之曲》12页。右下小比例人像，浅色长发向右飘，左向侧脸，深色衣层与红色飘带相邻。下缘截断，不能核鞋履或推定王服。",
+      "source": "https://www.shinchosha.co.jp/12kokuki/log/26.html",
+      "image": "https://www.shinchosha.co.jp/12kokuki/img/log/20120913_1.png",
+      "status": "出版色，已核出版社上下图，未验画集内页",
+      "date": "2026-12-21",
+      "image_bottom": "https://www.shinchosha.co.jp/12kokuki/img/log/20120913_2.png",
+      "variant": "sea_cover"
+    },
+    {
       "id": "BOOK3",
       "work": "风之海 迷宫之岸",
       "type": "卷封",
@@ -198,6 +216,17 @@
       "source": "TV 第20集 · Apple TV 日本分集简介",
       "url": "https://tv.apple.com/jp/episode/%E9%A2%A8%E3%81%AE%E6%B5%B7-%E8%BF%B7%E5%AE%AE%E3%81%AE%E5%B2%B8--%E7%B5%82%E7%AB%A0/umc.cmc.6s4959vyngfrtenaae5y20kl6?showId=umc.cmc.2dietkwrdddpedk32ar757bd5",
       "evidence": "tv_synopsis"
+    },
+    {
+      "subject": "C095",
+      "object": "C022",
+      "subject_name": "计都",
+      "object_name": "骁宗",
+      "relation": "与骁宗、黑麒同列于插画目录",
+      "period": "《风之海》第十章，新潮307页。仅作同图检索，未核骑乘动作或知情范围。",
+      "source": "姬路展目47、57 · 仅目录",
+      "url": "https://yamadakawaraban.ninja-web.net/event2025_12himeji_Episode_Novel_TwelveKingdoms_Illustration.pdf#page=2",
+      "evidence": "catalog"
     }
   ],
   "candidate_episodes": [
@@ -206,7 +235,7 @@
     20,
     21
   ],
-  "artbook_pages": "64、65，白银卷2封面（青阳之曲 30），DVD 封绘 11",
+  "artbook_pages": "64、65，白银卷2封面（青阳之曲 30），DVD 封绘 11，风之海新潮卷封（青阳之曲12，展目46）",
   "turnaround": "未核齐",
   "missing": "同装全身正侧背核验",
   "production_ready": false,

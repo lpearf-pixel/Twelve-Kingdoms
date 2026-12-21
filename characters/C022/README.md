@@ -4,7 +4,7 @@
 
 戴国升山者，后为泰王　｜　戴国与蓬山　｜　检索名 驍宗、泰王骁宗
 
-**1 张电视画面**　升山服、军装和王服。画集查页 64、65，白银卷2封面（青阳之曲 30），DVD 封绘 11。待补 同装全身正侧背核验。
+**1 张电视画面**　升山服、军装和王服。画集查页 64、65，白银卷2封面（青阳之曲 30），DVD 封绘 11，风之海新潮卷封（青阳之曲12，展目46）。待补 同装全身正侧背核验。
 
 ![第 18 集 11:35 · 正面上身](../../assets/stills/ep18/11-35.jpg)
 
@@ -18,6 +18,8 @@
 
 **第19集 · 披挂** `hunt`　按银发、灰色披挂与红色绑带查找。单独保留，勿与第18集金边深袍拼接。　暂无已归类镜头
 
+**出版 · 风之海新潮卷封** `sea_cover`　仅限这幅彩色封绘，勿与电视版服装或回戴期拼接。　暂无已归类镜头
+
 ## 人物关系与发生时点
 
 - [泰麒](../C021/) → [骁宗](../C022/)　面对威势而畏惧 · 升山相见　[风之海 迷宫之岸](https://www.shinchosha.co.jp/12kokuki/series/3.html)
@@ -27,6 +29,8 @@
 - [阿选](../C029/) → [骁宗](../C022/)　同为将领，处于竞争关系 · 戴国　[白银之墟 玄之月](https://www.shinchosha.co.jp/12kokuki/series/10.html)
 
 - [泰麒](../C021/) → [骁宗](../C022/)　选为戴王 · TV 第20集，授天敕之前已经选定。泰麒仍担心自己误判，不能据此认定骁宗遭受天罚。　[TV 第20集 · Apple TV 日本分集简介](https://tv.apple.com/jp/episode/%E9%A2%A8%E3%81%AE%E6%B5%B7-%E8%BF%B7%E5%AE%AE%E3%81%AE%E5%B2%B8--%E7%B5%82%E7%AB%A0/umc.cmc.6s4959vyngfrtenaae5y20kl6?showId=umc.cmc.2dietkwrdddpedk32ar757bd5)
+
+- [计都](../C095/) → [骁宗](../C022/)　与骁宗、黑麒同列于插画目录 · 《风之海》第十章，新潮307页。仅作同图检索，未核骑乘动作或知情范围。　[姬路展目47、57 · 仅目录](https://yamadakawaraban.ninja-web.net/event2025_12himeji_Episode_Novel_TwelveKingdoms_Illustration.pdf#page=2)
 
 ## 镜头色样
 
@@ -71,6 +75,10 @@ AC14527 · 近正面 · 见鞋　黑甲、红系带、披风与高靴，附正�
 ![风之海 迷宫之岸 2 DVD 封绘](https://cdn.suruga-ya.jp/database/pics_webp/game/128008837.jpg.webp)
 
 [DVD011-C022 风之海 迷宫之岸 2 · DVD 封绘](https://www.suruga-ya.jp/product/detail/128008837)　动画设定画集 11 页，姬路展目 237。白发后束，侧头下视，宽袖抱住泰麒。不能据封绘确定登极前后。未见完整双鞋或四足。 · [出版色，已看包装缩图，非正片](https://cdn.suruga-ya.jp/database/pics_webp/game/128008837.jpg.webp)
+
+<a href="https://www.shinchosha.co.jp/12kokuki/log/26.html"><img src="https://www.shinchosha.co.jp/12kokuki/img/log/20120913_1.png" width="339" alt="風の海 迷宮の岸（上）"><br><img src="https://www.shinchosha.co.jp/12kokuki/img/log/20120913_2.png" width="339" alt="風の海 迷宮の岸（下）"></a>
+
+[BOOK3-C022 風の海 迷宮の岸 · 新潮文库彩色卷封](https://www.shinchosha.co.jp/12kokuki/log/26.html)　姬路展目46，《青阳之曲》12页。右下小比例人像，浅色长发向右飘，左向侧脸，深色衣层与红色飘带相邻。下缘截断，不能核鞋履或推定王服。 · [出版色，已核出版社上下图，未验画集内页](https://www.shinchosha.co.jp/12kokuki/img/log/20120913_1.png)
 
 ![风之海 迷宫之岸 卷封](https://www.shinchosha.co.jp/12kokuki/img/common/book/124054/pc_book.png)
 

@@ -1,5 +1,19 @@
 # 人物定装与造型参考
 
+## 风之海卷封
+
+<a href="https://www.shinchosha.co.jp/12kokuki/log/26.html"><img src="https://www.shinchosha.co.jp/12kokuki/img/log/20120913_1.png" width="339" alt="风之海卷封上部"><br><img src="https://www.shinchosha.co.jp/12kokuki/img/log/20120913_2.png" width="339" alt="风之海卷封下部"></a>
+
+[新潮社公开稿](https://www.shinchosha.co.jp/12kokuki/log/26.html)分上下两段，对应[姬路展目46](https://yamadakawaraban.ninja-web.net/event2025_12himeji_Episode_Novel_TwelveKingdoms_Illustration.pdf#page=2)，《青阳之曲》第12页。沿用已有 BOOK3 构图，按一幅作品计，新增三条角色标注。用 `sea_cover` 单查出版色。画面为合成构图，人物大小不能互作身高标尺。
+
+|角色与编号|可见部位与遮挡|
+|---|---|
+|[泰麒](../characters/C021/) · BOOK3-C021|左下幼年人形，黑发向后散开，脸向右转，双手捧红花。浅色宽袖覆在深色衣层外，坐姿下摆铺开，未见完整双足。|
+|[白汕子](../characters/C024/) · BOOK3-C024|上方浅色长发，低头朝画左，白色衣袖向右下延伸。下方斑纹兽身与云气交叠，四足与尾端不清。|
+|[骁宗](../characters/C022/) · BOOK3-C022|右下小比例人像，浅色长发向右飘，左向侧脸，深色衣层与红色飘带相邻。下缘截断，不能核鞋履或推定王服。|
+
+封底计都另见展目47，未见原图。不能从封面斑纹反推计都的毛色。
+
 [![R094 庆国女官候选](https://renote.net/files/blobs/proxy/eyJfcmFpbHMiOnsiZGF0YSI6MTA3Nzk5LCJwdXIiOiJibG9iX2lkIn19--24741d6ce4ce4af63ace584748d5c22742e22bad/Gyokuyo_maid.png)](https://renote.net/articles/9630/page/2)
 
 [R094 女官玉叶待核](design-review.md#女官玉叶待核) · 近正面，深色盘髻上有金色饰物，额前两缕卷发，绿色耳坠，黄绿色交领叠浅色内襟。胸下及双脚出画。集号与时间码未核。R065、R066、R067 已复看，仍只作[旅艺人候选](design-review.md#旅艺人母女待核)。
@@ -16,7 +30,7 @@
 
 [蓬山衣饰与转章对谈](character-assets.md#蓬山衣饰与转章对谈) · 泰麒背徽、蓉可披帛和阳子分期查询。第 20 集六太双臂交叠，已更正手势。
 
-[正片取色覆盖](character-assets.md#正片取色覆盖) · 32 名有截图的角色均有镜头色样。全库 94 人中尚有 62 人缺首张正片图，同装三视图另行核验。
+[正片取色覆盖](character-assets.md#正片取色覆盖) · 32 名有截图的角色均有镜头色样。全库 95 人中尚有 63 人缺首张正片图，同装三视图另行核验。
 
 [雁国官服与李斋升山装](character-assets.md#雁国官服与李斋升山装) · 帷湍、成笙和李斋首次有镜头色卡。第 28 集 18:13 的珠晶与供麒仅用于在位期，阳子第 6 集行旅装和第 39 集初敕分开取色。
 

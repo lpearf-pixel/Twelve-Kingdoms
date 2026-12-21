@@ -93,7 +93,8 @@
     "小庸": "C091",
     "飞燕": "C092",
     "氾麟": "C093",
-    "女官玉叶": "C094"
+    "女官玉叶": "C094",
+    "计都": "C095"
   },
   "extra_colors": [],
   "aliases": {
@@ -353,6 +354,12 @@
         "出版 · 黄昏之岸卷封",
         "",
         "失踪与搜寻阶段的组合构图，不能据此认定同场或回戴造型。"
+      ],
+      [
+        "sea_cover",
+        "出版 · 风之海新潮卷封",
+        "",
+        "仅限这幅彩色封绘，勿与电视版服装或回戴期拼接。"
       ]
     ],
     "骁宗": [
@@ -373,6 +380,12 @@
         "第19集 · 披挂",
         "",
         "按银发、灰色披挂与红色绑带查找。单独保留，勿与第18集金边深袍拼接。"
+      ],
+      [
+        "sea_cover",
+        "出版 · 风之海新潮卷封",
+        "",
+        "仅限这幅彩色封绘，勿与电视版服装或回戴期拼接。"
       ]
     ],
     "李斋": [
@@ -679,6 +692,12 @@
         "蓬莱 · 魔性之子",
         "",
         "仅据新潮文库封面，未核同场正片。"
+      ],
+      [
+        "sea_cover",
+        "出版 · 风之海新潮卷封",
+        "",
+        "仅限这幅彩色封绘，勿与电视版服装或回戴期拼接。"
       ]
     ],
     "清秀": [
@@ -1509,6 +1528,20 @@
       "侍奉（待正片核实）",
       "阳子即位初期。不可由职务推定她知晓阳子微服出行的计划。",
       "KEI94"
+    ],
+    [
+      "计都",
+      "骁宗",
+      "与骁宗、黑麒同列于插画目录",
+      "《风之海》第十章，新潮307页。仅作同图检索，未核骑乘动作或知情范围。",
+      "wind47"
+    ],
+    [
+      "飞燕",
+      "李斋",
+      "与李斋同列于插画目录",
+      "《白银之墟》第三卷十四章，新潮125页。未验图，不推断动作或装束。",
+      "silver177"
     ]
   ],
   "approved_designs": {
@@ -1845,6 +1878,12 @@
       "gyoku3",
       "TV 配音定位",
       "第27、28集玉葉署名金田朋子。第33、39集同名者另见 C094。"
+    ],
+    [
+      "计都",
+      "wind47",
+      "出版目录",
+      "封底单列计都，第十章307页另列黑麒、骁宗与计都。均未验原页，不能依白色兽身将第18集配图归入本档。"
     ]
   ],
   "publication_variants": {
@@ -1857,7 +1896,8 @@
       "BOOK3P147-C021": "child",
       "BOOK9P43-C021": "tai_before",
       "BOOK1V1991-C021": "cover_1991",
-      "BOOK9-C021": "twilight_cover"
+      "BOOK9-C021": "twilight_cover",
+      "BOOK3-C021": "sea_cover"
     },
     "李斋": {
       "BOOK10V3-C023": "return",
@@ -1908,7 +1948,8 @@
       "BOOK1V1991-C040": "cover_1991"
     },
     "白汕子": {
-      "BOOK1-C024": "horai"
+      "BOOK1-C024": "horai",
+      "BOOK3-C024": "sea_cover"
     },
     "傲滥": {
       "BOOK1-C028": "horai"
@@ -1938,6 +1979,9 @@
     },
     "桓魋": {
       "BOOK5L-C009": "wind_cover"
+    },
+    "骁宗": {
+      "BOOK3-C022": "sea_cover"
     }
   },
   "credit_sources": {
@@ -1992,6 +2036,14 @@
     "gyoku3": [
       "分集配音表 · 第3页",
       "https://www.mau2.com/anime/juunikokuki/casts?page=3"
+    ],
+    "wind47": [
+      "姬路展目47、57 · 仅目录",
+      "https://yamadakawaraban.ninja-web.net/event2025_12himeji_Episode_Novel_TwelveKingdoms_Illustration.pdf#page=2"
+    ],
+    "silver177": [
+      "姬路展目177 · 仅目录",
+      "https://yamadakawaraban.ninja-web.net/event2025_12himeji_Episode_Novel_TwelveKingdoms_Illustration.pdf#page=4"
     ]
   },
   "publication_panels": {
@@ -2009,6 +2061,9 @@
     "R092B": "https://www.shinchosha.co.jp/12kokuki/img/log/20140227_2.png",
     "R093B": "https://www.shinchosha.co.jp/12kokuki/img/log/20140227_2.png",
     "R059B": "https://www.shinchosha.co.jp/12kokuki/img/log/20140227_2.png",
-    "R027B": "https://www.shinchosha.co.jp/12kokuki/img/log/20140227_2.png"
+    "R027B": "https://www.shinchosha.co.jp/12kokuki/img/log/20140227_2.png",
+    "BOOK3-C021": "https://www.shinchosha.co.jp/12kokuki/img/log/20120913_2.png",
+    "BOOK3-C024": "https://www.shinchosha.co.jp/12kokuki/img/log/20120913_2.png",
+    "BOOK3-C022": "https://www.shinchosha.co.jp/12kokuki/img/log/20120913_2.png"
   }
 }

@@ -12,9 +12,21 @@
   "frames": [],
   "colors": [],
   "publications": [],
-  "relations": [],
+  "relations": [
+    {
+      "subject": "C092",
+      "object": "C023",
+      "subject_name": "飞燕",
+      "object_name": "李斋",
+      "relation": "与李斋同列于插画目录",
+      "period": "《白银之墟》第三卷十四章，新潮125页。未验图，不推断动作或装束。",
+      "source": "姬路展目177 · 仅目录",
+      "url": "https://yamadakawaraban.ninja-web.net/event2025_12himeji_Episode_Novel_TwelveKingdoms_Illustration.pdf#page=4",
+      "evidence": "catalog"
+    }
+  ],
   "candidate_episodes": [],
-  "artbook_pages": "《青阳之曲》26、27页（展目143、144），未验原页，风之海，白心下25页（54），与泰麒、李斋、蓉可同列，仅展目",
+  "artbook_pages": "《青阳之曲》26、27页（展目143、144），未验原页，风之海，白心下25页（54），与泰麒、李斋、蓉可同列，仅展目，白银卷三125页（青阳之曲101，展目177，仅目录）",
   "turnaround": "未核齐",
   "missing": "待查封底单独构图和全身三面",
   "production_ready": false,

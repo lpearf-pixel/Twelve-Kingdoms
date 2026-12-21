@@ -62,7 +62,7 @@ for a, b, label, period, key in data['edges']:
     title, url = sources[key]
     edges.append(dict(subject=ids[a], object=ids[b], subject_name=a, object_name=b,
                       relation=label, period=period, source=title, url=url,
-                      evidence='tv_synopsis' if key in data.get('tv_sources', {}) else {'D39':'tv_synopsis','D43':'tv_synopsis','D40':'tv_synopsis','T03':'tv_preview','KEI94':'provisional','EN7':'provisional','EN8':'provisional','HOU11':'provisional','KOU9':'provisional','K23':'provisional','R':'provisional','TV':'tv','F41':'tv','F01':'tv','CV15':'cast_credit','AG13':'catalog','AG59':'catalog'}.get(key,'publisher_synopsis')))
+                      evidence='tv_synopsis' if key in data.get('tv_sources', {}) else {'D39':'tv_synopsis','D43':'tv_synopsis','D40':'tv_synopsis','T03':'tv_preview','KEI94':'provisional','EN7':'provisional','EN8':'provisional','HOU11':'provisional','KOU9':'provisional','K23':'provisional','R':'provisional','TV':'tv','F41':'tv','F01':'tv','CV15':'cast_credit','wind47':'catalog','silver177':'catalog','AG13':'catalog','AG59':'catalog'}.get(key,'publisher_synopsis')))
 save(out / 'relations.json', edges)
 colors = read('character-colors') + data['extra_colors']
 refs = read('portrait-index')
@@ -87,7 +87,7 @@ for key, cid, phase, angle, foot, digest, width, height in read('design-referenc
         assert key not in data.get('approved_designs', {})
         designs[cid][-1].update(project_approved=False, review_question=data['review_designs'][key])
 def panel_html(item):
-    width, label = (339, item['work']) if (item['id'].startswith('BOOK5P') or item['work'] == '黄昏の岸 暁の天') else (650, '左初版，右新版')
+    width, label = (339, item['work']) if (item['id'].startswith(('BOOK5P','BOOK3-')) or item['work'] == '黄昏の岸 暁の天') else (650, '左初版，右新版')
     return (f'<a href="{item["source"]}"><img src="{item["image"]}" width="{width}" alt="{label}（上）"><br>'
             f'<img src="{item["image_bottom"]}" width="{width}" alt="{label}（下）"></a>')
 
@@ -218,7 +218,7 @@ for name, group, alt, role, focus, episodes, *_ in people:
     else:
         md.append('人物关系待核，空表不代表没有交集。')
     if knowledge:
-        md.append('## 配音与辨认线索' if all(item['kind'] == 'TV 配音定位' for item in knowledge) else '## 当时所知与行动')
+        md.append('## 配音与辨认线索' if all(item['kind'] == 'TV 配音定位' for item in knowledge) else '## 出版目录线索' if all(item['kind'] == '出版目录' for item in knowledge) else '## 当时所知与行动')
         for item in knowledge:
             md.append(f"**{item['kind']}** · [{item['source']}]({item['url']})　{item['notes']}")
     if palette:

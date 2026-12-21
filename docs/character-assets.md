@@ -1,5 +1,7 @@
 # 人物模型资产总览
 
+[风之海卷封](portraits.md#风之海卷封) · 泰麒、白汕子、骁宗可用 `sea_cover` 分查。新增[计都 C095](stills.md#计都)，仅有出版目录线索。
+
 ## 芳国与庆国场次查询
 
 用 `python tools/lookup.py 月溪 --variant visit40` 可同时取回侧面与转身图。其他场次按表中姓名和参数查询。
@@ -50,7 +52,7 @@
 
 [逐镜看图](stills.md) · [按人物筛选](../data/character-assets.csv) · [取色坐标](../data/character-colors.csv) · [画集查页](model-sheets.md)
 
-首批 51 人中 30 人已有正片截图。扩展后共 94 个角色，其中 32 个有截图，6 个先查出版资料，56 个有候选集待核正片。包装群像不计入个人截图。每行的图片链接通往该角色的全部镜头。画集页码据[大阪展清单](https://yamadakawaraban.ninja-web.net/TVanimationTwelveKingdomsCharacterBlueprintList_osaka20240502.pdf)对照，供查阅纸本使用。未取得的页图不计入可用视角。
+首批 51 人中 30 人已有正片截图。扩展后共 95 个角色，其中 32 个有截图，7 个先查出版资料，56 个有候选集待核正片。包装群像不计入个人截图。每行的图片链接通往该角色的全部镜头。画集页码据[大阪展清单](https://yamadakawaraban.ninja-web.net/TVanimationTwelveKingdomsCharacterBlueprintList_osaka20240502.pdf)对照，供查阅纸本使用。未取得的页图不计入可用视角。
 
 ## 更夜与元州往事
 
@@ -179,6 +181,7 @@
 
 |人物与参考图|可见特征与版本|画集页码与待补项|
 |---|---|---|
+|[**计都**](stills.md#计都)|驺虞，待核四足、头尾与斑纹|《青阳之曲》13、54页，仅目录|
 |[**飞燕**](stills.md#飞燕) · [待核](design-review.md#黄昏之岸位置待核)|头部、翼与四肢轮廓|《青阳之曲》26、27页（展目143、144），未验原页。待查封底单独构图和全身三面|
 |[**泰麒**](stills.md#泰麒)<br>[![泰麒](../assets/stills/ep18/04-04.jpg)](stills.md#泰麒)<br>18 集 04:04|蓬莱学生、蓬山幼年、回戴和麒麟形态分别建档<br>右侧黑发、灰白交领和金色双扣，前景遮住腰部|高里要60、61，幼年62、63<br>待补同装全身正侧背核验|
 |[**骁宗**](stills.md#骁宗)<br>[![骁宗](../assets/stills/ep18/11-35.jpg)](stills.md#骁宗)<br>18 集 11:35|升山服、军装和王服<br>白发后束，两侧长鬓。青色内领外罩金边深袍。内领在喉下交叠，浅金宽边横过胸前，画右细杆遮住部分领缘。|64、65<br>待补同装全身正侧背核验|

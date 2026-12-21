@@ -6,7 +6,7 @@
 
 [蓬山衣饰与转章对谈](character-assets.md#蓬山衣饰与转章对谈) · 泰麒背徽、蓉可披帛和阳子分期查询。第 20 集六太双臂交叠，已更正手势。
 
-[正片取色覆盖](character-assets.md#正片取色覆盖) · 32 名有截图的角色均有镜头色样。全库 94 人中尚有 62 人缺首张正片图，同装三视图另行核验。
+[正片取色覆盖](character-assets.md#正片取色覆盖) · 32 名有截图的角色均有镜头色样。全库 95 人中尚有 63 人缺首张正片图，同装三视图另行核验。
 
 [雁国官服与李斋升山装](character-assets.md#雁国官服与李斋升山装) · 帷湍、成笙和李斋首次有镜头色卡。第 28 集 18:13 的珠晶与供麒仅用于在位期，阳子第 6 集行旅装和第 39 集初敕分开取色。
 
@@ -46,7 +46,7 @@
 
 先按人物找图。每张图都可点击放大，集号链接打开 Tubi 正片，时间按该版播放器读到秒，采集与读数有短暂时差，复查可前后找约 2 秒。部分画面裁去控件，只保留人物所在区域。图片权利归原权利人。
 
-**94 个角色档案中，32 个已有截图，56 个有候选集待截图，6 个先查出版资料。** 同框图按角色分别标注，66 个 JPG 对应 106 条图中人物记录。截到局部也会展示，完整三视图须同套衣装、站姿、头脚入画且方向可辨。
+**95 个角色档案中，32 个已有截图，56 个有候选集待截图，7 个先查出版资料。** 同框图按角色分别标注，66 个 JPG 对应 106 条图中人物记录。截到局部也会展示，完整三视图须同套衣装、站姿、头脚入画且方向可辨。
 
 候选集来自[第 1–13 集](https://www.mau2.com/anime/juunikokuki/casts)、[14–26 集](https://www.mau2.com/anime/juunikokuki/casts?page=2)、[27–39 集](https://www.mau2.com/anime/juunikokuki/casts?page=3)及[40–45 集](https://www.mau2.com/anime/juunikokuki/casts?page=4)的配音记录。仅用于找镜头，可能包含回顾或画外音。未列名也不能据此断言没有出镜。当前名单覆盖原图册人物并扩展到部分配角，仍可增加。
 
@@ -430,15 +430,25 @@
 
 ## 戴国与蓬山
 
-[泰麒](#泰麒) · [骁宗](#骁宗) · [李斋](#李斋) · [白汕子](#白汕子) · [蓉可](#蓉可) · [祯卫](#祯卫) · [玉叶](#玉叶) · [傲滥](#傲滥) · [阿选](#阿选) · [醐孙](#醐孙) · [吕迫](#吕迫) · [岩赵](#岩赵) · [少春](#少春) · [飞燕](#飞燕)
+[泰麒](#泰麒) · [骁宗](#骁宗) · [李斋](#李斋) · [白汕子](#白汕子) · [蓉可](#蓉可) · [祯卫](#祯卫) · [玉叶](#玉叶) · [傲滥](#傲滥) · [阿选](#阿选) · [醐孙](#醐孙) · [吕迫](#吕迫) · [岩赵](#岩赵) · [少春](#少春) · [飞燕](#飞燕) · [计都](#计都)
+
+### 计都
+
+[计都 · C095](../characters/C095/) · [姬路展目47、57](https://yamadakawaraban.ninja-web.net/event2025_12himeji_Episode_Novel_TwelveKingdoms_Illustration.pdf#page=2)分别列《风之海》封底与新潮307页的驺虞计都。未验内页，第18集配图中的白兽身份待核。暂无正片截图。
 
 ### 飞燕
+
+[姬路展目177](https://yamadakawaraban.ninja-web.net/event2025_12himeji_Episode_Novel_TwelveKingdoms_Illustration.pdf#page=4)另列《白银之墟》第三卷125页李斋与飞燕，未验图。
 
 [返回戴国与蓬山](#戴国与蓬山) · [个人档案](../characters/C092/) · [卷封待核](design-review.md#黄昏之岸位置待核)
 
 《青阳之曲》26、27页（展目143、144），未验原页。待查封底单独构图和全身三面。暂无正片截图。
 
 ### 泰麒
+
+[风之海卷封](portraits.md#风之海卷封) · BOOK3-C021 · 出版色。左下幼年人形，黑发向后散开，脸向右转，双手捧红花。浅色宽袖覆在深色衣层外，坐姿下摆铺开，未见完整双足。
+
+<a href="https://www.shinchosha.co.jp/12kokuki/log/26.html"><img src="https://www.shinchosha.co.jp/12kokuki/img/log/20120913_1.png" width="160" alt="风之海卷封上部"><br><img src="https://www.shinchosha.co.jp/12kokuki/img/log/20120913_2.png" width="160" alt="风之海卷封下部"></a>
 
 [![U-NEXT 第18集](https://imgc.nxtv.jp/img/info/eps/00004/ED00004754.png?f=jpg&q=H&p=W320)](https://video.unext.jp/episode/SID0002220/ED00004754)
 
@@ -482,6 +492,10 @@ BOOK10 · 白銀の墟 玄の月（一） · 出版色。回戴寻王。向画�
 
 ### 骁宗
 
+[风之海卷封](portraits.md#风之海卷封) · BOOK3-C022 · 出版色。右下小比例人像，浅色长发向右飘，左向侧脸，深色衣层与红色飘带相邻。下缘截断，不能核鞋履或推定王服。
+
+<a href="https://www.shinchosha.co.jp/12kokuki/log/26.html"><img src="https://www.shinchosha.co.jp/12kokuki/img/log/20120913_1.png" width="160" alt="风之海卷封上部"><br><img src="https://www.shinchosha.co.jp/12kokuki/img/log/20120913_2.png" width="160" alt="风之海卷封下部"></a>
+
 [![骁宗](https://www.shinchosha.co.jp/12kokuki/img/common/book/124063/pc_book.png)](https://www.shinchosha.co.jp/12kokuki/series/10.html)
 
 BOOK10V2-C022 · 白銀の墟 玄の月（二） · 出版色。正面略低头，白发披散，暗色衣层。仅上身，未见鞋。
@@ -509,6 +523,10 @@ BOOK10V3-C023 · 白銀の墟 玄の月（三） · 出版色。面向画面左�
 |[![李斋 正面至腰](../assets/stills/ep18/20-05.jpg)](../assets/stills/ep18/20-05.jpg)|[第 18 集](https://tubitv.com/tv-shows/556882/s01-e18-sea-of-the-wind-shore-of-the-labyrinth-pt-4) **20:05** · TV18-16<br>**正面至腰**<br>红棕长发，青领紫衣、金色扣饰与深红腰带。内领灰白，青领外叠斜向滚边，画左锁骨下有两枚圆扣，腰带下缘另有金饰。双脚出画。|
 
 ### 白汕子
+
+[风之海卷封](portraits.md#风之海卷封) · BOOK3-C024 · 出版色。上方浅色长发，低头朝画左，白色衣袖向右下延伸。下方斑纹兽身与云气交叠，四足与尾端不清。
+
+<a href="https://www.shinchosha.co.jp/12kokuki/log/26.html"><img src="https://www.shinchosha.co.jp/12kokuki/img/log/20120913_1.png" width="160" alt="风之海卷封上部"><br><img src="https://www.shinchosha.co.jp/12kokuki/img/log/20120913_2.png" width="160" alt="风之海卷封下部"></a>
 
 [R024 初版位置待核](design-review.md#初版封面位置待核) · 不计正片。
 

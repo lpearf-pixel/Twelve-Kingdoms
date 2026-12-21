@@ -1,0 +1,43 @@
+{
+  "schema": 1,
+  "id": "C095",
+  "name": "计都",
+  "aliases": [
+    "計都",
+    "騶虞（計都）",
+    "驺虞（计都）"
+  ],
+  "group": "戴国与蓬山",
+  "role": "驺虞，姬路展目47、57列名",
+  "focus": "头部、斑纹、四足与尾部",
+  "variants": [],
+  "frames": [],
+  "colors": [],
+  "publications": [],
+  "relations": [
+    {
+      "subject": "C095",
+      "object": "C022",
+      "subject_name": "计都",
+      "object_name": "骁宗",
+      "relation": "与骁宗、黑麒同列于插画目录",
+      "period": "《风之海》第十章，新潮307页。仅作同图检索，未核骑乘动作或知情范围。",
+      "source": "姬路展目47、57 · 仅目录",
+      "url": "https://yamadakawaraban.ninja-web.net/event2025_12himeji_Episode_Novel_TwelveKingdoms_Illustration.pdf#page=2",
+      "evidence": "catalog"
+    }
+  ],
+  "candidate_episodes": [],
+  "artbook_pages": "《青阳之曲》13、54页，风之海封底及新潮307页（展目47、57，仅目录）",
+  "turnaround": "未核齐",
+  "missing": "封底单兽图、同场识别与全身三面",
+  "production_ready": false,
+  "knowledge_notes": [
+    {
+      "source": "姬路展目47、57 · 仅目录",
+      "url": "https://yamadakawaraban.ninja-web.net/event2025_12himeji_Episode_Novel_TwelveKingdoms_Illustration.pdf#page=2",
+      "kind": "出版目录",
+      "notes": "封底单列计都，第十章307页另列黑麒、骁宗与计都。均未验原页，不能依白色兽身将第18集配图归入本档。"
+    }
+  ]
+}

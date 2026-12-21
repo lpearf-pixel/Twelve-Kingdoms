@@ -29,6 +29,12 @@
       "title": "蓬莱 · 魔性之子",
       "note": "仅据新潮文库封面，未核同场正片。",
       "frame_ids": []
+    },
+    {
+      "id": "sea_cover",
+      "title": "出版 · 风之海新潮卷封",
+      "note": "仅限这幅彩色封绘，勿与电视版服装或回戴期拼接。",
+      "frame_ids": []
     }
   ],
   "frames": [
@@ -118,6 +124,18 @@
       "status": "出版色，已核出版社封面缩图，未验画集原页",
       "date": "2026-12-20",
       "variant": "horai"
+    },
+    {
+      "id": "BOOK3-C024",
+      "work": "風の海 迷宮の岸",
+      "type": "新潮文库彩色卷封",
+      "notes": "姬路展目46，《青阳之曲》12页。上方浅色长发，低头朝画左，白色衣袖向右下延伸。下方斑纹兽身与云气交叠，四足与尾端不清。",
+      "source": "https://www.shinchosha.co.jp/12kokuki/log/26.html",
+      "image": "https://www.shinchosha.co.jp/12kokuki/img/log/20120913_1.png",
+      "status": "出版色，已核出版社上下图，未验画集内页",
+      "date": "2026-12-21",
+      "image_bottom": "https://www.shinchosha.co.jp/12kokuki/img/log/20120913_2.png",
+      "variant": "sea_cover"
     }
   ],
   "relations": [
@@ -141,7 +159,7 @@
     19,
     21
   ],
-  "artbook_pages": "DVD 封绘 10，魔性の子封面（青阳之曲 6），初版《魔性之子》久远之庭5（位置待核），白心《风之海》上103页（51），仅展目",
+  "artbook_pages": "DVD 封绘 10，魔性の子封面（青阳之曲 6），初版《魔性之子》久远之庭5（位置待核），白心《风之海》上103页（51），仅展目，风之海新潮卷封（青阳之曲12，展目46）",
   "turnaround": "未核齐",
   "missing": "左侧躯干斑纹可见，缺完整四足及正背面",
   "production_ready": false,
