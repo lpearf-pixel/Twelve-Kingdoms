@@ -3,6 +3,7 @@
   "id": "C065",
   "name": "卖糖玉叶",
   "aliases": [
+    "玉葉（金田朋子）",
     "飴売り玉葉",
     "卖糖的玉叶",
     "卖糖玉葉"
@@ -45,15 +46,29 @@
       "source": "https://renote.net/articles/9630/page/3",
       "image": "https://renote.net/files/blobs/proxy/eyJfcmFpbHMiOnsiZGF0YSI6MTAxMzcwLCJwdXIiOiJibG9iX2lkIn19--596a2010aee6dac8b46246c66fb36d8066eea62e/5ed2dc77846c2d9fd699f9c5e66efbbe.png",
       "work": "RENOTE 第3页，标注来自 NeoApo",
-      "notes": "已有待核页外链，本轮未重新加载图像。",
+      "notes": "近正面，双髻垂红绳，额前金色饰物，红衣浅领。胸以下及脚出画，未见糖艺道具。",
       "status": "未采纳，集号、时间码与时期待核",
-      "date": "2026-12-20",
+      "date": "2026-12-21",
       "review_question": "双髻、额饰及红衣是否对应卖糖少女？需排除同名的碧霞玄君。",
       "project_approved": false,
       "evidence": "third_party",
       "variant": null,
       "episode": null,
       "time": null
+    }
+  ],
+  "knowledge_notes": [
+    {
+      "source": "分集配音表 · 第1页",
+      "url": "https://www.mau2.com/anime/juunikokuki/casts",
+      "kind": "TV 配音定位",
+      "notes": "第3、5、7、8集玉葉署名金田朋子。"
+    },
+    {
+      "source": "分集配音表 · 第3页",
+      "url": "https://www.mau2.com/anime/juunikokuki/casts?page=3",
+      "kind": "TV 配音定位",
+      "notes": "第27、28集玉葉署名金田朋子。第33、39集同名者另见 C094。"
     }
   ]
 }

@@ -1,5 +1,11 @@
 # 造型确认记录
 
+## 女官玉叶待核
+
+[![R094 女官玉叶候选](https://renote.net/files/blobs/proxy/eyJfcmFpbHMiOnsiZGF0YSI6MTA3Nzk5LCJwdXIiOiJibG9iX2lkIn19--24741d6ce4ce4af63ace584748d5c22742e22bad/Gyokuyo_maid.png)](https://renote.net/articles/9630/page/2)
+
+R094 · [女官玉叶 C094](../characters/C094/) · [RENOTE](https://renote.net/articles/9630/page/2) 标注图源为 12kingdoms.fandom.com。近正面，深色盘髻上有金色饰物，额前两缕卷发，绿色耳坠，黄绿色交领叠浅色内襟。胸下及双脚出画。条目将此图配给庆国女官，但图中没有阳子或场景标识，须与同集称呼及服装核对，排除碧霞玄君。 暂不采纳，不取色。
+
 ## 高里宅门前背影待核
 
 [![UN20 门前背影](https://imgc.nxtv.jp/img/info/eps/00004/ED00004756.png?f=jpg&q=H&p=W320)](https://video.unext.jp/episode/SID0002220/ED00004756)

@@ -18,6 +18,6 @@
 
 [![R066 微真](https://renote.net/files/blobs/proxy/eyJfcmFpbHMiOnsiZGF0YSI6MTIwMDI2LCJwdXIiOiJibG9iX2lkIn19--09907630080446cd610ad533ba843f2784d83b5f/3431167ddf627ee36e6f970ec9d31baf.png)](https://renote.net/articles/9630/page/3)
 
-R066 · RENOTE 第3页，标注来自 NeoApo · 未采纳，集号、时间码与时期待核。已有待核页外链，本轮未重新加载图像。 盘髻、浅色衣领的女性是否为微真？缺母女同框或场景标记。
+R066 · RENOTE 第3页，标注来自 NeoApo · 未采纳，集号、时间码与时期待核。斜面微笑，盘髻上插细簪，浅绿交领，身前可见手指。腰脚出画，缺母女同框。 盘髻、浅色衣领的女性是否为微真？缺母女同框或场景标记。
 
 候选集号　5 7 8 27 28

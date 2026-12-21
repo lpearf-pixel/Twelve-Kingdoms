@@ -1026,6 +1026,17 @@
       "source": "TV 第45集 · Apple TV 日本分集简介",
       "url": "https://tv.apple.com/jp/episode/%E6%9D%B1%E3%81%AE%E6%B5%B7%E7%A5%9E-%E8%A5%BF%E3%81%AE%E6%BB%84%E6%B5%B7--%E8%BB%A2%E7%AB%A0/umc.cmc.2z50uifhf34c13qcv7xzf9053?showId=umc.cmc.2dietkwrdddpedk32ar757bd5",
       "evidence": "tv_synopsis"
+    },
+    {
+      "subject": "C094",
+      "object": "C001",
+      "subject_name": "女官玉叶",
+      "object_name": "中岛阳子",
+      "relation": "侍奉（待正片核实）",
+      "period": "阳子即位初期。不可由职务推定她知晓阳子微服出行的计划。",
+      "source": "二手人物条目，待核正片与原文",
+      "url": "https://renote.net/articles/9630/page/2",
+      "evidence": "provisional"
     }
   ],
   "candidate_episodes": [

@@ -3,6 +3,7 @@
   "id": "C027",
   "name": "玉叶",
   "aliases": [
+    "玉葉（津田匠子）",
     "玉葉",
     "碧霞玄君玉葉",
     "碧霞玄君",
@@ -70,6 +71,14 @@
       "episode": null,
       "time": null,
       "image_bottom": "https://www.shinchosha.co.jp/12kokuki/img/log/20140227_2.png"
+    }
+  ],
+  "knowledge_notes": [
+    {
+      "source": "分集配音表 · 第2页",
+      "url": "https://www.mau2.com/anime/juunikokuki/casts?page=2",
+      "kind": "TV 配音定位",
+      "notes": "第15、17、18、20、21集碧霞玄君玉葉署名津田匠子。第22、24集同名者另见 C094。"
     }
   ]
 }

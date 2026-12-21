@@ -84,6 +84,8 @@
 
 - [尚隆](../C030/) → [中岛阳子](../C001/)　向阳子讲述斡由的往事 · TV 第45集转章，阳子回想尚隆讲述的内容。阳子没有亲历元州之乱。　[TV 第45集 · Apple TV 日本分集简介](https://tv.apple.com/jp/episode/%E6%9D%B1%E3%81%AE%E6%B5%B7%E7%A5%9E-%E8%A5%BF%E3%81%AE%E6%BB%84%E6%B5%B7--%E8%BB%A2%E7%AB%A0/umc.cmc.2z50uifhf34c13qcv7xzf9053?showId=umc.cmc.2dietkwrdddpedk32ar757bd5)
 
+- [女官玉叶](../C094/) → [中岛阳子](../C001/)　侍奉（待正片核实） · 阳子即位初期。不可由职务推定她知晓阳子微服出行的计划。　[二手人物条目，待核正片与原文](https://renote.net/articles/9630/page/2)
+
 ## 当时所知与行动
 
 **行动** · [TV 第33集 · Hulu 日本分集简介](https://www.hulu.jp/watch/60740282)　与景麒前往明郭调查和州情况。此时不能预设她已经掌握第39集的幕后线索。

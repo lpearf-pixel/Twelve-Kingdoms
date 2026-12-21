@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "id": "C094",
+  "name": "女官玉叶",
+  "aliases": [
+    "女官玉葉",
+    "庆国玉叶",
+    "慶国玉葉",
+    "玉葉（寺内よりえ）"
+  ],
+  "group": "庆国及庆国相关人物",
+  "role": "庆国女官，阳子即位初期的侍奉者（次级资料）",
+  "focus": "金波宫侍立、发髻、交领与鞋履",
+  "variants": [],
+  "frames": [],
+  "colors": [],
+  "publications": [],
+  "relations": [
+    {
+      "subject": "C094",
+      "object": "C001",
+      "subject_name": "女官玉叶",
+      "object_name": "中岛阳子",
+      "relation": "侍奉（待正片核实）",
+      "period": "阳子即位初期。不可由职务推定她知晓阳子微服出行的计划。",
+      "source": "二手人物条目，待核正片与原文",
+      "url": "https://renote.net/articles/9630/page/2",
+      "evidence": "provisional"
+    }
+  ],
+  "candidate_episodes": [
+    22,
+    24,
+    33,
+    39
+  ],
+  "artbook_pages": "",
+  "turnaround": "未核齐",
+  "missing": "首张可辨正片图与同装全身三面",
+  "production_ready": false,
+  "review_candidates": [
+    {
+      "id": "R094",
+      "source": "https://renote.net/articles/9630/page/2",
+      "image": "https://renote.net/files/blobs/proxy/eyJfcmFpbHMiOnsiZGF0YSI6MTA3Nzk5LCJwdXIiOiJibG9iX2lkIn19--24741d6ce4ce4af63ace584748d5c22742e22bad/Gyokuyo_maid.png",
+      "work": "RENOTE 第2页，标注来自 12kingdoms.fandom.com",
+      "notes": "近正面，深色盘髻上有金色饰物，额前两缕卷发，绿色耳坠，黄绿色交领叠浅色内襟。胸下及双脚出画。",
+      "status": "未采纳，集号、时间码与时期待核",
+      "date": "2026-12-21",
+      "review_question": "条目将此图配给庆国女官，但图中没有阳子或场景标识，须与同集称呼及服装核对，排除碧霞玄君。",
+      "project_approved": false,
+      "evidence": "third_party",
+      "variant": null,
+      "episode": null,
+      "time": null
+    }
+  ],
+  "knowledge_notes": [
+    {
+      "source": "分集配音表 · 第2页",
+      "url": "https://www.mau2.com/anime/juunikokuki/casts?page=2",
+      "kind": "TV 配音定位",
+      "notes": "第22、24集玉葉署名寺内よりえ。与津田匠子的碧霞玄君分查。"
+    },
+    {
+      "source": "分集配音表 · 第3页",
+      "url": "https://www.mau2.com/anime/juunikokuki/casts?page=3",
+      "kind": "TV 配音定位",
+      "notes": "第33、39集玉葉署名寺内よりえ。第27、28集同名署名金田朋子，另见 C065。"
+    }
+  ]
+}
