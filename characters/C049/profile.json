@@ -40,7 +40,19 @@
       "date": "2026-12-20"
     }
   ],
-  "relations": [],
+  "relations": [
+    {
+      "subject": "C049",
+      "object": "C001",
+      "subject_name": "苍猿",
+      "object_name": "中岛阳子",
+      "relation": "以再次遭背叛的说法动摇阳子",
+      "period": "TV 第6集，阳子在乐俊处醒来后的夜里。这是苍猿的说辞，不能据此认定乐俊背叛她。",
+      "source": "TV 第6集 · MyVideo 分集简介",
+      "url": "https://www.myvideo.net.tw/details/0/328617",
+      "evidence": "tv_synopsis"
+    }
+  ],
   "candidate_episodes": [
     1,
     3,
@@ -53,7 +65,7 @@
     23,
     30
   ],
-  "artbook_pages": "少年39a着彩、39b背面及表情，DVD 封绘 7",
+  "artbook_pages": "少年39a着彩、39b背面及表情，DVD 封绘 7，新潮《月之影》上131页（展目28，《青阳之曲》43页，仅目录），总集篇封绘21（仅列名，位置未核）",
   "turnaround": "未核齐",
   "missing": "首张可辨认正片图",
   "production_ready": false,

@@ -62,6 +62,10 @@
 
 ### 中岛阳子
 
+[![十二国记的世界 · 月之影 影之海篇](https://cdn.suruga-ya.jp/pics_webp/boxart_m/128013444m.jpg.webp)](https://www.suruga-ya.jp/kaitori/kaitori_detail/128013444)
+
+DVD021-C001 · 右侧红发，脸向画左，浅色衣肩与手臂可见。下半身被标题和前景遮挡。仅作出版参考，未见完整双鞋或四足。
+
 [BOOK2U-C001 出版色](portraits.md#月之影上卷阳子) · 屈腿持剑，双鞋入画，未计入 TV 站姿。
 
 [![U-NEXT 第14集](https://imgc.nxtv.jp/img/info/eps/00004/ED00004750.png?f=jpg&q=H&p=W320)](https://video.unext.jp/episode/SID0002220/ED00004750)
@@ -123,6 +127,14 @@
 
 ### 景麒
 
+[![十二国记的世界 · 风之万里 黎明之空篇](https://cdn.suruga-ya.jp/pics_webp/boxart_m/128013446m.jpg.webp)](https://www.suruga-ya.jp/kaitori/kaitori_detail/128013446)
+
+DVD023-C002 · 转变后兽形，浅色长吻斜向左下，金黄鬃毛沿画面右侧展开。躯干与四足不完整。仅作出版参考，未见完整双鞋或四足。
+
+[![十二国记的世界 · 月之影 影之海篇](https://cdn.suruga-ya.jp/pics_webp/boxart_m/128013444m.jpg.webp)](https://www.suruga-ya.jp/kaitori/kaitori_detail/128013444)
+
+DVD021-C002 · 上部浅金长发人形，脸向画面左侧，颈肩部分被红发遮住。仅作出版参考，未见完整双鞋或四足。
+
 [![U-NEXT 第25集](https://imgc.nxtv.jp/img/info/eps/00004/ED00004761.png?f=avif&q=M&p=W320)](https://video.unext.jp/episode/SID0002220/ED00004761)
 
 分集配图 · 时间码待核 · UN25-C002 景麒 · 兽形左向侧面。右侧角和耳朵靠近上缘，浅色长鬃沿胸前下垂。后躯出右框，蹄被前缘遮挡。与人形 DA25-C002 分开。 躯干 240,89 取样 #BEB6AF。
@@ -147,6 +159,10 @@
 |[![景麒 左前景肩背](../assets/stills/ep01/12-15.jpg)](../assets/stills/ep01/12-15.jpg)|[第 1 集](https://tubitv.com/tv-shows/556865/s01-e01-shadow-of-the-moon-sea-of-the-shadow-pt-1) **12:15** · J0103<br>**左前景肩背**<br>左侧逆光长发、灰紫肩袖与黑色衣身。头脸和脚出画，右侧阳子另见 Y0105。|
 
 ### 乐俊
+
+[![乐俊鼠形](https://www.shinchosha.co.jp/12kokuki/img/log/20120803_1.png)](https://www.shinchosha.co.jp/12kokuki/log/24.html)
+
+BOOK2R-C003 · 鼠形仰望阳子，圆耳、眼周深浅毛色分界、口鼻及长须可见。仅核公开上半图，未见完整足爪。书页和颜色待核，不与 TV 色样混用。
 
 [![U-NEXT 第29集](https://imgc.nxtv.jp/img/info/eps/00004/ED00004765.png?f=avif&q=M&p=W320)](https://video.unext.jp/episode/SID0002220/ED00004765)
 
@@ -461,6 +477,10 @@
 《青阳之曲》26、27页（展目143、144），未验原页。待查封底单独构图和全身三面。暂无正片截图。
 
 ### 泰麒
+
+[![十二国记的世界 · 风之海 迷宫之岸篇](https://cdn.suruga-ya.jp/pics_webp/boxart_m/128013445m.jpg.webp)](https://www.suruga-ya.jp/kaitori/kaitori_detail/128013445)
+
+DVD022-C021 · 黑发幼年人形，侧脸朝画面左侧，发束向背后展开。肩下与其他人物重叠。仅作出版参考，未见完整双鞋或四足。
 
 [泰麒年龄对照](portraits.md#泰麒年龄对照) · 10 岁蓬山与 11–17 岁蓬莱的出版局部分开，不计正片。
 
@@ -1011,6 +1031,8 @@ DVD020-C036 · DVD 封绘，出版色。动画设定画集 20 页，姬路展目
 待截图，先查第 3、4、5、6、8、10、12、13、14 集。
 
 ### 苍猿
+
+[第6集简介](https://www.myvideo.net.tw/details/0/328617) · 先查阳子在乐俊处醒来后的夜谈。现存 05:39、16:00、21:34、22:16 四帧均未见苍猿。另查[总集篇封绘](portraits.md#动画-dvd-封绘)，仅展目列名，未定位。
 
 [![月之影 影之海 2](https://cdn.suruga-ya.jp/database/pics_webp/game/128007817.jpg.webp)](https://www.suruga-ya.jp/product/detail/128007817)
 

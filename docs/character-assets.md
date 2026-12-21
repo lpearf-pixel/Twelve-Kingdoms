@@ -1,5 +1,7 @@
 # 人物模型资产总览
 
+[总集篇三张封绘](portraits.md#动画-dvd-封绘) · 仅标注可辨位置。另见[乐俊鼠形仰视](portraits.md#乐俊鼠形仰视)和[苍猿第6集夜谈线索](stills.md#苍猿)。
+
 [泰麒年龄对照](portraits.md#泰麒年龄对照) · `age10` 与 `age11_17` 分查黑白出版图。[项梁](stills.md#项梁)与[耶利](stills.md#耶利)只核到插画目录。
 
 [阳子持剑与鞋履](portraits.md#月之影上卷阳子) · `moon_cover` 只查上卷出版色。[呀峰、升纮近景](design-review.md#和州近景待核)待核，均缺首张正片。
@@ -257,7 +259,7 @@
 |[**采麒**](stills.md#采麒)<br>[包装线索](../characters/C046/) · 待截图|人形和兽形<br>优先查第 27 集|81a、81b · [出版封面](../characters/C046/)<br>待补首张可辨认正片图|
 |[**塙王**](stills.md#塙王)<br>待截图|朝服<br>优先查第 3、4、5 集|[57a](https://yamadakawaraban.ninja-web.net/TVanimationTwelveKingdomsCharacterBlueprintList_osaka20240502.pdf) 全身、表情与鹦鹉共4态，仅见展目<br>待补首张可辨认正片图|
 |[**塙麟**](stills.md#塙麟)<br>[第 5 集配图](../characters/C048/)，待截图|人形和兽形<br>优先查第 3、4、5 集|57b 全身、表情与耳饰共5态，《月之影》新潮上257、旧版上249（目录）<br>待补首张可辨认正片图|
-|[**苍猿**](stills.md#苍猿)<br>[已采纳造型](../characters/C049/) · [DVD 封绘](portraits.md#动画-dvd-封绘) · [包装线索](../characters/C049/) · 待截图|面部与体态<br>优先查第 1、3、4 集|少年39a着彩、39b背面及表情<br>待补首张可辨认正片图|
+|[**苍猿**](stills.md#苍猿)<br>[已采纳造型](../characters/C049/) · [DVD 封绘](portraits.md#动画-dvd-封绘) · [包装线索](../characters/C049/) · 待截图|面部与体态<br>优先查第 6 集夜谈与第 1、3、4 集|少年39a着彩、39b背面及表情<br>待补首张可辨认正片图|
 |[**班渠**](stills.md#班渠)<br>待截图|兽形<br>优先查第 2、27、33 集|页码待核<br>待补首张可辨认正片图|
 |[**芥瑚**](stills.md#芥瑚)<br>[第 2 集配图](../characters/C051/)，待截图|兽形与面部<br>优先查第 1、2 集|40 · [出版兽形](portraits.md#三幅出版插画)<br>待补首张可辨认正片图|
 |[**骠骑**](stills.md#骠骑)<br>待截图|头部和兽身轮廓<br>优先查第 1、2、29 集|40 · [出版兽形](portraits.md#三幅出版插画)<br>待补首张可辨认正片图|

@@ -1,5 +1,11 @@
 # 人物定装与造型参考
 
+## 乐俊鼠形仰视
+
+[![乐俊鼠形](https://www.shinchosha.co.jp/12kokuki/img/log/20120803_1.png)](https://www.shinchosha.co.jp/12kokuki/log/24.html)
+
+BOOK2R-C003 · 鼠形仰望阳子，圆耳、眼周深浅毛色分界、口鼻及长须可见。仅核公开上半图，未见完整足爪。书页和颜色待核，不与 TV 色样混用。
+
 ## 泰麒年龄对照
 
 [新潮社《白银之墟》专题](https://www.shinchosha.co.jp/12kokuki/hakuginnooka/)按年龄回顾前作。下列两幅只按专题定位，未见原书页码。黑白部分颜色待定，均不可作回戴服装、TV 核色或站姿三视图。
@@ -408,10 +414,13 @@
 
 ## 动画 DVD 封绘
 
-10 张包装缩图，涉及 14 人、24 条分人标注。按[姬路展目录](https://yamadakawaraban.ninja-web.net/event2025_12himeji_Extra1_TVanimation_TwelveKingdoms_Illustration.pdf)的动画设定画集页码编号。已看商品页封面，未核画集内页。均为出版色，未见完整双鞋或四足，无正片时间码，不计入三视图。点图查看来源。
+13 张包装缩图，涉及 14 人、28 条分人标注。按[姬路展目录](https://yamadakawaraban.ninja-web.net/event2025_12himeji_Extra1_TVanimation_TwelveKingdoms_Illustration.pdf)的动画设定画集页码编号。已看商品页封面，未核画集内页。均为出版色，未见完整双鞋或四足，无正片时间码，不计入三视图。点图查看来源。
 
 |缩略图与出处|可见部位与限制|
 |---|---|
+|[![十二国记的世界 · 月之影 影之海篇](https://cdn.suruga-ya.jp/pics_webp/boxart_m/128013444m.jpg.webp)](https://www.suruga-ya.jp/kaitori/kaitori_detail/128013444)<br>十二国记的世界 · 月之影 影之海篇 · [展目 293](https://yamadakawaraban.ninja-web.net/event2025_12himeji_Extra1_TVanimation_TwelveKingdoms_Illustration.pdf#page=2)|[中岛阳子 DVD021-C001](../characters/C001/) 右侧红发，脸向画左，浅色衣肩与手臂可见。下半身被标题和前景遮挡。<br>[景麒 DVD021-C002](../characters/C002/) 上部浅金长发人形，脸向画面左侧，颈肩部分被红发遮住。<br>仅列名，位置未核：杉本优香、乐俊、苍猿。|
+|[![十二国记的世界 · 风之海 迷宫之岸篇](https://cdn.suruga-ya.jp/pics_webp/boxart_m/128013445m.jpg.webp)](https://www.suruga-ya.jp/kaitori/kaitori_detail/128013445)<br>十二国记的世界 · 风之海 迷宫之岸篇 · [展目 294](https://yamadakawaraban.ninja-web.net/event2025_12himeji_Extra1_TVanimation_TwelveKingdoms_Illustration.pdf#page=3)|[泰麒 DVD022-C021](../characters/C021/) 黑发幼年人形，侧脸朝画面左侧，发束向背后展开。肩下与其他人物重叠。<br>仅列名，位置未核：骁宗、六太、尚隆。|
+|[![十二国记的世界 · 风之万里 黎明之空篇](https://cdn.suruga-ya.jp/pics_webp/boxart_m/128013446m.jpg.webp)](https://www.suruga-ya.jp/kaitori/kaitori_detail/128013446)<br>十二国记的世界 · 风之万里 黎明之空篇 · [展目 295](https://yamadakawaraban.ninja-web.net/event2025_12himeji_Extra1_TVanimation_TwelveKingdoms_Illustration.pdf#page=3)|[景麒 DVD023-C002](../characters/C002/) 转变后兽形，浅色长吻斜向左下，金黄鬃毛沿画面右侧展开。躯干与四足不完整。<br>仅列名，位置未核：大木铃、祥琼、中岛阳子、乐俊、浅野郁也。|
 |[![东之海神 西之沧海 2](https://cdn.suruga-ya.jp/database/pics_webp/game/128010899.jpg.webp)](https://www.suruga-ya.jp/product/detail/128010899)<br>东之海神 西之沧海 2 · [展目 292](https://yamadakawaraban.ninja-web.net/event2025_12himeji_Extra1_TVanimation_TwelveKingdoms_Illustration.pdf#page=2)|[斡由](../characters/C036/) · DVD020-C036　背景左向侧脸，长发后束，浅紫衣领，肩部以下被前景遮挡。<br>[尚隆](../characters/C030/) · DVD020-C030　前景向右转头，长黑发、赭色外衣与浅色领缘，露出一侧肩臂。|
 |[![月之影 影之海 2](https://cdn.suruga-ya.jp/database/pics_webp/game/128007817.jpg.webp)](https://www.suruga-ya.jp/product/detail/128007817)<br>月之影 影之海 2 · [展目 190](https://yamadakawaraban.ninja-web.net/event2025_12himeji_Extra1_TVanimation_TwelveKingdoms_Illustration.pdf#page=1)|[苍猿](../characters/C049/) · DVD007-C049　右上大幅低头侧脸，蓝灰发丝与蓝色面部，未见衣摆。<br>[浅野郁也](../characters/C039/) · DVD007-C039　左上低头，深色短发，面部侧转，手靠近刀身。<br>[杉本优香](../characters/C038/) · DVD007-C038　左下低头，深发、浅色上衣，身体被前景遮挡。<br>[中岛阳子](../characters/C001/) · DVD007-C001　右下红发，侧脸朝左，俯身与刀身同框，难辨完整衣层。|
 |[![月之影 影之海 3](https://cdn.suruga-ya.jp/pics_webp/boxart_m/128008022m.jpg.webp)](https://www.suruga-ya.jp/kaitori/kaitori_detail/128008022)<br>月之影 影之海 3 · [展目 191](https://yamadakawaraban.ninja-web.net/event2025_12himeji_Extra1_TVanimation_TwelveKingdoms_Illustration.pdf#page=1)|[中岛阳子](../characters/C001/) · DVD008-C001　行旅中动态持剑，长发后束、长袖、腰间浅色系布与深色长裤。弯腰屈腿，脚部不完整，不能作平视侧身。<br>[乐俊](../characters/C003/) · DVD008-C003　左下鼠形，仰头，颈部有系带，身体局部被标题挡住。|

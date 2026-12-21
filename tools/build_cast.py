@@ -264,7 +264,7 @@ for name, group, alt, role, focus, episodes, *_ in people:
         for p in pub:
             if p.get('image_bottom'):
                 md.append(panel_html(p))
-            elif p['id'].startswith(('P','BOOK','BX','DVD')) or p['id']=='Z01':
+            elif p['id'].startswith(('P','BOOK','BX','DVD','TAI')) or p['id']=='Z01':
                 md.append(f"![{p['work']} {p['type']}]({p['image']})")
             md.append(f"[{p['id']} {p['work']} · {p['type']}]({p['source']})　{p['notes']} · [{p['status']}]({p['image']})")
     md.append('候选集号　' + (episodes or '待查'))

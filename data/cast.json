@@ -1609,6 +1609,20 @@
       "为保护泰麒与醐孙交手",
       "TV 第17集，泰麒腕部被锁链缠住后。简介未提供招式或服饰细节。",
       "MV17"
+    ],
+    [
+      "苍猿",
+      "中岛阳子",
+      "以再次遭背叛的说法动摇阳子",
+      "TV 第6集，阳子在乐俊处醒来后的夜里。这是苍猿的说辞，不能据此认定乐俊背叛她。",
+      "MV06"
+    ],
+    [
+      "乐俊",
+      "中岛阳子",
+      "说明半兽身份并提议送阳子去雁国",
+      "TV 第6集，阳子尚未放下戒心。同行提议与后来建立的信任分开。",
+      "MV06"
     ]
   ],
   "approved_designs": {
@@ -1807,6 +1821,10 @@
     "MV17": [
       "TV 第17集 · MyVideo 分集简介",
       "https://www.myvideo.net.tw/details/0/329158"
+    ],
+    "MV06": [
+      "TV 第6集 · MyVideo 分集简介",
+      "https://www.myvideo.net.tw/details/0/328617"
     ]
   },
   "knowledge_notes": [
@@ -1986,7 +2004,8 @@
       "BOOK9-C021": "twilight_cover",
       "BOOK3-C021": "sea_cover",
       "TAI10-C021": "age10",
-      "TAI11-17-C021": "age11_17"
+      "TAI11-17-C021": "age11_17",
+      "DVD022-C021": "child"
     },
     "李斋": {
       "BOOK10V3-C023": "return",
@@ -2014,12 +2033,14 @@
       "BOOK2U-C001": "moon_cover"
     },
     "乐俊": {
-      "DVD008-C003": "rat"
+      "DVD008-C003": "rat",
+      "BOOK2R-C003": "rat"
     },
     "景麒": {
       "DVD002-C002": "beast",
       "DVD018-C002": "beast",
-      "BOOK3P147-C002": "houzan"
+      "BOOK3P147-C002": "houzan",
+      "DVD023-C002": "beast"
     },
     "六太": {
       "DVD019-C031": "yuan",

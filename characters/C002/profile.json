@@ -298,6 +298,27 @@
       "status": "出版社公开局部，页码据目录，颜色待定",
       "date": "2026-12-20",
       "variant": "houzan"
+    },
+    {
+      "id": "DVD021-C002",
+      "work": "十二国记的世界 · 月之影 影之海篇",
+      "type": "DVD 封绘",
+      "notes": "动画设定画集 21 页，姬路展目 293。上部浅金长发人形，脸向画面左侧，颈肩部分被红发遮住。未见完整双鞋或四足。",
+      "source": "https://www.suruga-ya.jp/kaitori/kaitori_detail/128013444",
+      "image": "https://cdn.suruga-ya.jp/pics_webp/boxart_m/128013444m.jpg.webp",
+      "status": "出版色，已看包装缩图，非正片",
+      "date": "2026-12-21"
+    },
+    {
+      "id": "DVD023-C002",
+      "work": "十二国记的世界 · 风之万里 黎明之空篇",
+      "type": "DVD 封绘",
+      "notes": "动画设定画集 23 页，姬路展目 295。转变后兽形，浅色长吻斜向左下，金黄鬃毛沿画面右侧展开。躯干与四足不完整。未见完整双鞋或四足。",
+      "source": "https://www.suruga-ya.jp/kaitori/kaitori_detail/128013446",
+      "image": "https://cdn.suruga-ya.jp/pics_webp/boxart_m/128013446m.jpg.webp",
+      "status": "出版色，已看包装缩图，非正片",
+      "date": "2026-12-21",
+      "variant": "beast"
     }
   ],
   "relations": [
@@ -416,7 +437,7 @@
     38,
     39
   ],
-  "artbook_pages": "常服46、32、33，兽形47，DVD 封绘 2，DVD 封绘 12，DVD 封绘 14，DVD 封绘 18，《風の海 迷宮の岸》147页（出版局部）",
+  "artbook_pages": "常服46、32、33，兽形47，DVD 封绘 2，DVD 封绘 12，DVD 封绘 14，DVD 封绘 18，《風の海 迷宮の岸》147页（出版局部），总集篇封绘21（已核包装），总集篇封绘23（已核包装）",
   "turnaround": "未核齐",
   "missing": "同装全身正侧背核验",
   "production_ready": false,

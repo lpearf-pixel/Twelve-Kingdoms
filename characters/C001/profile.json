@@ -826,6 +826,16 @@
       "variant": "moon_cover"
     },
     {
+      "id": "DVD021-C001",
+      "work": "十二国记的世界 · 月之影 影之海篇",
+      "type": "DVD 封绘",
+      "notes": "动画设定画集 21 页，姬路展目 293。右侧红发，脸向画左，浅色衣肩与手臂可见。下半身被标题和前景遮挡。未见完整双鞋或四足。",
+      "source": "https://www.suruga-ya.jp/kaitori/kaitori_detail/128013444",
+      "image": "https://cdn.suruga-ya.jp/pics_webp/boxart_m/128013444m.jpg.webp",
+      "status": "出版色，已看包装缩图，非正片",
+      "date": "2026-12-21"
+    },
+    {
       "id": "BOOK2",
       "work": "月之影 影之海",
       "type": "卷封",
@@ -1066,6 +1076,28 @@
       "source": "TV 第37集 · Apple TV 日本分集简介",
       "url": "https://tv.apple.com/jp/episode/%E9%A2%A8%E3%81%AE%E4%B8%87%E9%87%8C-%E9%BB%8E%E6%98%8E%E3%81%AE%E7%A9%BA--%E5%8D%81%E5%9B%9B%E7%AB%A0/umc.cmc.1wwc8r03osjy1uae9mjfusabj?showId=umc.cmc.2dietkwrdddpedk32ar757bd5",
       "evidence": "tv_synopsis"
+    },
+    {
+      "subject": "C049",
+      "object": "C001",
+      "subject_name": "苍猿",
+      "object_name": "中岛阳子",
+      "relation": "以再次遭背叛的说法动摇阳子",
+      "period": "TV 第6集，阳子在乐俊处醒来后的夜里。这是苍猿的说辞，不能据此认定乐俊背叛她。",
+      "source": "TV 第6集 · MyVideo 分集简介",
+      "url": "https://www.myvideo.net.tw/details/0/328617",
+      "evidence": "tv_synopsis"
+    },
+    {
+      "subject": "C003",
+      "object": "C001",
+      "subject_name": "乐俊",
+      "object_name": "中岛阳子",
+      "relation": "说明半兽身份并提议送阳子去雁国",
+      "period": "TV 第6集，阳子尚未放下戒心。同行提议与后来建立的信任分开。",
+      "source": "TV 第6集 · MyVideo 分集简介",
+      "url": "https://www.myvideo.net.tw/details/0/328617",
+      "evidence": "tv_synopsis"
     }
   ],
   "candidate_episodes": [
@@ -1113,7 +1145,7 @@
     44,
     45
   ],
-  "artbook_pages": "校服29、30ab，袍31，武装45，DVD 封绘 7，DVD 封绘 8，DVD 封绘 2，DVD 封绘 14，DVD 封绘 18，青阳之曲16、69（据展目，已核出版社缩图），黄昏卷封（青阳之曲26，已核出版社图），《青阳之曲》8页（月之影上卷封画已核，内页未验）",
+  "artbook_pages": "校服29、30ab，袍31，武装45，DVD 封绘 7，DVD 封绘 8，DVD 封绘 2，DVD 封绘 14，DVD 封绘 18，青阳之曲16、69（据展目，已核出版社缩图），黄昏卷封（青阳之曲26，已核出版社图），《青阳之曲》8页（月之影上卷封画已核，内页未验），总集篇封绘21（已核包装），总集篇封绘23（仅列名，位置未核）",
   "turnaround": "未核齐",
   "missing": "行旅装平视正侧与正背全身（UN06 仅侧面局部）、初敕朝服含鞋站姿与侧背",
   "production_ready": false,

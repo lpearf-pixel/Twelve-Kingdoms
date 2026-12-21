@@ -1,5 +1,7 @@
 # 人物档案库
 
+[总集篇三张封绘](../docs/portraits.md#动画-dvd-封绘) · 仅标注可辨位置。另见[乐俊鼠形仰视](../docs/portraits.md#乐俊鼠形仰视)和[苍猿第6集夜谈线索](../docs/stills.md#苍猿)。
+
 [泰麒年龄对照](../docs/portraits.md#泰麒年龄对照) · `age10` 与 `age11_17` 分查黑白出版图。[项梁](../docs/stills.md#项梁)与[耶利](../docs/stills.md#耶利)只核到插画目录。
 
 [阳子持剑与鞋履](../docs/portraits.md#月之影上卷阳子) · `moon_cover` 只查上卷出版色。[呀峰、升纮近景](../docs/design-review.md#和州近景待核)待核，均缺首张正片。

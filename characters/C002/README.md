@@ -4,7 +4,7 @@
 
 庆国麒麟　｜　庆国及庆国相关人物　｜　检索名 ケイキ
 
-**7 张电视画面**　人形长袍与麒麟形态分开。画集查页 常服46、32、33，兽形47，DVD 封绘 2，DVD 封绘 12，DVD 封绘 14，DVD 封绘 18，《風の海 迷宮の岸》147页（出版局部）。待补 同装全身正侧背核验。
+**7 张电视画面**　人形长袍与麒麟形态分开。画集查页 常服46、32、33，兽形47，DVD 封绘 2，DVD 封绘 12，DVD 封绘 14，DVD 封绘 18，《風の海 迷宮の岸》147页（出版局部），总集篇封绘21（已核包装），总集篇封绘23（已核包装）。待补 同装全身正侧背核验。
 
 ![第 1 集 11:52 · 向右站立](../../assets/stills/ep01/11-52.jpg)
 
@@ -139,5 +139,13 @@ AC14532 · 近正面 · 见鞋　人形，浅色长发，黑衣宽袖，裤脚�
 ![風の海 迷宮の岸 黑白插画局部](https://www.shinchosha.co.jp/12kokuki/img/log/20121005_1.png)
 
 [BOOK3P147-C002 風の海 迷宮の岸 · 黑白插画局部](https://www.shinchosha.co.jp/12kokuki/log/28.html)　新潮文库147页，姬路展目52，《青阳之曲》52页。画右长发垂落，向左下方俯视，手臂交叠，袍褶可见，脚在画外。 · [出版社公开局部，页码据目录，颜色待定](https://www.shinchosha.co.jp/12kokuki/img/log/20121005_1.png)
+
+![十二国记的世界 · 月之影 影之海篇 DVD 封绘](https://cdn.suruga-ya.jp/pics_webp/boxart_m/128013444m.jpg.webp)
+
+[DVD021-C002 十二国记的世界 · 月之影 影之海篇 · DVD 封绘](https://www.suruga-ya.jp/kaitori/kaitori_detail/128013444)　动画设定画集 21 页，姬路展目 293。上部浅金长发人形，脸向画面左侧，颈肩部分被红发遮住。未见完整双鞋或四足。 · [出版色，已看包装缩图，非正片](https://cdn.suruga-ya.jp/pics_webp/boxart_m/128013444m.jpg.webp)
+
+![十二国记的世界 · 风之万里 黎明之空篇 DVD 封绘](https://cdn.suruga-ya.jp/pics_webp/boxart_m/128013446m.jpg.webp)
+
+[DVD023-C002 十二国记的世界 · 风之万里 黎明之空篇 · DVD 封绘](https://www.suruga-ya.jp/kaitori/kaitori_detail/128013446)　动画设定画集 23 页，姬路展目 295。转变后兽形，浅色长吻斜向左下，金黄鬃毛沿画面右侧展开。躯干与四足不完整。未见完整双鞋或四足。 · [出版色，已看包装缩图，非正片](https://cdn.suruga-ya.jp/pics_webp/boxart_m/128013446m.jpg.webp)
 
 候选集号　1 2 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 32 33 34 36 38 39

@@ -1043,5 +1043,27 @@
     "source": "TV 第17集 · MyVideo 分集简介",
     "url": "https://www.myvideo.net.tw/details/0/329158",
     "evidence": "tv_synopsis"
+  },
+  {
+    "subject": "C049",
+    "object": "C001",
+    "subject_name": "苍猿",
+    "object_name": "中岛阳子",
+    "relation": "以再次遭背叛的说法动摇阳子",
+    "period": "TV 第6集，阳子在乐俊处醒来后的夜里。这是苍猿的说辞，不能据此认定乐俊背叛她。",
+    "source": "TV 第6集 · MyVideo 分集简介",
+    "url": "https://www.myvideo.net.tw/details/0/328617",
+    "evidence": "tv_synopsis"
+  },
+  {
+    "subject": "C003",
+    "object": "C001",
+    "subject_name": "乐俊",
+    "object_name": "中岛阳子",
+    "relation": "说明半兽身份并提议送阳子去雁国",
+    "period": "TV 第6集，阳子尚未放下戒心。同行提议与后来建立的信任分开。",
+    "source": "TV 第6集 · MyVideo 分集简介",
+    "url": "https://www.myvideo.net.tw/details/0/328617",
+    "evidence": "tv_synopsis"
   }
 ]

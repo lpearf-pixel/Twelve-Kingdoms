@@ -125,6 +125,17 @@
       "status": "出版色，已看包装缩图，非正片",
       "date": "2026-12-20",
       "variant": "rat"
+    },
+    {
+      "id": "BOOK2R-C003",
+      "work": "月の影 影の海",
+      "type": "黑白插画局部",
+      "notes": "鼠形仰望阳子，圆耳、眼周深浅毛色分界、口鼻及长须可见。仅核公开上半图，未见完整足爪。",
+      "source": "https://www.shinchosha.co.jp/12kokuki/log/24.html",
+      "image": "https://www.shinchosha.co.jp/12kokuki/img/log/20120803_1.png",
+      "status": "出版社公开局部，书页与颜色待核",
+      "date": "2026-12-21",
+      "variant": "rat"
     }
   ],
   "relations": [
@@ -193,6 +204,17 @@
       "source": "二手人物条目，待核正片",
       "url": "https://renote.net/articles/9630/page/8",
       "evidence": "provisional"
+    },
+    {
+      "subject": "C003",
+      "object": "C001",
+      "subject_name": "乐俊",
+      "object_name": "中岛阳子",
+      "relation": "说明半兽身份并提议送阳子去雁国",
+      "period": "TV 第6集，阳子尚未放下戒心。同行提议与后来建立的信任分开。",
+      "source": "TV 第6集 · MyVideo 分集简介",
+      "url": "https://www.myvideo.net.tw/details/0/328617",
+      "evidence": "tv_synopsis"
     }
   ],
   "candidate_episodes": [
@@ -217,7 +239,7 @@
     43,
     45
   ],
-  "artbook_pages": "鼠形50、51，人形52，DVD 封绘 8",
+  "artbook_pages": "鼠形50、51，人形52，DVD 封绘 8，总集篇封绘21（仅列名，位置未核），总集篇封绘23（仅列名，位置未核）",
   "turnaround": "未核齐",
   "missing": "同装全身正侧背核验",
   "production_ready": false,
