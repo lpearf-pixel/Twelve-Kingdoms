@@ -4,7 +4,7 @@
 
 延王，小松尚隆　｜　雁国　｜　检索名 延王尚隆、小松尚隆
 
-**3 张电视画面**　蓬莱时期与雁国服装分开。画集查页 宫中34、35，蓬莱88，DVD 封绘 20。待补 同装全身正侧背核验。
+**3 张电视画面**　蓬莱时期与雁国服装分开。画集查页 宫中34、35，蓬莱88，DVD 封绘 20，《青阳之曲》14页（卷封已核，内页未验）。待补 同装全身正侧背核验。
 
 ![第 41 集 21:06 · 偏正面](../../assets/stills/ep41/21-06.jpg)
 
@@ -17,6 +17,8 @@
 **小说插画 · 树下** `novel_tree`　仅出版插画，页码按展目推定，不对应 TV 服装。　暂无已归类镜头
 
 **第45集 · 瀑布旁对谈** `waterfall`　与阳子同框。蓝灰外衣、浅色领巾和佩剑，与第41集回忆分开。　暂无已归类镜头
+
+**出版 · 东之海神卷封** `en_cover`　仅限新潮文库卷封，不能给树下插画或 TV 定色。　暂无已归类镜头
 
 ## 人物关系与发生时点
 
@@ -93,6 +95,10 @@ AC14547 · 正面 · 遮足　深青王服，金色领缘和浅色褶摆，手�
 ![東の海神 西の滄海 黑白插画局部](https://www.shinchosha.co.jp/12kokuki/img/log/20130118_1.png)
 
 [BOOK4P333-C030 東の海神 西の滄海 · 黑白插画局部](https://www.shinchosha.co.jp/12kokuki/log/35.html)　新潮文库候选第333页，展目73，《青阳之曲》60页。右侧倚树而坐，长发披肩，宽袍敞领，屈膝，露出一侧赤足。 · [出版局部已看，页码据展目推定，颜色待定](https://www.shinchosha.co.jp/12kokuki/img/log/20130118_1.png)
+
+<a href="https://www.shinchosha.co.jp/12kokuki/log/29.html"><img src="https://www.shinchosha.co.jp/12kokuki/img/log/20121130_1.png" width="339" alt="東の海神 西の滄海（上）"><br><img src="https://www.shinchosha.co.jp/12kokuki/img/log/20121130_2.png" width="339" alt="東の海神 西の滄海（下）"></a>
+
+[BOOK4-C030 東の海神 西の滄海 · 新潮文库彩色卷封](https://www.shinchosha.co.jp/12kokuki/log/29.html)　姬路展目62，《青阳之曲》14页。左下前景，脸转向画面左侧，深色长发后束，蓝紫宽袍敞领，胸前有系带。屈膝侧坐，右下露出赤足，双足未完整展示。 · [出版色，已核出版社上下图，未验画集内页](https://www.shinchosha.co.jp/12kokuki/img/log/20121130_1.png)
 
 ![东之海神 西之沧海 卷封](https://www.shinchosha.co.jp/12kokuki/img/common/book/124055/pc_book.png)
 

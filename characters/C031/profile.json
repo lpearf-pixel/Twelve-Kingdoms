@@ -44,6 +44,12 @@
       "title": "第20集 · 与景麒同框",
       "note": "双臂交叠，不套用元州往事的衣装。",
       "frame_ids": []
+    },
+    {
+      "id": "en_cover",
+      "title": "出版 · 东之海神卷封",
+      "note": "仅限新潮文库卷封，不能给树下插画或 TV 定色。",
+      "frame_ids": []
     }
   ],
   "frames": [
@@ -149,6 +155,18 @@
       "variant": "novel_tree"
     },
     {
+      "id": "BOOK4-C031",
+      "work": "東の海神 西の滄海",
+      "type": "新潮文库彩色卷封",
+      "notes": "姬路展目62，《青阳之曲》14页。右上后景，浅金短发，脸朝画面左侧，浅青宽袖、浅色腰带与褐色裤腿可见，屈腿倚靠尚隆。下肢部分被遮，鞋履不清。",
+      "source": "https://www.shinchosha.co.jp/12kokuki/log/29.html",
+      "image": "https://www.shinchosha.co.jp/12kokuki/img/log/20121130_1.png",
+      "status": "出版色，已核出版社上下图，未验画集内页",
+      "date": "2026-12-21",
+      "image_bottom": "https://www.shinchosha.co.jp/12kokuki/img/log/20121130_2.png",
+      "variant": "en_cover"
+    },
+    {
       "id": "BOOK4",
       "work": "东之海神 西之沧海",
       "type": "卷封",
@@ -246,6 +264,17 @@
       "source": "TV 第42集 · Filmarks 分集简介（二手）",
       "url": "https://filmarks.com/animes/324/486",
       "evidence": "tv_synopsis"
+    },
+    {
+      "subject": "C076",
+      "object": "C031",
+      "subject_name": "亦信",
+      "object_name": "六太",
+      "relation": "随行护卫（待核）",
+      "period": "雁国往事，六太带更夜出街时。第41集仅有配音线索，未核镜头，也不能推定亦信预知更夜的意图。",
+      "source": "二手人物条目，待核正片",
+      "url": "https://renote.net/articles/9630/page/8",
+      "evidence": "provisional"
     }
   ],
   "candidate_episodes": [
@@ -274,7 +303,7 @@
     44,
     45
   ],
-  "artbook_pages": "36、37，幼年89，DVD 封绘 12，DVD 封绘 19，《东之海神》新潮81页与更夜、219页与骊媚同列，白心121页与骊媚及斡由、209页与骊媚同列（仅展目）",
+  "artbook_pages": "36、37，幼年89，DVD 封绘 12，DVD 封绘 19，《东之海神》新潮81页与更夜、219页与骊媚同列，白心121页与骊媚及斡由、209页与骊媚同列（仅展目），《青阳之曲》14页（卷封已核，内页未验）",
   "turnaround": "未核齐",
   "missing": "同装全身正侧背核验",
   "production_ready": false,

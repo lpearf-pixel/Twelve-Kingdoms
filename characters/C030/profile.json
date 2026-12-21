@@ -31,6 +31,12 @@
       "title": "第45集 · 瀑布旁对谈",
       "note": "与阳子同框。蓝灰外衣、浅色领巾和佩剑，与第41集回忆分开。",
       "frame_ids": []
+    },
+    {
+      "id": "en_cover",
+      "title": "出版 · 东之海神卷封",
+      "note": "仅限新潮文库卷封，不能给树下插画或 TV 定色。",
+      "frame_ids": []
     }
   ],
   "frames": [
@@ -180,6 +186,18 @@
       "variant": "novel_tree"
     },
     {
+      "id": "BOOK4-C030",
+      "work": "東の海神 西の滄海",
+      "type": "新潮文库彩色卷封",
+      "notes": "姬路展目62，《青阳之曲》14页。左下前景，脸转向画面左侧，深色长发后束，蓝紫宽袍敞领，胸前有系带。屈膝侧坐，右下露出赤足，双足未完整展示。",
+      "source": "https://www.shinchosha.co.jp/12kokuki/log/29.html",
+      "image": "https://www.shinchosha.co.jp/12kokuki/img/log/20121130_1.png",
+      "status": "出版色，已核出版社上下图，未验画集内页",
+      "date": "2026-12-21",
+      "image_bottom": "https://www.shinchosha.co.jp/12kokuki/img/log/20121130_2.png",
+      "variant": "en_cover"
+    },
+    {
       "id": "BOOK4",
       "work": "东之海神 西之沧海",
       "type": "卷封",
@@ -298,7 +316,7 @@
     44,
     45
   ],
-  "artbook_pages": "宫中34、35，蓬莱88，DVD 封绘 20",
+  "artbook_pages": "宫中34、35，蓬莱88，DVD 封绘 20，《青阳之曲》14页（卷封已核，内页未验）",
   "turnaround": "未核齐",
   "missing": "同装全身正侧背核验",
   "production_ready": false,

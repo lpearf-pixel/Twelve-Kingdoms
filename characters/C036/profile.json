@@ -117,8 +117,25 @@
   ],
   "artbook_pages": "92a全身及背面、92b表情6态，DVD 封绘 20，东之海神，白心121、295页，新潮317页（68、71、72），仅展目",
   "turnaround": "未核齐",
-  "missing": "首张可辨认正片图",
+  "missing": "首张可辨认正片图，R036 仅待核",
   "production_ready": false,
+  "review_candidates": [
+    {
+      "id": "R036",
+      "source": "https://renote.net/articles/9630/page/8",
+      "image": "https://renote.net/files/blobs/proxy/eyJfcmFpbHMiOnsiZGF0YSI6MTE5NTc0LCJwdXIiOiJibG9iX2lkIn19--3234fa370dbfe4c7cf6945743edb7f38919e74e7/Atsuyu.jpg",
+      "work": "RENOTE 第8页，标注来自 12kingdoms.fandom.com",
+      "notes": "近正面略向画面左侧，黑发中分，头顶有金色饰件，白色内领外叠浅紫衣领，肩下及鞋出画。",
+      "status": "未采纳，集号、时间码与时期待核",
+      "date": "2026-12-21",
+      "review_question": "来源未标场次。能否确认是斡由？仅凭浅紫领无法确认与 AC14524 赤褐外袍同装。",
+      "project_approved": false,
+      "evidence": "third_party",
+      "variant": null,
+      "episode": null,
+      "time": null
+    }
+  ],
   "design_references": [
     {
       "id": "AC14524",

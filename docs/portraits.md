@@ -1,5 +1,18 @@
 # 人物定装与造型参考
 
+## 东之海神卷封
+
+<a href="https://www.shinchosha.co.jp/12kokuki/log/29.html"><img src="https://www.shinchosha.co.jp/12kokuki/img/log/20121130_1.png" width="339" alt="东之海神卷封上部"><br><img src="https://www.shinchosha.co.jp/12kokuki/img/log/20121130_2.png" width="339" alt="东之海神卷封下部"></a>
+
+[新潮社公开稿](https://www.shinchosha.co.jp/12kokuki/log/29.html)对应[姬路展目62](https://yamadakawaraban.ninja-web.net/event2025_12himeji_Episode_Novel_TwelveKingdoms_Illustration.pdf#page=2)。上下两段为原 BOOK4 同一幅卷封，新增两条人物标注。用 `en_cover` 查询出版色，与树下黑白插画及 TV 回忆分开。
+
+|角色与编号|可见部位与遮挡|
+|---|---|
+|[尚隆 BOOK4-C030](../characters/C030/)|左下前景，脸转向画面左侧，深色长发后束，蓝紫宽袍敞领，胸前有系带。屈膝侧坐，右下露出赤足，双足未完整展示。|
+|[六太 BOOK4-C031](../characters/C031/)|右上后景，浅金短发，脸朝画面左侧，浅青宽袖、浅色腰带与褐色裤腿可见，屈腿倚靠尚隆。下肢部分被遮，鞋履不清。|
+
+[骊媚 R037 与斡由 R036](design-review.md#雁国近景待核)仅列待审。
+
 ## 风之海卷封
 
 <a href="https://www.shinchosha.co.jp/12kokuki/log/26.html"><img src="https://www.shinchosha.co.jp/12kokuki/img/log/20120913_1.png" width="339" alt="风之海卷封上部"><br><img src="https://www.shinchosha.co.jp/12kokuki/img/log/20120913_2.png" width="339" alt="风之海卷封下部"></a>

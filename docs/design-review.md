@@ -1,5 +1,21 @@
 # 造型确认记录
 
+## 雁国近景待核
+
+[RENOTE 第8页](https://renote.net/articles/9630/page/8) 标注图片来自 12kingdoms.fandom.com。以下两图仅供逐张确认，不改变 AC14537 和 AC14524 的采纳状态。均无时间码，不计入正片、三视图或核色。
+
+### R037 骊媚
+
+[![R037 骊媚候选](https://renote.net/files/blobs/proxy/eyJfcmFpbHMiOnsiZGF0YSI6MTA5NzA4LCJwdXIiOiJibG9iX2lkIn19--1278cdc654e2a1c1d00ff7cb0fd3ed95aae91c4c/Ribi.jpg)](https://renote.net/articles/9630/page/8)
+
+向画面右侧的侧面近景，黑发后收，金色额饰、耳坠和紫粉色衣领可见，眉头微蹙。发髻顶部和肩下出画，未见鞋。来源未标集数。能否确认是骊媚？升山与元州被囚时期尚无法区分。
+
+### R036 斡由
+
+[![R036 斡由候选](https://renote.net/files/blobs/proxy/eyJfcmFpbHMiOnsiZGF0YSI6MTE5NTc0LCJwdXIiOiJibG9iX2lkIn19--3234fa370dbfe4c7cf6945743edb7f38919e74e7/Atsuyu.jpg)](https://renote.net/articles/9630/page/8)
+
+近正面略向画面左侧，黑发中分，头顶有金色饰件，白色内领外叠浅紫衣领，肩下及鞋出画。来源未标场次。能否确认是斡由？仅凭浅紫领无法确认与 AC14524 赤褐外袍同装。
+
 ## 女官玉叶待核
 
 [![R094 女官玉叶候选](https://renote.net/files/blobs/proxy/eyJfcmFpbHMiOnsiZGF0YSI6MTA3Nzk5LCJwdXIiOiJibG9iX2lkIn19--24741d6ce4ce4af63ace584748d5c22742e22bad/Gyokuyo_maid.png)](https://renote.net/articles/9630/page/2)

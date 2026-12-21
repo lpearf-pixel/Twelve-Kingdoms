@@ -4,7 +4,7 @@
 
 元州人物　｜　雁国　｜　检索名 元斡由
 
-**0 张电视画面**　官服与冠饰。画集查页 92a全身及背面、92b表情6态，DVD 封绘 20，东之海神，白心121、295页，新潮317页（68、71、72），仅展目。待补 首张可辨认正片图。
+**0 张电视画面**　官服与冠饰。画集查页 92a全身及背面、92b表情6态，DVD 封绘 20，东之海神，白心121、295页，新潮317页（68、71、72），仅展目。待补 首张可辨认正片图，R036 仅待核。
 
 暂无电视截图。候选集号仅作检索线索。
 
@@ -35,6 +35,14 @@
 [![AC14524 · 近正面 · 遮足 · 项目已采纳（yuan）](https://ami.animecharactersdatabase.com/images/TwelveKingdoms/Atsuyu_thumb.jpg)](https://www.animecharactersdatabase.com/characters.php?id=14524)
 
 AC14524 · 近正面 · 遮足 · 项目已采纳（yuan）　赤褐宽袖，金色肩部纹饰，深紫前幅和白色褶摆。
+
+## 待核图片
+
+[逐张确认](../../docs/design-review.md) · 未采纳，不用于制作或取色。
+
+[![R036 斡由](https://renote.net/files/blobs/proxy/eyJfcmFpbHMiOnsiZGF0YSI6MTE5NTc0LCJwdXIiOiJibG9iX2lkIn19--3234fa370dbfe4c7cf6945743edb7f38919e74e7/Atsuyu.jpg)](https://renote.net/articles/9630/page/8)
+
+R036 · RENOTE 第8页，标注来自 12kingdoms.fandom.com · 未采纳，集号、时间码与时期待核。近正面略向画面左侧，黑发中分，头顶有金色饰件，白色内领外叠浅紫衣领，肩下及鞋出画。 来源未标场次。能否确认是斡由？仅凭浅紫领无法确认与 AC14524 赤褐外袍同装。
 
 ## 出版图与辅助线索 · 外链可能失效
 
