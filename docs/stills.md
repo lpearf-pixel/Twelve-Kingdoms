@@ -218,7 +218,7 @@ BOOK2R-C003 · 鼠形仰望阳子，圆耳、眼周深浅毛色分界、口鼻�
 
 |画面|出处与可见范围|
 |---|---|
-|[![大木铃 斜正面](../assets/stills/ep27/08-08.jpg)](../assets/stills/ep27/08-08.jpg)|[第 27 集](https://tubitv.com/tv-shows/556891/s01-e27-a-great-distance-in-the-wind-the-sky-at-dawn-pt-5) **08:08** · M27-05<br>**斜正面**<br>长发披肩，深色交领内露白边。右侧裁切|
+|[![大木铃 斜正面](../assets/stills/ep27/08-08.jpg)](../assets/stills/ep27/08-08.jpg)|[第 27 集](https://tubitv.com/tv-shows/556891/s01-e27-a-great-distance-in-the-wind-the-sky-at-dawn-pt-5) **08:08** · M27-05<br>**斜正面**<br>长发披肩，额前两缕短发向下弯，眉心抬起，闭口。深色交领在胸前交叠，露白色内领，灰紫肩布下露浅灰袖。右肩出画，下缘止于胸前，未见鞋履。|
 |[![大木铃 斜背](../assets/stills/ep28/06-16.jpg)](../assets/stills/ep28/06-16.jpg)|[第 28 集](https://tubitv.com/tv-shows/556892/s01-e28-a-great-distance-in-the-wind-the-sky-at-dawn-pt-6) **06:16** · S2801<br>**斜背**<br>低马尾绕灰色发绳，后颈露出浅色内领和粉色系带|
 |[![大木铃 前景斜后方头部](../assets/stills/ep34/14-56.jpg)](../assets/stills/ep34/14-56.jpg)|[第 34 集](https://tubitv.com/tv-shows/556898/s01-e34-a-great-distance-in-the-wind-the-sky-at-dawn-pt-11) **14:56** · M34-14<br>**前景斜后方头部**<br>左下前景棕黑发在颈后低束，银灰发绳多圈，与 15:07 的 M34-07 对照。仅后脑、耳侧和发绳入画，下缘截断发尾，未见脸、衣身或鞋。|
 |[![大木铃 近正面](../assets/stills/ep34/15-07.jpg)](../assets/stills/ep34/15-07.jpg)|[第 34 集](https://tubitv.com/tv-shows/556898/s01-e34-a-great-distance-in-the-wind-the-sky-at-dawn-pt-11) **15:07** · M34-07<br>**近正面**<br>低束发与银灰发绳，眉心抬起，嘴微张。额前中分，耳前留一绺细发，深色交领内露浅边。下缘只到肩领，鞋未入画。|

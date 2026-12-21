@@ -34,6 +34,12 @@
       "title": "出版 · 风之万里 上卷彩封",
       "note": "出版色，非动画核色。不与 TV 共用。",
       "frame_ids": []
+    },
+    {
+      "id": "group38",
+      "title": "第38集 · 三人左向侧面",
+      "note": "中间卷发和粉色领缘，肩线有遮挡。仅有分集配图，不能核对鞋履或对话时间。",
+      "frame_ids": []
     }
   ],
   "frames": [
@@ -189,6 +195,17 @@
       "source": "二手人物条目，待核原文与正片",
       "url": "https://renote.net/articles/9630/page/11",
       "evidence": "provisional"
+    },
+    {
+      "subject": "C005",
+      "object": "C001",
+      "subject_name": "祥琼",
+      "object_name": "中岛阳子",
+      "relation": "向阳子表达希望景王阻止再出现呀峰、升纮这类人的愿望",
+      "period": "TV 第38集。听者为阳子，愿望指向景王。简介未说明祥琼此刻是否知道两者是同一人。",
+      "source": "TV 第38集 · Apple TV 日本分集简介",
+      "url": "https://tv.apple.com/jp/episode/%E9%A2%A8%E3%81%AE%E4%B8%87%E9%87%8C-%E9%BB%8E%E6%98%8E%E3%81%AE%E7%A9%BA--%E5%8D%81%E4%BA%94%E7%AB%A0/umc.cmc.485bqut1zsuuwd32ygvu5ucfd?showId=umc.cmc.2dietkwrdddpedk32ar757bd5",
+      "evidence": "tv_synopsis"
     }
   ],
   "candidate_episodes": [
@@ -422,7 +439,7 @@
       "image": "https://is1-ssl.mzstatic.com/image/thumb/EPfemha2cdJA4u4p1qOuaw/340x261KF.TVALC02.webp?color=050811&style=l",
       "sha256": "fc4f8749f7a1aa44be3f87e45e7a83034d37c6b36c59b976121b48e8106a0414",
       "view": "左向侧面",
-      "variant": null,
+      "variant": "group38",
       "notes": "左向侧面。中间蓝紫卷发与粉色领缘，下颌和肩线部分受挡。 配图下缘模糊，未见完整足部。",
       "status": "已验图，时间码待核",
       "date": "2026-12-20",

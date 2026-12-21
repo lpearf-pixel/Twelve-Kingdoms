@@ -1,5 +1,7 @@
 # 十二国记｜原著与动画补完研究
 
+[铃的披发与束发](docs/portraits.md#铃的披发与束发) · 铃第 27 集查 `palace27`，阳子、祥琼和铃第 38 集同框各查 `group38`。
+
 [雨夜三人同框](docs/portraits.md#雨夜三人同框) · 阳子与芥瑚的渡海配图可分别查 `crossing02`，阳子与杉本第 12 集配图查 `overlap12`。阳子第 39 集户外高领查 `outdoor39`，初敕查 `edict`。
 
 [六太的领口与额链](docs/portraits.md#六太的领口与额链) · `--variant yuan` 查与幼年更夜同框的往事，`--variant captive` 单查第 42 集额链造型。第 40 集领口取色归 `present`。
@@ -112,7 +114,7 @@
 
 [景麒](characters/C002/) · [乐俊](characters/C003/) · [铃](characters/C004/) · [祥琼](characters/C005/) · [泰麒](characters/C021/) · [骁宗](characters/C022/) · [李斋](characters/C023/) · [尚隆](characters/C030/) · [六太](characters/C031/)
 
-[姓名查询](characters/index.json) · [关系表](characters/relations.json) · [单人数据示例](characters/C001/profile.json)。个人页包含同框补注和新增取色，[66 张正片截图、108 条人物标注](docs/stills.md)与[212 个实测取色点](docs/character-assets.md)分开计数。
+[姓名查询](characters/index.json) · [关系表](characters/relations.json) · [单人数据示例](characters/C001/profile.json)。个人页包含同框补注和新增取色，[66 张正片截图、108 条人物标注](docs/stills.md)与[216 个实测取色点](docs/character-assets.md)分开计数。
 
 |[渡边老师](characters/C053/) · 01 集 10:36|[天犬](characters/C052/)与更夜 · 41 集 09:16|
 |---|---|

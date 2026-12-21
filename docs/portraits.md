@@ -1,5 +1,13 @@
 # 人物定装与造型参考
 
+## 铃的披发与束发
+
+[![铃在第27集的披发与交领](../assets/stills/ep27/08-08.jpg)](https://tubitv.com/tv-shows/556891/s01-e27-a-great-distance-in-the-wind-the-sky-at-dawn-pt-5)
+
+第 27 集 08:08 · M27-05 · `palace27`。长发披肩，额前两缕短发向下弯，眉心抬起，闭口。深色交领在胸前交叠，露白色内领，灰紫肩布下露浅灰袖。右肩出画，下缘止于胸前，未见鞋履。 同集 EP27-C004 只补含泪表情。与[第 34 集的低束发](../characters/C004/)分开查。
+
+第 38 集的[同框配图](https://tv.apple.com/jp/episode/%E9%A2%A8%E3%81%AE%E4%B8%87%E9%87%8C-%E9%BB%8E%E6%98%8E%E3%81%AE%E7%A9%BA--%E5%8D%81%E4%BA%94%E7%AB%A0/umc.cmc.485bqut1zsuuwd32ygvu5ucfd?showId=umc.cmc.2dietkwrdddpedk32ar757bd5)沿用已有标注，三人分别查询 `group38`。左后方是[阳子](../characters/C001/)，中间是[祥琼](../characters/C005/)，右侧为铃。三条记录共用一张图，均不计全身侧视。分集简介可核对祥琼对阳子说话，不能据此将这张配图定位为说话瞬间。
+
 ## 雨夜三人同框
 
 [![杉本、浅野、阳子](../assets/stills/ep01/18-13.jpg)](https://tubitv.com/tv-shows/556865/s01-e01-shadow-of-the-moon-sea-of-the-shadow-pt-1)

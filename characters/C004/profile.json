@@ -60,6 +60,20 @@
       "title": "第26集 · 绳索旁",
       "note": "白色宽袖和深色交领。不能从相似领口确定与第23集同装。",
       "frame_ids": []
+    },
+    {
+      "id": "palace27",
+      "title": "第27集 · 赴才国王宫",
+      "note": "08:08 披发，交领露白。分集配图仅参照含泪表情，不推定同一秒或同装。",
+      "frame_ids": [
+        "M27-05"
+      ]
+    },
+    {
+      "id": "group38",
+      "title": "第38集 · 三人左向侧面",
+      "note": "右侧束发，耳前有碎发。仅有分集配图，不能核对鞋履或对话时间。",
+      "frame_ids": []
     }
   ],
   "frames": [
@@ -81,8 +95,8 @@
       "time": "08:08",
       "source": "https://tubitv.com/tv-shows/556891/s01-e27-a-great-distance-in-the-wind-the-sky-at-dawn-pt-5",
       "view": "斜正面",
-      "notes": "长发披肩，深色交领内露白边。右侧裁切",
-      "variant": null,
+      "notes": "长发披肩，额前两缕短发向下弯，眉心抬起，闭口。深色交领在胸前交叠，露白色内领，灰紫肩布下露浅灰袖。右肩出画，下缘止于胸前，未见鞋履。",
+      "variant": "palace27",
       "path": "assets/stills/ep27/08-08.jpg",
       "url": "https://raw.githubusercontent.com/lpearf-pixel/Twelve-Kingdoms/main/assets/stills/ep27/08-08.jpg",
       "sha256": "2fa2cdeb72390c879dae2abefaf3ffcb05653f1b53ea392167c80fe80eeb4f74"
@@ -169,6 +183,42 @@
         421
       ],
       "frame": "M34-07"
+    },
+    {
+      "part": "才宫披发",
+      "hex": "#4F4745",
+      "xy": [
+        266,
+        138
+      ],
+      "frame": "M27-05"
+    },
+    {
+      "part": "才宫肩布",
+      "hex": "#655C5F",
+      "xy": [
+        235,
+        403
+      ],
+      "frame": "M27-05"
+    },
+    {
+      "part": "才宫交领",
+      "hex": "#3A3A3A",
+      "xy": [
+        332,
+        401
+      ],
+      "frame": "M27-05"
+    },
+    {
+      "part": "才宫内领",
+      "hex": "#E4E4E4",
+      "xy": [
+        370,
+        381
+      ],
+      "frame": "M27-05"
     }
   ],
   "publications": [
@@ -307,7 +357,7 @@
       "image": "https://canvas-lb.tubitv.com/opts/kvHSCkrsVCPTqA==/5b2a7e77-0eff-4935-a570-9f2428b430cc/CIAFEOgCOgUxLjEuOQ==",
       "sha256": "7dfbb2af0da3146ed053794faa405bdd93210797b2a085bce4eb41b7b37ec31e",
       "view": "斜正面",
-      "variant": null,
+      "variant": "palace27",
       "notes": "斜正面，脚部出画。额发中分，长发垂下，眉头向上，眼角有泪。衣身不可见。",
       "status": "已验图，时间码待核",
       "date": "2026-12-19",
@@ -371,7 +421,7 @@
       "image": "https://is1-ssl.mzstatic.com/image/thumb/EPfemha2cdJA4u4p1qOuaw/340x261KF.TVALC02.webp?color=050811&style=l",
       "sha256": "fc4f8749f7a1aa44be3f87e45e7a83034d37c6b36c59b976121b48e8106a0414",
       "view": "左向侧面",
-      "variant": null,
+      "variant": "group38",
       "notes": "左向侧面。右侧束发，耳前碎发下垂，眉头紧锁。 配图下缘模糊，未见完整足部。",
       "status": "已验图，时间码待核",
       "date": "2026-12-20",
@@ -479,6 +529,12 @@
       "url": "https://www.hulu.jp/watch/60740282",
       "kind": "传闻",
       "notes": "听说景王包庇升纮，前往王宫。不能据此认定阳子包庇升纮。"
+    },
+    {
+      "source": "TV 第38集 · Apple TV 日本分集简介",
+      "url": "https://tv.apple.com/jp/episode/%E9%A2%A8%E3%81%AE%E4%B8%87%E9%87%8C-%E9%BB%8E%E6%98%8E%E3%81%AE%E7%A9%BA--%E5%8D%81%E4%BA%94%E7%AB%A0/umc.cmc.485bqut1zsuuwd32ygvu5ucfd?showId=umc.cmc.2dietkwrdddpedk32ar757bd5",
+      "kind": "TV 第38集 · 个人体会",
+      "notes": "铃以侍奉梨耀时的自身经历理解街上百姓的沉默。不能据此认定每个百姓的动机。"
     }
   ]
 }

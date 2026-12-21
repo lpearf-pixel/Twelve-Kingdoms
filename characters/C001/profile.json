@@ -151,6 +151,12 @@
       "title": "第39集 · 户外高领",
       "note": "灰绿高领与深色衣缘。不能归入初敕礼服、骑乘武装或第40集冠服。",
       "frame_ids": []
+    },
+    {
+      "id": "group38",
+      "title": "第38集 · 三人左向侧面",
+      "note": "左后方红发和深色立领，独立于初敕与冠服。仅有分集配图，不能核对鞋履或对话时间。",
+      "frame_ids": []
     }
   ],
   "frames": [
@@ -1160,6 +1166,17 @@
       "source": "TV 第13集 · Hulu 日本分集简介",
       "url": "https://www.hulu.jp/watch/60740296",
       "evidence": "tv_synopsis"
+    },
+    {
+      "subject": "C005",
+      "object": "C001",
+      "subject_name": "祥琼",
+      "object_name": "中岛阳子",
+      "relation": "向阳子表达希望景王阻止再出现呀峰、升纮这类人的愿望",
+      "period": "TV 第38集。听者为阳子，愿望指向景王。简介未说明祥琼此刻是否知道两者是同一人。",
+      "source": "TV 第38集 · Apple TV 日本分集简介",
+      "url": "https://tv.apple.com/jp/episode/%E9%A2%A8%E3%81%AE%E4%B8%87%E9%87%8C-%E9%BB%8E%E6%98%8E%E3%81%AE%E7%A9%BA--%E5%8D%81%E4%BA%94%E7%AB%A0/umc.cmc.485bqut1zsuuwd32ygvu5ucfd?showId=umc.cmc.2dietkwrdddpedk32ar757bd5",
+      "evidence": "tv_synopsis"
     }
   ],
   "candidate_episodes": [
@@ -1905,7 +1922,7 @@
       "image": "https://is1-ssl.mzstatic.com/image/thumb/EPfemha2cdJA4u4p1qOuaw/340x261KF.TVALC02.webp?color=050811&style=l",
       "sha256": "fc4f8749f7a1aa44be3f87e45e7a83034d37c6b36c59b976121b48e8106a0414",
       "view": "左向侧面",
-      "variant": null,
+      "variant": "group38",
       "notes": "左向侧面。左后方红发，眉头压低，深色立领与浅色领缘。头顶与衣身不全。 配图下缘模糊，未见完整足部。",
       "status": "已验图，时间码待核",
       "date": "2026-12-20",

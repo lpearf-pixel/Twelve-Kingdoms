@@ -26,6 +26,10 @@
 
 **第26集 · 绳索旁** `rope26`　白色宽袖和深色交领。不能从相似领口确定与第23集同装。　暂无已归类镜头
 
+**第27集 · 赴才国王宫** `palace27`　08:08 披发，交领露白。分集配图仅参照含泪表情，不推定同一秒或同装。　M27-05
+
+**第38集 · 三人左向侧面** `group38`　右侧束发，耳前有碎发。仅有分集配图，不能核对鞋履或对话时间。　暂无已归类镜头
+
 ## 人物关系与发生时点
 
 - [大木铃](../C004/) → [中岛阳子](../C001/)　希望求见 · 脱离役使后，尚非相识　[风之万里 黎明之空](https://www.shinchosha.co.jp/12kokuki/series/5.html)
@@ -42,6 +46,8 @@
 
 **传闻** · [TV 第33集 · Hulu 日本分集简介](https://www.hulu.jp/watch/60740282)　听说景王包庇升纮，前往王宫。不能据此认定阳子包庇升纮。
 
+**TV 第38集 · 个人体会** · [TV 第38集 · Apple TV 日本分集简介](https://tv.apple.com/jp/episode/%E9%A2%A8%E3%81%AE%E4%B8%87%E9%87%8C-%E9%BB%8E%E6%98%8E%E3%81%AE%E7%A9%BA--%E5%8D%81%E4%BA%94%E7%AB%A0/umc.cmc.485bqut1zsuuwd32ygvu5ucfd?showId=umc.cmc.2dietkwrdddpedk32ar757bd5)　铃以侍奉梨耀时的自身经历理解街上百姓的沉默。不能据此认定每个百姓的动机。
+
 ## 镜头色样
 
 ![镜头色值与坐标](colors.svg)
@@ -52,7 +58,7 @@
 
 ![第 27 集 08:08 · 斜正面](../../assets/stills/ep27/08-08.jpg)
 
-[第 27 集 08:08 · 斜正面](https://tubitv.com/tv-shows/556891/s01-e27-a-great-distance-in-the-wind-the-sky-at-dawn-pt-5) · M27-05 · 阶段待核　长发披肩，深色交领内露白边。右侧裁切
+[第 27 集 08:08 · 斜正面](https://tubitv.com/tv-shows/556891/s01-e27-a-great-distance-in-the-wind-the-sky-at-dawn-pt-5) · M27-05 · palace27　长发披肩，额前两缕短发向下弯，眉心抬起，闭口。深色交领在胸前交叠，露白色内领，灰紫肩布下露浅灰袖。右肩出画，下缘止于胸前，未见鞋履。
 
 ![第 28 集 06:16 · 斜背](../../assets/stills/ep28/06-16.jpg)
 

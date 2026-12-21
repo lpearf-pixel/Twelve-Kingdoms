@@ -1,5 +1,7 @@
 # 人物档案库
 
+[铃的披发与束发](../docs/portraits.md#铃的披发与束发) · 铃第 27 集查 `palace27`，阳子、祥琼和铃第 38 集同框各查 `group38`。
+
 [雨夜三人同框](../docs/portraits.md#雨夜三人同框) · 阳子与芥瑚的渡海配图可分别查 `crossing02`，阳子与杉本第 12 集配图查 `overlap12`。阳子第 39 集户外高领查 `outdoor39`，初敕查 `edict`。
 
 [六太的领口与额链](../docs/portraits.md#六太的领口与额链) · `--variant yuan` 查与幼年更夜同框的往事，`--variant captive` 单查第 42 集额链造型。第 40 集领口取色归 `present`。
