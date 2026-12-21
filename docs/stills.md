@@ -582,8 +582,8 @@ BOOK10V3-C023 · 白銀の墟 玄の月（三） · 出版色。面向画面左�
 
 |画面|出处与可见范围|
 |---|---|
-|[![白汕子 斜正面](../assets/stills/ep18/04-04.jpg)](../assets/stills/ep18/04-04.jpg)|[第 18 集](https://tubitv.com/tv-shows/556882/s01-e18-sea-of-the-wind-shore-of-the-labyrinth-pt-4) **04:04** · TV18-08<br>**斜正面**<br>左侧白色长发，左下可见豹纹兽身，四足未入画|
-|[![白汕子 俯身近景](../assets/stills/ep18/11-45.jpg)](../assets/stills/ep18/11-45.jpg)|[第 18 集](https://tubitv.com/tv-shows/556882/s01-e18-sea-of-the-wind-shore-of-the-labyrinth-pt-4) **11:45** · TV18-10<br>**俯身近景**<br>左侧白发和青绿眼睛，前景遮面|
+|[![白汕子 斜正面](../assets/stills/ep18/04-04.jpg)](../assets/stills/ep18/04-04.jpg)|[第 18 集](https://tubitv.com/tv-shows/556882/s01-e18-sea-of-the-wind-shore-of-the-labyrinth-pt-4) **04:04** · TV18-08<br>**斜正面**<br>画左白发中分，两束垂在胸前，后发散至棕色兽身。左下深色斑环内呈褐色，四足出画。下方白底灰斑的前景动物另计，身份待核。|
+|[![白汕子 俯身近景](../assets/stills/ep18/11-45.jpg)](../assets/stills/ep18/11-45.jpg)|[第 18 集](https://tubitv.com/tv-shows/556882/s01-e18-sea-of-the-wind-shore-of-the-labyrinth-pt-4) **11:45** · TV18-10<br>**俯身近景**<br>画左俯视，白发贴颊，青绿虹膜内有白色高光。泰麒的黑发遮住口部，兽身和四足出画。|
 
 ### 蓉可
 
@@ -600,6 +600,8 @@ BOOK10V3-C023 · 白銀の墟 玄の月（三） · 出版色。面向画面左�
 |[![蓉可 正面](../assets/stills/ep18/16-45.jpg)](../assets/stills/ep18/16-45.jpg)|[第 18 集](https://tubitv.com/tv-shows/556882/s01-e18-sea-of-the-wind-shore-of-the-labyrinth-pt-4) **16:45** · TV18-12<br>**正面**<br>中间双环髻，浅青宽袖配白色披帛。下摆有遮挡。两侧长鬓垂过胸前，深青交领压在浅青衣身上，白色披帛环绕两臂。前景遮脚。|
 
 ### 祯卫
+
+第 17 集先找[白汕子与醐孙交手、女仙赶到](https://www.myvideo.net.tw/details/0/329158)，再查[祯卫喝退醐孙](https://bgm.tv/ep/8870)。后者仅据二手梗概。尚未核到祯卫的画面与时间码。
 
 [R026 第三方候选图](../characters/C026/#待核图片) · 条目署禎衛，待与原案70a核对髻形及其他女仙的区别。
 

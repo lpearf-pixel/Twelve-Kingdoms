@@ -3,7 +3,8 @@
   "id": "C024",
   "name": "白汕子",
   "aliases": [
-    "白仙子"
+    "白仙子",
+    "汕子"
   ],
   "group": "戴国与蓬山",
   "role": "泰麒的女怪",
@@ -18,7 +19,7 @@
     {
       "id": "child",
       "title": "蓬山 · 照护幼年泰麒",
-      "note": "斑纹兽身与人形上身相连，四足待补。",
+      "note": "白发分束垂至棕色兽身，深色斑环内呈褐色。04:04 下方白底灰斑的前景动物另计。四足和尾部待核。",
       "frame_ids": [
         "TV18-08",
         "TV18-10"
@@ -44,7 +45,7 @@
       "time": "04:04",
       "source": "https://tubitv.com/tv-shows/556882/s01-e18-sea-of-the-wind-shore-of-the-labyrinth-pt-4",
       "view": "斜正面",
-      "notes": "左侧白色长发，左下可见豹纹兽身，四足未入画",
+      "notes": "画左白发中分，两束垂在胸前，后发散至棕色兽身。左下深色斑环内呈褐色，四足出画。下方白底灰斑的前景动物另计，身份待核。",
       "variant": "child",
       "path": "assets/stills/ep18/04-04.jpg",
       "url": "https://raw.githubusercontent.com/lpearf-pixel/Twelve-Kingdoms/main/assets/stills/ep18/04-04.jpg",
@@ -56,7 +57,7 @@
       "time": "11:45",
       "source": "https://tubitv.com/tv-shows/556882/s01-e18-sea-of-the-wind-shore-of-the-labyrinth-pt-4",
       "view": "俯身近景",
-      "notes": "左侧白发和青绿眼睛，前景遮面",
+      "notes": "画左俯视，白发贴颊，青绿虹膜内有白色高光。泰麒的黑发遮住口部，兽身和四足出画。",
       "variant": "child",
       "path": "assets/stills/ep18/11-45.jpg",
       "url": "https://raw.githubusercontent.com/lpearf-pixel/Twelve-Kingdoms/main/assets/stills/ep18/11-45.jpg",
@@ -79,6 +80,42 @@
       "xy": [
         67,
         78
+      ],
+      "frame": "TV18-10"
+    },
+    {
+      "part": "白发亮部",
+      "hex": "#E8E8E8",
+      "xy": [
+        194,
+        117
+      ],
+      "frame": "TV18-08"
+    },
+    {
+      "part": "斑环内褐色",
+      "hex": "#604534",
+      "xy": [
+        46,
+        377
+      ],
+      "frame": "TV18-08"
+    },
+    {
+      "part": "斑环暗缘",
+      "hex": "#201816",
+      "xy": [
+        32,
+        362
+      ],
+      "frame": "TV18-08"
+    },
+    {
+      "part": "面颊",
+      "hex": "#E4DDD7",
+      "xy": [
+        106,
+        105
       ],
       "frame": "TV18-10"
     }
@@ -160,6 +197,17 @@
       "source": "TV 第17集 · MyVideo 分集简介",
       "url": "https://www.myvideo.net.tw/details/0/329158",
       "evidence": "tv_synopsis"
+    },
+    {
+      "subject": "C021",
+      "object": "C024",
+      "subject_name": "泰麒",
+      "object_name": "白汕子",
+      "relation": "向汕子询问转变方法",
+      "period": "TV 第17集，青阳门前、手腕被锁链缠住之前。此时泰麒仍不知如何转变。",
+      "source": "TV 第17集 · MyVideo 分集简介",
+      "url": "https://www.myvideo.net.tw/details/0/329158",
+      "evidence": "tv_synopsis"
     }
   ],
   "candidate_episodes": [
@@ -170,9 +218,9 @@
     19,
     21
   ],
-  "artbook_pages": "DVD 封绘 10，魔性の子封面（青阳之曲 6），初版《魔性之子》久远之庭5（位置待核），白心《风之海》上103页（51），仅展目，风之海新潮卷封（青阳之曲12，展目46）",
+  "artbook_pages": "DVD 封绘 10，魔性の子封面（青阳之曲 6），初版《魔性之子》久远之庭5（位置待核），白心《风之海》上103页（51）与新潮55页（49），仅展目，风之海新潮卷封（青阳之曲12，展目46）",
   "turnaround": "未核齐",
-  "missing": "左侧躯干斑纹可见，缺完整四足及正背面",
+  "missing": "前景白兽另计，缺四足、尾部与完整正侧背",
   "production_ready": false,
   "review_candidates": [
     {
@@ -265,6 +313,14 @@
         261
       ],
       "supplemental_view": false
+    }
+  ],
+  "knowledge_notes": [
+    {
+      "source": "TV 第17集 · MyVideo 分集简介",
+      "url": "https://www.myvideo.net.tw/details/0/329158",
+      "kind": "TV 分集简介",
+      "notes": "简介称汕子。青阳门前，泰麒先问转变方法，随后汕子为保护他与持链者交手。"
     }
   ]
 }

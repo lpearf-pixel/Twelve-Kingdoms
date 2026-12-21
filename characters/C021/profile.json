@@ -567,6 +567,17 @@
       "source": "姬路展目165、166、169、172、178、179、186 · 仅目录",
       "url": "https://yamadakawaraban.ninja-web.net/event2025_12himeji_Episode_Novel_TwelveKingdoms_Illustration.pdf#page=4",
       "evidence": "catalog"
+    },
+    {
+      "subject": "C021",
+      "object": "C024",
+      "subject_name": "泰麒",
+      "object_name": "白汕子",
+      "relation": "向汕子询问转变方法",
+      "period": "TV 第17集，青阳门前、手腕被锁链缠住之前。此时泰麒仍不知如何转变。",
+      "source": "TV 第17集 · MyVideo 分集简介",
+      "url": "https://www.myvideo.net.tw/details/0/329158",
+      "evidence": "tv_synopsis"
     }
   ],
   "candidate_episodes": [

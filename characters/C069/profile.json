@@ -34,6 +34,17 @@
       "source": "TV 第17集 · MyVideo 分集简介",
       "url": "https://www.myvideo.net.tw/details/0/329158",
       "evidence": "tv_synopsis"
+    },
+    {
+      "subject": "C026",
+      "object": "C069",
+      "subject_name": "祯卫",
+      "object_name": "醐孙",
+      "relation": "喝退醐孙（分集梗概）",
+      "period": "TV 第17集，白汕子与醐孙交手后。醐孙自称为王，不能据此推断泰麒认可。具体对白待核。",
+      "source": "TV 第17集 · Bangumi 分集梗概（二手）",
+      "url": "https://bgm.tv/ep/8870",
+      "evidence": "tv_synopsis"
     }
   ],
   "candidate_episodes": [

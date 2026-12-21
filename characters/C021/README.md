@@ -60,6 +60,8 @@
 
 - [耶利](../C097/) → [泰麒](../C021/)　与泰麒同列于插画目录 · 《白银之墟》卷三第十五章205页，展目178。仅供同图检索，不推断行动和立场。　[姬路展目165、166、169、172、178、179、186 · 仅目录](https://yamadakawaraban.ninja-web.net/event2025_12himeji_Episode_Novel_TwelveKingdoms_Illustration.pdf#page=4)
 
+- [泰麒](../C021/) → [白汕子](../C024/)　向汕子询问转变方法 · TV 第17集，青阳门前、手腕被锁链缠住之前。此时泰麒仍不知如何转变。　[TV 第17集 · MyVideo 分集简介](https://www.myvideo.net.tw/details/0/329158)
+
 ## 当时所知与行动
 
 **知情时点** · [TV 第16集 · Apple TV 日本分集简介](https://tv.apple.com/jp/episode/%E9%A2%A8%E3%81%AE%E6%B5%B7-%E8%BF%B7%E5%AE%AE%E3%81%AE%E5%B2%B8--%E4%BA%8C%E7%AB%A0/umc.cmc.4165dpf209up8zpptt6xlxfcw?showId=umc.cmc.2dietkwrdddpedk32ar757bd5)　蓬山幼年听过身世说明，接受与故乡离别。不得把此时所知回填蓬莱更早的经历。

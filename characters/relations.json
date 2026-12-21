@@ -1076,5 +1076,27 @@
     "source": "TV 第40集 · MyVideo 分集简介",
     "url": "https://www.myvideo.net.tw/details/amp/0/330245",
     "evidence": "tv_synopsis"
+  },
+  {
+    "subject": "C021",
+    "object": "C024",
+    "subject_name": "泰麒",
+    "object_name": "白汕子",
+    "relation": "向汕子询问转变方法",
+    "period": "TV 第17集，青阳门前、手腕被锁链缠住之前。此时泰麒仍不知如何转变。",
+    "source": "TV 第17集 · MyVideo 分集简介",
+    "url": "https://www.myvideo.net.tw/details/0/329158",
+    "evidence": "tv_synopsis"
+  },
+  {
+    "subject": "C026",
+    "object": "C069",
+    "subject_name": "祯卫",
+    "object_name": "醐孙",
+    "relation": "喝退醐孙（分集梗概）",
+    "period": "TV 第17集，白汕子与醐孙交手后。醐孙自称为王，不能据此推断泰麒认可。具体对白待核。",
+    "source": "TV 第17集 · Bangumi 分集梗概（二手）",
+    "url": "https://bgm.tv/ep/8870",
+    "evidence": "tv_synopsis"
   }
 ]

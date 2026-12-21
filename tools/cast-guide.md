@@ -1,5 +1,7 @@
 # 人物档案库
 
+[白汕子与前景白兽](../docs/portraits.md#白汕子与前景白兽) · 可按“汕子”查询，选 `child` 查看蓬山照护期的两张正片图与六处取色。[祯卫](../docs/stills.md#祯卫)首图仍待核。
+
 [乐俊人形同框](../docs/portraits.md#乐俊人形同框) · 第 40 集 04:14 补注 L4001。用 `--variant human` 查看人形坐姿和四处取色，`--variant rat` 单查鼠形。
 
 [总集篇三张封绘](../docs/portraits.md#动画-dvd-封绘) · 仅标注可辨位置。另见[乐俊鼠形仰视](../docs/portraits.md#乐俊鼠形仰视)和[苍猿第6集夜谈线索](../docs/stills.md#苍猿)。

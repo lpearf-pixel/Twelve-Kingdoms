@@ -1,5 +1,13 @@
 # 人物定装与造型参考
 
+## 白汕子与前景白兽
+
+|第 18 集 04:04 · TV18-08|第 18 集 11:45 · TV18-10|
+|---|---|
+|![斑环](../assets/stills/ep18/04-04.jpg)|![眼部](../assets/stills/ep18/11-45.jpg)|
+
+[正片来源](https://tubitv.com/tv-shows/556882/s01-e18-sea-of-the-wind-shore-of-the-labyrinth-pt-4) · 左图从白发末梢向左看，棕色兽身上的斑环才是[白汕子](../characters/C024/)的取色区。下方白底灰斑的动物身份待核。右图仅补面颊，口部被泰麒遮挡。两张均无完整四足，六个截图色样只用于蓬山照护期。
+
 ## 乐俊人形同框
 
 [![乐俊人形](../assets/stills/ep40/04-14.jpg)](https://tubitv.com/tv-shows/556904/s01-e40-ally-of-the-moon)
