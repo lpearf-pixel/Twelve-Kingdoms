@@ -17,6 +17,12 @@
         "M40-13",
         "M40-14"
       ]
+    },
+    {
+      "id": "winter26",
+      "title": "芳国 · 第26集户外",
+      "note": "蓝灰软帽、深额带与毛领。与第40集室内披风分查。",
+      "frame_ids": []
     }
   ],
   "frames": [
@@ -126,6 +132,17 @@
       "source": "TV 第27集 · Hulu 日本分集简介",
       "url": "https://www.hulu.jp/watch/60740271",
       "evidence": "tv_synopsis"
+    },
+    {
+      "subject": "C005",
+      "object": "C041",
+      "subject_name": "祥琼",
+      "object_name": "月溪",
+      "relation": "被州师带去与月溪重逢",
+      "period": "TV 第26集，州师制止私刑后。与第27集安排赴恭分开。",
+      "source": "TV 第26集 · Hulu 日本分集简介",
+      "url": "https://www.hulu.jp/watch/60740254?sc=1",
+      "evidence": "tv_synopsis"
     }
   ],
   "candidate_episodes": [
@@ -133,7 +150,7 @@
     26,
     40
   ],
-  "artbook_pages": "84",
+  "artbook_pages": "84a全身与背面 AG30a，84b表情5态 AG30b（仅展目）",
   "turnaround": "未核齐",
   "missing": "正面与背面站姿",
   "production_ready": false,
@@ -146,7 +163,7 @@
       "image": "https://canvas-lb.tubitv.com/opts/Y114DCxope238g==/8b93f450-2826-4103-845d-2994700ec36d/CIAFEOgCOgUxLjEuOQ==",
       "sha256": "0799e9db63693b5f50ebdcb8159c48ce4d50a2352d926ac7519346fab40b3032",
       "view": "正面",
-      "variant": null,
+      "variant": "winter26",
       "notes": "正面，脚部出画。户外，蓝灰软帽、深额带、灰鬓和棕褐毛领，与朝服分列。",
       "status": "已验图，时间码待核",
       "date": "2026-12-19",

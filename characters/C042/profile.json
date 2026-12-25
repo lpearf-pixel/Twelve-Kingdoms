@@ -17,6 +17,12 @@
         "M40-16",
         "M40-15"
       ]
+    },
+    {
+      "id": "crown23",
+      "title": "芳国 · 第23集金冠",
+      "note": "画左冠顶出画。画右人物未核，不能由亲属关系反推身份。",
+      "frame_ids": []
     }
   ],
   "frames": [
@@ -148,7 +154,7 @@
       "image": "https://canvas-lb.tubitv.com/opts/0KZbV-JB3wA72g==/1963e539-9d09-46d9-8820-2bccd707e3e6/CIAFEOgCOgUxLjEuOQ==",
       "sha256": "7194005c47beb5b7463cfe930b3c6df7ae9f4334f2511298e0d8e202ae5e1bbe",
       "view": "正面",
-      "variant": null,
+      "variant": "crown23",
       "notes": "正面，脚部出画。左侧金冠上缘出画，浓眉与黑须。右侧人物身份待核。",
       "status": "已验图，时间码待核",
       "date": "2026-12-19",

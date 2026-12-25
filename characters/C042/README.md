@@ -14,6 +14,8 @@
 
 **芳国 · 王座前回忆** `flashback40`　金冠近景和伸臂远景。保留回忆画面的偏色。　M40-16 / M40-15
 
+**芳国 · 第23集金冠** `crown23`　画左冠顶出画。画右人物未核，不能由亲属关系反推身份。　暂无已归类镜头
+
 ## 人物关系与发生时点
 
 - [仲鞑](../C042/) → [祥琼](../C005/)　父女 · 芳国　[待逐章复核 · 项目工作表](https://raw.githubusercontent.com/lpearf-pixel/Twelve-Kingdoms/main/data/characters.csv)

@@ -62,7 +62,7 @@ for a, b, label, period, key in data['edges']:
     title, url = sources[key]
     edges.append(dict(subject=ids[a], object=ids[b], subject_name=a, object_name=b,
                       relation=label, period=period, source=title, url=url,
-                      evidence='tv_synopsis' if key in data.get('tv_sources', {}) else {'D39':'tv_synopsis','D43':'tv_synopsis','D40':'tv_synopsis','T03':'tv_preview','KEI94':'provisional','EN7':'provisional','EN8':'provisional','HOU11':'provisional','KOU9':'provisional','K23':'provisional','R':'provisional','TV':'tv','F41':'tv','F01':'tv','CV15':'cast_credit','wind47':'catalog','silver177':'catalog','silver_tai':'catalog','AG13':'catalog','AG59':'catalog'}.get(key,'publisher_synopsis')))
+                      evidence='tv_synopsis' if key in data.get('tv_sources', {}) else {'D39':'tv_synopsis','D43':'tv_synopsis','D40':'tv_synopsis','T03':'tv_preview','KEI94':'provisional','EN7':'provisional','EN8':'provisional','HOU11':'provisional','KOU9':'provisional','K23':'provisional','R':'provisional','TV':'tv','F41':'tv','F01':'tv','CV15':'cast_credit','tonan114':'catalog','wind47':'catalog','silver177':'catalog','silver_tai':'catalog','AG13':'catalog','AG59':'catalog'}.get(key,'publisher_synopsis')))
 save(out / 'relations.json', edges)
 colors = read('character-colors') + data['extra_colors']
 refs = read('portrait-index')

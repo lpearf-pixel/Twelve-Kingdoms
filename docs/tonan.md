@@ -1,5 +1,11 @@
 # 珠晶与供麒｜《图南之翼》服装和视图
 
+## 利广与星彩
+
+[姬路展目114](https://yamadakawaraban.ninja-web.net/event2025_12himeji_Episode_Novel_TwelveKingdoms_Illustration.pdf#page=3)把[利广](../characters/C020/)与[星彩](../characters/C099/)列在 White Heart 第二章第123页，对应《久远之庭》第61页。此条仅定位驺虞个体，不能据此确定供麒初遇时的形态或珠晶服装。
+
+## 在位宫装镜头
+
 [第28集 17:36 同框](../assets/stills/ep28/17-36.jpg) · 珠晶后裙粉层 Z2807 在 (389, 449) 取到 `#C6A1BB`，供麒画左袖 K2803 在 (272, 400) 取到 `#4C4B55`。均为在位期俯拍镜头的 5×5 中位数，不能移用于升山初遇或补作平视背面。
 
 [第28集 18:47 · Z2805](../assets/stills/ep28/18-47.jpg) · 珠晶在位宫装。粉紫裙下露出浅色褶层，长裙被画面底边截断，双脚出画。鞋履待核。
@@ -8,7 +14,7 @@
 
 [珠晶宫装与景麒兽形](episode-images.md#珠晶宫装与景麒兽形) · 第 27 集仰视可对照珠晶腰结、垂带与袖口，鞋未入画，限在位期。第 25 集阳子戴冠坐姿与初敕站姿分查。
 
-2026-12-18 · [17 条定位记录](../data/tonan-evidence.csv) · [通用设定表](model-sheets.md)
+2026-12-26 · [18 条定位记录](../data/tonan-evidence.csv) · [通用设定表](model-sheets.md)
 
 [打开人物图册](portraits.md) · [按图号查询](../data/portrait-index.csv)
 

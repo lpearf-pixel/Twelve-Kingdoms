@@ -1,5 +1,13 @@
 # 人物定装与造型参考
 
+## 芳国与庆国分集配图
+
+[仲鞑](../characters/C042/)第23集金冠用 crown23，画右身份待核。[祥琼](../characters/C005/)第24集雪中配图归入 village。[月溪](../characters/C041/)第26集户外毛领用 winter26，与第40集披风分开。
+
+[阳子](../characters/C001/)和[景麒](../characters/C002/)的 audience25 返回同一幅第25集宫廷配图的两个人物标注。阳子侧坐、景麒为人形。另图 UN25 中景麒为兽形。均无正片时间码。
+
+[大阪展目](https://yamadakawaraban.ninja-web.net/TVanimationTwelveKingdomsCharacterBlueprintList_osaka20240502.pdf)列祥琼第72、73页和月溪第84页。[姬路展目](https://yamadakawaraban.ninja-web.net/event2025_12himeji_Extra1_TVanimation_TwelveKingdoms_Illustration.pdf#page=2)第276、267项分别对应浩瀚85a、85b，仅核目录。
+
 ## 蓬山胸扣与领饰
 
 |正片|辨认依据|仍缺|
@@ -140,7 +148,7 @@ BOOK2R-C003 · 鼠形仰望阳子，圆耳、眼周深浅毛色分界、口鼻�
 
 [蓬山衣饰与转章对谈](character-assets.md#蓬山衣饰与转章对谈) · 泰麒背徽、蓉可披帛和阳子分期查询。第 20 集六太双臂交叠，已更正手势。
 
-[正片取色覆盖](character-assets.md#正片取色覆盖) · 32 名有截图的角色均有镜头色样。全库 98 人中尚有 66 人缺首张正片图，同装三视图另行核验。
+[正片取色覆盖](character-assets.md#正片取色覆盖) · 32 名有截图的角色均有镜头色样。全库 99 人中尚有 67 人缺首张正片图，同装三视图另行核验。
 
 [雁国官服与李斋升山装](character-assets.md#雁国官服与李斋升山装) · 帷湍、成笙和李斋首次有镜头色卡。第 28 集 18:13 的珠晶与供麒仅用于在位期，阳子第 6 集行旅装和第 39 集初敕分开取色。
 

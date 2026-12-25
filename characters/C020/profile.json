@@ -52,10 +52,21 @@
       "source": "图南之翼",
       "url": "https://www.shinchosha.co.jp/12kokuki/series/7.html",
       "evidence": "publisher_synopsis"
+    },
+    {
+      "subject": "C020",
+      "object": "C099",
+      "subject_name": "利广",
+      "object_name": "星彩",
+      "relation": "插画目录同列",
+      "period": "旧版《图南之翼》第二章。未见原页，不据目录判断骑乘姿势、装备或知情范围。",
+      "source": "姬路展目114 · White Heart《图南之翼》第二章第123页",
+      "url": "https://yamadakawaraban.ninja-web.net/event2025_12himeji_Episode_Novel_TwelveKingdoms_Illustration.pdf#page=3",
+      "evidence": "catalog"
     }
   ],
   "candidate_episodes": [],
-  "artbook_pages": "新潮图南305，旧版123",
+  "artbook_pages": "新潮图南305，旧版123与驺虞星彩同列（展目114，未验原页）",
   "turnaround": "未核齐",
   "missing": "全身出版图与动画出处",
   "production_ready": false

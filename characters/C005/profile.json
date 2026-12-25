@@ -206,6 +206,17 @@
       "source": "TV 第38集 · Apple TV 日本分集简介",
       "url": "https://tv.apple.com/jp/episode/%E9%A2%A8%E3%81%AE%E4%B8%87%E9%87%8C-%E9%BB%8E%E6%98%8E%E3%81%AE%E7%A9%BA--%E5%8D%81%E4%BA%94%E7%AB%A0/umc.cmc.485bqut1zsuuwd32ygvu5ucfd?showId=umc.cmc.2dietkwrdddpedk32ar757bd5",
       "evidence": "tv_synopsis"
+    },
+    {
+      "subject": "C005",
+      "object": "C041",
+      "subject_name": "祥琼",
+      "object_name": "月溪",
+      "relation": "被州师带去与月溪重逢",
+      "period": "TV 第26集，州师制止私刑后。与第27集安排赴恭分开。",
+      "source": "TV 第26集 · Hulu 日本分集简介",
+      "url": "https://www.hulu.jp/watch/60740254?sc=1",
+      "evidence": "tv_synopsis"
     }
   ],
   "candidate_episodes": [
@@ -228,7 +239,7 @@
     39,
     40
   ],
-  "artbook_pages": "十六岁72，王宫73，青阳之曲16（据展目，已核出版社缩图），总集篇封绘23（仅列名，位置未核）",
+  "artbook_pages": "十六岁72a全身与背面、72b表情6态，王宫73a全身与背面、73b表情3态（仅展目），青阳之曲16（据展目，已核出版社缩图），总集篇封绘23（仅列名，位置未核）",
   "turnaround": "未核齐",
   "missing": "同装全身正侧背核验",
   "production_ready": false,
@@ -241,7 +252,7 @@
       "image": "https://canvas-lb.tubitv.com/opts/oawRCLziqhSU7Q==/880283bc-8094-4588-be7c-bde071f0e6f2/CIAFEOgCOgUxLjEuOQ==",
       "sha256": "0ec56653887bf26b92e5f90405f48a9b39e941bed2bf4ff35f209b4dcaeaad2d",
       "view": "近正面",
-      "variant": null,
+      "variant": "village",
       "notes": "近正面，脚部出画。雪中握住木柄，浅色围巾绕颈，长发垂在衣前。",
       "status": "已验图，时间码待核",
       "date": "2026-12-19",

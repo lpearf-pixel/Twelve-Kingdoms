@@ -1175,5 +1175,27 @@
     "source": "TV 第4集 · Filmarks 分集简介（二手）",
     "url": "https://filmarks.com/animes/324/486/episodes/11320",
     "evidence": "tv_synopsis"
+  },
+  {
+    "subject": "C020",
+    "object": "C099",
+    "subject_name": "利广",
+    "object_name": "星彩",
+    "relation": "插画目录同列",
+    "period": "旧版《图南之翼》第二章。未见原页，不据目录判断骑乘姿势、装备或知情范围。",
+    "source": "姬路展目114 · White Heart《图南之翼》第二章第123页",
+    "url": "https://yamadakawaraban.ninja-web.net/event2025_12himeji_Episode_Novel_TwelveKingdoms_Illustration.pdf#page=3",
+    "evidence": "catalog"
+  },
+  {
+    "subject": "C005",
+    "object": "C041",
+    "subject_name": "祥琼",
+    "object_name": "月溪",
+    "relation": "被州师带去与月溪重逢",
+    "period": "TV 第26集，州师制止私刑后。与第27集安排赴恭分开。",
+    "source": "TV 第26集 · Hulu 日本分集简介",
+    "url": "https://www.hulu.jp/watch/60740254?sc=1",
+    "evidence": "tv_synopsis"
   }
 ]

@@ -1,5 +1,7 @@
 # 人物档案库
 
+第25集同框可分别查询阳子和景麒的 audience25。芳国按仲鞑 crown23、祥琼 village、月溪 winter26 分查。仅有目录的[星彩](../characters/C099/)不计图。
+
 [重朔](../characters/C098/)仅有展目列名。[达姐](../characters/C057/)的 home03 对应初遇，[阳子](../characters/C001/)的 day01 与 collar09 分查粉衣白尖领和束发灰立领。三条均为分集配图。
 
 [雁国三臣的衣摆与鞋履](../docs/portraits.md#雁国三臣的衣摆与鞋履) · 第41集当下与往事分查。珠晶[在位宫装](../docs/tonan.md)第28集 18:47 双脚出画。

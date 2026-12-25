@@ -1,0 +1,34 @@
+{
+  "schema": 1,
+  "id": "C099",
+  "name": "星彩",
+  "aliases": [
+    "騶虞（星彩）",
+    "驺虞（星彩）"
+  ],
+  "group": "恭国与升山",
+  "role": "《图南之翼》驺虞，展目与利广同列",
+  "focus": "头部、斑纹、四足、尾部与鞍具待核",
+  "variants": [],
+  "frames": [],
+  "colors": [],
+  "publications": [],
+  "relations": [
+    {
+      "subject": "C020",
+      "object": "C099",
+      "subject_name": "利广",
+      "object_name": "星彩",
+      "relation": "插画目录同列",
+      "period": "旧版《图南之翼》第二章。未见原页，不据目录判断骑乘姿势、装备或知情范围。",
+      "source": "姬路展目114 · White Heart《图南之翼》第二章第123页",
+      "url": "https://yamadakawaraban.ninja-web.net/event2025_12himeji_Episode_Novel_TwelveKingdoms_Illustration.pdf#page=3",
+      "evidence": "catalog"
+    }
+  ],
+  "candidate_episodes": [],
+  "artbook_pages": "White Heart《图南之翼》123页，《久远之庭》61页（展目114，仅目录）",
+  "turnaround": "未核齐",
+  "missing": "首幅可辨出版图、四足与全身三面",
+  "production_ready": false
+}
