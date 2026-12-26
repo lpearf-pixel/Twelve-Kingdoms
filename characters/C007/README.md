@@ -14,6 +14,8 @@
 
 **庆国 · 初敕朝堂** `edict`　跪坐，袖口与腰间垂带可查，常服另核。　E3901
 
+**庆国 · 第32集与阳子同框** `room32`　画右前景，白发在脑后盘髻，眉须长而下垂，黑衣露出窄白领。肩下裁切，足部出画。与初敕朝堂分开。　暂无已归类镜头
+
 ## 人物关系与发生时点
 
 - [远甫](../C007/) → [中岛阳子](../C001/)　应阳子请求教导她 · TV 第29集，阳子在固继里求学期间　[TV 第29集 · Hulu 日本分集简介](https://www.hulu.jp/watch/60740258)
@@ -29,6 +31,10 @@
 [![dアニメストア 第 29 集 · DA29-C007](https://cs1.animestore.docomo.ne.jp/anime/1/12/96/dYyHew/029/0HrAtQ/11296029_1_6.png?1427216400000)](https://animestore.docomo.ne.jp/animestore/cd_pc?partId=11296029)
 
 dアニメストア 第 29 集 · DA29-C007　左向侧面，足部未完整显示。左侧白眉、白须、后束发，身着深色衣服。
+
+[![Hulu 日本 第 32 集 · HU32-C007](https://images.prod.hjholdings.tv/d3urerHm/uploads/migration/4785f8f8-4c1b-4038-be6d-886645a1787b.jpg?h=447&q=80&w=331)](https://www.hulu.jp/the-twelve-kingdoms/assets?ht=episode&so=ena)
+
+Hulu 日本 第 32 集 · HU32-C007　左向侧面。画右前景，白发在脑后盘髻，眉须长而下垂，黑衣露出窄白领。肩下裁切，足部出画。与初敕朝堂分开。 配图取色 发髻 `#484647` [300, 21]
 
 ## [第三方造型参考](../../docs/design-references.md) · 原稿及官方颜色待核
 

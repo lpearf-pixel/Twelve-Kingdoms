@@ -16,6 +16,12 @@
       "frame_ids": [
         "E3901"
       ]
+    },
+    {
+      "id": "room32",
+      "title": "庆国 · 第32集与阳子同框",
+      "note": "画右前景，白发在脑后盘髻，眉须长而下垂，黑衣露出窄白领。肩下裁切，足部出画。与初敕朝堂分开。",
+      "frame_ids": []
     }
   ],
   "frames": [
@@ -128,6 +134,35 @@
       "size": [
         208,
         117
+      ],
+      "supplemental_view": false
+    },
+    {
+      "id": "HU32-C007",
+      "episode": 32,
+      "time": null,
+      "source": "https://www.hulu.jp/the-twelve-kingdoms/assets?ht=episode&so=ena",
+      "image": "https://images.prod.hjholdings.tv/d3urerHm/uploads/migration/4785f8f8-4c1b-4038-be6d-886645a1787b.jpg?h=447&q=80&w=331",
+      "sha256": "38d2fe77f27ff0fa87f72ce9cfc0900e4298c38ac5ad6715db80da7e9a9546ab",
+      "view": "左向侧面",
+      "variant": "room32",
+      "notes": "左向侧面。画右前景，白发在脑后盘髻，眉须长而下垂，黑衣露出窄白领。肩下裁切，足部出画。与初敕朝堂分开。",
+      "status": "已验图，时间码待核",
+      "date": "2026-12-26",
+      "feet_visible": false,
+      "full_body": false,
+      "preview_sample": {
+        "part": "发髻",
+        "xy": [
+          300,
+          21
+        ],
+        "hex": "#484647"
+      },
+      "provider": "Hulu 日本",
+      "size": [
+        331,
+        186
       ],
       "supplemental_view": false
     }

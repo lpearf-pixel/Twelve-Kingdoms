@@ -14,6 +14,8 @@
 
 **赴庆 · 船上** `voyage`　与铃同框，不能仅凭镜头判断双方已经相识或互知身世。　C2801 / C2802
 
+**第30集 · 睁眼侧脸** `face30`　睁眼略向上看，眼下有雀斑，橙褐发向后拢，露出耳廓。发顶与后发裁切，仅见深灰领口，脚出画。与 DA30 的闭眼表情分查。　暂无已归类镜头
+
 ## 人物关系与发生时点
 
 - [清秀](../C006/) → [大木铃](../C004/)　在赴庆的船上与铃相识 · TV 第29集简介回述船上相识及冷淡态度。第28集06:16已同框，初识的确切秒数待核　[TV 第29集 · Hulu 日本分集简介](https://www.hulu.jp/watch/60740258)
@@ -41,6 +43,10 @@
 [![dアニメストア 第 30 集 · DA30-C006](https://cs1.animestore.docomo.ne.jp/anime/1/12/96/dYyHew/030/pOR32Q/11296030_1_6.png?1427216400000)](https://animestore.docomo.ne.jp/animestore/cd_pc?partId=11296030)
 
 dアニメストア 第 30 集 · DA30-C006　闭眼侧面，足部未完整显示。短发，口角有血迹。受伤场景，留作表情参考。
+
+[![Hulu 日本 第 30 集 · HU30-C006](https://images.prod.hjholdings.tv/d3urerHm/uploads/migration/c3db5902-08c0-46d0-b367-e92e285eab2f.jpg?h=447&q=80&w=331)](https://www.hulu.jp/the-twelve-kingdoms/assets?ht=episode&so=ena)
+
+Hulu 日本 第 30 集 · HU30-C006　左向侧面。睁眼略向上看，眼下有雀斑，橙褐发向后拢，露出耳廓。发顶与后发裁切，仅见深灰领口，脚出画。与 DA30 的闭眼表情分查。 配图取色 耳上发色 `#874E2F` [267, 34]
 
 ## [第三方造型参考](../../docs/design-references.md) · 原稿及官方颜色待核
 

@@ -1,5 +1,18 @@
 # 分集彩色参考
 
+## 雪庭与室内同框
+
+Hulu 日本 · 2026-12-26 · 点图进入分集列表。集号按平台配图归档，未核正片时间码。第 21 集能看到足端，但分辨率不足以认鞋，完整全身栏保守记 0。第 32 集同图分人记录，不由前后站位推断双方知情范围。
+
+|分集配图|人物、服装与遮挡|
+|---|---|
+|[![第 17 集](https://images.prod.hjholdings.tv/d3urerHm/uploads/migration/437281d8-31d4-4bcc-ab98-8f07e2aee5ee.jpg?h=447&q=80&w=331)](https://www.hulu.jp/the-twelve-kingdoms/assets?ht=episode&so=ena)|[白汕子](../characters/C024/) · HU17-C024 · 左向斜面近景。白发分束垂下，青绿虹膜，眉间收紧，张口露出尖齿。头顶和下颌以下出画，不能判断四足与尾部。|
+|[![第 21 集](https://images.prod.hjholdings.tv/d3urerHm/uploads/migration/10011891-67a3-4389-8367-995470db6af7.jpg?h=447&q=80&w=331)](https://www.hulu.jp/the-twelve-kingdoms/assets?ht=episode&so=ena)|[泰麒](../characters/C021/) · HU21-C021 · 正面站立远景。高里要短黑发，双手收在胸前，浅色长袖与长裤可辨。画面下方保留脚下地面，足端太小，鞋履待核。仅作雪庭衣形参考，不并入学生期、蓬山或回戴。|
+|[![第 30 集](https://images.prod.hjholdings.tv/d3urerHm/uploads/migration/c3db5902-08c0-46d0-b367-e92e285eab2f.jpg?h=447&q=80&w=331)](https://www.hulu.jp/the-twelve-kingdoms/assets?ht=episode&so=ena)|[清秀](../characters/C006/) · HU30-C006 · 左向侧面。睁眼略向上看，眼下有雀斑，橙褐发向后拢，露出耳廓。发顶与后发裁切，仅见深灰领口，脚出画。与 DA30 的闭眼表情分查。|
+|[![第 32 集](https://images.prod.hjholdings.tv/d3urerHm/uploads/migration/4785f8f8-4c1b-4038-be6d-886645a1787b.jpg?h=447&q=80&w=331)](https://www.hulu.jp/the-twelve-kingdoms/assets?ht=episode&so=ena)|[中岛阳子](../characters/C001/) · HU32-C001 · 近正面站姿。画左后方，红发束起，灰蓝高领外叠深色交领和褐粉宽袖，浅色腰结两端垂下。下摆与鞋出画。与行旅装、初敕朝服和冠服分开。<br>[远甫](../characters/C007/) · HU32-C007 · 左向侧面。画右前景，白发在脑后盘髻，眉须长而下垂，黑衣露出窄白领。肩下裁切，足部出画。与初敕朝堂分开。|
+
+[配图取色表](../data/episode-images.csv)按本次读取的 331×186 PNG 副本计算摘要。以左上为原点，取 5×5 像素中位数，保留现场光照影响，不纳入正片色卡。
+
 ## 渡海与雁国同行
 
 U-NEXT · 2026-12-26 · 第 2 集补展开翼与校服侧坐。第 10 集和 AT10 构图相近，只补视野。均无时间码，不能补平视站姿。取色与文件摘要以本次读取的 700×393 PNG 副本为准，包含左右黑边。坐标从左上角起算，取 5×5 中位数，仅供对照配图光照。

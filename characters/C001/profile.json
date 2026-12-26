@@ -187,6 +187,12 @@
       "title": "第25集 · 逆光立领",
       "note": "只见深色立领和后收红发，不能判定全套服饰，不并入冠服或初敕。",
       "frame_ids": []
+    },
+    {
+      "id": "room32",
+      "title": "庆国 · 第32集与远甫同框",
+      "note": "画左后方，红发束起，灰蓝高领外叠深色交领和褐粉宽袖，浅色腰结两端垂下。下摆与鞋出画。与行旅装、初敕朝服和冠服分开。",
+      "frame_ids": []
     }
   ],
   "frames": [
@@ -2139,6 +2145,35 @@
         393
       ],
       "supplemental_view": true
+    },
+    {
+      "id": "HU32-C001",
+      "episode": 32,
+      "time": null,
+      "source": "https://www.hulu.jp/the-twelve-kingdoms/assets?ht=episode&so=ena",
+      "image": "https://images.prod.hjholdings.tv/d3urerHm/uploads/migration/4785f8f8-4c1b-4038-be6d-886645a1787b.jpg?h=447&q=80&w=331",
+      "sha256": "38d2fe77f27ff0fa87f72ce9cfc0900e4298c38ac5ad6715db80da7e9a9546ab",
+      "view": "近正面站姿",
+      "variant": "room32",
+      "notes": "近正面站姿。画左后方，红发束起，灰蓝高领外叠深色交领和褐粉宽袖，浅色腰结两端垂下。下摆与鞋出画。与行旅装、初敕朝服和冠服分开。",
+      "status": "已验图，时间码待核",
+      "date": "2026-12-26",
+      "feet_visible": false,
+      "full_body": false,
+      "preview_sample": {
+        "part": "画右袖面",
+        "xy": [
+          117,
+          117
+        ],
+        "hex": "#6D5651"
+      },
+      "provider": "Hulu 日本",
+      "size": [
+        331,
+        186
+      ],
+      "supplemental_view": false
     }
   ],
   "design_references": [

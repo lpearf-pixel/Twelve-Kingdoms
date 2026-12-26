@@ -4,7 +4,7 @@
 
 泰麒的女怪　｜　戴国与蓬山　｜　检索名 白仙子、汕子
 
-**2 张电视画面**　白发、兽身、四足与尾部。画集查页 DVD 封绘 10，魔性の子封面（青阳之曲 6），初版《魔性之子》久远之庭5（位置待核），白心《风之海》上103页（51）与新潮55页（49），仅展目，风之海新潮卷封（青阳之曲12，展目46）。待补 前景白兽另计，缺四足、尾部与完整正侧背。
+**2 张电视画面**　白发、露齿表情、兽身、四足与尾部。画集查页 DVD 封绘 10，魔性の子封面（青阳之曲 6），初版《魔性之子》久远之庭5（位置待核），白心《风之海》上103页（51）与新潮55页（49），仅展目，风之海新潮卷封（青阳之曲12，展目46）。待补 前景白兽另计，缺四足、尾部与完整正侧背。
 
 ![第 18 集 04:04 · 斜正面](../../assets/stills/ep18/04-04.jpg)
 
@@ -57,6 +57,10 @@ dアニメストア 第 18 集 · DA18-C024　斜背局部，足部未完整显�
 [![Apple TV 日本 第 18 集 · AT18-C024](https://is1-ssl.mzstatic.com/image/thumb/jninUW9UaKRoaRLxAgwcIA/340x261KF.TVALC02.webp?color=356B52&style=l)](https://tv.apple.com/jp/episode/%E9%A2%A8%E3%81%AE%E6%B5%B7-%E8%BF%B7%E5%AE%AE%E3%81%AE%E5%B2%B8--%E5%9B%9B%E7%AB%A0/umc.cmc.5khuhsnm2tvtc7fkvay8asqjp?showId=umc.cmc.2dietkwrdddpedk32ar757bd5)
 
 Apple TV 日本 第 18 集 · AT18-C024　左向侧身。右侧白发俯身，手搭泰麒肩部，浅褐兽身有深色斑纹。左侧白兽另计，未认定身份。 配图下缘模糊，未见完整足部。 配图取色 白发 `#E0DAD3` [253, 47]
+
+[![Hulu 日本 第 17 集 · HU17-C024](https://images.prod.hjholdings.tv/d3urerHm/uploads/migration/437281d8-31d4-4bcc-ab98-8f07e2aee5ee.jpg?h=447&q=80&w=331)](https://www.hulu.jp/the-twelve-kingdoms/assets?ht=episode&so=ena)
+
+Hulu 日本 第 17 集 · HU17-C024　左向斜面近景。白发分束垂下，青绿虹膜，眉间收紧，张口露出尖齿。头顶和下颌以下出画，不能判断四足与尾部。 配图取色 白发亮部 `#EAEAEA` [301, 99]
 
 ## 待核图片
 

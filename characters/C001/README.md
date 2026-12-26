@@ -64,6 +64,8 @@
 
 **第25集 · 逆光立领** `collar25`　只见深色立领和后收红发，不能判定全套服饰，不并入冠服或初敕。　暂无已归类镜头
 
+**庆国 · 第32集与远甫同框** `room32`　画左后方，红发束起，灰蓝高领外叠深色交领和褐粉宽袖，浅色腰结两端垂下。下摆与鞋出画。与行旅装、初敕朝服和冠服分开。　暂无已归类镜头
+
 ## 人物关系与发生时点
 
 - [景麒](../C002/) → [中岛阳子](../C001/)　选定并立誓效忠 · 蓬莱初遇　[月之影 影之海](https://www.shinchosha.co.jp/12kokuki/series/2.html)
@@ -335,6 +337,10 @@ U-NEXT 第 2 集 · UN02-C001　左向侧坐。前方棕红长发，深色水手
 [![U-NEXT 第 10 集 · UN10-C001](https://imgc.nxtv.jp/img/info/eps/00004/ED00004746.png?f=webp&p=W700&q=L)](https://www.video.unext.jp/title/SID0002220)
 
 U-NEXT 第 10 集 · UN10-C001　仰拍斜正面。仅补 AT10 的视野。高领、斜带、翻袖和腰间打结的浅色衣层可见，一手搭在白色条纹兽背。画面止于大腿，缺鞋。 配图取色 腰间衣褶 `#505051` [316, 307]
+
+[![Hulu 日本 第 32 集 · HU32-C001](https://images.prod.hjholdings.tv/d3urerHm/uploads/migration/4785f8f8-4c1b-4038-be6d-886645a1787b.jpg?h=447&q=80&w=331)](https://www.hulu.jp/the-twelve-kingdoms/assets?ht=episode&so=ena)
+
+Hulu 日本 第 32 集 · HU32-C001　近正面站姿。画左后方，红发束起，灰蓝高领外叠深色交领和褐粉宽袖，浅色腰结两端垂下。下摆与鞋出画。与行旅装、初敕朝服和冠服分开。 配图取色 画右袖面 `#6D5651` [117, 117]
 
 ## [第三方造型参考](../../docs/design-references.md) · 原稿及官方颜色待核
 

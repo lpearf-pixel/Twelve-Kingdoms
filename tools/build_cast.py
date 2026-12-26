@@ -112,7 +112,7 @@ seen = set()
 for key, ep, cid, view, phase, digest, part, x, y, rgb, feet, body, supplement in read('episode-images'):
     _, who, _, _, notes, source, image, status, date = external[key]
     prefix = key[:2]
-    assert prefix in ('EP', 'DA', 'UN', 'AT')
+    assert prefix in ('EP', 'DA', 'UN', 'AT', 'HU')
     assert key == f'{prefix}{int(ep):02}-{cid}' and ids[who] == cid and key not in seen
     assert not phase or phase in {v[0] for v in data['variants'][who]}
     seen.add(key)
@@ -127,6 +127,9 @@ for key, ep, cid, view, phase, digest, part, x, y, rgb, feet, body, supplement i
     elif prefix == 'UN':
         previews[cid][-1].update(provider='U-NEXT', size=([700,393] if key.split('-')[0] in {'UN02', 'UN10'}
                   else [320,180] if 'p=W320' in image else [1200,675]),
+            supplemental_view=(supplement == '1'))
+    elif prefix == 'HU':
+        previews[cid][-1].update(provider='Hulu 日本', size=[331,186],
             supplemental_view=(supplement == '1'))
     elif prefix == 'AT':
         previews[cid][-1].update(provider='Apple TV 日本', size=[340,261],

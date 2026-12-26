@@ -7,7 +7,7 @@
   ],
   "group": "戴国与蓬山",
   "role": "戴国麒麟",
-  "focus": "蓬莱学生、蓬山幼年、回戴和麒麟形态分别建档",
+  "focus": "蓬莱雪庭幼年、蓬莱学生、蓬山幼年、回戴和麒麟形态分别建档",
   "variants": [
     {
       "id": "child",
@@ -78,6 +78,12 @@
       "id": "box2_inner",
       "title": "出版 · 风之海蓝光内封",
       "note": "仅限发行方第二盒内容物缩图。右页下方黑发幼童，浅色衣层和袖部可辨。下身轮廓不清，不能辨鞋。勿作回戴装。",
+      "frame_ids": []
+    },
+    {
+      "id": "snow21",
+      "title": "蓬莱 · 幼年雪庭",
+      "note": "高里要短黑发，双手收在胸前，浅色长袖与长裤可辨。画面下方保留脚下地面，足端太小，鞋履待核。仅作雪庭衣形参考，不并入学生期、蓬山或回戴。",
       "frame_ids": []
     }
   ],
@@ -969,6 +975,35 @@
       "size": [
         320,
         180
+      ],
+      "supplemental_view": false
+    },
+    {
+      "id": "HU21-C021",
+      "episode": 21,
+      "time": null,
+      "source": "https://www.hulu.jp/the-twelve-kingdoms/assets?ht=episode&so=ena",
+      "image": "https://images.prod.hjholdings.tv/d3urerHm/uploads/migration/10011891-67a3-4389-8367-995470db6af7.jpg?h=447&q=80&w=331",
+      "sha256": "1210a52e1c247ff70ff7f5389b622228b5d8be90acb19d2c1643bc157ae79cd4",
+      "view": "正面站立远景",
+      "variant": "snow21",
+      "notes": "正面站立远景。高里要短黑发，双手收在胸前，浅色长袖与长裤可辨。画面下方保留脚下地面，足端太小，鞋履待核。仅作雪庭衣形参考，不并入学生期、蓬山或回戴。",
+      "status": "已验图，时间码待核",
+      "date": "2026-12-26",
+      "feet_visible": false,
+      "full_body": false,
+      "preview_sample": {
+        "part": "浅裤画左",
+        "xy": [
+          159,
+          102
+        ],
+        "hex": "#9EA2A7"
+      },
+      "provider": "Hulu 日本",
+      "size": [
+        331,
+        186
       ],
       "supplemental_view": false
     }

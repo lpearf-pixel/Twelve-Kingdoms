@@ -15,6 +15,12 @@
         "C2801",
         "C2802"
       ]
+    },
+    {
+      "id": "face30",
+      "title": "第30集 · 睁眼侧脸",
+      "note": "睁眼略向上看，眼下有雀斑，橙褐发向后拢，露出耳廓。发顶与后发裁切，仅见深灰领口，脚出画。与 DA30 的闭眼表情分查。",
+      "frame_ids": []
     }
   ],
   "frames": [
@@ -117,6 +123,35 @@
       "size": [
         208,
         117
+      ],
+      "supplemental_view": false
+    },
+    {
+      "id": "HU30-C006",
+      "episode": 30,
+      "time": null,
+      "source": "https://www.hulu.jp/the-twelve-kingdoms/assets?ht=episode&so=ena",
+      "image": "https://images.prod.hjholdings.tv/d3urerHm/uploads/migration/c3db5902-08c0-46d0-b367-e92e285eab2f.jpg?h=447&q=80&w=331",
+      "sha256": "6cbb5bd6a66a1d49963a5041d48e38bcf54748990e6d0d80cba317b2d3babb4c",
+      "view": "左向侧面",
+      "variant": "face30",
+      "notes": "左向侧面。睁眼略向上看，眼下有雀斑，橙褐发向后拢，露出耳廓。发顶与后发裁切，仅见深灰领口，脚出画。与 DA30 的闭眼表情分查。",
+      "status": "已验图，时间码待核",
+      "date": "2026-12-26",
+      "feet_visible": false,
+      "full_body": false,
+      "preview_sample": {
+        "part": "耳上发色",
+        "xy": [
+          267,
+          34
+        ],
+        "hex": "#874E2F"
+      },
+      "provider": "Hulu 日本",
+      "size": [
+        331,
+        186
       ],
       "supplemental_view": false
     }

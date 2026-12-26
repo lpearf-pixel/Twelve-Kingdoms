@@ -8,7 +8,7 @@
   ],
   "group": "戴国与蓬山",
   "role": "泰麒的女怪",
-  "focus": "白发、兽身、四足与尾部",
+  "focus": "白发、露齿表情、兽身、四足与尾部",
   "variants": [
     {
       "id": "egg",
@@ -311,6 +311,35 @@
       "size": [
         340,
         261
+      ],
+      "supplemental_view": false
+    },
+    {
+      "id": "HU17-C024",
+      "episode": 17,
+      "time": null,
+      "source": "https://www.hulu.jp/the-twelve-kingdoms/assets?ht=episode&so=ena",
+      "image": "https://images.prod.hjholdings.tv/d3urerHm/uploads/migration/437281d8-31d4-4bcc-ab98-8f07e2aee5ee.jpg?h=447&q=80&w=331",
+      "sha256": "e6e8723d6203e24db904e706452b190af12b015c174c290a47836ec7746aefc3",
+      "view": "左向斜面近景",
+      "variant": "child",
+      "notes": "左向斜面近景。白发分束垂下，青绿虹膜，眉间收紧，张口露出尖齿。头顶和下颌以下出画，不能判断四足与尾部。",
+      "status": "已验图，时间码待核",
+      "date": "2026-12-26",
+      "feet_visible": false,
+      "full_body": false,
+      "preview_sample": {
+        "part": "白发亮部",
+        "xy": [
+          301,
+          99
+        ],
+        "hex": "#EAEAEA"
+      },
+      "provider": "Hulu 日本",
+      "size": [
+        331,
+        186
       ],
       "supplemental_view": false
     }
