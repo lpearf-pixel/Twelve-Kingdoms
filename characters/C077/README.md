@@ -2,13 +2,19 @@
 
 [人物目录](../) · [读取 JSON](profile.json) · [画集索引](../../docs/model-sheets.md)
 
-元州人物，展目作院白沢　｜　雁国　｜　检索名 白沢、院白沢、院白泽、白澤
+元州人物，展目作院白沢　｜　雁国　｜　检索名 白沢、院白沢、院白泽、白澤、院 白沢
 
-**0 张电视画面**　官服、发冠与表情。画集查页 95a 全身及背面、95b 表情4态。待补 首张可辨认正片图。
+**0 张电视画面**　官服、发冠与表情。画集查页 95a 全身、背面，95b 表情4态（姬路307、301，仅目录）。待补 首张可辨认正片图。
 
 暂无电视截图。候选集号仅作检索线索。
 
 人物关系待核，空表不代表没有交集。
+
+## 出版目录线索
+
+**出版目录** · [大阪动画原案目录 92–97 页](https://yamadakawaraban.ninja-web.net/TVanimationTwelveKingdomsCharacterBlueprintList_osaka20240502.pdf#page=2)　95a 全身、背面，95b 表情4态。未验原画，侧身与鞋履待核。
+
+**出版目录** · [姬路动画展目 298–315](https://yamadakawaraban.ninja-web.net/event2025_12himeji_Extra1_TVanimation_TwelveKingdoms_Illustration.pdf#page=3)　院 白沢，展号307对应95a，301对应95b。两份目录指向同一组设定，不重复计图。
 
 ## 待核图片
 

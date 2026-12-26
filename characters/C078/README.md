@@ -4,11 +4,17 @@
 
 元州篇人物　｜　雁国　｜　检索名 もうせん
 
-**0 张电视画面**　先辨人形与衣饰，不按同声优合并悧角。画集查页 97a 全身及背面、97b 表情5态。待补 首张可辨认正片图。
+**0 张电视画面**　先辨人形与衣饰，不按同声优合并悧角。画集查页 97a 全身、背面，97b 表情5态（姬路308、303，仅目录）。待补 首张可辨认正片图。
 
 暂无电视截图。候选集号仅作检索线索。
 
 人物关系待核，空表不代表没有交集。
+
+## 出版目录线索
+
+**出版目录** · [大阪动画原案目录 92–97 页](https://yamadakawaraban.ninja-web.net/TVanimationTwelveKingdomsCharacterBlueprintList_osaka20240502.pdf#page=2)　97a 全身、背面，97b 表情5态。未验原画，侧身与鞋履待核。
+
+**出版目录** · [姬路动画展目 298–315](https://yamadakawaraban.ninja-web.net/event2025_12himeji_Extra1_TVanimation_TwelveKingdoms_Illustration.pdf#page=3)　毛旋，展号308对应97a，303对应97b。两份目录指向同一组设定，不重复计图。
 
 ## 待核图片
 

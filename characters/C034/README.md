@@ -4,7 +4,7 @@
 
 雁国武官　｜　雁国　｜　检索名 成笙
 
-**4 张电视画面**　披肩、铠甲和护腿。画集查页 94。待补 近距离侧面与背面。
+**4 张电视画面**　披肩、铠甲和护腿。画集查页 94a 全身、背面，94b 表情4态（姬路306、300，仅目录）。《东之海神》第一章，新潮51页、白心43页（仅展目）。待补 近距离侧面与背面。
 
 ![第 41 集 03:49 · 偏正面全身](../../assets/stills/ep41/03-49.jpg)
 
@@ -19,6 +19,14 @@
 ## 人物关系与发生时点
 
 - [成笙](../C034/) → [尚隆](../C030/)　武官 · 雁国　[待逐章复核 · 项目工作表](https://raw.githubusercontent.com/lpearf-pixel/Twelve-Kingdoms/main/data/characters.csv)
+
+## 出版目录线索
+
+**出版目录** · [姬路小说展目 64、65](https://yamadakawaraban.ninja-web.net/event2025_12himeji_Episode_Novel_TwelveKingdoms_Illustration.pdf#page=2)　《东之海神 西之沧海》第一章。新潮文库51页（画集02第56页）和白心版43页（画集01第44页）均列尚隆、帷湍、朱衡、成笙、六太。未见内页，构图、服装与站位分别待核，不能用来判定第41集的时间层。
+
+**出版目录** · [大阪动画原案目录 92–97 页](https://yamadakawaraban.ninja-web.net/TVanimationTwelveKingdomsCharacterBlueprintList_osaka20240502.pdf#page=2)　94a 全身、背面，94b 表情4态。未验原画，侧身与鞋履待核。
+
+**出版目录** · [姬路动画展目 298–315](https://yamadakawaraban.ninja-web.net/event2025_12himeji_Extra1_TVanimation_TwelveKingdoms_Illustration.pdf#page=3)　成笙，展号306对应94a，300对应94b。两份目录指向同一组设定，不重复计图。
 
 ## 镜头色样
 

@@ -4,6 +4,7 @@
   "name": "尚隆",
   "aliases": [
     "延王尚隆",
+    "尚隆",
     "小松尚隆"
   ],
   "group": "雁国",
@@ -36,6 +37,12 @@
       "id": "en_cover",
       "title": "出版 · 东之海神卷封",
       "note": "仅限新潮文库卷封，不能给树下插画或 TV 定色。",
+      "frame_ids": []
+    },
+    {
+      "id": "highcollar45",
+      "title": "第45集配图 · 白色高翻领",
+      "note": "EP45-C030 蓝衣金边，脚部出画。时间码待核，与瀑布旁浅色领巾分查。",
       "frame_ids": []
     }
   ],
@@ -316,7 +323,7 @@
     44,
     45
   ],
-  "artbook_pages": "宫中34、35，蓬莱88，DVD 封绘 20，《青阳之曲》14页（卷封已核，内页未验），总集篇封绘22（仅列名，位置未核）",
+  "artbook_pages": "宫中34、35，蓬莱88，DVD 封绘 20，《青阳之曲》14页（卷封已核，内页未验），总集篇封绘22（仅列名，位置未核）。《东之海神》第一章，新潮51页、白心43页（仅展目）",
   "turnaround": "未核齐",
   "missing": "同装全身正侧背核验",
   "production_ready": false,
@@ -361,7 +368,7 @@
       "image": "https://canvas-lb.tubitv.com/opts/tT_PhH-HNNkmdQ==/51fcdde3-a066-40fe-a5e4-d1302fc85812/CIAFEOgCOgUxLjEuOQ==",
       "sha256": "dfbc8144d84a797e3177d93c69fc88a58556d90a99d1ac50892307b175edea81",
       "view": "正面",
-      "variant": null,
+      "variant": "highcollar45",
       "notes": "正面，脚部出画。雁国，黑发中分、白色高翻领、蓝色外衣与金边。",
       "status": "已验图，时间码待核",
       "date": "2026-12-19",
@@ -412,6 +419,14 @@
       "evidence": "third_party",
       "official_color": false,
       "turnaround_verified": false
+    }
+  ],
+  "knowledge_notes": [
+    {
+      "source": "姬路小说展目 64、65",
+      "url": "https://yamadakawaraban.ninja-web.net/event2025_12himeji_Episode_Novel_TwelveKingdoms_Illustration.pdf#page=2",
+      "kind": "出版目录",
+      "notes": "《东之海神 西之沧海》第一章。新潮文库51页（画集02第56页）和白心版43页（画集01第44页）均列尚隆、帷湍、朱衡、成笙、六太。未见内页，构图、服装与站位分别待核，不能用来判定第41集的时间层。"
     }
   ]
 }

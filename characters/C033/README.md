@@ -4,7 +4,7 @@
 
 雁国官员　｜　雁国　｜　检索名 惟湍
 
-**3 张电视画面**　低冠、垂绳和胡须。画集查页 93。待补 同装全身正侧背核验。
+**3 张电视画面**　低冠、垂绳和胡须。画集查页 93a 全身、背面，93b 表情5态（姬路314、299，仅目录）。《东之海神》第一章，新潮51页、白心43页（仅展目）。待补 同装全身正侧背核验。
 
 ![第 41 集 03:49 · 右向站姿](../../assets/stills/ep41/03-49.jpg)
 
@@ -19,6 +19,14 @@
 ## 人物关系与发生时点
 
 - [帷湍](../C033/) → [尚隆](../C030/)　臣属 · 雁国　[待逐章复核 · 项目工作表](https://raw.githubusercontent.com/lpearf-pixel/Twelve-Kingdoms/main/data/characters.csv)
+
+## 出版目录线索
+
+**出版目录** · [姬路小说展目 64、65](https://yamadakawaraban.ninja-web.net/event2025_12himeji_Episode_Novel_TwelveKingdoms_Illustration.pdf#page=2)　《东之海神 西之沧海》第一章。新潮文库51页（画集02第56页）和白心版43页（画集01第44页）均列尚隆、帷湍、朱衡、成笙、六太。未见内页，构图、服装与站位分别待核，不能用来判定第41集的时间层。
+
+**出版目录** · [大阪动画原案目录 92–97 页](https://yamadakawaraban.ninja-web.net/TVanimationTwelveKingdomsCharacterBlueprintList_osaka20240502.pdf#page=2)　93a 全身、背面，93b 表情5态。未验原画，侧身与鞋履待核。
+
+**出版目录** · [姬路动画展目 298–315](https://yamadakawaraban.ninja-web.net/event2025_12himeji_Extra1_TVanimation_TwelveKingdoms_Illustration.pdf#page=3)　帷湍，展号314对应93a，299对应93b。两份目录指向同一组设定，不重复计图。
 
 ## 镜头色样
 
