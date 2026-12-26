@@ -98,6 +98,24 @@
       "title": "出版 · 风之万里 DVD 第5卷",
       "note": "仅封绘，出版色。画左向左侧身，低束发，黄褐披肩压在浅蓝衣外，手扶剑柄，脚穿深色鞋。片名挡腿。",
       "frame_ids": []
+    },
+    {
+      "id": "brow32",
+      "title": "第32集 · 抬眼皱眉",
+      "note": "EP32-C004 · 仅查发束与眉眼，衣身不可见。",
+      "frame_ids": []
+    },
+    {
+      "id": "collar33",
+      "title": "第33集 · 白内领与深交领",
+      "note": "EP33-C004 · 近正面，眉间收紧，下身未见。",
+      "frame_ids": []
+    },
+    {
+      "id": "scarf37",
+      "title": "第37集 · 夜景浅色围布",
+      "note": "EP37-C004 · 围布覆盖双肩，蓝色夜光不作常光依据。",
+      "frame_ids": []
     }
   ],
   "frames": [
@@ -466,7 +484,7 @@
       "image": "https://canvas-lb.tubitv.com/opts/0YQ4o0vFRu73NQ==/a7b98737-aba0-42e3-97f7-fb8b10df528c/CIAFEOgCOgUxLjEuOQ==",
       "sha256": "bd4668da56e43fba8104da1db40328c8d9134f6da3d04c194382d05e4254a3bd",
       "view": "正面",
-      "variant": null,
+      "variant": "brow32",
       "notes": "正面，脚部出画。束发，额前两缕碎发，抬眼皱眉，衣身不可见。",
       "status": "已验图，时间码待核",
       "date": "2026-12-19",
@@ -482,7 +500,7 @@
       "image": "https://canvas-lb.tubitv.com/opts/zs4qoACUKYTDog==/017679fb-ea76-4b25-85a6-1c0f2f118ebc/CIAFEOgCOgUxLjEuOQ==",
       "sha256": "4cbfe588788b2d37e974fc80a0ed640f39eead30ca345d1f5dd665a6320f22b1",
       "view": "近正面",
-      "variant": null,
+      "variant": "collar33",
       "notes": "近正面，脚部出画。束发，白色内领和深色交领，眉间收紧。",
       "status": "已验图，时间码待核",
       "date": "2026-12-19",
@@ -498,7 +516,7 @@
       "image": "https://canvas-lb.tubitv.com/opts/Zik2eqYGYREPrg==/89a6a8f1-0865-4f1f-9b85-44569d8847ee/CIAFEOgCOgUxLjEuOQ==",
       "sha256": "d7aa0a5fa8d62a8e5c898c94c61ca007384414b6bc7f109838f414b1d494f646",
       "view": "正面",
-      "variant": null,
+      "variant": "scarf37",
       "notes": "正面，脚部出画。束发，眼睛睁大，浅色围布覆盖双肩。夜景偏蓝。",
       "status": "已验图，时间码待核",
       "date": "2026-12-19",

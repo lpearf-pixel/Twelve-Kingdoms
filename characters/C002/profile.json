@@ -65,6 +65,12 @@
       "title": "庆国 · 赴明郭",
       "note": "右后，浅色兜帽罩住头发，额前露出浅发，颈前围布分层。肩以下出画，未见袍摆与鞋。",
       "frame_ids": []
+    },
+    {
+      "id": "collar22",
+      "title": "第22集 · 人形浅边交领",
+      "note": "EP22-C002 · 长发分垂，缺下摆和鞋，不能确认与蓬莱同装。",
+      "frame_ids": []
     }
   ],
   "frames": [
@@ -500,7 +506,7 @@
       "image": "https://canvas-lb.tubitv.com/opts/XbmKrkgPXVIrmA==/15bf91b7-d9d2-4160-b7dc-ab98e6f7773c/CIAFEOgCOgUxLjEuOQ==",
       "sha256": "426226ff87b676f98180ca04c30202224455d75ee370cdce1a121f90d4cf9486",
       "view": "正面",
-      "variant": null,
+      "variant": "collar22",
       "notes": "正面，脚部出画。人形，浅金长发分垂，深色交领带浅色滚边。",
       "status": "已验图，时间码待核",
       "date": "2026-12-19",

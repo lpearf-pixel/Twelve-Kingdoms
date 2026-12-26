@@ -56,6 +56,18 @@
       "title": "出版参考 · 蓝光第四盒内封",
       "note": "画集第125页对应姬路展目337。右页靠右的人物披分层甲片，肩甲外扩，腰侧有佩刀，腿部分立。足端细节不清，不能据此定靴形或套用雁国朝服。",
       "frame_ids": []
+    },
+    {
+      "id": "collar12",
+      "title": "第12集 · 白色高领近景",
+      "note": "EP12-C030 · 金边仅露一角，与第45集高翻领分查。",
+      "frame_ids": []
+    },
+    {
+      "id": "sleeve20",
+      "title": "第20集 · 俯拍宽袖与蓝腰带",
+      "note": "EP20-C030 · 手抵面颊，屈臂遮衣，不并入雁国往事。",
+      "frame_ids": []
     }
   ],
   "frames": [
@@ -370,7 +382,7 @@
       "image": "https://canvas-lb.tubitv.com/opts/Z4dhXn5nflG6rQ==/735347a2-0fb2-4e04-890c-f051feb10fa0/CIAFEOgCOgUxLjEuOQ==",
       "sha256": "f34c3f6c9d7fc0c1b53cc18b9b1e1663378a7fc5ce5b607f9ce38bfb5f274f3e",
       "view": "正面",
-      "variant": null,
+      "variant": "collar12",
       "notes": "正面，脚部出画。雁国，额前两束黑发，白色高领，金色衣缘只露一角。",
       "status": "已验图，时间码待核",
       "date": "2026-12-19",
@@ -386,7 +398,7 @@
       "image": "https://canvas-lb.tubitv.com/opts/jw03ZnfoOb65Ig==/14355eab-f8a6-4e2d-832c-e45eb5beada0/CIAFEOgCOgUxLjEuOQ==",
       "sha256": "95e238f33f756e3da1ed8a2599ed9a140db6bf937f2f58336452ee0188403682",
       "view": "俯拍上身",
-      "variant": null,
+      "variant": "sleeve20",
       "notes": "俯拍上身，脚部出画。雁国，手抵面颊，黑色宽袖、金边、红色内层及蓝色腰带。屈臂挡衣。",
       "status": "已验图，时间码待核",
       "date": "2026-12-19",

@@ -48,7 +48,7 @@
 
 第 6 集 · 阳子行旅装与鼠形乐俊。侧面局部，腿脚未入画。
 
-[白汕子露齿、泰麒雪庭、清秀侧脸与阳子远甫同框](episode-images.md#雪庭与室内同框) · [阳子与景麒赴明郭](episode-images.md#赴明郭) · [蓬山衣领与腰带](episode-images.md#蓬山衣领与腰带) · [六太在蓬莱的幼年人形](episode-images.md#六太在蓬莱的幼年人形) · [元州额链与翻领](episode-images.md#元州额链与翻领) · [更夜与天犬的回述配图](episode-images.md#更夜与天犬的回述配图) · [虎啸与夕晖同框](episode-images.md#虎啸与夕晖同框) · [祥琼的鬓发与披巾](episode-images.md#祥琼的鬓发与披巾) · [教室内的鞋与发梢](episode-images.md#教室内的鞋与发梢) · [102 张独立分集配图，涉及 27 人、145 条人物标注（含 7 张补充视野的 12 条标注）](episode-images.md)。外链配图单列，不计作带时间码截图或三视图验收。
+[白汕子露齿、泰麒雪庭、清秀侧脸与阳子远甫同框](episode-images.md#雪庭与室内同框) · [阳子与景麒赴明郭](episode-images.md#赴明郭) · [蓬山衣领与腰带](episode-images.md#蓬山衣领与腰带) · [六太在蓬莱的幼年人形](episode-images.md#六太在蓬莱的幼年人形) · [元州额链与翻领](episode-images.md#元州额链与翻领) · [更夜与天犬的回述配图](episode-images.md#更夜与天犬的回述配图) · [虎啸与夕晖同框](episode-images.md#虎啸与夕晖同框) · [祥琼的鬓发与披巾](episode-images.md#祥琼的鬓发与披巾) · [按阶段查找局部画面](episode-images.md#按阶段查找局部画面) · [教室内的鞋与发梢](episode-images.md#教室内的鞋与发梢) · [102 张独立分集配图，涉及 27 人、145 条人物标注（含 7 张补充视野的 12 条标注）](episode-images.md)。外链配图单列，不计作带时间码截图或三视图验收。
 
 [人物模型资产总览](character-assets.md) · [实测取色](../data/character-colors.csv)
 

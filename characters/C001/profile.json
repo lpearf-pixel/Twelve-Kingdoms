@@ -205,6 +205,60 @@
       "title": "出版参考 · 系列宣传图",
       "note": "前景红发，正面屈膝，双手叠握竖剑。深色衣裙边缘破损，画右小腿露出白袜与黑鞋，另一脚被遮。不可还原校服站姿或行旅装。",
       "frame_ids": []
+    },
+    {
+      "id": "shadow10",
+      "title": "第10集 · 强阴影下的刘海与眉眼",
+      "note": "EP10-C001 · 仅见脸部，不能用阴影定衣色。",
+      "frame_ids": []
+    },
+    {
+      "id": "wind10",
+      "title": "第10集 · 与乐俊同框的风中侧脸",
+      "note": "DA10-C001 · 肩臂受遮，不能从侧脸核验行旅装全身。",
+      "frame_ids": []
+    },
+    {
+      "id": "trim14",
+      "title": "第14集 · 金边与黑内领",
+      "note": "EP14-C001 · 不据金边判定为初敕朝服或冠服。",
+      "frame_ids": []
+    },
+    {
+      "id": "light14",
+      "title": "第14集 · 束发与浅色外层",
+      "note": "UN14-C001 · 胸下出画，与同集金边领分查。",
+      "frame_ids": []
+    },
+    {
+      "id": "pair29",
+      "title": "第29集 · 与远甫同框的束发侧脸",
+      "note": "DA29-C001 · 可查额带与耳侧碎发，衣身出画。",
+      "frame_ids": []
+    },
+    {
+      "id": "sword36",
+      "title": "第36集 · 束发回头与剑柄",
+      "note": "EP36-C001 · 头部转向不能代表身体朝向。",
+      "frame_ids": []
+    },
+    {
+      "id": "blade37",
+      "title": "第37集 · 剑刃旁的咬牙表情",
+      "note": "DA37-C001 · 面部边缘被挡，不据持剑判定铠甲。",
+      "frame_ids": []
+    },
+    {
+      "id": "tears38",
+      "title": "第38集 · 泪痕近景",
+      "note": "DA38-C001 · 与三人侧面同框分查，服装待核。",
+      "frame_ids": []
+    },
+    {
+      "id": "sunset08",
+      "title": "第8集 · 暮色下的低垂眼睑",
+      "note": "DA08-C001 · 暖光影响发色，衣装待核。",
+      "frame_ids": []
     }
   ],
   "frames": [
@@ -1493,7 +1547,7 @@
       "image": "https://canvas-lb.tubitv.com/opts/8BL1GvNLI4r7Rw==/8270898c-21ff-41c2-a251-24464b50e8e3/CIAFEOgCOgUxLjEuOQ==",
       "sha256": "e0b23185c2e44d6d6acfb8bbe21b7837ab2dfcc7ed44951eabe6f012bbf9ee9a",
       "view": "正面特写",
-      "variant": null,
+      "variant": "shadow10",
       "notes": "正面特写，脚部出画。红色刘海，紧眉，面部一侧有强阴影，不能定衣色。",
       "status": "已验图，时间码待核",
       "date": "2026-12-19",
@@ -1509,7 +1563,7 @@
       "image": "https://canvas-lb.tubitv.com/opts/ae-3zc8slVAXcw==/79b1f3ce-4ad8-41dc-8953-3fe008ba63ec/CIAFEOgCOgUxLjEuOQ==",
       "sha256": "32fc698d9ffc4825eacf3110519558ab5dbb7a26ed1093fb098857f281168a36",
       "view": "正面",
-      "variant": null,
+      "variant": "trim14",
       "notes": "正面，脚部出画。金色领缘、黑色内领，侧发收拢。不能归为第39集初敕或第40集冠服。",
       "status": "已验图，时间码待核",
       "date": "2026-12-19",
@@ -1541,7 +1595,7 @@
       "image": "https://canvas-lb.tubitv.com/opts/hR19wmaGiniUXw==/6f2a8afc-7d06-429c-b70f-522fa6435f5c/CIAFEOgCOgUxLjEuOQ==",
       "sha256": "d0b4a09958f304b559f42baac623daaad992f15c1c87be402a8bd4aaaef1720e",
       "view": "回头斜面",
-      "variant": null,
+      "variant": "sword36",
       "notes": "回头斜面，脚部出画。庆国，束发，肩后露出剑柄，眉压低。头部转向不能作身体侧视。",
       "status": "已验图，时间码待核",
       "date": "2026-12-19",
@@ -1683,7 +1737,7 @@
       "image": "https://cs1.animestore.docomo.ne.jp/anime/1/12/96/dYyHew/008/NvpRlQ/11296008_1_6.png?1427216400000",
       "sha256": "ad1a78514107fecdb6a69406ae9493208fc1f54acd021736bf08b5aba241f593",
       "view": "斜面特写",
-      "variant": null,
+      "variant": "sunset08",
       "notes": "斜面特写，足部未完整显示。眼睑压低，眉头内收，颊侧两绺发丝。落日暖光，不能用作固有色。",
       "status": "已验图，时间码待核",
       "date": "2026-12-19",
@@ -1705,7 +1759,7 @@
       "image": "https://cs1.animestore.docomo.ne.jp/anime/1/12/96/dYyHew/010/Um_uhA/11296010_1_6.png?1427216400000",
       "sha256": "f193edcfcc550272b3f0e98f0297f4042941c6a13233823a3a95459752055dac",
       "view": "右向侧面",
-      "variant": null,
+      "variant": "wind10",
       "notes": "右向侧面，足部未完整显示。右后，风吹红发，头部倾向下方，肩臂受前景遮挡。",
       "status": "已验图，时间码待核",
       "date": "2026-12-19",
@@ -1771,7 +1825,7 @@
       "image": "https://cs1.animestore.docomo.ne.jp/anime/1/12/96/dYyHew/029/0HrAtQ/11296029_1_6.png?1427216400000",
       "sha256": "2e5deca38d062948d0bf66c83ec055fa8d0f9bc979d6403e5f9254dfc204530c",
       "view": "左向侧面",
-      "variant": null,
+      "variant": "pair29",
       "notes": "左向侧面，足部未完整显示。右侧束发，额带和耳侧碎发可见，脸部略仰，衣身出画。",
       "status": "已验图，时间码待核",
       "date": "2026-12-19",
@@ -1815,7 +1869,7 @@
       "image": "https://cs1.animestore.docomo.ne.jp/anime/1/12/96/dYyHew/037/4KIDFQ/11296037_1_6.png?1427216400000",
       "sha256": "8de4c959b5e21aae42554d6fb0490a0372ff7060ca392c28082d176dd6dce8e7",
       "view": "近正面",
-      "variant": null,
+      "variant": "blade37",
       "notes": "近正面，足部未完整显示。交锋时压眉咬牙，剑刃遮住面部边缘。",
       "status": "已验图，时间码待核",
       "date": "2026-12-19",
@@ -1837,7 +1891,7 @@
       "image": "https://cs1.animestore.docomo.ne.jp/anime/1/12/96/dYyHew/038/-ich1g/11296038_1_6.png?1427216400000",
       "sha256": "e603044b2503bc2baeaed67db0b4e5e13ea549e217079cd30ff5ee89451a8dce",
       "view": "斜面特写",
-      "variant": null,
+      "variant": "tears38",
       "notes": "斜面特写，足部未完整显示。眼下泪痕与红发，不能据此判定服装。",
       "status": "已验图，时间码待核",
       "date": "2026-12-19",
@@ -2128,7 +2182,7 @@
       "image": "https://imgc.nxtv.jp/img/info/eps/00004/ED00004750.png?f=jpg&q=H&p=W320",
       "sha256": "2fa67284d6f7073780c996516ba0588bb9ec9073146b81d890e7820bcbbad081",
       "view": "正面头肩",
-      "variant": null,
+      "variant": "light14",
       "notes": "正面头肩。红发向上束起，眉间收紧，嘴微张，深色内领外叠浅衣。头顶和胸以下出画，未见鞋，暂不归入行旅或朝服。",
       "status": "已验图，时间码待核",
       "date": "2026-12-21",

@@ -22,6 +22,12 @@
       "title": "庆国 · 第32集与阳子同框",
       "note": "画右前景，白发在脑后盘髻，眉须长而下垂，黑衣露出窄白领。肩下裁切，足部出画。与初敕朝堂分开。",
       "frame_ids": []
+    },
+    {
+      "id": "pair29",
+      "title": "第29集 · 与阳子同框的左向侧面",
+      "note": "DA29-C007 · 白眉、后束发与深衣可辨，与第32集室内分查。",
+      "frame_ids": []
     }
   ],
   "frames": [
@@ -123,7 +129,7 @@
       "image": "https://cs1.animestore.docomo.ne.jp/anime/1/12/96/dYyHew/029/0HrAtQ/11296029_1_6.png?1427216400000",
       "sha256": "2e5deca38d062948d0bf66c83ec055fa8d0f9bc979d6403e5f9254dfc204530c",
       "view": "左向侧面",
-      "variant": null,
+      "variant": "pair29",
       "notes": "左向侧面，足部未完整显示。左侧白眉、白须、后束发，身着深色衣服。",
       "status": "已验图，时间码待核",
       "date": "2026-12-19",

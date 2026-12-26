@@ -1,5 +1,17 @@
 # 分集彩色参考
 
+## 按阶段查找局部画面
+
+在人物档案中按图号查标签，再用 `python tools/lookup.py 阳子 --variant trim14` 查询。局部图按集数与可见特征分组。分组不证明换装，也不证明同装。
+
+|人物|查询标签|核对范围|
+|---|---|---|
+|[阳子](../characters/C001/)|`journey`、`wind10`、`shadow10`|第 10 集 AT10、UN10 可见行旅衣层。DA10 只补侧脸，EP10 查眉眼阴影。|
+|[阳子](../characters/C001/)|`trim14`、`light14`|第 14 集金边黑内领与浅色外层分查。第 39 集初敕用 `edict`，第 40 集冠服用 `court`。|
+|[阳子](../characters/C001/)与[远甫](../characters/C007/)|`pair29`|同一张 DA29 分人查询，阳子在右，远甫在左。|
+|[尚隆](../characters/C030/)|`collar12`、`sleeve20`、`highcollar45`|分查白高领、黑宽袖与蓝腰带、白翻领与蓝外衣。|
+|[清秀](../characters/C006/)|`closed30`、`face30`|分别查看闭眼与睁眼侧脸，先后待核。|
+
 ## 教室内的鞋与发梢
 
 [Hulu 日本第 1 集](https://www.hulu.jp/the-twelve-kingdoms/assets?ht=episode&so=ena) · 2026-12-27。与 DA01-C001 构图相近，仅补视野。对照[正片 12:24](../assets/stills/ep01/12-24.jpg)，该截图中景麒抬头，配图中他低头，不能沿用截图时间码。两人均归入蓬莱阶段 `school`。逆光取样以 331×186 左上为原点，记录 5×5 通道中位数，仅供本镜头参考。

@@ -21,6 +21,12 @@
       "title": "第30集 · 睁眼侧脸",
       "note": "睁眼略向上看，眼下有雀斑，橙褐发向后拢，露出耳廓。发顶与后发裁切，仅见深灰领口，脚出画。与 DA30 的闭眼表情分查。",
       "frame_ids": []
+    },
+    {
+      "id": "closed30",
+      "title": "第30集 · 闭眼侧脸与口角血迹",
+      "note": "DA30-C006 · 与同集睁眼侧脸分查，不据配图确定先后。",
+      "frame_ids": []
     }
   ],
   "frames": [
@@ -112,7 +118,7 @@
       "image": "https://cs1.animestore.docomo.ne.jp/anime/1/12/96/dYyHew/030/pOR32Q/11296030_1_6.png?1427216400000",
       "sha256": "e03ffc20c11f1a8ff7ead6f4c07a6e753a846c9cdfbbf6703d533b35d523340d",
       "view": "闭眼侧面",
-      "variant": null,
+      "variant": "closed30",
       "notes": "闭眼侧面，足部未完整显示。短发，口角有血迹。受伤场景，留作表情参考。",
       "status": "已验图，时间码待核",
       "date": "2026-12-19",
