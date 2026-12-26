@@ -1,5 +1,13 @@
 # 分集彩色参考
 
+## 祥琼的鬓发与披巾
+
+Hulu 日本第 35 集 · 2026-12-27。与 [Tubi 同集配图 EP35-C005](https://canvas-lb.tubitv.com/opts/51c1t6WqmkQTig==/9a06b409-b494-4e83-9c69-72aaa7d52633/CIAFEOgCOgUxLjEuOQ==) 分查。后者可见浅粉紫披巾包头绕肩，前者看不到领口，两图无法确认同装或先后。时间码均待核。
+
+|分集配图|人物与可见范围|
+|---|---|
+|[![第 35 集](https://images.prod.hjholdings.tv/d3urerHm/uploads/migration/dcc90057-9d6b-41db-9721-56322a74c758.jpg?h=447&q=80&w=331)](https://www.hulu.jp/the-twelve-kingdoms/assets?ht=episode&so=ena)|[祥琼](../characters/C005/) · HU35-C005 · 左向斜面特写。眉头微收，紫瞳向画左，双唇闭合。蓝紫长发沿脸侧弯曲，画右发束向后梳。头顶、衣身和鞋出画。画右发束 `#2B313D`（331×186 左上起算，278，86，5×5 通道中位数），只作该镜头参考。|
+
 ## 虎啸与夕晖同框
 
 Hulu 日本第 36 集 · 2026-12-27。对照[第 34 集 14:56](../assets/stills/ep34/14-56.jpg)，虎啸这次露出脸和腰带，夕晖的脸反而受遮挡。两人前后错位，不能量身高比。时间码待核。以下取 331×186 配图左上为原点，记录 5×5 各通道中位数，仅反映室内画面光色。

@@ -48,7 +48,7 @@
 
 第 6 集 · 阳子行旅装与鼠形乐俊。侧面局部，腿脚未入画。
 
-[白汕子露齿、泰麒雪庭、清秀侧脸与阳子远甫同框](episode-images.md#雪庭与室内同框) · [阳子与景麒赴明郭](episode-images.md#赴明郭) · [蓬山衣领与腰带](episode-images.md#蓬山衣领与腰带) · [六太在蓬莱的幼年人形](episode-images.md#六太在蓬莱的幼年人形) · [元州额链与翻领](episode-images.md#元州额链与翻领) · [更夜与天犬的回述配图](episode-images.md#更夜与天犬的回述配图) · [虎啸与夕晖同框](episode-images.md#虎啸与夕晖同框) · [101 张独立分集配图，涉及 27 人、142 条人物标注（含 6 张补充视野的 10 条标注）](episode-images.md)。外链配图单列，不计作带时间码截图或三视图验收。
+[白汕子露齿、泰麒雪庭、清秀侧脸与阳子远甫同框](episode-images.md#雪庭与室内同框) · [阳子与景麒赴明郭](episode-images.md#赴明郭) · [蓬山衣领与腰带](episode-images.md#蓬山衣领与腰带) · [六太在蓬莱的幼年人形](episode-images.md#六太在蓬莱的幼年人形) · [元州额链与翻领](episode-images.md#元州额链与翻领) · [更夜与天犬的回述配图](episode-images.md#更夜与天犬的回述配图) · [虎啸与夕晖同框](episode-images.md#虎啸与夕晖同框) · [祥琼的鬓发与披巾](episode-images.md#祥琼的鬓发与披巾) · [102 张独立分集配图，涉及 27 人、143 条人物标注（含 6 张补充视野的 10 条标注）](episode-images.md)。外链配图单列，不计作带时间码截图或三视图验收。
 
 [人物模型资产总览](character-assets.md) · [实测取色](../data/character-colors.csv)
 
@@ -261,6 +261,8 @@ BOOK2R-C003 · 鼠形仰望阳子，圆耳、眼周深浅毛色分界、口鼻�
 |[![大木铃 后景局部](../assets/stills/ep28/06-18.jpg)](../assets/stills/ep28/06-18.jpg)|[第 28 集](https://tubitv.com/tv-shows/556892/s01-e28-a-great-distance-in-the-wind-the-sky-at-dawn-pt-6) **06:18** · S2802<br>**后景局部**<br>清秀身后可见中分深发、灰紫肩部和白袖，脸被清秀的马尾遮住，画左白袖在灰紫肩布下露出，下身及鞋出画。与 S2801 对看，不据此定表情或鞋履。|
 
 ### 祥琼
+
+[第 35 集 · 祥琼的鬓发与披巾](episode-images.md#祥琼的鬓发与披巾) · HU35-C005（face35）与 EP35-C005（wrap35）。前者为左向斜面特写。眉头微收，紫瞳向画左，双唇闭合。蓝紫长发沿脸侧弯曲，画右发束向后梳。头顶、衣身和鞋出画。后者只核披巾包头绕肩，均未核时间码，仍缺同装正侧背全身。
 
 [![U-NEXT 第24集](https://imgc.nxtv.jp/img/info/eps/00004/ED00004760.png?f=avif&q=M&p=W320)](https://video.unext.jp/episode/SID0002220/ED00004760)
 
