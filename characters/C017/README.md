@@ -38,7 +38,7 @@
 
 ![第 27 集 03:49 · 斜正面说话](../../assets/stills/ep27/03-49.jpg)
 
-[第 27 集 03:49 · 斜正面说话](https://tubitv.com/tv-shows/556891/s01-e27-a-great-distance-in-the-wind-the-sky-at-dawn-pt-5) · Z2704 · court　金冠、红绳环和耳坠可见，观察立领和肩部层次
+[第 27 集 03:49 · 斜正面说话](https://tubitv.com/tv-shows/556891/s01-e27-a-great-distance-in-the-wind-the-sky-at-dawn-pt-5) · Z2704 · court　眉梢上挑，双眼睁开，唇微分。冠顶被裁，额前发束弯成环，画右耳下有绿坠。圆扣位于立领正中，白边沿深灰外层延至肩头。胸以下和鞋出画。
 
 ![第 27 集 04:36 · 远景坐姿](../../assets/stills/ep27/04-36.jpg)
 
@@ -46,7 +46,7 @@
 
 ![第 27 集 04:40 · 左向托腮](../../assets/stills/ep27/04-40.jpg)
 
-[第 27 集 04:40 · 左向托腮](https://tubitv.com/tv-shows/556891/s01-e27-a-great-distance-in-the-wind-the-sky-at-dawn-pt-5) · Z2703 · court　右侧坐姿。看发髻、耳坠、白袖口和胸前绿坠
+[第 27 集 04:40 · 左向托腮](https://tubitv.com/tv-shows/556891/s01-e27-a-great-distance-in-the-wind-the-sky-at-dawn-pt-5) · Z2703 · court　右侧坐姿，闭眼低头，一手托腮。发髻后方有红绳环与垂穗，长鬓发绕至肩前，绿坠下方露出腰结。画左供麒见 K2703。裙摆与鞋出画，侧脸不能作侧身站姿。
 
 ![第 27 集 05:14 · 右向斜侧](../../assets/stills/ep27/05-14.jpg)
 
@@ -82,7 +82,7 @@
 
 ![第 28 集 18:40 · 背面站姿](../../assets/stills/ep28/18-40-shushou.jpg)
 
-[第 28 集 18:40 · 背面站姿](https://tubitv.com/tv-shows/556892/s01-e28-a-great-distance-in-the-wind-the-sky-at-dawn-pt-6) · Z2806 · court　深灰背片镶白边，红色肩穗下接浅黄绿袖。腰后两对细带穿金环，头顶和脚出画
+[第 28 集 18:40 · 背面站姿](https://tubitv.com/tv-shows/556892/s01-e28-a-great-distance-in-the-wind-the-sky-at-dawn-pt-6) · Z2806 · court　后腰横带下方左右各有两根棕带，分别汇入一枚金环，环下各垂一条。深灰背片的白边斜向下收，边下只露少量粉紫裙料。头顶与鞋出画。此裁图不能确认背片下端全形。
 
 仅定位 · [Z2702 第 27 集 05:22](https://tubitv.com/tv-shows/556891/s01-e27-a-great-distance-in-the-wind-the-sky-at-dawn-pt-5)　淡黄绿袖身与白袖口，手指伸至供麒身前
 

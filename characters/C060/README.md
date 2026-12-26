@@ -12,9 +12,11 @@
 
 - [铭心](../C060/) → [六太](../C031/)　提出从地下通道逃走 · TV 第43集，六太被扣留期间。建议不等于已经脱身　[TV 第43集 · d动画商城剧情简介](https://animestore.docomo.ne.jp/animestore/ci_pc?workId=11296&partId=11296043)
 
-## 当时所知与行动
+## 配音与辨认线索
 
 **TV 配音定位** · [第 43 集配音表](https://www.mau2.com/anime/juunikokuki/ep/43)　銘心 · 玉川紗己子。仅作声音线索，未核镜头。
+
+## 当时所知与行动
 
 **TV 分集简介** · [TV 第43集 · d动画商城剧情简介](https://animestore.docomo.ne.jp/animestore/ci_pc?workId=11296&partId=11296043)　六太被扣留时，照料他的女官建议走地下通道。优先查建议逃走的对话，不能将同囚的骊媚认作铭心。
 

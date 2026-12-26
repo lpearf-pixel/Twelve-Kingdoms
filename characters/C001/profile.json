@@ -280,7 +280,7 @@
       "time": "16:00",
       "source": "https://tubitv.com/tv-shows/556870/s01-e06-shadow-of-the-moon-sea-of-the-shadow-pt-6",
       "view": "正面服装细节",
-      "notes": "包布剑柄露于画面左肩上，细带斜过胸前。翻袖、腰间浅色褶片与正中系结清楚，小腿下段出画。高束发髻，两侧各留一缕卷发垂至胸前。斜带自画左肩延至画右腰，腰结下分两条垂带。",
+      "notes": "包布剑柄露于画面左肩上，细带斜过胸前。翻袖、腰间浅色褶片与正中系结清楚，小腿下段出画。高束发髻，两侧各留一缕卷发垂至胸前。斜带自画左肩延至画右腰，腰结下分两条垂带。画右垂带末端分叉，颜色比下方腰片浅。",
       "variant": "journey",
       "path": "assets/stills/ep06/16-00.jpg",
       "url": "https://raw.githubusercontent.com/lpearf-pixel/Twelve-Kingdoms/main/assets/stills/ep06/16-00.jpg",
@@ -328,7 +328,7 @@
       "time": "22:56",
       "source": "https://tubitv.com/tv-shows/556903/s01-e39-a-great-distance-in-the-wind-the-sky-at-dawn-the-final-chapter",
       "view": "初敕近正面站姿",
-      "notes": "左侧从头顶至白色下层可见，黑色外袍金边交领、金腰带、紫袖白袖口、浅紫褶层。台阶遮脚，不能推断鞋型。黑色外袍下缘有一条窄金边，浅紫褶层下另露白层。画右袖口下垂的浅紫布片末端斜收。画左袖外侧较亮，袖口下露少量手指，画右袖口下的长垂片在左侧未见全貌。金色斜襟下方、腰带上方可见横向深色衣褶，不另判作第二条腰带。",
+      "notes": "左侧从头顶至白色下层可见，黑色外袍金边交领、金腰带、紫袖白袖口、浅紫褶层。台阶遮脚，不能推断鞋型。黑色外袍下缘有一条窄金边，浅紫褶层下另露白层。画右袖口下垂的浅紫布片末端斜收。画左袖外侧较亮，袖口下露少量手指，画右袖口下的长垂片在左侧未见全貌。金色斜襟下方、腰带上方可见横向深色衣褶，不另判作第二条腰带。画左袖口受光较强，画右袖口偏暗，两处应分开取色。",
       "variant": "edict",
       "path": "assets/stills/ep39/22-56.jpg",
       "url": "https://raw.githubusercontent.com/lpearf-pixel/Twelve-Kingdoms/main/assets/stills/ep39/22-56.jpg",
@@ -732,6 +732,24 @@
       "xy": [
         105,
         260
+      ],
+      "frame": "Y3901"
+    },
+    {
+      "part": "行旅腰结垂带",
+      "hex": "#B1B1B1",
+      "xy": [
+        252,
+        382
+      ],
+      "frame": "Y0602"
+    },
+    {
+      "part": "初敕画左袖口",
+      "hex": "#C7BDC7",
+      "xy": [
+        54,
+        329
       ],
       "frame": "Y3901"
     }

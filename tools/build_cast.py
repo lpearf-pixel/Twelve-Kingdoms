@@ -217,9 +217,15 @@ for name, group, alt, role, focus, episodes, *_ in people:
             md.append(f"- [{e['subject_name']}](../{a}/) → [{e['object_name']}](../{b}/)　{e['relation']} · {e['period']}　[{e['source']}]({e['url']})")
     else:
         md.append('人物关系待核，空表不代表没有交集。')
-    if knowledge:
-        md.append('## 配音与辨认线索' if all(item['kind'] == 'TV 配音定位' for item in knowledge) else '## 出版目录线索' if all(item['kind'] == '出版目录' for item in knowledge) else '## 当时所知与行动')
-        for item in knowledge:
+    # Keep credit and catalogue evidence separate from in-story knowledge.
+    sections = {}
+    for item in knowledge:
+        heading = {'TV 配音定位': '配音与辨认线索', '出版目录': '出版目录线索'}.get(
+            item['kind'], '当时所知与行动')
+        sections.setdefault(heading, []).append(item)
+    for heading, items in sections.items():
+        md.append('## ' + heading)
+        for item in items:
             md.append(f"**{item['kind']}** · [{item['source']}]({item['url']})　{item['notes']}")
     if palette:
         svg = [f'<svg xmlns="http://www.w3.org/2000/svg" width="480" height="{len(palette)*36}"><rect width="100%" height="100%" fill="#f5f4ef"/>']

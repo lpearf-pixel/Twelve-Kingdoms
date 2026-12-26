@@ -1,5 +1,18 @@
 # 人物模型资产总览
 
+## 宫装腰带与覆布
+
+|第27集 04:40 · Z2703 与 K2703|第28集 18:40 · Z2806|第28集 18:40 · K2802|
+|---|---|---|
+|![珠晶托腮与供麒站姿](../assets/stills/ep27/04-40.jpg)|![珠晶后腰双环](../assets/stills/ep28/18-40-shushou.jpg)|![供麒闭眼覆布](../assets/stills/ep28/18-40-kyouki.jpg)|
+|珠晶正面腰结 #BDAD79，供麒下摆被桌挡住。|后腰横带 #867C58，两侧细带各穿一环。|临时覆布亮面 #7CB9AE，暗褶 #5F827C。查 `covered`。|
+
+两张 18:40 裁图分别记录，时间只精确到秒。以上均为在位时期画面环境色。[分镜头核对](tv-frames.md) · [逐点坐标](../data/character-colors.csv)
+
+[阳子](../characters/C001/)行旅腰结垂带 Y0602 为 #B1B1B1，初敕画左袖口 Y3901 为 #C7BDC7，画右袖口为 #978A91。左右以画面为准，明暗差异不能证明布料不同。
+
+[卖糖玉叶](../characters/C065/)和[微真](../characters/C066/)仍缺首帧。[姬路展目208](https://yamadakawaraban.ninja-web.net/event2025_12himeji_Extra1_TVanimation_TwelveKingdoms_Illustration.pdf#page=1)附注的「徴真」与[大阪目录 AG21a](https://yamadakawaraban.ninja-web.net/TVanimationTwelveKingdomsCharacterBlueprintList_osaka20240502.pdf#page=1)、[第8集配音表](https://www.mau2.com/anime/juunikokuki/ep/8)的「微真」有出入，保留原检索名。
+
 ## 雁国设定与小说查页
 
 [大阪目录](https://yamadakawaraban.ninja-web.net/TVanimationTwelveKingdomsCharacterBlueprintList_osaka20240502.pdf#page=2)的 92–97 页按 a 查全身与背面、b 查表情。下表的[姬路展号](https://yamadakawaraban.ninja-web.net/event2025_12himeji_Extra1_TVanimation_TwelveKingdoms_Illustration.pdf#page=3)按 a、b 顺序排列。斡由、白泽和毛旋仍缺首帧。
@@ -154,7 +167,7 @@
 
 第 28 集 18:13 同框分取珠晶髻后发亮面和供麒白袖口。阳子行旅裤亮褶取自第 6 集 16:00，初敕额发高光取自第 39 集 20:39。亮面只反映当时受光。
 
-232 个截图取色点中，阳子的剑柄包布来自行旅装 Y0602，束发饰来自初敕 Y3902。珠晶冠饰亮面取自在位 Z2705。供麒 K2802 的青色只用于临时覆布，常服高领另查 K2804。
+240 个截图取色点中，阳子的剑柄包布来自行旅装 Y0602，束发饰来自初敕 Y3902。珠晶冠饰亮面取自在位 Z2705。供麒 K2802 的青色只用于临时覆布，常服高领另查 K2804。
 
 [动画 DVD 封绘](portraits.md#动画-dvd-封绘)覆盖 14 人。斡由与苍猿可核侧脸，阳子行旅装为屈腿持剑，武装为骑乘，均不能补站姿缺口。
 
@@ -282,8 +295,8 @@
 |[**达姐**](stills.md#达姐)<br>[第 3 集配图](../characters/C057/)，待截图|包头巾、深紫领与全身旅装<br>优先查第 3、4 集|旧版月之影上169<br>待补首张可辨认正片图|
 |[**佳花**](stills.md#佳花)<br>待截图|芳国王宫，查第 23 集|人物位置待核|
 |[**廉麟**](stills.md#廉麟)<br>待截图 · [初版待核](design-review.md#初版封面位置待核)|人形、兽形与发饰|原案 99a 全身与背面、99b 表情（仅目录）<br>第 15 集待核|
-|[**卖糖玉叶**](stills.md#卖糖玉叶)<br>[R065 待核](../characters/C065/#待核图片)|发饰、衣袖与糖艺道具<br>第 3、5、7、8、27、28 集|59，母女合列，未验图|
-|[**微真**](stills.md#微真)<br>[R066 待核](../characters/C066/#待核图片)|发髻、衣领与母女同框<br>第 5、7、8、27、28 集|59，母女合列，未验图|
+|[**卖糖玉叶**](stills.md#卖糖玉叶)<br>[R065 待核](../characters/C065/#待核图片)|发饰、衣袖与糖艺道具<br>第 3、5、7、8、27、28 集|59（AG21a，姬路208），母女共四态，未验图|
+|[**微真**](stills.md#微真)<br>[R066 待核](../characters/C066/#待核图片)|发髻、衣领与母女同框<br>第 5、7、8、27、28 集|59（AG21a，姬路208），母女共四态，未验图|
 |[**黄铁**](stills.md#黄铁)<br>[R067 待核](../characters/C067/#待核图片)|头巾、侧脸与旅装|第 7、8、28 集待核|
 |[**冗祐**](stills.md#冗祐)<br>待截图|单体与附身分开|第 12、13 集待核|
 |[**尹洒**](stills.md#尹洒)<br>待截图|翼端、尾部、四肢与足爪<br>第 10、12 集|首张可辨认正片图待补|

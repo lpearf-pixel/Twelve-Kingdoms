@@ -159,7 +159,7 @@
       "time": "18:40",
       "source": "https://tubitv.com/tv-shows/556892/s01-e28-a-great-distance-in-the-wind-the-sky-at-dawn-pt-6",
       "view": "屈膝姿态局部",
-      "notes": "青绿色织物搭在头肩。截图仅保留上身，勿当作常服领片",
+      "notes": "闭眼低头，眉头上提，嘴微张。青绿覆布从头顶垂到画右肩，斜折处颜色较暗。画左可见白边门襟和横扣。只见上身与一只手的局部，膝、脚出画，覆布不作常服领片。",
       "variant": "covered",
       "path": "assets/stills/ep28/18-40-kyouki.jpg",
       "url": "https://raw.githubusercontent.com/lpearf-pixel/Twelve-Kingdoms/main/assets/stills/ep28/18-40-kyouki.jpg",
@@ -373,6 +373,15 @@
         400
       ],
       "frame": "K2803"
+    },
+    {
+      "part": "覆布暗褶",
+      "hex": "#5F827C",
+      "xy": [
+        175,
+        243
+      ],
+      "frame": "K2802"
     }
   ],
   "publications": [

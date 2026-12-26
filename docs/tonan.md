@@ -1,5 +1,7 @@
 # 珠晶与供麒｜《图南之翼》服装和视图
 
+[宫装腰带与覆布](character-assets.md#宫装腰带与覆布) · 珠晶 Z2703 坐姿与 Z2806 背面局部对照。供麒 K2802 的青绿覆布按 `covered` 单查。三图均未见鞋履，不能作升山装依据。
+
 ## 利广与星彩
 
 [姬路展目114](https://yamadakawaraban.ninja-web.net/event2025_12himeji_Episode_Novel_TwelveKingdoms_Illustration.pdf#page=3)把[利广](../characters/C020/)与[星彩](../characters/C099/)列在 White Heart 第二章第123页，对应《久远之庭》第61页。此条仅定位驺虞个体，不能据此确定供麒初遇时的形态或珠晶服装。

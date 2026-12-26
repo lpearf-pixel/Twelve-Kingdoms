@@ -64,7 +64,7 @@
 
 ![第 28 集 18:40 · 屈膝姿态局部](../../assets/stills/ep28/18-40-kyouki.jpg)
 
-[第 28 集 18:40 · 屈膝姿态局部](https://tubitv.com/tv-shows/556892/s01-e28-a-great-distance-in-the-wind-the-sky-at-dawn-pt-6) · K2802 · covered　青绿色织物搭在头肩。截图仅保留上身，勿当作常服领片
+[第 28 集 18:40 · 屈膝姿态局部](https://tubitv.com/tv-shows/556892/s01-e28-a-great-distance-in-the-wind-the-sky-at-dawn-pt-6) · K2802 · covered　闭眼低头，眉头上提，嘴微张。青绿覆布从头顶垂到画右肩，斜折处颜色较暗。画左可见白边门襟和横扣。只见上身与一只手的局部，膝、脚出画，覆布不作常服领片。
 
 仅定位 · [K2702 第 27 集 05:22](https://tubitv.com/tv-shows/556891/s01-e27-a-great-distance-in-the-wind-the-sky-at-dawn-pt-5)　高领和灰青色门襟沿白细边展开，胸前可见三道金扣，下摆出画
 

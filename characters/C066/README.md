@@ -4,13 +4,17 @@
 
 卖糖玉叶的母亲　｜　其他国家与使令　｜　检索名 びしん
 
-**0 张电视画面**　发髻、衣领与母女同框。画集查页 59 母女全身及表情共四态（展目）。待补 首张可辨认正片图。
+**0 张电视画面**　发髻、衣领与母女同框。画集查页 59（AG21a，姬路208）母女合计四态，全身及表情，原图未核。待补 首张可辨认正片图。
 
 暂无电视截图。候选集号仅作检索线索。
 
 ## 人物关系与发生时点
 
 - [微真](../C066/) → [卖糖玉叶](../C065/)　母亲 · TV 旅艺人一行，展目列母女，非蓬山碧霞玄君　[动画原案大阪展目 59 页](https://yamadakawaraban.ninja-web.net/TVanimationTwelveKingdomsCharacterBlueprintList_osaka20240502.pdf#page=1)
+
+## 出版目录线索
+
+**出版目录** · [姬路动画展目 208 · 第59页](https://yamadakawaraban.ninja-web.net/event2025_12himeji_Extra1_TVanimation_TwelveKingdoms_Illustration.pdf#page=1)　旅艺人母女共列一页，全身与表情合计四态。姬路条目附注写作「徴真」，大阪 AG21a 与第8集配音表写作「微真」。异文仅供查页，不增加角色或别名，不据此确认待审图片。
 
 ## 待核图片
 

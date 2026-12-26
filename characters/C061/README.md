@@ -14,9 +14,11 @@
 
 - [斡由](../C036/) → [元魁](../C061/)　夺取父亲的州侯之位 · TV 第43集回述，发生在尚隆即位前。与后来扣留六太的事件分开。　[TV 第43集 · d动画商城剧情简介](https://animestore.docomo.ne.jp/animestore/ci_pc?workId=11296&partId=11296043)
 
-## 当时所知与行动
+## 配音与辨认线索
 
 **TV 配音定位** · [第 43 集配音表](https://www.mau2.com/anime/juunikokuki/ep/43)　元魁 · 柴田秀勝。仅作声音线索，未核镜头。
+
+## 当时所知与行动
 
 **TV 分集简介** · [TV 第43集 · d动画商城剧情简介](https://animestore.docomo.ne.jp/animestore/ci_pc?workId=11296&partId=11296043)　先查尚隆即位前的元州回述。斡由夺取父亲的州侯之位，不能用后来的斡由官服代替元魁服装。
 

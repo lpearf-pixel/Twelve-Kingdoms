@@ -34,6 +34,8 @@
 
 **TV 转述** · [TV 第45集 · Apple TV 日本分集简介](https://tv.apple.com/jp/episode/%E6%9D%B1%E3%81%AE%E6%B5%B7%E7%A5%9E-%E8%A5%BF%E3%81%AE%E6%BB%84%E6%B5%B7--%E8%BB%A2%E7%AB%A0/umc.cmc.2z50uifhf34c13qcv7xzf9053?showId=umc.cmc.2dietkwrdddpedk32ar757bd5)　尚隆以斡由比照自己，这是尚隆的评价。不能据此推定斡由本人抱有相同看法。
 
+## 出版目录线索
+
 **出版目录** · [大阪动画原案目录 92–97 页](https://yamadakawaraban.ninja-web.net/TVanimationTwelveKingdomsCharacterBlueprintList_osaka20240502.pdf#page=2)　92a 全身、背面，92b 表情6态。未验原画，侧身与鞋履待核。
 
 **出版目录** · [姬路动画展目 298–315](https://yamadakawaraban.ninja-web.net/event2025_12himeji_Extra1_TVanimation_TwelveKingdoms_Illustration.pdf#page=3)　斡由，展号313对应92a，298对应92b。两份目录指向同一组设定，不重复计图。
