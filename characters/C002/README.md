@@ -4,7 +4,7 @@
 
 庆国麒麟　｜　庆国及庆国相关人物　｜　检索名 ケイキ
 
-**7 张电视画面**　人形长袍与麒麟形态分开。画集查页 常服46、32、33，兽形47，DVD 封绘 2，DVD 封绘 12，DVD 封绘 14，DVD 封绘 18，《風の海 迷宮の岸》147页（出版局部），总集篇封绘21（已核包装），总集篇封绘23（已核包装）。待补 同装全身正侧背核验。
+**7 张电视画面**　人形长袍与麒麟形态分开，教室屈膝分查低头与抬头。画集查页 常服46、32、33，兽形47，DVD 封绘 2，DVD 封绘 12，DVD 封绘 14，DVD 封绘 18，《風の海 迷宮の岸》147页（出版局部），总集篇封绘21（已核包装），总集篇封绘23（已核包装）。待补 同装全身正侧背核验。
 
 ![第 1 集 11:52 · 向右站立](../../assets/stills/ep01/11-52.jpg)
 
@@ -113,6 +113,10 @@ U-NEXT 第 25 集 · UN25-C002　兽形左向侧面。右侧角和耳朵靠近�
 [![Hulu 日本 第 33 集 · HU33-C002](https://images.prod.hjholdings.tv/d3urerHm/uploads/migration/dd7a6265-b976-4c22-bd34-e25971ddc11f.jpg?h=447&q=80&w=331)](https://www.hulu.jp/the-twelve-kingdoms/assets?ht=episode&so=ena)
 
 Hulu 日本 第 33 集 · HU33-C002　右向侧面。右后，浅色兜帽罩住头发，额前露出浅发，颈前围布分层。肩以下出画，未见袍摆与鞋。 配图取色 兜帽 `#D5DEE7` [186, 54]
+
+[![Hulu 日本 第 1 集 · HU01-C002](https://images.prod.hjholdings.tv/d3urerHm/uploads/migration/618e94fa-fd6b-4c56-9bc4-babb03bfd7cb.jpg?h=447&q=80&w=331)](https://www.hulu.jp/the-twelve-kingdoms/assets?ht=episode&so=ena)
+
+Hulu 日本 第 1 集 · HU01-C002　右向侧面屈膝。画左，低头，手撑地。浅金长发沿背铺下，发梢触地，深袍袖口有浅边。足部被衣发遮住。仅补教室视野。 配图取色 背发暗面 `#67685B` [72, 116]
 
 ## [第三方造型参考](../../docs/design-references.md) · 原稿及官方颜色待核
 

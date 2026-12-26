@@ -1,5 +1,13 @@
 # 分集彩色参考
 
+## 教室内的鞋与发梢
+
+[Hulu 日本第 1 集](https://www.hulu.jp/the-twelve-kingdoms/assets?ht=episode&so=ena) · 2026-12-27。与 DA01-C001 构图相近，仅补视野。对照[正片 12:24](../assets/stills/ep01/12-24.jpg)，该截图中景麒抬头，配图中他低头，不能沿用截图时间码。两人均归入蓬莱阶段 `school`。逆光取样以 331×186 左上为原点，记录 5×5 通道中位数，仅供本镜头参考。
+
+|分集配图|人物与可见范围|
+|---|---|
+|[![第 1 集](https://images.prod.hjholdings.tv/d3urerHm/uploads/migration/618e94fa-fd6b-4c56-9bc4-babb03bfd7cb.jpg?h=447&q=80&w=331)](https://www.hulu.jp/the-twelve-kingdoms/assets?ht=episode&so=ena)|[中岛阳子](../characters/C001/) · HU01-C001 · 左向侧面。画右，低头迈步，深色水手服和百褶裙，白袜露出。前脚黑鞋可见，后脚鞋被前景遮挡，不能核双鞋。裙身暗部 `#151515`（235，91）<br>[景麒](../characters/C002/) · HU01-C002 · 右向侧面屈膝。画左，低头，手撑地。浅金长发沿背铺下，发梢触地，深袍袖口有浅边。足部被衣发遮住。背发暗面 `#67685B`（72，116）|
+
 ## 祥琼的鬓发与披巾
 
 Hulu 日本第 35 集 · 2026-12-27。与 [Tubi 同集配图 EP35-C005](https://canvas-lb.tubitv.com/opts/51c1t6WqmkQTig==/9a06b409-b494-4e83-9c69-72aaa7d52633/CIAFEOgCOgUxLjEuOQ==) 分查。后者可见浅粉紫披巾包头绕肩，前者看不到领口，两图无法确认同装或先后。时间码均待核。

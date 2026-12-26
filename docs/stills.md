@@ -48,7 +48,7 @@
 
 第 6 集 · 阳子行旅装与鼠形乐俊。侧面局部，腿脚未入画。
 
-[白汕子露齿、泰麒雪庭、清秀侧脸与阳子远甫同框](episode-images.md#雪庭与室内同框) · [阳子与景麒赴明郭](episode-images.md#赴明郭) · [蓬山衣领与腰带](episode-images.md#蓬山衣领与腰带) · [六太在蓬莱的幼年人形](episode-images.md#六太在蓬莱的幼年人形) · [元州额链与翻领](episode-images.md#元州额链与翻领) · [更夜与天犬的回述配图](episode-images.md#更夜与天犬的回述配图) · [虎啸与夕晖同框](episode-images.md#虎啸与夕晖同框) · [祥琼的鬓发与披巾](episode-images.md#祥琼的鬓发与披巾) · [102 张独立分集配图，涉及 27 人、143 条人物标注（含 6 张补充视野的 10 条标注）](episode-images.md)。外链配图单列，不计作带时间码截图或三视图验收。
+[白汕子露齿、泰麒雪庭、清秀侧脸与阳子远甫同框](episode-images.md#雪庭与室内同框) · [阳子与景麒赴明郭](episode-images.md#赴明郭) · [蓬山衣领与腰带](episode-images.md#蓬山衣领与腰带) · [六太在蓬莱的幼年人形](episode-images.md#六太在蓬莱的幼年人形) · [元州额链与翻领](episode-images.md#元州额链与翻领) · [更夜与天犬的回述配图](episode-images.md#更夜与天犬的回述配图) · [虎啸与夕晖同框](episode-images.md#虎啸与夕晖同框) · [祥琼的鬓发与披巾](episode-images.md#祥琼的鬓发与披巾) · [教室内的鞋与发梢](episode-images.md#教室内的鞋与发梢) · [102 张独立分集配图，涉及 27 人、145 条人物标注（含 7 张补充视野的 12 条标注）](episode-images.md)。外链配图单列，不计作带时间码截图或三视图验收。
 
 [人物模型资产总览](character-assets.md) · [实测取色](../data/character-colors.csv)
 
@@ -73,6 +73,8 @@
 [女官玉叶 · C094](../characters/C094/) · [第 22、24 集](https://www.mau2.com/anime/juunikokuki/casts?page=2)与[第 33、39 集](https://www.mau2.com/anime/juunikokuki/casts?page=3)署名寺内よりえ。[角色条目](https://renote.net/articles/9630/page/2)将其列为阳子即位初期的侍奉者。待查金波宫同框与称呼，尚无正片截图。[R094 待核](design-review.md#女官玉叶待核)。
 
 ### 中岛阳子
+
+[HU01-C001 · 第 1 集教室](episode-images.md#教室内的鞋与发梢) · 左向侧面。画右，低头迈步，深色水手服和百褶裙，白袜露出。前脚黑鞋可见，后脚鞋被前景遮挡，不能核双鞋。仅补视野，时间码待核。
 
 [系列宣传图](portraits.md#系列宣传图) · PROMO1-C001 · 前景红发，正面屈膝，双手叠握竖剑。深色衣裙边缘破损，画右小腿露出白袜与黑鞋，另一脚被遮。不可还原校服站姿或行旅装。
 
@@ -153,6 +155,8 @@ DVD021-C001 · 右侧红发，脸向画左，浅色衣肩与手臂可见。下�
 |[![中岛阳子 右向侧坐](../assets/stills/ep40/04-14.jpg)](../assets/stills/ep40/04-14.jpg)|[第 40 集](https://tubitv.com/tv-shows/556904/s01-e40-ally-of-the-moon) **04:14** · Y4001<br>**右向侧坐**<br>画面最左，黑金冠、红发、垂饰和白袖可见。画边截去后脑部分|
 
 ### 景麒
+
+[HU01-C002 · 第 1 集教室](episode-images.md#教室内的鞋与发梢) · 右向侧面屈膝。画左，低头，手撑地。浅金长发沿背铺下，发梢触地，深袍袖口有浅边。足部被衣发遮住。仅补视野，时间码待核。
 
 [第 33 集赴明郭](episode-images.md#赴明郭) · HU33-C002 · 右向侧面。右后，浅色兜帽罩住头发，额前露出浅发，颈前围布分层。肩以下出画，未见袍摆与鞋。
 
