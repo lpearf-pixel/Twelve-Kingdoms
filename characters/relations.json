@@ -323,8 +323,8 @@
     "object": "C005",
     "subject_name": "仲鞑",
     "object_name": "祥琼",
-    "relation": "父女",
-    "period": "芳国",
+    "relation": "父亲（具名待核）",
+    "period": "芳国王宫，祥琼失去仙籍前",
     "source": "待逐章复核 · 项目工作表",
     "url": "https://raw.githubusercontent.com/lpearf-pixel/Twelve-Kingdoms/main/data/characters.csv",
     "evidence": "provisional"
@@ -852,7 +852,7 @@
     "subject_name": "沍姆",
     "object_name": "祥琼",
     "relation": "待核 · 在里家管理祥琼",
-    "period": "芳国失位后。沍姆本人何时得知公主身份仍待核。",
+    "period": "祥琼失去仙籍后入住里家。沍姆何时得知其公主身份待核。",
     "source": "二手人物条目，待核原文与正片",
     "url": "https://renote.net/articles/9630/page/11",
     "evidence": "provisional"

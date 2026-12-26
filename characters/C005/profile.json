@@ -192,8 +192,8 @@
       "object": "C005",
       "subject_name": "仲鞑",
       "object_name": "祥琼",
-      "relation": "父女",
-      "period": "芳国",
+      "relation": "父亲（具名待核）",
+      "period": "芳国王宫，祥琼失去仙籍前",
       "source": "待逐章复核 · 项目工作表",
       "url": "https://raw.githubusercontent.com/lpearf-pixel/Twelve-Kingdoms/main/data/characters.csv",
       "evidence": "provisional"
@@ -248,7 +248,7 @@
       "subject_name": "沍姆",
       "object_name": "祥琼",
       "relation": "待核 · 在里家管理祥琼",
-      "period": "芳国失位后。沍姆本人何时得知公主身份仍待核。",
+      "period": "祥琼失去仙籍后入住里家。沍姆何时得知其公主身份待核。",
       "source": "二手人物条目，待核原文与正片",
       "url": "https://renote.net/articles/9630/page/11",
       "evidence": "provisional"
@@ -579,6 +579,18 @@
       "url": "https://www.hulu.jp/watch/60740254?sc=1",
       "kind": "TV 分集简介",
       "notes": "第26集里人已知她的身份，州师制止私刑。不能据此将知情时点提前到她刚到里家时。"
+    },
+    {
+      "source": "新潮社 · 祥瓊介绍",
+      "url": "https://www.shinchosha.co.jp/12kokuki/series/5.html",
+      "kind": "出版简介 · 芳国",
+      "notes": "芳王之女在叛乱中失去双亲，之后被除去仙籍。简介没有写出双亲姓名。"
+    },
+    {
+      "source": "十二国記史書編纂室 · 祥瓊（第三方索引）",
+      "url": "https://hensan.sakura.ne.jp/db/database/12kokuki/data/jinbutsu/syohkei.htm",
+      "kind": "二手索引 · 待核",
+      "notes": "《风之万里》上卷按 White Heart／新潮页码分查入住里家（31／36）和身份暴露（36／40）。不能反推入住时众人已知情。"
     }
   ]
 }

@@ -18,6 +18,10 @@
 
 **TV 配音定位** · [第 23 集配音表](https://www.mau2.com/anime/juunikokuki/ep/23)　落合るみ。EP23 右侧人物身份仍待画面佐证，署名不能证明亲属关系。
 
+## 当时所知与行动
+
+**二手索引 · 待核** · [十二国記史書編纂室 · 仲韃（第三方索引）](https://hensan.sakura.ne.jp/db/database/12kokuki/data/jinbutsu/chutatsu.htm)　查《风之万里》上卷 White Heart 第 17 页、新潮第 21 页的夫妻及亲子称谓。不能据此认定 TV 第 23 集画面右侧人物。
+
 ## 待核图片
 
 [逐张确认](../../docs/design-review.md) · 未采纳，不用于制作或取色。

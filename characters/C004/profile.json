@@ -11,8 +11,14 @@
   ],
   "group": "庆国及庆国相关人物",
   "role": "铃，蓬莱出身",
-  "focus": "仙籍时期与旅装分开",
+  "focus": "蓬莱离家、仙籍时期与旅装分开",
   "variants": [
+    {
+      "id": "horai_prologue",
+      "title": "原著 · 蓬莱离家",
+      "note": "序章第 12–15 页仅据正文。袖子可遮脸，衣色与鞋履待核。",
+      "frame_ids": []
+    },
     {
       "id": "service",
       "title": "侍奉梨耀",
@@ -125,7 +131,7 @@
       "time": "06:16",
       "source": "https://tubitv.com/tv-shows/556892/s01-e28-a-great-distance-in-the-wind-the-sky-at-dawn-pt-6",
       "view": "斜背",
-      "notes": "低马尾绕灰色发绳，后颈露出浅色内领和粉色系带",
+      "notes": "低马尾绕灰色发绳，后颈浅色内领外叠深领，粉带在灰紫肩布上方打结。耳前两缕发丝伸出，画面止于肩背，腰腿与鞋未入画。",
       "variant": "travel",
       "path": "assets/stills/ep28/06-16.jpg",
       "url": "https://raw.githubusercontent.com/lpearf-pixel/Twelve-Kingdoms/main/assets/stills/ep28/06-16.jpg",
@@ -137,7 +143,7 @@
       "time": "06:18",
       "source": "https://tubitv.com/tv-shows/556892/s01-e28-a-great-distance-in-the-wind-the-sky-at-dawn-pt-6",
       "view": "后景局部",
-      "notes": "清秀身后可见中分深发、灰紫肩部和白袖，脸被马尾遮住。与 S2801 对看，不据此定表情或鞋履。",
+      "notes": "清秀身后可见中分深发、灰紫肩部和白袖，脸被清秀的马尾遮住，画左白袖在灰紫肩布下露出，下身及鞋出画。与 S2801 对看，不据此定表情或鞋履。",
       "variant": "travel",
       "path": "assets/stills/ep28/06-18.jpg",
       "url": "https://raw.githubusercontent.com/lpearf-pixel/Twelve-Kingdoms/main/assets/stills/ep28/06-18.jpg",
@@ -237,6 +243,42 @@
         381
       ],
       "frame": "M27-05"
+    },
+    {
+      "part": "旅装内领",
+      "hex": "#A4A4A3",
+      "xy": [
+        144,
+        328
+      ],
+      "frame": "S2801"
+    },
+    {
+      "part": "旅装深领",
+      "hex": "#282828",
+      "xy": [
+        140,
+        347
+      ],
+      "frame": "S2801"
+    },
+    {
+      "part": "旅装肩布",
+      "hex": "#655C5F",
+      "xy": [
+        284,
+        456
+      ],
+      "frame": "S2801"
+    },
+    {
+      "part": "旅装白袖",
+      "hex": "#E9E9E9",
+      "xy": [
+        130,
+        302
+      ],
+      "frame": "S2802"
     }
   ],
   "publications": [
@@ -586,6 +628,30 @@
       "url": "https://tv.apple.com/jp/episode/%E9%A2%A8%E3%81%AE%E4%B8%87%E9%87%8C-%E9%BB%8E%E6%98%8E%E3%81%AE%E7%A9%BA--%E5%8D%81%E4%BA%94%E7%AB%A0/umc.cmc.485bqut1zsuuwd32ygvu5ucfd?showId=umc.cmc.2dietkwrdddpedk32ar757bd5",
       "kind": "TV 第38集 · 个人体会",
       "notes": "铃以侍奉梨耀时的自身经历理解街上百姓的沉默。不能据此认定每个百姓的动机。"
+    },
+    {
+      "source": "新潮文库《风之万里 黎明之空》上 · 序章第 12 页",
+      "url": "https://www.shinchosha.co.jp/images_v2/book/browsing/124056/124056_2426.jpg",
+      "kind": "小说正文 · 离家",
+      "notes": "同行男子说到青柳家后能穿漂亮衣服。这是对将来的许诺，不能据此给离家装定款或定色。"
+    },
+    {
+      "source": "新潮文库《风之万里 黎明之空》上 · 序章第 13 页",
+      "url": "https://www.shinchosha.co.jp/images_v2/book/browsing/124056/124056_2427.jpg",
+      "kind": "小说正文 · 告别",
+      "notes": "铃用袖子遮脸，随后跟着男子步行。可确认有衣袖，袖长、颜色和鞋式待核。"
+    },
+    {
+      "source": "新潮文库《风之万里 黎明之空》上 · 序章第 15 页",
+      "url": "https://www.shinchosha.co.jp/images_v2/book/browsing/124056/124056_2429.jpg",
+      "kind": "小说正文 · 坠落",
+      "notes": "铃丢开行李伸手，未能抓住男子的手或枝蔓。脚趾勾住树根的描写不足以判断是否赤足。"
+    },
+    {
+      "source": "新潮文库《风之万里 黎明之空》上 · 序章第 16 页",
+      "url": "https://www.shinchosha.co.jp/images_v2/book/browsing/124056/124056_2430.jpg",
+      "kind": "小说正文 · 醒后",
+      "notes": "铃第一次看见海，以为自己顺河漂到海上。这是她当时的理解，不能据此确定跨界路径或认定她已知身在异界。"
     }
   ]
 }

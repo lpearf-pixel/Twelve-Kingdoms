@@ -18,13 +18,17 @@
 
 ## 人物关系与发生时点
 
-- [仲鞑](../C042/) → [祥琼](../C005/)　父女 · 芳国　[待逐章复核 · 项目工作表](https://raw.githubusercontent.com/lpearf-pixel/Twelve-Kingdoms/main/data/characters.csv)
+- [仲鞑](../C042/) → [祥琼](../C005/)　父亲（具名待核） · 芳国王宫，祥琼失去仙籍前　[待逐章复核 · 项目工作表](https://raw.githubusercontent.com/lpearf-pixel/Twelve-Kingdoms/main/data/characters.csv)
 
 - [峰麟](../C043/) → [仲鞑](../C042/)　麒麟与王 · 芳国　[待逐章复核 · 项目工作表](https://raw.githubusercontent.com/lpearf-pixel/Twelve-Kingdoms/main/data/characters.csv)
 
 - [佳花](../C058/) → [仲鞑](../C042/)　妻子（待核原文） · 芳国在位期　[二手人物资料，待核原文](https://renote.net/articles/9630/page/10)
 
 - [月溪](../C041/) → [仲鞑](../C042/)　起兵讨伐并杀死峯王 · 《乘月》回述芳国政变。事后月溪拒绝推举　[华胥之幽梦](https://www.shinchosha.co.jp/12kokuki/series/8.html)
+
+## 当时所知与行动
+
+**二手索引 · 待核** · [十二国記史書編纂室 · 祥瓊（第三方索引）](https://hensan.sakura.ne.jp/db/database/12kokuki/data/jinbutsu/syohkei.htm)　祥瓊条将双亲姓名指向《风之万里》上卷 White Heart 第 17 页、新潮第 21 页。待核正文。
 
 ## 镜头色样
 

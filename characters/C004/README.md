@@ -4,13 +4,15 @@
 
 铃，蓬莱出身　｜　庆国及庆国相关人物　｜　检索名 鈴、木鈴、木铃、铃、大木鈴
 
-**5 张电视画面**　仙籍时期与旅装分开。画集查页 74a全身与背面、74b表情（木鈴），青阳之曲16、62（据展目，已核出版社缩图），总集篇封绘23（仅列名，位置未核），DVD 封绘 13（仅列名），DVD 封绘 16，DVD 封绘 17。待补 同装全身正侧背核验。
+**5 张电视画面**　蓬莱离家、仙籍时期与旅装分开。画集查页 74a全身与背面、74b表情（木鈴），青阳之曲16、62（据展目，已核出版社缩图），总集篇封绘23（仅列名，位置未核），DVD 封绘 13（仅列名），DVD 封绘 16，DVD 封绘 17。待补 同装全身正侧背核验。
 
 ![第 34 集 15:07 · 近正面](../../assets/stills/ep34/15-07.jpg)
 
 [第 34 集 15:07 · 近正面](https://tubitv.com/tv-shows/556898/s01-e34-a-great-distance-in-the-wind-the-sky-at-dawn-pt-11) · M34-07 · takuhou　低束发与银灰发绳，眉心抬起，嘴微张。额前中分，耳前留一绺细发，深色交领内露浅边。下缘只到肩领，鞋未入画。
 
 ## 剧情阶段与造型判断（含剧透）
+
+**原著 · 蓬莱离家** `horai_prologue`　序章第 12–15 页仅据正文。袖子可遮脸，衣色与鞋履待核。　暂无已归类镜头
 
 **侍奉梨耀** `service`　长久受役，寄希望于同为蓬莱出身的景王。　暂无已归类镜头
 
@@ -54,6 +56,14 @@
 
 **TV 第38集 · 个人体会** · [TV 第38集 · Apple TV 日本分集简介](https://tv.apple.com/jp/episode/%E9%A2%A8%E3%81%AE%E4%B8%87%E9%87%8C-%E9%BB%8E%E6%98%8E%E3%81%AE%E7%A9%BA--%E5%8D%81%E4%BA%94%E7%AB%A0/umc.cmc.485bqut1zsuuwd32ygvu5ucfd?showId=umc.cmc.2dietkwrdddpedk32ar757bd5)　铃以侍奉梨耀时的自身经历理解街上百姓的沉默。不能据此认定每个百姓的动机。
 
+**小说正文 · 离家** · [新潮文库《风之万里 黎明之空》上 · 序章第 12 页](https://www.shinchosha.co.jp/images_v2/book/browsing/124056/124056_2426.jpg)　同行男子说到青柳家后能穿漂亮衣服。这是对将来的许诺，不能据此给离家装定款或定色。
+
+**小说正文 · 告别** · [新潮文库《风之万里 黎明之空》上 · 序章第 13 页](https://www.shinchosha.co.jp/images_v2/book/browsing/124056/124056_2427.jpg)　铃用袖子遮脸，随后跟着男子步行。可确认有衣袖，袖长、颜色和鞋式待核。
+
+**小说正文 · 坠落** · [新潮文库《风之万里 黎明之空》上 · 序章第 15 页](https://www.shinchosha.co.jp/images_v2/book/browsing/124056/124056_2429.jpg)　铃丢开行李伸手，未能抓住男子的手或枝蔓。脚趾勾住树根的描写不足以判断是否赤足。
+
+**小说正文 · 醒后** · [新潮文库《风之万里 黎明之空》上 · 序章第 16 页](https://www.shinchosha.co.jp/images_v2/book/browsing/124056/124056_2430.jpg)　铃第一次看见海，以为自己顺河漂到海上。这是她当时的理解，不能据此确定跨界路径或认定她已知身在异界。
+
 ## 镜头色样
 
 ![镜头色值与坐标](colors.svg)
@@ -68,11 +78,11 @@
 
 ![第 28 集 06:16 · 斜背](../../assets/stills/ep28/06-16.jpg)
 
-[第 28 集 06:16 · 斜背](https://tubitv.com/tv-shows/556892/s01-e28-a-great-distance-in-the-wind-the-sky-at-dawn-pt-6) · S2801 · travel　低马尾绕灰色发绳，后颈露出浅色内领和粉色系带
+[第 28 集 06:16 · 斜背](https://tubitv.com/tv-shows/556892/s01-e28-a-great-distance-in-the-wind-the-sky-at-dawn-pt-6) · S2801 · travel　低马尾绕灰色发绳，后颈浅色内领外叠深领，粉带在灰紫肩布上方打结。耳前两缕发丝伸出，画面止于肩背，腰腿与鞋未入画。
 
 ![第 28 集 06:18 · 后景局部](../../assets/stills/ep28/06-18.jpg)
 
-[第 28 集 06:18 · 后景局部](https://tubitv.com/tv-shows/556892/s01-e28-a-great-distance-in-the-wind-the-sky-at-dawn-pt-6) · S2802 · travel　清秀身后可见中分深发、灰紫肩部和白袖，脸被马尾遮住。与 S2801 对看，不据此定表情或鞋履。
+[第 28 集 06:18 · 后景局部](https://tubitv.com/tv-shows/556892/s01-e28-a-great-distance-in-the-wind-the-sky-at-dawn-pt-6) · S2802 · travel　清秀身后可见中分深发、灰紫肩部和白袖，脸被清秀的马尾遮住，画左白袖在灰紫肩布下露出，下身及鞋出画。与 S2801 对看，不据此定表情或鞋履。
 
 ![第 34 集 14:56 · 前景斜后方头部](../../assets/stills/ep34/14-56.jpg)
 

@@ -1,5 +1,7 @@
 # 十二国记｜原著与动画补完研究
 
+[铃的旅装与蓬莱离家装](docs/character-assets.md#铃的旅装与蓬莱离家装) · [芳国王宫与里家查页](docs/stills.md#芳国王宫与里家查页)
+
 [45 集配音与零截图人物对照](docs/stills.md#配音与零截图人物对照) · [乐俊鼠形正背对照](docs/character-assets.md#乐俊鼠形正背对照)
 
 [书简配音核对](docs/stills.md#书简配音核对) · [行旅鞋口、初敕袍缘、珠晶耳坠与供麒虹膜](docs/character-assets.md#鞋口袍缘与面部细节)
@@ -136,7 +138,7 @@
 
 [景麒](characters/C002/) · [乐俊](characters/C003/) · [铃](characters/C004/) · [祥琼](characters/C005/) · [泰麒](characters/C021/) · [骁宗](characters/C022/) · [李斋](characters/C023/) · [尚隆](characters/C030/) · [六太](characters/C031/)
 
-[姓名查询](characters/index.json) · [关系表](characters/relations.json) · [单人数据示例](characters/C001/profile.json)。个人页包含同框补注和新增取色，[66 张正片截图、108 条人物标注](docs/stills.md)与[264 个实测取色点](docs/character-assets.md)分开计数。
+[姓名查询](characters/index.json) · [关系表](characters/relations.json) · [单人数据示例](characters/C001/profile.json)。个人页包含同框补注和新增取色，[66 张正片截图、108 条人物标注](docs/stills.md)与[268 个实测取色点](docs/character-assets.md)分开计数。
 
 |[渡边老师](characters/C053/) · 01 集 10:36|[天犬](characters/C052/)与更夜 · 41 集 09:16|
 |---|---|

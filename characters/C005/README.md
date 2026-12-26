@@ -34,7 +34,7 @@
 
 - [祥琼](../C005/) → [中岛阳子](../C001/)　视对方为自己失去地位的对照 · 失位后，单向看法　[风之万里 黎明之空](https://www.shinchosha.co.jp/12kokuki/series/5.html)
 
-- [仲鞑](../C042/) → [祥琼](../C005/)　父女 · 芳国　[待逐章复核 · 项目工作表](https://raw.githubusercontent.com/lpearf-pixel/Twelve-Kingdoms/main/data/characters.csv)
+- [仲鞑](../C042/) → [祥琼](../C005/)　父亲（具名待核） · 芳国王宫，祥琼失去仙籍前　[待逐章复核 · 项目工作表](https://raw.githubusercontent.com/lpearf-pixel/Twelve-Kingdoms/main/data/characters.csv)
 
 - [佳花](../C058/) → [祥琼](../C005/)　母亲（待核原文） · 芳国王宫，未核知情范围　[二手人物资料，待核原文](https://renote.net/articles/9630/page/10)
 
@@ -44,7 +44,7 @@
 
 - [乐俊](../C003/) → [祥琼](../C005/)　护送她到雁庆边境后分别 · TV 第32集，同行至此结束　[TV 第32集 · Hulu 日本分集简介](https://www.hulu.jp/watch/60740253)
 
-- [沍姆](../C083/) → [祥琼](../C005/)　待核 · 在里家管理祥琼 · 芳国失位后。沍姆本人何时得知公主身份仍待核。　[二手人物条目，待核原文与正片](https://renote.net/articles/9630/page/11)
+- [沍姆](../C083/) → [祥琼](../C005/)　待核 · 在里家管理祥琼 · 祥琼失去仙籍后入住里家。沍姆何时得知其公主身份待核。　[二手人物条目，待核原文与正片](https://renote.net/articles/9630/page/11)
 
 - [祥琼](../C005/) → [中岛阳子](../C001/)　向阳子表达希望景王阻止再出现呀峰、升纮这类人的愿望 · TV 第38集。听者为阳子，愿望指向景王。简介未说明祥琼此刻是否知道两者是同一人。　[TV 第38集 · Apple TV 日本分集简介](https://tv.apple.com/jp/episode/%E9%A2%A8%E3%81%AE%E4%B8%87%E9%87%8C-%E9%BB%8E%E6%98%8E%E3%81%AE%E7%A9%BA--%E5%8D%81%E4%BA%94%E7%AB%A0/umc.cmc.485bqut1zsuuwd32ygvu5ucfd?showId=umc.cmc.2dietkwrdddpedk32ar757bd5)
 
@@ -53,6 +53,10 @@
 ## 当时所知与行动
 
 **TV 分集简介** · [TV 第26集 · Hulu 日本分集简介](https://www.hulu.jp/watch/60740254?sc=1)　第26集里人已知她的身份，州师制止私刑。不能据此将知情时点提前到她刚到里家时。
+
+**出版简介 · 芳国** · [新潮社 · 祥瓊介绍](https://www.shinchosha.co.jp/12kokuki/series/5.html)　芳王之女在叛乱中失去双亲，之后被除去仙籍。简介没有写出双亲姓名。
+
+**二手索引 · 待核** · [十二国記史書編纂室 · 祥瓊（第三方索引）](https://hensan.sakura.ne.jp/db/database/12kokuki/data/jinbutsu/syohkei.htm)　《风之万里》上卷按 White Heart／新潮页码分查入住里家（31／36）和身份暴露（36／40）。不能反推入住时众人已知情。
 
 ## 镜头色样
 

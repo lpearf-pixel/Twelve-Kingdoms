@@ -96,8 +96,8 @@
       "object": "C005",
       "subject_name": "仲鞑",
       "object_name": "祥琼",
-      "relation": "父女",
-      "period": "芳国",
+      "relation": "父亲（具名待核）",
+      "period": "芳国王宫，祥琼失去仙籍前",
       "source": "待逐章复核 · 项目工作表",
       "url": "https://raw.githubusercontent.com/lpearf-pixel/Twelve-Kingdoms/main/data/characters.csv",
       "evidence": "provisional"
@@ -161,6 +161,14 @@
       "feet_visible": false,
       "full_body": false,
       "preview_sample": null
+    }
+  ],
+  "knowledge_notes": [
+    {
+      "source": "十二国記史書編纂室 · 祥瓊（第三方索引）",
+      "url": "https://hensan.sakura.ne.jp/db/database/12kokuki/data/jinbutsu/syohkei.htm",
+      "kind": "二手索引 · 待核",
+      "notes": "祥瓊条将双亲姓名指向《风之万里》上卷 White Heart 第 17 页、新潮第 21 页。待核正文。"
     }
   ]
 }

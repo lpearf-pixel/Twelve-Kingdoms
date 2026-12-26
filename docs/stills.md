@@ -231,6 +231,8 @@ BOOK2R-C003 · 鼠形仰望阳子，圆耳、眼周深浅毛色分界、口鼻�
 
 ### 大木铃
 
+[旅装取色与蓬莱离家正文对照](character-assets.md#铃的旅装与蓬莱离家装)
+
 [![U-NEXT 第26集](https://imgc.nxtv.jp/img/info/eps/00004/ED00004762.png?f=avif&q=M&p=W320)](https://video.unext.jp/episode/SID0002220/ED00004762)
 
 分集配图 · 时间码待核 · UN26-C004 大木铃 · 仰视斜正面。低束发甩向画左，脸部半明半暗，白色宽袖向右上伸展，深交领和斜绳可见。腰以下出画。 宽袖暗面 213,70 取样 #61615F。
@@ -247,16 +249,16 @@ BOOK2R-C003 · 鼠形仰望阳子，圆耳、眼周深浅毛色分界、口鼻�
 
 [AT38-C004](../characters/C004/) · 左向侧面。右侧束发，耳前碎发下垂，眉头紧锁。 配图下缘模糊，未见完整足部。时间码待核。
 
-铃，蓬莱出身 · 仙籍时期与旅装分开  
+铃，蓬莱出身 · 蓬莱离家、仙籍时期与旅装分开  
 [返回庆国及庆国相关人物](#庆国及庆国相关人物)
 
 |画面|出处与可见范围|
 |---|---|
 |[![大木铃 斜正面](../assets/stills/ep27/08-08.jpg)](../assets/stills/ep27/08-08.jpg)|[第 27 集](https://tubitv.com/tv-shows/556891/s01-e27-a-great-distance-in-the-wind-the-sky-at-dawn-pt-5) **08:08** · M27-05<br>**斜正面**<br>长发披肩，额前两缕短发向下弯，眉心抬起，闭口。深色交领在胸前交叠，露白色内领，灰紫肩布下露浅灰袖。右肩出画，下缘止于胸前，未见鞋履。|
-|[![大木铃 斜背](../assets/stills/ep28/06-16.jpg)](../assets/stills/ep28/06-16.jpg)|[第 28 集](https://tubitv.com/tv-shows/556892/s01-e28-a-great-distance-in-the-wind-the-sky-at-dawn-pt-6) **06:16** · S2801<br>**斜背**<br>低马尾绕灰色发绳，后颈露出浅色内领和粉色系带|
+|[![大木铃 斜背](../assets/stills/ep28/06-16.jpg)](../assets/stills/ep28/06-16.jpg)|[第 28 集](https://tubitv.com/tv-shows/556892/s01-e28-a-great-distance-in-the-wind-the-sky-at-dawn-pt-6) **06:16** · S2801<br>**斜背**<br>低马尾绕灰色发绳，后颈浅色内领外叠深领，粉带在灰紫肩布上方打结。耳前两缕发丝伸出，画面止于肩背，腰腿与鞋未入画。|
 |[![大木铃 前景斜后方头部](../assets/stills/ep34/14-56.jpg)](../assets/stills/ep34/14-56.jpg)|[第 34 集](https://tubitv.com/tv-shows/556898/s01-e34-a-great-distance-in-the-wind-the-sky-at-dawn-pt-11) **14:56** · M34-14<br>**前景斜后方头部**<br>左下前景棕黑发在颈后低束，银灰发绳多圈，与 15:07 的 M34-07 对照。仅后脑、耳侧和发绳入画，下缘截断发尾，未见脸、衣身或鞋。|
 |[![大木铃 近正面](../assets/stills/ep34/15-07.jpg)](../assets/stills/ep34/15-07.jpg)|[第 34 集](https://tubitv.com/tv-shows/556898/s01-e34-a-great-distance-in-the-wind-the-sky-at-dawn-pt-11) **15:07** · M34-07<br>**近正面**<br>低束发与银灰发绳，眉心抬起，嘴微张。额前中分，耳前留一绺细发，深色交领内露浅边。下缘只到肩领，鞋未入画。|
-|[![大木铃 后景局部](../assets/stills/ep28/06-18.jpg)](../assets/stills/ep28/06-18.jpg)|[第 28 集](https://tubitv.com/tv-shows/556892/s01-e28-a-great-distance-in-the-wind-the-sky-at-dawn-pt-6) **06:18** · S2802<br>**后景局部**<br>清秀身后可见中分深发、灰紫肩部和白袖，脸被马尾遮住。与 S2801 对看，不据此定表情或鞋履。|
+|[![大木铃 后景局部](../assets/stills/ep28/06-18.jpg)](../assets/stills/ep28/06-18.jpg)|[第 28 集](https://tubitv.com/tv-shows/556892/s01-e28-a-great-distance-in-the-wind-the-sky-at-dawn-pt-6) **06:18** · S2802<br>**后景局部**<br>清秀身后可见中分深发、灰紫肩部和白袖，脸被清秀的马尾遮住，画左白袖在灰紫肩布下露出，下身及鞋出画。与 S2801 对看，不据此定表情或鞋履。|
 
 ### 祥琼
 
@@ -1296,3 +1298,13 @@ DVD007-C049 · DVD 封绘，出版色。动画设定画集 7 页，姬路展目 
 |[43](https://www.mau2.com/anime/juunikokuki/casts?page=4)|15|12|[斡由](#斡由)、[白泽](#白泽)、[沃飞](#沃飞)、[悧角](#悧角)、[铭心](#铭心)、[勇前](#勇前)、[元魁](#元魁)|
 |[44](https://www.mau2.com/anime/juunikokuki/casts?page=4)|13|11|[斡由](#斡由)、[悧角](#悧角)、[白泽](#白泽)、[勇前](#勇前)|
 |[45](https://www.mau2.com/anime/juunikokuki/casts?page=4)|4|4|—|
+
+## 芳国王宫与里家查页
+
+[新潮社人物简介](https://www.shinchosha.co.jp/12kokuki/series/5.html)说明祥琼是芳王之女，在叛乱中失去双亲，未写出双亲姓名。下表为第三方索引所列《风之万里》上卷页码，正文待核，不能用来认定 TV 人物。
+
+|查核事项|White Heart|新潮文库|TV 核对时的限制|
+|---|---|---|---|
+|[仲鞑](https://hensan.sakura.ne.jp/db/database/12kokuki/data/jinbutsu/chutatsu.htm)与佳花、祥琼的称谓|17|21|第 23 集右侧人物仍待辨认|
+|[祥琼](https://hensan.sakura.ne.jp/db/database/12kokuki/data/jinbutsu/syohkei.htm)入住里家、身份暴露|31、36|36、40|分场查证沍姆当时是否知情|
+|[沍姆](https://hensan.sakura.ne.jp/db/database/12kokuki/data/jinbutsu/gobo.htm)姓名、年貌、向月溪报信|30、85、141|35、92、150|第 24 至 26 集需核称呼及说话人，报信不证明同框|
