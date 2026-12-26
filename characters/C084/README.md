@@ -14,6 +14,8 @@
 
 **TV 配音定位** · [第 18、19 集配音表](https://www.mau2.com/anime/juunikokuki/casts?page=2)　呂迫 · 島香裕。第18集另列醐孙，不把持链者或同行者归作吕迫。
 
+**TV 配音定位** · [第19集配音表](https://www.mau2.com/anime/juunikokuki/ep/19)　呂迫（島香裕）和巌趙（立木文彦）分别署名，先查两段发声的对应画面，不能从名单推出同框。
+
 ## 待核图片
 
 [逐张确认](../../docs/design-review.md) · 未采纳，不用于制作或取色。

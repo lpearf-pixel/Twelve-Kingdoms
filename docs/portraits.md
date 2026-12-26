@@ -526,6 +526,10 @@ BOOK2R-C003 · 鼠形仰望阳子，圆耳、眼周深浅毛色分界、口鼻�
 |![第一盒](https://www.nbcuni.co.jp/rondorobe/anime/blu-ray/12kokuki/images/jacket1.png)|![第二盒](https://www.nbcuni.co.jp/rondorobe/anime/blu-ray/12kokuki/images/jacket2.png)|![第三盒](https://www.nbcuni.co.jp/rondorobe/anime/blu-ray/12kokuki/images/jacket3.png)|![第四盒](https://www.nbcuni.co.jp/rondorobe/anime/blu-ray/12kokuki/images/jacket4.png)|
 |苍猿位置待核|幼年泰麒|红发阳子|斡由位置待核|
 
+[![第二盒内容物](https://nbcuni.co.jp/rondorobe/anime/blu-ray/12kokuki/images/tokutenBox2.png)](https://nbcuni.co.jp/rondorobe/anime/blu-ray/12kokuki/)
+
+[姬路展目 330](https://yamadakawaraban.ninja-web.net/event2025_12himeji_Extra1_TVanimation_TwelveKingdoms_Illustration.pdf#page=3) 对应画集 120 页。内封上方为红袍[骁宗](../characters/C022/)（BX2I-C022），下方为黑发幼年[泰麒](../characters/C021/)（BX2I-C021）。仅核包装缩图，鞋履不清。展目 332 的盒脊面具另列，不能据此认作傲滥。
+
 ![第三盒内容物](https://www.nbcuni.co.jp/rondorobe/anime/blu-ray/12kokuki/images/tokutenBox3.png)
 
 第三盒内包装另查 121 页的供王与供麒、124 页的采王与采麟。总览不能分辨鞋底或后腰结构。

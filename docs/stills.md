@@ -532,8 +532,8 @@ BOOK10 · 白銀の墟 玄の月（一） · 出版色。回戴寻王。向画�
 |画面|出处与可见范围|
 |---|---|
 |[![泰麒 幼年正面](../assets/stills/ep18/04-04.jpg)](../assets/stills/ep18/04-04.jpg)|[第 18 集](https://tubitv.com/tv-shows/556882/s01-e18-sea-of-the-wind-shore-of-the-labyrinth-pt-4) **04:04** · TV18-09<br>**幼年正面**<br>右侧黑发、灰白交领和金色双扣，前景遮住腰部。两侧圆扣由短横件连接，正中两道浅色窄条向下延伸。额前露出弧形发际，画右鬓发上有灰蓝亮带。脚部出画。|
-|[![泰麒 幼年背面](../assets/stills/ep18/18-45.jpg)](../assets/stills/ep18/18-45.jpg)|[第 18 集](https://tubitv.com/tv-shows/556882/s01-e18-sea-of-the-wind-shore-of-the-labyrinth-pt-4) **18:45** · TV18-14<br>**幼年背面**<br>黑发下露出金色圆徽，深色袖口有细金边。腰以下出画。低角度仰拍，后发斜落遮住圆徽上缘，徽内可见放射状瓣纹。不能据此量平视背长。|
-|[![泰麒 幼年偏正面](../assets/stills/ep18/19-16.jpg)](../assets/stills/ep18/19-16.jpg)|[第 18 集](https://tubitv.com/tv-shows/556882/s01-e18-sea-of-the-wind-shore-of-the-labyrinth-pt-4) **19:16** · TV18-15<br>**幼年偏正面**<br>黑发中分，眼睛和嘴角可作微笑参考。眉峰舒展，嘴角略上扬，额顶、下身出画。画右只有浅青衣袖和披帛局部，不凭衣色认人。|
+|[![泰麒 幼年背面](../assets/stills/ep18/18-45.jpg)](../assets/stills/ep18/18-45.jpg)|[第 18 集](https://tubitv.com/tv-shows/556882/s01-e18-sea-of-the-wind-shore-of-the-labyrinth-pt-4) **18:45** · TV18-14<br>**幼年背面**<br>黑发下露出金色圆徽，深色袖口有细金边。腰以下出画。低角度仰拍，后发斜落遮住圆徽上缘，徽内可见放射状瓣纹。不能据此量平视背长。画右肩袖亮面在金边上方收窄，和背中央暗面分开取色。|
+|[![泰麒 幼年偏正面](../assets/stills/ep18/19-16.jpg)](../assets/stills/ep18/19-16.jpg)|[第 18 集](https://tubitv.com/tv-shows/556882/s01-e18-sea-of-the-wind-shore-of-the-labyrinth-pt-4) **19:16** · TV18-15<br>**幼年偏正面**<br>黑发中分，眼睛和嘴角可作微笑参考。眉峰舒展，嘴角略上扬，额顶、下身出画。画右只有浅青衣袖和披帛局部，不凭衣色认人。画右眼虹膜下缘呈灰绿色，上半部受暗部和高光影响。亮带从额侧向画右延伸，鬓发垂出画面。|
 |[![泰麒 低头局部](../assets/stills/ep18/11-45.jpg)](../assets/stills/ep18/11-45.jpg)|[第 18 集](https://tubitv.com/tv-shows/556882/s01-e18-sea-of-the-wind-shore-of-the-labyrinth-pt-4) **11:45** · T1801<br>**低头局部**<br>前景低头，黑发遮住白汕子下半脸。灰蓝亮带横过头顶，在画右分叉，额前仅露眉与一小段眼部。亮带上方仍有深色发区，衣身和脚出画。|
 
 ### 骁宗
@@ -608,6 +608,8 @@ BOOK10V3-C023 · 白銀の墟 玄の月（三） · 出版色。面向画面左�
 
 ### 祯卫
 
+[第17集配音表](https://www.mau2.com/anime/juunikokuki/ep/17) · 禎衛（豊口めぐみ）与碧霞玄君玉葉（津田匠子）、女仙達分列。先核喝止声与口型，不凭群像中站位指认。
+
 第 17 集先找[白汕子与醐孙交手、女仙赶到](https://www.myvideo.net.tw/details/0/329158)，再查[祯卫喝退醐孙](https://bgm.tv/ep/8870)。后者仅据二手梗概。尚未核到祯卫的画面与时间码。
 
 [R026 第三方候选图](../characters/C026/#待核图片) · 条目署禎衛，待与原案70a核对髻形及其他女仙的区别。
@@ -629,6 +631,8 @@ BOOK10V3-C023 · 白銀の墟 玄の月（三） · 出版色。面向画面左�
 同名排查见[卖糖玉叶](#卖糖玉叶)。第 22、24、33、39 集的玉葉署名寺内よりえ，单列为[女官玉叶](#女官玉叶)，仍需核对具体画面。
 
 ### 傲滥
+
+[展目 332](https://yamadakawaraban.ninja-web.net/event2025_12himeji_Extra1_TVanimation_TwelveKingdoms_Illustration.pdf#page=3) 仅列蓝光第二盒盒脊的饕餮面具，未标个体名，不能用它补 G1901 以外的兽身。
 
 [R028B 初版位置待核](design-review.md#初版封面位置待核) · 不计正片。
 
@@ -658,6 +662,10 @@ BOOK10V4-C029 · 白銀の墟 玄の月（四） · 出版色。向画面右侧�
 
 ### 醐孙
 
+[第18集配音表](https://www.mau2.com/anime/juunikokuki/ep/18) · 醐孫仍署江川央生，醐孫の手下署小西克幸，呂迫署島香裕。随从与吕迫分查。
+
+[第17集配音表](https://www.mau2.com/anime/juunikokuki/ep/17) · 醐孫署江川央生，另有三条醐孫の仲間。持链动作本身不足以确认是醐孙。
+
 [第17集简介](https://www.myvideo.net.tw/details/0/329158)定位白汕子与醐孙交手段，按锁链另一端持有人与同行者分辨。未核时间码。
 
 [讲谈社白心版《风之海 迷宫之岸》上卷103页，展目51与泰麒、白汕子同图](https://yamadakawaraban.ninja-web.net/event2025_12himeji_Episode_Novel_TwelveKingdoms_Illustration.pdf#page=2)。仅查目录，未见内页，不判定形态或衣色。
@@ -665,6 +673,8 @@ BOOK10V4-C029 · 白銀の墟 玄の月（四） · 出版色。向画面右侧�
 [醐孫 · C069](../characters/C069/) · [第 16 至 18 集配音](https://www.mau2.com/anime/juunikokuki/casts?page=2)列江川央生。[第 17 集简介](https://tv.apple.com/jp/episode/%E9%A2%A8%E3%81%AE%E6%B5%B7-%E8%BF%B7%E5%AE%AE%E3%81%AE%E5%B2%B8--%E4%B8%89%E7%AB%A0/umc.cmc.4anx44yz8pwp8nf2jbanzoq4o?showId=umc.cmc.2dietkwrdddpedk32ar757bd5)将自报姓名者定位在锁链另一端。同集配图里的兜帽人物是犬狼真君，不能作醐孙首图。仍需核对持链者与同行者。
 
 ### 吕迫
+
+[第19集配音表](https://www.mau2.com/anime/juunikokuki/ep/19) · 呂迫（島香裕）和巌趙（立木文彦）分别署名，先查两段发声的对应画面，不能从名单推出同框。
 
 [R084 · 第三方局部图待核](../characters/C084/#待核图片) · 不计正片。
 

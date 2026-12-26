@@ -20,6 +20,10 @@
 
 - [傲滥](../C028/) → [泰麒](../C021/)　使令 · 收服后　[待逐章复核 · 项目工作表](https://raw.githubusercontent.com/lpearf-pixel/Twelve-Kingdoms/main/data/characters.csv)
 
+## 出版目录线索
+
+**出版目录** · [姬路展目 330、332](https://yamadakawaraban.ninja-web.net/event2025_12himeji_Extra1_TVanimation_TwelveKingdoms_Illustration.pdf#page=3)　第二盒盒脊的饕餮面具（332）与骁宗、泰麒内封（330）分列。面具没有个体署名，不作傲滥兽身证据。
+
 ## 镜头色样
 
 ![镜头色值与坐标](colors.svg)

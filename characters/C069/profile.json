@@ -55,5 +55,19 @@
   "artbook_pages": "讲谈社白心版《风之海 迷宫之岸》上卷103页，展目51与泰麒、白汕子同图（仅目录）",
   "turnaround": "未核齐",
   "missing": "首张可辨认正片图",
-  "production_ready": false
+  "production_ready": false,
+  "knowledge_notes": [
+    {
+      "source": "第17集配音表",
+      "url": "https://www.mau2.com/anime/juunikokuki/ep/17",
+      "kind": "TV 配音定位",
+      "notes": "醐孫署江川央生，另有三条醐孫の仲間。持链动作本身不足以确认是醐孙。"
+    },
+    {
+      "source": "第18集配音表",
+      "url": "https://www.mau2.com/anime/juunikokuki/ep/18",
+      "kind": "TV 配音定位",
+      "notes": "醐孫仍署江川央生，醐孫の手下署小西克幸，呂迫署島香裕。随从与吕迫分查。"
+    }
+  ]
 }

@@ -436,6 +436,12 @@
         "出版 · 11–17 岁 · 蓬莱",
         "",
         "新潮社前作回顾，限年龄段检索。短发，侧脸向画面右上方仰起，颈部和肩线局部可辨。躯干与双脚出画，无法据此细分年龄或确定整套校服。"
+      ],
+      [
+        "box2_inner",
+        "出版 · 风之海蓝光内封",
+        "",
+        "仅限发行方第二盒内容物缩图。右页下方黑发幼童，浅色衣层和袖部可辨。下身轮廓不清，不能辨鞋。勿作回戴装。"
       ]
     ],
     "骁宗": [
@@ -462,6 +468,12 @@
         "出版 · 风之海新潮卷封",
         "",
         "仅限这幅彩色封绘，勿与电视版服装或回戴期拼接。"
+      ],
+      [
+        "box2_inner",
+        "出版 · 风之海蓝光内封",
+        "",
+        "仅限发行方第二盒内容物缩图。右页上方白发人物，红色宽袍，双袖外展。下身被前景遮住，未见鞋。勿与第18集金边深袍拼接。"
       ]
     ],
     "李斋": [
@@ -2533,6 +2545,42 @@
       "osakaWind50",
       "出版目录",
       "80a 黄姑全身与背面（AG36b）、80b 表情5态（AG36a）。未核原稿，不能补作正片视角。"
+    ],
+    [
+      "祯卫",
+      "castEp17",
+      "TV 配音定位",
+      "禎衛（豊口めぐみ）与碧霞玄君玉葉（津田匠子）、女仙達分列。先核喝止声与口型，不凭群像中站位指认。"
+    ],
+    [
+      "醐孙",
+      "castEp17",
+      "TV 配音定位",
+      "醐孫署江川央生，另有三条醐孫の仲間。持链动作本身不足以确认是醐孙。"
+    ],
+    [
+      "醐孙",
+      "castEp18",
+      "TV 配音定位",
+      "醐孫仍署江川央生，醐孫の手下署小西克幸，呂迫署島香裕。随从与吕迫分查。"
+    ],
+    [
+      "吕迫",
+      "castEp19",
+      "TV 配音定位",
+      "呂迫（島香裕）和巌趙（立木文彦）分别署名，先查两段发声的对应画面，不能从名单推出同框。"
+    ],
+    [
+      "泰麒",
+      "castEp21",
+      "TV 配音定位",
+      "同集分列泰麒（釘宮理恵）和高里要（岡野浩介）。按画面区分蓬山幼年与蓬莱学生，两种署名均不能单独证明回戴造型。"
+    ],
+    [
+      "傲滥",
+      "box2catalog",
+      "出版目录",
+      "第二盒盒脊的饕餮面具（332）与骁宗、泰麒内封（330）分列。面具没有个体署名，不作傲滥兽身证据。"
     ]
   ],
   "publication_variants": {
@@ -2549,7 +2597,8 @@
       "BOOK3-C021": "sea_cover",
       "TAI10-C021": "age10",
       "TAI11-17-C021": "age11_17",
-      "DVD022-C021": "child"
+      "DVD022-C021": "child",
+      "BX2I-C021": "box2_inner"
     },
     "李斋": {
       "BOOK10V3-C023": "return",
@@ -2648,7 +2697,8 @@
       "DVD015-C009": "dvd015"
     },
     "骁宗": {
-      "BOOK3-C022": "sea_cover"
+      "BOOK3-C022": "sea_cover",
+      "BX2I-C022": "box2_inner"
     }
   },
   "credit_sources": {
@@ -2755,6 +2805,26 @@
     "carriage89": [
       "姬路展小说目录第 89 项",
       "https://yamadakawaraban.ninja-web.net/event2025_12himeji_Episode_Novel_TwelveKingdoms_Illustration.pdf#page=3"
+    ],
+    "castEp17": [
+      "第17集配音表",
+      "https://www.mau2.com/anime/juunikokuki/ep/17"
+    ],
+    "castEp18": [
+      "第18集配音表",
+      "https://www.mau2.com/anime/juunikokuki/ep/18"
+    ],
+    "castEp19": [
+      "第19集配音表",
+      "https://www.mau2.com/anime/juunikokuki/ep/19"
+    ],
+    "castEp21": [
+      "第21集配音表",
+      "https://www.mau2.com/anime/juunikokuki/ep/21"
+    ],
+    "box2catalog": [
+      "姬路展目 330、332",
+      "https://yamadakawaraban.ninja-web.net/event2025_12himeji_Extra1_TVanimation_TwelveKingdoms_Illustration.pdf#page=3"
     ]
   },
   "publication_panels": {

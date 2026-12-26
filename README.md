@@ -124,13 +124,13 @@
 
 [景麒](characters/C002/) · [乐俊](characters/C003/) · [铃](characters/C004/) · [祥琼](characters/C005/) · [泰麒](characters/C021/) · [骁宗](characters/C022/) · [李斋](characters/C023/) · [尚隆](characters/C030/) · [六太](characters/C031/)
 
-[姓名查询](characters/index.json) · [关系表](characters/relations.json) · [单人数据示例](characters/C001/profile.json)。个人页包含同框补注和新增取色，[66 张正片截图、108 条人物标注](docs/stills.md)与[240 个实测取色点](docs/character-assets.md)分开计数。
+[姓名查询](characters/index.json) · [关系表](characters/relations.json) · [单人数据示例](characters/C001/profile.json)。个人页包含同框补注和新增取色，[66 张正片截图、108 条人物标注](docs/stills.md)与[244 个实测取色点](docs/character-assets.md)分开计数。
 
 |[渡边老师](characters/C053/) · 01 集 10:36|[天犬](characters/C052/)与更夜 · 41 集 09:16|
 |---|---|
 |![右侧戴眼镜的教师](assets/stills/ep01/10-36.jpg)|![左侧天犬，右侧更夜](assets/stills/ep41/09-16.jpg)|
 
-[发行方包装参考与人物辨认限制](docs/portraits.md#蓝光包装参考)
+[幼年泰麒的肩袖与眼部](docs/character-assets.md#幼年泰麒的肩袖与眼部) · [骁宗与泰麒的蓝光第二盒内封及其他包装](docs/portraits.md#蓝光包装参考)
 
 |斡由与尚隆|苍猿与阳子等人|阳子与乐俊|泰麒兽形与六太、景麒|
 |---|---|---|---|
