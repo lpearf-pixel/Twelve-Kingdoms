@@ -155,7 +155,7 @@
 |---|---|
 |[![第 17 集](https://is1-ssl.mzstatic.com/image/thumb/Q3dpNC2kSZvbMBAdMrsQkw/340x261KF.TVALC02.webp?color=969085&style=l)](https://tv.apple.com/jp/episode/%E9%A2%A8%E3%81%AE%E6%B5%B7-%E8%BF%B7%E5%AE%AE%E3%81%AE%E5%B2%B8--%E4%B8%89%E7%AB%A0/umc.cmc.4anx44yz8pwp8nf2jbanzoq4o?showId=umc.cmc.2dietkwrdddpedk32ar757bd5)|[![第 18 集](https://is1-ssl.mzstatic.com/image/thumb/jninUW9UaKRoaRLxAgwcIA/340x261KF.TVALC02.webp?color=356B52&style=l)](https://tv.apple.com/jp/episode/%E9%A2%A8%E3%81%AE%E6%B5%B7-%E8%BF%B7%E5%AE%AE%E3%81%AE%E5%B2%B8--%E5%9B%9B%E7%AB%A0/umc.cmc.5khuhsnm2tvtc7fkvay8asqjp?showId=umc.cmc.2dietkwrdddpedk32ar757bd5)|
 
-[蓬山衣领与腰带](episode-images.md#蓬山衣领与腰带) · [六太在蓬莱的幼年人形](episode-images.md#六太在蓬莱的幼年人形) · [元州额链与翻领](episode-images.md#元州额链与翻领) · [100 张独立分集配图，涉及 25 人、138 条人物标注（含 5 张补充视野的 8 条标注）](episode-images.md)。外链配图单列，不计作带时间码截图或三视图验收。
+[蓬山衣领与腰带](episode-images.md#蓬山衣领与腰带) · [六太在蓬莱的幼年人形](episode-images.md#六太在蓬莱的幼年人形) · [元州额链与翻领](episode-images.md#元州额链与翻领) · [更夜与天犬的回述配图](episode-images.md#更夜与天犬的回述配图) · [100 张独立分集配图，涉及 25 人、140 条人物标注（含 6 张补充视野的 10 条标注）](episode-images.md)。外链配图单列，不计作带时间码截图或三视图验收。
 
 [逐镜看图](stills.md) · [按人物筛选](../data/character-assets.csv) · [取色坐标](../data/character-colors.csv) · [画集查页](model-sheets.md)
 

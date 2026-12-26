@@ -9,7 +9,7 @@
   ],
   "group": "雁国",
   "role": "与更夜同行的天犬，跨时期个体待核",
-  "focus": "喙、耳、斑纹与四足",
+  "focus": "喙、耳、斑纹与四足（第45集回述配图单列）",
   "variants": [
     {
       "id": "child_companion",
@@ -29,6 +29,12 @@
       "id": "guardian",
       "title": "蓬山 · 犬狼真君同行",
       "note": "仅按第17集天犬外形和场面分组，无法据此证明与雁国或升山故事中的天犬为同一个体。",
+      "frame_ids": []
+    },
+    {
+      "id": "recap45",
+      "title": "元州 · 第45集回述",
+      "note": "HU45-C052 仅作分集配图补充。画左，手掌覆在头顶，指下露出数块不规则浅斑。耳内暗紫，黄眼半睁，喙端和四足出画。不能凭斑纹确认跨期个体。",
       "frame_ids": []
     }
   ],
@@ -99,7 +105,7 @@
   ],
   "artbook_pages": "插画19，小说背封，DVD 封绘 19，《东之海神》白心79页与更夜同列（ろくた，仅展目）",
   "turnaround": "未核齐",
-  "missing": "蓬山正面喙部可见，缺完整四足、侧背和跨期个体依据",
+  "missing": "蓬山正面喙部可见，HU45 补额斑和耳内，缺完整四足、侧背和跨期个体依据",
   "production_ready": false,
   "episode_images": [
     {
@@ -181,6 +187,35 @@
         180
       ],
       "supplemental_view": false
+    },
+    {
+      "id": "HU45-C052",
+      "episode": 45,
+      "time": null,
+      "source": "https://www.hulu.jp/the-twelve-kingdoms/assets?ht=episode&so=ena",
+      "image": "https://images.prod.hjholdings.tv/d3urerHm/uploads/migration/43e3c313-3cdf-4cd7-8e24-7b9f05c9501c.jpg?h=447&q=80&w=331",
+      "sha256": "3988e71c64304297323ac002b86d8e0d01034ca8c51cf65ef793f05895eda62e",
+      "view": "头部斜向下",
+      "variant": "recap45",
+      "notes": "头部斜向下。画左，手掌覆在头顶，指下露出数块不规则浅斑。耳内暗紫，黄眼半睁，喙端和四足出画。不能凭斑纹确认跨期个体。与 DA44 构图相近，仅补视野。",
+      "status": "已验图，时间码待核",
+      "date": "2026-12-27",
+      "feet_visible": false,
+      "full_body": false,
+      "preview_sample": {
+        "part": "额毛",
+        "xy": [
+          54,
+          114
+        ],
+        "hex": "#96647D"
+      },
+      "provider": "Hulu 日本",
+      "size": [
+        331,
+        186
+      ],
+      "supplemental_view": true
     }
   ]
 }
