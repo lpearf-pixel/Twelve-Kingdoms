@@ -24,6 +24,10 @@
 
 **出版目录** · [姬路展目 330、332](https://yamadakawaraban.ninja-web.net/event2025_12himeji_Extra1_TVanimation_TwelveKingdoms_Illustration.pdf#page=3)　第二盒盒脊的饕餮面具（332）与骁宗、泰麒内封（330）分列。面具没有个体署名，不作傲滥兽身证据。
 
+## 配音与辨认线索
+
+**TV 配音定位** · [第21集配音表](https://www.mau2.com/anime/juunikokuki/ep/21)　第21集傲濫署上田祐司，另列鳳和白雉。先核发声前后的连续画面，不能据此把第19集的红眼延伸为完整兽形。
+
 ## 镜头色样
 
 ![镜头色值与坐标](colors.svg)

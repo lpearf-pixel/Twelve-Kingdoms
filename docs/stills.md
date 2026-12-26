@@ -1,5 +1,7 @@
 # 按角色查动画画面
 
+[配音与零截图人物对照](#配音与零截图人物对照) · [乐俊鼠形正背对照](character-assets.md#乐俊鼠形正背对照)
+
 ## 书简配音核对
 
 [第 22 集《书简》](https://www.mau2.com/anime/juunikokuki/ep/22)共 19 项署名。雁国鸣贤、蛛枕、丰老师及庆国靖共、女官玉叶（寺内よりえ）仍缺首帧。塙王の太子、塙王の公主只有称谓。左軍将軍与[第 39 集左将軍迅雷](https://www.mau2.com/anime/juunikokuki/casts?page=3)均署大滝進矢，未据此合并。
@@ -217,14 +219,14 @@ BOOK2R-C003 · 鼠形仰望阳子，圆耳、眼周深浅毛色分界、口鼻�
 
 [UN06-C003](../characters/C003/) · 右向仰头。左侧鼠形，口衔草叶，圆耳与背负绳结可辨，下身及脚出画。 分集配图，时间码待核。
 
-巧国出身的半兽，阳子的旅伴 · 鼠形、人形分别补全身  
+巧国出身的半兽，阳子的旅伴 · 鼠形查背负方式与尾端，人形另查含鞋站姿  
 [返回庆国及庆国相关人物](#庆国及庆国相关人物)
 
 |画面|出处与可见范围|
 |---|---|
 |[![乐俊 人形右向侧坐](../assets/stills/ep40/04-14.jpg)](../assets/stills/ep40/04-14.jpg)|[第 40 集](https://tubitv.com/tv-shows/556904/s01-e40-ally-of-the-moon) **04:14** · L4001<br>**人形右向侧坐**<br>左起第二，身体斜向前，脸转向画面右侧，闭口平视。深灰短发向两侧分开，耳侧发梢外翘，灰绿交领露出白边，外袍蓝灰。桌沿遮腰，脚出画。 [同访玄英宫的剧情依据](https://www.myvideo.net.tw/details/amp/0/330245)|
-|[![乐俊 鼠形斜背远景](../assets/stills/ep06/22-16.jpg)](../assets/stills/ep06/22-16.jpg)|[第 6 集](https://tubitv.com/tv-shows/556870/s01-e06-shadow-of-the-moon-sea-of-the-shadow-pt-6) **22:16** · R0602<br>**鼠形斜背远景**<br>左侧背着浅色包裹，腰带斜过背部。双脚可见，尾端出左边界。|
-|[![乐俊 鼠形正面全身](../assets/stills/ep06/21-34.jpg)](../assets/stills/ep06/21-34.jpg)|[第 6 集](https://tubitv.com/tv-shows/556870/s01-e06-shadow-of-the-moon-sea-of-the-shadow-pt-6) **21:34** · R0601<br>**鼠形正面全身**<br>左侧低头，颈巾、肩带、腹毛、脚爪和横伸的尾巴均可见。|
+|[![乐俊 鼠形斜背远景](../assets/stills/ep06/22-16.jpg)](../assets/stills/ep06/22-16.jpg)|[第 6 集](https://tubitv.com/tv-shows/556870/s01-e06-shadow-of-the-moon-sea-of-the-shadow-pt-6) **22:16** · R0602<br>**鼠形斜背远景**<br>画左鼠形斜背，背上黄褐色斜带与浅色包裹相邻，连接处不清，无法确认是否为腰带。双脚可见，尾端出左边界。|
+|[![乐俊 鼠形正面全身](../assets/stills/ep06/21-34.jpg)](../assets/stills/ep06/21-34.jpg)|[第 6 集](https://tubitv.com/tv-shows/556870/s01-e06-shadow-of-the-moon-sea-of-the-shadow-pt-6) **21:34** · R0601<br>**鼠形正面全身**<br>画左低头，浅色腹毛延伸至下腹，两前爪在胸前分开。画右肩旁见黄褐色颈巾，尾巴向画右伸出，尾尖上翘。双后足入画。|
 |[![乐俊 鼠形仰头](../assets/stills/ep06/05-39.jpg)](../assets/stills/ep06/05-39.jpg)|[第 6 集](https://tubitv.com/tv-shows/556870/s01-e06-shadow-of-the-moon-sea-of-the-shadow-pt-6) **05:39** · TV06-07<br>**鼠形仰头**<br>灰色背毛、米白口鼻和粉灰耳内，右耳外缘出画。|
 
 ### 大木铃
@@ -652,6 +654,8 @@ BOOK10V3-C023 · 白銀の墟 玄の月（三） · 出版色。面向画面左�
 
 ### 祯卫
 
+[配音表](https://www.mau2.com/anime/juunikokuki/ep/19) · 第19集禎衛署豊口めぐみ。另有三条女仙達署名，不能仅凭与蓉可同框或站位指认。
+
 [第17集配音表](https://www.mau2.com/anime/juunikokuki/ep/17) · 禎衛（豊口めぐみ）与碧霞玄君玉葉（津田匠子）、女仙達分列。先核喝止声与口型，不凭群像中站位指认。
 
 第 17 集先找[白汕子与醐孙交手、女仙赶到](https://www.myvideo.net.tw/details/0/329158)，再查[祯卫喝退醐孙](https://bgm.tv/ep/8870)。后者仅据二手梗概。尚未核到祯卫的画面与时间码。
@@ -675,6 +679,8 @@ BOOK10V3-C023 · 白銀の墟 玄の月（三） · 出版色。面向画面左�
 同名排查见[卖糖玉叶](#卖糖玉叶)。第 22、24、33、39 集的玉葉署名寺内よりえ，单列为[女官玉叶](#女官玉叶)，仍需核对具体画面。
 
 ### 傲滥
+
+[配音表](https://www.mau2.com/anime/juunikokuki/ep/21) · 第21集傲濫署上田祐司，另列鳳和白雉。先核发声前后的连续画面，不能据此把第19集的红眼延伸为完整兽形。
 
 [展目 332](https://yamadakawaraban.ninja-web.net/event2025_12himeji_Extra1_TVanimation_TwelveKingdoms_Illustration.pdf#page=3) 仅列蓝光第二盒盒脊的饕餮面具，未标个体名，不能用它补 G1901 以外的兽身。
 
@@ -1235,3 +1241,58 @@ DVD007-C049 · DVD 封绘，出版色。动画设定画集 7 页，姬路展目 
 ### 小庸
 
 [しょうよう · C091](../characters/C091/) · [第 40 集配音表](https://www.mau2.com/anime/juunikokuki/ep/40)列子安武人。与景麒同声优。未确认画中人物前，不把月溪、桓魋同框的右侧人物改名。待查冠帽、发须与官服。
+
+## 配音与零截图人物对照
+
+2026-12-26 核对 45 集的 658 条配音记录。按本库姓名与别名匹配 505 条，同集同人合并后为 498 个人物与集数的组合，均在候选集内。末列只列其中仍缺正片截图的 56 人，可按集轮换查图。署名数含群演，匹配人数不含未能指向个人的亲属、官职等称谓。配音不能证明出镜。
+
+- 「玉葉」按声优分入[卖糖玉叶](#卖糖玉叶)和[女官玉叶](#女官玉叶)，不按裸名归入[碧霞玄君](#玉叶)。第 21 集泰麒和高里要合计一人，造型仍分期。
+- 另有五处候选集没有直接匹配的个人署名。[重朔](#重朔)第 1 集据整页原案，[天犬](#天犬)第 17、41、44 集据画面或配图，[迅雷](#迅雷)第 38 集仅署左将軍。保留各自的证据限制。
+
+|集数与配音来源|署名数|匹配人数|其中缺正片截图者|
+|---|---:|---:|---|
+|[1](https://www.mau2.com/anime/juunikokuki/casts)|14|11|[苍猿](#苍猿)、[骠骑](#骠骑)、[芥瑚](#芥瑚)、[中岛律子](#中岛律子)、[中岛正志](#中岛正志)|
+|[2](https://www.mau2.com/anime/juunikokuki/casts)|9|7|[班渠](#班渠)、[骠骑](#骠骑)、[芥瑚](#芥瑚)|
+|[3](https://www.mau2.com/anime/juunikokuki/casts)|15|12|[塙王](#塙王)、[塙麟](#塙麟)、[苍猿](#苍猿)、[中岛正志](#中岛正志)、[中岛律子](#中岛律子)、[达姐](#达姐)、[卖糖玉叶](#卖糖玉叶)|
+|[4](https://www.mau2.com/anime/juunikokuki/casts)|15|9|[塙王](#塙王)、[塙麟](#塙麟)、[苍猿](#苍猿)、[中岛正志](#中岛正志)、[中岛律子](#中岛律子)、[达姐](#达姐)|
+|[5](https://www.mau2.com/anime/juunikokuki/casts)|13|12|[塙王](#塙王)、[塙麟](#塙麟)、[苍猿](#苍猿)、[中岛正志](#中岛正志)、[中岛律子](#中岛律子)、[微真](#微真)、[卖糖玉叶](#卖糖玉叶)|
+|[6](https://www.mau2.com/anime/juunikokuki/casts)|12|7|[塙王](#塙王)、[塙麟](#塙麟)、[苍猿](#苍猿)|
+|[7](https://www.mau2.com/anime/juunikokuki/casts)|14|10|[苍猿](#苍猿)、[中岛正志](#中岛正志)、[中岛律子](#中岛律子)、[微真](#微真)、[黄铁](#黄铁)、[卖糖玉叶](#卖糖玉叶)|
+|[8](https://www.mau2.com/anime/juunikokuki/casts)|13|7|[塙王](#塙王)、[塙麟](#塙麟)、[微真](#微真)、[黄铁](#黄铁)、[卖糖玉叶](#卖糖玉叶)|
+|[9](https://www.mau2.com/anime/juunikokuki/casts)|9|6|[壁落人](#壁落人)|
+|[10](https://www.mau2.com/anime/juunikokuki/casts)|11|9|[塙麟](#塙麟)、[壁落人](#壁落人)、[尹洒](#尹洒)|
+|[11](https://www.mau2.com/anime/juunikokuki/casts)|13|8|[骊媚](#骊媚)、[少春](#少春)、[祯卫](#祯卫)、[沃飞](#沃飞)|
+|[12](https://www.mau2.com/anime/juunikokuki/casts)|15|14|[塙王](#塙王)、[塙麟](#塙麟)、[苍猿](#苍猿)、[尹洒](#尹洒)、[冗祐](#冗祐)、[壁落人](#壁落人)、[舒觉](#舒觉)|
+|[13](https://www.mau2.com/anime/juunikokuki/casts)|14|12|[塙王](#塙王)、[塙麟](#塙麟)、[冗祐](#冗祐)、[中岛律子](#中岛律子)、[舒荣](#舒荣)|
+|[14](https://www.mau2.com/anime/juunikokuki/casts?page=2)|12|12|[塙王](#塙王)、[塙麟](#塙麟)、[苍猿](#苍猿)、[壁落人](#壁落人)、[舒觉](#舒觉)|
+|[15](https://www.mau2.com/anime/juunikokuki/casts?page=2)|23|13|[玉叶](#玉叶)、[祯卫](#祯卫)、[廉麟](#廉麟)、[高里卓](#高里卓)、[兰玉](#兰玉)、[桂桂](#桂桂)|
+|[16](https://www.mau2.com/anime/juunikokuki/casts?page=2)|16|9|[祯卫](#祯卫)、[高里卓](#高里卓)、[醐孙](#醐孙)|
+|[17](https://www.mau2.com/anime/juunikokuki/casts?page=2)|17|11|[祯卫](#祯卫)、[玉叶](#玉叶)、[醐孙](#醐孙)、[舒觉](#舒觉)|
+|[18](https://www.mau2.com/anime/juunikokuki/casts?page=2)|16|11|[祯卫](#祯卫)、[玉叶](#玉叶)、[醐孙](#醐孙)、[吕迫](#吕迫)|
+|[19](https://www.mau2.com/anime/juunikokuki/casts?page=2)|15|12|[祯卫](#祯卫)、[岩赵](#岩赵)、[吕迫](#吕迫)|
+|[20](https://www.mau2.com/anime/juunikokuki/casts?page=2)|16|14|[玉叶](#玉叶)、[兰玉](#兰玉)、[桂桂](#桂桂)、[高里卓](#高里卓)、[生田老师](#生田老师)、[舒觉](#舒觉)|
+|[21](https://www.mau2.com/anime/juunikokuki/casts?page=2)|18|12|[玉叶](#玉叶)、[祯卫](#祯卫)|
+|[22](https://www.mau2.com/anime/juunikokuki/casts?page=2)|19|9|[鸣贤](#鸣贤)、[蛛枕](#蛛枕)、[丰老师](#丰老师)、[女官玉叶](#女官玉叶)、[靖共](#靖共)|
+|[23](https://www.mau2.com/anime/juunikokuki/casts?page=2)|16|11|[佳花](#佳花)、[峰麟](#峰麟)、[靖共](#靖共)、[苍猿](#苍猿)|
+|[24](https://www.mau2.com/anime/juunikokuki/casts?page=2)|20|15|[靖共](#靖共)、[沍姆](#沍姆)、[呀峰](#呀峰)、[女官玉叶](#女官玉叶)、[兰玉](#兰玉)、[桂桂](#桂桂)|
+|[25](https://www.mau2.com/anime/juunikokuki/casts?page=2)|15|8|[靖共](#靖共)、[沍姆](#沍姆)|
+|[26](https://www.mau2.com/anime/juunikokuki/casts?page=2)|17|9|[沍姆](#沍姆)、[靖共](#靖共)|
+|[27](https://www.mau2.com/anime/juunikokuki/casts?page=3)|14|13|[采麒](#采麒)、[微真](#微真)、[卖糖玉叶](#卖糖玉叶)、[班渠](#班渠)|
+|[28](https://www.mau2.com/anime/juunikokuki/casts?page=3)|17|16|[兰玉](#兰玉)、[桂桂](#桂桂)、[微真](#微真)、[黄铁](#黄铁)、[卖糖玉叶](#卖糖玉叶)、[鸣贤](#鸣贤)|
+|[29](https://www.mau2.com/anime/juunikokuki/casts?page=3)|14|10|[兰玉](#兰玉)、[桂桂](#桂桂)、[骠骑](#骠骑)|
+|[30](https://www.mau2.com/anime/juunikokuki/casts?page=3)|18|13|[兰玉](#兰玉)、[桂桂](#桂桂)、[劳蕃生](#劳蕃生)、[升纮](#升纮)、[苍猿](#苍猿)|
+|[31](https://www.mau2.com/anime/juunikokuki/casts?page=3)|5|5|[升纮](#升纮)|
+|[32](https://www.mau2.com/anime/juunikokuki/casts?page=3)|16|14|[兰玉](#兰玉)、[桂桂](#桂桂)、[升纮](#升纮)、[靖共](#靖共)、[革牛](#革牛)|
+|[33](https://www.mau2.com/anime/juunikokuki/casts?page=3)|18|17|[兰玉](#兰玉)、[桂桂](#桂桂)、[凯之](#凯之)、[班渠](#班渠)、[女官玉叶](#女官玉叶)、[靖共](#靖共)、[呀峰](#呀峰)、[升纮](#升纮)|
+|[34](https://www.mau2.com/anime/juunikokuki/casts?page=3)|15|14|[兰玉](#兰玉)、[桂桂](#桂桂)、[凯之](#凯之)、[班渠](#班渠)、[升纮](#升纮)|
+|[35](https://www.mau2.com/anime/juunikokuki/casts?page=3)|12|9|[柴望](#柴望)、[骠骑](#骠骑)|
+|[36](https://www.mau2.com/anime/juunikokuki/casts?page=3)|16|12|[升纮](#升纮)、[靖共](#靖共)、[凯之](#凯之)、[班渠](#班渠)|
+|[37](https://www.mau2.com/anime/juunikokuki/casts?page=3)|17|13|[凯之](#凯之)、[柴望](#柴望)、[升纮](#升纮)、[革牛](#革牛)、[班渠](#班渠)、[骠骑](#骠骑)|
+|[38](https://www.mau2.com/anime/juunikokuki/casts?page=3)|16|12|[凯之](#凯之)、[靖共](#靖共)、[班渠](#班渠)、[革牛](#革牛)|
+|[39](https://www.mau2.com/anime/juunikokuki/casts?page=3)|20|17|[浩瀚](#浩瀚)、[靖共](#靖共)、[迅雷](#迅雷)、[桂桂](#桂桂)、[女官玉叶](#女官玉叶)、[鸣贤](#鸣贤)|
+|[40](https://www.mau2.com/anime/juunikokuki/casts?page=4)|13|12|[小庸](#小庸)、[浩瀚](#浩瀚)|
+|[41](https://www.mau2.com/anime/juunikokuki/casts?page=4)|13|12|[骊媚](#骊媚)、[斡由](#斡由)、[亦信](#亦信)、[悧角](#悧角)|
+|[42](https://www.mau2.com/anime/juunikokuki/casts?page=4)|15|12|[骊媚](#骊媚)、[斡由](#斡由)、[白泽](#白泽)、[毛旋](#毛旋)|
+|[43](https://www.mau2.com/anime/juunikokuki/casts?page=4)|15|12|[斡由](#斡由)、[白泽](#白泽)、[沃飞](#沃飞)、[悧角](#悧角)、[铭心](#铭心)、[勇前](#勇前)、[元魁](#元魁)|
+|[44](https://www.mau2.com/anime/juunikokuki/casts?page=4)|13|11|[斡由](#斡由)、[悧角](#悧角)、[白泽](#白泽)、[勇前](#勇前)|
+|[45](https://www.mau2.com/anime/juunikokuki/casts?page=4)|4|4|—|
