@@ -26,6 +26,8 @@
 
 **第25集 · 宫廷侧面同框** `audience25`　画右人形，腰下出画。与同集另一幅兽形配图分开。　暂无已归类镜头
 
+**庆国 · 赴明郭** `meikaku33`　右后，浅色兜帽罩住头发，额前露出浅发，颈前围布分层。肩以下出画，未见袍摆与鞋。　暂无已归类镜头
+
 ## 人物关系与发生时点
 
 - [景麒](../C002/) → [中岛阳子](../C001/)　选定并立誓效忠 · 蓬莱初遇　[月之影 影之海](https://www.shinchosha.co.jp/12kokuki/series/2.html)
@@ -43,6 +45,12 @@
 - [景麒](../C002/) → [泰麒](../C021/)　约定在泰麒选王后再见 · TV 第18集，离开蓬山前。约定不证明当时已选王　[TV 第18集 · Apple TV 日本分集简介](https://tv.apple.com/jp/episode/%E9%A2%A8%E3%81%AE%E6%B5%B7-%E8%BF%B7%E5%AE%AE%E3%81%AE%E5%B2%B8--%E5%9B%9B%E7%AB%A0/umc.cmc.5khuhsnm2tvtc7fkvay8asqjp?showId=umc.cmc.2dietkwrdddpedk32ar757bd5)
 
 - [景麒](../C002/) → [蓉可](../C025/)　在蓬山重逢 · TV 第15集，阳子受位之行。与随后讲述的泰麒幼年往事分开。　[TV 第15集 · Apple TV 日本分集简介](https://tv.apple.com/jp/episode/%E9%A2%A8%E3%81%AE%E6%B5%B7-%E8%BF%B7%E5%AE%AE%E3%81%AE%E5%B2%B8--%E4%B8%80%E7%AB%A0/umc.cmc.2qphjurjahltdqei68sell06t?showId=umc.cmc.2dietkwrdddpedk32ar757bd5)
+
+- [中岛阳子](../C001/) → [景麒](../C002/)　带景麒赴明郭调查和州情况 · TV 第33集　[TV 第33集 · Hulu 日本分集简介](https://www.hulu.jp/watch/60740282)
+
+## 当时所知与行动
+
+**同行范围** · [TV 第33集 · Hulu 日本分集简介](https://www.hulu.jp/watch/60740282)　简介确认随阳子赴明郭，未说明他此时是否听到铃所闻的传言。
 
 ## 镜头色样
 
@@ -62,11 +70,11 @@
 
 ![第 1 集 12:24 · 侧面屈膝](../../assets/stills/ep01/12-24.jpg)
 
-[第 1 集 12:24 · 侧面屈膝](https://tubitv.com/tv-shows/556865/s01-e01-shadow-of-the-moon-sea-of-the-shadow-pt-1) · TV01-01 · school　蓬莱教室。浅金长发盖住大半背部，膝下裁切
+[第 1 集 12:24 · 侧面屈膝](https://tubitv.com/tv-shows/556865/s01-e01-shadow-of-the-moon-sea-of-the-shadow-pt-1) · TV01-01 · school　蓬莱教室。浅金长发盖住大半背部，膝下裁切。背部发束外缘有一条窄亮带，向内转为灰褐暗面。
 
 ![第 1 集 12:49 · 右向侧背](../../assets/stills/ep01/12-49.jpg)
 
-[第 1 集 12:49 · 右向侧背](https://tubitv.com/tv-shows/556865/s01-e01-shadow-of-the-moon-sea-of-the-shadow-pt-1) · J0102 · school　左侧长发沿背直垂，袖口双线与结饰可见。下摆被前景桌椅遮挡。
+[第 1 集 12:49 · 右向侧背](https://tubitv.com/tv-shows/556865/s01-e01-shadow-of-the-moon-sea-of-the-shadow-pt-1) · J0102 · school　左侧长发沿背直垂，袖口双线与结饰可见。下摆被前景桌椅遮挡。近侧袖面灰紫，肘下斜线交叉，腕部浅边围住深色结纹。
 
 ![第 1 集 19:02 · 偏正面](../../assets/stills/ep01/19-02.jpg)
 
@@ -101,6 +109,10 @@ Apple TV 日本 第 13 集 · AT13-C002　受缚近正面。浅色长发，额�
 [![U-NEXT 第 25 集 · UN25-C002](https://imgc.nxtv.jp/img/info/eps/00004/ED00004761.png?f=avif&q=M&p=W320)](https://video.unext.jp/episode/SID0002220/ED00004761)
 
 U-NEXT 第 25 集 · UN25-C002　兽形左向侧面。右侧角和耳朵靠近上缘，浅色长鬃沿胸前下垂。后躯出右框，蹄被前缘遮挡。与人形 DA25-C002 分开。 配图取色 躯干 `#BEB6AF` [240, 89]
+
+[![Hulu 日本 第 33 集 · HU33-C002](https://images.prod.hjholdings.tv/d3urerHm/uploads/migration/dd7a6265-b976-4c22-bd34-e25971ddc11f.jpg?h=447&q=80&w=331)](https://www.hulu.jp/the-twelve-kingdoms/assets?ht=episode&so=ena)
+
+Hulu 日本 第 33 集 · HU33-C002　右向侧面。右后，浅色兜帽罩住头发，额前露出浅发，颈前围布分层。肩以下出画，未见袍摆与鞋。 配图取色 兜帽 `#D5DEE7` [186, 54]
 
 ## [第三方造型参考](../../docs/design-references.md) · 原稿及官方颜色待核
 

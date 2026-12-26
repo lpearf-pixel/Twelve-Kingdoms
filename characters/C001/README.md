@@ -66,6 +66,8 @@
 
 **庆国 · 第32集与远甫同框** `room32`　画左后方，红发束起，灰蓝高领外叠深色交领和褐粉宽袖，浅色腰结两端垂下。下摆与鞋出画。与行旅装、初敕朝服和冠服分开。　暂无已归类镜头
 
+**庆国 · 赴明郭** `meikaku33`　左前，棕色宽檐笠下露出红色额发，灰白垂布遮住耳后与后颈，嘴微张。肩下及鞋出画。不可与早期行旅装拼接。　暂无已归类镜头
+
 ## 人物关系与发生时点
 
 - [景麒](../C002/) → [中岛阳子](../C001/)　选定并立誓效忠 · 蓬莱初遇　[月之影 影之海](https://www.shinchosha.co.jp/12kokuki/series/2.html)
@@ -122,6 +124,8 @@
 
 - [中岛阳子](../C001/) → [达姐](../C057/)　得知被骗后举剑指向达姐 · TV 第4集，抵达旅店后。不能据此认定第3集已知其意图。　[TV 第4集 · Filmarks 分集简介（二手）](https://filmarks.com/animes/324/486/episodes/11320)
 
+- [中岛阳子](../C001/) → [景麒](../C002/)　带景麒赴明郭调查和州情况 · TV 第33集　[TV 第33集 · Hulu 日本分集简介](https://www.hulu.jp/watch/60740282)
+
 ## 当时所知与行动
 
 **行动** · [TV 第33集 · Hulu 日本分集简介](https://www.hulu.jp/watch/60740282)　与景麒前往明郭调查和州情况。此时不能预设她已经掌握第39集的幕后线索。
@@ -158,7 +162,7 @@
 
 ![第 1 集 12:49 · 转头站姿](../../assets/stills/ep01/12-49.jpg)
 
-[第 1 集 12:49 · 转头站姿](https://tubitv.com/tv-shows/556865/s01-e01-shadow-of-the-moon-sea-of-the-shadow-pt-1) · Y0106 · school　中间双手合在胸前，脸转向右侧老师，腰下被桌椅遮挡。
+[第 1 集 12:49 · 转头站姿](https://tubitv.com/tv-shows/556865/s01-e01-shadow-of-the-moon-sea-of-the-shadow-pt-1) · Y0106 · school　中间双手合在胸前，脸转向右侧老师，腰下被桌椅遮挡。画左肩为灰色受光面，画右肩较暗，胸前浅色领片被手部分遮住。
 
 ![第 1 集 18:13 · 雨夜俯身局部](../../assets/stills/ep01/18-13.jpg)
 
@@ -341,6 +345,10 @@ U-NEXT 第 10 集 · UN10-C001　仰拍斜正面。仅补 AT10 的视野。高�
 [![Hulu 日本 第 32 集 · HU32-C001](https://images.prod.hjholdings.tv/d3urerHm/uploads/migration/4785f8f8-4c1b-4038-be6d-886645a1787b.jpg?h=447&q=80&w=331)](https://www.hulu.jp/the-twelve-kingdoms/assets?ht=episode&so=ena)
 
 Hulu 日本 第 32 集 · HU32-C001　近正面站姿。画左后方，红发束起，灰蓝高领外叠深色交领和褐粉宽袖，浅色腰结两端垂下。下摆与鞋出画。与行旅装、初敕朝服和冠服分开。 配图取色 画右袖面 `#6D5651` [117, 117]
+
+[![Hulu 日本 第 33 集 · HU33-C001](https://images.prod.hjholdings.tv/d3urerHm/uploads/migration/dd7a6265-b976-4c22-bd34-e25971ddc11f.jpg?h=447&q=80&w=331)](https://www.hulu.jp/the-twelve-kingdoms/assets?ht=episode&so=ena)
+
+Hulu 日本 第 33 集 · HU33-C001　右向侧面。左前，棕色宽檐笠下露出红色额发，灰白垂布遮住耳后与后颈，嘴微张。肩下及鞋出画。不可与早期行旅装拼接。 配图取色 笠面 `#9A8A73` [81, 37]
 
 ## [第三方造型参考](../../docs/design-references.md) · 原稿及官方颜色待核
 

@@ -59,6 +59,12 @@
       "title": "第25集 · 宫廷侧面同框",
       "note": "画右人形，腰下出画。与同集另一幅兽形配图分开。",
       "frame_ids": []
+    },
+    {
+      "id": "meikaku33",
+      "title": "庆国 · 赴明郭",
+      "note": "右后，浅色兜帽罩住头发，额前露出浅发，颈前围布分层。肩以下出画，未见袍摆与鞋。",
+      "frame_ids": []
     }
   ],
   "frames": [
@@ -104,7 +110,7 @@
       "time": "12:24",
       "source": "https://tubitv.com/tv-shows/556865/s01-e01-shadow-of-the-moon-sea-of-the-shadow-pt-1",
       "view": "侧面屈膝",
-      "notes": "蓬莱教室。浅金长发盖住大半背部，膝下裁切",
+      "notes": "蓬莱教室。浅金长发盖住大半背部，膝下裁切。背部发束外缘有一条窄亮带，向内转为灰褐暗面。",
       "variant": "school",
       "path": "assets/stills/ep01/12-24.jpg",
       "url": "https://raw.githubusercontent.com/lpearf-pixel/Twelve-Kingdoms/main/assets/stills/ep01/12-24.jpg",
@@ -116,7 +122,7 @@
       "time": "12:49",
       "source": "https://tubitv.com/tv-shows/556865/s01-e01-shadow-of-the-moon-sea-of-the-shadow-pt-1",
       "view": "右向侧背",
-      "notes": "左侧长发沿背直垂，袖口双线与结饰可见。下摆被前景桌椅遮挡。",
+      "notes": "左侧长发沿背直垂，袖口双线与结饰可见。下摆被前景桌椅遮挡。近侧袖面灰紫，肘下斜线交叉，腕部浅边围住深色结纹。",
       "variant": "school",
       "path": "assets/stills/ep01/12-49.jpg",
       "url": "https://raw.githubusercontent.com/lpearf-pixel/Twelve-Kingdoms/main/assets/stills/ep01/12-49.jpg",
@@ -219,6 +225,33 @@
         317
       ],
       "frame": "J3901"
+    },
+    {
+      "part": "屈膝背发暗面",
+      "hex": "#68685E",
+      "xy": [
+        150,
+        375
+      ],
+      "frame": "TV01-01"
+    },
+    {
+      "part": "教室袖面",
+      "hex": "#6C6A7D",
+      "xy": [
+        161,
+        246
+      ],
+      "frame": "J0102"
+    },
+    {
+      "part": "袖结内侧",
+      "hex": "#6A6876",
+      "xy": [
+        166,
+        359
+      ],
+      "frame": "J0102"
     }
   ],
   "publications": [
@@ -415,6 +448,17 @@
       "source": "TV 第15集 · Apple TV 日本分集简介",
       "url": "https://tv.apple.com/jp/episode/%E9%A2%A8%E3%81%AE%E6%B5%B7-%E8%BF%B7%E5%AE%AE%E3%81%AE%E5%B2%B8--%E4%B8%80%E7%AB%A0/umc.cmc.2qphjurjahltdqei68sell06t?showId=umc.cmc.2dietkwrdddpedk32ar757bd5",
       "evidence": "tv_synopsis"
+    },
+    {
+      "subject": "C001",
+      "object": "C002",
+      "subject_name": "中岛阳子",
+      "object_name": "景麒",
+      "relation": "带景麒赴明郭调查和州情况",
+      "period": "TV 第33集",
+      "source": "TV 第33集 · Hulu 日本分集简介",
+      "url": "https://www.hulu.jp/watch/60740282",
+      "evidence": "tv_synopsis"
     }
   ],
   "candidate_episodes": [
@@ -587,6 +631,35 @@
         180
       ],
       "supplemental_view": false
+    },
+    {
+      "id": "HU33-C002",
+      "episode": 33,
+      "time": null,
+      "source": "https://www.hulu.jp/the-twelve-kingdoms/assets?ht=episode&so=ena",
+      "image": "https://images.prod.hjholdings.tv/d3urerHm/uploads/migration/dd7a6265-b976-4c22-bd34-e25971ddc11f.jpg?h=447&q=80&w=331",
+      "sha256": "5954083b5fa9ff4e273dd67b220e3cdad0b084d75635c1a00a32d1331ef6f51d",
+      "view": "右向侧面",
+      "variant": "meikaku33",
+      "notes": "右向侧面。右后，浅色兜帽罩住头发，额前露出浅发，颈前围布分层。肩以下出画，未见袍摆与鞋。",
+      "status": "已验图，时间码待核",
+      "date": "2026-12-26",
+      "feet_visible": false,
+      "full_body": false,
+      "preview_sample": {
+        "part": "兜帽",
+        "xy": [
+          186,
+          54
+        ],
+        "hex": "#D5DEE7"
+      },
+      "provider": "Hulu 日本",
+      "size": [
+        331,
+        186
+      ],
+      "supplemental_view": false
     }
   ],
   "design_references": [
@@ -609,6 +682,14 @@
       "evidence": "third_party",
       "official_color": false,
       "turnaround_verified": false
+    }
+  ],
+  "knowledge_notes": [
+    {
+      "source": "TV 第33集 · Hulu 日本分集简介",
+      "url": "https://www.hulu.jp/watch/60740282",
+      "kind": "同行范围",
+      "notes": "简介确认随阳子赴明郭，未说明他此时是否听到铃所闻的传言。"
     }
   ]
 }

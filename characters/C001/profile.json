@@ -193,6 +193,12 @@
       "title": "庆国 · 第32集与远甫同框",
       "note": "画左后方，红发束起，灰蓝高领外叠深色交领和褐粉宽袖，浅色腰结两端垂下。下摆与鞋出画。与行旅装、初敕朝服和冠服分开。",
       "frame_ids": []
+    },
+    {
+      "id": "meikaku33",
+      "title": "庆国 · 赴明郭",
+      "note": "左前，棕色宽檐笠下露出红色额发，灰白垂布遮住耳后与后颈，嘴微张。肩下及鞋出画。不可与早期行旅装拼接。",
+      "frame_ids": []
     }
   ],
   "frames": [
@@ -262,7 +268,7 @@
       "time": "12:49",
       "source": "https://tubitv.com/tv-shows/556865/s01-e01-shadow-of-the-moon-sea-of-the-shadow-pt-1",
       "view": "转头站姿",
-      "notes": "中间双手合在胸前，脸转向右侧老师，腰下被桌椅遮挡。",
+      "notes": "中间双手合在胸前，脸转向右侧老师，腰下被桌椅遮挡。画左肩为灰色受光面，画右肩较暗，胸前浅色领片被手部分遮住。",
       "variant": "school",
       "path": "assets/stills/ep01/12-49.jpg",
       "url": "https://raw.githubusercontent.com/lpearf-pixel/Twelve-Kingdoms/main/assets/stills/ep01/12-49.jpg",
@@ -770,6 +776,15 @@
         329
       ],
       "frame": "Y3901"
+    },
+    {
+      "part": "校服画左肩",
+      "hex": "#545655",
+      "xy": [
+        236,
+        293
+      ],
+      "frame": "Y0106"
     }
   ],
   "publications": [
@@ -1270,6 +1285,17 @@
       "period": "TV 第4集，抵达旅店后。不能据此认定第3集已知其意图。",
       "source": "TV 第4集 · Filmarks 分集简介（二手）",
       "url": "https://filmarks.com/animes/324/486/episodes/11320",
+      "evidence": "tv_synopsis"
+    },
+    {
+      "subject": "C001",
+      "object": "C002",
+      "subject_name": "中岛阳子",
+      "object_name": "景麒",
+      "relation": "带景麒赴明郭调查和州情况",
+      "period": "TV 第33集",
+      "source": "TV 第33集 · Hulu 日本分集简介",
+      "url": "https://www.hulu.jp/watch/60740282",
       "evidence": "tv_synopsis"
     }
   ],
@@ -2167,6 +2193,35 @@
           117
         ],
         "hex": "#6D5651"
+      },
+      "provider": "Hulu 日本",
+      "size": [
+        331,
+        186
+      ],
+      "supplemental_view": false
+    },
+    {
+      "id": "HU33-C001",
+      "episode": 33,
+      "time": null,
+      "source": "https://www.hulu.jp/the-twelve-kingdoms/assets?ht=episode&so=ena",
+      "image": "https://images.prod.hjholdings.tv/d3urerHm/uploads/migration/dd7a6265-b976-4c22-bd34-e25971ddc11f.jpg?h=447&q=80&w=331",
+      "sha256": "5954083b5fa9ff4e273dd67b220e3cdad0b084d75635c1a00a32d1331ef6f51d",
+      "view": "右向侧面",
+      "variant": "meikaku33",
+      "notes": "右向侧面。左前，棕色宽檐笠下露出红色额发，灰白垂布遮住耳后与后颈，嘴微张。肩下及鞋出画。不可与早期行旅装拼接。",
+      "status": "已验图，时间码待核",
+      "date": "2026-12-26",
+      "feet_visible": false,
+      "full_body": false,
+      "preview_sample": {
+        "part": "笠面",
+        "xy": [
+          81,
+          37
+        ],
+        "hex": "#9A8A73"
       },
       "provider": "Hulu 日本",
       "size": [

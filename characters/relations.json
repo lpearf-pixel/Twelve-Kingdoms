@@ -1197,5 +1197,16 @@
     "source": "TV 第26集 · Hulu 日本分集简介",
     "url": "https://www.hulu.jp/watch/60740254?sc=1",
     "evidence": "tv_synopsis"
+  },
+  {
+    "subject": "C001",
+    "object": "C002",
+    "subject_name": "中岛阳子",
+    "object_name": "景麒",
+    "relation": "带景麒赴明郭调查和州情况",
+    "period": "TV 第33集",
+    "source": "TV 第33集 · Hulu 日本分集简介",
+    "url": "https://www.hulu.jp/watch/60740282",
+    "evidence": "tv_synopsis"
   }
 ]
