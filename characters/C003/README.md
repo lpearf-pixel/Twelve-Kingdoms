@@ -96,6 +96,10 @@ Apple TV 日本 第 31 集 · AT31-C003　左向侧面。右前景鼠形，近�
 
 U-NEXT 第 29 集 · UN29-C003　鼠形右向斜面。圆耳上缘出画，黑亮眼睛、浅色口鼻、长须和灰蓝胸毛可辨。腹部以下出画。 配图取色 额毛 `#808E8F` [140, 38]
 
+[![U-NEXT 第 10 集 · UN10-C003](https://imgc.nxtv.jp/img/info/eps/00004/ED00004746.png?f=webp&p=W700&q=L)](https://www.video.unext.jp/title/SID0002220)
+
+U-NEXT 第 10 集 · UN10-C003　鼠形仰头。仅补 AT10 的视野。左侧圆耳、胡须、颈前布结和前爪入画，下身与后足出画。 配图取色 颊侧毛 `#726960` [136, 245]
+
 ## 出版图与辅助线索 · 外链可能失效
 
 ![月の影 影の海 头像](https://www.shinchosha.co.jp/12kokuki/img/common/chara/chara_thumb_22.jpg)

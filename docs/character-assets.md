@@ -89,7 +89,7 @@
 |---|---|
 |[![第 17 集](https://is1-ssl.mzstatic.com/image/thumb/Q3dpNC2kSZvbMBAdMrsQkw/340x261KF.TVALC02.webp?color=969085&style=l)](https://tv.apple.com/jp/episode/%E9%A2%A8%E3%81%AE%E6%B5%B7-%E8%BF%B7%E5%AE%AE%E3%81%AE%E5%B2%B8--%E4%B8%89%E7%AB%A0/umc.cmc.4anx44yz8pwp8nf2jbanzoq4o?showId=umc.cmc.2dietkwrdddpedk32ar757bd5)|[![第 18 集](https://is1-ssl.mzstatic.com/image/thumb/jninUW9UaKRoaRLxAgwcIA/340x261KF.TVALC02.webp?color=356B52&style=l)](https://tv.apple.com/jp/episode/%E9%A2%A8%E3%81%AE%E6%B5%B7-%E8%BF%B7%E5%AE%AE%E3%81%AE%E5%B2%B8--%E5%9B%9B%E7%AB%A0/umc.cmc.5khuhsnm2tvtc7fkvay8asqjp?showId=umc.cmc.2dietkwrdddpedk32ar757bd5)|
 
-[93 张分集配图，涉及 25 人、121 条人物标注（含 1 条补充视野）](episode-images.md)。外链配图单列，不计作带时间码截图或三视图验收。
+[94 张独立分集配图，涉及 25 人、125 条人物标注（含 2 张补充视野的 3 条标注）](episode-images.md)。外链配图单列，不计作带时间码截图或三视图验收。
 
 [逐镜看图](stills.md) · [按人物筛选](../data/character-assets.csv) · [取色坐标](../data/character-colors.csv) · [画集查页](model-sheets.md)
 
@@ -295,7 +295,7 @@
 |[**塙麟**](stills.md#塙麟)<br>[第 5 集配图](../characters/C048/)，待截图|人形和兽形<br>优先查第 3、4、5 集|57b 全身、表情与耳饰共5态，《月之影》新潮上257、旧版上249（目录）<br>待补首张可辨认正片图|
 |[**苍猿**](stills.md#苍猿)<br>[已采纳造型](../characters/C049/) · [DVD 封绘](portraits.md#动画-dvd-封绘) · [包装线索](../characters/C049/) · 待截图|面部与体态<br>优先查第 6 集夜谈与第 1、3、4 集|少年39a着彩、39b背面及表情<br>待补首张可辨认正片图|
 |[**班渠**](stills.md#班渠)<br>待截图|兽形<br>优先查第 2、27、33 集|页码待核<br>待补首张可辨认正片图|
-|[**芥瑚**](stills.md#芥瑚)<br>[第 2 集配图](../characters/C051/)，待截图|兽形与面部<br>优先查第 1、2 集|40 · [出版兽形](portraits.md#三幅出版插画)<br>待补首张可辨认正片图|
+|[**芥瑚**](stills.md#芥瑚)<br>[第 2 集配图](../characters/C051/)，待截图|兽形与面部<br>[第2集展开翼和前臂](episode-images.md#渡海与雁国同行)，仍缺翼端与足部|40 · [出版兽形](portraits.md#三幅出版插画)<br>待补首张可辨认正片图|
 |[**重朔**](../characters/C098/)<br>待截图|头面、四肢与整体轮廓<br>第 1 集仅为整页线索|[原案40](portraits.md#重朔与同页妖魔)<br>待补首张可辨正片图与全身正侧背|
 |[**骠骑**](stills.md#骠骑)<br>待截图|头部和兽身轮廓<br>优先查第 1、2、29 集|40 · [出版兽形](portraits.md#三幅出版插画)<br>待补首张可辨认正片图|
 |[**达姐**](stills.md#达姐)<br>[第 3 集配图](../characters/C057/)，待截图|包头巾、深紫领与全身旅装<br>优先查第 3、4 集|旧版月之影上169<br>待补首张可辨认正片图|

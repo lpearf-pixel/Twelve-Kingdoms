@@ -125,7 +125,8 @@ for key, ep, cid, view, phase, digest, part, x, y, rgb, feet, body, supplement i
         previews[cid][-1].update(provider='dアニメストア', size=[208,117],
             supplemental_view=(supplement == '1'))
     elif prefix == 'UN':
-        previews[cid][-1].update(provider='U-NEXT', size=[320,180] if 'p=W320' in image else [1200,675],
+        previews[cid][-1].update(provider='U-NEXT', size=([700,393] if key.split('-')[0] in {'UN02', 'UN10'}
+                  else [320,180] if 'p=W320' in image else [1200,675]),
             supplemental_view=(supplement == '1'))
     elif prefix == 'AT':
         previews[cid][-1].update(provider='Apple TV 日本', size=[340,261],

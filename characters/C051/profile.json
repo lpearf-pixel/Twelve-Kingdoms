@@ -10,7 +10,7 @@
     {
       "id": "crossing02",
       "title": "第2集 · 渡海途中",
-      "note": "只见翎羽与颊纹，缺翼端、下身和时间码。",
+      "note": "DA02 可辨颊纹，UN02 可辨展开的白翼、灰蓝前臂与剑格。仍缺完整翼端、足部和时间码。",
       "frame_ids": []
     }
   ],
@@ -36,7 +36,7 @@
   ],
   "artbook_pages": "40，风之万里下封底，青阳之曲19（仅展目）",
   "turnaround": "未核齐",
-  "missing": "渡海配图缺翼端、下身，待带时间码正片与完整形态",
+  "missing": "渡海配图已见展开翼和前臂，缺完整翼端、足部与带时间码正片",
   "production_ready": false,
   "episode_images": [
     {
@@ -58,6 +58,35 @@
       "size": [
         208,
         117
+      ],
+      "supplemental_view": false
+    },
+    {
+      "id": "UN02-C051",
+      "episode": 2,
+      "time": null,
+      "source": "https://www.video.unext.jp/title/SID0002220",
+      "image": "https://imgc.nxtv.jp/img/info/eps/00004/ED00004738.png?f=webp&p=W700&q=L",
+      "sha256": "517ae337fc3eb0abbb3f95fe95817ab92a37b5116c706ae6f6990e5a772f1764",
+      "view": "左向骑坐",
+      "variant": "crossing02",
+      "notes": "左向骑坐。画右白翼展开，羽片层叠，灰蓝前臂下垂，手靠近金色剑格。画右翼端与足部不全。",
+      "status": "已验图，时间码待核",
+      "date": "2026-12-26",
+      "feet_visible": false,
+      "full_body": false,
+      "preview_sample": {
+        "part": "翼内暗部",
+        "xy": [
+          507,
+          85
+        ],
+        "hex": "#767676"
+      },
+      "provider": "U-NEXT",
+      "size": [
+        700,
+        393
       ],
       "supplemental_view": false
     }

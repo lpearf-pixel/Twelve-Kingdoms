@@ -94,7 +94,7 @@
 |---|---|
 |[![第 17 集](https://is1-ssl.mzstatic.com/image/thumb/Q3dpNC2kSZvbMBAdMrsQkw/340x261KF.TVALC02.webp?color=969085&style=l)](https://tv.apple.com/jp/episode/%E9%A2%A8%E3%81%AE%E6%B5%B7-%E8%BF%B7%E5%AE%AE%E3%81%AE%E5%B2%B8--%E4%B8%89%E7%AB%A0/umc.cmc.4anx44yz8pwp8nf2jbanzoq4o?showId=umc.cmc.2dietkwrdddpedk32ar757bd5)|[![第 18 集](https://is1-ssl.mzstatic.com/image/thumb/jninUW9UaKRoaRLxAgwcIA/340x261KF.TVALC02.webp?color=356B52&style=l)](https://tv.apple.com/jp/episode/%E9%A2%A8%E3%81%AE%E6%B5%B7-%E8%BF%B7%E5%AE%AE%E3%81%AE%E5%B2%B8--%E5%9B%9B%E7%AB%A0/umc.cmc.5khuhsnm2tvtc7fkvay8asqjp?showId=umc.cmc.2dietkwrdddpedk32ar757bd5)|
 
-[93 张分集配图，涉及 25 人、121 条人物标注（含 1 条补充视野）](docs/episode-images.md)。外链配图单列，不计作带时间码截图或三视图验收。
+[芥瑚展开翼与阳子渡海校服](docs/episode-images.md#渡海与雁国同行) · [94 张独立分集配图，涉及 25 人、125 条人物标注（含 2 张补充视野的 3 条标注）](docs/episode-images.md)。外链配图单列，不计作带时间码截图或三视图验收。
 
 |芥瑚与阳子 · 第 2 集|塙麟 · 第 5 集|阳子武装站姿 · 第 36 集|
 |---|---|---|
@@ -136,7 +136,7 @@
 |---|---|---|---|
 |[![东之海神 西之沧海 2](https://cdn.suruga-ya.jp/database/pics_webp/game/128010899.jpg.webp)](https://www.suruga-ya.jp/product/detail/128010899)|[![月之影 影之海 2](https://cdn.suruga-ya.jp/database/pics_webp/game/128007817.jpg.webp)](https://www.suruga-ya.jp/product/detail/128007817)|[![月之影 影之海 3](https://cdn.suruga-ya.jp/pics_webp/boxart_m/128008022m.jpg.webp)](https://www.suruga-ya.jp/kaitori/kaitori_detail/128008022)|[![月之影 影之海 转章](https://cdn.suruga-ya.jp/database/pics_webp/game/128009024.jpg.webp)](https://www.suruga-ya.jp/product/detail/128009024)|
 
-[17 张动画 DVD 封绘与 38 条人物标注（含展目列名）](docs/portraits.md#动画-dvd-封绘) · 出版色，独立于带时间码截图。
+[18 张动画 DVD 封绘与 40 条人物标注（含展目列名）](docs/portraits.md#动画-dvd-封绘) · 出版色，独立于带时间码截图。
 
 ## [人物模型资产总览](docs/character-assets.md)
 

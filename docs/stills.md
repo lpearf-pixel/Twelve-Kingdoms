@@ -36,7 +36,7 @@
 
 第 6 集 · 阳子行旅装与鼠形乐俊。侧面局部，腿脚未入画。
 
-[93 张分集配图，涉及 25 人、121 条人物标注（含 1 条补充视野）](episode-images.md)。外链配图单列，不计作带时间码截图或三视图验收。
+[94 张独立分集配图，涉及 25 人、125 条人物标注（含 2 张补充视野的 3 条标注）](episode-images.md)。外链配图单列，不计作带时间码截图或三视图验收。
 
 [人物模型资产总览](character-assets.md) · [实测取色](../data/character-colors.csv)
 
@@ -61,6 +61,14 @@
 [女官玉叶 · C094](../characters/C094/) · [第 22、24 集](https://www.mau2.com/anime/juunikokuki/casts?page=2)与[第 33、39 集](https://www.mau2.com/anime/juunikokuki/casts?page=3)署名寺内よりえ。[角色条目](https://renote.net/articles/9630/page/2)将其列为阳子即位初期的侍奉者。待查金波宫同框与称呼，尚无正片截图。[R094 待核](design-review.md#女官玉叶待核)。
 
 ### 中岛阳子
+
+[![UN10-C001](https://imgc.nxtv.jp/img/info/eps/00004/ED00004746.png?f=webp&p=W700&q=L)](https://www.video.unext.jp/title/SID0002220)
+
+[UN10-C001](../characters/C001/) · 第 10 集配图，时间码待核。仰拍斜正面。仅补 AT10 的视野。高领、斜带、翻袖和腰间打结的浅色衣层可见，一手搭在白色条纹兽背。画面止于大腿，缺鞋。
+
+[![UN02-C001](https://imgc.nxtv.jp/img/info/eps/00004/ED00004738.png?f=webp&p=W700&q=L)](https://www.video.unext.jp/title/SID0002220)
+
+[UN02-C001](../characters/C001/) · 第 2 集配图，时间码待核。左向侧坐。前方棕红长发，深色水手服、短裙与白袜可见，手扶兽背，鞋出画。坐骑仅见鬃毛和躯干花纹，暂不认定个体。
 
 [![十二国记的世界 · 月之影 影之海篇](https://cdn.suruga-ya.jp/pics_webp/boxart_m/128013444m.jpg.webp)](https://www.suruga-ya.jp/kaitori/kaitori_detail/128013444)
 
@@ -160,6 +168,10 @@ DVD021-C002 · 上部浅金长发人形，脸向画面左侧，颈肩部分被�
 |[![景麒 左前景肩背](../assets/stills/ep01/12-15.jpg)](../assets/stills/ep01/12-15.jpg)|[第 1 集](https://tubitv.com/tv-shows/556865/s01-e01-shadow-of-the-moon-sea-of-the-shadow-pt-1) **12:15** · J0103<br>**左前景肩背**<br>左侧逆光长发、灰紫肩袖与黑色衣身。头脸和脚出画，右侧阳子另见 Y0105。|
 
 ### 乐俊
+
+[![UN10-C003](https://imgc.nxtv.jp/img/info/eps/00004/ED00004746.png?f=webp&p=W700&q=L)](https://www.video.unext.jp/title/SID0002220)
+
+[UN10-C003](../characters/C003/) · 第 10 集配图，时间码待核。鼠形仰头。仅补 AT10 的视野。左侧圆耳、胡须、颈前布结和前爪入画，下身与后足出画。
 
 [![乐俊鼠形](https://www.shinchosha.co.jp/12kokuki/img/log/20120803_1.png)](https://www.shinchosha.co.jp/12kokuki/log/24.html)
 
@@ -1091,6 +1103,10 @@ DVD007-C049 · DVD 封绘，出版色。动画设定画集 7 页，姬路展目 
 待截图，先查第 2、27、33、34、36、37、38 集。
 
 ### 芥瑚
+
+[![UN02-C051](https://imgc.nxtv.jp/img/info/eps/00004/ED00004738.png?f=webp&p=W700&q=L)](https://www.video.unext.jp/title/SID0002220)
+
+[UN02-C051](../characters/C051/) · 第 2 集配图，时间码待核。左向骑坐。画右白翼展开，羽片层叠，灰蓝前臂下垂，手靠近金色剑格。画右翼端与足部不全。
 
 [展目线索 · 新版下卷封底，非正封](portraits.md#尚待验图)，未验图。
 

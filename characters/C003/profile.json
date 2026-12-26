@@ -546,6 +546,35 @@
         180
       ],
       "supplemental_view": false
+    },
+    {
+      "id": "UN10-C003",
+      "episode": 10,
+      "time": null,
+      "source": "https://www.video.unext.jp/title/SID0002220",
+      "image": "https://imgc.nxtv.jp/img/info/eps/00004/ED00004746.png?f=webp&p=W700&q=L",
+      "sha256": "c776366dde1ab082b10da1a85b2caddfa807398aaf5f073027394c855fbd8d13",
+      "view": "鼠形仰头",
+      "variant": "rat",
+      "notes": "鼠形仰头。仅补 AT10 的视野。左侧圆耳、胡须、颈前布结和前爪入画，下身与后足出画。",
+      "status": "已验图，时间码待核",
+      "date": "2026-12-26",
+      "feet_visible": false,
+      "full_body": false,
+      "preview_sample": {
+        "part": "颊侧毛",
+        "xy": [
+          136,
+          245
+        ],
+        "hex": "#726960"
+      },
+      "provider": "U-NEXT",
+      "size": [
+        700,
+        393
+      ],
+      "supplemental_view": true
     }
   ]
 }

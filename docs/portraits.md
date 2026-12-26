@@ -188,7 +188,16 @@ BOOK2R-C003 · 鼠形仰望阳子，圆耳、眼周深浅毛色分界、口鼻�
 |---|---|
 |[![第 17 集](https://is1-ssl.mzstatic.com/image/thumb/Q3dpNC2kSZvbMBAdMrsQkw/340x261KF.TVALC02.webp?color=969085&style=l)](https://tv.apple.com/jp/episode/%E9%A2%A8%E3%81%AE%E6%B5%B7-%E8%BF%B7%E5%AE%AE%E3%81%AE%E5%B2%B8--%E4%B8%89%E7%AB%A0/umc.cmc.4anx44yz8pwp8nf2jbanzoq4o?showId=umc.cmc.2dietkwrdddpedk32ar757bd5)|[![第 18 集](https://is1-ssl.mzstatic.com/image/thumb/jninUW9UaKRoaRLxAgwcIA/340x261KF.TVALC02.webp?color=356B52&style=l)](https://tv.apple.com/jp/episode/%E9%A2%A8%E3%81%AE%E6%B5%B7-%E8%BF%B7%E5%AE%AE%E3%81%AE%E5%B2%B8--%E5%9B%9B%E7%AB%A0/umc.cmc.5khuhsnm2tvtc7fkvay8asqjp?showId=umc.cmc.2dietkwrdddpedk32ar757bd5)|
 
-[93 张分集配图，涉及 25 人、121 条人物标注（含 1 条补充视野）](episode-images.md)。外链配图单列，不计作带时间码截图或三视图验收。
+[94 张独立分集配图，涉及 25 人、125 条人物标注（含 2 张补充视野的 3 条标注）](episode-images.md)。外链配图单列，不计作带时间码截图或三视图验收。
+
+**渡海与雁国同行**
+
+U-NEXT · 2026-12-26 · 第 2 集补展开翼与校服侧坐。第 10 集和 AT10 构图相近，只补视野。均无时间码，不能补平视站姿。取色与文件摘要以本次读取的 700×393 PNG 副本为准，包含左右黑边。坐标从左上角起算，取 5×5 中位数，仅供对照配图光照。
+
+|分集配图|同框人物与遮挡|
+|---|---|
+|[![第 2 集](https://imgc.nxtv.jp/img/info/eps/00004/ED00004738.png?f=webp&p=W700&q=L)](https://www.video.unext.jp/title/SID0002220)|[芥瑚](../characters/C051/) · UN02-C051 · 左向骑坐。画右白翼展开，羽片层叠，灰蓝前臂下垂，手靠近金色剑格。画右翼端与足部不全。<br>[中岛阳子](../characters/C001/) · UN02-C001 · 左向侧坐。前方棕红长发，深色水手服、短裙与白袜可见，手扶兽背，鞋出画。坐骑仅见鬃毛和躯干花纹，暂不认定个体。|
+|[![第 10 集](https://imgc.nxtv.jp/img/info/eps/00004/ED00004746.png?f=webp&p=W700&q=L)](https://www.video.unext.jp/title/SID0002220)|[中岛阳子](../characters/C001/) · UN10-C001 · 仰拍斜正面。仅补 AT10 的视野。高领、斜带、翻袖和腰间打结的浅色衣层可见，一手搭在白色条纹兽背。画面止于大腿，缺鞋。<br>[乐俊](../characters/C003/) · UN10-C003 · 鼠形仰头。仅补 AT10 的视野。左侧圆耳、胡须、颈前布结和前爪入画，下身与后足出画。|
 
 |芥瑚与阳子 · 第 2 集|塙麟 · 第 5 集|阳子武装站姿 · 第 36 集|
 |---|---|---|
@@ -495,7 +504,7 @@ BOOK2R-C003 · 鼠形仰望阳子，圆耳、眼周深浅毛色分界、口鼻�
 
 ## 动画 DVD 封绘
 
-17 张包装缩图，涉及 19 人、38 条分人标注（含仅列名）。按[姬路展目录](https://yamadakawaraban.ninja-web.net/event2025_12himeji_Extra1_TVanimation_TwelveKingdoms_Illustration.pdf)的动画设定画集页码编号。已看商品页封面，未核画集内页。均为出版色，片名或前景常遮挡下身，无正片时间码，不计入三视图。点图查看来源。
+18 张包装缩图，涉及 19 人、40 条分人标注（含仅列名）。按[姬路展目录](https://yamadakawaraban.ninja-web.net/event2025_12himeji_Extra1_TVanimation_TwelveKingdoms_Illustration.pdf)的动画设定画集页码编号。已看商品页封面，未核画集内页。均为出版色，片名或前景常遮挡下身，无正片时间码，不计入三视图。点图查看来源。
 
 |缩略图与出处|可见部位与限制|
 |---|---|
@@ -505,6 +514,7 @@ BOOK2R-C003 · 鼠形仰望阳子，圆耳、眼周深浅毛色分界、口鼻�
 |[![东之海神 西之沧海 2](https://cdn.suruga-ya.jp/database/pics_webp/game/128010899.jpg.webp)](https://www.suruga-ya.jp/product/detail/128010899)<br>东之海神 西之沧海 2 · [展目 292](https://yamadakawaraban.ninja-web.net/event2025_12himeji_Extra1_TVanimation_TwelveKingdoms_Illustration.pdf#page=2)|[斡由](../characters/C036/) · DVD020-C036　背景左向侧脸，长发后束，浅紫衣领，肩部以下被前景遮挡。<br>[尚隆](../characters/C030/) · DVD020-C030　前景向右转头，长黑发、赭色外衣与浅色领缘，露出一侧肩臂。|
 |[![月之影 影之海 2](https://cdn.suruga-ya.jp/database/pics_webp/game/128007817.jpg.webp)](https://www.suruga-ya.jp/product/detail/128007817)<br>月之影 影之海 2 · [展目 190](https://yamadakawaraban.ninja-web.net/event2025_12himeji_Extra1_TVanimation_TwelveKingdoms_Illustration.pdf#page=1)|[苍猿](../characters/C049/) · DVD007-C049　右上大幅低头侧脸，蓝灰发丝与蓝色面部，未见衣摆。<br>[浅野郁也](../characters/C039/) · DVD007-C039　左上低头，深色短发，面部侧转，手靠近刀身。<br>[杉本优香](../characters/C038/) · DVD007-C038　左下低头，深发、浅色上衣，身体被前景遮挡。<br>[中岛阳子](../characters/C001/) · DVD007-C001　右下红发，侧脸朝左，俯身与刀身同框，难辨完整衣层。|
 |[![月之影 影之海 3](https://cdn.suruga-ya.jp/pics_webp/boxart_m/128008022m.jpg.webp)](https://www.suruga-ya.jp/kaitori/kaitori_detail/128008022)<br>月之影 影之海 3 · [展目 191](https://yamadakawaraban.ninja-web.net/event2025_12himeji_Extra1_TVanimation_TwelveKingdoms_Illustration.pdf#page=1)|[中岛阳子](../characters/C001/) · DVD008-C001　行旅中动态持剑，长发后束、长袖、腰间浅色系布与深色长裤。弯腰屈腿，脚部不完整，不能作平视侧身。<br>[乐俊](../characters/C003/) · DVD008-C003　左下鼠形，仰头，颈部有系带，身体局部被标题挡住。|
+|[![月之影 影之海 4](https://cdn.suruga-ya.jp/pics_webp/boxart_m/128008281m.jpg.webp)](https://www.suruga-ya.jp/kaitori/kaitori_detail/128008281)<br>月之影 影之海 4 · [展目 192](https://yamadakawaraban.ninja-web.net/event2025_12himeji_Extra1_TVanimation_TwelveKingdoms_Illustration.pdf#page=1)|[尚隆](../characters/C030/) · DVD009-C030　画左束发，深色宽袍露出红色袖里，手搭在前方兽背，腿部被挡。<br>[六太](../characters/C031/) · DVD009-C031　画右浅发，双臂抬至脑后，白袖、蓝衣和浅色裤腿可见。片名遮住腿部，鞋履不清。|
 |[![月之影 影之海 5](https://cdn.suruga-ya.jp/database/pics_webp/game/128008488.jpg.webp)](https://www.suruga-ya.jp/product/detail/128008488)<br>月之影 影之海 5 · [展目 193](https://yamadakawaraban.ninja-web.net/event2025_12himeji_Extra1_TVanimation_TwelveKingdoms_Illustration.pdf#page=1)|[中岛阳子](../characters/C001/) · DVD002-C001　下方正面红发、白色宽袖和深色束腰，手握剑。不能作初敕朝服。<br>[景麒](../characters/C002/) · DVD002-C002　上方兽形侧头、金鬃与前肢，身体被构图截断。|
 |[![风之海 迷宫之岸 1](https://cdn.suruga-ya.jp/database/pics_webp/game/128008664.jpg.webp)](https://www.suruga-ya.jp/product/detail/128008664)<br>风之海 迷宫之岸 1 · [展目 236](https://yamadakawaraban.ninja-web.net/event2025_12himeji_Extra1_TVanimation_TwelveKingdoms_Illustration.pdf#page=1)|[泰麒](../characters/C021/) · DVD010-C021　幼年仰视，双手交叠，深色外层与白色袖口，腰以下不可辨。<br>[白汕子](../characters/C024/) · DVD010-C024　上方浅色长发、侧脸、环抱的手臂及下方斑纹，兽身不全。|
 |[![风之海 迷宫之岸 2](https://cdn.suruga-ya.jp/database/pics_webp/game/128008837.jpg.webp)](https://www.suruga-ya.jp/product/detail/128008837)<br>风之海 迷宫之岸 2 · [展目 237](https://yamadakawaraban.ninja-web.net/event2025_12himeji_Extra1_TVanimation_TwelveKingdoms_Illustration.pdf#page=1)|[泰麒](../characters/C021/) · DVD011-C021　左下黑发、闭眼，贴近骁宗胸前，身体被手臂遮挡。<br>[骁宗](../characters/C022/) · DVD011-C022　白发后束，侧头下视，宽袖抱住泰麒。不能据封绘确定登极前后。|
