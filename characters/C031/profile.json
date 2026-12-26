@@ -9,8 +9,14 @@
   ],
   "group": "雁国",
   "role": "延麒",
-  "focus": "幼年、常服和麒麟形态",
+  "focus": "蓬莱幼年人形、常服和麒麟形态",
   "variants": [
+    {
+      "id": "horai11",
+      "title": "蓬莱幼年人形 · 第11集",
+      "note": "BC11-C031 短发、破袖与胸前浅带，仅见上身。与同集 DA11 麒麟形、元州时期及天犬ろくた分开。",
+      "frame_ids": []
+    },
     {
       "id": "present",
       "title": "阳子即位后",
@@ -407,7 +413,7 @@
   ],
   "artbook_pages": "36、37，幼年89，DVD 封绘 12，DVD 封绘 19，《东之海神》新潮81页与更夜、219页与骊媚同列，白心121页与骊媚及斡由、209页与骊媚同列（仅展目），《青阳之曲》14页（卷封已核，内页未验），总集篇封绘22（仅列名，位置未核）。《东之海神》第一章，新潮51页、白心43页（仅展目），DVD 封绘 9，蓝光内封125（已看内容物缩图）",
   "turnaround": "未核齐",
-  "missing": "元州额链与常服各缺含鞋正侧背",
+  "missing": "蓬莱幼年仅见上身，缺下装与足部，元州额链与常服各缺含鞋正侧背",
   "production_ready": false,
   "episode_images": [
     {
@@ -511,6 +517,35 @@
       "size": [
         208,
         117
+      ],
+      "supplemental_view": false
+    },
+    {
+      "id": "BC11-C031",
+      "episode": 11,
+      "time": null,
+      "source": "https://www.b-ch.com/titles/3246/011",
+      "image": "https://image2.b-ch.com/ttl2/3246/3246011a.jpg?hh=540&impolicy=fitin&ww=960",
+      "sha256": "6c955f1f844519c6f231c2bf82fd31a906cec644cf8497ff2eeb518c46f33175",
+      "view": "俯拍近正面",
+      "variant": "horai11",
+      "notes": "蓬莱幼年人形，俯拍近正面，低头垂眼。短发两侧贴颊，脸颊和胸前有擦痕，灰褐短衣敞领，肩下袖缘破损，浅带斜过两侧。腰以下及双脚出画。暖光下不定常光色。",
+      "status": "已验配图，原分集页回访跳转，时间码待核",
+      "date": "2026-12-26",
+      "feet_visible": false,
+      "full_body": false,
+      "preview_sample": {
+        "part": "画左破袖",
+        "xy": [
+          370,
+          423
+        ],
+        "hex": "#91887F"
+      },
+      "provider": "Bandai Channel",
+      "size": [
+        960,
+        540
       ],
       "supplemental_view": false
     }

@@ -112,7 +112,7 @@ seen = set()
 for key, ep, cid, view, phase, digest, part, x, y, rgb, feet, body, supplement in read('episode-images'):
     _, who, _, _, notes, source, image, status, date = external[key]
     prefix = key[:2]
-    assert prefix in ('EP', 'DA', 'UN', 'AT', 'HU')
+    assert prefix in ('EP', 'DA', 'UN', 'AT', 'HU', 'BC')
     assert key == f'{prefix}{int(ep):02}-{cid}' and ids[who] == cid and key not in seen
     assert not phase or phase in {v[0] for v in data['variants'][who]}
     seen.add(key)
@@ -127,6 +127,9 @@ for key, ep, cid, view, phase, digest, part, x, y, rgb, feet, body, supplement i
     elif prefix == 'UN':
         previews[cid][-1].update(provider='U-NEXT', size=([700,393] if key.split('-')[0] in {'UN02', 'UN10'}
                   else [320,180] if 'p=W320' in image else [1200,675]),
+            supplemental_view=(supplement == '1'))
+    elif prefix == 'BC':
+        previews[cid][-1].update(provider='Bandai Channel', size=[960,540],
             supplemental_view=(supplement == '1'))
     elif prefix == 'HU':
         previews[cid][-1].update(provider='Hulu 日本', size=[331,186],
@@ -253,7 +256,8 @@ for name, group, alt, role, focus, episodes, *_ in people:
             label = f"{item.get('provider','Tubi')} 第 {item['episode']} 集 · {item['id']}"
             sample = item['preview_sample']
             extra = f" 配图取色 {sample['part']} `{sample['hex']}` {sample['xy']}" if sample else ''
-            md.append(f"[![{label}]({item['image']})]({item['source']})\n\n{label}　{item['notes']}{extra}")
+            target = item['image'] if '原分集页回访跳转' in item['status'] else item['source']
+            md.append(f"[![{label}]({item['image']})]({target})\n\n{label}　{item['notes']}{extra}")
     if cid in designs:
         md.append('## [第三方造型参考](../../docs/design-references.md) · 原稿及官方颜色待核')
         for d in designs[cid]:

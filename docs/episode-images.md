@@ -1,5 +1,15 @@
 # 分集彩色参考
 
+## 六太在蓬莱的幼年人形
+
+|第 11 集 · Bandai Channel|[六太 C031](../characters/C031/) · `horai11`|
+|---|---|
+|[![六太幼年](https://image2.b-ch.com/ttl2/3246/3246011a.jpg?hh=540&impolicy=fitin&ww=960)](https://image2.b-ch.com/ttl2/3246/3246011a.jpg?hh=540&impolicy=fitin&ww=960)|BC11-C031 · 蓬莱幼年人形，俯拍近正面，低头垂眼。短发两侧贴颊，脸颊和胸前有擦痕，灰褐短衣敞领，肩下袖缘破损，浅带斜过两侧。腰以下及双脚出画。暖光下不定常光色。画左破袖 (370, 423) **#91887F**。|
+
+2026-12-26 核看[平台配图](https://image2.b-ch.com/ttl2/3246/3246011a.jpg?hh=540&impolicy=fitin&ww=960)。[原分集页](https://www.b-ch.com/titles/3246/011)回访时转到缺页提示。按读取的 960×540 PNG 左上角起算，保留左右黑边，取 5×5 中位数。时间码待核，配图取色独立于正片色卡。
+
+[第 11 集简介](https://video.unext.jp/episode/SID0002220/ED00004747)说明京都往事，[配音表](https://www.mau2.com/anime/juunikokuki/casts)区分幼少の六太与六太。画面未见父母或女怪，不能判定他此刻是否已知麒麟身份。与同集兽形 DA11-C031 分查。[姬路展目第 312 项](https://yamadakawaraban.ninja-web.net/event2025_12himeji_Extra1_TVanimation_TwelveKingdoms_Illustration.pdf#page=3)列出动画原案第 89 页，原页未验。
+
 ## 蓬山衣领与腰带
 
 Hulu 日本 · 2026-12-26 · 第 15、16 集与 Apple TV 同构图，仅补下缘视野。分集配图时间码待核，331×186 PNG 左上角起算，5×5 中位色只供画面对照，不计入正片色卡。

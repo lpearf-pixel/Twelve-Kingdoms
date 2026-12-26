@@ -122,7 +122,7 @@
 |---|---|
 |[![第 17 集](https://is1-ssl.mzstatic.com/image/thumb/Q3dpNC2kSZvbMBAdMrsQkw/340x261KF.TVALC02.webp?color=969085&style=l)](https://tv.apple.com/jp/episode/%E9%A2%A8%E3%81%AE%E6%B5%B7-%E8%BF%B7%E5%AE%AE%E3%81%AE%E5%B2%B8--%E4%B8%89%E7%AB%A0/umc.cmc.4anx44yz8pwp8nf2jbanzoq4o?showId=umc.cmc.2dietkwrdddpedk32ar757bd5)|[![第 18 集](https://is1-ssl.mzstatic.com/image/thumb/jninUW9UaKRoaRLxAgwcIA/340x261KF.TVALC02.webp?color=356B52&style=l)](https://tv.apple.com/jp/episode/%E9%A2%A8%E3%81%AE%E6%B5%B7-%E8%BF%B7%E5%AE%AE%E3%81%AE%E5%B2%B8--%E5%9B%9B%E7%AB%A0/umc.cmc.5khuhsnm2tvtc7fkvay8asqjp?showId=umc.cmc.2dietkwrdddpedk32ar757bd5)|
 
-[蓬山衣领与腰带](episode-images.md#蓬山衣领与腰带) · [99 张独立分集配图，涉及 25 人、135 条人物标注（含 4 张补充视野的 6 条标注）](episode-images.md)。外链配图单列，不计作带时间码截图或三视图验收。
+[蓬山衣领与腰带](episode-images.md#蓬山衣领与腰带) · [六太在蓬莱的幼年人形](episode-images.md#六太在蓬莱的幼年人形) · [100 张独立分集配图，涉及 25 人、136 条人物标注（含 4 张补充视野的 6 条标注）](episode-images.md)。外链配图单列，不计作带时间码截图或三视图验收。
 
 [逐镜看图](stills.md) · [按人物筛选](../data/character-assets.csv) · [取色坐标](../data/character-colors.csv) · [画集查页](model-sheets.md)
 
@@ -279,7 +279,7 @@
 |人物与参考图|可见特征与版本|画集页码与待补项|
 |---|---|---|
 |[**尚隆**](stills.md#尚隆)<br>[![尚隆](../assets/stills/ep41/21-06.jpg)](stills.md#尚隆)<br>41 集 21:06|蓬莱时期与雁国服装分开<br>右侧红绳束发，白色高领和金色领边|宫中34、35，蓬莱88<br>待补同装全身正侧背核验|
-|[**六太**](stills.md#六太)<br>[![六太](../assets/stills/ep40/04-23.jpg)](stills.md#六太)<br>40 集 04:23|幼年、常服和麒麟形态<br>金发在额前分束，两侧长发垂过肩。视线朝画左上方，嘴微张。深蓝灰领上有白色折线，红褐细绳从下颌斜过领口。头顶和胸以下出画。|36、37，幼年89<br>待补元州额链与常服各自的含鞋正侧背|
+|[**六太**](stills.md#六太)<br>[![六太](../assets/stills/ep40/04-23.jpg)](stills.md#六太)<br>40 集 04:23|蓬莱幼年人形、常服和麒麟形态<br>金发在额前分束，两侧长发垂过肩。视线朝画左上方，嘴微张。深蓝灰领上有白色折线，红褐细绳从下颌斜过领口。头顶和胸以下出画。|36、37，幼年89（仅展目）<br>BC11 缺下装与足部，待补元州额链与常服各自的含鞋正侧背|
 |[**朱衡**](stills.md#朱衡)<br>[![朱衡](../assets/stills/ep41/03-49.jpg)](stills.md#朱衡)<br>41 集 03:49|高冠、白巾及衣摆<br>最左侧后站姿，高冠下白巾垂至肩。紫灰宽袖下露深色衣片，近下摆处有浅绿横边和白褶。椅背遮住部分下摆，鞋形不清。|96a 全身、背面及饰物（AG20c），96b 表情5态（AG20d）（姬路315、302，仅目录）<br>待补同装全身正侧背核验|
 |[**帷湍**](stills.md#帷湍)<br>[![帷湍](../assets/stills/ep41/03-49.jpg)](stills.md#帷湍)<br>41 集 03:49|低冠、垂绳和胡须<br>中间向右站立，灰紫袖下露深色衣片，浅绿层沿前缘下垂，在白褶上方形成横边。衣摆遮足，右下深色小块不足以确定鞋型。|93a 全身、背面，93b 表情5态（姬路314、299，仅目录）<br>待补同装全身正侧背核验|
 |[**成笙**](stills.md#成笙)<br>[![成笙](../assets/stills/ep41/03-49.jpg)](stills.md#成笙)<br>41 集 03:49|披肩、铠甲和护腿<br>右侧抱臂，头转向画左。赭黄披肩下是深蓝灰护甲，腰下深色衣片呈梯形，下接灰绿分片与浅色横带。双腿分立，护腿与靴均在画内。远景只能核轮廓。灰绿分片下的浅色横带在正中向下折，两侧高于中央。取色避开分片及靴面。|94a 全身、背面，94b 表情4态（姬路306、300，仅目录）<br>待补近距离侧面与背面|
