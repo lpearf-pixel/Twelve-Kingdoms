@@ -128,7 +128,7 @@ AC14532 · 近正面 · 见鞋　人形，浅色长发，黑衣宽袖，裤脚�
 
 ![BOX1 外盒 发行方包装缩图](https://www.nbcuni.co.jp/rondorobe/anime/blu-ray/12kokuki/images/jacket1.png)
 
-[BX1-C002 BOX1 外盒 · 发行方包装缩图](https://www.nbcuni.co.jp/rondorobe/anime/blu-ray/12kokuki/)　第114页展目列名。商品图仅展示盒面与书脊，未确认每位角色的位置。 · [已核商品图，人物依展目](https://www.nbcuni.co.jp/rondorobe/anime/blu-ray/12kokuki/images/jacket1.png)
+[BX1-C002 BOX1 外盒 · 发行方包装缩图](https://www.nbcuni.co.jp/rondorobe/anime/blu-ray/12kokuki/)　第114页，姬路展目326。展目列名，发行方正面缩图未能辨认该人物的位置。 · [仅展目列名，缩图未定位](https://www.nbcuni.co.jp/rondorobe/anime/blu-ray/12kokuki/images/jacket1.png)
 
 ![BOX2 外盒 发行方包装缩图](https://www.nbcuni.co.jp/rondorobe/anime/blu-ray/12kokuki/images/jacket2.png)
 

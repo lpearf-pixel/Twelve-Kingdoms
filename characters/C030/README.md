@@ -4,7 +4,7 @@
 
 延王，小松尚隆　｜　雁国　｜　检索名 延王尚隆、尚隆、小松尚隆
 
-**3 张电视画面**　蓬莱时期与雁国服装分开。画集查页 宫中34、35，蓬莱88，DVD 封绘 20，《青阳之曲》14页（卷封已核，内页未验），总集篇封绘22（仅列名，位置未核）。《东之海神》第一章，新潮51页、白心43页（仅展目），DVD 封绘 9。待补 同装全身正侧背核验。
+**3 张电视画面**　蓬莱时期与雁国服装分开。画集查页 宫中34、35，蓬莱88，DVD 封绘 20，《青阳之曲》14页（卷封已核，内页未验），总集篇封绘22（仅列名，位置未核）。《东之海神》第一章，新潮51页、白心43页（仅展目），DVD 封绘 9，蓝光内封125（已看内容物缩图）。待补 同装全身正侧背核验。
 
 ![第 41 集 21:06 · 偏正面](../../assets/stills/ep41/21-06.jpg)
 
@@ -23,6 +23,8 @@
 **第45集配图 · 白色高翻领** `highcollar45`　EP45-C030 蓝衣金边，脚部出画。时间码待核，与瀑布旁浅色领巾分查。　暂无已归类镜头
 
 **出版 · 月之影 DVD 第4卷** `dvd009`　仅封绘，出版色。画左束发，深色宽袍露出红色袖里，手搭在前方兽背，腿部被挡。　暂无已归类镜头
+
+**出版参考 · 蓝光第四盒内封** `box4_inner`　画集第125页对应姬路展目337。右页靠右的人物披分层甲片，肩甲外扩，腰侧有佩刀，腿部分立。足端细节不清，不能据此定靴形或套用雁国朝服。　暂无已归类镜头
 
 ## 人物关系与发生时点
 
@@ -94,7 +96,7 @@ AC14547 · 正面 · 遮足　深青王服，金色领缘和浅色褶摆，手�
 
 ![BOX4 外盒 发行方包装缩图](https://www.nbcuni.co.jp/rondorobe/anime/blu-ray/12kokuki/images/jacket4.png)
 
-[BX4-C030 BOX4 外盒 · 发行方包装缩图](https://www.nbcuni.co.jp/rondorobe/anime/blu-ray/12kokuki/)　第126页展目列名。可见部分群像，不能从此缩图确认斡由位置。 · [已核商品图，人物依展目](https://www.nbcuni.co.jp/rondorobe/anime/blu-ray/12kokuki/images/jacket4.png)
+[BX4-C030 BOX4 外盒 · 发行方包装缩图](https://www.nbcuni.co.jp/rondorobe/anime/blu-ray/12kokuki/)　第126页，姬路展目336。中间高束发，蓝色宽袖带金色纹样，腰间系带，下摆出画。 · [已看外盒正面，出版色](https://www.nbcuni.co.jp/rondorobe/anime/blu-ray/12kokuki/images/jacket4.png)
 
 ![东之海神 西之沧海 2 DVD 封绘](https://cdn.suruga-ya.jp/database/pics_webp/game/128010899.jpg.webp)
 
@@ -111,6 +113,10 @@ AC14547 · 正面 · 遮足　深青王服，金色领缘和浅色褶摆，手�
 ![月之影 影之海 4 DVD 封绘](https://cdn.suruga-ya.jp/pics_webp/boxart_m/128008281m.jpg.webp)
 
 [DVD009-C030 月之影 影之海 4 · DVD 封绘](https://www.suruga-ya.jp/kaitori/kaitori_detail/128008281)　动画设定画集 9 页，姬路展目 192。画左束发，深色宽袍露出红色袖里，手搭在前方兽背，腿部被挡。 · [出版色，已看包装缩图，非正片](https://cdn.suruga-ya.jp/pics_webp/boxart_m/128008281m.jpg.webp)
+
+![BOX4 盒内总览 发行方包装缩图](https://www.nbcuni.co.jp/rondorobe/anime/blu-ray/12kokuki/images/tokutenBox4.png)
+
+[BX4I-C030 BOX4 盒内总览 · 发行方包装缩图](https://www.nbcuni.co.jp/rondorobe/anime/blu-ray/12kokuki/)　画集第125页对应姬路展目337。右页靠右的人物披分层甲片，肩甲外扩，腰侧有佩刀，腿部分立。足端细节不清，不能据此定靴形或套用雁国朝服。 · [已看包装缩图，出版色，画集内页未核](https://www.nbcuni.co.jp/rondorobe/anime/blu-ray/12kokuki/images/tokutenBox4.png)
 
 ![东之海神 西之沧海 卷封](https://www.shinchosha.co.jp/12kokuki/img/common/book/124055/pc_book.png)
 

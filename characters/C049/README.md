@@ -12,6 +12,8 @@
 
 **蓝衣形态** `blue`　蓝灰乱发、蓝衣、白束带与赤足。其他形态另核。　暂无已归类镜头
 
+**出版参考 · 系列宣传图** `promo_da`　阳子头顶后方，灰蓝尖发向上竖起，双耳向外，眉压低。下脸和身体被前景遮住，不能核实蓝衣与手足。　暂无已归类镜头
+
 ## 人物关系与发生时点
 
 - [苍猿](../C049/) → [中岛阳子](../C001/)　以再次遭背叛的说法动摇阳子 · TV 第6集，阳子在乐俊处醒来后的夜里。这是苍猿的说辞，不能据此认定乐俊背叛她。　[TV 第6集 · MyVideo 分集简介](https://www.myvideo.net.tw/details/0/328617)
@@ -26,10 +28,14 @@ AC14523 · 正面 · 裸足 · 项目已采纳（blue）　蓝灰乱发，蓝衣
 
 ![BOX1 外盒 发行方包装缩图](https://www.nbcuni.co.jp/rondorobe/anime/blu-ray/12kokuki/images/jacket1.png)
 
-[BX1-C049 BOX1 外盒 · 发行方包装缩图](https://www.nbcuni.co.jp/rondorobe/anime/blu-ray/12kokuki/)　第114页展目列名。商品图仅展示盒面与书脊，未确认每位角色的位置。 · [已核商品图，人物依展目](https://www.nbcuni.co.jp/rondorobe/anime/blu-ray/12kokuki/images/jacket1.png)
+[BX1-C049 BOX1 外盒 · 发行方包装缩图](https://www.nbcuni.co.jp/rondorobe/anime/blu-ray/12kokuki/)　第114页，姬路展目326。展目列名，发行方正面缩图未能辨认该人物的位置。 · [仅展目列名，缩图未定位](https://www.nbcuni.co.jp/rondorobe/anime/blu-ray/12kokuki/images/jacket1.png)
 
 ![月之影 影之海 2 DVD 封绘](https://cdn.suruga-ya.jp/database/pics_webp/game/128007817.jpg.webp)
 
 [DVD007-C049 月之影 影之海 2 · DVD 封绘](https://www.suruga-ya.jp/product/detail/128007817)　动画设定画集 7 页，姬路展目 190。右上大幅低头侧脸，蓝灰发丝与蓝色面部，未见衣摆。未见完整双鞋或四足。 · [出版色，已看包装缩图，非正片](https://cdn.suruga-ya.jp/database/pics_webp/game/128007817.jpg.webp)
+
+![dアニメストア 平台宣传图](https://cs1.animestore.docomo.ne.jp/anime/1/12/96/dYyHew/11296_1_1.png?1747876897035=)
+
+[PROMO1-C049 dアニメストア · 平台宣传图](https://animestore.docomo.ne.jp/animestore/ci_pc?partId=11296043&workId=11296)　阳子头顶后方，灰蓝尖发向上竖起，双耳向外，眉压低。下脸和身体被前景遮住，不能核实蓝衣与手足。 · [已看平台宣传图，非分集画面](https://cs1.animestore.docomo.ne.jp/anime/1/12/96/dYyHew/11296_1_1.png?1747876897035=)
 
 候选集号　1 3 4 5 6 7 12 14 23 30

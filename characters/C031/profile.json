@@ -68,6 +68,12 @@
       "title": "出版 · 月之影 DVD 第4卷",
       "note": "仅封绘，出版色。画右浅发，双臂抬至脑后，白袖、蓝衣和浅色裤腿可见。片名遮住腿部，鞋履不清。",
       "frame_ids": []
+    },
+    {
+      "id": "box4_inner",
+      "title": "出版参考 · 蓝光第四盒内封",
+      "note": "画集第125页对应姬路展目337。右页靠左，浅色长发、蓝色衣层，坐在木舟中，下身被船舷遮挡。与第42集额链造型分开。",
+      "frame_ids": []
     }
   ],
   "frames": [
@@ -170,11 +176,11 @@
       "id": "BX4-C031",
       "work": "BOX4 外盒",
       "type": "发行方包装缩图",
-      "notes": "第126页展目列名。可见部分群像，不能从此缩图确认斡由位置。",
+      "notes": "第126页，姬路展目336。右前金发，浅色外衣敞领，手托面颊，胸下出画。",
       "source": "https://www.nbcuni.co.jp/rondorobe/anime/blu-ray/12kokuki/",
       "image": "https://www.nbcuni.co.jp/rondorobe/anime/blu-ray/12kokuki/images/jacket4.png",
-      "status": "已核商品图，人物依展目",
-      "date": "2026-12-19"
+      "status": "已看外盒正面，出版色",
+      "date": "2026-12-26"
     },
     {
       "id": "DVD012-C031",
@@ -230,6 +236,17 @@
       "status": "出版色，已看包装缩图，非正片",
       "date": "2026-12-26",
       "variant": "dvd009"
+    },
+    {
+      "id": "BX4I-C031",
+      "work": "BOX4 盒内总览",
+      "type": "发行方包装缩图",
+      "notes": "画集第125页对应姬路展目337。右页靠左，浅色长发、蓝色衣层，坐在木舟中，下身被船舷遮挡。与第42集额链造型分开。",
+      "source": "https://www.nbcuni.co.jp/rondorobe/anime/blu-ray/12kokuki/",
+      "image": "https://www.nbcuni.co.jp/rondorobe/anime/blu-ray/12kokuki/images/tokutenBox4.png",
+      "status": "已看包装缩图，出版色，画集内页未核",
+      "date": "2026-12-26",
+      "variant": "box4_inner"
     },
     {
       "id": "BOOK4",
@@ -379,7 +396,7 @@
     44,
     45
   ],
-  "artbook_pages": "36、37，幼年89，DVD 封绘 12，DVD 封绘 19，《东之海神》新潮81页与更夜、219页与骊媚同列，白心121页与骊媚及斡由、209页与骊媚同列（仅展目），《青阳之曲》14页（卷封已核，内页未验），总集篇封绘22（仅列名，位置未核）。《东之海神》第一章，新潮51页、白心43页（仅展目），DVD 封绘 9",
+  "artbook_pages": "36、37，幼年89，DVD 封绘 12，DVD 封绘 19，《东之海神》新潮81页与更夜、219页与骊媚同列，白心121页与骊媚及斡由、209页与骊媚同列（仅展目），《青阳之曲》14页（卷封已核，内页未验），总集篇封绘22（仅列名，位置未核）。《东之海神》第一章，新潮51页、白心43页（仅展目），DVD 封绘 9，蓝光内封125（已看内容物缩图）",
   "turnaround": "未核齐",
   "missing": "元州额链与常服各缺含鞋正侧背",
   "production_ready": false,

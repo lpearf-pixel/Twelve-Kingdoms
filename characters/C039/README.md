@@ -16,6 +16,8 @@
 
 **第28集 · 额带与围巾** `headband`　与蓬莱校服分开，低照度近景不能判断下装。　暂无已归类镜头
 
+**出版参考 · 系列宣传图** `promo_da`　右下深色短发，脸转向画左，白衬衣配绿色领带，外套敞开。腰以下被遮，鞋不可见。　暂无已归类镜头
+
 ## 人物关系与发生时点
 
 - [浅野郁也](../C039/) → [中岛阳子](../C001/)　同学，被卷入渡海 · 电视版第2集　[TV 限定 · Tubi](https://tubitv.com/tv-shows/556866/s01-e02-shadow-of-the-moon-sea-of-the-shadow-pt-2)
@@ -42,10 +44,14 @@ AC14528 · 正面 · 见鞋　蓬莱西式制服，领带与浅色鞋底可辨�
 
 ![BOX1 外盒 发行方包装缩图](https://www.nbcuni.co.jp/rondorobe/anime/blu-ray/12kokuki/images/jacket1.png)
 
-[BX1-C039 BOX1 外盒 · 发行方包装缩图](https://www.nbcuni.co.jp/rondorobe/anime/blu-ray/12kokuki/)　第114页展目列名。商品图仅展示盒面与书脊，未确认每位角色的位置。 · [已核商品图，人物依展目](https://www.nbcuni.co.jp/rondorobe/anime/blu-ray/12kokuki/images/jacket1.png)
+[BX1-C039 BOX1 外盒 · 发行方包装缩图](https://www.nbcuni.co.jp/rondorobe/anime/blu-ray/12kokuki/)　第114页，姬路展目326。左下短发，身穿灰色外套，肩侧有深色带子。下身出画。 · [已看外盒正面，出版色](https://www.nbcuni.co.jp/rondorobe/anime/blu-ray/12kokuki/images/jacket1.png)
 
 ![月之影 影之海 2 DVD 封绘](https://cdn.suruga-ya.jp/database/pics_webp/game/128007817.jpg.webp)
 
 [DVD007-C039 月之影 影之海 2 · DVD 封绘](https://www.suruga-ya.jp/product/detail/128007817)　动画设定画集 7 页，姬路展目 190。左上低头，深色短发，面部侧转，手靠近刀身。未见完整双鞋或四足。 · [出版色，已看包装缩图，非正片](https://cdn.suruga-ya.jp/database/pics_webp/game/128007817.jpg.webp)
+
+![dアニメストア 平台宣传图](https://cs1.animestore.docomo.ne.jp/anime/1/12/96/dYyHew/11296_1_1.png?1747876897035=)
+
+[PROMO1-C039 dアニメストア · 平台宣传图](https://animestore.docomo.ne.jp/animestore/ci_pc?partId=11296043&workId=11296)　右下深色短发，脸转向画左，白衬衣配绿色领带，外套敞开。腰以下被遮，鞋不可见。 · [已看平台宣传图，非分集画面](https://cs1.animestore.docomo.ne.jp/anime/1/12/96/dYyHew/11296_1_1.png?1747876897035=)
 
 候选集号　1 2 3 4 5 14 27 28 29 30 31 32 33 34 35 36 37 38

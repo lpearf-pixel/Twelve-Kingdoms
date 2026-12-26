@@ -58,7 +58,7 @@ R036 · RENOTE 第8页，标注来自 12kingdoms.fandom.com · 未采纳，集�
 
 ![BOX4 外盒 发行方包装缩图](https://www.nbcuni.co.jp/rondorobe/anime/blu-ray/12kokuki/images/jacket4.png)
 
-[BX4-C036 BOX4 外盒 · 发行方包装缩图](https://www.nbcuni.co.jp/rondorobe/anime/blu-ray/12kokuki/)　第126页展目列名。可见部分群像，不能从此缩图确认斡由位置。 · [已核商品图，人物依展目](https://www.nbcuni.co.jp/rondorobe/anime/blu-ray/12kokuki/images/jacket4.png)
+[BX4-C036 BOX4 外盒 · 发行方包装缩图](https://www.nbcuni.co.jp/rondorobe/anime/blu-ray/12kokuki/)　第126页，姬路展目336。展目列名，发行方正面缩图未能辨认该人物的位置。 · [仅展目列名，缩图未定位](https://www.nbcuni.co.jp/rondorobe/anime/blu-ray/12kokuki/images/jacket4.png)
 
 ![东之海神 西之沧海 2 DVD 封绘](https://cdn.suruga-ya.jp/database/pics_webp/game/128010899.jpg.webp)
 

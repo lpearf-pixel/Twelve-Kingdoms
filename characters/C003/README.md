@@ -16,6 +16,8 @@
 
 **人形** `human`　玄英宫随阳子入座，桌沿遮腰、脚出画。不可据坐姿推算身高。　L4001
 
+**出版参考 · 系列宣传图** `promo_da`　画右鼠形侧脸，圆耳、黑眼、浅色口鼻和细须可见。前爪局部露出，后足被遮。　暂无已归类镜头
+
 ## 人物关系与发生时点
 
 - [乐俊](../C003/) → [中岛阳子](../C001/)　救助并同行 · 巧国遇险后　[月之影 影之海](https://www.shinchosha.co.jp/12kokuki/series/2.html)
@@ -108,11 +110,11 @@ U-NEXT 第 10 集 · UN10-C003　鼠形仰头。仅补 AT10 的视野。左侧�
 
 ![BOX1 外盒 发行方包装缩图](https://www.nbcuni.co.jp/rondorobe/anime/blu-ray/12kokuki/images/jacket1.png)
 
-[BX1-C003 BOX1 外盒 · 发行方包装缩图](https://www.nbcuni.co.jp/rondorobe/anime/blu-ray/12kokuki/)　第114页展目列名。商品图仅展示盒面与书脊，未确认每位角色的位置。 · [已核商品图，人物依展目](https://www.nbcuni.co.jp/rondorobe/anime/blu-ray/12kokuki/images/jacket1.png)
+[BX1-C003 BOX1 外盒 · 发行方包装缩图](https://www.nbcuni.co.jp/rondorobe/anime/blu-ray/12kokuki/)　第114页，姬路展目326。展目列名，发行方正面缩图未能辨认该人物的位置。 · [仅展目列名，缩图未定位](https://www.nbcuni.co.jp/rondorobe/anime/blu-ray/12kokuki/images/jacket1.png)
 
 ![BOX4 外盒 发行方包装缩图](https://www.nbcuni.co.jp/rondorobe/anime/blu-ray/12kokuki/images/jacket4.png)
 
-[BX4-C003 BOX4 外盒 · 发行方包装缩图](https://www.nbcuni.co.jp/rondorobe/anime/blu-ray/12kokuki/)　第126页展目列名。可见部分群像，不能从此缩图确认斡由位置。 · [已核商品图，人物依展目](https://www.nbcuni.co.jp/rondorobe/anime/blu-ray/12kokuki/images/jacket4.png)
+[BX4-C003 BOX4 外盒 · 发行方包装缩图](https://www.nbcuni.co.jp/rondorobe/anime/blu-ray/12kokuki/)　第126页，姬路展目336。展目列名，发行方正面缩图未能辨认该人物的位置。 · [仅展目列名，缩图未定位](https://www.nbcuni.co.jp/rondorobe/anime/blu-ray/12kokuki/images/jacket4.png)
 
 ![月之影 影之海 3 DVD 封绘](https://cdn.suruga-ya.jp/pics_webp/boxart_m/128008022m.jpg.webp)
 
@@ -121,5 +123,9 @@ U-NEXT 第 10 集 · UN10-C003　鼠形仰头。仅补 AT10 的视野。左侧�
 ![月の影 影の海 黑白插画局部](https://www.shinchosha.co.jp/12kokuki/img/log/20120803_1.png)
 
 [BOOK2R-C003 月の影 影の海 · 黑白插画局部](https://www.shinchosha.co.jp/12kokuki/log/24.html)　鼠形仰望阳子，圆耳、眼周深浅毛色分界、口鼻及长须可见。仅核公开上半图，未见完整足爪。 · [出版社公开局部，书页与颜色待核](https://www.shinchosha.co.jp/12kokuki/img/log/20120803_1.png)
+
+![dアニメストア 平台宣传图](https://cs1.animestore.docomo.ne.jp/anime/1/12/96/dYyHew/11296_1_1.png?1747876897035=)
+
+[PROMO1-C003 dアニメストア · 平台宣传图](https://animestore.docomo.ne.jp/animestore/ci_pc?partId=11296043&workId=11296)　画右鼠形侧脸，圆耳、黑眼、浅色口鼻和细须可见。前爪局部露出，后足被遮。 · [已看平台宣传图，非分集画面](https://cs1.animestore.docomo.ne.jp/anime/1/12/96/dYyHew/11296_1_1.png?1747876897035=)
 
 候选集号　6 7 9 10 12 13 14 22 24 28 29 30 31 32 39 40 41 42 43 45

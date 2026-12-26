@@ -529,6 +529,31 @@ U-NEXT · 2026-12-26 · 第 2 集补展开翼与校服侧坐。第 10 集和 AT1
 |[![风之万里 黎明之空 6](https://cdn.suruga-ya.jp/database/pics_webp/game/128010221.jpg.webp)](https://www.suruga-ya.jp/product/detail/128010221)<br>风之万里 黎明之空 6 · [展目 258](https://yamadakawaraban.ninja-web.net/event2025_12himeji_Extra1_TVanimation_TwelveKingdoms_Illustration.pdf#page=2)|[中岛阳子](../characters/C001/) · DVD018-C001　上方高束发，侧脸朝右，肩甲与护臂可辨，俯身骑乘。不可作初敕或冠服。<br>[景麒](../characters/C002/) · DVD018-C002　下方麒麟形，向右低头，浅色长鬃，后躯和四足未完整入画。|
 |[![东之海神 西之沧海 1](https://cdn.suruga-ya.jp/pics_webp/boxart_m/128010747m.jpg.webp)](https://www.suruga-ya.jp/kaitori/kaitori_detail/128010747)<br>东之海神 西之沧海 1 · [展目 291](https://yamadakawaraban.ninja-web.net/event2025_12himeji_Extra1_TVanimation_TwelveKingdoms_Illustration.pdf#page=2)|[六太](../characters/C031/) · DVD019-C031　右上金发少年侧向俯视，披红布，屈膝坐姿，脚被衣褶遮挡。<br>[更夜](../characters/C035/) · DVD019-C035　左下短发幼年，白色上衣与深色下装，屈腿，足部与天犬重叠。<br>[天犬](../characters/C052/) · DVD019-C052　下方蜷卧，长喙朝左，紫红色斑纹，四足不全。|
 
+## 系列宣传图
+
+[![系列宣传图](https://cs1.animestore.docomo.ne.jp/anime/1/12/96/dYyHew/11296_1_1.png?1747876897035=)](https://animestore.docomo.ne.jp/animestore/ci_pc?partId=11296043&workId=11296)
+
+[d 动画商城](https://animestore.docomo.ne.jp/animestore/ci_pc?partId=11296043&workId=11296)在第 43 集页面展示的系列图。画面右半为片名，人物集中在左半。以下按人物区内的位置描述。图中人物不一定同时出场，未据此增加候选集号或关系。
+
+|人物|图号|可见范围与限制|
+|---|---|---|
+|[中岛阳子](../characters/C001/)|PROMO1-C001|前景红发，正面屈膝，双手叠握竖剑。深色衣裙边缘破损，画右小腿露出白袜与黑鞋，另一脚被遮。不可还原校服站姿或行旅装。|
+|[苍猿](../characters/C049/)|PROMO1-C049|阳子头顶后方，灰蓝尖发向上竖起，双耳向外，眉压低。下脸和身体被前景遮住，不能核实蓝衣与手足。|
+|[乐俊](../characters/C003/)|PROMO1-C003|画右鼠形侧脸，圆耳、黑眼、浅色口鼻和细须可见。前爪局部露出，后足被遮。|
+|[杉本优香](../characters/C038/)|PROMO1-C038|左下短发，头转向画左，白色领线沿深色肩背延伸。胸以下被遮，鞋不可见。|
+|[浅野郁也](../characters/C039/)|PROMO1-C039|右下深色短发，脸转向画左，白衬衣配绿色领带，外套敞开。腰以下被遮，鞋不可见。|
+
+## 蓝光第四盒内封
+
+[![蓝光第四盒内封](https://www.nbcuni.co.jp/rondorobe/anime/blu-ray/12kokuki/images/tokutenBox4.png)](https://www.nbcuni.co.jp/rondorobe/anime/blu-ray/12kokuki/)
+
+[姬路展目 337](https://yamadakawaraban.ninja-web.net/event2025_12himeji_Extra1_TVanimation_TwelveKingdoms_Illustration.pdf#page=3)列小松尚隆与六太。只看右侧翻开的内封，左侧立盒另见第 126 页。已看发行方总览，尚未核到画集内页。
+
+|人物|图号|可见范围与限制|
+|---|---|---|
+|[尚隆](../characters/C030/)|BX4I-C030|画集第125页对应姬路展目337。右页靠右的人物披分层甲片，肩甲外扩，腰侧有佩刀，腿部分立。足端细节不清，不能据此定靴形或套用雁国朝服。|
+|[六太](../characters/C031/)|BX4I-C031|画集第125页对应姬路展目337。右页靠左，浅色长发、蓝色衣层，坐在木舟中，下身被船舷遮挡。与第42集额链造型分开。|
+
 ## 蓝光包装参考
 
 [发行方商品页](https://www.nbcuni.co.jp/rondorobe/anime/blu-ray/12kokuki/) · [大阪展插画表](https://yamadakawaraban.ninja-web.net/TVanimationTwelveKingdomsIllustrationList_osaka20240502.pdf)。以下图片直接引用发行方缩图。展目记录完整插画的角色，缩图只展示部分画面，暂不作为个人正片或标准色。
@@ -536,7 +561,7 @@ U-NEXT · 2026-12-26 · 第 2 集补展开翼与校服侧坐。第 10 集和 AT1
 |第一盒 · 第114页|第二盒 · 第118页|第三盒 · 第122页|第四盒 · 第126页|
 |---|---|---|---|
 |![第一盒](https://www.nbcuni.co.jp/rondorobe/anime/blu-ray/12kokuki/images/jacket1.png)|![第二盒](https://www.nbcuni.co.jp/rondorobe/anime/blu-ray/12kokuki/images/jacket2.png)|![第三盒](https://www.nbcuni.co.jp/rondorobe/anime/blu-ray/12kokuki/images/jacket3.png)|![第四盒](https://www.nbcuni.co.jp/rondorobe/anime/blu-ray/12kokuki/images/jacket4.png)|
-|苍猿位置待核|幼年泰麒|红发阳子|斡由位置待核|
+|上方阳子，左下浅野，右前杉本。苍猿、景麒、乐俊仅列名|幼年泰麒|红发阳子|中间尚隆，右前六太。斡由、更夜、阳子、乐俊仅列名|
 
 [![第二盒内容物](https://nbcuni.co.jp/rondorobe/anime/blu-ray/12kokuki/images/tokutenBox2.png)](https://nbcuni.co.jp/rondorobe/anime/blu-ray/12kokuki/)
 
@@ -544,7 +569,7 @@ U-NEXT · 2026-12-26 · 第 2 集补展开翼与校服侧坐。第 10 集和 AT1
 
 ![第三盒内容物](https://www.nbcuni.co.jp/rondorobe/anime/blu-ray/12kokuki/images/tokutenBox3.png)
 
-第三盒内包装另查 121 页的供王与供麒、124 页的采王与采麟。总览不能分辨鞋底或后腰结构。
+第三盒内包装按[姬路展目](https://yamadakawaraban.ninja-web.net/event2025_12himeji_Extra1_TVanimation_TwelveKingdoms_Illustration.pdf#page=3)分查，335 对应第 121 页供王与供麒，334 对应第 124 页采王与采麟。总览不能分辨鞋底或后腰结构。
 
 ## 同框辨认
 

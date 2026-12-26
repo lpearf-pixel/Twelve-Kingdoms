@@ -86,7 +86,7 @@ AC14534 · 近正面 · 见鞋　青年束发，浅蓝长衣与深腰带，单�
 
 ![BOX4 外盒 发行方包装缩图](https://www.nbcuni.co.jp/rondorobe/anime/blu-ray/12kokuki/images/jacket4.png)
 
-[BX4-C035 BOX4 外盒 · 发行方包装缩图](https://www.nbcuni.co.jp/rondorobe/anime/blu-ray/12kokuki/)　第126页展目列名。可见部分群像，不能从此缩图确认斡由位置。 · [已核商品图，人物依展目](https://www.nbcuni.co.jp/rondorobe/anime/blu-ray/12kokuki/images/jacket4.png)
+[BX4-C035 BOX4 外盒 · 发行方包装缩图](https://www.nbcuni.co.jp/rondorobe/anime/blu-ray/12kokuki/)　第126页，姬路展目336。展目列名，发行方正面缩图未能辨认该人物的位置。 · [仅展目列名，缩图未定位](https://www.nbcuni.co.jp/rondorobe/anime/blu-ray/12kokuki/images/jacket4.png)
 
 ![东之海神 西之沧海 1 DVD 封绘](https://cdn.suruga-ya.jp/pics_webp/boxart_m/128010747m.jpg.webp)
 

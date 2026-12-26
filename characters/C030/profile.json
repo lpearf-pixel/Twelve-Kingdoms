@@ -50,6 +50,12 @@
       "title": "出版 · 月之影 DVD 第4卷",
       "note": "仅封绘，出版色。画左束发，深色宽袍露出红色袖里，手搭在前方兽背，腿部被挡。",
       "frame_ids": []
+    },
+    {
+      "id": "box4_inner",
+      "title": "出版参考 · 蓝光第四盒内封",
+      "note": "画集第125页对应姬路展目337。右页靠右的人物披分层甲片，肩甲外扩，腰侧有佩刀，腿部分立。足端细节不清，不能据此定靴形或套用雁国朝服。",
+      "frame_ids": []
     }
   ],
   "frames": [
@@ -170,11 +176,11 @@
       "id": "BX4-C030",
       "work": "BOX4 外盒",
       "type": "发行方包装缩图",
-      "notes": "第126页展目列名。可见部分群像，不能从此缩图确认斡由位置。",
+      "notes": "第126页，姬路展目336。中间高束发，蓝色宽袖带金色纹样，腰间系带，下摆出画。",
       "source": "https://www.nbcuni.co.jp/rondorobe/anime/blu-ray/12kokuki/",
       "image": "https://www.nbcuni.co.jp/rondorobe/anime/blu-ray/12kokuki/images/jacket4.png",
-      "status": "已核商品图，人物依展目",
-      "date": "2026-12-19"
+      "status": "已看外盒正面，出版色",
+      "date": "2026-12-26"
     },
     {
       "id": "DVD020-C030",
@@ -220,6 +226,17 @@
       "status": "出版色，已看包装缩图，非正片",
       "date": "2026-12-26",
       "variant": "dvd009"
+    },
+    {
+      "id": "BX4I-C030",
+      "work": "BOX4 盒内总览",
+      "type": "发行方包装缩图",
+      "notes": "画集第125页对应姬路展目337。右页靠右的人物披分层甲片，肩甲外扩，腰侧有佩刀，腿部分立。足端细节不清，不能据此定靴形或套用雁国朝服。",
+      "source": "https://www.nbcuni.co.jp/rondorobe/anime/blu-ray/12kokuki/",
+      "image": "https://www.nbcuni.co.jp/rondorobe/anime/blu-ray/12kokuki/images/tokutenBox4.png",
+      "status": "已看包装缩图，出版色，画集内页未核",
+      "date": "2026-12-26",
+      "variant": "box4_inner"
     },
     {
       "id": "BOOK4",
@@ -340,7 +357,7 @@
     44,
     45
   ],
-  "artbook_pages": "宫中34、35，蓬莱88，DVD 封绘 20，《青阳之曲》14页（卷封已核，内页未验），总集篇封绘22（仅列名，位置未核）。《东之海神》第一章，新潮51页、白心43页（仅展目），DVD 封绘 9",
+  "artbook_pages": "宫中34、35，蓬莱88，DVD 封绘 20，《青阳之曲》14页（卷封已核，内页未验），总集篇封绘22（仅列名，位置未核）。《东之海神》第一章，新潮51页、白心43页（仅展目），DVD 封绘 9，蓝光内封125（已看内容物缩图）",
   "turnaround": "未核齐",
   "missing": "同装全身正侧背核验",
   "production_ready": false,

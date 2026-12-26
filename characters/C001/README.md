@@ -68,6 +68,8 @@
 
 **庆国 · 赴明郭** `meikaku33`　左前，棕色宽檐笠下露出红色额发，灰白垂布遮住耳后与后颈，嘴微张。肩下及鞋出画。不可与早期行旅装拼接。　暂无已归类镜头
 
+**出版参考 · 系列宣传图** `promo_da`　前景红发，正面屈膝，双手叠握竖剑。深色衣裙边缘破损，画右小腿露出白袜与黑鞋，另一脚被遮。不可还原校服站姿或行旅装。　暂无已归类镜头
+
 ## 人物关系与发生时点
 
 - [景麒](../C002/) → [中岛阳子](../C001/)　选定并立誓效忠 · 蓬莱初遇　[月之影 影之海](https://www.shinchosha.co.jp/12kokuki/series/2.html)
@@ -372,7 +374,7 @@ AC14552 · 正面 · 见鞋 · 项目已采纳（school）　蓬莱校服，深�
 
 ![BOX1 外盒 发行方包装缩图](https://www.nbcuni.co.jp/rondorobe/anime/blu-ray/12kokuki/images/jacket1.png)
 
-[BX1-C001 BOX1 外盒 · 发行方包装缩图](https://www.nbcuni.co.jp/rondorobe/anime/blu-ray/12kokuki/)　第114页展目列名。商品图仅展示盒面与书脊，未确认每位角色的位置。 · [已核商品图，人物依展目](https://www.nbcuni.co.jp/rondorobe/anime/blu-ray/12kokuki/images/jacket1.png)
+[BX1-C001 BOX1 外盒 · 发行方包装缩图](https://www.nbcuni.co.jp/rondorobe/anime/blu-ray/12kokuki/)　第114页，姬路展目326。上方红发，双臂向右上伸出，腰下被遮。 · [已看外盒正面，出版色](https://www.nbcuni.co.jp/rondorobe/anime/blu-ray/12kokuki/images/jacket1.png)
 
 ![BOX3 外盒 发行方包装缩图](https://www.nbcuni.co.jp/rondorobe/anime/blu-ray/12kokuki/images/jacket3.png)
 
@@ -380,7 +382,7 @@ AC14552 · 正面 · 见鞋 · 项目已采纳（school）　蓬莱校服，深�
 
 ![BOX4 外盒 发行方包装缩图](https://www.nbcuni.co.jp/rondorobe/anime/blu-ray/12kokuki/images/jacket4.png)
 
-[BX4-C001 BOX4 外盒 · 发行方包装缩图](https://www.nbcuni.co.jp/rondorobe/anime/blu-ray/12kokuki/)　第126页展目列名。可见部分群像，不能从此缩图确认斡由位置。 · [已核商品图，人物依展目](https://www.nbcuni.co.jp/rondorobe/anime/blu-ray/12kokuki/images/jacket4.png)
+[BX4-C001 BOX4 外盒 · 发行方包装缩图](https://www.nbcuni.co.jp/rondorobe/anime/blu-ray/12kokuki/)　第126页，姬路展目336。展目列名，发行方正面缩图未能辨认该人物的位置。 · [仅展目列名，缩图未定位](https://www.nbcuni.co.jp/rondorobe/anime/blu-ray/12kokuki/images/jacket4.png)
 
 ![月之影 影之海 2 DVD 封绘](https://cdn.suruga-ya.jp/database/pics_webp/game/128007817.jpg.webp)
 
@@ -429,6 +431,10 @@ AC14552 · 正面 · 见鞋 · 项目已采纳（school）　蓬莱校服，深�
 ![风之万里 黎明之空 1 DVD 封绘](https://cdn.suruga-ya.jp/pics_webp/boxart_m/128009261m.jpg.webp)
 
 [DVD013-C001 风之万里 黎明之空 1 · DVD 封绘](https://www.suruga-ya.jp/kaitori/kaitori_detail/128009261)　动画设定画集 13 页，姬路展目 253。展目列名。画面有高座、深紫宽袖与前景人物，缩图不足以逐人核准位置，暂不分配服装和时期。 · [出版色，已看包装缩图，非正片](https://cdn.suruga-ya.jp/pics_webp/boxart_m/128009261m.jpg.webp)
+
+![dアニメストア 平台宣传图](https://cs1.animestore.docomo.ne.jp/anime/1/12/96/dYyHew/11296_1_1.png?1747876897035=)
+
+[PROMO1-C001 dアニメストア · 平台宣传图](https://animestore.docomo.ne.jp/animestore/ci_pc?partId=11296043&workId=11296)　前景红发，正面屈膝，双手叠握竖剑。深色衣裙边缘破损，画右小腿露出白袜与黑鞋，另一脚被遮。不可还原校服站姿或行旅装。 · [已看平台宣传图，非分集画面](https://cs1.animestore.docomo.ne.jp/anime/1/12/96/dYyHew/11296_1_1.png?1747876897035=)
 
 ![月之影 影之海 卷封](https://www.shinchosha.co.jp/12kokuki/img/common/book/124052/pc_book.png)
 

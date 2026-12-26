@@ -4,7 +4,7 @@
 
 延麒　｜　雁国　｜　检索名 延麒六太、幼少の六太、延麒
 
-**3 张电视画面**　幼年、常服和麒麟形态。画集查页 36、37，幼年89，DVD 封绘 12，DVD 封绘 19，《东之海神》新潮81页与更夜、219页与骊媚同列，白心121页与骊媚及斡由、209页与骊媚同列（仅展目），《青阳之曲》14页（卷封已核，内页未验），总集篇封绘22（仅列名，位置未核）。《东之海神》第一章，新潮51页、白心43页（仅展目），DVD 封绘 9。待补 元州额链与常服各缺含鞋正侧背。
+**3 张电视画面**　幼年、常服和麒麟形态。画集查页 36、37，幼年89，DVD 封绘 12，DVD 封绘 19，《东之海神》新潮81页与更夜、219页与骊媚同列，白心121页与骊媚及斡由、209页与骊媚同列（仅展目），《青阳之曲》14页（卷封已核，内页未验），总集篇封绘22（仅列名，位置未核）。《东之海神》第一章，新潮51页、白心43页（仅展目），DVD 封绘 9，蓝光内封125（已看内容物缩图）。待补 元州额链与常服各缺含鞋正侧背。
 
 ![第 40 集 04:23 · 斜面仰视](../../assets/stills/ep40/04-23.jpg)
 
@@ -29,6 +29,8 @@
 **第41集配图 · 束发细绳** `tied41`　EP41-C031 颈前细绳，脚部出画。时间码待核，暂不归入当下、与更夜同框或被扣留场次。　暂无已归类镜头
 
 **出版 · 月之影 DVD 第4卷** `dvd009`　仅封绘，出版色。画右浅发，双臂抬至脑后，白袖、蓝衣和浅色裤腿可见。片名遮住腿部，鞋履不清。　暂无已归类镜头
+
+**出版参考 · 蓝光第四盒内封** `box4_inner`　画集第125页对应姬路展目337。右页靠左，浅色长发、蓝色衣层，坐在木舟中，下身被船舷遮挡。与第42集额链造型分开。　暂无已归类镜头
 
 ## 人物关系与发生时点
 
@@ -116,7 +118,7 @@ AC14540 · 近正面 · 见鞋　人形金发束起，黑白袖层、系带与�
 
 ![BOX4 外盒 发行方包装缩图](https://www.nbcuni.co.jp/rondorobe/anime/blu-ray/12kokuki/images/jacket4.png)
 
-[BX4-C031 BOX4 外盒 · 发行方包装缩图](https://www.nbcuni.co.jp/rondorobe/anime/blu-ray/12kokuki/)　第126页展目列名。可见部分群像，不能从此缩图确认斡由位置。 · [已核商品图，人物依展目](https://www.nbcuni.co.jp/rondorobe/anime/blu-ray/12kokuki/images/jacket4.png)
+[BX4-C031 BOX4 外盒 · 发行方包装缩图](https://www.nbcuni.co.jp/rondorobe/anime/blu-ray/12kokuki/)　第126页，姬路展目336。右前金发，浅色外衣敞领，手托面颊，胸下出画。 · [已看外盒正面，出版色](https://www.nbcuni.co.jp/rondorobe/anime/blu-ray/12kokuki/images/jacket4.png)
 
 ![月之影 影之海 转章 DVD 封绘](https://cdn.suruga-ya.jp/database/pics_webp/game/128009024.jpg.webp)
 
@@ -137,6 +139,10 @@ AC14540 · 近正面 · 见鞋　人形金发束起，黑白袖层、系带与�
 ![月之影 影之海 4 DVD 封绘](https://cdn.suruga-ya.jp/pics_webp/boxart_m/128008281m.jpg.webp)
 
 [DVD009-C031 月之影 影之海 4 · DVD 封绘](https://www.suruga-ya.jp/kaitori/kaitori_detail/128008281)　动画设定画集 9 页，姬路展目 192。画右浅发，双臂抬至脑后，白袖、蓝衣和浅色裤腿可见。片名遮住腿部，鞋履不清。 · [出版色，已看包装缩图，非正片](https://cdn.suruga-ya.jp/pics_webp/boxart_m/128008281m.jpg.webp)
+
+![BOX4 盒内总览 发行方包装缩图](https://www.nbcuni.co.jp/rondorobe/anime/blu-ray/12kokuki/images/tokutenBox4.png)
+
+[BX4I-C031 BOX4 盒内总览 · 发行方包装缩图](https://www.nbcuni.co.jp/rondorobe/anime/blu-ray/12kokuki/)　画集第125页对应姬路展目337。右页靠左，浅色长发、蓝色衣层，坐在木舟中，下身被船舷遮挡。与第42集额链造型分开。 · [已看包装缩图，出版色，画集内页未核](https://www.nbcuni.co.jp/rondorobe/anime/blu-ray/12kokuki/images/tokutenBox4.png)
 
 ![东之海神 西之沧海 卷封](https://www.shinchosha.co.jp/12kokuki/img/common/book/124055/pc_book.png)
 
