@@ -51,5 +51,25 @@
       "episode": null,
       "time": null
     }
+  ],
+  "knowledge_notes": [
+    {
+      "source": "第 24 集配音表",
+      "url": "https://www.mau2.com/anime/juunikokuki/ep/24",
+      "kind": "TV 配音定位",
+      "notes": "竹口安芸子。第 24 集列名不能确定她何时得知祥琼身份。"
+    },
+    {
+      "source": "第 25 集配音表",
+      "url": "https://www.mau2.com/anime/juunikokuki/ep/25",
+      "kind": "TV 配音定位",
+      "notes": "竹口安芸子。里家段仍需人物与台词对应的画面。"
+    },
+    {
+      "source": "第 26 集配音表",
+      "url": "https://www.mau2.com/anime/juunikokuki/ep/26",
+      "kind": "TV 配音定位",
+      "notes": "竹口安芸子。不能据同集署名判断她与月溪同框。"
+    }
   ]
 }

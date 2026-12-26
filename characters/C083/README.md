@@ -12,6 +12,14 @@
 
 - [沍姆](../C083/) → [祥琼](../C005/)　待核 · 在里家管理祥琼 · 芳国失位后。沍姆本人何时得知公主身份仍待核。　[二手人物条目，待核原文与正片](https://renote.net/articles/9630/page/11)
 
+## 配音与辨认线索
+
+**TV 配音定位** · [第 24 集配音表](https://www.mau2.com/anime/juunikokuki/ep/24)　竹口安芸子。第 24 集列名不能确定她何时得知祥琼身份。
+
+**TV 配音定位** · [第 25 集配音表](https://www.mau2.com/anime/juunikokuki/ep/25)　竹口安芸子。里家段仍需人物与台词对应的画面。
+
+**TV 配音定位** · [第 26 集配音表](https://www.mau2.com/anime/juunikokuki/ep/26)　竹口安芸子。不能据同集署名判断她与月溪同框。
+
 ## 待核图片
 
 [逐张确认](../../docs/design-review.md) · 未采纳，不用于制作或取色。

@@ -29,6 +29,12 @@
       "title": "出版 · 风之万里 DVD 第3卷",
       "note": "仅封绘，出版色。左上束发低头，一臂抬起，灰紫宽袖、浅腰带。前景与片名挡住下身，鞋不可辨。",
       "frame_ids": []
+    },
+    {
+      "id": "night40",
+      "title": "第40集 · 夜景高领",
+      "note": "浅色高领与金饰受夜色影响，和送信场次分查，不互借色值。",
+      "frame_ids": []
     }
   ],
   "frames": [
@@ -38,7 +44,7 @@
       "time": "10:56",
       "source": "https://tubitv.com/tv-shows/556904/s01-e40-ally-of-the-moon",
       "view": "左侧面",
-      "notes": "黑发后束，额前尖发垂到眼前，眉头压低，双唇闭合。头顶出画，不能确认冠形，仅露少量灰蓝衣领，鞋出画。",
+      "notes": "黑发后束，额前尖发垂到眼前，眉头压低，双唇闭合。头顶出画，不能确认冠形，仅露少量灰蓝衣领，鞋出画。额上发亮带呈锯齿状，耳后发际沿颈部斜下，灰蓝领边从画右下角斜入。",
       "variant": "envoy40",
       "path": "assets/stills/ep40/10-56.jpg",
       "url": "https://raw.githubusercontent.com/lpearf-pixel/Twelve-Kingdoms/main/assets/stills/ep40/10-56.jpg",
@@ -73,6 +79,24 @@
       "xy": [
         459,
         217
+      ],
+      "frame": "M40-12"
+    },
+    {
+      "part": "送信衣领",
+      "hex": "#68748A",
+      "xy": [
+        678,
+        304
+      ],
+      "frame": "M40-12"
+    },
+    {
+      "part": "额发亮带",
+      "hex": "#413E47",
+      "xy": [
+        464,
+        29
       ],
       "frame": "M40-12"
     }
@@ -158,7 +182,7 @@
       "image": "https://cs1.animestore.docomo.ne.jp/anime/1/12/96/dYyHew/040/NvTYpg/11296040_1_6.png?1427216400000",
       "sha256": "3ca5737bd8e5ab2a35aaff52c0dc7ff2a7b5a6734a96de518b4f1a2a28aa36e8",
       "view": "斜正面",
-      "variant": null,
+      "variant": "night40",
       "notes": "斜正面，足部未完整显示。夜景，束发、浅色高领和金饰。暗处偏蓝。",
       "status": "已验图，时间码待核",
       "date": "2026-12-19",

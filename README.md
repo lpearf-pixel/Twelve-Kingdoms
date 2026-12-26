@@ -1,5 +1,7 @@
 # 十二国记｜原著与动画补完研究
 
+[芳国送信场次取色](docs/character-assets.md#芳国送信场次取色) · 第 40 集桓魋的灰蓝衣领、额发亮带与月溪的髻饰、肘前镶边。
+
 [珠晶腰结、后腰双环与供麒覆布对照](docs/character-assets.md#宫装腰带与覆布) · 第27、28集在位宫装，含取色坐标入口。
 
 [雁国设定与小说查页](docs/character-assets.md#雁国设定与小说查页) · 朱衡可用“楊朱衡”检索。六太和尚隆的[分集配图](docs/portraits.md#雁国分集配图)可按服饰单独查询。
@@ -124,7 +126,7 @@
 
 [景麒](characters/C002/) · [乐俊](characters/C003/) · [铃](characters/C004/) · [祥琼](characters/C005/) · [泰麒](characters/C021/) · [骁宗](characters/C022/) · [李斋](characters/C023/) · [尚隆](characters/C030/) · [六太](characters/C031/)
 
-[姓名查询](characters/index.json) · [关系表](characters/relations.json) · [单人数据示例](characters/C001/profile.json)。个人页包含同框补注和新增取色，[66 张正片截图、108 条人物标注](docs/stills.md)与[244 个实测取色点](docs/character-assets.md)分开计数。
+[姓名查询](characters/index.json) · [关系表](characters/relations.json) · [单人数据示例](characters/C001/profile.json)。个人页包含同框补注和新增取色，[66 张正片截图、108 条人物标注](docs/stills.md)与[248 个实测取色点](docs/character-assets.md)分开计数。
 
 |[渡边老师](characters/C053/) · 01 集 10:36|[天犬](characters/C052/)与更夜 · 41 集 09:16|
 |---|---|

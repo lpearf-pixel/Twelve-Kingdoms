@@ -44,7 +44,7 @@
       "time": "11:40",
       "source": "https://tubitv.com/tv-shows/556904/s01-e40-ally-of-the-moon",
       "view": "右侧站姿",
-      "notes": "灰黑披风、浅绿袍、深色束带和白色前幅。脚部出画。黑发向后收至浅灰色圆形髻饰，鬓角呈折线。上臂浅绿袖外有窄边，肘前露棕红色镶边，下摆出画。",
+      "notes": "灰黑披风、浅绿袍、深色束带和白色前幅。脚部出画。黑发向后收至浅灰色圆形髻饰，鬓角呈折线。上臂浅绿袖外有窄边，肘前露棕红色镶边，下摆出画。圆形髻饰底部有一道浅弧，肘前棕红边在束带上方转成直角，内侧另见浅色细线。",
       "variant": "visit40",
       "path": "assets/stills/ep40/11-40.jpg",
       "url": "https://raw.githubusercontent.com/lpearf-pixel/Twelve-Kingdoms/main/assets/stills/ep40/11-40.jpg",
@@ -94,6 +94,24 @@
       "xy": [
         114,
         205
+      ],
+      "frame": "M40-13"
+    },
+    {
+      "part": "髻饰中部",
+      "hex": "#726F69",
+      "xy": [
+        152,
+        77
+      ],
+      "frame": "M40-13"
+    },
+    {
+      "part": "肘前棕红边",
+      "hex": "#8A5040",
+      "xy": [
+        151,
+        281
       ],
       "frame": "M40-13"
     }

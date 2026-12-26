@@ -12,6 +12,10 @@
 
 - [峰麟](../C043/) → [仲鞑](../C042/)　麒麟与王 · 芳国　[待逐章复核 · 项目工作表](https://raw.githubusercontent.com/lpearf-pixel/Twelve-Kingdoms/main/data/characters.csv)
 
+## 配音与辨认线索
+
+**TV 配音定位** · [第 23 集配音表](https://www.mau2.com/anime/juunikokuki/ep/23)　峯麟由松下美由紀配音。与氾麟分查，署名未说明出场形态。
+
 ## 待核图片
 
 [逐张确认](../../docs/design-review.md) · 未采纳，不用于制作或取色。

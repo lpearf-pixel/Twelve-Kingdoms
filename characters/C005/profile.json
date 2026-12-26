@@ -58,6 +58,12 @@
       "title": "出版 · 风之万里 DVD 第5卷",
       "note": "仅封绘，出版色。画右向右转头，浅色长发外散，粉衣配浅色宽袖，右下可见鞋尖。箱体及片名遮腿，站坐待核。",
       "frame_ids": []
+    },
+    {
+      "id": "shock23",
+      "title": "第23集 · 正面惊愕",
+      "note": "双手遮住脸侧，衣身未入画，不据此指定公主装。",
+      "frame_ids": []
     }
   ],
   "frames": [
@@ -406,7 +412,7 @@
       "image": "https://cs1.animestore.docomo.ne.jp/anime/1/12/96/dYyHew/023/GFP9pQ/11296023_1_6.png?1427216400000",
       "sha256": "2f70058cd6d8f1c80f979c716025f6a14ed7d75cb371d6bf32eac4757335bf8c",
       "view": "正面特写",
-      "variant": null,
+      "variant": "shock23",
       "notes": "正面特写，足部未完整显示。蓝紫发、眼睛睁大、嘴微张，双侧手部遮挡，衣身不可见。",
       "status": "已验图，时间码待核",
       "date": "2026-12-19",

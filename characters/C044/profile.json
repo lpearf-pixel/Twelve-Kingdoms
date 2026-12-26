@@ -17,6 +17,12 @@
         "M27-04",
         "M27-03"
       ]
+    },
+    {
+      "id": "flower24",
+      "title": "第24集 · 鬓花与长耳饰",
+      "note": "手指抬至面前，红指甲可辨。与第27集分查。",
+      "frame_ids": []
     }
   ],
   "frames": [
@@ -107,7 +113,7 @@
       "image": "https://cs1.animestore.docomo.ne.jp/anime/1/12/96/dYyHew/024/nDAraQ/11296024_1_6.png?1427216400000",
       "sha256": "fe52f5e8ef77abc6a86c0fdf92058abc53be305650cfca4a7d7c010c55bf577f",
       "view": "右向斜面",
-      "variant": null,
+      "variant": "flower24",
       "notes": "右向斜面，足部未完整显示。鬓花、金色长耳饰和红指甲，手指抬至面前。",
       "status": "已验图，时间码待核",
       "date": "2026-12-19",
