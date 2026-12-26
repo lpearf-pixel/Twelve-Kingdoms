@@ -1016,6 +1016,12 @@
         "《华胥幽梦》封面",
         "",
         "仅据新潮文库封面，未核同场正片。"
+      ],
+      [
+        "kasho185",
+        "《华胥》黑白扉绘",
+        "",
+        "只查人形发式与神态。与彩封分查，颜色待定。"
       ]
     ],
     "广濑": [
@@ -2738,6 +2744,12 @@
       "H33",
       "同行范围",
       "简介确认随阳子赴明郭，未说明他此时是否听到铃所闻的传言。"
+    ],
+    [
+      "采麒",
+      "kasho185",
+      "出版解说",
+      "新潮社列出的王是砥尚，荣祝与朱夏看顾采麟。群像不能证明五人同时在场，也不能用来认定第 27 集黄姑的服装或知情范围。"
     ]
   ],
   "publication_variants": {
@@ -2811,7 +2823,8 @@
       "DVD019-C052": "child_companion"
     },
     "采麒": {
-      "BOOK8-C046": "kasho"
+      "BOOK8-C046": "kasho",
+      "BOOK8P185-C046": "kasho185"
     },
     "广濑": {
       "BOOK1-C040": "intern",
@@ -3013,6 +3026,10 @@
     "creditsEp26": [
       "第 26 集配音表",
       "https://www.mau2.com/anime/juunikokuki/ep/26"
+    ],
+    "kasho185": [
+      "新潮社 · 《华胥》扉绘解说",
+      "https://www.shinchosha.co.jp/12kokuki/log/61.html"
     ]
   },
   "publication_panels": {
@@ -3036,6 +3053,7 @@
     "BOOK3-C022": "https://www.shinchosha.co.jp/12kokuki/img/log/20120913_2.png",
     "BOOK4-C030": "https://www.shinchosha.co.jp/12kokuki/img/log/20121130_2.png",
     "BOOK4-C031": "https://www.shinchosha.co.jp/12kokuki/img/log/20121130_2.png",
-    "BOOK2U-C001": "https://www.shinchosha.co.jp/12kokuki/img/log/20120518_2.png"
+    "BOOK2U-C001": "https://www.shinchosha.co.jp/12kokuki/img/log/20120518_2.png",
+    "BOOK8P185-C046": "https://www.shinchosha.co.jp/12kokuki/img/log/20140117_2.png"
   }
 }

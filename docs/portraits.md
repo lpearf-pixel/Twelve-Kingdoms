@@ -4,6 +4,14 @@
 
 [宫装腰带与覆布](character-assets.md#宫装腰带与覆布) · 珠晶 Z2703 坐姿与 Z2806 背面局部对照。供麒 K2802 的青绿覆布按 `covered` 单查。三图均未见鞋履，不能作升山装依据。
 
+## 采麟与华胥扉绘
+
+[<img width="280" src="https://www.shinchosha.co.jp/12kokuki/img/log/20140117_1.png" alt="华胥扉绘上段，采麟在右上"><br><img width="280" src="https://www.shinchosha.co.jp/12kokuki/img/log/20140117_2.png" alt="华胥扉绘下段">](https://www.shinchosha.co.jp/12kokuki/log/61.html)
+
+[BOOK8P185-C046 · 采麒](../characters/C046/)　右上方人形，长发垂落，脸朝画右略向下，睁眼垂眸。仅见头颈，衣装与双足未入画。上下两段合计一幅。[新潮社解说](https://www.shinchosha.co.jp/12kokuki/log/61.html)列出采麟、砥尚、荣祝、朱夏与青喜，画中王为砥尚，不能据此给黄姑补图。
+
+[姬路展目第 132 项](https://yamadakawaraban.ninja-web.net/event2025_12himeji_Episode_Novel_TwelveKingdoms_Illustration.pdf#page=3)对应新潮文库第 185 页与《青阳之曲》第 83 页。已看出版社网页图，未验纸本。黑白扉绘用 `kasho185` 查询，同版彩封 BOOK8-C046 用 `kasho` 查询。两图姿态不同，未确认同装，扉绘颜色待定。
+
 ## 雁国分集配图
 
 [六太](../characters/C031/)第41集 EP41-C031 查 `tied41`，按金发后束和颈前细绳辨认。[尚隆](../characters/C030/)第45集 EP45-C030 查 `highcollar45`，白色高翻领与瀑布旁领巾分开。两图都裁脚，时间码待核。检索标签只描述配图，不指定回忆或当下。

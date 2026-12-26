@@ -312,7 +312,7 @@
 |[**峰麟**](stills.md#峰麟)<br>待截图|人形和兽形<br>优先查第 23 集|页码待核<br>待补首张可辨认正片图|
 |[**梨耀**](stills.md#梨耀)<br>[![梨耀](../assets/stills/ep27/09-41.jpg)](stills.md#梨耀)<br>27 集 09:41|发饰和常服<br>高髻两侧有深粉花饰，双金簪横穿，耳环下垂长坠。高髻上缘出画|[98a 翠微君全身与背面（AG31a）、98b 表情3态（AG31b）](https://yamadakawaraban.ninja-web.net/TVanimationTwelveKingdomsCharacterBlueprintList_osaka20240502.pdf#page=2)（仅展目）<br>待补同装全身正侧背核验|
 |[**采王**](stills.md#采王)<br>[![采王](../assets/stills/ep27/10-39.jpg)](stills.md#采王)<br>27 集 10:39|朝服<br>金簪、灰发、垂珠、蓝灰领边和金色滚边。可与低眉表情对照|[80a 黄姑全身与背面（AG36b）、80b 表情5态（AG36a）](https://yamadakawaraban.ninja-web.net/TVanimationTwelveKingdomsCharacterBlueprintList_osaka20240502.pdf#page=2)（仅展目）<br>待补同装全身正侧背核验|
-|[**采麒**](stills.md#采麒)<br>[包装线索](../characters/C046/) · 待截图|人形和兽形<br>优先查第 27 集|81a、81b · [出版封面](../characters/C046/)<br>待补首张可辨认正片图|
+|[**采麒**](stills.md#采麒)<br>[包装线索](../characters/C046/) · 待截图|人形和兽形<br>优先查第 27 集|81a、81b · [出版封面](../characters/C046/) · [黑白扉绘](portraits.md#采麟与华胥扉绘)<br>待补首张可辨认正片图|
 |[**塙王**](stills.md#塙王)<br>待截图|朝服<br>优先查第 3、4、5 集|[57a](https://yamadakawaraban.ninja-web.net/TVanimationTwelveKingdomsCharacterBlueprintList_osaka20240502.pdf) 全身、表情与鹦鹉共4态，仅见展目<br>待补首张可辨认正片图|
 |[**塙麟**](stills.md#塙麟)<br>[第 5 集配图](../characters/C048/)，待截图|人形和兽形<br>优先查第 3、4、5 集|57b 全身、表情与耳饰共5态，《月之影》新潮上257、旧版上249（目录）<br>待补首张可辨认正片图|
 |[**苍猿**](stills.md#苍猿)<br>[已采纳造型](../characters/C049/) · [DVD 封绘](portraits.md#动画-dvd-封绘) · [包装线索](../characters/C049/) · 待截图|面部与体态<br>优先查第 6 集夜谈与第 1、3、4 集|少年39a着彩、39b背面及表情<br>待补首张可辨认正片图|

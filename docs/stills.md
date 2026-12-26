@@ -1071,6 +1071,8 @@ DVD020-C036 · DVD 封绘，出版色。动画设定画集 20 页，姬路展目
 
 ### 采麒
 
+[BOOK8P185-C046 · 《华胥》黑白扉绘](portraits.md#采麟与华胥扉绘)　右上方人形，长发垂落，脸朝画右略向下，睁眼垂眸。仅见头颈，衣装与双足未入画。第 27 集首图仍缺。
+
 [<img width="145" src="https://www.shinchosha.co.jp/12kokuki/img/common/book/124060/pc_book.png" alt="華胥の幽夢封面">](https://www.shinchosha.co.jp/12kokuki/log/60.html)
 
 [BOOK8-C046 · 出版色](../characters/C046/)　侧倚座前，闭目枕臂，金色长发披肩，一手持粉花枝。白色宽袖与长衣堆叠，两条浅色布带垂过台阶。衣摆遮足，不作第27集站姿。
