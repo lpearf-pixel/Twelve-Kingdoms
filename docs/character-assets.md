@@ -155,7 +155,7 @@
 |---|---|
 |[![第 17 集](https://is1-ssl.mzstatic.com/image/thumb/Q3dpNC2kSZvbMBAdMrsQkw/340x261KF.TVALC02.webp?color=969085&style=l)](https://tv.apple.com/jp/episode/%E9%A2%A8%E3%81%AE%E6%B5%B7-%E8%BF%B7%E5%AE%AE%E3%81%AE%E5%B2%B8--%E4%B8%89%E7%AB%A0/umc.cmc.4anx44yz8pwp8nf2jbanzoq4o?showId=umc.cmc.2dietkwrdddpedk32ar757bd5)|[![第 18 集](https://is1-ssl.mzstatic.com/image/thumb/jninUW9UaKRoaRLxAgwcIA/340x261KF.TVALC02.webp?color=356B52&style=l)](https://tv.apple.com/jp/episode/%E9%A2%A8%E3%81%AE%E6%B5%B7-%E8%BF%B7%E5%AE%AE%E3%81%AE%E5%B2%B8--%E5%9B%9B%E7%AB%A0/umc.cmc.5khuhsnm2tvtc7fkvay8asqjp?showId=umc.cmc.2dietkwrdddpedk32ar757bd5)|
 
-[蓬山衣领与腰带](episode-images.md#蓬山衣领与腰带) · [六太在蓬莱的幼年人形](episode-images.md#六太在蓬莱的幼年人形) · [元州额链与翻领](episode-images.md#元州额链与翻领) · [更夜与天犬的回述配图](episode-images.md#更夜与天犬的回述配图) · [100 张独立分集配图，涉及 25 人、140 条人物标注（含 6 张补充视野的 10 条标注）](episode-images.md)。外链配图单列，不计作带时间码截图或三视图验收。
+[蓬山衣领与腰带](episode-images.md#蓬山衣领与腰带) · [六太在蓬莱的幼年人形](episode-images.md#六太在蓬莱的幼年人形) · [元州额链与翻领](episode-images.md#元州额链与翻领) · [更夜与天犬的回述配图](episode-images.md#更夜与天犬的回述配图) · [虎啸与夕晖同框](episode-images.md#虎啸与夕晖同框) · [101 张独立分集配图，涉及 27 人、142 条人物标注（含 6 张补充视野的 10 条标注）](episode-images.md)。外链配图单列，不计作带时间码截图或三视图验收。
 
 [逐镜看图](stills.md) · [按人物筛选](../data/character-assets.csv) · [取色坐标](../data/character-colors.csv) · [画集查页](model-sheets.md)
 
@@ -261,8 +261,8 @@
 |[**远甫**](stills.md#远甫)<br>[正片](../assets/stills/ep39/21-06.jpg)|常服、侧面与背面<br>第 39 集 21:06|83<br>白髻长须、深色交领、青蓝腰带与白袖口，跪坐遮住脚部。双手收在身前宽袖中，青蓝腰间垂下一条棕红窄带，末端有两道横边。白须在胸前分叉。|
 |[**浩瀚**](stills.md#浩瀚)<br>待截图|官服冠帽<br>优先查第 39、40 集|85a全身与背面 AG33c，85b表情6态 AG33d（姬路276、267），《黄昏之岸》旧版上83（李斋、阳子、景麒、浩瀚），新潮219（尚隆、阳子、景麒、浩瀚）。仅据展目，未验原页<br>待补首张可辨认正片图|
 |[**桓魋**](stills.md#桓魋)<br>[![桓魋](../assets/stills/ep40/10-56.jpg)](stills.md#桓魋)<br>40 集 10:56|人形、兽形与军装<br>黑发后束，额前尖发垂到眼前，眉头压低，双唇闭合。头顶出画，不能确认冠形，仅露少量灰蓝衣领，鞋出画。额上发亮带呈锯齿状，耳后发际沿颈部斜下，灰蓝领边从画右下角斜入。|[75a 青辛全身与背面（AG33b）、75b 表情6态（AG33a）](https://yamadakawaraban.ninja-web.net/TVanimationTwelveKingdomsCharacterBlueprintList_osaka20240502.pdf#page=2)（仅展目）<br>待补同装全身正侧背核验|
-|[**虎啸**](stills.md#虎啸)<br>[![虎啸](../assets/stills/ep34/14-56.jpg)](stills.md#虎啸)<br>34 集 14:56|旅店与起事时期<br>后方裸臂、橄榄褐无袖衣、浅黄领巾。脸部和下身出画|77<br>待补完整正脸与全身|
-|[**夕晖**](stills.md#夕晖)<br>[![夕晖](../assets/stills/ep34/14-56.jpg)](stills.md#夕晖)<br>34 集 14:56|兄弟同框比例<br>中间黑发，浅蓝发带与淡黄领巾。可见侧脸和领结|76<br>待补正面、背面及足部|
+|[**虎啸**](stills.md#虎啸)<br>[![虎啸](../assets/stills/ep34/14-56.jpg)](stills.md#虎啸)<br>34 集 14:56|旅店与起事时期<br>后方裸臂、橄榄褐无袖衣、浅黄领巾。脸部和下身出画|77<br>[HU36-C010](episode-images.md#虎啸与夕晖同框) 近正面站姿<br>待补正片清晰正脸与含鞋全身|
+|[**夕晖**](stills.md#夕晖)<br>[![夕晖](../assets/stills/ep34/14-56.jpg)](stills.md#夕晖)<br>34 集 14:56|兄弟同框比例<br>中间黑发，浅蓝发带与淡黄领巾。可见侧脸和领结|76<br>[HU36-C011](episode-images.md#虎啸与夕晖同框) 左向斜面<br>待补无遮挡正脸、背面及含鞋全身|
 |[**兰玉**](stills.md#兰玉)<br>[已采纳造型](../characters/C012/) · 待截图|里家日常衣着<br>第 32 集简介提及兰玉向阳子讲述升纮，待核画面|《风之万里》新潮上203、下181，旧版下157（目录）<br>待补首张可辨认正片图|
 |[**桂桂**](stills.md#桂桂)<br>[已采纳造型](../characters/C013/) · 待截图|儿童比例<br>优先查第 15、20、24 集|《风之万里》新潮上203、旧版下157（目录）<br>待补首张可辨认正片图|
 |[**升纮**](stills.md#升纮)<br>[已采纳造型](../characters/C014/) · 待截图|官服与车驾<br>优先查第 30、31、32 集|86a 初稿与87a 修改稿均列全身及背面，86b 表情5态、87b 表情4态（目录）<br>待补首张可辨认正片图|

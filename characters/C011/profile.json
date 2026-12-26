@@ -20,6 +20,12 @@
       ]
     },
     {
+      "id": "uprising36",
+      "title": "庆国起事 · 第36集配图",
+      "note": "仅对照第34集服饰。前后景不同，不据此估算兄弟身高比。",
+      "frame_ids": []
+    },
+    {
       "id": "wind_cover",
       "title": "出版 · 风之万里 下卷彩封",
       "note": "出版色，非动画核色。不与 TV 共用。",
@@ -159,8 +165,39 @@
   ],
   "artbook_pages": "76，青阳之曲18（据展目，已核出版社缩图），DVD 封绘 16",
   "turnaround": "未核齐",
-  "missing": "正面、背面及足部",
+  "missing": "无遮挡正脸、背面及含鞋全身",
   "production_ready": false,
+  "episode_images": [
+    {
+      "id": "HU36-C011",
+      "episode": 36,
+      "time": null,
+      "source": "https://www.hulu.jp/the-twelve-kingdoms/assets?ht=episode&so=ena",
+      "image": "https://images.prod.hjholdings.tv/d3urerHm/uploads/migration/d059b727-c78e-4084-8c94-a13140fb8fd8.jpg?h=447&q=80&w=331",
+      "sha256": "07b558c753d70da49a5fe54106005f5cbd5824bdfaf19bfd3a8f2090b31d98ca",
+      "view": "左向斜面",
+      "variant": "uprising36",
+      "notes": "左向斜面。虎啸左后方，浅蓝髻布、黑色垂发、黄巾和青灰衣肩可辨。虎啸的手臂和长柄遮住部分脸与胸口，下身及鞋出画。",
+      "status": "已验图，时间码待核",
+      "date": "2026-12-27",
+      "feet_visible": false,
+      "full_body": false,
+      "preview_sample": {
+        "part": "青灰衣肩",
+        "xy": [
+          134,
+          148
+        ],
+        "hex": "#5A686D"
+      },
+      "provider": "Hulu 日本",
+      "size": [
+        331,
+        186
+      ],
+      "supplemental_view": false
+    }
+  ],
   "design_references": [
     {
       "id": "AC14543",
