@@ -66,7 +66,7 @@
 
 [31 张第三方站姿参考 · 29 人](../docs/design-references.md)　含 7 名尚无截图人物。项目已采纳 11 张造型图，用于核对相应时期的发型、服装、配饰、身形和可见表情。其余图仍作辅助。
 
-阳子与景麒用 `meikaku33` 分查宽檐笠与兜帽。高里要用 `snow21` 查幼年雪庭，清秀用 `face30` 查睁眼侧脸，阳子和远甫各用 `room32` 查同框。
+阳子与景麒用 `meikaku33` 分查宽檐笠与兜帽。高里要用 `snow21` 查 TV 雪庭配图，用 `snow_novel` 查[小说雪庭衣着](../docs/character-assets.md#高里要的雪庭衣着)。后者只返回文字依据，图像状态仍为 missing。清秀用 `face30` 查睁眼侧脸，阳子和远甫各用 `room32` 查同框。
 
 [白汕子露齿、泰麒雪庭、清秀侧脸与阳子远甫同框](../docs/episode-images.md#雪庭与室内同框) · [阳子与景麒赴明郭](../docs/episode-images.md#赴明郭) · [蓬山衣领与腰带](../docs/episode-images.md#蓬山衣领与腰带) · [六太在蓬莱的幼年人形](../docs/episode-images.md#六太在蓬莱的幼年人形) · [元州额链与翻领](../docs/episode-images.md#元州额链与翻领) · [100 张独立分集配图，涉及 25 人、138 条人物标注（含 5 张补充视野的 8 条标注）](../docs/episode-images.md)。外链配图单列，不计作带时间码截图或三视图验收。 个人 JSON 的可选字段 episode_images 记录来源、SHA256、局部取色和裁切。time 为 null。按阶段查询返回已归类的本地镜头、取色和同阶段已采纳的造型图。同阶段分集配图也会在 episode_images 中单列，未定阶段的配图只保留在完整档案。若仅有配图或已采纳造型，状态为 partial，frames 仍为空。配图的 preview_sample 不并入正片取色。
 

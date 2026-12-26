@@ -194,7 +194,10 @@ for name, group, alt, role, focus, episodes, *_ in people:
         profile['episode_images'] = previews[cid]
     if cid in designs:
         profile['design_references'] = designs[cid]
-    knowledge = [dict(source=sources[k][0], url=sources[k][1], kind=kind, notes=note)
+    phases_by_source = data.get('knowledge_variants', {}).get(name, {})
+    assert set(phases_by_source.values()) <= {v['id'] for v in versions}
+    knowledge = [dict(source=sources[k][0], url=sources[k][1], kind=kind, notes=note,
+                      **({'variant': phases_by_source[k]} if k in phases_by_source else {}))
                  for actor,k,kind,note in data.get('knowledge_notes', []) if actor == name]
     if knowledge:
         profile['knowledge_notes'] = knowledge

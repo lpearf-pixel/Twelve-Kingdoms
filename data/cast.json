@@ -480,10 +480,16 @@
         "仅限发行方第二盒内容物缩图。右页下方黑发幼童，浅色衣层和袖部可辨。下身轮廓不清，不能辨鞋。勿作回戴装。"
       ],
       [
-        "snow21",
-        "蓬莱 · 幼年雪庭",
+        "snow_novel",
+        "小说 · 蓬莱幼年雪庭",
         "",
-        "高里要短黑发，双手收在胸前，浅色长袖与长裤可辨。画面下方保留脚下地面，足端太小，鞋履待核。仅作雪庭衣形参考，不并入学生期、蓬山或回戴。"
+        "雪落在肩头，手冻红，膝盖裸露。融雪顺小腿流入袜内。未交代裤型、袜色或鞋式。"
+      ],
+      [
+        "snow21",
+        "TV · 蓬莱幼年雪庭",
+        "",
+        "高里要短黑发，双手收在胸前。浅色长袖，长裤遮膝，裤脚近踝处有褶。双足下方留有地面，鞋袜分界不清。勿用小说露膝描写补画。"
       ]
     ],
     "骁宗": [
@@ -2864,6 +2870,36 @@
       "wh_gobo",
       "二手索引 · 待核",
       "《风之万里》上卷按 White Heart／新潮页码查姓名（30／35）、年貌（85／92）和村民欲处刑时向月溪报信（141／150）。报信方向待核，不据此判断最初知情时间。"
+    ],
+    [
+      "泰麒",
+      "seaP12",
+      "小说正文 · 雪庭",
+      "在中庭站了一个多小时，手和裸露的膝盖冻得发红，已失去知觉。"
+    ],
+    [
+      "泰麒",
+      "seaP13",
+      "小说正文 · 雪庭",
+      "否认划伤洗面间地板，不知道是谁所为。"
+    ],
+    [
+      "泰麒",
+      "seaP14",
+      "小说正文 · 雪庭",
+      "想进屋取暖，却不愿为此认下自己没做的事。"
+    ],
+    [
+      "泰麒",
+      "seaP15",
+      "小说正文 · 雪庭",
+      "融雪沿小腿流入袜内。先感到背后有暖风，随后看见仓房与土墙之间伸出的白皙手臂，没看见伸手的人。回忆弟弟前一天取球时落泪，不能据此把弟弟放进当前画面。"
+    ],
+    [
+      "泰麒",
+      "seaP16",
+      "小说正文 · 雪庭",
+      "把前臂的动作理解为招手，朝暖风方向走去。雪上留下小脚印，鞋式仍不明。"
     ]
   ],
   "publication_variants": {
@@ -3180,6 +3216,26 @@
     "windFamily": [
       "新潮社 · 祥瓊介绍",
       "https://www.shinchosha.co.jp/12kokuki/series/5.html"
+    ],
+    "seaP12": [
+      "新潮文库《风之海 迷宫之岸》序章第 12 页",
+      "https://www.shinchosha.co.jp/images_v2/book/browsing/124054/124054_2412.jpg"
+    ],
+    "seaP13": [
+      "新潮文库《风之海 迷宫之岸》序章第 13 页",
+      "https://www.shinchosha.co.jp/images_v2/book/browsing/124054/124054_2413.jpg"
+    ],
+    "seaP14": [
+      "新潮文库《风之海 迷宫之岸》序章第 14 页",
+      "https://www.shinchosha.co.jp/images_v2/book/browsing/124054/124054_2414.jpg"
+    ],
+    "seaP15": [
+      "新潮文库《风之海 迷宫之岸》序章第 15 页",
+      "https://www.shinchosha.co.jp/images_v2/book/browsing/124054/124054_2415.jpg"
+    ],
+    "seaP16": [
+      "新潮文库《风之海 迷宫之岸》序章第 16 页",
+      "https://www.shinchosha.co.jp/images_v2/book/browsing/124054/124054_2416.jpg"
     ]
   },
   "publication_panels": {
@@ -3205,5 +3261,14 @@
     "BOOK4-C031": "https://www.shinchosha.co.jp/12kokuki/img/log/20121130_2.png",
     "BOOK2U-C001": "https://www.shinchosha.co.jp/12kokuki/img/log/20120518_2.png",
     "BOOK8P185-C046": "https://www.shinchosha.co.jp/12kokuki/img/log/20140117_2.png"
+  },
+  "knowledge_variants": {
+    "泰麒": {
+      "seaP12": "snow_novel",
+      "seaP13": "snow_novel",
+      "seaP14": "snow_novel",
+      "seaP15": "snow_novel",
+      "seaP16": "snow_novel"
+    }
   }
 }

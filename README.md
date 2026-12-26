@@ -1,6 +1,6 @@
 # 十二国记｜原著与动画补完研究
 
-[铃的旅装与蓬莱离家装](docs/character-assets.md#铃的旅装与蓬莱离家装) · [芳国王宫与里家查页](docs/stills.md#芳国王宫与里家查页)
+[高里要雪庭衣着的版本差异](docs/character-assets.md#高里要的雪庭衣着) · [铃的旅装与蓬莱离家装](docs/character-assets.md#铃的旅装与蓬莱离家装) · [芳国王宫与里家查页](docs/stills.md#芳国王宫与里家查页)
 
 [45 集配音与零截图人物对照](docs/stills.md#配音与零截图人物对照) · [乐俊鼠形正背对照](docs/character-assets.md#乐俊鼠形正背对照)
 
