@@ -1,5 +1,13 @@
 # 分集彩色参考
 
+## 元州额链与翻领
+
+Hulu 日本 · 2026-12-26 · 与 DA42-C031 的额链近景可能重合，保守计作补充视野。两人均未见足部，站坐及时间码待核。331×186 配图左上角为原点，取 5×5 各通道中位数，仅代表配图环境色。
+
+|分集配图|人物与可见范围|
+|---|---|
+|[![第 42 集](https://images.prod.hjholdings.tv/d3urerHm/uploads/migration/c8436f4c-4b8d-466e-b91d-c23e49952e76.jpg?h=447&q=80&w=331)](https://www.hulu.jp/the-twelve-kingdoms/assets?ht=episode&so=ena)|[更夜](../characters/C035/) · HU42-C035 · 斜背，面向画右。画左黑发，灰白翻领下有一圈黄边，肩部有浅色斜带。头顶及下身出画。 浅蓝背衣 (57, 139) #A9BBCD<br>[六太](../characters/C031/) · HU42-C031 · 近正面低头。画右金发垂至颊侧，细链中央有浅色圆珠，眉头下压。只见头肩。 额发 (272, 64) #DCBA59|
+
 ## 六太在蓬莱的幼年人形
 
 |第 11 集 · Bandai Channel|[六太 C031](../characters/C031/) · `horai11`|

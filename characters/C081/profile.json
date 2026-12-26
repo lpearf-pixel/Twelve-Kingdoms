@@ -49,5 +49,13 @@
       "episode": null,
       "time": null
     }
+  ],
+  "knowledge_notes": [
+    {
+      "source": "第 22 集《书简》配音表",
+      "url": "https://www.mau2.com/anime/juunikokuki/ep/22",
+      "kind": "TV 配音定位",
+      "notes": "第22集《书简》列豊老師（たてかべ和也）。只定位集数，同框身份与时间码待核。"
+    }
   ]
 }

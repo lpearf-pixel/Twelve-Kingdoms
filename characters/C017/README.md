@@ -50,7 +50,7 @@
 
 ![第 27 集 05:14 · 右向斜侧](../../assets/stills/ep27/05-14.jpg)
 
-[第 27 集 05:14 · 右向斜侧](https://tubitv.com/tv-shows/556891/s01-e27-a-great-distance-in-the-wind-the-sky-at-dawn-pt-5) · Z2705 · court　眼神偏侧，可辨金色花形耳饰、绿珠、环形鬓发和红绳。非严格侧面。
+[第 27 集 05:14 · 右向斜侧](https://tubitv.com/tv-shows/556891/s01-e27-a-great-distance-in-the-wind-the-sky-at-dawn-pt-5) · Z2705 · court　眼神偏侧，可辨金色花形耳饰、绿珠、环形鬓发和红绳。非严格侧面。画左花饰下另垂一颗绿珠，右缘被鬓发遮挡。
 
 ![第 27 集 05:23 · 伸手局部](../../assets/stills/ep27/05-23.jpg)
 

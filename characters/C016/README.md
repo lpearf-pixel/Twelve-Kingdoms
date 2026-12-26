@@ -12,6 +12,10 @@
 
 - [中岛阳子](../C001/) → [靖共](../C016/)　察觉其在幕后支持呀峰、升纮 · TV 第39集禁军出现后。此前不预设阳子已知　[TV 第39集 · d动画商城剧情简介](https://animestore.docomo.ne.jp/animestore/ci_pc?workId=11296&partId=11296039)
 
+## 配音与辨认线索
+
+**TV 配音定位** · [第 22 集《书简》配音表](https://www.mau2.com/anime/juunikokuki/ep/22)　第22集《书简》列靖共（佐々木誠二）。只定位集数，同框身份与时间码待核。
+
 ## 待核图片
 
 [逐张确认](../../docs/design-review.md) · 未采纳，不用于制作或取色。

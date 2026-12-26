@@ -1,5 +1,7 @@
 # 十二国记｜原著与动画补完研究
 
+[书简配音核对](docs/stills.md#书简配音核对) · [行旅鞋口、初敕袍缘、珠晶耳坠与供麒虹膜](docs/character-assets.md#鞋口袍缘与面部细节)
+
 [恭国与雁国同框取色](docs/character-assets.md#恭国与雁国同框取色) · 第 28 集 18:13 对照珠晶和供麒的外袖，第 41 集 03:49 分查六太白袖与成笙护甲下摆。
 
 [采麟与华胥扉绘](docs/portraits.md#采麟与华胥扉绘) · 采麒 C046 的彩封 `kasho` 与黑白扉绘 `kasho185` 分查。扉绘只见头颈，未计入正片。
@@ -102,7 +104,7 @@
 |---|---|
 |[![第 17 集](https://is1-ssl.mzstatic.com/image/thumb/Q3dpNC2kSZvbMBAdMrsQkw/340x261KF.TVALC02.webp?color=969085&style=l)](https://tv.apple.com/jp/episode/%E9%A2%A8%E3%81%AE%E6%B5%B7-%E8%BF%B7%E5%AE%AE%E3%81%AE%E5%B2%B8--%E4%B8%89%E7%AB%A0/umc.cmc.4anx44yz8pwp8nf2jbanzoq4o?showId=umc.cmc.2dietkwrdddpedk32ar757bd5)|[![第 18 集](https://is1-ssl.mzstatic.com/image/thumb/jninUW9UaKRoaRLxAgwcIA/340x261KF.TVALC02.webp?color=356B52&style=l)](https://tv.apple.com/jp/episode/%E9%A2%A8%E3%81%AE%E6%B5%B7-%E8%BF%B7%E5%AE%AE%E3%81%AE%E5%B2%B8--%E5%9B%9B%E7%AB%A0/umc.cmc.5khuhsnm2tvtc7fkvay8asqjp?showId=umc.cmc.2dietkwrdddpedk32ar757bd5)|
 
-[芥瑚展开翼与阳子渡海校服](docs/episode-images.md#渡海与雁国同行) · [白汕子露齿、泰麒雪庭、清秀侧脸与阳子远甫同框](docs/episode-images.md#雪庭与室内同框) · [阳子与景麒赴明郭](docs/episode-images.md#赴明郭) · [蓬山衣领与腰带](docs/episode-images.md#蓬山衣领与腰带) · [六太在蓬莱的幼年人形](docs/episode-images.md#六太在蓬莱的幼年人形) · [100 张独立分集配图，涉及 25 人、136 条人物标注（含 4 张补充视野的 6 条标注）](docs/episode-images.md)。外链配图单列，不计作带时间码截图或三视图验收。
+[芥瑚展开翼与阳子渡海校服](docs/episode-images.md#渡海与雁国同行) · [白汕子露齿、泰麒雪庭、清秀侧脸与阳子远甫同框](docs/episode-images.md#雪庭与室内同框) · [阳子与景麒赴明郭](docs/episode-images.md#赴明郭) · [蓬山衣领与腰带](docs/episode-images.md#蓬山衣领与腰带) · [六太在蓬莱的幼年人形](docs/episode-images.md#六太在蓬莱的幼年人形) · [元州额链与翻领](docs/episode-images.md#元州额链与翻领) · [100 张独立分集配图，涉及 25 人、138 条人物标注（含 5 张补充视野的 8 条标注）](docs/episode-images.md)。外链配图单列，不计作带时间码截图或三视图验收。
 
 |芥瑚与阳子 · 第 2 集|塙麟 · 第 5 集|阳子武装站姿 · 第 36 集|
 |---|---|---|
@@ -132,7 +134,7 @@
 
 [景麒](characters/C002/) · [乐俊](characters/C003/) · [铃](characters/C004/) · [祥琼](characters/C005/) · [泰麒](characters/C021/) · [骁宗](characters/C022/) · [李斋](characters/C023/) · [尚隆](characters/C030/) · [六太](characters/C031/)
 
-[姓名查询](characters/index.json) · [关系表](characters/relations.json) · [单人数据示例](characters/C001/profile.json)。个人页包含同框补注和新增取色，[66 张正片截图、108 条人物标注](docs/stills.md)与[256 个实测取色点](docs/character-assets.md)分开计数。
+[姓名查询](characters/index.json) · [关系表](characters/relations.json) · [单人数据示例](characters/C001/profile.json)。个人页包含同框补注和新增取色，[66 张正片截图、108 条人物标注](docs/stills.md)与[260 个实测取色点](docs/character-assets.md)分开计数。
 
 |[渡边老师](characters/C053/) · 01 集 10:36|[天犬](characters/C052/)与更夜 · 41 集 09:16|
 |---|---|

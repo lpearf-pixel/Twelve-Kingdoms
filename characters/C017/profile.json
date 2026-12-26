@@ -96,7 +96,7 @@
       "time": "05:14",
       "source": "https://tubitv.com/tv-shows/556891/s01-e27-a-great-distance-in-the-wind-the-sky-at-dawn-pt-5",
       "view": "右向斜侧",
-      "notes": "眼神偏侧，可辨金色花形耳饰、绿珠、环形鬓发和红绳。非严格侧面。",
+      "notes": "眼神偏侧，可辨金色花形耳饰、绿珠、环形鬓发和红绳。非严格侧面。画左花饰下另垂一颗绿珠，右缘被鬓发遮挡。",
       "variant": "court",
       "path": "assets/stills/ep27/05-14.jpg",
       "url": "https://raw.githubusercontent.com/lpearf-pixel/Twelve-Kingdoms/main/assets/stills/ep27/05-14.jpg",
@@ -544,6 +544,15 @@
         510
       ],
       "frame": "Z2808"
+    },
+    {
+      "part": "宫装耳坠绿珠",
+      "hex": "#16665C",
+      "xy": [
+        234,
+        316
+      ],
+      "frame": "Z2705"
     }
   ],
   "publications": [

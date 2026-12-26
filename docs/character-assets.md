@@ -1,5 +1,14 @@
 # 人物模型资产总览
 
+## 鞋口、袍缘与面部细节
+
+以下均取自既有截图，记录局部环境色。窄边与虹膜的取样可能混入描线或反光。
+
+- [Y0601](../assets/stills/ep06/21-34.jpg) · 中岛阳子 · 行旅画左脚踝 (427, 427) #D19B86。画左脚踝露肤处位于裤口下方，取样避开裤脚与鞋面。
+- [Y3901](../assets/stills/ep39/22-56.jpg) · 中岛阳子 · 初敕袍摆金边 (96, 372) #787355。金边横过黑袍下部，边下仍留有一段黑布。
+- [Z2705](../assets/stills/ep27/05-14.jpg) · 珠晶 · 宫装耳坠绿珠 (234, 316) #16665C。画左花饰下另垂一颗绿珠，右缘被鬓发遮挡。
+- [K2804](../assets/stills/ep28/17-41.jpg) · 供麒 · 画右虹膜 (577, 215) #3A384E。画右眼虹膜偏蓝灰，瞳孔附近有亮点。
+
 [系列宣传图](portraits.md#系列宣传图) · `promo_da` 分查阳子、苍猿、乐俊、杉本和浅野。[蓝光第四盒内封](portraits.md#蓝光第四盒内封) · `box4_inner` 分查尚隆甲胄与六太舟中坐姿。两图均为外链，不计入正片或分集配图。
 
 ## 蓬莱教室逆光
@@ -122,7 +131,7 @@
 |---|---|
 |[![第 17 集](https://is1-ssl.mzstatic.com/image/thumb/Q3dpNC2kSZvbMBAdMrsQkw/340x261KF.TVALC02.webp?color=969085&style=l)](https://tv.apple.com/jp/episode/%E9%A2%A8%E3%81%AE%E6%B5%B7-%E8%BF%B7%E5%AE%AE%E3%81%AE%E5%B2%B8--%E4%B8%89%E7%AB%A0/umc.cmc.4anx44yz8pwp8nf2jbanzoq4o?showId=umc.cmc.2dietkwrdddpedk32ar757bd5)|[![第 18 集](https://is1-ssl.mzstatic.com/image/thumb/jninUW9UaKRoaRLxAgwcIA/340x261KF.TVALC02.webp?color=356B52&style=l)](https://tv.apple.com/jp/episode/%E9%A2%A8%E3%81%AE%E6%B5%B7-%E8%BF%B7%E5%AE%AE%E3%81%AE%E5%B2%B8--%E5%9B%9B%E7%AB%A0/umc.cmc.5khuhsnm2tvtc7fkvay8asqjp?showId=umc.cmc.2dietkwrdddpedk32ar757bd5)|
 
-[蓬山衣领与腰带](episode-images.md#蓬山衣领与腰带) · [六太在蓬莱的幼年人形](episode-images.md#六太在蓬莱的幼年人形) · [100 张独立分集配图，涉及 25 人、136 条人物标注（含 4 张补充视野的 6 条标注）](episode-images.md)。外链配图单列，不计作带时间码截图或三视图验收。
+[蓬山衣领与腰带](episode-images.md#蓬山衣领与腰带) · [六太在蓬莱的幼年人形](episode-images.md#六太在蓬莱的幼年人形) · [元州额链与翻领](episode-images.md#元州额链与翻领) · [100 张独立分集配图，涉及 25 人、138 条人物标注（含 5 张补充视野的 8 条标注）](episode-images.md)。外链配图单列，不计作带时间码截图或三视图验收。
 
 [逐镜看图](stills.md) · [按人物筛选](../data/character-assets.csv) · [取色坐标](../data/character-colors.csv) · [画集查页](model-sheets.md)
 
@@ -206,7 +215,7 @@
 
 第 28 集 18:13 同框分取珠晶髻后发亮面和供麒白袖口。阳子行旅裤亮褶取自第 6 集 16:00，初敕额发高光取自第 39 集 20:39。亮面只反映当时受光。
 
-256 个截图取色点中，阳子的剑柄包布来自行旅装 Y0602，束发饰来自初敕 Y3902。珠晶冠饰亮面取自在位 Z2705。供麒 K2802 的青色只用于临时覆布，常服高领另查 K2804。
+260 个截图取色点中，阳子的剑柄包布来自行旅装 Y0602，束发饰来自初敕 Y3902。珠晶冠饰亮面取自在位 Z2705。供麒 K2802 的青色只用于临时覆布，常服高领另查 K2804。
 
 [动画 DVD 封绘](portraits.md#动画-dvd-封绘)覆盖 19 人（含展目列名）。《风之万里》第 3 卷可对照祥琼头巾与桓魋腰带，第 4 卷可对照虎啸与大木铃的领巾，第 5 卷可见鞋履，但片名遮腿。斡由与苍猿可核侧脸，阳子行旅装为屈腿持剑，武装为骑乘，均不能补站姿缺口。
 

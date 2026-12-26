@@ -10,7 +10,7 @@
   ],
   "group": "雁国",
   "role": "与六太相识的少年",
-  "focus": "幼年、青年与犬狼真君分开",
+  "focus": "幼年、青年（第42集浅蓝衣单列）与犬狼真君分开",
   "variants": [
     {
       "id": "child",
@@ -32,6 +32,12 @@
       "id": "guardian",
       "title": "犬狼真君",
       "note": "第16、17、19集有该名义配音。幼年同行图不能说明《图南之翼》时期天犬的身份。",
+      "frame_ids": []
+    },
+    {
+      "id": "yuan42",
+      "title": "元州 · 第42集浅蓝衣",
+      "note": "仅见上身。翻领、肩缘与第41集灰褐外衣分查。",
       "frame_ids": []
     }
   ],
@@ -209,7 +215,7 @@
   ],
   "artbook_pages": "幼年91a全身及背面、91b表情4态，犬狼神君68全身、背面及皮甲、69表情6态，DVD 封绘19。《东之海神》新潮81页与六太同列、白心79页与天犬ろくた同列（仅展目）",
   "turnaround": "未核齐",
-  "missing": "犬狼真君已有兜帽正侧局部，HU16 补腰带结，缺露足站姿与背面",
+  "missing": "犬狼真君已有兜帽正侧局部，HU16 补腰带结，缺露足站姿与背面，第42集同装下身与鞋履待核",
   "production_ready": false,
   "episode_images": [
     {
@@ -364,6 +370,35 @@
           179
         ],
         "hex": "#C3C3B9"
+      },
+      "provider": "Hulu 日本",
+      "size": [
+        331,
+        186
+      ],
+      "supplemental_view": true
+    },
+    {
+      "id": "HU42-C035",
+      "episode": 42,
+      "time": null,
+      "source": "https://www.hulu.jp/the-twelve-kingdoms/assets?ht=episode&so=ena",
+      "image": "https://images.prod.hjholdings.tv/d3urerHm/uploads/migration/c8436f4c-4b8d-466e-b91d-c23e49952e76.jpg?h=447&q=80&w=331",
+      "sha256": "e14d48245a369318bf0f015ff4390ecb713e85b663793088edb1ecc3a2badf54",
+      "view": "斜背，面向画右",
+      "variant": "yuan42",
+      "notes": "斜背，面向画右。画左黑发，灰白翻领下有一圈黄边，肩部有浅色斜带。头顶及下身出画。",
+      "status": "已验图，时间码待核",
+      "date": "2026-12-26",
+      "feet_visible": false,
+      "full_body": false,
+      "preview_sample": {
+        "part": "浅蓝背衣",
+        "xy": [
+          57,
+          139
+        ],
+        "hex": "#A9BBCD"
       },
       "provider": "Hulu 日本",
       "size": [

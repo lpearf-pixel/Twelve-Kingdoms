@@ -123,7 +123,7 @@
       "time": "17:41",
       "source": "https://tubitv.com/tv-shows/556892/s01-e28-a-great-distance-in-the-wind-the-sky-at-dawn-pt-6",
       "view": "近正面上身",
-      "notes": "金发向后分束，眉间微蹙，灰青高领与金色横扣清楚，裁至胸前。",
+      "notes": "金发向后分束，眉间微蹙，灰青高领与金色横扣清楚，裁至胸前。画右眼虹膜偏蓝灰，瞳孔附近有亮点。",
       "variant": "court",
       "path": "assets/stills/ep28/17-41.jpg",
       "url": "https://raw.githubusercontent.com/lpearf-pixel/Twelve-Kingdoms/main/assets/stills/ep28/17-41.jpg",
@@ -391,6 +391,15 @@
         461
       ],
       "frame": "K2805"
+    },
+    {
+      "part": "画右虹膜",
+      "hex": "#3A384E",
+      "xy": [
+        577,
+        215
+      ],
+      "frame": "K2804"
     }
   ],
   "publications": [

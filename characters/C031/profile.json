@@ -413,7 +413,7 @@
   ],
   "artbook_pages": "36、37，幼年89，DVD 封绘 12，DVD 封绘 19，《东之海神》新潮81页与更夜、219页与骊媚同列，白心121页与骊媚及斡由、209页与骊媚同列（仅展目），《青阳之曲》14页（卷封已核，内页未验），总集篇封绘22（仅列名，位置未核）。《东之海神》第一章，新潮51页、白心43页（仅展目），DVD 封绘 9，蓝光内封125（已看内容物缩图）",
   "turnaround": "未核齐",
-  "missing": "蓬莱幼年仅见上身，缺下装与足部，元州额链与常服各缺含鞋正侧背",
+  "missing": "蓬莱幼年仅见上身，缺下装与足部，元州额链与常服各缺含鞋正侧背，第42集同装下身与鞋履待核",
   "production_ready": false,
   "episode_images": [
     {
@@ -548,6 +548,35 @@
         540
       ],
       "supplemental_view": false
+    },
+    {
+      "id": "HU42-C031",
+      "episode": 42,
+      "time": null,
+      "source": "https://www.hulu.jp/the-twelve-kingdoms/assets?ht=episode&so=ena",
+      "image": "https://images.prod.hjholdings.tv/d3urerHm/uploads/migration/c8436f4c-4b8d-466e-b91d-c23e49952e76.jpg?h=447&q=80&w=331",
+      "sha256": "e14d48245a369318bf0f015ff4390ecb713e85b663793088edb1ecc3a2badf54",
+      "view": "近正面低头",
+      "variant": "captive",
+      "notes": "近正面低头。画右金发垂至颊侧，细链中央有浅色圆珠，眉头下压。只见头肩。",
+      "status": "已验图，时间码待核",
+      "date": "2026-12-26",
+      "feet_visible": false,
+      "full_body": false,
+      "preview_sample": {
+        "part": "额发",
+        "xy": [
+          272,
+          64
+        ],
+        "hex": "#DCBA59"
+      },
+      "provider": "Hulu 日本",
+      "size": [
+        331,
+        186
+      ],
+      "supplemental_view": true
     }
   ],
   "design_references": [
