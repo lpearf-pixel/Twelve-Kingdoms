@@ -30,6 +30,12 @@
       "title": "出版 · 风之万里 下卷第 266 页",
       "note": "待定色，未见同画彩稿。不与 TV 共用。",
       "frame_ids": []
+    },
+    {
+      "id": "dvd016",
+      "title": "出版 · 风之万里 DVD 第4卷",
+      "note": "仅封绘，出版色。左后方露臂，橙黄领巾覆肩，棕色衣身，手扶腰侧。下身有遮挡。",
+      "frame_ids": []
     }
   ],
   "frames": [
@@ -141,6 +147,17 @@
       "date": "2026-12-20",
       "image_bottom": "https://www.shinchosha.co.jp/12kokuki/img/log/20130505_4.png",
       "variant": "wind_battle"
+    },
+    {
+      "id": "DVD016-C010",
+      "work": "风之万里 黎明之空 4",
+      "type": "DVD 封绘",
+      "notes": "动画设定画集 16 页，姬路展目 256。左后方露臂，橙黄领巾覆肩，棕色衣身，手扶腰侧。下身有遮挡。",
+      "source": "https://www.suruga-ya.jp/kaitori/kaitori_detail/128009849",
+      "image": "https://cdn.suruga-ya.jp/pics_webp/boxart_m/128009849m.jpg.webp",
+      "status": "出版色，已看包装缩图，非正片",
+      "date": "2026-12-26",
+      "variant": "dvd016"
     }
   ],
   "relations": [
@@ -167,7 +184,7 @@
     38,
     39
   ],
-  "artbook_pages": "77，青阳之曲18、69（据展目，已核出版社缩图）",
+  "artbook_pages": "77，青阳之曲18、69（据展目，已核出版社缩图），DVD 封绘 16",
   "turnaround": "未核齐",
   "missing": "完整正脸与全身",
   "production_ready": false,

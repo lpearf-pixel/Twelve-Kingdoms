@@ -4,7 +4,7 @@
 
 铃，蓬莱出身　｜　庆国及庆国相关人物　｜　检索名 鈴、木鈴、木铃、铃、大木鈴
 
-**5 张电视画面**　仙籍时期与旅装分开。画集查页 74a全身与背面、74b表情（木鈴），青阳之曲16、62（据展目，已核出版社缩图），总集篇封绘23（仅列名，位置未核）。待补 同装全身正侧背核验。
+**5 张电视画面**　仙籍时期与旅装分开。画集查页 74a全身与背面、74b表情（木鈴），青阳之曲16、62（据展目，已核出版社缩图），总集篇封绘23（仅列名，位置未核），DVD 封绘 13（仅列名），DVD 封绘 16，DVD 封绘 17。待补 同装全身正侧背核验。
 
 ![第 34 集 15:07 · 近正面](../../assets/stills/ep34/15-07.jpg)
 
@@ -29,6 +29,12 @@
 **第27集 · 赴才国王宫** `palace27`　08:08 披发，交领露白。分集配图仅参照含泪表情，不推定同一秒或同装。　M27-05
 
 **第38集 · 三人左向侧面** `group38`　右侧束发，耳前有碎发。仅有分集配图，不能核对鞋履或对话时间。　暂无已归类镜头
+
+**出版 · 风之万里 DVD 第1卷** `dvd013`　仅封绘，出版色。展目列名。画面有高座、深紫宽袖与前景人物，缩图不足以逐人核准位置，暂不分配服装和时期。　暂无已归类镜头
+
+**出版 · 风之万里 DVD 第4卷** `dvd016`　仅封绘，出版色。右后方低束发、深蓝衣与橙黄领巾，侧脸朝右，前景遮挡下身。　暂无已归类镜头
+
+**出版 · 风之万里 DVD 第5卷** `dvd017`　仅封绘，出版色。画左向左侧身，低束发，黄褐披肩压在浅蓝衣外，手扶剑柄，脚穿深色鞋。片名挡腿。　暂无已归类镜头
 
 ## 人物关系与发生时点
 
@@ -125,5 +131,17 @@ AC14549 · 近正面 · 见鞋　束发，浅色外衣、深色前幅和宽裤�
 <a href="https://www.shinchosha.co.jp/12kokuki/log/43.html"><img src="https://www.shinchosha.co.jp/12kokuki/img/log/20130505_1.png" width="339" alt="风之万里 黎明之空 上卷第 111 页（上）"><br><img src="https://www.shinchosha.co.jp/12kokuki/img/log/20130505_2.png" width="339" alt="风之万里 黎明之空 上卷第 111 页（下）"></a>
 
 [BOOK5P111-C004 风之万里 黎明之空 上卷第 111 页 · 黑白插画](https://www.shinchosha.co.jp/12kokuki/log/43.html)　展目82，《青阳之曲》62页。上方侧身攀崖，长发扬起，一手执绳，长袖与束腰衣摆向下垂，双腿屈起，足部与岩面重叠。左下有赤虎。 · [待定色，未见同画彩稿](https://www.shinchosha.co.jp/12kokuki/img/log/20130505_1.png)
+
+![风之万里 黎明之空 1 DVD 封绘](https://cdn.suruga-ya.jp/pics_webp/boxart_m/128009261m.jpg.webp)
+
+[DVD013-C004 风之万里 黎明之空 1 · DVD 封绘](https://www.suruga-ya.jp/kaitori/kaitori_detail/128009261)　动画设定画集 13 页，姬路展目 253。展目列名。画面有高座、深紫宽袖与前景人物，缩图不足以逐人核准位置，暂不分配服装和时期。 · [出版色，已看包装缩图，非正片](https://cdn.suruga-ya.jp/pics_webp/boxart_m/128009261m.jpg.webp)
+
+![风之万里 黎明之空 4 DVD 封绘](https://cdn.suruga-ya.jp/pics_webp/boxart_m/128009849m.jpg.webp)
+
+[DVD016-C004 风之万里 黎明之空 4 · DVD 封绘](https://www.suruga-ya.jp/kaitori/kaitori_detail/128009849)　动画设定画集 16 页，姬路展目 256。右后方低束发、深蓝衣与橙黄领巾，侧脸朝右，前景遮挡下身。 · [出版色，已看包装缩图，非正片](https://cdn.suruga-ya.jp/pics_webp/boxart_m/128009849m.jpg.webp)
+
+![风之万里 黎明之空 5 DVD 封绘](https://cdn.suruga-ya.jp/pics_webp/boxart_m/128010006m.jpg.webp)
+
+[DVD017-C004 风之万里 黎明之空 5 · DVD 封绘](https://www.suruga-ya.jp/kaitori/kaitori_detail/128010006)　动画设定画集 17 页，姬路展目 257。画左向左侧身，低束发，黄褐披肩压在浅蓝衣外，手扶剑柄，脚穿深色鞋。片名挡腿。 · [出版色，已看包装缩图，非正片](https://cdn.suruga-ya.jp/pics_webp/boxart_m/128010006m.jpg.webp)
 
 候选集号　17 21 23 24 25 26 27 28 29 30 31 32 33 34 35 36 37 38 39

@@ -4,15 +4,23 @@
 
 翠微君　｜　其他国家与使令　｜　检索名 翠微君梨耀
 
-**2 张电视画面**　发饰和常服。画集查页 98。待补 同装全身正侧背核验。
+**2 张电视画面**　发饰和常服。画集查页 98a 翠微君全身与背面（AG31a）、98b 表情3态（AG31b）（仅展目）。待补 同装全身正侧背核验。
 
 ![第 27 集 09:41 · 偏正面](../../assets/stills/ep27/09-41.jpg)
 
-[第 27 集 09:41 · 偏正面](https://tubitv.com/tv-shows/556891/s01-e27-a-great-distance-in-the-wind-the-sky-at-dawn-pt-5) · M27-03 · 阶段待核　高髻两侧有深粉花饰，双金簪横穿，耳环下垂长坠。高髻上缘出画
+[第 27 集 09:41 · 偏正面](https://tubitv.com/tv-shows/556891/s01-e27-a-great-distance-in-the-wind-the-sky-at-dawn-pt-5) · M27-03 · court27　高髻两侧有深粉花饰，双金簪横穿，耳环下垂长坠。高髻上缘出画
+
+## 剧情阶段与造型判断（含剧透）
+
+**才宫 · 第27集** `court27`　08:51 低眉，09:41 抬眼微启唇。高髻两侧的花饰与横簪可对照，两张都看不到鞋。　M27-04 / M27-03
 
 ## 人物关系与发生时点
 
 - [梨耀](../C044/) → [大木铃](../C004/)　苛待在身边服役的铃 · TV 第25集，铃离开前，尚寄望景王能救她　[TV 第25集 · Hulu 日本分集简介](https://www.hulu.jp/watch/60740276)
+
+## 出版目录线索
+
+**出版目录** · [大阪展设定目录第 2 页](https://yamadakawaraban.ninja-web.net/TVanimationTwelveKingdomsCharacterBlueprintList_osaka20240502.pdf#page=2)　98a 翠微君全身与背面（AG31a）、98b 表情3态（AG31b）。未核原稿，不能补作正片视角。
 
 ## 镜头色样
 
@@ -24,7 +32,7 @@
 
 ![第 27 集 08:51 · 低眉俯视](../../assets/stills/ep27/08-51.jpg)
 
-[第 27 集 08:51 · 低眉俯视](https://tubitv.com/tv-shows/556891/s01-e27-a-great-distance-in-the-wind-the-sky-at-dawn-pt-5) · M27-04 · 阶段待核　细眉与眼尾上挑，低头时耳饰靠近颈侧
+[第 27 集 08:51 · 低眉俯视](https://tubitv.com/tv-shows/556891/s01-e27-a-great-distance-in-the-wind-the-sky-at-dawn-pt-5) · M27-04 · court27　细眉与眼尾上挑，低头时耳饰靠近颈侧
 
 ## [分集配图](../../docs/episode-images.md) · 平台外链，时间码待核
 

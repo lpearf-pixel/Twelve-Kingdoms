@@ -2,23 +2,31 @@
 
 [人物目录](../) · [读取 JSON](profile.json) · [画集索引](../../docs/model-sheets.md)
 
-庆国将领　｜　庆国及庆国相关人物　｜　检索名 桓魋
+庆国将领　｜　庆国及庆国相关人物　｜　检索名 青辛
 
-**2 张电视画面**　人形、兽形与军装。画集查页 75，青阳之曲18（据展目，已核出版社缩图）。待补 同装全身正侧背核验。
+**2 张电视画面**　人形、兽形与军装。画集查页 75a 青辛全身与背面（AG33b）、75b 表情6态（AG33a）（仅展目），青阳之曲18（据展目，已核出版社缩图），DVD 封绘 15。待补 同装全身正侧背核验。
 
 ![第 40 集 10:56 · 左侧面](../../assets/stills/ep40/10-56.jpg)
 
-[第 40 集 10:56 · 左侧面](https://tubitv.com/tv-shows/556904/s01-e40-ally-of-the-moon) · M40-12 · 阶段待核　黑发束起，额前尖发束，耳廓和下颌清楚。冠顶裁切
+[第 40 集 10:56 · 左侧面](https://tubitv.com/tv-shows/556904/s01-e40-ally-of-the-moon) · M40-12 · envoy40　黑发后束，额前尖发垂到眼前，眉头压低，双唇闭合。头顶出画，不能确认冠形，仅露少量灰蓝衣领，鞋出画。
 
 ## 剧情阶段与造型判断（含剧透）
 
+**芳国送信 · 第40集** `envoy40`　10:56 左侧脸，11:57 与月溪同框，画面右缘裁身，不能判定整套军装。　M40-12 / M40-17
+
 **出版 · 风之万里 下卷彩封** `wind_cover`　出版色，非动画核色。不与 TV 共用。　暂无已归类镜头
+
+**出版 · 风之万里 DVD 第3卷** `dvd015`　仅封绘，出版色。左上束发低头，一臂抬起，灰紫宽袖、浅腰带。前景与片名挡住下身，鞋不可辨。　暂无已归类镜头
 
 ## 人物关系与发生时点
 
 - [中岛阳子](../C001/) → [桓魋](../C009/)　派遣送信 · TV 第40集，庆国致芳国的亲书　[TV 第40集 · d动画商城剧情简介](https://animestore.docomo.ne.jp/animestore/ci_pc?partId=11296040&workId=11296)
 
 - [桓魋](../C009/) → [月溪](../C041/)　奉命携信拜访 · TV 第40集，桓魋到访时听说月溪已任假王，不能据此断定月溪已经接受　[TV 第40集 · d动画商城剧情简介](https://animestore.docomo.ne.jp/animestore/ci_pc?partId=11296040&workId=11296)
+
+## 出版目录线索
+
+**出版目录** · [大阪展设定目录第 2 页](https://yamadakawaraban.ninja-web.net/TVanimationTwelveKingdomsCharacterBlueprintList_osaka20240502.pdf#page=2)　75a 青辛全身与背面（AG33b）、75b 表情6态（AG33a）。未核原稿，不能补作正片视角。
 
 ## 镜头色样
 
@@ -30,7 +38,7 @@
 
 ![第 40 集 11:57 · 左向站姿局部](../../assets/stills/ep40/11-57.jpg)
 
-[第 40 集 11:57 · 左向站姿局部](https://tubitv.com/tv-shows/556904/s01-e40-ally-of-the-moon) · M40-17 · 阶段待核　右缘人物朝左，束发、深色外层、浅色下摆和鞋尖可见。右半身被画框截断，远景不能量比例。
+[第 40 集 11:57 · 左向站姿局部](https://tubitv.com/tv-shows/556904/s01-e40-ally-of-the-moon) · M40-17 · envoy40　右缘人物朝左，束发、深色外层、浅色下摆和鞋尖可见。右半身被画框截断，远景不能量比例。
 
 ## [分集配图](../../docs/episode-images.md) · 平台外链，时间码待核
 
@@ -53,5 +61,9 @@ AC14530 · 斜正 · 见鞋　执长兵器，短甲、浅色褶片、绑腿。
 ![风之万里 黎明之空 下卷彩封 彩色卷封](https://www.shinchosha.co.jp/12kokuki/img/log/20130328_2.jpg)
 
 [BOOK5L-C009 风之万里 黎明之空 下卷彩封 · 彩色卷封](https://www.shinchosha.co.jp/12kokuki/log/41.html)　展目78，《青阳之曲》18页。左后斜正面，深发、浅褐外袍与深色交领，腰下与前景交叠。左下露出一只褐靴，无法单凭封面确定归属。 · [出版色，非动画核色](https://www.shinchosha.co.jp/12kokuki/img/log/20130328_2.jpg)
+
+![风之万里 黎明之空 3 DVD 封绘](https://cdn.suruga-ya.jp/pics_webp/boxart_m/128009840m.jpg.webp)
+
+[DVD015-C009 风之万里 黎明之空 3 · DVD 封绘](https://www.suruga-ya.jp/kaitori/kaitori_detail/128009840)　动画设定画集 15 页，姬路展目 255。左上束发低头，一臂抬起，灰紫宽袖、浅腰带。前景与片名挡住下身，鞋不可辨。 · [出版色，已看包装缩图，非正片](https://cdn.suruga-ya.jp/pics_webp/boxart_m/128009840m.jpg.webp)
 
 候选集号　33 34 35 36 37 38 39 40

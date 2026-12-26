@@ -8,7 +8,17 @@
   "group": "其他国家与使令",
   "role": "翠微君",
   "focus": "发饰和常服",
-  "variants": [],
+  "variants": [
+    {
+      "id": "court27",
+      "title": "才宫 · 第27集",
+      "note": "08:51 低眉，09:41 抬眼微启唇。高髻两侧的花饰与横簪可对照，两张都看不到鞋。",
+      "frame_ids": [
+        "M27-04",
+        "M27-03"
+      ]
+    }
+  ],
   "frames": [
     {
       "id": "M27-03",
@@ -17,7 +27,7 @@
       "source": "https://tubitv.com/tv-shows/556891/s01-e27-a-great-distance-in-the-wind-the-sky-at-dawn-pt-5",
       "view": "偏正面",
       "notes": "高髻两侧有深粉花饰，双金簪横穿，耳环下垂长坠。高髻上缘出画",
-      "variant": null,
+      "variant": "court27",
       "path": "assets/stills/ep27/09-41.jpg",
       "url": "https://raw.githubusercontent.com/lpearf-pixel/Twelve-Kingdoms/main/assets/stills/ep27/09-41.jpg",
       "sha256": "c071133b249a9ae7f503894e71f0895320178514949be7b65ce91c56b180b92f"
@@ -29,7 +39,7 @@
       "source": "https://tubitv.com/tv-shows/556891/s01-e27-a-great-distance-in-the-wind-the-sky-at-dawn-pt-5",
       "view": "低眉俯视",
       "notes": "细眉与眼尾上挑，低头时耳饰靠近颈侧",
-      "variant": null,
+      "variant": "court27",
       "path": "assets/stills/ep27/08-51.jpg",
       "url": "https://raw.githubusercontent.com/lpearf-pixel/Twelve-Kingdoms/main/assets/stills/ep27/08-51.jpg",
       "sha256": "e511fcf21136465d47b86ec093d169cde1b08578abebb13a4de3c779a279cc89"
@@ -84,7 +94,7 @@
     25,
     27
   ],
-  "artbook_pages": "98",
+  "artbook_pages": "98a 翠微君全身与背面（AG31a）、98b 表情3态（AG31b）（仅展目）",
   "turnaround": "未核齐",
   "missing": "同装全身正侧背核验",
   "production_ready": false,
@@ -132,6 +142,14 @@
       "evidence": "third_party",
       "official_color": false,
       "turnaround_verified": false
+    }
+  ],
+  "knowledge_notes": [
+    {
+      "source": "大阪展设定目录第 2 页",
+      "url": "https://yamadakawaraban.ninja-web.net/TVanimationTwelveKingdomsCharacterBlueprintList_osaka20240502.pdf#page=2",
+      "kind": "出版目录",
+      "notes": "98a 翠微君全身与背面（AG31a）、98b 表情3态（AG31b）。未核原稿，不能补作正片视角。"
     }
   ]
 }

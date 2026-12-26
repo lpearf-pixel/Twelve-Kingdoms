@@ -136,7 +136,7 @@
 |---|---|---|---|
 |[![东之海神 西之沧海 2](https://cdn.suruga-ya.jp/database/pics_webp/game/128010899.jpg.webp)](https://www.suruga-ya.jp/product/detail/128010899)|[![月之影 影之海 2](https://cdn.suruga-ya.jp/database/pics_webp/game/128007817.jpg.webp)](https://www.suruga-ya.jp/product/detail/128007817)|[![月之影 影之海 3](https://cdn.suruga-ya.jp/pics_webp/boxart_m/128008022m.jpg.webp)](https://www.suruga-ya.jp/kaitori/kaitori_detail/128008022)|[![月之影 影之海 转章](https://cdn.suruga-ya.jp/database/pics_webp/game/128009024.jpg.webp)](https://www.suruga-ya.jp/product/detail/128009024)|
 
-[13 张动画 DVD 封绘与 28 条人物标注](docs/portraits.md#动画-dvd-封绘) · 出版色，独立于带时间码截图。
+[17 张动画 DVD 封绘与 38 条人物标注（含展目列名）](docs/portraits.md#动画-dvd-封绘) · 出版色，独立于带时间码截图。
 
 ## [人物模型资产总览](docs/character-assets.md)
 

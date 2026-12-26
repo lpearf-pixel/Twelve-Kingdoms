@@ -4,7 +4,7 @@
 
 止水乡长　｜　庆国及庆国相关人物　｜　检索名 昇紘
 
-**0 张电视画面**　官服与车驾。画集查页 86a 初稿与87a 修改稿均列全身及背面，86b 表情5态、87b 表情4态（目录）。待补 首张可辨认正片图，R014 仅待核。
+**0 张电视画面**　官服与车驾。画集查页 86a 初稿与87a 修改稿均列全身及背面，86b 表情5态、87b 表情4态（目录），上卷363页仅列车驾与清秀。待补 首张可辨认正片图，R014 仅待核。
 
 暂无电视截图。候选集号仅作检索线索。
 
@@ -23,6 +23,10 @@
 ## 当时所知与行动
 
 **知情时点** · [TV 第37集 · Apple TV 日本分集简介](https://tv.apple.com/jp/episode/%E9%A2%A8%E3%81%AE%E4%B8%87%E9%87%8C-%E9%BB%8E%E6%98%8E%E3%81%AE%E7%A9%BA--%E5%8D%81%E5%9B%9B%E7%AB%A0/umc.cmc.1wwc8r03osjy1uae9mjfusabj?showId=umc.cmc.2dietkwrdddpedk32ar757bd5)　见到阳子的红发后认出身份，不能前推至她进入乡城前。
+
+## 出版目录线索
+
+**出版目录** · [姬路展小说目录第 89 项](https://yamadakawaraban.ninja-web.net/event2025_12himeji_Episode_Novel_TwelveKingdoms_Illustration.pdf#page=3)　新潮文库《风之万里 黎明之空》上卷第九章 363 页（《青阳之曲》65 页）列清秀和升纮的马车。未核插图，不能据此认定升纮本人入画或由他驾车。
 
 ## [第三方造型参考](../../docs/design-references.md) · 原稿及官方颜色待核
 

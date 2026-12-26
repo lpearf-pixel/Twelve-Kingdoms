@@ -2,11 +2,23 @@
   "schema": 1,
   "id": "C045",
   "name": "采王",
-  "aliases": [],
+  "aliases": [
+    "黄姑"
+  ],
   "group": "其他国家与使令",
   "role": "才国之王",
   "focus": "朝服",
-  "variants": [],
+  "variants": [
+    {
+      "id": "court27",
+      "title": "才宫 · 第27集",
+      "note": "08:56 垂眼微张嘴，10:39 闭口蹙眉，青绿耳坠垂在脸侧，后者可见金边交领，均未见鞋。",
+      "frame_ids": [
+        "M27-01",
+        "M27-02"
+      ]
+    }
+  ],
   "frames": [
     {
       "id": "M27-02",
@@ -15,7 +27,7 @@
       "source": "https://tubitv.com/tv-shows/556891/s01-e27-a-great-distance-in-the-wind-the-sky-at-dawn-pt-5",
       "view": "正面至领口",
       "notes": "金簪、灰发、垂珠、蓝灰领边和金色滚边。可与低眉表情对照",
-      "variant": null,
+      "variant": "court27",
       "path": "assets/stills/ep27/10-39.jpg",
       "url": "https://raw.githubusercontent.com/lpearf-pixel/Twelve-Kingdoms/main/assets/stills/ep27/10-39.jpg",
       "sha256": "7e54b612959a7f81733a9b0c54952369df8fe57f33226bb0a3ce5750cac0ef8a"
@@ -27,7 +39,7 @@
       "source": "https://tubitv.com/tv-shows/556891/s01-e27-a-great-distance-in-the-wind-the-sky-at-dawn-pt-5",
       "view": "正面特写",
       "notes": "灰发后梳，双排青绿耳坠。眼睑下垂，嘴微张",
-      "variant": null,
+      "variant": "court27",
       "path": "assets/stills/ep27/08-56.jpg",
       "url": "https://raw.githubusercontent.com/lpearf-pixel/Twelve-Kingdoms/main/assets/stills/ep27/08-56.jpg",
       "sha256": "8d264888c34717783cbe4c59f96983d118df9a1ca6e0b03b4c5cd1afe162d3eb"
@@ -102,7 +114,7 @@
     26,
     27
   ],
-  "artbook_pages": "80",
+  "artbook_pages": "80a 黄姑全身与背面（AG36b）、80b 表情5态（AG36a）（仅展目）",
   "turnaround": "未核齐",
   "missing": "同装全身正侧背核验",
   "production_ready": false,
@@ -126,6 +138,14 @@
       "evidence": "third_party",
       "official_color": false,
       "turnaround_verified": false
+    }
+  ],
+  "knowledge_notes": [
+    {
+      "source": "大阪展设定目录第 2 页",
+      "url": "https://yamadakawaraban.ninja-web.net/TVanimationTwelveKingdomsCharacterBlueprintList_osaka20240502.pdf#page=2",
+      "kind": "出版目录",
+      "notes": "80a 黄姑全身与背面（AG36b）、80b 表情5态（AG36a）。未核原稿，不能补作正片视角。"
     }
   ]
 }

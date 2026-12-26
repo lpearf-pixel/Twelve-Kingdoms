@@ -20,6 +20,10 @@
 
 - [升纮](../C014/) → [清秀](../C006/)　其车轧死清秀 · TV 第32集，铃获知相关消息后决意复仇　[TV 第32集 · Hulu 日本分集简介](https://www.hulu.jp/watch/60740253)
 
+## 出版目录线索
+
+**出版目录** · [姬路展小说目录第 89 项](https://yamadakawaraban.ninja-web.net/event2025_12himeji_Episode_Novel_TwelveKingdoms_Illustration.pdf#page=3)　新潮文库《风之万里 黎明之空》上卷第九章 363 页（《青阳之曲》65 页）列清秀和升纮的马车。未核插图，不能据此认定升纮本人入画或由他驾车。
+
 ## 镜头色样
 
 ![镜头色值与坐标](colors.svg)

@@ -2,15 +2,32 @@
   "schema": 1,
   "id": "C009",
   "name": "桓魋",
-  "aliases": [],
+  "aliases": [
+    "青辛"
+  ],
   "group": "庆国及庆国相关人物",
   "role": "庆国将领",
   "focus": "人形、兽形与军装",
   "variants": [
     {
+      "id": "envoy40",
+      "title": "芳国送信 · 第40集",
+      "note": "10:56 左侧脸，11:57 与月溪同框，画面右缘裁身，不能判定整套军装。",
+      "frame_ids": [
+        "M40-12",
+        "M40-17"
+      ]
+    },
+    {
       "id": "wind_cover",
       "title": "出版 · 风之万里 下卷彩封",
       "note": "出版色，非动画核色。不与 TV 共用。",
+      "frame_ids": []
+    },
+    {
+      "id": "dvd015",
+      "title": "出版 · 风之万里 DVD 第3卷",
+      "note": "仅封绘，出版色。左上束发低头，一臂抬起，灰紫宽袖、浅腰带。前景与片名挡住下身，鞋不可辨。",
       "frame_ids": []
     }
   ],
@@ -21,8 +38,8 @@
       "time": "10:56",
       "source": "https://tubitv.com/tv-shows/556904/s01-e40-ally-of-the-moon",
       "view": "左侧面",
-      "notes": "黑发束起，额前尖发束，耳廓和下颌清楚。冠顶裁切",
-      "variant": null,
+      "notes": "黑发后束，额前尖发垂到眼前，眉头压低，双唇闭合。头顶出画，不能确认冠形，仅露少量灰蓝衣领，鞋出画。",
+      "variant": "envoy40",
       "path": "assets/stills/ep40/10-56.jpg",
       "url": "https://raw.githubusercontent.com/lpearf-pixel/Twelve-Kingdoms/main/assets/stills/ep40/10-56.jpg",
       "sha256": "fb362720bec00ca21aad1392518d5534b868c539fc05a24ebd8af9074b1b03a3"
@@ -34,7 +51,7 @@
       "source": "https://tubitv.com/tv-shows/556904/s01-e40-ally-of-the-moon",
       "view": "左向站姿局部",
       "notes": "右缘人物朝左，束发、深色外层、浅色下摆和鞋尖可见。右半身被画框截断，远景不能量比例。",
-      "variant": null,
+      "variant": "envoy40",
       "path": "assets/stills/ep40/11-57.jpg",
       "url": "https://raw.githubusercontent.com/lpearf-pixel/Twelve-Kingdoms/main/assets/stills/ep40/11-57.jpg",
       "sha256": "aaad9190f0e3c652fa711a15aa91232169d7a0a5072e68e80731705f990f70bb"
@@ -81,6 +98,17 @@
       "status": "出版色，非动画核色",
       "date": "2026-12-20",
       "variant": "wind_cover"
+    },
+    {
+      "id": "DVD015-C009",
+      "work": "风之万里 黎明之空 3",
+      "type": "DVD 封绘",
+      "notes": "动画设定画集 15 页，姬路展目 255。左上束发低头，一臂抬起，灰紫宽袖、浅腰带。前景与片名挡住下身，鞋不可辨。",
+      "source": "https://www.suruga-ya.jp/kaitori/kaitori_detail/128009840",
+      "image": "https://cdn.suruga-ya.jp/pics_webp/boxart_m/128009840m.jpg.webp",
+      "status": "出版色，已看包装缩图，非正片",
+      "date": "2026-12-26",
+      "variant": "dvd015"
     }
   ],
   "relations": [
@@ -117,7 +145,7 @@
     39,
     40
   ],
-  "artbook_pages": "75，青阳之曲18（据展目，已核出版社缩图）",
+  "artbook_pages": "75a 青辛全身与背面（AG33b）、75b 表情6态（AG33a）（仅展目），青阳之曲18（据展目，已核出版社缩图），DVD 封绘 15",
   "turnaround": "未核齐",
   "missing": "同装全身正侧背核验",
   "production_ready": false,
@@ -165,6 +193,14 @@
       "evidence": "third_party",
       "official_color": false,
       "turnaround_verified": false
+    }
+  ],
+  "knowledge_notes": [
+    {
+      "source": "大阪展设定目录第 2 页",
+      "url": "https://yamadakawaraban.ninja-web.net/TVanimationTwelveKingdomsCharacterBlueprintList_osaka20240502.pdf#page=2",
+      "kind": "出版目录",
+      "notes": "75a 青辛全身与背面（AG33b）、75b 表情6态（AG33a）。未核原稿，不能补作正片视角。"
     }
   ]
 }

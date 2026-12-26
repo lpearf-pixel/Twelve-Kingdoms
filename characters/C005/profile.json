@@ -40,6 +40,24 @@
       "title": "第38集 · 三人左向侧面",
       "note": "中间卷发和粉色领缘，肩线有遮挡。仅有分集配图，不能核对鞋履或对话时间。",
       "frame_ids": []
+    },
+    {
+      "id": "dvd013",
+      "title": "出版 · 风之万里 DVD 第1卷",
+      "note": "仅封绘，出版色。展目列名。画面有高座、深紫宽袖与前景人物，缩图不足以逐人核准位置，暂不分配服装和时期。",
+      "frame_ids": []
+    },
+    {
+      "id": "dvd015",
+      "title": "出版 · 风之万里 DVD 第3卷",
+      "note": "仅封绘，出版色。右下向右转头，浅蓝紫发、棕色头巾、紫灰交领。织具与片名遮挡下身，未见鞋。",
+      "frame_ids": []
+    },
+    {
+      "id": "dvd017",
+      "title": "出版 · 风之万里 DVD 第5卷",
+      "note": "仅封绘，出版色。画右向右转头，浅色长发外散，粉衣配浅色宽袖，右下可见鞋尖。箱体及片名遮腿，站坐待核。",
+      "frame_ids": []
     }
   ],
   "frames": [
@@ -116,6 +134,39 @@
       "status": "出版色，非动画核色",
       "date": "2026-12-20",
       "variant": "wind_cover"
+    },
+    {
+      "id": "DVD013-C005",
+      "work": "风之万里 黎明之空 1",
+      "type": "DVD 封绘",
+      "notes": "动画设定画集 13 页，姬路展目 253。展目列名。画面有高座、深紫宽袖与前景人物，缩图不足以逐人核准位置，暂不分配服装和时期。",
+      "source": "https://www.suruga-ya.jp/kaitori/kaitori_detail/128009261",
+      "image": "https://cdn.suruga-ya.jp/pics_webp/boxart_m/128009261m.jpg.webp",
+      "status": "出版色，已看包装缩图，非正片",
+      "date": "2026-12-26",
+      "variant": "dvd013"
+    },
+    {
+      "id": "DVD015-C005",
+      "work": "风之万里 黎明之空 3",
+      "type": "DVD 封绘",
+      "notes": "动画设定画集 15 页，姬路展目 255。右下向右转头，浅蓝紫发、棕色头巾、紫灰交领。织具与片名遮挡下身，未见鞋。",
+      "source": "https://www.suruga-ya.jp/kaitori/kaitori_detail/128009840",
+      "image": "https://cdn.suruga-ya.jp/pics_webp/boxart_m/128009840m.jpg.webp",
+      "status": "出版色，已看包装缩图，非正片",
+      "date": "2026-12-26",
+      "variant": "dvd015"
+    },
+    {
+      "id": "DVD017-C005",
+      "work": "风之万里 黎明之空 5",
+      "type": "DVD 封绘",
+      "notes": "动画设定画集 17 页，姬路展目 257。画右向右转头，浅色长发外散，粉衣配浅色宽袖，右下可见鞋尖。箱体及片名遮腿，站坐待核。",
+      "source": "https://www.suruga-ya.jp/kaitori/kaitori_detail/128010006",
+      "image": "https://cdn.suruga-ya.jp/pics_webp/boxart_m/128010006m.jpg.webp",
+      "status": "出版色，已看包装缩图，非正片",
+      "date": "2026-12-26",
+      "variant": "dvd017"
     }
   ],
   "relations": [
@@ -239,7 +290,7 @@
     39,
     40
   ],
-  "artbook_pages": "十六岁72a全身与背面、72b表情6态，王宫73a全身与背面、73b表情3态（仅展目），青阳之曲16（据展目，已核出版社缩图），总集篇封绘23（仅列名，位置未核）",
+  "artbook_pages": "十六岁72a全身与背面、72b表情6态，王宫73a全身与背面、73b表情3态（仅展目），青阳之曲16（据展目，已核出版社缩图），总集篇封绘23（仅列名，位置未核），DVD 封绘 13（仅列名），DVD 封绘 15，DVD 封绘 17",
   "turnaround": "未核齐",
   "missing": "同装全身正侧背核验",
   "production_ready": false,

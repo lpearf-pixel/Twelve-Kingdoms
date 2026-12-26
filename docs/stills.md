@@ -282,7 +282,7 @@ BOOK2R-C003 · 鼠形仰望阳子，圆耳、眼周深浅毛色分界、口鼻�
 
 |画面|出处与可见范围|
 |---|---|
-|[![桓魋 左侧面](../assets/stills/ep40/10-56.jpg)](../assets/stills/ep40/10-56.jpg)|[第 40 集](https://tubitv.com/tv-shows/556904/s01-e40-ally-of-the-moon) **10:56** · M40-12<br>**左侧面**<br>黑发束起，额前尖发束，耳廓和下颌清楚。冠顶裁切|
+|[![桓魋 左侧面](../assets/stills/ep40/10-56.jpg)](../assets/stills/ep40/10-56.jpg)|[第 40 集](https://tubitv.com/tv-shows/556904/s01-e40-ally-of-the-moon) **10:56** · M40-12<br>**左侧面**<br>黑发后束，额前尖发垂到眼前，眉头压低，双唇闭合。头顶出画，不能确认冠形，仅露少量灰蓝衣领，鞋出画。|
 |[![桓魋在右缘](../assets/stills/ep40/11-57.jpg)](../assets/stills/ep40/11-57.jpg)|[第 40 集](https://tubitv.com/tv-shows/556904/s01-e40-ally-of-the-moon) **11:57** · M40-17<br>**左向站姿局部**<br>右缘人物朝左，束发、深色外层、浅色下摆和鞋尖可见。右半身被画框截断，远景不能量比例。|
 
 ### 虎啸
@@ -326,6 +326,8 @@ BOOK2R-C003 · 鼠形仰望阳子，圆耳、眼周深浅毛色分界、口鼻�
 待截图，先查第 15、20、24、28、29、30、32、33、34、39 集。
 
 ### 升纮
+
+[姬路展目 89](https://yamadakawaraban.ninja-web.net/event2025_12himeji_Episode_Novel_TwelveKingdoms_Illustration.pdf#page=3) · 新潮文库《风之万里 黎明之空》上卷第九章 363 页（《青阳之曲》65 页）列清秀和升纮的马车。未核插图，不能据此认定升纮本人入画或由他驾车。
 
 [第37集简介](https://tv.apple.com/jp/episode/%E9%A2%A8%E3%81%AE%E4%B8%87%E9%87%8C-%E9%BB%8E%E6%98%8E%E3%81%AE%E7%A9%BA--%E5%8D%81%E5%9B%9B%E7%AB%A0/umc.cmc.1wwc8r03osjy1uae9mjfusabj?showId=umc.cmc.2dietkwrdddpedk32ar757bd5)定位到阳子找到升纮、升纮凭红发认出她的场景。未核时间码。
 
