@@ -700,7 +700,7 @@
   ],
   "artbook_pages": "高里要60校服全身、背面及西装外套，61表情7态。幼年人形62全身、背面及胸扣，63表情7态（仅展目），白银卷1封面（青阳之曲 28），DVD 封绘 10，DVD 封绘 11，DVD 封绘 12，魔性の子封面（青阳之曲 6），《風の海 迷宮の岸》147页（出版局部），《黄昏の岸 暁の天》43页（出版局部），初版《魔性之子》久远之庭5（已核封面），黄昏卷封（青阳之曲26，已核出版社图），白心《风之海》上103页（51）、下25页（54），仅展目，风之海新潮卷封（青阳之曲12，展目46），新潮社年龄专题两图（书页待核），白银卷一215、卷二31与307、卷三205与267、卷四381页（仅目录），总集篇封绘22（已核包装），蓝光内封120（已看内容物缩图）",
   "turnaround": "未核齐",
-  "missing": "蓬山左侧衣层可见，缺同装平视含鞋三面及回戴独立依据",
+  "missing": "蓬山左侧衣层可见，HU15 与 HU16 分别补翻领与肩衣，缺同装平视含鞋三面及回戴独立依据",
   "production_ready": false,
   "episode_images": [
     {
@@ -1006,6 +1006,64 @@
         186
       ],
       "supplemental_view": false
+    },
+    {
+      "id": "HU15-C021",
+      "episode": 15,
+      "time": null,
+      "source": "https://www.hulu.jp/the-twelve-kingdoms/assets?ht=episode&so=ena",
+      "image": "https://images.prod.hjholdings.tv/d3urerHm/uploads/migration/b0e20ed7-6ee7-40ec-b841-05a332bac339.jpg?h=447&q=80&w=331",
+      "sha256": "2dfe7ff94490bbdb65a57e3ffd5ec0af4229f3bf82cfe8708bf3b48e5c312960",
+      "view": "近正面",
+      "variant": "child",
+      "notes": "近正面。黑发垂至肩头，浅蓝翻领在胸前交成 V 形，头顶、胸以下与双脚出画。补 AT15-C021 下缘，画右手臂归属待核。",
+      "status": "已验图，时间码待核",
+      "date": "2026-12-26",
+      "feet_visible": false,
+      "full_body": false,
+      "preview_sample": {
+        "part": "浅蓝衣领",
+        "xy": [
+          133,
+          163
+        ],
+        "hex": "#B5D0E0"
+      },
+      "provider": "Hulu 日本",
+      "size": [
+        331,
+        186
+      ],
+      "supplemental_view": true
+    },
+    {
+      "id": "HU16-C021",
+      "episode": 16,
+      "time": null,
+      "source": "https://www.hulu.jp/the-twelve-kingdoms/assets?ht=episode&so=ena",
+      "image": "https://images.prod.hjholdings.tv/d3urerHm/uploads/migration/e6318cbd-f5e1-4e6d-a257-882ba511603c.jpg?h=447&q=80&w=331",
+      "sha256": "5e252490fea87c3f54181344bdefa7ef1562af1d3ca22af9273f270fad7369f2",
+      "view": "左向低头",
+      "variant": "child",
+      "notes": "左向低头。画右黑发披肩，暗色肩衣与胸前细绳露出，胸下及脚出画。补 AT16-C021，同框不足以判断他已知对方身份。",
+      "status": "已验图，时间码待核",
+      "date": "2026-12-26",
+      "feet_visible": false,
+      "full_body": false,
+      "preview_sample": {
+        "part": "肩衣",
+        "xy": [
+          273,
+          174
+        ],
+        "hex": "#46474C"
+      },
+      "provider": "Hulu 日本",
+      "size": [
+        331,
+        186
+      ],
+      "supplemental_view": true
     }
   ],
   "design_references": [

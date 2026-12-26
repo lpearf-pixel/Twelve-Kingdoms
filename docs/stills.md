@@ -40,7 +40,7 @@
 
 第 6 集 · 阳子行旅装与鼠形乐俊。侧面局部，腿脚未入画。
 
-[白汕子露齿、泰麒雪庭、清秀侧脸与阳子远甫同框](episode-images.md#雪庭与室内同框) · [阳子与景麒赴明郭](episode-images.md#赴明郭) · [99 张独立分集配图，涉及 25 人、132 条人物标注（含 2 张补充视野的 3 条标注）](episode-images.md)。外链配图单列，不计作带时间码截图或三视图验收。
+[白汕子露齿、泰麒雪庭、清秀侧脸与阳子远甫同框](episode-images.md#雪庭与室内同框) · [阳子与景麒赴明郭](episode-images.md#赴明郭) · [蓬山衣领与腰带](episode-images.md#蓬山衣领与腰带) · [99 张独立分集配图，涉及 25 人、135 条人物标注（含 4 张补充视野的 6 条标注）](episode-images.md)。外链配图单列，不计作带时间码截图或三视图验收。
 
 [人物模型资产总览](character-assets.md) · [实测取色](../data/character-colors.csv)
 
@@ -516,6 +516,10 @@ BOOK2R-C003 · 鼠形仰望阳子，圆耳、眼周深浅毛色分界、口鼻�
 
 ### 泰麒
 
+[第 16 集](episode-images.md#蓬山衣领与腰带) · HU16-C021 · 左向低头。画右黑发披肩，暗色肩衣与胸前细绳露出，胸下及脚出画。补 AT16-C021，同框不足以判断他已知对方身份。时间码待核。
+
+[第 15 集](episode-images.md#蓬山衣领与腰带) · HU15-C021 · 近正面。黑发垂至肩头，浅蓝翻领在胸前交成 V 形，头顶、胸以下与双脚出画。补 AT15-C021 下缘，画右手臂归属待核。时间码待核。
+
 [Hulu 日本第 21 集](episode-images.md#雪庭与室内同框) · HU21-C021 · 正面站立远景。高里要短黑发，双手收在胸前，浅色长袖与长裤可辨。画面下方保留脚下地面，足端太小，鞋履待核。仅作雪庭衣形参考，不并入学生期、蓬山或回戴。
 
 [![十二国记的世界 · 风之海 迷宫之岸篇](https://cdn.suruga-ya.jp/pics_webp/boxart_m/128013445m.jpg.webp)](https://www.suruga-ya.jp/kaitori/kaitori_detail/128013445)
@@ -800,6 +804,8 @@ BOOK10V4-C029 · 白銀の墟 玄の月（四） · 出版色。向画面右侧�
 |[![成笙 背面至腰](../assets/stills/ep41/21-16.jpg)](../assets/stills/ep41/21-16.jpg)|[第 41 集](https://tubitv.com/tv-shows/556905/s01-e41-sea-god-of-the-east-azure-sea-of-the-west-pt-1) **21:16** · TV41-28<br>**背面至腰**<br>左侧赭黄披肩后缘呈尖角，下身不全。暗腰带横穿背部，腰下蓝灰衣片向外展开，腿脚出画。|
 
 ### 更夜
+
+[第 16 集](episode-images.md#蓬山衣领与腰带) · HU16-C035 · 右向侧面。画左手握木杖，灰蓝袖旁可见浅色腰带与结，头顶、腿脚出画。补 AT16-C035 腰部。时间码待核。
 
 [![U-NEXT 第44集](https://imgc.nxtv.jp/img/info/eps/00004/ED00004780.png?f=jpg&q=H&p=W320)](https://video.unext.jp/episode/SID0002220/ED00004780)
 

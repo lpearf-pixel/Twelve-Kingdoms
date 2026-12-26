@@ -1,5 +1,14 @@
 # 分集彩色参考
 
+## 蓬山衣领与腰带
+
+Hulu 日本 · 2026-12-26 · 第 15、16 集与 Apple TV 同构图，仅补下缘视野。分集配图时间码待核，331×186 PNG 左上角起算，5×5 中位色只供画面对照，不计入正片色卡。
+
+|分集配图|人物与可见范围|
+|---|---|
+|[![第 15 集](https://images.prod.hjholdings.tv/d3urerHm/uploads/migration/b0e20ed7-6ee7-40ec-b841-05a332bac339.jpg?h=447&q=80&w=331)](https://www.hulu.jp/the-twelve-kingdoms/assets?ht=episode&so=ena)|[泰麒](../characters/C021/) · HU15-C021 · 近正面。黑发垂至肩头，浅蓝翻领在胸前交成 V 形，头顶、胸以下与双脚出画。补 AT15-C021 下缘，画右手臂归属待核。 浅蓝衣领 (133, 163) #B5D0E0|
+|[![第 16 集](https://images.prod.hjholdings.tv/d3urerHm/uploads/migration/e6318cbd-f5e1-4e6d-a257-882ba511603c.jpg?h=447&q=80&w=331)](https://www.hulu.jp/the-twelve-kingdoms/assets?ht=episode&so=ena)|[更夜](../characters/C035/) · HU16-C035 · 右向侧面。画左手握木杖，灰蓝袖旁可见浅色腰带与结，头顶、腿脚出画。补 AT16-C035 腰部。 腰带结 (112, 179) #C3C3B9<br>[泰麒](../characters/C021/) · HU16-C021 · 左向低头。画右黑发披肩，暗色肩衣与胸前细绳露出，胸下及脚出画。补 AT16-C021，同框不足以判断他已知对方身份。 肩衣 (273, 174) #46474C|
+
 ## 赴明郭
 
 Hulu 日本 · 2026-12-26 · [第 33 集简介](https://www.hulu.jp/watch/60740282)说明阳子带景麒赴明郭调查和州。铃听到的传闻不能当作同行两人已经知情的证据。下图来自分集列表，正片时间码待核。取色按读取的 331×186 PNG 左上角起算，取 5×5 中位数，独立于正片色卡。

@@ -209,7 +209,7 @@
   ],
   "artbook_pages": "幼年91a全身及背面、91b表情4态，犬狼神君68全身、背面及皮甲、69表情6态，DVD 封绘19。《东之海神》新潮81页与六太同列、白心79页与天犬ろくた同列（仅展目）",
   "turnaround": "未核齐",
-  "missing": "犬狼真君已有兜帽正侧局部，缺露足站姿与背面",
+  "missing": "犬狼真君已有兜帽正侧局部，HU16 补腰带结，缺露足站姿与背面",
   "production_ready": false,
   "episode_images": [
     {
@@ -342,6 +342,35 @@
         180
       ],
       "supplemental_view": false
+    },
+    {
+      "id": "HU16-C035",
+      "episode": 16,
+      "time": null,
+      "source": "https://www.hulu.jp/the-twelve-kingdoms/assets?ht=episode&so=ena",
+      "image": "https://images.prod.hjholdings.tv/d3urerHm/uploads/migration/e6318cbd-f5e1-4e6d-a257-882ba511603c.jpg?h=447&q=80&w=331",
+      "sha256": "5e252490fea87c3f54181344bdefa7ef1562af1d3ca22af9273f270fad7369f2",
+      "view": "右向侧面",
+      "variant": "guardian",
+      "notes": "右向侧面。画左手握木杖，灰蓝袖旁可见浅色腰带与结，头顶、腿脚出画。补 AT16-C035 腰部。",
+      "status": "已验图，时间码待核",
+      "date": "2026-12-26",
+      "feet_visible": false,
+      "full_body": false,
+      "preview_sample": {
+        "part": "腰带结",
+        "xy": [
+          112,
+          179
+        ],
+        "hex": "#C3C3B9"
+      },
+      "provider": "Hulu 日本",
+      "size": [
+        331,
+        186
+      ],
+      "supplemental_view": true
     }
   ],
   "design_references": [
