@@ -35,8 +35,8 @@ Tubi S01 版，播放器显示全长 25:11。点击集号打开正片，再按�
 |[K2803](../assets/stills/ep28/17-36.jpg)|[28](https://tubitv.com/tv-shows/556892/s01-e28-a-great-distance-in-the-wind-the-sky-at-dawn-pt-6)|17:36|供麒|俯拍背面全身|左侧金发至发梢、宽袖、深色袍摆和双鞋完整入画。长发遮后领，俯视透视缩短身高。|
 |[Z2807](../assets/stills/ep28/17-36.jpg)|[28](https://tubitv.com/tv-shows/556892/s01-e28-a-great-distance-in-the-wind-the-sky-at-dawn-pt-6)|17:36|珠晶|俯拍背面站姿|右侧发髻至后裙下缘入画。深背片白边、浅黄绿宽袖、粉紫与白色裙层清楚，鞋被裙遮住。|
 |[K2804](../assets/stills/ep28/17-41.jpg)|[28](https://tubitv.com/tv-shows/556892/s01-e28-a-great-distance-in-the-wind-the-sky-at-dawn-pt-6)|17:41|供麒|近正面上身|金发向后分束，眉间微蹙，灰青高领与金色横扣清楚，裁至胸前。|
-|[K2805](../assets/stills/ep28/18-13.jpg)|[28](https://tubitv.com/tv-shows/556892/s01-e28-a-great-distance-in-the-wind-the-sky-at-dawn-pt-6)|18:13|供麒|斜正面屈膝|右侧抬头，脸颊红痕、白袖口、门襟扣件与手背可见。非站姿。|
-|[Z2808](../assets/stills/ep28/18-13.jpg)|[28](https://tubitv.com/tv-shows/556892/s01-e28-a-great-distance-in-the-wind-the-sky-at-dawn-pt-6)|18:13|珠晶|右向斜背|左侧髻后红绳、白领、红色肩穗与浅色宽袖可辨，下半身出画。|
+|[K2805](../assets/stills/ep28/18-13.jpg)|[28](https://tubitv.com/tv-shows/556892/s01-e28-a-great-distance-in-the-wind-the-sky-at-dawn-pt-6)|18:13|供麒|斜正面屈膝|右侧抬头，脸颊红痕、白袖口、门襟扣件与手背可见。非站姿。眉梢下垂，口微张。额发向后分束，耳旁发梢转红棕，脚出画。画右外袖呈灰紫色，领边的浅色折线沿胸前向下延伸。画面左侧的手搭在抬起的膝上，手指弯曲。|
+|[Z2808](../assets/stills/ep28/18-13.jpg)|[28](https://tubitv.com/tv-shows/556892/s01-e28-a-great-distance-in-the-wind-the-sky-at-dawn-pt-6)|18:13|珠晶|右向斜背|左侧髻后红绳、白领、红色肩穗与浅色宽袖可辨，下半身出画。髻后绳结横展成双环，颈侧另见红色坠饰，肩穗上缘为白色弧边。肩穗下露出浅黄绿色宽袖，袖外侧可见赭黄色三角形色块。|
 |[Z2704](../assets/stills/ep27/03-49.jpg)|[27](https://tubitv.com/tv-shows/556891/s01-e27-a-great-distance-in-the-wind-the-sky-at-dawn-pt-5)|03:49|珠晶|斜正面说话|眉梢上挑，双眼睁开，唇微分。冠顶被裁，额前发束弯成环，画右耳下有绿坠。圆扣位于立领正中，白边沿深灰外层延至肩头。胸以下和鞋出画。|
 |K2701|[27](https://tubitv.com/tv-shows/556891/s01-e27-a-great-distance-in-the-wind-the-sky-at-dawn-pt-5)|04:36|供麒|站姿远景|头脚入画，站在桌左，长袍下露出双足。人物很小，朝向待核|
 |Z2701|[27](https://tubitv.com/tv-shows/556891/s01-e27-a-great-distance-in-the-wind-the-sky-at-dawn-pt-5)|04:36|珠晶|桌边坐姿|桌右，桌案挡住部分衣裙，勿据此计算站立身高|

@@ -216,7 +216,7 @@
       "time": "18:13",
       "source": "https://tubitv.com/tv-shows/556892/s01-e28-a-great-distance-in-the-wind-the-sky-at-dawn-pt-6",
       "view": "右向斜背",
-      "notes": "左侧髻后红绳、白领、红色肩穗与浅色宽袖可辨，下半身出画。髻后绳结横展成双环，颈侧另见红色坠饰，肩穗上缘为白色弧边。",
+      "notes": "左侧髻后红绳、白领、红色肩穗与浅色宽袖可辨，下半身出画。髻后绳结横展成双环，颈侧另见红色坠饰，肩穗上缘为白色弧边。肩穗下露出浅黄绿色宽袖，袖外侧可见赭黄色三角形色块。",
       "variant": "court",
       "path": "assets/stills/ep28/18-13.jpg",
       "url": "https://raw.githubusercontent.com/lpearf-pixel/Twelve-Kingdoms/main/assets/stills/ep28/18-13.jpg",
@@ -535,6 +535,15 @@
         331
       ],
       "frame": "Z2806"
+    },
+    {
+      "part": "肩穗下宽袖",
+      "hex": "#B6BBA5",
+      "xy": [
+        269,
+        510
+      ],
+      "frame": "Z2808"
     }
   ],
   "publications": [

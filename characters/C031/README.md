@@ -80,7 +80,7 @@
 
 ![第 41 集 03:49 · 远景坐姿](../../assets/stills/ep41/03-49.jpg)
 
-[第 41 集 03:49 · 远景坐姿](https://tubitv.com/tv-shows/556905/s01-e41-sea-god-of-the-east-azure-sea-of-the-west-pt-1) · R4101 · present　左侧朱衡身后，可见金发、深色上衣和白袖，人物小且有遮挡。
+[第 41 集 03:49 · 远景坐姿](https://tubitv.com/tv-shows/556905/s01-e41-sea-god-of-the-east-azure-sea-of-the-west-pt-1) · R4101 · present　左侧朱衡身后，可见金发、深色上衣和白袖，人物小且有遮挡。两段白袖斜向膝前并拢，画左袖上方有深色衣层。双足无法辨认，不作站姿。
 
 ## [分集配图](../../docs/episode-images.md) · 平台外链，时间码待核
 

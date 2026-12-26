@@ -147,7 +147,7 @@
       "time": "18:13",
       "source": "https://tubitv.com/tv-shows/556892/s01-e28-a-great-distance-in-the-wind-the-sky-at-dawn-pt-6",
       "view": "斜正面屈膝",
-      "notes": "右侧抬头，脸颊红痕、白袖口、门襟扣件与手背可见。非站姿。眉梢下垂，口微张。额发向后分束，耳旁发梢转红棕，脚出画。",
+      "notes": "右侧抬头，脸颊红痕、白袖口、门襟扣件与手背可见。非站姿。眉梢下垂，口微张。额发向后分束，耳旁发梢转红棕，脚出画。画右外袖呈灰紫色，领边的浅色折线沿胸前向下延伸。画面左侧的手搭在抬起的膝上，手指弯曲。",
       "variant": "court",
       "path": "assets/stills/ep28/18-13.jpg",
       "url": "https://raw.githubusercontent.com/lpearf-pixel/Twelve-Kingdoms/main/assets/stills/ep28/18-13.jpg",
@@ -382,6 +382,15 @@
         243
       ],
       "frame": "K2802"
+    },
+    {
+      "part": "屈膝画右袍袖",
+      "hex": "#4C4A58",
+      "xy": [
+        588,
+        461
+      ],
+      "frame": "K2805"
     }
   ],
   "publications": [

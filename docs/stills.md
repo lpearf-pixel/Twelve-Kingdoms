@@ -1,5 +1,7 @@
 # 按角色查动画画面
 
+[恭国与雁国同框取色](character-assets.md#恭国与雁国同框取色) · 第 28 集 18:13 对照珠晶和供麒的外袖，第 41 集 03:49 分查六太白袖与成笙护甲下摆。
+
 [芳国送信场次取色](character-assets.md#芳国送信场次取色) · 桓魋与月溪分镜取样，佳花、峰麟、沍姆和小庸仍待首图。
 
 [更夜与元州往事](character-assets.md#更夜与元州往事) · 更夜幼年与青年分开取色。骊媚、斡由、悧角仍缺首张正片截图。
@@ -440,7 +442,7 @@ BOOK2R-C003 · 鼠形仰望阳子，圆耳、眼周深浅毛色分界、口鼻�
 |画面|出处与可见范围|
 |---|---|
 |[![珠晶 俯拍背面站姿](../assets/stills/ep28/17-36.jpg)](../assets/stills/ep28/17-36.jpg)|[第 28 集](https://tubitv.com/tv-shows/556892/s01-e28-a-great-distance-in-the-wind-the-sky-at-dawn-pt-6) **17:36** · Z2807<br>**俯拍背面站姿**<br>右侧发髻至后裙下缘入画。深背片白边、浅黄绿宽袖、粉紫与白色裙层清楚，鞋被裙遮住。腰带下深色背片向中间收成尖角，白边下方先露粉紫短层，再露白色长褶。粉紫层有纵向分隔，位于背片尖端与白褶之间。只记录在位宫装。|
-|[![珠晶 右向斜背](../assets/stills/ep28/18-13.jpg)](../assets/stills/ep28/18-13.jpg)|[第 28 集](https://tubitv.com/tv-shows/556892/s01-e28-a-great-distance-in-the-wind-the-sky-at-dawn-pt-6) **18:13** · Z2808<br>**右向斜背**<br>左侧髻后红绳、白领、红色肩穗与浅色宽袖可辨，下半身出画。髻后绳结横展成双环，颈侧另见红色坠饰，肩穗上缘为白色弧边。|
+|[![珠晶 右向斜背](../assets/stills/ep28/18-13.jpg)](../assets/stills/ep28/18-13.jpg)|[第 28 集](https://tubitv.com/tv-shows/556892/s01-e28-a-great-distance-in-the-wind-the-sky-at-dawn-pt-6) **18:13** · Z2808<br>**右向斜背**<br>左侧髻后红绳、白领、红色肩穗与浅色宽袖可辨，下半身出画。髻后绳结横展成双环，颈侧另见红色坠饰，肩穗上缘为白色弧边。肩穗下露出浅黄绿色宽袖，袖外侧可见赭黄色三角形色块。|
 |[![珠晶 右向斜侧](../assets/stills/ep27/05-14.jpg)](../assets/stills/ep27/05-14.jpg)|[第 27 集](https://tubitv.com/tv-shows/556891/s01-e27-a-great-distance-in-the-wind-the-sky-at-dawn-pt-5) **05:14** · Z2705<br>**右向斜侧**<br>眼神偏侧，可辨金色花形耳饰、绿珠、环形鬓发和红绳。非严格侧面。|
 |[![珠晶 伸手局部](../assets/stills/ep27/05-23.jpg)](../assets/stills/ep27/05-23.jpg)|[第 27 集](https://tubitv.com/tv-shows/556891/s01-e27-a-great-distance-in-the-wind-the-sky-at-dawn-pt-5) **05:23** · Z2706<br>**伸手局部**<br>右方前景粉红指甲，白色宽袖口叠在浅黄绿袖内。人物主体为供麒。|
 |[![珠晶 正面指向](../assets/stills/ep27/05-25.jpg)](../assets/stills/ep27/05-25.jpg)|[第 27 集](https://tubitv.com/tv-shows/556891/s01-e27-a-great-distance-in-the-wind-the-sky-at-dawn-pt-5) **05:25** · Z2707<br>**正面指向**<br>双眉压低，正面额发、发冠、项链及肩穗。手部近大远小，不能据此推算比例。闭口，双眼直视前方。额前中央发束呈水滴形，两侧红绳绕成环，绿色长珠之间串小圆珠。|
@@ -462,7 +464,7 @@ BOOK2R-C003 · 鼠形仰望阳子，圆耳、眼周深浅毛色分界、口鼻�
 |---|---|
 |[![供麒 俯拍背面全身](../assets/stills/ep28/17-36.jpg)](../assets/stills/ep28/17-36.jpg)|[第 28 集](https://tubitv.com/tv-shows/556892/s01-e28-a-great-distance-in-the-wind-the-sky-at-dawn-pt-6) **17:36** · K2803<br>**俯拍背面全身**<br>左侧金发至发梢、宽袖、深色袍摆和双鞋完整入画。长发遮后领，俯视透视缩短身高。发尾分束偏向画面右侧，在袍摆之上结束，两侧袖口垂在身侧。画左袖外缘近竖直，袖下部向内收。发束与袖之间可见窄暗缝，后领仍被遮。|
 |[![供麒 近正面上身](../assets/stills/ep28/17-41.jpg)](../assets/stills/ep28/17-41.jpg)|[第 28 集](https://tubitv.com/tv-shows/556892/s01-e28-a-great-distance-in-the-wind-the-sky-at-dawn-pt-6) **17:41** · K2804<br>**近正面上身**<br>金发向后分束，眉间微蹙，灰青高领与金色横扣清楚，裁至胸前。|
-|[![供麒 斜正面屈膝](../assets/stills/ep28/18-13.jpg)](../assets/stills/ep28/18-13.jpg)|[第 28 集](https://tubitv.com/tv-shows/556892/s01-e28-a-great-distance-in-the-wind-the-sky-at-dawn-pt-6) **18:13** · K2805<br>**斜正面屈膝**<br>右侧抬头，脸颊红痕、白袖口、门襟扣件与手背可见。非站姿。眉梢下垂，口微张。额发向后分束，耳旁发梢转红棕，脚出画。|
+|[![供麒 斜正面屈膝](../assets/stills/ep28/18-13.jpg)](../assets/stills/ep28/18-13.jpg)|[第 28 集](https://tubitv.com/tv-shows/556892/s01-e28-a-great-distance-in-the-wind-the-sky-at-dawn-pt-6) **18:13** · K2805<br>**斜正面屈膝**<br>右侧抬头，脸颊红痕、白袖口、门襟扣件与手背可见。非站姿。眉梢下垂，口微张。额发向后分束，耳旁发梢转红棕，脚出画。画右外袖呈灰紫色，领边的浅色折线沿胸前向下延伸。画面左侧的手搭在抬起的膝上，手指弯曲。|
 |[![供麒 正面上身](../assets/stills/ep27/05-23.jpg)](../assets/stills/ep27/05-23.jpg)|[第 27 集](https://tubitv.com/tv-shows/556891/s01-e27-a-great-distance-in-the-wind-the-sky-at-dawn-pt-5) **05:23** · K2704<br>**正面上身**<br>高领至腰上，灰青门襟沿白边转折，四处扣件可见。前景手属于珠晶。眉头内抬，嘴角向下。领扣下白边在胸前收成尖角，领扣与下方三枚横扣分列。|
 |[![供麒 背面站姿](../assets/stills/ep27/05-42.jpg)](../assets/stills/ep27/05-42.jpg)|[第 27 集](https://tubitv.com/tv-shows/556891/s01-e27-a-great-distance-in-the-wind-the-sky-at-dawn-pt-5) **05:42** · K2705<br>**背面站姿**<br>左侧金发末端渐深，发尖高于袍摆，宽袖、束脚裤和脚踝可辨。鞋底被截，后领被发遮挡。背面两袖下端呈尖角，发尾在背中分成数束，低于袖中段、高于袍摆。深色宽裤在踝上束口，右鞋只露上缘。|
 |[![供麒 站姿远景](../assets/stills/ep27/04-36.jpg)](../assets/stills/ep27/04-36.jpg)|[第 27 集](https://tubitv.com/tv-shows/556891/s01-e27-a-great-distance-in-the-wind-the-sky-at-dawn-pt-5) **04:36** · K2701<br>**站姿远景**<br>桌左头脚入画。可看袍长，朝向与鞋形难辨|
@@ -758,7 +760,7 @@ BOOK10V4-C029 · 白銀の墟 玄の月（四） · 出版色。向画面右侧�
 
 |画面|出处与可见范围|
 |---|---|
-|[![六太 远景坐姿](../assets/stills/ep41/03-49.jpg)](../assets/stills/ep41/03-49.jpg)|[第 41 集](https://tubitv.com/tv-shows/556905/s01-e41-sea-god-of-the-east-azure-sea-of-the-west-pt-1) **03:49** · R4101<br>**远景坐姿**<br>左侧朱衡身后，可见金发、深色上衣和白袖，人物小且有遮挡。|
+|[![六太 远景坐姿](../assets/stills/ep41/03-49.jpg)](../assets/stills/ep41/03-49.jpg)|[第 41 集](https://tubitv.com/tv-shows/556905/s01-e41-sea-god-of-the-east-azure-sea-of-the-west-pt-1) **03:49** · R4101<br>**远景坐姿**<br>左侧朱衡身后，可见金发、深色上衣和白袖，人物小且有遮挡。两段白袖斜向膝前并拢，画左袖上方有深色衣层。双足无法辨认，不作站姿。|
 |[![六太 左向侧坐局部](../assets/stills/ep40/04-14.jpg)](../assets/stills/ep40/04-14.jpg)|[第 40 集](https://tubitv.com/tv-shows/556904/s01-e40-ally-of-the-moon) **04:14** · R4002<br>**左向侧坐局部**<br>最右侧仅见部分金发、侧脸、白色袖口与手。脸和下肢均被裁切。|
 |[![六太 斜面仰视](../assets/stills/ep40/04-23.jpg)](../assets/stills/ep40/04-23.jpg)|[第 40 集](https://tubitv.com/tv-shows/556904/s01-e40-ally-of-the-moon) **04:23** · R4001<br>**斜面仰视**<br>金发在额前分束，两侧长发垂过肩。视线朝画左上方，嘴微张。深蓝灰领上有白色折线，红褐细绳从下颌斜过领口。头顶和胸以下出画。|
 
@@ -792,7 +794,7 @@ BOOK10V4-C029 · 白銀の墟 玄の月（四） · 出版色。向画面右侧�
 
 |画面|出处与可见范围|
 |---|---|
-|[![成笙 偏正面全身](../assets/stills/ep41/03-49.jpg)](../assets/stills/ep41/03-49.jpg)|[第 41 集](https://tubitv.com/tv-shows/556905/s01-e41-sea-god-of-the-east-azure-sea-of-the-west-pt-1) **03:49** · TV41-19<br>**偏正面全身**<br>右侧抱臂，头转向画左。赭黄披肩下是深蓝灰护甲，腰下深色衣片呈梯形，下接灰绿分片与浅色横带。双腿分立，护腿与靴均在画内。远景只能核轮廓。|
+|[![成笙 偏正面全身](../assets/stills/ep41/03-49.jpg)](../assets/stills/ep41/03-49.jpg)|[第 41 集](https://tubitv.com/tv-shows/556905/s01-e41-sea-god-of-the-east-azure-sea-of-the-west-pt-1) **03:49** · TV41-19<br>**偏正面全身**<br>右侧抱臂，头转向画左。赭黄披肩下是深蓝灰护甲，腰下深色衣片呈梯形，下接灰绿分片与浅色横带。双腿分立，护腿与靴均在画内。远景只能核轮廓。灰绿分片下的浅色横带在正中向下折，两侧高于中央。取色避开分片及靴面。|
 |[![成笙 正面低头](../assets/stills/ep41/06-16.jpg)](../assets/stills/ep41/06-16.jpg)|[第 41 集](https://tubitv.com/tv-shows/556905/s01-e41-sea-god-of-the-east-azure-sea-of-the-west-pt-1) **06:16** · TV41-22<br>**正面低头**<br>右侧黑金小冠，赭黄披肩。双眼闭合，冠身上宽下窄，颈侧露青灰领，胸以下出画。|
 |[![成笙 背面头部](../assets/stills/ep41/21-06.jpg)](../assets/stills/ep41/21-06.jpg)|[第 41 集](https://tubitv.com/tv-shows/556905/s01-e41-sea-god-of-the-east-azure-sea-of-the-west-pt-1) **21:06** · TV41-26<br>**背面头部**<br>左侧后脑、耳缘和黑金小冠，冠底有金带与圆饰。后颈及衣领未入画，不能据此判为绿领。|
 |[![成笙 背面至腰](../assets/stills/ep41/21-16.jpg)](../assets/stills/ep41/21-16.jpg)|[第 41 集](https://tubitv.com/tv-shows/556905/s01-e41-sea-god-of-the-east-azure-sea-of-the-west-pt-1) **21:16** · TV41-28<br>**背面至腰**<br>左侧赭黄披肩后缘呈尖角，下身不全。暗腰带横穿背部，腰下蓝灰衣片向外展开，腿脚出画。|
