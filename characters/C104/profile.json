@@ -1,0 +1,82 @@
+{
+  "schema": 1,
+  "id": "C104",
+  "name": "丕绪",
+  "aliases": [
+    "丕緒",
+    "ひしょ"
+  ],
+  "group": "庆国及庆国相关人物",
+  "role": "庆国罗氏，负责仪式用陶鸟的工匠",
+  "focus": "交领、宽袖、腰带与披发",
+  "variants": [
+    {
+      "id": "cover6",
+      "title": "《丕绪之鸟》新潮文库卷封",
+      "note": "圆窗内斜正面立姿，深褐长发披肩，浅色交领外罩赭黄宽袖，腰间系带。画左袖口下露手，前景鸟与花枝遮住部分腰腿，窗沿截断下身，双鞋不可见。不能据封面确定初见当日穿着。",
+      "frame_ids": []
+    },
+    {
+      "id": "audience",
+      "title": "庆国青七年七月，夏官府初见",
+      "note": "仅据新潮文库正文。初见时的衣色与鞋履未核。",
+      "frame_ids": []
+    }
+  ],
+  "frames": [],
+  "colors": [],
+  "publications": [
+    {
+      "id": "BOOK6-C104",
+      "work": "丕緒の鳥",
+      "type": "新潮文库卷封",
+      "notes": "圆窗内斜正面立姿，深褐长发披肩，浅色交领外罩赭黄宽袖，腰间系带。画左袖口下露手，前景鸟与花枝遮住部分腰腿，窗沿截断下身，双鞋不可见。姬路展目102，《青阳之曲》20页。出版图画左袖面 (62,217) #D3996B，发束 (76,128) #4A332D。",
+      "source": "https://www.shinchosha.co.jp/12kokuki/series/6.html",
+      "image": "https://www.shinchosha.co.jp/12kokuki/img/common/book/124058/pc_book.png",
+      "status": "已验新潮社封面，画集页码据展目，非动画核色",
+      "date": "2026-12-27",
+      "variant": "cover6"
+    }
+  ],
+  "relations": [
+    {
+      "subject": "C105",
+      "object": "C104",
+      "subject_name": "遂良",
+      "object_name": "丕绪",
+      "relation": "以射鸟氏身份召见所辖罗氏",
+      "period": "庆国青七年七月，夏官府初见",
+      "source": "新潮文库《丕绪之鸟》试读第13页",
+      "url": "https://www.shinchosha.co.jp/images_v2/book/browsing/124058/124058_2442.jpg",
+      "evidence": "novel_text"
+    }
+  ],
+  "candidate_episodes": [],
+  "artbook_pages": "新潮《丕绪之鸟》卷封（展目102，《青阳之曲》20页），第9页扉绘（展目104，《青阳之曲》71页）仅目录",
+  "turnaround": "未核齐",
+  "missing": "同装露足全身、侧背与扉绘原页",
+  "production_ready": false,
+  "knowledge_notes": [
+    {
+      "source": "新潮文库《丕绪之鸟》试读第11页",
+      "url": "https://www.shinchosha.co.jp/images_v2/book/browsing/124058/124058_2440.jpg",
+      "kind": "小说正文",
+      "notes": "受新任射鸟氏召见，前往夏官府。",
+      "variant": "audience"
+    },
+    {
+      "source": "新潮文库《丕绪之鸟》试读第12页",
+      "url": "https://www.shinchosha.co.jp/images_v2/book/browsing/124058/124058_2441.jpg",
+      "kind": "小说正文",
+      "notes": "此前未见过遂良，先按来者应为新任射鸟氏行礼。",
+      "variant": "audience"
+    },
+    {
+      "source": "新潮文库《丕绪之鸟》试读第14页",
+      "url": "https://www.shinchosha.co.jp/images_v2/book/browsing/124058/124058_2443.jpg",
+      "kind": "小说正文",
+      "notes": "听遂良告知新王即将登极后才抬眼看他。本页未显示他已见过新王。",
+      "variant": "audience"
+    }
+  ]
+}

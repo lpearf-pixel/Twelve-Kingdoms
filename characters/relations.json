@@ -1263,5 +1263,16 @@
     "source": "《风之万里》里家段 · 十二国記史書編纂室转引",
     "url": "https://hensan.sakura.ne.jp/db/database/12kokuki/data/kohsatsu/madori.htm",
     "evidence": "novel_excerpt_secondary"
+  },
+  {
+    "subject": "C105",
+    "object": "C104",
+    "subject_name": "遂良",
+    "object_name": "丕绪",
+    "relation": "以射鸟氏身份召见所辖罗氏",
+    "period": "庆国青七年七月，夏官府初见",
+    "source": "新潮文库《丕绪之鸟》试读第13页",
+    "url": "https://www.shinchosha.co.jp/images_v2/book/browsing/124058/124058_2442.jpg",
+    "evidence": "novel_text"
   }
 ]

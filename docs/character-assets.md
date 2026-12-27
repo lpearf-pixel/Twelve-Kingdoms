@@ -234,7 +234,7 @@
 
 [逐镜看图](stills.md) · [按人物筛选](../data/character-assets.csv) · [取色坐标](../data/character-colors.csv) · [画集查页](model-sheets.md)
 
-首批 51 人中 30 人已有正片截图。扩展后共 103 个角色，其中 32 个有截图，14 个先查出版资料，57 个有候选集待核正片。包装群像不计入个人截图。每行的图片链接通往该角色的全部镜头。画集页码据[大阪展清单](https://yamadakawaraban.ninja-web.net/TVanimationTwelveKingdomsCharacterBlueprintList_osaka20240502.pdf)对照，供查阅纸本使用。未取得的页图不计入可用视角。
+首批 51 人中 30 人已有正片截图。扩展后共 105 个角色，其中 32 个有截图，16 个先查出版资料，57 个有候选集待核正片。包装群像不计入个人截图。每行的图片链接通往该角色的全部镜头。画集页码据[大阪展清单](https://yamadakawaraban.ninja-web.net/TVanimationTwelveKingdomsCharacterBlueprintList_osaka20240502.pdf)对照，供查阅纸本使用。未取得的页图不计入可用视角。
 
 ## 更夜与元州往事
 
@@ -328,6 +328,8 @@
 
 |人物与参考图|可见特征与版本|画集页码与待补项|
 |---|---|---|
+|[**丕绪**](stills.md#丕绪)<br>[彩封](portraits.md#丕绪与遂良初见)|赭色宽袖、浅交领，腰下受遮挡|《青阳之曲》20 页，缺侧背、鞋履。71 页扉绘待验|
+|[**遂良**](stills.md#遂良)<br>先查出版资料|[初见体貌](https://www.shinchosha.co.jp/images_v2/book/browsing/124058/124058_2441.jpg)，仅正文|缺具名图与官服依据|
 |[**女官玉叶**](stills.md#女官玉叶)<br>[R094 待核](design-review.md#女官玉叶待核)|第 22、24、33、39 集<br>待查侍立全身与鞋履|第 59 页属卖糖母女，71a、71b 属碧霞玄君，均不套用|
 |[**中岛阳子**](stills.md#中岛阳子)<br>[![中岛阳子](../assets/stills/ep30/19-04.jpg)](stills.md#中岛阳子)<br>30 集 19:04|校服、[行旅全身](../assets/stills/ep06/21-34.jpg)、[初敕朝服遮足](../assets/stills/ep39/22-56.jpg)分开<br>红发挽髻，深绿束带，额发分束，前景手部遮挡|校服29（全身与背面两态着彩），蚀前30a与蚀后30b表情各8态（30b有2态着彩），袍姿31（着彩全身，第6集线索），破损校服41，登校、睡衣与常服42，着物与围巾44，武装45（以上仅据展目）<br>待补同装全身正侧背核验|
 |[**景麒**](stills.md#景麒)<br>[![景麒](../assets/stills/ep01/11-52.jpg)](stills.md#景麒)<br>1 集 11:52|人形长袍与麒麟形态分开<br>紫黑长衣、白色袖边与腰侧系绳，足部出画|常服46、32、33，兽形47<br>待补同装全身正侧背核验|

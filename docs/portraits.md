@@ -1,5 +1,15 @@
 # 人物定装与造型参考
 
+## 丕绪与遂良初见
+
+[![BOOK6-C104 丕绪](https://www.shinchosha.co.jp/12kokuki/img/common/book/124058/pc_book.png)](https://www.shinchosha.co.jp/12kokuki/series/6.html)
+
+**[丕绪](../characters/C104/) · BOOK6-C104**　圆窗内斜正面立姿，深褐长发披肩，浅色交领外罩赭黄宽袖，腰间系带。画左袖口下露手，前景鸟与花枝遮住部分腰腿，窗沿截断下身，双鞋不可见。[新潮社作品页](https://www.shinchosha.co.jp/12kokuki/series/6.html)说明其工匠身份。[姬路展目 102、104](https://yamadakawaraban.ninja-web.net/event2025_12himeji_Episode_Novel_TwelveKingdoms_Illustration.pdf#page=3)分别列出卷封和第 9 页扉绘，对应《青阳之曲》20、71 页。本次仅看到卷封，未看到扉绘及画集内页。
+
+出版色取自上图 281×406 像素版本，以左上为原点取 5×5 中位数。画左袖面 (62,217) `#D3996B`，发束 (76,128) `#4A332D`。不计入 TV 色卡，不推定初见时的衣着。
+
+**[遂良](../characters/C105/) → 丕绪**　[第 11 页](https://www.shinchosha.co.jp/images_v2/book/browsing/124058/124058_2440.jpg)定在青七年七月。[第 12 页](https://www.shinchosha.co.jp/images_v2/book/browsing/124058/124058_2441.jpg)中丕绪此前未见过来人，先按身份推测行礼。[第 13 页](https://www.shinchosha.co.jp/images_v2/book/browsing/124058/124058_2442.jpg)说明射鸟氏管辖罗氏，遂良向丕绪核实任职经历。[第 14 页](https://www.shinchosha.co.jp/images_v2/book/browsing/124058/124058_2443.jpg)才谈到新王即将登极。遂良的外貌仅据正文，未取得其图像。
+
 [阳子腰片与初敕裙褶、珠晶肩穗、供麒发束及更夜与天犬夜景](character-assets.md#腰片与裙褶及夜景对照) · 5 张旧图补 6 处取色。
 
 [蓉可的交领与更夜的兜帽](episode-images.md#蓉可的交领与更夜的兜帽) · 第 15、19 集各补一张分集参考，均未露鞋，正片截图数不变。
@@ -192,7 +202,7 @@ BOOK2R-C003 · 鼠形仰望阳子，圆耳、眼周深浅毛色分界、口鼻�
 
 [蓬山衣饰与转章对谈](character-assets.md#蓬山衣饰与转章对谈) · 泰麒背徽、蓉可披帛和阳子分期查询。第 20 集六太双臂交叠，已更正手势。
 
-[正片取色覆盖](character-assets.md#正片取色覆盖) · 32 名有截图的角色均有镜头色样。全库 103 人中尚有 71 人缺首张正片图，同装三视图另行核验。
+[正片取色覆盖](character-assets.md#正片取色覆盖) · 32 名有截图的角色均有镜头色样。全库 105 人中尚有 73 人缺首张正片图，同装三视图另行核验。
 
 [雁国官服与李斋升山装](character-assets.md#雁国官服与李斋升山装) · 帷湍、成笙和李斋首次有镜头色卡。第 28 集 18:13 的珠晶与供麒仅用于在位期，阳子第 6 集行旅装和第 39 集初敕分开取色。
 
