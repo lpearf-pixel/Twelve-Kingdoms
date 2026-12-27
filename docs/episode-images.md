@@ -1,5 +1,17 @@
 # 分集彩色参考
 
+## 泰麒微笑与尚隆同框补注
+
+2026-12-27 核看。分集配图无秒级时间码，[取样坐标与文件摘要](../data/episode-images.csv)仅对应本次返回的图像。
+
+|分集配图|逐人观察|
+|---|---|
+|[![第 21 集](https://cs1.animestore.docomo.ne.jp/anime/1/12/96/dYyHew/021/PBvG4w/11296021_1_6.png?1427216400000=)](https://animestore.docomo.ne.jp/animestore/cd_pc?partId=11296021)|[泰麒](../characters/C021/) · DA21-C021 · 微侧近正面。蓬山幼年人形，黑发从额心分开，眉梢下垂，嘴角上扬，嘴唇微张。颈下露白色内领和灰蓝领边。头顶、肩下和双足出画。 画右长发 <code>#222623</code>|
+
+第 21 集按 `child` 查微笑，与[第 18 集 19:16](../assets/stills/ep18/19-16.jpg)的闭口微笑对照。这里只认幼年形象，不据转章的叙述时间推定回戴服装。
+
+第 10 集 [U-NEXT 原配图](https://imgc.nxtv.jp/img/info/eps/00004/ED00004746.png?f=webp&p=W700&q=L) 的右缘补记[尚隆](../characters/C030/)（`encounter10`）。[Hulu 同构图](https://images.prod.hjholdings.tv/d3urerHm/uploads/migration/215c7da8-e0c6-4b56-86a9-e44cc43a7e61.jpg?h=447&q=80&w=331)多露出眉眼和翻领，辅助确认人物。下表原 UN10 行保留阳子、乐俊和尚隆各自的遮挡记录。阳子的行旅装仍缺平视全身侧背，白色条纹兽暂不定名。
+
 ## 兰玉与阳子夕照侧面
 
 Hulu 日本，2026-12-27 核看。各图时间码待核。取样来自返回的 331×186 配图，坐标与摘要见[配图表](../data/episode-images.csv)。绿光、夕照和夜景只记录画面色，不能据此确定常光衣色。
@@ -137,7 +149,7 @@ U-NEXT · 2026-12-26 · 第 2 集补展开翼与校服侧坐。第 10 集和 AT1
 |分集配图|同框人物与遮挡|
 |---|---|
 |[![第 2 集](https://imgc.nxtv.jp/img/info/eps/00004/ED00004738.png?f=webp&p=W700&q=L)](https://www.video.unext.jp/title/SID0002220)|[芥瑚](../characters/C051/) · UN02-C051 · 左向骑坐。画右白翼展开，羽片层叠，灰蓝前臂下垂，手靠近金色剑格。画右翼端与足部不全。<br>[中岛阳子](../characters/C001/) · UN02-C001 · 左向侧坐。前方棕红长发，深色水手服、短裙与白袜可见，手扶兽背，鞋出画。坐骑仅见鬃毛和躯干花纹，暂不认定个体。|
-|[![第 10 集](https://imgc.nxtv.jp/img/info/eps/00004/ED00004746.png?f=webp&p=W700&q=L)](https://www.video.unext.jp/title/SID0002220)|[中岛阳子](../characters/C001/) · UN10-C001 · 仰拍斜正面。仅补 AT10 的视野。高领、斜带、翻袖和腰间打结的浅色衣层可见，一手搭在白色条纹兽背。画面止于大腿，缺鞋。<br>[乐俊](../characters/C003/) · UN10-C003 · 鼠形仰头。仅补 AT10 的视野。左侧圆耳、胡须、颈前布结和前爪入画，下身与后足出画。|
+|[![第 10 集](https://imgc.nxtv.jp/img/info/eps/00004/ED00004746.png?f=webp&p=W700&q=L)](https://www.video.unext.jp/title/SID0002220)|[中岛阳子](../characters/C001/) · UN10-C001 · 仰拍斜正面。仅补 AT10 的视野。高领、斜带、翻袖和腰间打结的浅色衣层可见，一手搭在白色条纹兽背。画面止于大腿，缺鞋。<br>[乐俊](../characters/C003/) · UN10-C003 · 鼠形仰头。仅补 AT10 的视野。左侧圆耳、胡须、颈前布结和前爪入画，下身与后足出画。<br>[尚隆](../characters/C030/) · UN10-C030 · 仰拍斜正面。最右侧，黑发分束，闭眼张口，白色宽翻领外叠蓝灰袖与深色衣缘，腰侧可见圆饰。脸和躯干被右缘截断，腿脚出画。仅补 AT10 构图的右缘。 蓝灰袖面 <code>#687176</code>|
 
 ## 泰麒背纹与更夜隔栏同框
 

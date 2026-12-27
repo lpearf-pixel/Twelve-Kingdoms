@@ -7,12 +7,12 @@
   ],
   "group": "戴国与蓬山",
   "role": "戴国麒麟",
-  "focus": "蓬莱雪庭分小说与 TV，另分蓬莱学生、蓬山幼年、回戴和麒麟形态",
+  "focus": "蓬莱雪庭分小说与 TV，另分蓬莱学生、蓬山幼年（第21集微笑）、回戴和麒麟形态",
   "variants": [
     {
       "id": "child",
       "title": "蓬山 · 幼年",
-      "note": "害怕骁宗的威势，尚不理解选王的感受。",
+      "note": "害怕骁宗的威势，尚不理解选王的感受。DA21 为转章幼年微笑近景，不能用作回戴形象。",
       "frame_ids": [
         "TV18-09",
         "TV18-14",
@@ -1070,6 +1070,35 @@
         186
       ],
       "supplemental_view": true
+    },
+    {
+      "id": "DA21-C021",
+      "episode": 21,
+      "time": null,
+      "source": "https://animestore.docomo.ne.jp/animestore/cd_pc?partId=11296021",
+      "image": "https://cs1.animestore.docomo.ne.jp/anime/1/12/96/dYyHew/021/PBvG4w/11296021_1_6.png?1427216400000=",
+      "sha256": "bb97e1462e838ee77b9e8fb639461f23d5e9788793d0739ef0823feb0eb3b64c",
+      "view": "微侧近正面",
+      "variant": "child",
+      "notes": "微侧近正面。蓬山幼年人形，黑发从额心分开，眉梢下垂，嘴角上扬，嘴唇微张。颈下露白色内领和灰蓝领边。头顶、肩下和双足出画。",
+      "status": "已验图，时间码待核",
+      "date": "2026-12-27",
+      "feet_visible": false,
+      "full_body": false,
+      "preview_sample": {
+        "part": "画右长发",
+        "xy": [
+          149,
+          78
+        ],
+        "hex": "#222623"
+      },
+      "provider": "dアニメストア",
+      "size": [
+        208,
+        117
+      ],
+      "supplemental_view": false
     }
   ],
   "design_references": [

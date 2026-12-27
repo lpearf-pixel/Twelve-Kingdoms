@@ -9,7 +9,7 @@
   ],
   "group": "雁国",
   "role": "延王，小松尚隆",
-  "focus": "雁国往事追含鞋侧身与正背全身，蓬莱另核",
+  "focus": "雁国往事追含鞋侧身与正背全身，第10集宽翻领和蓬莱时期分查",
   "variants": [
     {
       "id": "early",
@@ -67,6 +67,12 @@
       "id": "sleeve20",
       "title": "第20集 · 俯拍宽袖与蓝腰带",
       "note": "EP20-C030 · 手抵面颊，屈臂遮衣，不并入雁国往事。",
+      "frame_ids": []
+    },
+    {
+      "id": "encounter10",
+      "title": "第10集 · 宽翻领与蓝灰袖",
+      "note": "UN10 画右局部，与第41集往事、第45集瀑布旁对谈分查。",
       "frame_ids": []
     }
   ],
@@ -461,6 +467,35 @@
         117
       ],
       "supplemental_view": false
+    },
+    {
+      "id": "UN10-C030",
+      "episode": 10,
+      "time": null,
+      "source": "https://www.video.unext.jp/title/SID0002220",
+      "image": "https://imgc.nxtv.jp/img/info/eps/00004/ED00004746.png?f=webp&p=W700&q=L",
+      "sha256": "c776366dde1ab082b10da1a85b2caddfa807398aaf5f073027394c855fbd8d13",
+      "view": "仰拍斜正面",
+      "variant": "encounter10",
+      "notes": "仰拍斜正面。最右侧，黑发分束，闭眼张口，白色宽翻领外叠蓝灰袖与深色衣缘，腰侧可见圆饰。脸和躯干被右缘截断，腿脚出画。仅补 AT10 构图的右缘。",
+      "status": "已验图，时间码待核",
+      "date": "2026-12-27",
+      "feet_visible": false,
+      "full_body": false,
+      "preview_sample": {
+        "part": "蓝灰袖面",
+        "xy": [
+          557,
+          153
+        ],
+        "hex": "#687176"
+      },
+      "provider": "U-NEXT",
+      "size": [
+        700,
+        393
+      ],
+      "supplemental_view": true
     }
   ],
   "design_references": [
