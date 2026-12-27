@@ -1,0 +1,63 @@
+{
+  "schema": 1,
+  "id": "C106",
+  "name": "小明",
+  "aliases": [
+    "しょうめい"
+  ],
+  "group": "恭国与升山",
+  "role": "乾城舍馆帮父亲打杂的少年",
+  "focus": "扫地迎客与接缰仰视",
+  "variants": [
+    {
+      "id": "inn",
+      "title": "乾城舍馆 · 重逢",
+      "note": "少年，帮父亲打杂。正文提到上次见面时十岁，本次年龄未明。",
+      "frame_ids": []
+    }
+  ],
+  "frames": [],
+  "colors": [],
+  "publications": [],
+  "relations": [
+    {
+      "subject": "C019",
+      "object": "C106",
+      "subject_name": "顽丘",
+      "object_name": "小明",
+      "relation": "把骑兽交给小明照看，嘱咐他别让旁人靠近",
+      "period": "《图南之翼》序章，乾城舍馆重逢",
+      "source": "新潮文库《图南之翼》序章第13页",
+      "url": "https://www.shinchosha.co.jp/images_v2/book/browsing/124059/124059_2448.jpg",
+      "evidence": "novel_text"
+    }
+  ],
+  "candidate_episodes": [],
+  "artbook_pages": "新潮《图南之翼》序章12–14页（仅正文）",
+  "turnaround": "未核齐",
+  "missing": "首张具名图、发式、衣装及鞋履",
+  "production_ready": false,
+  "knowledge_notes": [
+    {
+      "source": "新潮文库《图南之翼》序章第12页",
+      "url": "https://www.shinchosha.co.jp/images_v2/book/browsing/124059/124059_2447.jpg",
+      "kind": "小说正文",
+      "notes": "在舍馆旁扫尘，赶来招呼客人。起初神情疑惑，听客人自称顽丘后才想起他。",
+      "variant": "inn"
+    },
+    {
+      "source": "新潮文库《图南之翼》序章第13页",
+      "url": "https://www.shinchosha.co.jp/images_v2/book/browsing/124059/124059_2448.jpg",
+      "kind": "小说正文",
+      "notes": "笑着接过缰绳，略显胆怯地仰望骑兽。注意到坐骑与记忆不同，听顽丘说旧坐骑死于妖魔后，先问他是否平安。",
+      "variant": "inn"
+    },
+    {
+      "source": "新潮文库《图南之翼》序章第14页",
+      "url": "https://www.shinchosha.co.jp/images_v2/book/browsing/124059/124059_2449.jpg",
+      "kind": "小说正文",
+      "notes": "接过缰绳后仍要询问骑兽的名称。文中写的尖角和粗爪属于骑兽，未交代少年的衣色。",
+      "variant": "inn"
+    }
+  ]
+}

@@ -234,7 +234,7 @@
 
 [逐镜看图](stills.md) · [按人物筛选](../data/character-assets.csv) · [取色坐标](../data/character-colors.csv) · [画集查页](model-sheets.md)
 
-首批 51 人中 30 人已有正片截图。扩展后共 105 个角色，其中 32 个有截图，16 个先查出版资料，57 个有候选集待核正片。包装群像不计入个人截图。每行的图片链接通往该角色的全部镜头。画集页码据[大阪展清单](https://yamadakawaraban.ninja-web.net/TVanimationTwelveKingdomsCharacterBlueprintList_osaka20240502.pdf)对照，供查阅纸本使用。未取得的页图不计入可用视角。
+首批 51 人中 30 人已有正片截图。扩展后共 106 个角色，其中 32 个有截图，17 个先查出版资料，57 个有候选集待核正片。包装群像不计入个人截图。每行的图片链接通往该角色的全部镜头。画集页码据[大阪展清单](https://yamadakawaraban.ninja-web.net/TVanimationTwelveKingdomsCharacterBlueprintList_osaka20240502.pdf)对照，供查阅纸本使用。未取得的页图不计入可用视角。
 
 ## 更夜与元州往事
 
@@ -361,6 +361,7 @@
 |---|---|---|
 |[**珠晶**](stills.md#珠晶)<br>[![珠晶](../assets/stills/ep28/18-47.jpg)](stills.md#珠晶)<br>28 集 18:47|在位宫装追平视正背、严格侧身与鞋履，升山另核<br>发髻贴上缘，粉紫裙下仅露一窄段浅色褶层。前景遮住左右部分衣摆，画面下缘截断长裙，双脚出画。|78<br>待补仰视已见腰结与袖口，缺平视三面含鞋站姿|
 |[**供麒**](stills.md#供麒)<br>[![供麒](../assets/stills/ep27/04-40.jpg)](stills.md#供麒)<br>27 集 04:40|正面、严格侧面、背面与兽形<br>左侧灰青门襟镶白边，五道金扣。桌面挡住下摆。白边沿领口折成尖角，最上方一扣位于喉下，其余四扣沿中线排列。|79<br>[背面 05:42](../assets/stills/ep27/05-42.jpg)，[俯拍背面含鞋](../assets/stills/ep28/17-36.jpg)，待补严格侧面与清晰正面全身|
+|[**小明**](stills.md#小明)<br>先查出版资料|[接缰仰视](tonan.md#乾城重逢)，仅正文|缺具名图、衣层与鞋履|
 |[**顽丘**](stills.md#顽丘)<br>[![顽丘](https://www.shinchosha.co.jp/12kokuki/img/common/chara/chara_thumb_17.jpg)](stills.md#顽丘)<br>[升山插画](portraits.md#三幅出版插画)|黄海旅装<br>头巾、侧脸|新潮图南169、305<br>待补全身出版图与动画出处|
 |[**星彩**](../characters/C099/)<br>先查出版资料|与计都分查，待核四足及尾部|[旧版图南123](tonan.md#利广与星彩) · 仅目录，未见原页|
 |[**利广**](stills.md#利广)<br>[![利广](https://www.shinchosha.co.jp/12kokuki/img/common/chara/chara_thumb_18.jpg)](stills.md#利广)<br>[升山插画](portraits.md#三幅出版插画)|旅装和随行装备<br>短发、笑容|新潮图南305，旧版123与驺虞星彩同列（展目114，未验原页）<br>待补全身出版图与动画出处|

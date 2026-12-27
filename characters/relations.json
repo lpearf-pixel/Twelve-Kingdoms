@@ -1274,5 +1274,16 @@
     "source": "新潮文库《丕绪之鸟》试读第13页",
     "url": "https://www.shinchosha.co.jp/images_v2/book/browsing/124058/124058_2442.jpg",
     "evidence": "novel_text"
+  },
+  {
+    "subject": "C019",
+    "object": "C106",
+    "subject_name": "顽丘",
+    "object_name": "小明",
+    "relation": "把骑兽交给小明照看，嘱咐他别让旁人靠近",
+    "period": "《图南之翼》序章，乾城舍馆重逢",
+    "source": "新潮文库《图南之翼》序章第13页",
+    "url": "https://www.shinchosha.co.jp/images_v2/book/browsing/124059/124059_2448.jpg",
+    "evidence": "novel_text"
   }
 ]
