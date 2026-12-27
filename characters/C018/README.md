@@ -52,7 +52,7 @@
 
 ![第 28 集 17:41 · 近正面上身](../../assets/stills/ep28/17-41.jpg)
 
-[第 28 集 17:41 · 近正面上身](https://tubitv.com/tv-shows/556892/s01-e28-a-great-distance-in-the-wind-the-sky-at-dawn-pt-6) · K2804 · court　金发向后分束，眉间微蹙，灰青高领与金色横扣清楚，裁至胸前。画右眼虹膜偏蓝灰，瞳孔附近有亮点。
+[第 28 集 17:41 · 近正面上身](https://tubitv.com/tv-shows/556892/s01-e28-a-great-distance-in-the-wind-the-sky-at-dawn-pt-6) · K2804 · court　金发向后分束，眉间微蹙，灰青高领与金色横扣清楚，裁至胸前。画右眼虹膜偏蓝灰，瞳孔附近有亮点。领下横扣中央有圆形亮点，两侧横片各有一道深色细槽。
 
 ![第 28 集 17:49 · 左向侧脸](../../assets/stills/ep28/17-49.jpg)
 

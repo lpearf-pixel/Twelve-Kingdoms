@@ -8,7 +8,7 @@
 
 ![第 41 集 09:16 · 右向头部侧面](../../assets/stills/ep41/09-16.jpg)
 
-[第 41 集 09:16 · 右向头部侧面](https://tubitv.com/tv-shows/556905/s01-e41-sea-god-of-the-east-azure-sea-of-the-west-pt-1) · D4101 · child_companion　月光下画左的尖耳、浅色眼、斑点和深色长喙。颈后与四足出画，体色受夜景影响。
+[第 41 集 09:16 · 右向头部侧面](https://tubitv.com/tv-shows/556905/s01-e41-sea-god-of-the-east-azure-sea-of-the-west-pt-1) · D4101 · child_companion　月光下画左的尖耳、浅色眼、斑点和深色长喙。颈后与四足出画，体色受夜景影响。浅色眼内有竖向深色瞳孔，眼后可见一块浅斑。
 
 ## 剧情阶段与造型判断（含剧透）
 

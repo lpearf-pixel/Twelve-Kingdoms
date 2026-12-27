@@ -45,7 +45,7 @@
       "time": "09:16",
       "source": "https://tubitv.com/tv-shows/556905/s01-e41-sea-god-of-the-east-azure-sea-of-the-west-pt-1",
       "view": "右向头部侧面",
-      "notes": "月光下画左的尖耳、浅色眼、斑点和深色长喙。颈后与四足出画，体色受夜景影响。",
+      "notes": "月光下画左的尖耳、浅色眼、斑点和深色长喙。颈后与四足出画，体色受夜景影响。浅色眼内有竖向深色瞳孔，眼后可见一块浅斑。",
       "variant": "child_companion",
       "path": "assets/stills/ep41/09-16.jpg",
       "url": "https://raw.githubusercontent.com/lpearf-pixel/Twelve-Kingdoms/main/assets/stills/ep41/09-16.jpg",
@@ -68,6 +68,15 @@
       "xy": [
         257,
         316
+      ],
+      "frame": "D4101"
+    },
+    {
+      "part": "夜景眼部",
+      "hex": "#72815E",
+      "xy": [
+        165,
+        265
       ],
       "frame": "D4101"
     }
