@@ -1,5 +1,17 @@
 # 分集彩色参考
 
+## 蓉可的交领与更夜的兜帽
+
+2026-12-27 核看 Tubi 竖版配图。每集只收一个构图，横版不另计。两图均无时间码，取样仅代表平台配图，坐标见[分集表](../data/episode-images.csv)。
+
+[<img src="https://canvas-lb.tubitv.com/opts/oOcumRor8sj6Eg==/8d9fab04-395f-4a59-8cf2-734bbd63cb9d/CJgDEMcEOgUxLjEuOQ==" width="160" alt="EP15-C025 蓉可">](https://tubitv.com/tv-shows/556879/s01-e15-sea-of-the-wind-shore-of-the-labyrinth-pt-1)
+
+**[蓉可](../characters/C025/)** · [EP15-C025 第 15 集](https://tubitv.com/tv-shows/556879/s01-e15-sea-of-the-wind-shore-of-the-labyrinth-pt-1) · 近正面。齐刘海下睁眼，闭口，长鬓发沿肩垂到胸前。白内领外叠蓝边浅青衣。双环髻上端、画右半边脸局部及胸以下出画，未见鞋。单图无法区分重访与回忆。 交领蓝边取样 `#57779D`。
+
+[<img src="https://canvas-lb.tubitv.com/opts/zqCj7S14g4c51w==/54de9280-b3a7-4c0b-a73e-b8254b88aa72/CJgDEMcEOgUxLjEuOQ==" width="160" alt="EP19-C035 更夜">](https://tubitv.com/tv-shows/556883/s01-e19-sea-of-the-wind-shore-of-the-labyrinth-pt-5)
+
+**[更夜](../characters/C035/)** · [EP19-C035 第 19 集](https://tubitv.com/tv-shows/556883/s01-e19-sea-of-the-wind-shore-of-the-labyrinth-pt-5) · 正面。犬狼真君眉头内收，闭口平视，黑发分垂两颊。灰褐兜帽在额前形成尖角，围布斜叠至胸前。帽顶、右肩及胸以下出画，未见鞋。仅补人形，天犬未入此构图。 兜帽亮面取样 `#A8A093`。
+
 ## 泰麒微笑与尚隆同框补注
 
 2026-12-27 核看。分集配图无秒级时间码，[取样坐标与文件摘要](../data/episode-images.csv)仅对应本次返回的图像。

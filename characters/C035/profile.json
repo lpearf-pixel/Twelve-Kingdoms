@@ -10,7 +10,7 @@
   ],
   "group": "雁国",
   "role": "与六太相识的少年",
-  "focus": "幼年、青年（第42集浅蓝衣与第45集回述配图分查）与犬狼真君分开",
+  "focus": "幼年、青年（第42集浅蓝衣与第45集回述配图分查）与犬狼真君分开（第19集兜帽近景）",
   "variants": [
     {
       "id": "child",
@@ -230,7 +230,7 @@
   ],
   "artbook_pages": "幼年91a全身及背面、91b表情4态，犬狼神君68全身、背面及皮甲、69表情6态，DVD 封绘19。《东之海神》新潮81页与六太同列、白心79页与天犬ろくた同列（仅展目）",
   "turnaround": "未核齐",
-  "missing": "犬狼真君已有兜帽正侧局部，HU16 补腰带结，HU45 另见青年侧脸和白翻领，缺露足站姿与背面，第42集同装下身与鞋履待核",
+  "missing": "犬狼真君已有兜帽正侧局部，HU16 补腰带结，EP19 补额前帽缘与围布层次，HU45 另见青年侧脸和白翻领，缺露足站姿与背面，第42集同装下身与鞋履待核",
   "production_ready": false,
   "episode_images": [
     {
@@ -450,6 +450,35 @@
         186
       ],
       "supplemental_view": true
+    },
+    {
+      "id": "EP19-C035",
+      "episode": 19,
+      "time": null,
+      "source": "https://tubitv.com/tv-shows/556883/s01-e19-sea-of-the-wind-shore-of-the-labyrinth-pt-5",
+      "image": "https://canvas-lb.tubitv.com/opts/zqCj7S14g4c51w==/54de9280-b3a7-4c0b-a73e-b8254b88aa72/CJgDEMcEOgUxLjEuOQ==",
+      "sha256": "b8c67cd4262d17bdcc0486fc6d8825323a065166b9aff5bf2864c733920456f8",
+      "view": "正面",
+      "variant": "guardian",
+      "notes": "正面。犬狼真君眉头内收，闭口平视，黑发分垂两颊。灰褐兜帽在额前形成尖角，围布斜叠至胸前。帽顶、右肩及胸以下出画，未见鞋。仅补人形，天犬未入此构图。",
+      "status": "已验图，时间码待核",
+      "date": "2026-12-27",
+      "feet_visible": false,
+      "full_body": false,
+      "preview_sample": {
+        "part": "兜帽亮面",
+        "xy": [
+          273,
+          36
+        ],
+        "hex": "#A8A093"
+      },
+      "provider": "Tubi",
+      "size": [
+        408,
+        583
+      ],
+      "supplemental_view": false
     }
   ],
   "design_references": [

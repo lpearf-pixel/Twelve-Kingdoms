@@ -5,8 +5,14 @@
   "aliases": [],
   "group": "戴国与蓬山",
   "role": "照料泰麒的蓬山女仙",
-  "focus": "双环髻、花饰与披帛",
+  "focus": "双环髻、花饰与披帛（第15集交领配图独立查）",
   "variants": [
+    {
+      "id": "preview15",
+      "title": "蓬山 · 第15集配图",
+      "note": "只按配图集号收录。单图不能区分重访与回忆，不与第18集同装合计。",
+      "frame_ids": []
+    },
     {
       "id": "houzan",
       "title": "蓬山 · 幼年泰麒时期",
@@ -193,6 +199,35 @@
       "size": [
         340,
         261
+      ],
+      "supplemental_view": false
+    },
+    {
+      "id": "EP15-C025",
+      "episode": 15,
+      "time": null,
+      "source": "https://tubitv.com/tv-shows/556879/s01-e15-sea-of-the-wind-shore-of-the-labyrinth-pt-1",
+      "image": "https://canvas-lb.tubitv.com/opts/oOcumRor8sj6Eg==/8d9fab04-395f-4a59-8cf2-734bbd63cb9d/CJgDEMcEOgUxLjEuOQ==",
+      "sha256": "8cc984c8d9f9597714515115290efaf5fea2fdb89fcbe815fba808c198ab1afd",
+      "view": "近正面",
+      "variant": "preview15",
+      "notes": "近正面。齐刘海下睁眼，闭口，长鬓发沿肩垂到胸前。白内领外叠蓝边浅青衣。双环髻上端、画右半边脸局部及胸以下出画，未见鞋。单图无法区分重访与回忆。",
+      "status": "已验图，时间码待核",
+      "date": "2026-12-27",
+      "feet_visible": false,
+      "full_body": false,
+      "preview_sample": {
+        "part": "交领蓝边",
+        "xy": [
+          333,
+          440
+        ],
+        "hex": "#57779D"
+      },
+      "provider": "Tubi",
+      "size": [
+        408,
+        583
       ],
       "supplemental_view": false
     }

@@ -128,7 +128,10 @@ for key, ep, cid, view, phase, digest, part, x, y, rgb, feet, body, supplement i
     previews.setdefault(cid, []).append(dict(id=key, episode=int(ep), time=None, source=source,
         image=image, sha256=digest, view=view, variant=phase or None, notes=notes, status=status,
         date=date, feet_visible=feet=='1', full_body=body=='1', preview_sample=sample))
-    if prefix == 'DA':
+    if prefix == 'EP' and key.split('-')[0] in {'EP15', 'EP19'}:
+        previews[cid][-1].update(provider='Tubi', size=[408,583],
+            supplemental_view=(supplement == '1'))
+    elif prefix == 'DA':
         previews[cid][-1].update(provider='dアニメストア', size=[208,117],
             supplemental_view=(supplement == '1'))
     elif prefix == 'UN':

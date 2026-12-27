@@ -1,5 +1,7 @@
 # 按角色查动画画面
 
+[蓉可的交领与更夜的兜帽](episode-images.md#蓉可的交领与更夜的兜帽) · 第 15、19 集各补一张分集参考，均未露鞋，正片截图数不变。
+
 [泰麒微笑与尚隆同框补注](episode-images.md#泰麒微笑与尚隆同框补注) · 第 21 集幼年泰麒补微笑与领口，第 10 集已有阳子、乐俊配图补记画右的尚隆。
 
 [兰玉与阳子夕照侧面](episode-images.md#兰玉与阳子夕照侧面) · 第 28 集兰玉首张分集配图，仍缺带时间码截图。阳子另补第 3 集头巾近景，景麒和祥琼仅补视野。
@@ -68,7 +70,7 @@
 
 第 6 集 · 阳子行旅装与鼠形乐俊。侧面局部，腿脚未入画。
 
-[白汕子露齿、泰麒雪庭、清秀侧脸与阳子远甫同框](episode-images.md#雪庭与室内同框) · [阳子与景麒赴明郭](episode-images.md#赴明郭) · [蓬山衣领与腰带](episode-images.md#蓬山衣领与腰带) · [六太在蓬莱的幼年人形](episode-images.md#六太在蓬莱的幼年人形) · [元州额链与翻领](episode-images.md#元州额链与翻领) · [更夜与天犬的回述配图](episode-images.md#更夜与天犬的回述配图) · [虎啸与夕晖同框](episode-images.md#虎啸与夕晖同框) · [祥琼的鬓发与披巾](episode-images.md#祥琼的鬓发与披巾) · [风之万里两版插画查页](character-assets.md#风之万里两版插画查页) · [按阶段查找局部画面](episode-images.md#按阶段查找局部画面) · [教室内的鞋与发梢](episode-images.md#教室内的鞋与发梢) · [107 张独立分集配图，涉及 29 人、159 条人物标注（含 10 张补充视野的 18 条标注）](episode-images.md)。外链配图单列，不计作带时间码截图或三视图验收。
+[白汕子露齿、泰麒雪庭、清秀侧脸与阳子远甫同框](episode-images.md#雪庭与室内同框) · [阳子与景麒赴明郭](episode-images.md#赴明郭) · [蓬山衣领与腰带](episode-images.md#蓬山衣领与腰带) · [六太在蓬莱的幼年人形](episode-images.md#六太在蓬莱的幼年人形) · [元州额链与翻领](episode-images.md#元州额链与翻领) · [更夜与天犬的回述配图](episode-images.md#更夜与天犬的回述配图) · [虎啸与夕晖同框](episode-images.md#虎啸与夕晖同框) · [祥琼的鬓发与披巾](episode-images.md#祥琼的鬓发与披巾) · [风之万里两版插画查页](character-assets.md#风之万里两版插画查页) · [按阶段查找局部画面](episode-images.md#按阶段查找局部画面) · [教室内的鞋与发梢](episode-images.md#教室内的鞋与发梢) · [109 张独立分集配图，涉及 29 人、161 条人物标注（含 10 张补充视野的 18 条标注）](episode-images.md)。外链配图单列，不计作带时间码截图或三视图验收。
 
 [人物模型资产总览](character-assets.md) · [实测取色](../data/character-colors.csv)
 
@@ -704,6 +706,8 @@ BOOK10V3-C023 · 白銀の墟 玄の月（三） · [旧注待复核](design-rev
 
 ### 蓉可
 
+[EP15-C025 · 第 15 集分集配图](episode-images.md#蓉可的交领与更夜的兜帽) · 近正面。齐刘海下睁眼，闭口，长鬓发沿肩垂到胸前。白内领外叠蓝边浅青衣。双环髻上端、画右半边脸局部及胸以下出画，未见鞋。单图无法区分重访与回忆。时间码待核。
+
 [![第 20 集](https://is1-ssl.mzstatic.com/image/thumb/HKAzzJvHmxW0thIjBFk5rA/340x261KF.TVALC02.webp?color=E1D1D1&style=l)](https://tv.apple.com/jp/episode/%E9%A2%A8%E3%81%AE%E6%B5%B7-%E8%BF%B7%E5%AE%AE%E3%81%AE%E5%B2%B8--%E7%B5%82%E7%AB%A0/umc.cmc.6s4959vyngfrtenaae5y20kl6?showId=umc.cmc.2dietkwrdddpedk32ar757bd5)
 
 [AT20-C025](../characters/C025/) · 闭眼斜面。上方双环髻、短齐刘海，闭眼蹙眉，前景黑发挡住下半脸。 配图下缘模糊，未见完整足部。时间码待核。
@@ -886,6 +890,8 @@ BOOK10V4-C029 · 白銀の墟 玄の月（四） · [旧注待复核](design-rev
 |[![成笙 背面至腰](../assets/stills/ep41/21-16.jpg)](../assets/stills/ep41/21-16.jpg)|[第 41 集](https://tubitv.com/tv-shows/556905/s01-e41-sea-god-of-the-east-azure-sea-of-the-west-pt-1) **21:16** · TV41-28<br>**背面至腰**<br>左侧赭黄披肩后缘呈尖角，下身不全。暗腰带横穿背部，腰下蓝灰衣片向外展开，腿脚出画。|
 
 ### 更夜
+
+[EP19-C035 · 第 19 集分集配图](episode-images.md#蓉可的交领与更夜的兜帽) · 正面。犬狼真君眉头内收，闭口平视，黑发分垂两颊。灰褐兜帽在额前形成尖角，围布斜叠至胸前。帽顶、右肩及胸以下出画，未见鞋。仅补人形，天犬未入此构图。时间码待核。
 
 [第 45 集回述配图](episode-images.md#更夜与天犬的回述配图) · HU45-C035 · 左向侧脸。画右，深色长发在耳后向上束起，额发垂至颊侧。目光向下，嘴微张，白色翻领外叠蓝灰衣。头顶、腰以下和鞋出画。仅补视野，时间码待核。
 

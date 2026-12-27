@@ -4,13 +4,15 @@
 
 照料泰麒的蓬山女仙　｜　戴国与蓬山　｜　检索名 蓉可
 
-**2 张电视画面**　双环髻、花饰与披帛。画集查页 《风之海》白心下25页（展目54），与泰麒、李斋、飞燕同列，仅目录。待补 同装全身正侧背核验。
+**2 张电视画面**　双环髻、花饰与披帛（第15集交领配图独立查）。画集查页 《风之海》白心下25页（展目54），与泰麒、李斋、飞燕同列，仅目录。待补 同装全身正侧背核验。
 
 ![第 18 集 11:45 · 低头近景](../../assets/stills/ep18/11-45.jpg)
 
 [第 18 集 11:45 · 低头近景](https://tubitv.com/tv-shows/556882/s01-e18-sea-of-the-wind-shore-of-the-labyrinth-pt-4) · TV18-11 · houzan　画右低头，眉心抬起，眼望左下，双唇微张。齐刘海下两鬓各有一朵粉花，长鬓垂在青绿外领前，内领浅灰。手指露在胸前白袖缘旁，发髻上缘与腰腿出画。
 
 ## 剧情阶段与造型判断（含剧透）
+
+**蓬山 · 第15集配图** `preview15`　只按配图集号收录。单图不能区分重访与回忆，不与第18集同装合计。　暂无已归类镜头
 
 **蓬山 · 幼年泰麒时期** `houzan`　双环髻与浅青衣层。与第15集景麒重访蓬山的时间分开。　TV18-11 / TV18-12
 
@@ -39,6 +41,10 @@
 [![Apple TV 日本 第 20 集 · AT20-C025](https://is1-ssl.mzstatic.com/image/thumb/HKAzzJvHmxW0thIjBFk5rA/340x261KF.TVALC02.webp?color=E1D1D1&style=l)](https://tv.apple.com/jp/episode/%E9%A2%A8%E3%81%AE%E6%B5%B7-%E8%BF%B7%E5%AE%AE%E3%81%AE%E5%B2%B8--%E7%B5%82%E7%AB%A0/umc.cmc.6s4959vyngfrtenaae5y20kl6?showId=umc.cmc.2dietkwrdddpedk32ar757bd5)
 
 Apple TV 日本 第 20 集 · AT20-C025　闭眼斜面。上方双环髻、短齐刘海，闭眼蹙眉，前景黑发挡住下半脸。 配图下缘模糊，未见完整足部。 配图取色 发髻 `#363B35` [178, 27]
+
+[![Tubi 第 15 集 · EP15-C025](https://canvas-lb.tubitv.com/opts/oOcumRor8sj6Eg==/8d9fab04-395f-4a59-8cf2-734bbd63cb9d/CJgDEMcEOgUxLjEuOQ==)](https://tubitv.com/tv-shows/556879/s01-e15-sea-of-the-wind-shore-of-the-labyrinth-pt-1)
+
+Tubi 第 15 集 · EP15-C025　近正面。齐刘海下睁眼，闭口，长鬓发沿肩垂到胸前。白内领外叠蓝边浅青衣。双环髻上端、画右半边脸局部及胸以下出画，未见鞋。单图无法区分重访与回忆。 配图取色 交领蓝边 `#57779D` [333, 440]
 
 ## [第三方造型参考](../../docs/design-references.md) · 原稿及官方颜色待核
 
