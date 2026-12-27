@@ -246,7 +246,8 @@ for name, group, alt, role, focus, episodes, *_ in people:
     # Keep credit and catalogue evidence separate from in-story knowledge.
     sections = {}
     for item in knowledge:
-        heading = {'TV 配音定位': '配音与辨认线索', '出版目录': '出版目录线索'}.get(
+        heading = {'TV 配音定位': '配音与辨认线索', '出版目录': '出版目录线索',
+                   '论文转引': '二手文献线索', '论文概述': '二手文献线索'}.get(
             item['kind'], '当时所知与行动')
         sections.setdefault(heading, []).append(item)
     for heading, items in sections.items():

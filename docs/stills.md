@@ -696,6 +696,8 @@ BOOK10V3-C023 · 白銀の墟 玄の月（三） · [旧注待复核](design-rev
 
 ### 白汕子
 
+[论文第 77 页的核对线索](portraits.md#饕餮变形与女怪形态) · 颈部、后肢与尾部分查。未计入正片。
+
 [Hulu 日本第 17 集](episode-images.md#雪庭与室内同框) · HU17-C024 · 左向斜面近景。白发分束垂下，青绿虹膜，眉间收紧，张口露出尖齿。头顶和下颌以下出画，不能判断四足与尾部。
 
 [风之海卷封](portraits.md#风之海卷封) · BOOK3-C024 · 出版色。上方浅色长发，低头朝画左，白色衣袖向右下延伸。下方斑纹兽身与云气交叠，四足与尾端不清。
@@ -763,6 +765,8 @@ BOOK10V3-C023 · 白銀の墟 玄の月（三） · [旧注待复核](design-rev
 同名排查见[卖糖玉叶](#卖糖玉叶)。第 22、24、33、39 集的玉葉署名寺内よりえ，单列为[女官玉叶](#女官玉叶)，仍需核对具体画面。
 
 ### 傲滥
+
+[论文第 80 页的核对线索](portraits.md#饕餮变形与女怪形态) · 降伏时的连续变形与最终犬形分查。未计入正片。
 
 [配音表](https://www.mau2.com/anime/juunikokuki/ep/21) · 第21集傲濫署上田祐司，另列鳳和白雉。先核发声前后的连续画面，不能据此把第19集的红眼延伸为完整兽形。
 
@@ -1005,6 +1009,8 @@ DVD020-C036 · DVD 封绘，出版色。动画设定画集 20 页，姬路展目
 [阳子到雁国后登场的角色](../characters/C064/) · 田中秀幸，候选第 9、10、12、14 集。正背轮廓与表情。 [大阪展目](https://yamadakawaraban.ninja-web.net/TVanimationTwelveKingdomsCharacterBlueprintList_osaka20240502.pdf#page=1) 与 [姬路展目](https://yamadakawaraban.ninja-web.net/event2025_12himeji_Extra1_TVanimation_TwelveKingdoms_Illustration.pdf#page=1) 可定位 58a 全身及背面，58b 六种表情，未验原图。
 
 ### 沃飞
+
+[论文第 78 页的核对线索](portraits.md#饕餮变形与女怪形态) · 护持六太时的臂鳞、翼与尾。未计入正片。
 
 [C072 · 沃飞](../characters/C072/) · 日高奈留美，候选第 [11](https://www.mau2.com/anime/juunikokuki/casts)、[43](https://www.mau2.com/anime/juunikokuki/ep/43) 集。翼根、羽层、爪足及尾部。 [大阪展目](https://yamadakawaraban.ninja-web.net/TVanimationTwelveKingdomsCharacterBlueprintList_osaka20240502.pdf)列 90（AG09c）全身、背面及表情共3态，[姬路展目](https://yamadakawaraban.ninja-web.net/event2025_12himeji_Extra1_TVanimation_TwelveKingdoms_Illustration.pdf#page=3)第 305 项可对照。未验原页。 [R072 候选外链](../characters/C072/#待核图片)，暂未采纳。
 
@@ -1262,6 +1268,8 @@ DVD007-C049 · DVD 封绘，出版色。动画设定画集 7 页，姬路展目 
 
 ### 芥瑚
 
+[论文第 77 页的核对线索](portraits.md#饕餮变形与女怪形态) · 受召时的羽毛与离去时的背纹。未计入正片。
+
 [![UN02-C051](https://imgc.nxtv.jp/img/info/eps/00004/ED00004738.png?f=webp&p=W700&q=L)](https://www.video.unext.jp/title/SID0002220)
 
 [UN02-C051](../characters/C051/) · 第 2 集配图，时间码待核。左向骑坐。画右白翼展开，羽片层叠，灰蓝前臂下垂，手靠近金色剑格。画右翼端与足部不全。
@@ -1327,6 +1335,8 @@ DVD007-C049 · DVD 封绘，出版色。动画设定画集 7 页，姬路展目 
 [冗祐 · C068](../characters/C068/) · [第 12、13 集配音表](https://www.mau2.com/anime/juunikokuki/casts)列堀川仁。[人物索引](https://hensan.sakura.ne.jp/db/database/12kokuki/data/jinbutsu/johyu.htm)记作景麒的使令、宾满，原文待对页。待核单体出镜，附身时宿主的外观不能作为冗祐造型。[第 8 集简介](https://www.video.unext.jp/title/SID0002220)只提宾满，不能锁定个体。
 
 ### 尹洒
+
+[论文第 78 页的核对线索](portraits.md#饕餮变形与女怪形态) · 翼、兽足与尾的描述出处待核。未计入正片。
 
 [R080 第三方候选图，待核](../characters/C080/#待核图片) · 条目标为白尹灑，透明底单体图的原始绘制者及版本未核。
 

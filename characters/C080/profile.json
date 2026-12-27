@@ -9,8 +9,15 @@
   ],
   "group": "其他国家与使令",
   "role": "巧国相关，配音署名尹灑",
-  "focus": "翼端、尾部、四肢与足爪",
-  "variants": [],
+  "focus": "翼端、尾部、四肢与足爪，翼、兽足与尾的描述出处待核",
+  "variants": [
+    {
+      "id": "table45",
+      "title": "论文表列形态，时期待核",
+      "note": "二手文献线索，未核译本原页。翼、兽足与尾的描述出处待核。",
+      "frame_ids": []
+    }
+  ],
   "frames": [],
   "colors": [],
   "publications": [],
@@ -50,6 +57,15 @@
       "variant": null,
       "episode": null,
       "time": null
+    }
+  ],
+  "knowledge_notes": [
+    {
+      "source": "江欣芳（2019）南华大学硕士论文 · 第 78 页",
+      "url": "https://nhuir.nhu.edu.tw/bitstream/987654321/26882/1/107NHU00076003-002.pdf#page=89",
+      "kind": "论文概述",
+      "notes": "表 4-5 注 87。表内尹灑条列鸟翼、兽足与兽尾，注 87 只标网络图片来源，未给出对应小说页。与沃飛条的注 89、90 分开，不能借用其页码或据此确认 R080。",
+      "variant": "table45"
     }
   ]
 }

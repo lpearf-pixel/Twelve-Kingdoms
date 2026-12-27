@@ -9,8 +9,15 @@
   ],
   "group": "雁国",
   "role": "延麒女怪（次级资料待核）",
-  "focus": "翼根、羽层、爪足及尾部",
-  "variants": [],
+  "focus": "翼根、羽层、爪足及尾部，护持六太时的臂鳞、翼与尾",
+  "variants": [
+    {
+      "id": "protection",
+      "title": "《东之海神》护住六太",
+      "note": "二手文献线索，未核译本原页。护持六太时的臂鳞、翼与尾。",
+      "frame_ids": []
+    }
+  ],
   "frames": [],
   "colors": [],
   "publications": [],
@@ -50,6 +57,15 @@
       "variant": null,
       "episode": null,
       "time": null
+    }
+  ],
+  "knowledge_notes": [
+    {
+      "source": "江欣芳（2019）南华大学硕士论文 · 第 78 页",
+      "url": "https://nhuir.nhu.edu.tw/bitstream/987654321/26882/1/107NHU00076003-002.pdf#page=89",
+      "kind": "论文转引",
+      "notes": "表 4-5 注 89、90。《东之海神 西之沧海》（2015）第 74–75 页的转引分别写到手臂白鳞、白翼遮住六太的脸及蛇尾。按表中沃飛条定位，引文本身未点名，关系仍待核，不能用来认定 R072。",
+      "variant": "protection"
     }
   ]
 }
