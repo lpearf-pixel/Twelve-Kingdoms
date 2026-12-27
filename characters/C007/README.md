@@ -22,9 +22,15 @@
 
 - [远甫](../C007/) → [中岛阳子](../C001/)　应阳子请求教导她 · TV 第29集，阳子在固继里求学期间　[TV 第29集 · Hulu 日本分集简介](https://www.hulu.jp/watch/60740258)
 
+- [兰玉](../C012/) → [远甫](../C007/)　看见远甫被擒 · 《风之万里》下卷（新潮168，WH158–159），未交代兰玉是否知道他将被带去何处　[《风之万里》里家段 · 十二国記史書編纂室转引](https://hensan.sakura.ne.jp/db/database/12kokuki/data/kohsatsu/madori.htm)
+
 ## 出版目录线索
 
 **出版目录** · [姬路展《风之万里》小说插画目录第3页](https://yamadakawaraban.ninja-web.net/event2025_12himeji_Episode_Novel_TwelveKingdoms_Illustration.pdf#page=3)　《风之万里》展目86（新潮上卷203页／画集63页）、94（旧版下卷157页／画集56页）。旧版对《久远之庭》，新潮对《青阳之曲》。仅列名，未核画面。
+
+## 当时所知与行动
+
+**小说节文转引** · [《风之万里》里家段 · 十二国記史書編纂室转引](https://hensan.sakura.ne.jp/db/database/12kokuki/data/kohsatsu/madori.htm)　《风之万里》下卷（新潮168，WH158–159），目击者是兰玉。此段不能确定远甫被带往何处。
 
 ## 镜头色样
 

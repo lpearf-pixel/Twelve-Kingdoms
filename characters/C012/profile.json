@@ -30,6 +30,39 @@
       "source": "TV 第32集 · Hulu 日本分集简介",
       "url": "https://www.hulu.jp/watch/60740253",
       "evidence": "tv_synopsis"
+    },
+    {
+      "subject": "C012",
+      "object": "C013",
+      "subject_name": "兰玉",
+      "object_name": "桂桂",
+      "relation": "牵着桂桂的手跑向正堂",
+      "period": "《风之万里》上卷（新潮199–200，WH188–189），穷奇袭击里家时",
+      "source": "《风之万里》里家段 · 十二国記史書編纂室转引",
+      "url": "https://hensan.sakura.ne.jp/db/database/12kokuki/data/kohsatsu/madori.htm",
+      "evidence": "novel_excerpt_secondary"
+    },
+    {
+      "subject": "C012",
+      "object": "C013",
+      "subject_name": "兰玉",
+      "object_name": "桂桂",
+      "relation": "看见桂桂倒地",
+      "period": "《风之万里》下卷（新潮168，WH158–159），走廊通往客堂与书房的岔口",
+      "source": "《风之万里》里家段 · 十二国記史書編纂室转引",
+      "url": "https://hensan.sakura.ne.jp/db/database/12kokuki/data/kohsatsu/madori.htm",
+      "evidence": "novel_excerpt_secondary"
+    },
+    {
+      "subject": "C012",
+      "object": "C007",
+      "subject_name": "兰玉",
+      "object_name": "远甫",
+      "relation": "看见远甫被擒",
+      "period": "《风之万里》下卷（新潮168，WH158–159），未交代兰玉是否知道他将被带去何处",
+      "source": "《风之万里》里家段 · 十二国記史書編纂室转引",
+      "url": "https://hensan.sakura.ne.jp/db/database/12kokuki/data/kohsatsu/madori.htm",
+      "evidence": "novel_excerpt_secondary"
     }
   ],
   "candidate_episodes": [
@@ -76,6 +109,18 @@
       "url": "https://yamadakawaraban.ninja-web.net/event2025_12himeji_Episode_Novel_TwelveKingdoms_Illustration.pdf#page=3",
       "kind": "出版目录",
       "notes": "《风之万里》展目86（新潮上卷203页／画集63页）、94（旧版下卷157页／画集56页）、95（新潮下卷181页／画集68页）。旧版对《久远之庭》，新潮对《青阳之曲》。仅列名，未核画面。"
+    },
+    {
+      "source": "《风之万里》里家段 · 十二国記史書編纂室转引",
+      "url": "https://hensan.sakura.ne.jp/db/database/12kokuki/data/kohsatsu/madori.htm",
+      "kind": "小说节文转引",
+      "notes": "《风之万里》上卷（新潮199–200，WH188–189），在大门檐下听见桂桂惊呼，循其视线回头，看见中门屋顶的穷奇。与下卷目击远甫被擒分记。"
+    },
+    {
+      "source": "TV 第35集 · d动画商城剧情简介",
+      "url": "https://animestore.docomo.ne.jp/animestore/ci_pc?partId=11296035&workId=11296",
+      "kind": "TV分集简介",
+      "notes": "第35集交代兰玉在里家遇袭中身亡，未由简介确定遇袭画面所在集或时间码。"
     }
   ]
 }

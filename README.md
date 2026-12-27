@@ -1,5 +1,7 @@
 # 十二国记｜原著与动画补完研究
 
+[固继里家两次遇袭](docs/character-assets.md#固继里家两次遇袭) · 兰玉与桂桂的目击范围分卷记录，另列 TV 第35集事后线索。
+
 [眼部与服饰局部取色](docs/character-assets.md#眼部与服饰局部取色) · 阳子行旅装与初敕朝服分查，珠晶、供麒限在位期，更夜与天犬分取夜景色。
 
 [高里要雪庭衣着的版本差异](docs/character-assets.md#高里要的雪庭衣着) · [铃的旅装与蓬莱离家装](docs/character-assets.md#铃的旅装与蓬莱离家装) · [芳国王宫与里家查页](docs/stills.md#芳国王宫与里家查页)

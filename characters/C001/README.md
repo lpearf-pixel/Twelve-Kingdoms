@@ -156,6 +156,8 @@
 
 **知情时点** · [TV 第4集 · Filmarks 分集简介（二手）](https://filmarks.com/animes/324/486/episodes/11320)　第4集到旅店后才得知达姐打算卖掉一行人。第3集杉本的戒备不能代替阳子的判断。
 
+**TV分集简介** · [TV 第35集 · d动画商城剧情简介](https://animestore.docomo.ne.jp/animestore/ci_pc?partId=11296035&workId=11296)　里家遇袭时阳子在从瑛州前往和州的途中。事后远甫下落不明，阳子去找曾居中引见访客的労查线索，不能把兰玉在小说中的见闻记作阳子亲历。
+
 ## 出版目录线索
 
 **出版目录** · [姬路展《风之万里》小说插画目录第2页](https://yamadakawaraban.ninja-web.net/event2025_12himeji_Episode_Novel_TwelveKingdoms_Illustration.pdf#page=2)　《风之万里》展目81（旧版上卷49页／画集49页）、80（新潮上卷53页／画集61页）、85（旧版上卷191页／画集52页）。旧版对《久远之庭》，新潮对《青阳之曲》。仅列名，未核画面。
