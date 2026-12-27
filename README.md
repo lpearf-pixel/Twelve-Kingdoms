@@ -1,5 +1,7 @@
 # 十二国记｜原著与动画补完研究
 
+[袖下手背与冠侧垂饰](docs/character-assets.md#袖下手背与冠侧垂饰) · 阳子行旅与初敕分查。珠晶垂饰和供麒颊痕仅见于此处引用的在位场景。另补李斋腰饰。
+
 [顽丘与小明在乾城重逢](docs/tonan.md#乾城重逢) · 新增小明 C106，序章动作与黄海旅装分查。
 
 [丕绪彩封与遂良初见](docs/portraits.md#丕绪与遂良初见) · 庆国新增两份出版档案，封面与初见场景分查。
@@ -162,7 +164,7 @@
 
 [景麒](characters/C002/) · [乐俊](characters/C003/) · [铃](characters/C004/) · [祥琼](characters/C005/) · [泰麒](characters/C021/) · [骁宗](characters/C022/) · [李斋](characters/C023/) · [尚隆](characters/C030/) · [六太](characters/C031/)
 
-[姓名查询](characters/index.json) · [关系表](characters/relations.json) · [单人数据示例](characters/C001/profile.json)。个人页包含同框补注和新增取色，[66 张正片截图、108 条人物标注](docs/stills.md)与[286 个实测取色点](docs/character-assets.md)分开计数。
+[姓名查询](characters/index.json) · [关系表](characters/relations.json) · [单人数据示例](characters/C001/profile.json)。个人页包含同框补注和新增取色，[66 张正片截图、108 条人物标注](docs/stills.md)与[291 个实测取色点](docs/character-assets.md)分开计数。
 
 |[渡边老师](characters/C053/) · 01 集 10:36|[天犬](characters/C052/)与更夜 · 41 集 09:16|
 |---|---|

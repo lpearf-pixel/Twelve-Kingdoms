@@ -56,7 +56,7 @@
 
 ![第 28 集 17:49 · 左向侧脸](../../assets/stills/ep28/17-49.jpg)
 
-[第 28 集 17:49 · 左向侧脸](https://tubitv.com/tv-shows/556892/s01-e28-a-great-distance-in-the-wind-the-sky-at-dawn-pt-6) · K2801 · court　右侧金发向后梳，脸颊有红痕。下颌出画。眉头压低，眼角外侧见一滴亮色汗珠，颊部多条斜红痕限此场次。肩以下出画，不能用作侧身全身。
+[第 28 集 17:49 · 左向侧脸](https://tubitv.com/tv-shows/556892/s01-e28-a-great-distance-in-the-wind-the-sky-at-dawn-pt-6) · K2801 · court　右侧金发向后梳，脸颊有红痕。下颌出画。眉头压低，眼角外侧见一滴亮色汗珠，颊部多条斜红痕限此场次。肩以下出画，不能用作侧身全身。红痕集中在画面中靠近眼下的位置，向下颌渐淡。只作当场颊部红痕参考，不作常态肤色。
 
 ![第 28 集 18:13 · 斜正面屈膝](../../assets/stills/ep28/18-13.jpg)
 

@@ -370,7 +370,7 @@
       "time": "16:00",
       "source": "https://tubitv.com/tv-shows/556870/s01-e06-shadow-of-the-moon-sea-of-the-shadow-pt-6",
       "view": "正面服装细节",
-      "notes": "包布剑柄露于画面左肩上，细带斜过胸前。翻袖、腰间浅色褶片与正中系结清楚，小腿下段出画。高束发髻，两侧各留一缕卷发垂至胸前。斜带自画左肩延至画右腰，腰结下分两条垂带。画右垂带末端分叉，颜色比下方腰片浅。",
+      "notes": "包布剑柄露于画面左肩上，细带斜过胸前。翻袖、腰间浅色褶片与正中系结清楚，小腿下段出画。高束发髻，两侧各留一缕卷发垂至胸前。斜带自画左肩延至画右腰，腰结下分两条垂带。画右垂带末端分叉，颜色比下方腰片浅。画右手收在翻袖下方，露出手背和弯曲的指节，贴近浅色腰片外缘。",
       "variant": "journey",
       "path": "assets/stills/ep06/16-00.jpg",
       "url": "https://raw.githubusercontent.com/lpearf-pixel/Twelve-Kingdoms/main/assets/stills/ep06/16-00.jpg",
@@ -406,7 +406,7 @@
       "time": "20:39",
       "source": "https://tubitv.com/tv-shows/556903/s01-e39-a-great-distance-in-the-wind-the-sky-at-dawn-the-final-chapter",
       "view": "初敕左侧脸",
-      "notes": "金色发饰、束起的长发、紫色立领和金色斜襟。仅见头肩。眉头压低，唇微启。鬓发收至耳后，马尾根部有金色束饰，发尾出画。眼尾上挑，虹膜下缘偏灰绿，上缘被深色眼线遮住。",
+      "notes": "金色发饰、束起的长发、紫色立领和金色斜襟。仅见头肩。眉头压低，唇微启。鬓发收至耳后，马尾根部有金色束饰，发尾出画。眼尾上挑，虹膜下缘偏灰绿，上缘被深色眼线遮住。紫色立领下方露出一枚浅金色圆扣，侧看呈椭圆，紧贴斜襟上端。",
       "variant": "edict",
       "path": "assets/stills/ep39/20-39.jpg",
       "url": "https://raw.githubusercontent.com/lpearf-pixel/Twelve-Kingdoms/main/assets/stills/ep39/20-39.jpg",
@@ -923,6 +923,24 @@
         411
       ],
       "frame": "Y3901"
+    },
+    {
+      "part": "行旅画右手背",
+      "hex": "#D89975",
+      "xy": [
+        305,
+        394
+      ],
+      "frame": "Y0602"
+    },
+    {
+      "part": "初敕领下圆扣",
+      "hex": "#96895C",
+      "xy": [
+        472,
+        336
+      ],
+      "frame": "Y3902"
     }
   ],
   "publications": [

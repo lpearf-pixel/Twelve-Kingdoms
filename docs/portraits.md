@@ -1,5 +1,7 @@
 # 人物定装与造型参考
 
+[袖下手背与冠侧垂饰](character-assets.md#袖下手背与冠侧垂饰) · 阳子行旅与初敕分查。珠晶垂饰和供麒颊痕仅见于此处引用的在位场景。另补李斋腰饰。
+
 ## 丕绪与遂良初见
 
 [![BOOK6-C104 丕绪](https://www.shinchosha.co.jp/12kokuki/img/common/book/124058/pc_book.png)](https://www.shinchosha.co.jp/12kokuki/series/6.html)
