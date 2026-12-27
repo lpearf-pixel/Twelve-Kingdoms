@@ -22,6 +22,8 @@
 
 **出版 · 风之海蓝光内封** `box2_inner`　仅限发行方第二盒内容物缩图。右页上方白发人物，红色宽袍，双袖外展。下身被前景遮住，未见鞋。勿与第18集金边深袍拼接。　暂无已归类镜头
 
+**出版 · DVD 风之海 迷宫之岸 2** `dvd011`　仅封绘，出版色。左后方白发戴冠，浅青绿纹袍、交领、红褐腰带与白色飘带可辨。下身出画，登极前后待核。　暂无已归类镜头
+
 ## 人物关系与发生时点
 
 - [泰麒](../C021/) → [骁宗](../C022/)　面对威势而畏惧 · 升山相见　[风之海 迷宫之岸](https://www.shinchosha.co.jp/12kokuki/series/3.html)
@@ -78,7 +80,7 @@ AC14527 · 近正面 · 见鞋　黑甲、红系带、披风与高靴，附正�
 
 ![风之海 迷宫之岸 2 DVD 封绘](https://cdn.suruga-ya.jp/database/pics_webp/game/128008837.jpg.webp)
 
-[DVD011-C022 风之海 迷宫之岸 2 · DVD 封绘](https://www.suruga-ya.jp/product/detail/128008837)　动画设定画集 11 页，姬路展目 237。白发后束，侧头下视，宽袖抱住泰麒。不能据封绘确定登极前后。未见完整双鞋或四足。 · [出版色，已看包装缩图，非正片](https://cdn.suruga-ya.jp/database/pics_webp/game/128008837.jpg.webp)
+[DVD011-C022 风之海 迷宫之岸 2 · DVD 封绘](https://www.suruga-ya.jp/product/detail/128008837)　动画设定画集 11 页，姬路展目 237。左后方白发戴冠，浅青绿纹袍、交领、红褐腰带与白色飘带可辨。下身出画，登极前后待核。 · [出版色，已看包装缩图，非正片](https://cdn.suruga-ya.jp/database/pics_webp/game/128008837.jpg.webp)
 
 <a href="https://www.shinchosha.co.jp/12kokuki/log/26.html"><img src="https://www.shinchosha.co.jp/12kokuki/img/log/20120913_1.png" width="339" alt="風の海 迷宮の岸（上）"><br><img src="https://www.shinchosha.co.jp/12kokuki/img/log/20120913_2.png" width="339" alt="風の海 迷宮の岸（下）"></a>
 

@@ -30,6 +30,12 @@
 
 **第22集 · 人形浅边交领** `collar22`　EP22-C002 · 长发分垂，缺下摆和鞋，不能确认与蓬莱同装。　暂无已归类镜头
 
+**出版 · DVD 月之影 影之海 转章** `dvd012`　仅封绘，出版色。右侧人形向左低头，浅金长发垂至袍下部，蓝紫长袍的袖口有白边。片名遮小腿，底部可见深色鞋。　暂无已归类镜头
+
+**出版 · DVD 风之万里 黎明之空 2** `dvd014`　仅封绘，出版色。画右长发人形站立，深紫长袍，双手斜持浅色长卷。片名遮腿，下缘可见一只鞋，另一脚不清。　暂无已归类镜头
+
+**出版 · DVD 十二国记的世界 · 月之影 影之海篇** `dvd021`　仅封绘，出版色。左上浅色长发，脸朝前，肩部被前景人物挡住。仅头部可辨，未见鞋履。　暂无已归类镜头
+
 ## 人物关系与发生时点
 
 - [景麒](../C002/) → [中岛阳子](../C001/)　选定并立誓效忠 · 蓬莱初遇　[月之影 影之海](https://www.shinchosha.co.jp/12kokuki/series/2.html)
@@ -154,15 +160,15 @@ AC14532 · 近正面 · 见鞋　人形，浅色长发，黑衣宽袖，裤脚�
 
 ![月之影 影之海 5 DVD 封绘](https://cdn.suruga-ya.jp/database/pics_webp/game/128008488.jpg.webp)
 
-[DVD002-C002 月之影 影之海 5 · DVD 封绘](https://www.suruga-ya.jp/product/detail/128008488)　动画设定画集 2 页，姬路展目 193。上方兽形侧头、金鬃与前肢，身体被构图截断。未见完整双鞋或四足。 · [出版色，已看包装缩图，非正片](https://cdn.suruga-ya.jp/database/pics_webp/game/128008488.jpg.webp)
+[DVD002-C002 月之影 影之海 5 · DVD 封绘](https://www.suruga-ya.jp/product/detail/128008488)　动画设定画集 2 页，姬路展目 193。左侧浅色兽身侧立，头转向观者，单角和长鬃垂落处可辨。片名横过腿部，下缘可见蹄，四足未能全部分清。 · [出版色，已看包装缩图，非正片](https://cdn.suruga-ya.jp/database/pics_webp/game/128008488.jpg.webp)
 
 ![月之影 影之海 转章 DVD 封绘](https://cdn.suruga-ya.jp/database/pics_webp/game/128009024.jpg.webp)
 
-[DVD012-C002 月之影 影之海 转章 · DVD 封绘](https://www.suruga-ya.jp/product/detail/128009024)　动画设定画集 12 页，姬路展目 238。右下人形，浅色长发，深色衣层，头朝左。未见完整双鞋或四足。 · [出版色，已看包装缩图，非正片](https://cdn.suruga-ya.jp/database/pics_webp/game/128009024.jpg.webp)
+[DVD012-C002 月之影 影之海 转章 · DVD 封绘](https://www.suruga-ya.jp/product/detail/128009024)　动画设定画集 12 页，姬路展目 238。右侧人形向左低头，浅金长发垂至袍下部，蓝紫长袍的袖口有白边。片名遮小腿，底部可见深色鞋。 · [出版色，已看包装缩图，非正片](https://cdn.suruga-ya.jp/database/pics_webp/game/128009024.jpg.webp)
 
 ![风之万里 黎明之空 2 DVD 封绘](https://cdn.suruga-ya.jp/database/pics_webp/game/128009448.jpg.webp)
 
-[DVD014-C002 风之万里 黎明之空 2 · DVD 封绘](https://www.suruga-ya.jp/product/detail/128009448)　动画设定画集 14 页，姬路展目 254。后方人形侧脸，长发飘向画面右侧，浅色袍袖。未见完整双鞋或四足。 · [出版色，已看包装缩图，非正片](https://cdn.suruga-ya.jp/database/pics_webp/game/128009448.jpg.webp)
+[DVD014-C002 风之万里 黎明之空 2 · DVD 封绘](https://www.suruga-ya.jp/product/detail/128009448)　动画设定画集 14 页，姬路展目 254。画右长发人形站立，深紫长袍，双手斜持浅色长卷。片名遮腿，下缘可见一只鞋，另一脚不清。 · [出版色，已看包装缩图，非正片](https://cdn.suruga-ya.jp/database/pics_webp/game/128009448.jpg.webp)
 
 ![风之万里 黎明之空 6 DVD 封绘](https://cdn.suruga-ya.jp/database/pics_webp/game/128010221.jpg.webp)
 
@@ -174,7 +180,7 @@ AC14532 · 近正面 · 见鞋　人形，浅色长发，黑衣宽袖，裤脚�
 
 ![十二国记的世界 · 月之影 影之海篇 DVD 封绘](https://cdn.suruga-ya.jp/pics_webp/boxart_m/128013444m.jpg.webp)
 
-[DVD021-C002 十二国记的世界 · 月之影 影之海篇 · DVD 封绘](https://www.suruga-ya.jp/kaitori/kaitori_detail/128013444)　动画设定画集 21 页，姬路展目 293。上部浅金长发人形，脸向画面左侧，颈肩部分被红发遮住。未见完整双鞋或四足。 · [出版色，已看包装缩图，非正片](https://cdn.suruga-ya.jp/pics_webp/boxart_m/128013444m.jpg.webp)
+[DVD021-C002 十二国记的世界 · 月之影 影之海篇 · DVD 封绘](https://www.suruga-ya.jp/kaitori/kaitori_detail/128013444)　动画设定画集 21 页，姬路展目 293。左上浅色长发，脸朝前，肩部被前景人物挡住。仅头部可辨，未见鞋履。 · [出版色，已看包装缩图，非正片](https://cdn.suruga-ya.jp/pics_webp/boxart_m/128013444m.jpg.webp)
 
 ![十二国记的世界 · 风之万里 黎明之空篇 DVD 封绘](https://cdn.suruga-ya.jp/pics_webp/boxart_m/128013446m.jpg.webp)
 

@@ -36,6 +36,8 @@
 
 **出版参考 · 蓝光第四盒内封** `box4_inner`　画集第125页对应姬路展目337。右页靠左，浅色长发、蓝色衣层，坐在木舟中，下身被船舷遮挡。与第42集额链造型分开。　暂无已归类镜头
 
+**出版 · DVD 月之影 影之海 转章** `dvd012`　仅封绘，出版色。左侧浅发，蓝衣白袖，坐在横栏上俯身低头，露出一只鞋。另一脚被挡，年代待核。　暂无已归类镜头
+
 ## 人物关系与发生时点
 
 - [六太](../C031/) → [尚隆](../C030/)　选王 · 雁国往事　[东之海神 西之沧海](https://www.shinchosha.co.jp/12kokuki/series/4.html)
@@ -144,7 +146,7 @@ AC14540 · 近正面 · 见鞋　人形金发束起，黑白袖层、系带与�
 
 ![月之影 影之海 转章 DVD 封绘](https://cdn.suruga-ya.jp/database/pics_webp/game/128009024.jpg.webp)
 
-[DVD012-C031 月之影 影之海 转章 · DVD 封绘](https://www.suruga-ya.jp/product/detail/128009024)　动画设定画集 12 页，姬路展目 238。左下短发人物，浅衣、向右抬头，未据构图判年代。未见完整双鞋或四足。 · [出版色，已看包装缩图，非正片](https://cdn.suruga-ya.jp/database/pics_webp/game/128009024.jpg.webp)
+[DVD012-C031 月之影 影之海 转章 · DVD 封绘](https://www.suruga-ya.jp/product/detail/128009024)　动画设定画集 12 页，姬路展目 238。左侧浅发，蓝衣白袖，坐在横栏上俯身低头，露出一只鞋。另一脚被挡，年代待核。 · [出版色，已看包装缩图，非正片](https://cdn.suruga-ya.jp/database/pics_webp/game/128009024.jpg.webp)
 
 ![东之海神 西之沧海 1 DVD 封绘](https://cdn.suruga-ya.jp/pics_webp/boxart_m/128010747m.jpg.webp)
 

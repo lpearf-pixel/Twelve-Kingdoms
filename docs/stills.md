@@ -128,7 +128,7 @@
 
 [![十二国记的世界 · 月之影 影之海篇](https://cdn.suruga-ya.jp/pics_webp/boxart_m/128013444m.jpg.webp)](https://www.suruga-ya.jp/kaitori/kaitori_detail/128013444)
 
-DVD021-C001 · 右侧红发，脸向画左，浅色衣肩与手臂可见。下半身被标题和前景遮挡。仅作出版参考，未见完整双鞋或四足。
+DVD021-C001 · DVD 封绘，出版色。动画设定画集 21 页，姬路展目 293。中央红紫长发正面持剑，剑横在腰前，深色衣裙下摆被标题遮挡，下缘可见分立的双鞋。缩图无法核定服装时期。无正片时间码。
 
 [BOOK2U-C001 出版色](portraits.md#月之影上卷阳子) · 屈腿持剑，双鞋入画，未计入 TV 站姿。
 
@@ -206,7 +206,7 @@ DVD023-C002 · 转变后兽形，浅色长吻斜向左下，金黄鬃毛沿画�
 
 [![十二国记的世界 · 月之影 影之海篇](https://cdn.suruga-ya.jp/pics_webp/boxart_m/128013444m.jpg.webp)](https://www.suruga-ya.jp/kaitori/kaitori_detail/128013444)
 
-DVD021-C002 · 上部浅金长发人形，脸向画面左侧，颈肩部分被红发遮住。仅作出版参考，未见完整双鞋或四足。
+DVD021-C002 · DVD 封绘，出版色。动画设定画集 21 页，姬路展目 293。左上浅色长发，脸朝前，肩部被前景人物挡住。仅头部可辨，未见鞋履。无正片时间码。
 
 [![U-NEXT 第25集](https://imgc.nxtv.jp/img/info/eps/00004/ED00004761.png?f=avif&q=M&p=W320)](https://video.unext.jp/episode/SID0002220/ED00004761)
 
@@ -1248,7 +1248,7 @@ DVD020-C036 · DVD 封绘，出版色。动画设定画集 20 页，姬路展目
 
 [![月之影 影之海 2](https://cdn.suruga-ya.jp/database/pics_webp/game/128007817.jpg.webp)](https://www.suruga-ya.jp/product/detail/128007817)
 
-DVD007-C049 · DVD 封绘，出版色。动画设定画集 7 页，姬路展目 190。右上大幅低头侧脸，蓝灰发丝与蓝色面部，未见衣摆。未见完整双鞋或四足。无正片时间码。
+DVD007-C049 · DVD 封绘，出版色。动画设定画集 7 页，姬路展目 190。下方浅黄短发、蓝衣，屈膝前倾，双手撑地。片名横过腿部，脚部不全。无正片时间码。
 
 [AC14523 · 已采纳的第三方造型](../characters/C049/)，裸足，未核正片。
 

@@ -22,6 +22,8 @@
 
 **《风之海》形态描写** `seaText`　二手文献线索，未核译本原页。颈部、后肢与尾部分查。　暂无已归类镜头
 
+**出版 · DVD 风之海 迷宫之岸 1** `dvd010`　仅封绘，出版色。画左长白发，低头向右，前肢伸向左下，黄褐底深斑兽身横卧，尾部在右侧弯起。部分躯干被泰麒挡住，四足不全。　暂无已归类镜头
+
 ## 人物关系与发生时点
 
 - [白汕子](../C024/) → [泰麒](../C021/)　女怪照护 · 蓬山幼年　[风之海 迷宫之岸](https://www.shinchosha.co.jp/12kokuki/series/3.html)
@@ -88,7 +90,7 @@ R024 · 魔性の子（1991） · 未采纳，位置待核。姬路展目4，《
 
 ![风之海 迷宫之岸 1 DVD 封绘](https://cdn.suruga-ya.jp/database/pics_webp/game/128008664.jpg.webp)
 
-[DVD010-C024 风之海 迷宫之岸 1 · DVD 封绘](https://www.suruga-ya.jp/product/detail/128008664)　动画设定画集 10 页，姬路展目 236。上方浅色长发、侧脸、环抱的手臂及下方斑纹，兽身不全。未见完整双鞋或四足。 · [出版色，已看包装缩图，非正片](https://cdn.suruga-ya.jp/database/pics_webp/game/128008664.jpg.webp)
+[DVD010-C024 风之海 迷宫之岸 1 · DVD 封绘](https://www.suruga-ya.jp/product/detail/128008664)　动画设定画集 10 页，姬路展目 236。画左长白发，低头向右，前肢伸向左下，黄褐底深斑兽身横卧，尾部在右侧弯起。部分躯干被泰麒挡住，四足不全。 · [出版色，已看包装缩图，非正片](https://cdn.suruga-ya.jp/database/pics_webp/game/128008664.jpg.webp)
 
 ![魔性の子 新潮文库卷封](https://www.shinchosha.co.jp/12kokuki/img/common/book/124051/pc_book.png)
 

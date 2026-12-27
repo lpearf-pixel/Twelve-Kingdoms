@@ -18,6 +18,8 @@
 
 **出版参考 · 系列宣传图** `promo_da`　右下深色短发，脸转向画左，白衬衣配绿色领带，外套敞开。腰以下被遮，鞋不可见。　暂无已归类镜头
 
+**出版 · DVD 月之影 影之海 2** `dvd007`　仅封绘，出版色。左侧棕发，侧脸朝左，灰褐外套、白领与紫色领带可见。下身被前景遮住。　暂无已归类镜头
+
 ## 人物关系与发生时点
 
 - [浅野郁也](../C039/) → [中岛阳子](../C001/)　同学，被卷入渡海 · 电视版第2集　[TV 限定 · Tubi](https://tubitv.com/tv-shows/556866/s01-e02-shadow-of-the-moon-sea-of-the-shadow-pt-2)
@@ -48,7 +50,7 @@ AC14528 · 正面 · 见鞋　蓬莱西式制服，领带与浅色鞋底可辨�
 
 ![月之影 影之海 2 DVD 封绘](https://cdn.suruga-ya.jp/database/pics_webp/game/128007817.jpg.webp)
 
-[DVD007-C039 月之影 影之海 2 · DVD 封绘](https://www.suruga-ya.jp/product/detail/128007817)　动画设定画集 7 页，姬路展目 190。左上低头，深色短发，面部侧转，手靠近刀身。未见完整双鞋或四足。 · [出版色，已看包装缩图，非正片](https://cdn.suruga-ya.jp/database/pics_webp/game/128007817.jpg.webp)
+[DVD007-C039 月之影 影之海 2 · DVD 封绘](https://www.suruga-ya.jp/product/detail/128007817)　动画设定画集 7 页，姬路展目 190。左侧棕发，侧脸朝左，灰褐外套、白领与紫色领带可见。下身被前景遮住。 · [出版色，已看包装缩图，非正片](https://cdn.suruga-ya.jp/database/pics_webp/game/128007817.jpg.webp)
 
 ![dアニメストア 平台宣传图](https://cs1.animestore.docomo.ne.jp/anime/1/12/96/dYyHew/11296_1_1.png?1747876897035=)
 
