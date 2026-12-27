@@ -9,7 +9,7 @@
   ],
   "group": "雁国",
   "role": "延王，小松尚隆",
-  "focus": "蓬莱时期与雁国服装分开",
+  "focus": "雁国往事追含鞋侧身与正背全身，蓬莱另核",
   "variants": [
     {
       "id": "early",
@@ -77,7 +77,7 @@
       "time": "21:06",
       "source": "https://tubitv.com/tv-shows/556905/s01-e41-sea-god-of-the-east-azure-sea-of-the-west-pt-1",
       "view": "偏正面",
-      "notes": "右侧红绳束发，白色高领和金色领边",
+      "notes": "右侧红绳束发，白色高领和金色领边。眉峰向内压，目光偏向画左，嘴闭合。高领两角向外翻，画左领面处于阴影，束发顶端与胸以下出画。",
       "variant": "early",
       "path": "assets/stills/ep41/21-06.jpg",
       "url": "https://raw.githubusercontent.com/lpearf-pixel/Twelve-Kingdoms/main/assets/stills/ep41/21-06.jpg",
@@ -89,7 +89,7 @@
       "time": "21:16",
       "source": "https://tubitv.com/tv-shows/556905/s01-e41-sea-god-of-the-east-azure-sea-of-the-west-pt-1",
       "view": "左向站姿",
-      "notes": "左起第二，深色长袍和长马尾，脚出画",
+      "notes": "左起第二，深色长袍和长马尾，脚出画。马尾沿背部垂下，深色大袖末端露窄金边。腰下两片蓝灰衣料之间露出深色竖条，身前部分被成笙遮挡。",
       "variant": "early",
       "path": "assets/stills/ep41/21-16.jpg",
       "url": "https://raw.githubusercontent.com/lpearf-pixel/Twelve-Kingdoms/main/assets/stills/ep41/21-16.jpg",
@@ -171,6 +171,24 @@
         401
       ],
       "frame": "TV41-31"
+    },
+    {
+      "part": "雁国高领暗面",
+      "hex": "#7A7A7A",
+      "xy": [
+        433,
+        277
+      ],
+      "frame": "TV41-25"
+    },
+    {
+      "part": "雁国腰下蓝片",
+      "hex": "#4E6F80",
+      "xy": [
+        477,
+        306
+      ],
+      "frame": "TV41-27"
     }
   ],
   "publications": [

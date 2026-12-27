@@ -1,5 +1,7 @@
 # 十二国记｜原著与动画补完研究
 
+[同装取色对照](docs/character-assets.md#同装取色对照) · 阳子行旅与初敕分查，珠晶与供麒仅记在位俯拍，尚隆补雁国往事高领与腰下衣片。
+
 [苍猿持面具与景麒兽形](docs/episode-images.md#苍猿持面具与景麒兽形) · 第 4 集按 `mask04` 查苍猿，第 17 集分查泰麒 `child` 和景麒 `beast`。
 
 [固继里家两次遇袭](docs/character-assets.md#固继里家两次遇袭) · 兰玉与桂桂的目击范围分卷记录，另列 TV 第35集事后线索。
@@ -144,7 +146,7 @@
 
 [景麒](characters/C002/) · [乐俊](characters/C003/) · [铃](characters/C004/) · [祥琼](characters/C005/) · [泰麒](characters/C021/) · [骁宗](characters/C022/) · [李斋](characters/C023/) · [尚隆](characters/C030/) · [六太](characters/C031/)
 
-[姓名查询](characters/index.json) · [关系表](characters/relations.json) · [单人数据示例](characters/C001/profile.json)。个人页包含同框补注和新增取色，[66 张正片截图、108 条人物标注](docs/stills.md)与[274 个实测取色点](docs/character-assets.md)分开计数。
+[姓名查询](characters/index.json) · [关系表](characters/relations.json) · [单人数据示例](characters/C001/profile.json)。个人页包含同框补注和新增取色，[66 张正片截图、108 条人物标注](docs/stills.md)与[280 个实测取色点](docs/character-assets.md)分开计数。
 
 |[渡边老师](characters/C053/) · 01 集 10:36|[天犬](characters/C052/)与更夜 · 41 集 09:16|
 |---|---|
