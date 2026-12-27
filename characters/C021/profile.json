@@ -112,7 +112,7 @@
       "time": "11:45",
       "source": "https://tubitv.com/tv-shows/556882/s01-e18-sea-of-the-wind-shore-of-the-labyrinth-pt-4",
       "view": "低头局部",
-      "notes": "前景低头，黑发遮住白汕子下半脸。灰蓝亮带横过头顶，在画右分叉，额前仅露眉与一小段眼部。亮带上方仍有深色发区，衣身和脚出画。",
+      "notes": "前景低头，黑发遮住白汕子下半脸。灰蓝亮带横过头顶，在画右分叉，额前仅露眉与一小段眼部。亮带上方仍有深色发区，衣身和脚出画。画右发际与鬓发围出一小块额头，额上有一点浅色高光。",
       "variant": "child",
       "path": "assets/stills/ep18/11-45.jpg",
       "url": "https://raw.githubusercontent.com/lpearf-pixel/Twelve-Kingdoms/main/assets/stills/ep18/11-45.jpg",
@@ -296,6 +296,15 @@
         102
       ],
       "frame": "TV18-15"
+    },
+    {
+      "part": "俯首额部",
+      "hex": "#E9C4B1",
+      "xy": [
+        352,
+        257
+      ],
+      "frame": "T1801"
     }
   ],
   "publications": [

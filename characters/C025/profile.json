@@ -30,7 +30,7 @@
       "time": "11:45",
       "source": "https://tubitv.com/tv-shows/556882/s01-e18-sea-of-the-wind-shore-of-the-labyrinth-pt-4",
       "view": "低头近景",
-      "notes": "画右低头，眉心抬起，眼望左下，双唇微张。齐刘海下两鬓各有一朵粉花，长鬓垂在青绿外领前，内领浅灰。手指露在胸前白袖缘旁，发髻上缘与腰腿出画。",
+      "notes": "画右低头，眉心抬起，眼望左下，双唇微张。齐刘海下两鬓各有一朵粉花，长鬓垂在青绿外领前，内领浅灰。手指露在胸前白袖缘旁，发髻上缘与腰腿出画。画右长鬓从粉花下方垂至抬起的袖边，灰色内领在颌下交叠，画左青绿外领下段被手指挡住。",
       "variant": "houzan",
       "path": "assets/stills/ep18/11-45.jpg",
       "url": "https://raw.githubusercontent.com/lpearf-pixel/Twelve-Kingdoms/main/assets/stills/ep18/11-45.jpg",
@@ -119,6 +119,24 @@
       "xy": [
         593,
         302
+      ],
+      "frame": "TV18-11"
+    },
+    {
+      "part": "俯身外领",
+      "hex": "#409E8E",
+      "xy": [
+        545,
+        278
+      ],
+      "frame": "TV18-11"
+    },
+    {
+      "part": "俯身面颊",
+      "hex": "#D8BDB4",
+      "xy": [
+        618,
+        161
       ],
       "frame": "TV18-11"
     }

@@ -100,7 +100,7 @@
 
 ![第 18 集 11:45 · 低头局部](../../assets/stills/ep18/11-45.jpg)
 
-[第 18 集 11:45 · 低头局部](https://tubitv.com/tv-shows/556882/s01-e18-sea-of-the-wind-shore-of-the-labyrinth-pt-4) · T1801 · child　前景低头，黑发遮住白汕子下半脸。灰蓝亮带横过头顶，在画右分叉，额前仅露眉与一小段眼部。亮带上方仍有深色发区，衣身和脚出画。
+[第 18 集 11:45 · 低头局部](https://tubitv.com/tv-shows/556882/s01-e18-sea-of-the-wind-shore-of-the-labyrinth-pt-4) · T1801 · child　前景低头，黑发遮住白汕子下半脸。灰蓝亮带横过头顶，在画右分叉，额前仅露眉与一小段眼部。亮带上方仍有深色发区，衣身和脚出画。画右发际与鬓发围出一小块额头，额上有一点浅色高光。
 
 ![第 18 集 18:45 · 幼年背面](../../assets/stills/ep18/18-45.jpg)
 

@@ -42,7 +42,7 @@
 
 ![第 18 集 11:45 · 俯身近景](../../assets/stills/ep18/11-45.jpg)
 
-[第 18 集 11:45 · 俯身近景](https://tubitv.com/tv-shows/556882/s01-e18-sea-of-the-wind-shore-of-the-labyrinth-pt-4) · TV18-10 · child　画左俯视，白发贴颊，青绿虹膜内有白色高光。泰麒的黑发遮住口部，兽身和四足出画。
+[第 18 集 11:45 · 俯身近景](https://tubitv.com/tv-shows/556882/s01-e18-sea-of-the-wind-shore-of-the-labyrinth-pt-4) · TV18-10 · child　画左俯视，白发贴颊，青绿虹膜内有白色高光。泰麒的黑发遮住口部，兽身和四足出画。下颌斜线下方的颈侧比面颊暗，一缕细长白发垂过颈侧。
 
 ## [分集配图](../../docs/episode-images.md) · 平台外链，时间码待核
 

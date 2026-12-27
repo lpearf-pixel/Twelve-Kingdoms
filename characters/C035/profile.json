@@ -66,7 +66,7 @@
       "time": "14:04",
       "source": "https://tubitv.com/tv-shows/556905/s01-e41-sea-god-of-the-east-azure-sea-of-the-west-pt-1",
       "view": "青年左侧面",
-      "notes": "深青发束起，额前碎发，灰褐外衣。与幼年分开使用。画右上露白色束带一角，鬓发分束贴近耳前，领口有浅色窄边。发尾、腰以下和鞋均出画。",
+      "notes": "深青发束起，额前碎发，灰褐外衣。与幼年分开使用。画右上露白色束带一角，鬓发分束贴近耳前，领口有浅色窄边。发尾、腰以下和鞋均出画。额侧灰蓝亮带被一绺细发截断。颈后棕色窄边下接浅灰滚边，再往外是宽幅深色衣领。",
       "variant": "youth",
       "path": "assets/stills/ep41/14-04.jpg",
       "url": "https://raw.githubusercontent.com/lpearf-pixel/Twelve-Kingdoms/main/assets/stills/ep41/14-04.jpg",
@@ -136,6 +136,24 @@
         222
       ],
       "frame": "TV41-23"
+    },
+    {
+      "part": "青年额侧发亮带",
+      "hex": "#57616B",
+      "xy": [
+        359,
+        84
+      ],
+      "frame": "TV41-24"
+    },
+    {
+      "part": "青年深色衣领",
+      "hex": "#2A2829",
+      "xy": [
+        403,
+        341
+      ],
+      "frame": "TV41-24"
     }
   ],
   "publications": [

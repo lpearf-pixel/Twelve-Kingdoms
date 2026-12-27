@@ -660,7 +660,7 @@ BOOK10 · 白銀の墟 玄の月（一） · [旧注待复核](design-review.md#
 |[![泰麒 幼年正面](../assets/stills/ep18/04-04.jpg)](../assets/stills/ep18/04-04.jpg)|[第 18 集](https://tubitv.com/tv-shows/556882/s01-e18-sea-of-the-wind-shore-of-the-labyrinth-pt-4) **04:04** · TV18-09<br>**幼年正面**<br>右侧黑发、灰白交领和金色双扣，前景遮住腰部。两侧圆扣由短横件连接，正中两道浅色窄条向下延伸。额前露出弧形发际，画右鬓发上有灰蓝亮带。脚部出画。|
 |[![泰麒 幼年背面](../assets/stills/ep18/18-45.jpg)](../assets/stills/ep18/18-45.jpg)|[第 18 集](https://tubitv.com/tv-shows/556882/s01-e18-sea-of-the-wind-shore-of-the-labyrinth-pt-4) **18:45** · TV18-14<br>**幼年背面**<br>黑发下露出金色圆徽，深色袖口有细金边。腰以下出画。低角度仰拍，后发斜落遮住圆徽上缘，徽内可见放射状瓣纹。不能据此量平视背长。画右肩袖亮面在金边上方收窄，和背中央暗面分开取色。|
 |[![泰麒 幼年偏正面](../assets/stills/ep18/19-16.jpg)](../assets/stills/ep18/19-16.jpg)|[第 18 集](https://tubitv.com/tv-shows/556882/s01-e18-sea-of-the-wind-shore-of-the-labyrinth-pt-4) **19:16** · TV18-15<br>**幼年偏正面**<br>黑发中分，眼睛和嘴角可作微笑参考。眉峰舒展，嘴角略上扬，额顶、下身出画。画右只有浅青衣袖和披帛局部，不凭衣色认人。画右眼虹膜下缘呈灰绿色，上半部受暗部和高光影响。亮带从额侧向画右延伸，鬓发垂出画面。|
-|[![泰麒 低头局部](../assets/stills/ep18/11-45.jpg)](../assets/stills/ep18/11-45.jpg)|[第 18 集](https://tubitv.com/tv-shows/556882/s01-e18-sea-of-the-wind-shore-of-the-labyrinth-pt-4) **11:45** · T1801<br>**低头局部**<br>前景低头，黑发遮住白汕子下半脸。灰蓝亮带横过头顶，在画右分叉，额前仅露眉与一小段眼部。亮带上方仍有深色发区，衣身和脚出画。|
+|[![泰麒 低头局部](../assets/stills/ep18/11-45.jpg)](../assets/stills/ep18/11-45.jpg)|[第 18 集](https://tubitv.com/tv-shows/556882/s01-e18-sea-of-the-wind-shore-of-the-labyrinth-pt-4) **11:45** · T1801<br>**低头局部**<br>前景低头，黑发遮住白汕子下半脸。灰蓝亮带横过头顶，在画右分叉，额前仅露眉与一小段眼部。亮带上方仍有深色发区，衣身和脚出画。画右发际与鬓发围出一小块额头，额上有一点浅色高光。|
 
 ### 骁宗
 
@@ -718,7 +718,7 @@ BOOK10V3-C023 · 白銀の墟 玄の月（三） · [旧注待复核](design-rev
 |画面|出处与可见范围|
 |---|---|
 |[![白汕子 斜正面](../assets/stills/ep18/04-04.jpg)](../assets/stills/ep18/04-04.jpg)|[第 18 集](https://tubitv.com/tv-shows/556882/s01-e18-sea-of-the-wind-shore-of-the-labyrinth-pt-4) **04:04** · TV18-08<br>**斜正面**<br>画左白发中分，两束垂在胸前，后发散至棕色兽身。左下深色斑环内呈褐色，四足出画。下方白底灰斑的前景动物另计，身份待核。|
-|[![白汕子 俯身近景](../assets/stills/ep18/11-45.jpg)](../assets/stills/ep18/11-45.jpg)|[第 18 集](https://tubitv.com/tv-shows/556882/s01-e18-sea-of-the-wind-shore-of-the-labyrinth-pt-4) **11:45** · TV18-10<br>**俯身近景**<br>画左俯视，白发贴颊，青绿虹膜内有白色高光。泰麒的黑发遮住口部，兽身和四足出画。|
+|[![白汕子 俯身近景](../assets/stills/ep18/11-45.jpg)](../assets/stills/ep18/11-45.jpg)|[第 18 集](https://tubitv.com/tv-shows/556882/s01-e18-sea-of-the-wind-shore-of-the-labyrinth-pt-4) **11:45** · TV18-10<br>**俯身近景**<br>画左俯视，白发贴颊，青绿虹膜内有白色高光。泰麒的黑发遮住口部，兽身和四足出画。下颌斜线下方的颈侧比面颊暗，一缕细长白发垂过颈侧。|
 
 ### 蓉可
 
@@ -733,7 +733,7 @@ BOOK10V3-C023 · 白銀の墟 玄の月（三） · [旧注待复核](design-rev
 
 |画面|出处与可见范围|
 |---|---|
-|[![蓉可 低头近景](../assets/stills/ep18/11-45.jpg)](../assets/stills/ep18/11-45.jpg)|[第 18 集](https://tubitv.com/tv-shows/556882/s01-e18-sea-of-the-wind-shore-of-the-labyrinth-pt-4) **11:45** · TV18-11<br>**低头近景**<br>画右低头，眉心抬起，眼望左下，双唇微张。齐刘海下两鬓各有一朵粉花，长鬓垂在青绿外领前，内领浅灰。手指露在胸前白袖缘旁，发髻上缘与腰腿出画。|
+|[![蓉可 低头近景](../assets/stills/ep18/11-45.jpg)](../assets/stills/ep18/11-45.jpg)|[第 18 集](https://tubitv.com/tv-shows/556882/s01-e18-sea-of-the-wind-shore-of-the-labyrinth-pt-4) **11:45** · TV18-11<br>**低头近景**<br>画右低头，眉心抬起，眼望左下，双唇微张。齐刘海下两鬓各有一朵粉花，长鬓垂在青绿外领前，内领浅灰。手指露在胸前白袖缘旁，发髻上缘与腰腿出画。画右长鬓从粉花下方垂至抬起的袖边，灰色内领在颌下交叠，画左青绿外领下段被手指挡住。|
 |[![蓉可 正面](../assets/stills/ep18/16-45.jpg)](../assets/stills/ep18/16-45.jpg)|[第 18 集](https://tubitv.com/tv-shows/556882/s01-e18-sea-of-the-wind-shore-of-the-labyrinth-pt-4) **16:45** · TV18-12<br>**正面**<br>中间双环髻，浅青宽袖配白色披帛。下摆有遮挡。两侧长鬓垂过胸前，深青交领压在浅青衣身上，白色披帛环绕两臂。前景遮脚。|
 
 ### 祯卫
@@ -935,7 +935,7 @@ BOOK10V4-C029 · 白銀の墟 玄の月（四） · [旧注待复核](design-rev
 |画面|出处与可见范围|
 |---|---|
 |[![更夜 幼年右侧面](../assets/stills/ep41/09-16.jpg)](../assets/stills/ep41/09-16.jpg)|[第 41 集](https://tubitv.com/tv-shows/556905/s01-e41-sea-god-of-the-east-azure-sea-of-the-west-pt-1) **09:16** · TV41-23<br>**幼年右侧面**<br>月下与妖魔同行。短发，浅色披布在肩头打结。发尾止于颈侧，翻袖下露前臂。手、下摆与脚出画，月光下的青色亮部不能作日景发色。短袖下端向上翻折，翻边与裸露前臂之间有一条暗线。披布在颈后收成深灰色结，布端向画左翘起，另一侧沿胸前垂下。|
-|[![更夜 青年左侧面](../assets/stills/ep41/14-04.jpg)](../assets/stills/ep41/14-04.jpg)|[第 41 集](https://tubitv.com/tv-shows/556905/s01-e41-sea-god-of-the-east-azure-sea-of-the-west-pt-1) **14:04** · TV41-24<br>**青年左侧面**<br>深青发束起，额前碎发，灰褐外衣。与幼年分开使用。画右上露白色束带一角，鬓发分束贴近耳前，领口有浅色窄边。发尾、腰以下和鞋均出画。|
+|[![更夜 青年左侧面](../assets/stills/ep41/14-04.jpg)](../assets/stills/ep41/14-04.jpg)|[第 41 集](https://tubitv.com/tv-shows/556905/s01-e41-sea-god-of-the-east-azure-sea-of-the-west-pt-1) **14:04** · TV41-24<br>**青年左侧面**<br>深青发束起，额前碎发，灰褐外衣。与幼年分开使用。画右上露白色束带一角，鬓发分束贴近耳前，领口有浅色窄边。发尾、腰以下和鞋均出画。额侧灰蓝亮带被一绺细发截断。颈后棕色窄边下接浅灰滚边，再往外是宽幅深色衣领。|
 
 ### 斡由
 

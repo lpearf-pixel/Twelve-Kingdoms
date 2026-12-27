@@ -48,7 +48,7 @@
 
 ![第 41 集 14:04 · 青年左侧面](../../assets/stills/ep41/14-04.jpg)
 
-[第 41 集 14:04 · 青年左侧面](https://tubitv.com/tv-shows/556905/s01-e41-sea-god-of-the-east-azure-sea-of-the-west-pt-1) · TV41-24 · youth　深青发束起，额前碎发，灰褐外衣。与幼年分开使用。画右上露白色束带一角，鬓发分束贴近耳前，领口有浅色窄边。发尾、腰以下和鞋均出画。
+[第 41 集 14:04 · 青年左侧面](https://tubitv.com/tv-shows/556905/s01-e41-sea-god-of-the-east-azure-sea-of-the-west-pt-1) · TV41-24 · youth　深青发束起，额前碎发，灰褐外衣。与幼年分开使用。画右上露白色束带一角，鬓发分束贴近耳前，领口有浅色窄边。发尾、腰以下和鞋均出画。额侧灰蓝亮带被一绺细发截断。颈后棕色窄边下接浅灰滚边，再往外是宽幅深色衣领。
 
 ## [分集配图](../../docs/episode-images.md) · 平台外链，时间码待核
 

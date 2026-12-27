@@ -1,5 +1,7 @@
 # 十二国记｜原著与动画补完研究
 
+[泰麒、白汕子、蓉可同框与青年更夜侧面](docs/character-assets.md#俯首同框与青年更夜的领层) · 两张已有截图补六处取色。
+
 [兰玉为何猜是升纮](docs/portraits.md#止水消息传到里家) · 《风之万里》下卷第十章，四人档案可用 `--variant shisui10` 单查。
 
 [六太在衣笠山的动作](docs/portraits.md#衣笠山的六太) · 小说第 13–15 页与第 11 集动画分查。[第 43 集侧脸](docs/design-review.md#第-43-集侧脸待核)尚未归人。
@@ -168,7 +170,7 @@
 
 [景麒](characters/C002/) · [乐俊](characters/C003/) · [铃](characters/C004/) · [祥琼](characters/C005/) · [泰麒](characters/C021/) · [骁宗](characters/C022/) · [李斋](characters/C023/) · [尚隆](characters/C030/) · [六太](characters/C031/)
 
-[姓名查询](characters/index.json) · [关系表](characters/relations.json) · [单人数据示例](characters/C001/profile.json)。个人页包含同框补注和新增取色，[66 张正片截图、108 条人物标注](docs/stills.md)与[291 个实测取色点](docs/character-assets.md)分开计数。
+[姓名查询](characters/index.json) · [关系表](characters/relations.json) · [单人数据示例](characters/C001/profile.json)。个人页包含同框补注和新增取色，[66 张正片截图、108 条人物标注](docs/stills.md)与[297 个实测取色点](docs/character-assets.md)分开计数。
 
 |[渡边老师](characters/C053/) · 01 集 10:36|[天犬](characters/C052/)与更夜 · 41 集 09:16|
 |---|---|
