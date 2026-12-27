@@ -4,7 +4,7 @@
 
 铃的旅伴　｜　庆国及庆国相关人物　｜　检索名 清秀
 
-**2 张电视画面**　马尾、领口与鞋履。画集查页 82。待补 同装全身正侧背核验。
+**2 张电视画面**　马尾、领口与鞋履。画集查页 82，《风之万里》旧版上263、新潮上363（仅目录）。待补 同装全身正侧背核验。
 
 ![第 28 集 06:18 · 左向侧面](../../assets/stills/ep28/06-18.jpg)
 
@@ -27,6 +27,8 @@
 ## 出版目录线索
 
 **出版目录** · [姬路展小说目录第 89 项](https://yamadakawaraban.ninja-web.net/event2025_12himeji_Episode_Novel_TwelveKingdoms_Illustration.pdf#page=3)　新潮文库《风之万里 黎明之空》上卷第九章 363 页（《青阳之曲》65 页）列清秀和升纮的马车。未核插图，不能据此认定升纮本人入画或由他驾车。
+
+**出版目录** · [姬路展《风之万里》小说插画目录第3页](https://yamadakawaraban.ninja-web.net/event2025_12himeji_Episode_Novel_TwelveKingdoms_Illustration.pdf#page=3)　《风之万里》展目88（旧版上卷263页／画集53页）。旧版对《久远之庭》，新潮对《青阳之曲》。仅列名，未核画面。
 
 ## 镜头色样
 

@@ -18,7 +18,7 @@
     38,
     39
   ],
-  "artbook_pages": "旧版风之万里下339，久远之庭59（仅展目）",
+  "artbook_pages": "《风之万里》旧版下339列名，新潮下361仅列禁军（仅目录），久远之庭59",
   "turnaround": "未核齐",
   "missing": "首张可辨认正片图",
   "production_ready": false,
@@ -45,6 +45,12 @@
       "url": "https://www.mau2.com/anime/juunikokuki/ep/22",
       "kind": "TV 配音待核",
       "notes": "第22集只列左軍将軍（大滝進矢）。与第39集左将軍迅雷声优相同，不能单凭声优并入本人的出场集。"
+    },
+    {
+      "source": "姬路展《风之万里》小说插画目录第3页",
+      "url": "https://yamadakawaraban.ninja-web.net/event2025_12himeji_Episode_Novel_TwelveKingdoms_Illustration.pdf#page=3",
+      "kind": "出版目录",
+      "notes": "《风之万里》展目99（旧版下卷339页／画集59页）。旧版对《久远之庭》，新潮对《青阳之曲》。仅列名，未核画面。"
     }
   ]
 }

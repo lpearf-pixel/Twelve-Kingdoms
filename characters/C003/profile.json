@@ -629,5 +629,19 @@
       ],
       "supplemental_view": true
     }
+  ],
+  "knowledge_notes": [
+    {
+      "source": "姬路展《风之万里》小说插画目录第2页",
+      "url": "https://yamadakawaraban.ninja-web.net/event2025_12himeji_Episode_Novel_TwelveKingdoms_Illustration.pdf#page=2",
+      "kind": "出版目录",
+      "notes": "《风之万里》展目80（新潮上卷53页／画集61页）。旧版对《久远之庭》，新潮对《青阳之曲》。仅列名，未核画面。"
+    },
+    {
+      "source": "姬路展《风之万里》小说插画目录第3页",
+      "url": "https://yamadakawaraban.ninja-web.net/event2025_12himeji_Episode_Novel_TwelveKingdoms_Illustration.pdf#page=3",
+      "kind": "出版目录",
+      "notes": "《风之万里》展目90（旧版下卷27页／画集54页）。旧版对《久远之庭》，新潮对《青阳之曲》。仅列名，未核画面。"
+    }
   ]
 }

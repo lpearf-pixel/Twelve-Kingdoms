@@ -76,6 +76,12 @@
 
 **二手索引 · 待核** · [十二国記史書編纂室 · 祥瓊（第三方索引）](https://hensan.sakura.ne.jp/db/database/12kokuki/data/jinbutsu/syohkei.htm)　《风之万里》上卷按 White Heart／新潮页码分查入住里家（31／36）和身份暴露（36／40）。不能反推入住时众人已知情。
 
+## 出版目录线索
+
+**出版目录** · [姬路展《风之万里》小说插画目录第2页](https://yamadakawaraban.ninja-web.net/event2025_12himeji_Episode_Novel_TwelveKingdoms_Illustration.pdf#page=2)　《风之万里》展目84（旧版上卷129页／画集51页）。旧版对《久远之庭》，新潮对《青阳之曲》。仅列名，未核画面。
+
+**出版目录** · [姬路展《风之万里》小说插画目录第3页](https://yamadakawaraban.ninja-web.net/event2025_12himeji_Episode_Novel_TwelveKingdoms_Illustration.pdf#page=3)　《风之万里》展目87（新潮上卷255页／画集64页）、90（旧版下卷27页／画集54页）、92（旧版下卷123页／画集55页）、93（新潮下卷131页／画集67页）、98（旧版下卷289页／画集58页）。旧版对《久远之庭》，新潮对《青阳之曲》。仅列名，未核画面。
+
 ## 镜头色样
 
 ![镜头色值与坐标](colors.svg)

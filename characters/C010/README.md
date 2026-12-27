@@ -26,6 +26,10 @@
 
 - [虎啸](../C010/) → [夕晖](../C011/)　兄长 · 家族　[待逐章复核 · 项目工作表](https://raw.githubusercontent.com/lpearf-pixel/Twelve-Kingdoms/main/data/characters.csv)
 
+## 出版目录线索
+
+**出版目录** · [姬路展《风之万里》小说插画目录第3页](https://yamadakawaraban.ninja-web.net/event2025_12himeji_Episode_Novel_TwelveKingdoms_Illustration.pdf#page=3)　《风之万里》展目96（旧版下卷249页／画集57页）。旧版对《久远之庭》，新潮对《青阳之曲》。仅列名，未核画面。
+
 ## 镜头色样
 
 ![镜头色值与坐标](colors.svg)

@@ -30,6 +30,8 @@
 
 **出版目录** · [大阪展设定目录第 2 页](https://yamadakawaraban.ninja-web.net/TVanimationTwelveKingdomsCharacterBlueprintList_osaka20240502.pdf#page=2)　75a 青辛全身与背面（AG33b）、75b 表情6态（AG33a）。未核原稿，不能补作正片视角。
 
+**出版目录** · [姬路展《风之万里》小说插画目录第3页](https://yamadakawaraban.ninja-web.net/event2025_12himeji_Episode_Novel_TwelveKingdoms_Illustration.pdf#page=3)　《风之万里》展目92（旧版下卷123页／画集55页）、93（新潮下卷131页／画集67页）。旧版对《久远之庭》，新潮对《青阳之曲》。仅列名，未核画面。
+
 ## 镜头色样
 
 ![镜头色值与坐标](colors.svg)

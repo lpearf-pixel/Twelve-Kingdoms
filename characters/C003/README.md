@@ -36,6 +36,12 @@
 
 - [中岛阳子](../C001/) → [乐俊](../C003/)　送乐俊回雁国 · TV 第40集，途中同访玄英宫，从六太处得知延王去向。　[TV 第40集 · MyVideo 分集简介](https://www.myvideo.net.tw/details/amp/0/330245)
 
+## 出版目录线索
+
+**出版目录** · [姬路展《风之万里》小说插画目录第2页](https://yamadakawaraban.ninja-web.net/event2025_12himeji_Episode_Novel_TwelveKingdoms_Illustration.pdf#page=2)　《风之万里》展目80（新潮上卷53页／画集61页）。旧版对《久远之庭》，新潮对《青阳之曲》。仅列名，未核画面。
+
+**出版目录** · [姬路展《风之万里》小说插画目录第3页](https://yamadakawaraban.ninja-web.net/event2025_12himeji_Episode_Novel_TwelveKingdoms_Illustration.pdf#page=3)　《风之万里》展目90（旧版下卷27页／画集54页）。旧版对《久远之庭》，新潮对《青阳之曲》。仅列名，未核画面。
+
 ## 镜头色样
 
 ![镜头色值与坐标](colors.svg)

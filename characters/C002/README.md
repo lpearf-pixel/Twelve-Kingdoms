@@ -54,6 +54,10 @@
 
 **同行范围** · [TV 第33集 · Hulu 日本分集简介](https://www.hulu.jp/watch/60740282)　简介确认随阳子赴明郭，未说明他此时是否听到铃所闻的传言。
 
+## 出版目录线索
+
+**出版目录** · [姬路展《风之万里》小说插画目录第3页](https://yamadakawaraban.ninja-web.net/event2025_12himeji_Episode_Novel_TwelveKingdoms_Illustration.pdf#page=3)　《风之万里》展目91（新潮下卷61页／画集66页）、99（旧版下卷339页／画集59页）、100（新潮下卷361页／画集70页）。旧版对《久远之庭》，新潮对《青阳之曲》。仅列名，未核画面。
+
 ## 镜头色样
 
 ![镜头色值与坐标](colors.svg)

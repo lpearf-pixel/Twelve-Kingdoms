@@ -156,6 +156,12 @@
 
 **知情时点** · [TV 第4集 · Filmarks 分集简介（二手）](https://filmarks.com/animes/324/486/episodes/11320)　第4集到旅店后才得知达姐打算卖掉一行人。第3集杉本的戒备不能代替阳子的判断。
 
+## 出版目录线索
+
+**出版目录** · [姬路展《风之万里》小说插画目录第2页](https://yamadakawaraban.ninja-web.net/event2025_12himeji_Episode_Novel_TwelveKingdoms_Illustration.pdf#page=2)　《风之万里》展目81（旧版上卷49页／画集49页）、80（新潮上卷53页／画集61页）、85（旧版上卷191页／画集52页）。旧版对《久远之庭》，新潮对《青阳之曲》。仅列名，未核画面。
+
+**出版目录** · [姬路展《风之万里》小说插画目录第3页](https://yamadakawaraban.ninja-web.net/event2025_12himeji_Episode_Novel_TwelveKingdoms_Illustration.pdf#page=3)　《风之万里》展目86（新潮上卷203页／画集63页）、91（新潮下卷61页／画集66页）、95（新潮下卷181页／画集68页）、98（旧版下卷289页／画集58页）、99（旧版下卷339页／画集59页）、100（新潮下卷361页／画集70页）。旧版对《久远之庭》，新潮对《青阳之曲》。仅列名，未核画面。
+
 ## 镜头色样
 
 ![镜头色值与坐标](colors.svg)
