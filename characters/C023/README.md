@@ -60,7 +60,7 @@ AC14538 · 近正面 · 见鞋　紫色外衣配浅色下裳，深靴，附正�
 
 ![白銀の墟 玄の月（三） 新潮文库卷封](https://www.shinchosha.co.jp/12kokuki/img/common/book/124064/pc_book.png)
 
-[BOOK10V3-C023 白銀の墟 玄の月（三） · 新潮文库卷封](https://www.shinchosha.co.jp/12kokuki/series/10.html)　姬路展目 174。面向画面左侧，褐发向右飘，浅色领缘。上身局部，未见鞋，不能判定完整甲胄。 · [出版色，已核缩略图](https://www.shinchosha.co.jp/12kokuki/img/common/book/124064/pc_book.png)
+[BOOK10V3-C023 白銀の墟 玄の月（三） · 新潮文库卷封](https://www.shinchosha.co.jp/12kokuki/series/10.html)　旧注待复核 · 姬路展目 174。面向画面左侧，褐发向右飘，浅色领缘。上身局部，未见鞋，不能判定完整甲胄。 · [卷封外链，构图有出入，暂缓取色](https://www.shinchosha.co.jp/12kokuki/img/common/book/124064/pc_book.png)
 
 ![黄昏の岸 暁の天 黑白插画局部](https://www.shinchosha.co.jp/12kokuki/img/log/20140314.png)
 

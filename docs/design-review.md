@@ -1,5 +1,17 @@
 # 造型确认记录
 
+## 出版封面复核
+
+2026-12-27 · 以下仅列本次读取与旧注的差异。外链显示可能有变化，请逐号对照手中版本。确认前不据此新增姿势、服饰或色样。
+
+|图号与出处|缩略图|待确认|
+|---|---|---|
+|[Z01 · 珠晶](https://www.shinchosha.co.jp/12kokuki/log/53.html)|<img src="https://www.shinchosha.co.jp/12kokuki/img/common/book/124059/pc_book.png" width="135" alt="Z01 书装">|旧注为抬腿动态，书装缩略图中人物面向正前，衣摆遮足。能否确认红带及靴？|
+|[BOOK10 · 泰麒](https://www.shinchosha.co.jp/12kokuki/series/10.html)|<img src="https://www.shinchosha.co.jp/12kokuki/img/common/book/124062/pc_book.png" width="135" alt="BOOK10 书装">|旧注为左向侧脸，仅头肩。缩略图中人物正面，双手与腰带可见。是否按正面记录？|
+|[BOOK10V2-C022 · 骁宗](https://www.shinchosha.co.jp/12kokuki/series/10.html)|<img src="https://www.shinchosha.co.jp/12kokuki/img/common/book/124063/pc_book.png" width="135" alt="BOOK10V2-C022 书装">|旧注为正面披发。缩略图中人物背向，束发，露出一侧甲袖。是否按斜背记录？|
+|[BOOK10V3-C023 · 李斋](https://www.shinchosha.co.jp/12kokuki/series/10.html)|<img src="https://www.shinchosha.co.jp/12kokuki/img/common/book/124064/pc_book.png" width="135" alt="BOOK10V3-C023 书装">|旧注为浅领上身局部。缩略图中兜帽、持械手及下摆可见。是否按持械构图记录？|
+|[BOOK10V4-C029 · 阿选](https://www.shinchosha.co.jp/12kokuki/series/10.html)|<img src="https://www.shinchosha.co.jp/12kokuki/img/common/book/124065/pc_book.png" width="135" alt="BOOK10V4-C029 书装">|旧注为向右转头的上身。缩略图中面向画左，双手与袍摆可见。是否按坐姿记录？|
+
 ## 和州近景待核
 
 [RENOTE 第4页](https://renote.net/articles/9630/page/4) 标注图片来自 12kingdoms.fandom.com。两张近景均缺集号与时间码，保留 AC14526 和 AC14546 的原有采纳范围。

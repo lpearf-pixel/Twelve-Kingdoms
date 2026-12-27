@@ -452,6 +452,8 @@ BOOK2R-C003 · 鼠形仰望阳子，圆耳、眼周深浅毛色分界、口鼻�
 
 ### 珠晶
 
+[出版封面复核](design-review.md#出版封面复核) · Z01 上下图合计一幅，靴与红带待核。
+
 [![U-NEXT 第27集](https://imgc.nxtv.jp/img/info/eps/00004/ED00004763.png?f=avif&q=M&p=W320)](https://video.unext.jp/episode/SID0002220/ED00004763)
 
 分集配图 · 时间码待核 · UN27-C017 珠晶 · 仰视斜正面。在位宫装。低头，红肩穗、深色前幅白边、浅黄绿宽袖和指尖可辨。金结两侧垂带覆在粉紫裙层上。左下有前景遮挡，裙摆与鞋出画。 宽袖 239,108 取样 #E1E1C5。
@@ -582,7 +584,7 @@ DVD022-C021 · 黑发幼年人形，侧脸朝画面左侧，发束向背后展�
 
 [![泰麒](https://www.shinchosha.co.jp/12kokuki/img/common/book/124062/pc_book.png)](https://www.shinchosha.co.jp/12kokuki/series/10.html)
 
-BOOK10 · 白銀の墟 玄の月（一） · 出版色。回戴寻王。向画面左侧的侧脸，黑色长发向右飘，深色衣领。仅头肩，未见鞋。
+BOOK10 · 白銀の墟 玄の月（一） · [旧注待复核](design-review.md#出版封面复核) · 回戴寻王。向画面左侧的侧脸，黑色长发向右飘，深色衣领。仅头肩，未见鞋。
 
 戴国麒麟 · 蓬莱学生、蓬山幼年、回戴和麒麟形态分别建档  
 [返回戴国与蓬山](#戴国与蓬山)
@@ -602,7 +604,7 @@ BOOK10 · 白銀の墟 玄の月（一） · 出版色。回戴寻王。向画�
 
 [![骁宗](https://www.shinchosha.co.jp/12kokuki/img/common/book/124063/pc_book.png)](https://www.shinchosha.co.jp/12kokuki/series/10.html)
 
-BOOK10V2-C022 · 白銀の墟 玄の月（二） · 出版色。正面略低头，白发披散，暗色衣层。仅上身，未见鞋。
+BOOK10V2-C022 · 白銀の墟 玄の月（二） · [旧注待复核](design-review.md#出版封面复核) · 正面略低头，白发披散，暗色衣层。仅上身，未见鞋。
 
 戴国升山者，后为泰王 · 升山服、军装和王服  
 [返回戴国与蓬山](#戴国与蓬山)
@@ -617,7 +619,7 @@ BOOK10V2-C022 · 白銀の墟 玄の月（二） · 出版色。正面略低头�
 
 [![李斋](https://www.shinchosha.co.jp/12kokuki/img/common/book/124064/pc_book.png)](https://www.shinchosha.co.jp/12kokuki/series/10.html)
 
-BOOK10V3-C023 · 白銀の墟 玄の月（三） · 出版色。面向画面左侧，褐发向右飘，浅色领缘。上身局部，未见鞋，不能判定完整甲胄。
+BOOK10V3-C023 · 白銀の墟 玄の月（三） · [旧注待复核](design-review.md#出版封面复核) · 面向画面左侧，褐发向右飘，浅色领缘。上身局部，未见鞋，不能判定完整甲胄。
 
 戴国将军 · 升山装、骑装与铠甲  
 [返回戴国与蓬山](#戴国与蓬山)
@@ -719,7 +721,7 @@ BOOK10V3-C023 · 白銀の墟 玄の月（三） · 出版色。面向画面左�
 
 [![阿选](https://www.shinchosha.co.jp/12kokuki/img/common/book/124065/pc_book.png)](https://www.shinchosha.co.jp/12kokuki/series/10.html)
 
-BOOK10V4-C029 · 白銀の墟 玄の月（四） · 出版色。向画面右侧转头，深色长发、暗色肩部与棕金色衣缘。上身局部，未见鞋。
+BOOK10V4-C029 · 白銀の墟 玄の月（四） · [旧注待复核](design-review.md#出版封面复核) · 向画面右侧转头，深色长发、暗色肩部与棕金色衣缘。上身局部，未见鞋。
 
 戴国将领 · 军装，优先查出版资料  
 配音表未定位到同名记录。[查出版图与原著线索](portraits.md) 。

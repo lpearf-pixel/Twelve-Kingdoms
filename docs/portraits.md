@@ -245,10 +245,12 @@ U-NEXT · 2026-12-26 · 第 2 集补展开翼与校服侧坐。第 10 集和 AT1
 
 **[先查动画镜头及三视图进度](animation-first.md)**。目前未取得两人同版正侧背，以下仅作原著补充。
 
-| Z01 · 珠晶动态封面 | Z01-B · 同一封面的书装 |
+| Z01 · 珠晶封面上下图 | Z01-B · 同一封面的书装 |
 |:---:|:---:|
-| <a href="https://www.shinchosha.co.jp/12kokuki/img/log/20130905_2.png"><img src="https://www.shinchosha.co.jp/12kokuki/img/log/20130905_2.png" width="235" alt="珠晶封面画"></a> | <a href="https://www.shinchosha.co.jp/12kokuki/img/common/book/124059/pc_book.png"><img src="https://www.shinchosha.co.jp/12kokuki/img/common/book/124059/pc_book.png" width="168" alt="图南之翼书装"></a> |
+| <a href="https://www.shinchosha.co.jp/12kokuki/log/53.html"><img src="https://www.shinchosha.co.jp/12kokuki/img/log/20130905_1.png" width="235" alt="珠晶封面画（上）"><br><img src="https://www.shinchosha.co.jp/12kokuki/img/log/20130905_2.png" width="235" alt="珠晶封面画（下）"></a> | <a href="https://www.shinchosha.co.jp/12kokuki/img/common/book/124059/pc_book.png"><img src="https://www.shinchosha.co.jp/12kokuki/img/common/book/124059/pc_book.png" width="168" alt="图南之翼书装"></a> |
 | [新潮社发布页](https://www.shinchosha.co.jp/12kokuki/log/53.html) | [书籍页](https://www.shinchosha.co.jp/12kokuki/series/7.html) |
+
+[出版封面复核](design-review.md#出版封面复核) · 发布页分上下两图，书装 Z01-B 为同版对照。旧注的抬腿、红带及靴待复核，不作升山定装依据。
 
 [Z10 · 《图南之翼》单品照片](https://cdn.suruga-ya.jp/database/pics_webp/game/560430396.jpg.webp) · [商品出处](https://www.suruga-ya.jp/product/detail/560430396)。仅核对出版图案的展示方式，不计新视角。
 
@@ -256,11 +258,11 @@ U-NEXT · 2026-12-26 · 第 2 集补展开翼与校服侧坐。第 10 集和 AT1
 
 [可导入的试配色板](../assets/tonan-provisional.gpl) · 尚未完成原图上色。
 
-下表中的 B02 仅保留历史索引。图片从来源站加载，点图看原图。若 GitHub 未显示，请点下方来源页。封面是动态构图，立牌为夸张比例，均不能当作标准站姿或动画三视图。
+下表中的 B02 仅保留历史索引。图片从来源站加载，点图看原图。若 GitHub 未显示，请点下方来源页。封面姿势待复核，立牌为夸张比例，均不能当作标准站姿或动画三视图。
 
 |编号|人物及版本|可辨认的造型信息|尚需确认|
 |---|---|---|---|
-|Z01|珠晶 · 小说封面|浅色宽袖、深色花纹衣层、红色长带、靴|后背结法、旅途中是否换装|
+|Z01|珠晶 · 小说封面|出版上下分图，见同版书装|姿态、红带、鞋履及升山场次|
 |Z02|[原发布页](https://www.shinchosha.co.jp/12kokuki/log/56.html) · [旧直链](https://www.shinchosha.co.jp/12kokuki/img/log/20131018_2.png)|发布页点名顽丘和利广。直链在不同读取中分别显示面部和驮兽旁人物局部，无法稳定对应珠晶。撤回发饰、领口判断，保留旧编号待核。|身份、页码、服色|
 |B02-Z|珠晶 · 立牌|发饰、浅色袖、深色下摆、手持扇形物|不能从周边推定升山服装|
 |B02-K|供麒 · 立牌|浅金色长发、宽袖长袍、腰部束带|衣背、袖缘纹样、初遇时服装|
@@ -399,7 +401,7 @@ U-NEXT · 2026-12-26 · 第 2 集补展开翼与校服侧坐。第 10 集和 AT1
 |---|---|---|---|
 |[![泰麒](https://www.shinchosha.co.jp/12kokuki/img/common/book/124062/pc_book.png)](https://www.shinchosha.co.jp/12kokuki/series/10.html)|[![骁宗](https://www.shinchosha.co.jp/12kokuki/img/common/book/124063/pc_book.png)](https://www.shinchosha.co.jp/12kokuki/series/10.html)|[![李斋](https://www.shinchosha.co.jp/12kokuki/img/common/book/124064/pc_book.png)](https://www.shinchosha.co.jp/12kokuki/series/10.html)|[![阿选](https://www.shinchosha.co.jp/12kokuki/img/common/book/124065/pc_book.png)](https://www.shinchosha.co.jp/12kokuki/series/10.html)|
 
-[姬路展目录](https://yamadakawaraban.ninja-web.net/event2025_12himeji_Episode_Novel_TwelveKingdoms_Illustration.pdf#page=4)第 160、167、174、181 项分别列名。仅核新潮社卷封缩略图。第一卷沿用泰麒档案原有 BOOK10，其余三卷各用独立图号。
+[姬路展目录](https://yamadakawaraban.ninja-web.net/event2025_12himeji_Episode_Novel_TwelveKingdoms_Illustration.pdf#page=4)第 160、167、174、181 项分别列名。以下四条为缩略图旧注。[构图差异待核](design-review.md#出版封面复核)，暂缓取色。第一卷沿用泰麒档案原有 BOOK10，其余三卷各用独立图号。
 
 - BOOK10 · 泰麒　回戴寻王。向画面左侧的侧脸，黑色长发向右飘，深色衣领。仅头肩，未见鞋。
 - BOOK10V2-C022 · 骁宗　正面略低头，白发披散，暗色衣层。仅上身，未见鞋。

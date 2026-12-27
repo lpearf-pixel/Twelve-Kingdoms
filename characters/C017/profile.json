@@ -13,7 +13,7 @@
     {
       "id": "ascent",
       "title": "升山 · 十二岁",
-      "note": "恭国久无王，主动雇请顽丘。此时只知自己的目标，不能预知选王结果。浅色宽袖、深色纹层、红飘带及靴见 Z01。",
+      "note": "恭国久无王，主动雇请顽丘。此时只知自己的目标，不能预知选王结果。Z01 为卷封，红带、鞋履与升山场次均待核。",
       "frame_ids": []
     },
     {
@@ -570,11 +570,12 @@
       "id": "Z01",
       "work": "图南之翼",
       "type": "封面",
-      "notes": "动态全身",
+      "notes": "发布页分上下两图，书装 Z01-B 为同版对照。旧注的抬腿、红带及靴待复核，不作升山定装依据。",
       "source": "https://www.shinchosha.co.jp/12kokuki/log/53.html",
-      "image": "https://www.shinchosha.co.jp/12kokuki/img/log/20130905_2.png",
-      "status": "已查看",
-      "date": "2026-12-18",
+      "image": "https://www.shinchosha.co.jp/12kokuki/img/log/20130905_1.png",
+      "status": "已核上下图链接，服饰待核",
+      "date": "2026-12-27",
+      "image_bottom": "https://www.shinchosha.co.jp/12kokuki/img/log/20130905_2.png",
       "variant": "ascent"
     },
     {

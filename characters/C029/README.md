@@ -20,6 +20,6 @@
 
 ![白銀の墟 玄の月（四） 新潮文库卷封](https://www.shinchosha.co.jp/12kokuki/img/common/book/124065/pc_book.png)
 
-[BOOK10V4-C029 白銀の墟 玄の月（四） · 新潮文库卷封](https://www.shinchosha.co.jp/12kokuki/series/10.html)　姬路展目 181。向画面右侧转头，深色长发、暗色肩部与棕金色衣缘。上身局部，未见鞋。 · [出版色，已核缩略图](https://www.shinchosha.co.jp/12kokuki/img/common/book/124065/pc_book.png)
+[BOOK10V4-C029 白銀の墟 玄の月（四） · 新潮文库卷封](https://www.shinchosha.co.jp/12kokuki/series/10.html)　旧注待复核 · 姬路展目 181。向画面右侧转头，深色长发、暗色肩部与棕金色衣缘。上身局部，未见鞋。 · [卷封外链，构图有出入，暂缓取色](https://www.shinchosha.co.jp/12kokuki/img/common/book/124065/pc_book.png)
 
 候选集号　待查

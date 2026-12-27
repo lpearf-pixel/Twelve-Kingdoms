@@ -206,7 +206,7 @@ AC14550 · 正面 · 见鞋 · 项目已采纳（child）　蓬山幼年，黑�
 
 ![白銀の墟 玄の月（一） 新潮文库卷封](https://www.shinchosha.co.jp/12kokuki/img/common/book/124062/pc_book.png)
 
-[BOOK10 白銀の墟 玄の月（一） · 新潮文库卷封](https://www.shinchosha.co.jp/12kokuki/series/10.html)　姬路展目 160。回戴寻王。向画面左侧的侧脸，黑色长发向右飘，深色衣领。仅头肩，未见鞋。 · [出版色，已核缩略图](https://www.shinchosha.co.jp/12kokuki/img/common/book/124062/pc_book.png)
+[BOOK10 白銀の墟 玄の月（一） · 新潮文库卷封](https://www.shinchosha.co.jp/12kokuki/series/10.html)　旧注待复核 · 姬路展目 160。回戴寻王。向画面左侧的侧脸，黑色长发向右飘，深色衣领。仅头肩，未见鞋。 · [卷封外链，构图有出入，暂缓取色](https://www.shinchosha.co.jp/12kokuki/img/common/book/124062/pc_book.png)
 
 ![风之海 迷宫之岸 1 DVD 封绘](https://cdn.suruga-ya.jp/database/pics_webp/game/128008664.jpg.webp)
 

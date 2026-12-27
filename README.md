@@ -162,7 +162,7 @@
 |---|---|---|---|
 |[![泰麒](https://www.shinchosha.co.jp/12kokuki/img/common/book/124062/pc_book.png)](https://www.shinchosha.co.jp/12kokuki/series/10.html)|[![骁宗](https://www.shinchosha.co.jp/12kokuki/img/common/book/124063/pc_book.png)](https://www.shinchosha.co.jp/12kokuki/series/10.html)|[![李斋](https://www.shinchosha.co.jp/12kokuki/img/common/book/124064/pc_book.png)](https://www.shinchosha.co.jp/12kokuki/series/10.html)|[![阿选](https://www.shinchosha.co.jp/12kokuki/img/common/book/124065/pc_book.png)](https://www.shinchosha.co.jp/12kokuki/series/10.html)|
 
-[白银四卷封面核对](docs/portraits.md#白银四卷封面) · 出版色，均未见鞋。
+[白银四卷封面核对](docs/portraits.md#白银四卷封面) · 四卷构图旧注待核，暂缓取色。
 
 99 个角色中 32 个已有电视动画截图。按角色查图、服装、表情、画集页码与实测配色。完整三视图仍待核验。
 
@@ -195,10 +195,12 @@
 
 两人同版三视图均待核。下图为《图南之翼》出版参考，未计入动画镜头。
 
-| Z01 · 珠晶动态封面 | Z01-B · 同一封面的书装 |
+| Z01 · 珠晶封面上下图 | Z01-B · 同一封面的书装 |
 |:---:|:---:|
-| <a href="https://www.shinchosha.co.jp/12kokuki/img/log/20130905_2.png"><img src="https://www.shinchosha.co.jp/12kokuki/img/log/20130905_2.png" width="235" alt="珠晶封面画"></a> | <a href="https://www.shinchosha.co.jp/12kokuki/img/common/book/124059/pc_book.png"><img src="https://www.shinchosha.co.jp/12kokuki/img/common/book/124059/pc_book.png" width="168" alt="图南之翼书装"></a> |
+| <a href="https://www.shinchosha.co.jp/12kokuki/log/53.html"><img src="https://www.shinchosha.co.jp/12kokuki/img/log/20130905_1.png" width="235" alt="珠晶封面画（上）"><br><img src="https://www.shinchosha.co.jp/12kokuki/img/log/20130905_2.png" width="235" alt="珠晶封面画（下）"></a> | <a href="https://www.shinchosha.co.jp/12kokuki/img/common/book/124059/pc_book.png"><img src="https://www.shinchosha.co.jp/12kokuki/img/common/book/124059/pc_book.png" width="168" alt="图南之翼书装"></a> |
 | [新潮社发布页](https://www.shinchosha.co.jp/12kokuki/log/53.html) | [书籍页](https://www.shinchosha.co.jp/12kokuki/series/7.html) |
+
+[出版封面复核](docs/design-review.md#出版封面复核) · 发布页分上下两图，书装 Z01-B 为同版对照。旧注的抬腿、红带及靴待复核，不作升山定装依据。
 
 [按编号查图](data/portrait-index.csv) · [角色头像](docs/portraits.md#人物头像) · [待核对的原画](docs/portraits.md#待验图清单)
 

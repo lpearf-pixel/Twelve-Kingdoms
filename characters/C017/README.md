@@ -14,7 +14,7 @@
 
 ## 剧情阶段与造型判断（含剧透）
 
-**升山 · 十二岁** `ascent`　恭国久无王，主动雇请顽丘。此时只知自己的目标，不能预知选王结果。浅色宽袖、深色纹层、红飘带及靴见 Z01。　暂无已归类镜头
+**升山 · 十二岁** `ascent`　恭国久无王，主动雇请顽丘。此时只知自己的目标，不能预知选王结果。Z01 为卷封，红带、鞋履与升山场次均待核。　暂无已归类镜头
 
 **在位 · 宫装** `court`　金冠和环绳辨认头部，正腰金结和背后双带须对照。袖口与裙身不能套给升山期。　Z2704 / Z2701 / Z2703 / Z2702 / Z2801 / Z2802 / Z2803 / Z2806 / Z2804 / Z2805 / Z2705 / Z2706 / Z2707 / Z2708 / Z2709 / Z2807 / Z2808
 
@@ -110,9 +110,9 @@ AC14535 · 近正面 · 遮足 · 项目已采纳（court）　供王在位宫�
 
 [P14 図南の翼 · 头像](https://www.shinchosha.co.jp/12kokuki/series/7.html)　额前发束与发饰 · [已查看](https://www.shinchosha.co.jp/12kokuki/img/common/chara/chara_thumb_23.jpg)
 
-![图南之翼 封面](https://www.shinchosha.co.jp/12kokuki/img/log/20130905_2.png)
+<a href="https://www.shinchosha.co.jp/12kokuki/log/53.html"><img src="https://www.shinchosha.co.jp/12kokuki/img/log/20130905_1.png" width="339" alt="图南之翼（上）"><br><img src="https://www.shinchosha.co.jp/12kokuki/img/log/20130905_2.png" width="339" alt="图南之翼（下）"></a>
 
-[Z01 图南之翼 · 封面](https://www.shinchosha.co.jp/12kokuki/log/53.html)　动态全身 · [已查看](https://www.shinchosha.co.jp/12kokuki/img/log/20130905_2.png)
+[Z01 图南之翼 · 封面](https://www.shinchosha.co.jp/12kokuki/log/53.html)　发布页分上下两图，书装 Z01-B 为同版对照。旧注的抬腿、红带及靴待复核，不作升山定装依据。 · [已核上下图链接，服饰待核](https://www.shinchosha.co.jp/12kokuki/img/log/20130905_1.png)
 
 [Z02 图南之翼 · 历史索引](https://www.shinchosha.co.jp/12kokuki/log/56.html)　发布页点名顽丘和利广。直链在不同读取中分别显示面部和驮兽旁人物局部，无法稳定对应珠晶。撤回发饰、领口判断，保留旧编号待核。 · [身份待核，禁作造型依据](https://www.shinchosha.co.jp/12kokuki/img/log/20131018_2.png)
 

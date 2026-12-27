@@ -74,7 +74,7 @@ AC14527 · 近正面 · 见鞋　黑甲、红系带、披风与高靴，附正�
 
 ![白銀の墟 玄の月（二） 新潮文库卷封](https://www.shinchosha.co.jp/12kokuki/img/common/book/124063/pc_book.png)
 
-[BOOK10V2-C022 白銀の墟 玄の月（二） · 新潮文库卷封](https://www.shinchosha.co.jp/12kokuki/series/10.html)　姬路展目 167。正面略低头，白发披散，暗色衣层。仅上身，未见鞋。 · [出版色，已核缩略图](https://www.shinchosha.co.jp/12kokuki/img/common/book/124063/pc_book.png)
+[BOOK10V2-C022 白銀の墟 玄の月（二） · 新潮文库卷封](https://www.shinchosha.co.jp/12kokuki/series/10.html)　旧注待复核 · 姬路展目 167。正面略低头，白发披散，暗色衣层。仅上身，未见鞋。 · [卷封外链，构图有出入，暂缓取色](https://www.shinchosha.co.jp/12kokuki/img/common/book/124063/pc_book.png)
 
 ![风之海 迷宫之岸 2 DVD 封绘](https://cdn.suruga-ya.jp/database/pics_webp/game/128008837.jpg.webp)
 
