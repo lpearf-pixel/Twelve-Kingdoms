@@ -967,6 +967,12 @@
     ],
     "六太": [
       [
+        "horai_novel",
+        "小说 · 蓬莱四岁，衣笠山一带",
+        "",
+        "父亲带他出门，牵手入林后分开。第 11 集动画的破袖、擦痕仅留在 horai11。"
+      ],
+      [
         "horai11",
         "蓬莱幼年人形 · 第11集",
         "",
@@ -3473,6 +3479,30 @@
       "tonan14",
       "小说正文",
       "接过缰绳后仍要询问骑兽的名称。文中写的尖角和粗爪属于骑兽，未交代少年的衣色。"
+    ],
+    [
+      "六太",
+      "enPrologue0",
+      "出版简介",
+      "出版社明确六太生于蓬莱，四岁遭父母遗弃，后来被接往蓬山。此为人物生平概括，不能据此认定他入林时已知自己的麒麟身份。"
+    ],
+    [
+      "六太",
+      "enPrologue13",
+      "小说正文",
+      "四岁多的孩子听出父母谈论的是自己，身体一颤，把衣襟拢紧，蜷起身子。父母关于他过于聪慧的议论只反映他们的看法。"
+    ],
+    [
+      "六太",
+      "enPrologue14",
+      "小说正文",
+      "午后父亲以去田里为由邀他同行。他没有追问，紧握父亲的手。翻过衣笠山后父亲松手，嘱他原地等候。他点头，目送父亲多次回望。"
+    ],
+    [
+      "六太",
+      "enPrologue15",
+      "小说正文",
+      "父亲消失后，他握拳望着离去的方向，决定不回家。他明白家人难以养活所有孩子，靠手边草根和露水维持，到第三天已无力移动。睡前只听见兽拨草的声音，未见其形。"
     ]
   ],
   "publication_variants": {
@@ -3864,6 +3894,22 @@
     "tonan14": [
       "新潮文库《图南之翼》序章第14页",
       "https://www.shinchosha.co.jp/images_v2/book/browsing/124059/124059_2449.jpg"
+    ],
+    "enPrologue0": [
+      "新潮社《东之海神 西之沧海》人物介绍 · 六太",
+      "https://www.shinchosha.co.jp/12kokuki/series/4.html"
+    ],
+    "enPrologue13": [
+      "新潮文库《东之海神 西之沧海》序章第13页",
+      "https://www.shinchosha.co.jp/images_v2/book/browsing/124055/124055_2420.jpg"
+    ],
+    "enPrologue14": [
+      "新潮文库《东之海神 西之沧海》序章第14页",
+      "https://www.shinchosha.co.jp/images_v2/book/browsing/124055/124055_2421.jpg"
+    ],
+    "enPrologue15": [
+      "新潮文库《东之海神 西之沧海》序章第15页",
+      "https://www.shinchosha.co.jp/images_v2/book/browsing/124055/124055_2422.jpg"
     ]
   },
   "publication_panels": {
@@ -3935,6 +3981,12 @@
       "tonan12": "inn",
       "tonan13": "inn",
       "tonan14": "inn"
+    },
+    "六太": {
+      "enPrologue0": "horai_novel",
+      "enPrologue13": "horai_novel",
+      "enPrologue14": "horai_novel",
+      "enPrologue15": "horai_novel"
     }
   },
   "cast_namesakes": {

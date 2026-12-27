@@ -1,5 +1,11 @@
 # 造型确认记录
 
+## 第 43 集侧脸待核
+
+[![HU43 侧脸待核](https://images.prod.hjholdings.tv/d3urerHm/uploads/migration/77de32f3-9be6-43d0-9c32-3104944b70be.jpg?h=447&q=80&w=331)](https://www.hulu.jp/watch/60740278)
+
+HU43 · [Hulu 日本分集页](https://www.hulu.jp/the-twelve-kingdoms/assets?ht=episode&so=ena) · 2026-12-28 核看。左向侧脸，深发分垂，耳后露出白领，画左有橙色亮光。头顶、肩下和脚均出画。简介提到尚隆潜入州兵中，未说明配图人物。需相邻镜头的正脸或称呼确认身份和时期。暂不归人、取色或计入图册。
+
 ## 出版封面复核
 
 2026-12-27 · 以下仅列本次读取与旧注的差异。外链显示可能有变化，请逐号对照手中版本。确认前不据此新增姿势、服饰或色样。

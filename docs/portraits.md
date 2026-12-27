@@ -1,5 +1,17 @@
 # 人物定装与造型参考
 
+## 衣笠山的六太
+
+[六太 C031](../characters/C031/) · [新潮社人物介绍](https://www.shinchosha.co.jp/12kokuki/series/4.html)明确蓬莱出身和四岁被弃。序章先写两地各有一个孩子醒来，以下只取父亲带孩子越过衣笠山的一段。
+
+|小说正文|动作与当时所知|
+|---|---|
+|[第 13 页](https://www.shinchosha.co.jp/images_v2/book/browsing/124055/124055_2420.jpg)|听懂父母在谈论自己，发抖、拢紧衣襟、蜷身。|
+|[第 14 页](https://www.shinchosha.co.jp/images_v2/book/browsing/124055/124055_2421.jpg)|孩子握住父亲的手。入林后父亲松手离去，几次回头的是父亲。|
+|[第 15 页](https://www.shinchosha.co.jp/images_v2/book/browsing/124055/124055_2422.jpg)|孩子握拳目送，明白回家会让父母为难。第三天已无力移动。听到兽拨动草丛，尚不能据此辨认沃飞。|
+
+[BC11-C031](episode-images.md#六太在蓬莱的幼年人形) 所见的短发、破袖及擦痕只作动画参考。[第 16 页](https://www.shinchosha.co.jp/images_v2/book/browsing/124055/124055_2423.jpg)转到由母亲牵走的孩子，动作不接入六太这一段。
+
 [袖下手背与冠侧垂饰](character-assets.md#袖下手背与冠侧垂饰) · 阳子行旅与初敕分查。珠晶垂饰和供麒颊痕仅见于此处引用的在位场景。另补李斋腰饰。
 
 ## 丕绪与遂良初见
