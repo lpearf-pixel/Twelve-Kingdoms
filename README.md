@@ -1,5 +1,7 @@
 # 十二国记｜原著与动画补完研究
 
+[阳子腰前垂带、幼年泰麒背徽与恭国宫装](docs/character-assets.md#垂带与后领的局部取色) · 4 张已有截图补 5 条人物标注、6 个环境色样本。
+
 [尚隆与斡由的鞋履](docs/character-assets.md#东之海神封绘中的站姿与坐姿) · DVD020 左侧尚隆站立，右侧斡由坐着，各见一只鞋。斡由仍缺首张正片截图。
 
 [DVD 封绘复核](docs/portraits.md#动画-dvd-封绘) · 更正 7 张已有封绘的 17 条人物标注。阳子在 DVD014 坐着展卷，泰麒在 DVD010 坐着露出双鞋底，两张都不能补含鞋站姿。
@@ -176,7 +178,7 @@
 
 [景麒](characters/C002/) · [乐俊](characters/C003/) · [铃](characters/C004/) · [祥琼](characters/C005/) · [泰麒](characters/C021/) · [骁宗](characters/C022/) · [李斋](characters/C023/) · [尚隆](characters/C030/) · [六太](characters/C031/)
 
-[姓名查询](characters/index.json) · [关系表](characters/relations.json) · [单人数据示例](characters/C001/profile.json)。个人页包含同框补注和新增取色，[66 张正片截图、108 条人物标注](docs/stills.md)与[297 个实测取色点](docs/character-assets.md)分开计数。
+[姓名查询](characters/index.json) · [关系表](characters/relations.json) · [单人数据示例](characters/C001/profile.json)。个人页包含同框补注和新增取色，[66 张正片截图、108 条人物标注](docs/stills.md)与[303 个实测取色点](docs/character-assets.md)分开计数。
 
 |[渡边老师](characters/C053/) · 01 集 10:36|[天犬](characters/C052/)与更夜 · 41 集 09:16|
 |---|---|
