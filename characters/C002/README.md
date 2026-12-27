@@ -124,6 +124,10 @@ Hulu 日本 第 33 集 · HU33-C002　右向侧面。右后，浅色兜帽罩住
 
 Hulu 日本 第 1 集 · HU01-C002　右向侧面屈膝。画左，低头，手撑地。浅金长发沿背铺下，发梢触地，深袍袖口有浅边。足部被衣发遮住。仅补教室视野。 配图取色 背发暗面 `#67685B` [72, 116]
 
+[![dアニメストア 第 17 集 · DA17-C002](https://cs1.animestore.docomo.ne.jp/anime/1/12/96/dYyHew/017/SfeAxg/11296017_1_6.png?1427216400000)](https://animestore.docomo.ne.jp/animestore/cd_pc?partId=11296017)
+
+dアニメストア 第 17 集 · DA17-C002　兽形左向侧面。画右长角斜伸向左上方，浅色长鬃分束垂下，单眼和鼻端可见。耳尖贴近上缘，躯干与四蹄出画。
+
 ## [第三方造型参考](../../docs/design-references.md) · 原稿及官方颜色待核
 
 [![AC14532 · 近正面 · 见鞋](https://ami.animecharactersdatabase.com/images/TwelveKingdoms/Keiki_thumb.jpg)](https://www.animecharactersdatabase.com/characters.php?id=14532)

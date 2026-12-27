@@ -134,7 +134,7 @@ dアニメストア 第 16 集 · DA16-C021　近正面，足部未完整显示�
 
 [![dアニメストア 第 17 集 · DA17-C021](https://cs1.animestore.docomo.ne.jp/anime/1/12/96/dYyHew/017/SfeAxg/11296017_1_6.png?1427216400000)](https://animestore.docomo.ne.jp/animestore/cd_pc?partId=11296017)
 
-dアニメストア 第 17 集 · DA17-C021　右向侧面，足部未完整显示。左下幼年仰头，与兽首相对。身体出画。
+dアニメストア 第 17 集 · DA17-C021　右向侧面。左下幼年泰麒仰头望向景麒，黑发亮带横过耳上，露出浅色领缘。胸以下与脚出画。
 
 [![dアニメストア 第 18 集 · DA18-C021](https://cs1.animestore.docomo.ne.jp/anime/1/12/96/dYyHew/018/JqQw1A/11296018_1_6.png?1427216400000)](https://animestore.docomo.ne.jp/animestore/cd_pc?partId=11296018)
 

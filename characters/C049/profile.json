@@ -7,7 +7,7 @@
   ],
   "group": "其他国家与使令",
   "role": "与水禺刀相关的幻象",
-  "focus": "面部与体态",
+  "focus": "持面具手势与腰结，另查自然光全身",
   "variants": [
     {
       "id": "blue",
@@ -19,6 +19,12 @@
       "id": "promo_da",
       "title": "出版参考 · 系列宣传图",
       "note": "阳子头顶后方，灰蓝尖发向上竖起，双耳向外，眉压低。下脸和身体被前景遮住，不能核实蓝衣与手足。",
+      "frame_ids": []
+    },
+    {
+      "id": "mask04",
+      "title": "第4集 · 持面具幻象",
+      "note": "DA04-C049 只见腰结以上。绿光下的外衣与 AC14523 蓝衣造型分查，周围面孔未单独认人。",
       "frame_ids": []
     }
   ],
@@ -86,6 +92,30 @@
   "turnaround": "未核齐",
   "missing": "首张可辨认正片图",
   "production_ready": false,
+  "episode_images": [
+    {
+      "id": "DA04-C049",
+      "episode": 4,
+      "time": null,
+      "source": "https://animestore.docomo.ne.jp/animestore/cd_pc?partId=11296004",
+      "image": "https://cs1.animestore.docomo.ne.jp/anime/1/12/96/dYyHew/004/62GueA/11296004_1_6.png?1427216400000",
+      "sha256": "a5239dcff2282fea2a1f0bec9bef72673b977fcd482f9beac60bc36b5f373ccc",
+      "view": "近正面",
+      "variant": "mask04",
+      "notes": "近正面。中央尖发向上，耳尖向两侧伸出，双手各托一副面具。宽袖露出浅色袖口，腰前浅色带结可见，腰下出画。全图偏绿，不据此核蓝衣本色。",
+      "status": "已验图，时间码待核",
+      "date": "2026-12-27",
+      "feet_visible": false,
+      "full_body": false,
+      "preview_sample": null,
+      "provider": "dアニメストア",
+      "size": [
+        208,
+        117
+      ],
+      "supplemental_view": false
+    }
+  ],
   "design_references": [
     {
       "id": "AC14523",

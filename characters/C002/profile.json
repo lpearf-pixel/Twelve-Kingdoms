@@ -695,6 +695,28 @@
         186
       ],
       "supplemental_view": true
+    },
+    {
+      "id": "DA17-C002",
+      "episode": 17,
+      "time": null,
+      "source": "https://animestore.docomo.ne.jp/animestore/cd_pc?partId=11296017",
+      "image": "https://cs1.animestore.docomo.ne.jp/anime/1/12/96/dYyHew/017/SfeAxg/11296017_1_6.png?1427216400000",
+      "sha256": "54b527dd9fe85f81f0c736358a53f0ec461514e5666f753808979d13e7c07166",
+      "view": "兽形左向侧面",
+      "variant": "beast",
+      "notes": "兽形左向侧面。画右长角斜伸向左上方，浅色长鬃分束垂下，单眼和鼻端可见。耳尖贴近上缘，躯干与四蹄出画。",
+      "status": "已验图，时间码待核",
+      "date": "2026-12-27",
+      "feet_visible": false,
+      "full_body": false,
+      "preview_sample": null,
+      "provider": "dアニメストア",
+      "size": [
+        208,
+        117
+      ],
+      "supplemental_view": false
     }
   ],
   "design_references": [

@@ -1,5 +1,7 @@
 # 人物模型资产总览
 
+[苍猿持面具与景麒兽形](episode-images.md#苍猿持面具与景麒兽形) · 第 4 集按 `mask04` 查苍猿，第 17 集分查泰麒 `child` 和景麒 `beast`。
+
 ## 眼部与服饰局部取色
 
 同一人物分场次取样。眼部的 5×5 窗口可能混入瞳孔、眼白或反光，不能据此指定标准瞳色。第 41 集两人共用一张夜景图。
@@ -198,7 +200,7 @@
 |---|---|
 |[![第 17 集](https://is1-ssl.mzstatic.com/image/thumb/Q3dpNC2kSZvbMBAdMrsQkw/340x261KF.TVALC02.webp?color=969085&style=l)](https://tv.apple.com/jp/episode/%E9%A2%A8%E3%81%AE%E6%B5%B7-%E8%BF%B7%E5%AE%AE%E3%81%AE%E5%B2%B8--%E4%B8%89%E7%AB%A0/umc.cmc.4anx44yz8pwp8nf2jbanzoq4o?showId=umc.cmc.2dietkwrdddpedk32ar757bd5)|[![第 18 集](https://is1-ssl.mzstatic.com/image/thumb/jninUW9UaKRoaRLxAgwcIA/340x261KF.TVALC02.webp?color=356B52&style=l)](https://tv.apple.com/jp/episode/%E9%A2%A8%E3%81%AE%E6%B5%B7-%E8%BF%B7%E5%AE%AE%E3%81%AE%E5%B2%B8--%E5%9B%9B%E7%AB%A0/umc.cmc.5khuhsnm2tvtc7fkvay8asqjp?showId=umc.cmc.2dietkwrdddpedk32ar757bd5)|
 
-[蓬山衣领与腰带](episode-images.md#蓬山衣领与腰带) · [六太在蓬莱的幼年人形](episode-images.md#六太在蓬莱的幼年人形) · [元州额链与翻领](episode-images.md#元州额链与翻领) · [更夜与天犬的回述配图](episode-images.md#更夜与天犬的回述配图) · [虎啸与夕晖同框](episode-images.md#虎啸与夕晖同框) · [祥琼的鬓发与披巾](episode-images.md#祥琼的鬓发与披巾) · [按阶段查找局部画面](episode-images.md#按阶段查找局部画面) · [教室内的鞋与发梢](episode-images.md#教室内的鞋与发梢) · [102 张独立分集配图，涉及 27 人、145 条人物标注（含 7 张补充视野的 12 条标注）](episode-images.md)。外链配图单列，不计作带时间码截图或三视图验收。
+[蓬山衣领与腰带](episode-images.md#蓬山衣领与腰带) · [六太在蓬莱的幼年人形](episode-images.md#六太在蓬莱的幼年人形) · [元州额链与翻领](episode-images.md#元州额链与翻领) · [更夜与天犬的回述配图](episode-images.md#更夜与天犬的回述配图) · [虎啸与夕晖同框](episode-images.md#虎啸与夕晖同框) · [祥琼的鬓发与披巾](episode-images.md#祥琼的鬓发与披巾) · [按阶段查找局部画面](episode-images.md#按阶段查找局部画面) · [教室内的鞋与发梢](episode-images.md#教室内的鞋与发梢) · [103 张独立分集配图，涉及 28 人、147 条人物标注（含 7 张补充视野的 12 条标注）](episode-images.md)。外链配图单列，不计作带时间码截图或三视图验收。
 
 [逐镜看图](stills.md) · [按人物筛选](../data/character-assets.csv) · [取色坐标](../data/character-colors.csv) · [画集查页](model-sheets.md)
 
@@ -404,7 +406,7 @@
 |[**采麒**](stills.md#采麒)<br>[包装线索](../characters/C046/) · 待截图|人形和兽形<br>优先查第 27 集|81a、81b · [出版封面](../characters/C046/) · [黑白扉绘](portraits.md#采麟与华胥扉绘)<br>待补首张可辨认正片图|
 |[**塙王**](stills.md#塙王)<br>待截图|朝服<br>优先查第 3、4、5 集|[57a](https://yamadakawaraban.ninja-web.net/TVanimationTwelveKingdomsCharacterBlueprintList_osaka20240502.pdf) 全身、表情与鹦鹉共4态，仅见展目<br>待补首张可辨认正片图|
 |[**塙麟**](stills.md#塙麟)<br>[第 5 集配图](../characters/C048/)，待截图|人形和兽形<br>优先查第 3、4、5 集|57b 全身、表情与耳饰共5态，《月之影》新潮上257、旧版上249（目录）<br>待补首张可辨认正片图|
-|[**苍猿**](stills.md#苍猿)<br>[已采纳造型](../characters/C049/) · [DVD 封绘](portraits.md#动画-dvd-封绘) · [包装线索](../characters/C049/) · 待截图|面部与体态<br>优先查第 6 集夜谈与第 1、3、4 集|少年39a着彩、39b背面及表情<br>待补首张可辨认正片图|
+|[**苍猿**](stills.md#苍猿)<br>[已采纳造型](../characters/C049/) · [DVD 封绘](portraits.md#动画-dvd-封绘) · [包装线索](../characters/C049/) · 待截图|[DA04 持面具与腰结](episode-images.md#苍猿持面具与景麒兽形)，缺下身与足部<br>优先查第 6 集夜谈与第 1、3、4 集|少年39a着彩、39b背面及表情<br>待补首张可辨认正片图|
 |[**班渠**](stills.md#班渠)<br>待截图|兽形<br>优先查第 2、27、33 集|页码待核<br>待补首张可辨认正片图|
 |[**芥瑚**](stills.md#芥瑚)<br>[第 2 集配图](../characters/C051/)，待截图|兽形与面部<br>[第2集展开翼和前臂](episode-images.md#渡海与雁国同行)，仍缺翼端与足部|40 · [出版兽形](portraits.md#三幅出版插画)<br>待补首张可辨认正片图|
 |[**重朔**](../characters/C098/)<br>待截图|头面、四肢与整体轮廓<br>第 1 集仅为整页线索|[原案40](portraits.md#重朔与同页妖魔)<br>待补首张可辨正片图与全身正侧背|
