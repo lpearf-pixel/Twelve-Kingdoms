@@ -18,6 +18,10 @@
 
 - [采麒](../C046/) → [采王](../C045/)　麒麟与王 · 才国　[待逐章复核 · 项目工作表](https://raw.githubusercontent.com/lpearf-pixel/Twelve-Kingdoms/main/data/characters.csv)
 
+- [荣祝](../C101/) → [采麒](../C046/)　看顾采麟 · 《华胥》篇，出版解说未说明知情时间或病因　[新潮社 · 《华胥》扉绘解说](https://www.shinchosha.co.jp/12kokuki/log/61.html)
+
+- [朱夏](../C102/) → [采麒](../C046/)　看顾采麟 · 《华胥》篇，出版解说未说明知情时间或病因　[新潮社 · 《华胥》扉绘解说](https://www.shinchosha.co.jp/12kokuki/log/61.html)
+
 ## 当时所知与行动
 
 **出版解说** · [新潮社 · 《华胥》扉绘解说](https://www.shinchosha.co.jp/12kokuki/log/61.html)　新潮社列出的王是砥尚，荣祝与朱夏看顾采麟。群像不能证明五人同时在场，也不能用来认定第 27 集黄姑的服装或知情范围。
@@ -32,7 +36,7 @@
 
 [BOOK8-C046 華胥の幽夢 · 新潮文库卷封](https://www.shinchosha.co.jp/12kokuki/log/60.html)　姬路展目123，《青阳之曲》24页。侧倚座前，闭目枕臂，金色长发披肩，一手持粉花枝。白色宽袖与长衣堆叠，两条浅色布带垂过台阶。衣摆遮足，不作第27集站姿。 · [出版色，已核出版社封面缩图，未验画集原页](https://www.shinchosha.co.jp/12kokuki/img/common/book/124060/pc_book.png)
 
-<a href="https://www.shinchosha.co.jp/12kokuki/log/61.html"><img src="https://www.shinchosha.co.jp/12kokuki/img/log/20140117_1.png" width="650" alt="左初版，右新版（上）"><br><img src="https://www.shinchosha.co.jp/12kokuki/img/log/20140117_2.png" width="650" alt="左初版，右新版（下）"></a>
+<a href="https://www.shinchosha.co.jp/12kokuki/log/61.html"><img src="https://www.shinchosha.co.jp/12kokuki/img/log/20140117_1.png" width="339" alt="華胥の幽夢 · 華胥（上）"><br><img src="https://www.shinchosha.co.jp/12kokuki/img/log/20140117_2.png" width="339" alt="華胥の幽夢 · 華胥（下）"></a>
 
 [BOOK8P185-C046 華胥の幽夢 · 華胥 · 新潮文库黑白扉绘](https://www.shinchosha.co.jp/12kokuki/log/61.html)　姬路展目132，新潮文库185页，《青阳之曲》83页。右上方人形，长发垂落，脸朝画右略向下，睁眼垂眸。仅见头颈，衣装与双足未入画。 · [已核出版社上下图，页码据展目，未验纸本，颜色待定](https://www.shinchosha.co.jp/12kokuki/img/log/20140117_1.png)
 

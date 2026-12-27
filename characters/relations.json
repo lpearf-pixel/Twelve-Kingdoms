@@ -1208,5 +1208,27 @@
     "source": "TV 第33集 · Hulu 日本分集简介",
     "url": "https://www.hulu.jp/watch/60740282",
     "evidence": "tv_synopsis"
+  },
+  {
+    "subject": "C101",
+    "object": "C046",
+    "subject_name": "荣祝",
+    "object_name": "采麒",
+    "relation": "看顾采麟",
+    "period": "《华胥》篇，出版解说未说明知情时间或病因",
+    "source": "新潮社 · 《华胥》扉绘解说",
+    "url": "https://www.shinchosha.co.jp/12kokuki/log/61.html",
+    "evidence": "publisher_commentary"
+  },
+  {
+    "subject": "C102",
+    "object": "C046",
+    "subject_name": "朱夏",
+    "object_name": "采麒",
+    "relation": "看顾采麟",
+    "period": "《华胥》篇，出版解说未说明知情时间或病因",
+    "source": "新潮社 · 《华胥》扉绘解说",
+    "url": "https://www.shinchosha.co.jp/12kokuki/log/61.html",
+    "evidence": "publisher_commentary"
   }
 ]

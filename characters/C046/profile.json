@@ -71,6 +71,28 @@
       "source": "待逐章复核 · 项目工作表",
       "url": "https://raw.githubusercontent.com/lpearf-pixel/Twelve-Kingdoms/main/data/characters.csv",
       "evidence": "provisional"
+    },
+    {
+      "subject": "C101",
+      "object": "C046",
+      "subject_name": "荣祝",
+      "object_name": "采麒",
+      "relation": "看顾采麟",
+      "period": "《华胥》篇，出版解说未说明知情时间或病因",
+      "source": "新潮社 · 《华胥》扉绘解说",
+      "url": "https://www.shinchosha.co.jp/12kokuki/log/61.html",
+      "evidence": "publisher_commentary"
+    },
+    {
+      "subject": "C102",
+      "object": "C046",
+      "subject_name": "朱夏",
+      "object_name": "采麒",
+      "relation": "看顾采麟",
+      "period": "《华胥》篇，出版解说未说明知情时间或病因",
+      "source": "新潮社 · 《华胥》扉绘解说",
+      "url": "https://www.shinchosha.co.jp/12kokuki/log/61.html",
+      "evidence": "publisher_commentary"
     }
   ],
   "candidate_episodes": [
@@ -85,7 +107,8 @@
       "source": "新潮社 · 《华胥》扉绘解说",
       "url": "https://www.shinchosha.co.jp/12kokuki/log/61.html",
       "kind": "出版解说",
-      "notes": "新潮社列出的王是砥尚，荣祝与朱夏看顾采麟。群像不能证明五人同时在场，也不能用来认定第 27 集黄姑的服装或知情范围。"
+      "notes": "新潮社列出的王是砥尚，荣祝与朱夏看顾采麟。群像不能证明五人同时在场，也不能用来认定第 27 集黄姑的服装或知情范围。",
+      "variant": "kasho185"
     }
   ]
 }

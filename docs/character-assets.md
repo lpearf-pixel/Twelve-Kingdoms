@@ -202,7 +202,7 @@
 
 [逐镜看图](stills.md) · [按人物筛选](../data/character-assets.csv) · [取色坐标](../data/character-colors.csv) · [画集查页](model-sheets.md)
 
-首批 51 人中 30 人已有正片截图。扩展后共 99 个角色，其中 32 个有截图，10 个先查出版资料，57 个有候选集待核正片。包装群像不计入个人截图。每行的图片链接通往该角色的全部镜头。画集页码据[大阪展清单](https://yamadakawaraban.ninja-web.net/TVanimationTwelveKingdomsCharacterBlueprintList_osaka20240502.pdf)对照，供查阅纸本使用。未取得的页图不计入可用视角。
+首批 51 人中 30 人已有正片截图。扩展后共 103 个角色，其中 32 个有截图，14 个先查出版资料，57 个有候选集待核正片。包装群像不计入个人截图。每行的图片链接通往该角色的全部镜头。画集页码据[大阪展清单](https://yamadakawaraban.ninja-web.net/TVanimationTwelveKingdomsCharacterBlueprintList_osaka20240502.pdf)对照，供查阅纸本使用。未取得的页图不计入可用视角。
 
 ## 更夜与元州往事
 
@@ -418,4 +418,8 @@
 |[**冗祐**](stills.md#冗祐)<br>待截图|单体与附身分开|第 12、13 集待核|
 |[**尹洒**](stills.md#尹洒)<br>待截图|翼端、尾部、四肢与足爪<br>第 10、12 集|首张可辨认正片图待补|
 |[**沍姆**](stills.md#沍姆)<br>待截图|分查祥琼入住与身份暴露后的头巾、发髻及里家衣着<br>第24、25、26集|首张可辨认正片图待补|
+|[**砥尚**](stills.md#砥尚)<br>先查出版资料|王服、冠饰与站姿|[《华胥》扉绘](portraits.md#采麟与华胥扉绘) · 仅列名，位置与色彩待核|
+|[**荣祝**](stills.md#荣祝)<br>先查出版资料|发冠、衣领和手部|[《华胥》扉绘](portraits.md#采麟与华胥扉绘) · 仅列名，位置与色彩待核|
+|[**朱夏**](stills.md#朱夏)<br>先查出版资料|发式、领口与袖形|[《华胥》扉绘](portraits.md#采麟与华胥扉绘) · 仅列名，位置与色彩待核|
+|[**青喜**](stills.md#青喜)<br>先查出版资料|发式、衣层与动作|[《华胥》扉绘](portraits.md#采麟与华胥扉绘) · 仅列名，位置与色彩待核|
 |[**小庸**](stills.md#小庸)<br>待截图|冠帽、发须与官服|[第 40 集](https://www.mau2.com/anime/juunikokuki/ep/40)，仅配音定位|

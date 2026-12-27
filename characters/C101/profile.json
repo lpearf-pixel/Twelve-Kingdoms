@@ -1,0 +1,63 @@
+{
+  "schema": 1,
+  "id": "C101",
+  "name": "荣祝",
+  "aliases": [
+    "栄祝",
+    "榮祝"
+  ],
+  "group": "其他国家与使令",
+  "role": "《华胥》中看顾采麟的人物",
+  "focus": "发冠、衣领和手部",
+  "variants": [
+    {
+      "id": "kasho185",
+      "title": "《华胥》黑白扉绘",
+      "note": "仅据出版解说列名。人物位置、角度、鞋履和颜色待核。",
+      "frame_ids": []
+    }
+  ],
+  "frames": [],
+  "colors": [],
+  "publications": [
+    {
+      "id": "BOOK8P185-C101",
+      "work": "華胥の幽夢 · 華胥",
+      "type": "新潮文库黑白扉绘",
+      "notes": "与 BOOK8P185-C046 共用一幅。新潮社解说与姬路展目132列名，未指认画中位置，角度、裁脚与颜色待核。",
+      "source": "https://www.shinchosha.co.jp/12kokuki/log/61.html",
+      "image": "https://www.shinchosha.co.jp/12kokuki/img/log/20140117_1.png",
+      "status": "出版群像列名，未核纸本",
+      "date": "2026-12-27",
+      "image_bottom": "https://www.shinchosha.co.jp/12kokuki/img/log/20140117_2.png",
+      "variant": "kasho185"
+    }
+  ],
+  "relations": [
+    {
+      "subject": "C101",
+      "object": "C046",
+      "subject_name": "荣祝",
+      "object_name": "采麒",
+      "relation": "看顾采麟",
+      "period": "《华胥》篇，出版解说未说明知情时间或病因",
+      "source": "新潮社 · 《华胥》扉绘解说",
+      "url": "https://www.shinchosha.co.jp/12kokuki/log/61.html",
+      "evidence": "publisher_commentary"
+    }
+  ],
+  "candidate_episodes": [],
+  "artbook_pages": "《华胥》新潮185页，《青阳之曲》83页（姬路展目132）",
+  "turnaround": "未核齐",
+  "missing": "首张可单独辨认的图、同装三面及彩色依据",
+  "production_ready": false,
+  "knowledge_notes": [
+    {
+      "source": "新潮社 · 《华胥》扉绘解说",
+      "url": "https://www.shinchosha.co.jp/12kokuki/log/61.html",
+      "kind": "出版解说",
+      "notes": "新潮社将荣祝和朱夏并列，说明二人忧心国事、看顾采麟。未说明荣祝何时知悉病因。",
+      "variant": "kasho185"
+    }
+  ]
+}

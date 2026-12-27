@@ -16,6 +16,10 @@
 
 [BOOK8P185-C046 · 采麒](../characters/C046/)　右上方人形，长发垂落，脸朝画右略向下，睁眼垂眸。仅见头颈，衣装与双足未入画。上下两段合计一幅。[新潮社解说](https://www.shinchosha.co.jp/12kokuki/log/61.html)列出采麟、砥尚、荣祝、朱夏与青喜，画中王为砥尚，不能据此给黄姑补图。
 
+[砥尚](../characters/C100/) `BOOK8P185-C100` · [荣祝](../characters/C101/) `BOOK8P185-C101` · [朱夏](../characters/C102/) `BOOK8P185-C102` · [青喜](../characters/C103/) `BOOK8P185-C103`
+
+[姬路展目第 132 项](https://yamadakawaraban.ninja-web.net/event2025_12himeji_Episode_Novel_TwelveKingdoms_Illustration.pdf#page=3)与发布页均列出这四人。上下两段均沿用原图，只增加四条姓名索引。解说未逐人标出位置，不能按排列顺序分配脸部、服饰或动作。
+
 [姬路展目第 132 项](https://yamadakawaraban.ninja-web.net/event2025_12himeji_Episode_Novel_TwelveKingdoms_Illustration.pdf#page=3)对应新潮文库第 185 页与《青阳之曲》第 83 页。已看出版社网页图，未验纸本。黑白扉绘用 `kasho185` 查询，同版彩封 BOOK8-C046 用 `kasho` 查询。两图姿态不同，未确认同装，扉绘颜色待定。
 
 ## 雁国分集配图
@@ -172,7 +176,7 @@ BOOK2R-C003 · 鼠形仰望阳子，圆耳、眼周深浅毛色分界、口鼻�
 
 [蓬山衣饰与转章对谈](character-assets.md#蓬山衣饰与转章对谈) · 泰麒背徽、蓉可披帛和阳子分期查询。第 20 集六太双臂交叠，已更正手势。
 
-[正片取色覆盖](character-assets.md#正片取色覆盖) · 32 名有截图的角色均有镜头色样。全库 99 人中尚有 67 人缺首张正片图，同装三视图另行核验。
+[正片取色覆盖](character-assets.md#正片取色覆盖) · 32 名有截图的角色均有镜头色样。全库 103 人中尚有 71 人缺首张正片图，同装三视图另行核验。
 
 [雁国官服与李斋升山装](character-assets.md#雁国官服与李斋升山装) · 帷湍、成笙和李斋首次有镜头色卡。第 28 集 18:13 的珠晶与供麒仅用于在位期，阳子第 6 集行旅装和第 39 集初敕分开取色。
 
