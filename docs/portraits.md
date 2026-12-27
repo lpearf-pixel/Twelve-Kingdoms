@@ -1,5 +1,13 @@
 # 人物定装与造型参考
 
+## 止水消息传到里家
+
+《风之万里 黎明之空》下卷第十章。以下只记小说正文，TV 第 32 集另查。四人共用查询阶段 `shisui10`，没有新增画面。
+
+- [第 12 页](https://www.shinchosha.co.jp/images_v2/book/browsing/124057/124057_2433.jpg) · 阳子脱下褞袍，解释血迹来自遇到伤者。她看到华车远去。[兰玉](../characters/C012/)按乘车资格猜是[升纮](../characters/C014/)，随后坐回去继续做针线。不能据此画出车内人的姿势。
+- [第 15 页](https://www.shinchosha.co.jp/images_v2/book/browsing/124057/124057_2436.jpg) · 兰玉算出止水各项征收共七成。
+- [第 16 页](https://www.shinchosha.co.jp/images_v2/book/browsing/124057/124057_2437.jpg) · 兰玉剪线收针，提醒[阳子](../characters/C001/)换衣，怕桂桂看到血迹受惊。阳子去书房找[远甫](../characters/C007/)求证税率。本页没有写她已换衣、桂桂已见血或远甫确认税率。
+
 ## 衣笠山的六太
 
 [六太 C031](../characters/C031/) · [新潮社人物介绍](https://www.shinchosha.co.jp/12kokuki/series/4.html)明确蓬莱出身和四岁被弃。序章先写两地各有一个孩子醒来，以下只取父亲带孩子越过衣笠山的一段。

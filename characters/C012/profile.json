@@ -7,12 +7,18 @@
   ],
   "group": "庆国及庆国相关人物",
   "role": "里家人物",
-  "focus": "里家日常衣着，第28集夕照侧面仅见领口与发结",
+  "focus": "里家日常衣着，小说第十章针线动作另查，第28集夕照侧面仅见领口与发结",
   "variants": [
     {
       "id": "daily",
       "title": "里家日常装",
       "note": "粉色交领外衣、深色围幅和浅色褶裙。HU28 仅见侧脸、发结与领口，裙鞋见第三方参考。",
+      "frame_ids": []
+    },
+    {
+      "id": "shisui10",
+      "title": "小说 · 第十章止水消息",
+      "note": "坐回椅上继续针线活，随后剪线收针。正文未说明她缝的是谁的衣物。",
       "frame_ids": []
     }
   ],
@@ -63,6 +69,17 @@
       "source": "《风之万里》里家段 · 十二国記史書編纂室转引",
       "url": "https://hensan.sakura.ne.jp/db/database/12kokuki/data/kohsatsu/madori.htm",
       "evidence": "novel_excerpt_secondary"
+    },
+    {
+      "subject": "C012",
+      "object": "C001",
+      "subject_name": "兰玉",
+      "object_name": "中岛阳子",
+      "relation": "听到华车未停的描述后，推测乘车者可能是升纮",
+      "period": "小说下卷第十章，兰玉在里家听阳子转述，未亲见车内人",
+      "source": "新潮文库《风之万里 黎明之空》下 · 第12页",
+      "url": "https://www.shinchosha.co.jp/images_v2/book/browsing/124057/124057_2433.jpg",
+      "evidence": "novel_text"
     }
   ],
   "candidate_episodes": [
@@ -152,6 +169,20 @@
       "url": "https://animestore.docomo.ne.jp/animestore/ci_pc?partId=11296035&workId=11296",
       "kind": "TV分集简介",
       "notes": "第35集交代兰玉在里家遇袭中身亡，未由简介确定遇袭画面所在集或时间码。"
+    },
+    {
+      "source": "新潮文库《风之万里 黎明之空》下 · 第12页",
+      "url": "https://www.shinchosha.co.jp/images_v2/book/browsing/124057/124057_2433.jpg",
+      "kind": "小说正文",
+      "notes": "兰玉听了阳子的描述，依据能乘华车者的身份猜测是升纮。她没有自称目击，也没有在此处说出孩子的名字。",
+      "variant": "shisui10"
+    },
+    {
+      "source": "新潮文库《风之万里 黎明之空》下 · 第15页",
+      "url": "https://www.shinchosha.co.jp/images_v2/book/browsing/124057/124057_2436.jpg",
+      "kind": "小说正文",
+      "notes": "兰玉向阳子列举止水的各项征收，合计七成。这是她向阳子提供的说法。",
+      "variant": "shisui10"
     }
   ]
 }

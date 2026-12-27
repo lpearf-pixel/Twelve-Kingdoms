@@ -14,6 +14,12 @@
       "title": "止水乡长官服",
       "note": "高冠、红色交领、宽腰带，鞋被遮挡。",
       "frame_ids": []
+    },
+    {
+      "id": "shisui10",
+      "title": "小说 · 第十章止水消息",
+      "note": "兰玉谈及的止水乡长。这场对话没有描写他的官服或乘车姿态。",
+      "frame_ids": []
     }
   ],
   "frames": [],
@@ -119,6 +125,13 @@
       "url": "https://yamadakawaraban.ninja-web.net/event2025_12himeji_Episode_Novel_TwelveKingdoms_Illustration.pdf#page=3",
       "kind": "出版目录",
       "notes": "新潮文库《风之万里 黎明之空》上卷第九章 363 页（《青阳之曲》65 页）列清秀和升纮的马车。未核插图，不能据此认定升纮本人入画或由他驾车。"
+    },
+    {
+      "source": "新潮文库《风之万里 黎明之空》下 · 第12页",
+      "url": "https://www.shinchosha.co.jp/images_v2/book/browsing/124057/124057_2433.jpg",
+      "kind": "小说正文",
+      "notes": "兰玉指出升纮是止水乡长。将他与华车联系起来的是兰玉的判断，本页不能证明他当时在车内。",
+      "variant": "shisui10"
     }
   ]
 }

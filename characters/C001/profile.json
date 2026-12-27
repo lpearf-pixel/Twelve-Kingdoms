@@ -265,6 +265,12 @@
       "title": "第28集 · 夕照侧面",
       "note": "兰玉身后，衣身未见，不推定同装。",
       "frame_ids": []
+    },
+    {
+      "id": "shisui10",
+      "title": "小说 · 第十章止水消息",
+      "note": "脱下褞袍，身上有血迹，否认自己受伤。未写衣色和鞋履，不能套用 TV 行旅装。",
+      "frame_ids": []
     }
   ],
   "frames": [
@@ -1464,6 +1470,28 @@
       "source": "TV 第33集 · Hulu 日本分集简介",
       "url": "https://www.hulu.jp/watch/60740282",
       "evidence": "tv_synopsis"
+    },
+    {
+      "subject": "C012",
+      "object": "C001",
+      "subject_name": "兰玉",
+      "object_name": "中岛阳子",
+      "relation": "听到华车未停的描述后，推测乘车者可能是升纮",
+      "period": "小说下卷第十章，兰玉在里家听阳子转述，未亲见车内人",
+      "source": "新潮文库《风之万里 黎明之空》下 · 第12页",
+      "url": "https://www.shinchosha.co.jp/images_v2/book/browsing/124057/124057_2433.jpg",
+      "evidence": "novel_text"
+    },
+    {
+      "subject": "C001",
+      "object": "C007",
+      "subject_name": "中岛阳子",
+      "object_name": "远甫",
+      "relation": "向远甫求证止水是否征税七成",
+      "period": "小说下卷第十章，听兰玉说明后到书房询问，本页尚未得到明确答复",
+      "source": "新潮文库《风之万里 黎明之空》下 · 第16页",
+      "url": "https://www.shinchosha.co.jp/images_v2/book/browsing/124057/124057_2437.jpg",
+      "evidence": "novel_text"
     }
   ],
   "candidate_episodes": [
@@ -2579,6 +2607,20 @@
       "url": "https://animestore.docomo.ne.jp/animestore/ci_pc?partId=11296035&workId=11296",
       "kind": "TV分集简介",
       "notes": "里家遇袭时阳子在从瑛州前往和州的途中。事后远甫下落不明，阳子去找曾居中引见访客的労查线索，不能把兰玉在小说中的见闻记作阳子亲历。"
+    },
+    {
+      "source": "新潮文库《风之万里 黎明之空》下 · 第12页",
+      "url": "https://www.shinchosha.co.jp/images_v2/book/browsing/124057/124057_2433.jpg",
+      "kind": "小说正文",
+      "notes": "阳子说自己在拓峰遇到伤者，看到华车远去，车没有停，也无人拦车。她据此判断孩子遭车轧，未说亲眼看见撞击或认出乘客。",
+      "variant": "shisui10"
+    },
+    {
+      "source": "新潮文库《风之万里 黎明之空》下 · 第16页",
+      "url": "https://www.shinchosha.co.jp/images_v2/book/browsing/124057/124057_2437.jpg",
+      "kind": "小说正文",
+      "notes": "兰玉提醒她换衣，担心桂桂看见血迹受惊。阳子随即去书房向远甫核实七成税的说法，正文未交代她已换衣。",
+      "variant": "shisui10"
     }
   ]
 }

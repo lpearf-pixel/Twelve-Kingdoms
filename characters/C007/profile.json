@@ -28,6 +28,12 @@
       "title": "第29集 · 与阳子同框的左向侧面",
       "note": "DA29-C007 · 白眉、后束发与深衣可辨，与第32集室内分查。",
       "frame_ids": []
+    },
+    {
+      "id": "shisui10",
+      "title": "小说 · 第十章止水消息",
+      "note": "在书房把帙放回架上，看到阳子身上的血迹。未交代服色。",
+      "frame_ids": []
     }
   ],
   "frames": [
@@ -116,6 +122,17 @@
       "source": "《风之万里》里家段 · 十二国記史書編纂室转引",
       "url": "https://hensan.sakura.ne.jp/db/database/12kokuki/data/kohsatsu/madori.htm",
       "evidence": "novel_excerpt_secondary"
+    },
+    {
+      "subject": "C001",
+      "object": "C007",
+      "subject_name": "中岛阳子",
+      "object_name": "远甫",
+      "relation": "向远甫求证止水是否征税七成",
+      "period": "小说下卷第十章，听兰玉说明后到书房询问，本页尚未得到明确答复",
+      "source": "新潮文库《风之万里 黎明之空》下 · 第16页",
+      "url": "https://www.shinchosha.co.jp/images_v2/book/browsing/124057/124057_2437.jpg",
+      "evidence": "novel_text"
     }
   ],
   "candidate_episodes": [
@@ -218,6 +235,13 @@
       "url": "https://hensan.sakura.ne.jp/db/database/12kokuki/data/kohsatsu/madori.htm",
       "kind": "小说节文转引",
       "notes": "《风之万里》下卷（新潮168，WH158–159），目击者是兰玉。此段不能确定远甫被带往何处。"
+    },
+    {
+      "source": "新潮文库《风之万里 黎明之空》下 · 第16页",
+      "url": "https://www.shinchosha.co.jp/images_v2/book/browsing/124057/124057_2437.jpg",
+      "kind": "小说正文",
+      "notes": "远甫先问血迹，再问阳子是否去了止水。页末阳子仍在追问，不能把远甫的反问记作确认税率。",
+      "variant": "shisui10"
     }
   ]
 }
