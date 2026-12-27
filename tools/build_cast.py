@@ -65,6 +65,13 @@ for a, b, label, period, key in data['edges']:
                       evidence='tv_synopsis' if key in data.get('tv_sources', {}) else {'kokeiText':'novel_excerpt_secondary','kasho185':'publisher_commentary','D39':'tv_synopsis','D43':'tv_synopsis','D40':'tv_synopsis','T03':'tv_preview','KEI94':'provisional','EN7':'provisional','EN8':'provisional','HOU11':'provisional','KOU9':'provisional','K23':'provisional','R':'provisional','TV':'tv','F41':'tv','F01':'tv','CV15':'cast_credit','tonan114':'catalog','wind47':'catalog','silver177':'catalog','silver_tai':'catalog','AG13':'catalog','AG59':'catalog'}.get(key,'publisher_synopsis')))
 save(out / 'relations.json', edges)
 colors = read('character-colors') + data['extra_colors']
+sample_points = {}
+for who, area, color, x, y, key, path in colors:
+    point = (path, int(x), int(y))
+    if point in sample_points:
+        raise ValueError(f'重复取色 {point} · {sample_points[point]} / {key} {area}')
+    sample_points[point] = f'{key} {area}'
+
 refs = read('portrait-index')
 designs = {}
 design_index = {r[0]:r for r in refs if r[3]=='第三方造型参考'}
@@ -201,12 +208,18 @@ for name, group, alt, role, focus, episodes, *_ in people:
                  for actor,k,kind,note in data.get('knowledge_notes', []) if actor == name]
     if knowledge:
         profile['knowledge_notes'] = knowledge
+    if name in data.get('cast_namesakes', {}):
+        group_info = data['cast_namesakes'][name]
+        assert all(names[n] == cid for n in group_info['names'])
+        profile['cast_namesakes'] = dict(names=group_info['names'], ids=[ids[n] for n in group_info['characters']])
     save(folder / 'profile.json', profile)
     actual = [s for s in shots if s['path']]
     table.append(f'|[{name}]({cid}/) | {role} | {len(actual)} | {sum(not s.get("supplemental_view") for s in previews.get(cid, []))} | {len(links)} | {gap} |')
     md = [f'# {name} · {cid}', '[人物目录](../) · [读取 JSON](profile.json) · [画集索引](../../docs/model-sheets.md)',
           role + '　｜　' + group + '　｜　检索名 ' + '、'.join(aliases or [name]),
           f'**{len(actual)} 张电视画面**　{focus}。画集查页 {pages or "待查"}。待补 {gap}。']
+    if any(name in group["characters"] for group in data.get('cast_namesakes', {}).values()):
+        md.append('[同名配音分集对照](../../docs/stills.md#同名配音分集对照) · 候选集只用于定位，不能据此认定画中人物。')
     if cid in ('C017','C018','C019','C020'):
         md.append('[升山时期的服装证据与画集页码](../../docs/tonan.md)')
     def show(s):

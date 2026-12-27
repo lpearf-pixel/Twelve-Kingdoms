@@ -92,6 +92,8 @@
 
 分阶段查询会独立返回有时期依据的出版参考。仅有出版图时状态为 `publication_only`，不计入电视画面或动画核色。例：`python3 tools/lookup.py 泰麒 --variant return`。
 
+用 `python3 tools/lookup.py 玉葉 --cast-episode 28` 查卖糖玉叶，换成 39 查女官玉叶，换成 18 查碧霞玄君。[同名配音分集对照](../docs/stills.md#同名配音分集对照)按署名分人。集数只选择档案，返回范围仍由 `--variant` 决定。指定编号或完整别名时不切换人物，候选集不匹配会报错。不传集数时“玉叶”和“玉葉”沿用 C027。
+
 从仓库根目录执行 `python3 tools/lookup.py 高里要` 获取泰麒全部档案。也可用 index.json 将姓名映射为稳定编号，再取该目录的 profile.json。王号可能换人，查询历史人物优先用编号。检索词兼容旧表的译名和异写，不保证都是正式称谓。
 
 `python3 tools/lookup.py 珠晶 --variant court` 返回在位宫装的已归类画面、取色及 AC14535。换成 `ascent` 时返回 publication_only，升山封面 Z01 单列于 publications（上下图见 image 和 image_bottom，详见[出版封面复核](../docs/design-review.md#出版封面复核)），电视画面仍为空。未核阶段为 null。path 从仓库根目录算起，url 跟随 main，固定版本请锁定提交并核对 sha256。无图时间码仅可定位。尚未接入外部视频软件。

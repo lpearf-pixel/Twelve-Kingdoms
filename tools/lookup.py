@@ -7,11 +7,21 @@ root = Path(__file__).resolve().parents[1] / 'characters'
 parser = argparse.ArgumentParser()
 parser.add_argument('name')
 parser.add_argument('--variant')
+parser.add_argument('--cast-episode', type=int, help='按配音候选集确定人物，返回该人物档案，不筛选单集镜头')
 args = parser.parse_args()
 cid = json.loads((root/'index.json').read_text()).get(args.name)
 if not cid:
     parser.error('未找到姓名或编号')
 p = json.loads((root/cid/'profile.json').read_text())
+if args.cast_episode is not None:
+    candidates = [p]
+    if 'cast_namesakes' in p and args.name in p['cast_namesakes']['names']:
+        candidates = [json.loads((root/k/'profile.json').read_text()) for k in p['cast_namesakes']['ids']]
+    matches = [q for q in candidates if args.cast_episode in q['candidate_episodes']]
+    if len(matches) != 1:
+        parser.error('该集未能唯一匹配配音候选，请核对集数和署名')
+    p = matches[0]
+    cid = p['id']
 if args.variant:
     if not any(v['id']==args.variant for v in p['variants']):
         parser.error('未登记该阶段')

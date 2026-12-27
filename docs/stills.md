@@ -12,6 +12,16 @@
 
 [配音与零截图人物对照](#配音与零截图人物对照) · [乐俊鼠形正背对照](character-assets.md#乐俊鼠形正背对照)
 
+## 同名配音分集对照
+
+2026-12-27 对照下方 45 集配音表。查找同名角色时先核署名和声优，候选集不计截图。三人仍缺带时间码的正片图。
+
+|档案|署名与声优|候选集|
+|---|---|---|
+|[卖糖玉叶](../characters/C065/)|玉葉 · 金田朋子|[3、5、7、8](https://www.mau2.com/anime/juunikokuki/casts)、[27、28](https://www.mau2.com/anime/juunikokuki/casts?page=3)|
+|[碧霞玄君](../characters/C027/)|碧霞玄君玉葉 · 津田匠子|[15、17、18、20、21](https://www.mau2.com/anime/juunikokuki/casts?page=2)|
+|[女官玉叶](../characters/C094/)|玉葉 · 寺内よりえ|[22、24](https://www.mau2.com/anime/juunikokuki/casts?page=2)、[33、39](https://www.mau2.com/anime/juunikokuki/casts?page=3)|
+
 ## 书简配音核对
 
 [第 22 集《书简》](https://www.mau2.com/anime/juunikokuki/ep/22)共 19 项署名。雁国鸣贤、蛛枕、丰老师及庆国靖共、女官玉叶（寺内よりえ）仍缺首帧。塙王の太子、塙王の公主只有称谓。左軍将軍与[第 39 集左将軍迅雷](https://www.mau2.com/anime/juunikokuki/casts?page=3)均署大滝進矢，未据此合并。
@@ -158,7 +168,7 @@ DVD021-C001 · 右侧红发，脸向画左，浅色衣肩与手臂可见。下�
 |[![中岛阳子 正面全身](../assets/stills/ep06/21-34.jpg)](../assets/stills/ep06/21-34.jpg)|[第 6 集](https://tubitv.com/tv-shows/556870/s01-e06-shadow-of-the-moon-sea-of-the-shadow-pt-6) **21:34** · Y0601<br>**正面全身**<br>右侧头顶至双鞋入画。灰紫上衣、浅色腰片、收脚裤和黑鞋，双手在腹前横持包裹的剑，手臂挡腰。双脚鞋尖分向两侧，裤口收在踝上，裤脚与低口鞋之间露出一段脚踝。剑带在画右垂成弧。画左脚踝露肤处位于裤口下方，取样避开裤脚与鞋面。持剑时画左前臂横在腰片前，灰紫袖面与深色剑带分开。|
 |[![中岛阳子 正面服装细节](../assets/stills/ep06/16-00.jpg)](../assets/stills/ep06/16-00.jpg)|[第 6 集](https://tubitv.com/tv-shows/556870/s01-e06-shadow-of-the-moon-sea-of-the-shadow-pt-6) **16:00** · Y0602<br>**正面服装细节**<br>包布剑柄露于画面左肩上，细带斜过胸前。翻袖、腰间浅色褶片与正中系结清楚，小腿下段出画。高束发髻，两侧各留一缕卷发垂至胸前。斜带自画左肩延至画右腰，腰结下分两条垂带。画右垂带末端分叉，颜色比下方腰片浅。|
 |[![中岛阳子 右向斜背全身](../assets/stills/ep06/22-16.jpg)](../assets/stills/ep06/22-16.jpg)|[第 6 集](https://tubitv.com/tv-shows/556870/s01-e06-shadow-of-the-moon-sea-of-the-shadow-pt-6) **22:16** · Y0603<br>**右向斜背全身**<br>画面中间红发人物，束发盖住后颈，腰围后片与鞋入画。人物小，不能当作严格侧面。发束在背部上半段形成暗红色块，画右手垂在浅色腰围旁，双脚轮廓相叠。腰围后片有纵向暗线，远景取色可能混入褶影，不能推定拼缝。浅色腰围下，灰裤腿向脚踝收窄，深鞋尖朝画右。两腿重合，无法分辨内侧裤缝。|
-|[![中岛阳子 初敕近正面站姿](../assets/stills/ep39/22-56.jpg)](../assets/stills/ep39/22-56.jpg)|[第 39 集](https://tubitv.com/tv-shows/556903/s01-e39-a-great-distance-in-the-wind-the-sky-at-dawn-the-final-chapter) **22:56** · Y3901<br>**初敕近正面站姿**<br>左侧从头顶至白色下层可见，黑色外袍金边交领、金腰带、紫袖白袖口、浅紫褶层。台阶遮脚，不能推断鞋型。黑色外袍下缘有一条窄金边，浅紫褶层下另露白层。画右袖口下垂的浅紫布片末端斜收。画左袖外侧较亮，袖口下露少量手指，画右袖口下的长垂片在左侧未见全貌。金色斜襟下方、腰带上方可见横向深色衣褶，不另判作第二条腰带。画左袖口受光较强，画右袖口偏暗，两处应分开取色。金边横过黑袍下部，边下仍留有一段黑布。两袖口都有横向浅色宽边，画左亮面与画右暗面可成对比较。|
+|[![中岛阳子 初敕近正面站姿](../assets/stills/ep39/22-56.jpg)](../assets/stills/ep39/22-56.jpg)|[第 39 集](https://tubitv.com/tv-shows/556903/s01-e39-a-great-distance-in-the-wind-the-sky-at-dawn-the-final-chapter) **22:56** · Y3901<br>**初敕近正面站姿**<br>左侧从头顶至白色下层可见，黑色外袍金边交领、金腰带、紫袖白袖口、浅紫褶层。台阶遮脚，不能推断鞋型。黑色外袍下缘有一条窄金边，浅紫褶层下另露白层。画右袖口下垂的浅紫布片末端斜收。画左袖外侧较亮，袖口下露少量手指，画右袖口下的长垂片在左侧未见全貌。金色斜襟下方、腰带上方可见横向深色衣褶，不另判作第二条腰带。画左袖口受光较强，画右袖口偏暗，两处应分开取色。金边横过黑袍下部，边下仍留有一段黑布。腰带在画左露出一小块金色亮面，向画面中央转暗。|
 |[![中岛阳子 初敕左侧脸](../assets/stills/ep39/20-39.jpg)](../assets/stills/ep39/20-39.jpg)|[第 39 集](https://tubitv.com/tv-shows/556903/s01-e39-a-great-distance-in-the-wind-the-sky-at-dawn-the-final-chapter) **20:39** · Y3902<br>**初敕左侧脸**<br>金色发饰、束起的长发、紫色立领和金色斜襟。仅见头肩。眉头压低，唇微启。鬓发收至耳后，马尾根部有金色束饰，发尾出画。眼尾上挑，虹膜下缘偏灰绿，上缘被深色眼线遮住。|
 |[![中岛阳子 右侧坐姿](../assets/stills/ep01/10-36.jpg)](../assets/stills/ep01/10-36.jpg)|[第 1 集](https://tubitv.com/tv-shows/556865/s01-e01-shadow-of-the-moon-sea-of-the-shadow-pt-1) **10:36** · Y0102<br>**右侧坐姿**<br>左侧第二人，红发后收，校服长袖至腕。桌面及前排遮挡腰腿。|
 |[![中岛阳子 斜背回头](../assets/stills/ep01/11-28.jpg)](../assets/stills/ep01/11-28.jpg)|[第 1 集](https://tubitv.com/tv-shows/556865/s01-e01-shadow-of-the-moon-sea-of-the-shadow-pt-1) **11:28** · Y0103<br>**斜背回头**<br>右下红发半束，淡蓝发圈，下层长发披肩。仅见后领一角。|
