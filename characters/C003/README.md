@@ -18,6 +18,8 @@
 
 **出版参考 · 系列宣传图** `promo_da`　画右鼠形侧脸，圆耳、黑眼、浅色口鼻和细须可见。前爪局部露出，后足被遮。　暂无已归类镜头
 
+**出版 · DVD 月之影第三卷** `dvd008`　仅封绘，出版色。前景鼠形向右仰头，浅灰毛、白颊、圆耳及颈下褐色系带可见，尾巴沿左下角回卷。片名横过身体，足部不全。　暂无已归类镜头
+
 ## 人物关系与发生时点
 
 - [乐俊](../C003/) → [中岛阳子](../C001/)　救助并同行 · 巧国遇险后　[月之影 影之海](https://www.shinchosha.co.jp/12kokuki/series/2.html)
@@ -124,7 +126,7 @@ U-NEXT 第 10 集 · UN10-C003　鼠形仰头。仅补 AT10 的视野。左侧�
 
 ![月之影 影之海 3 DVD 封绘](https://cdn.suruga-ya.jp/pics_webp/boxart_m/128008022m.jpg.webp)
 
-[DVD008-C003 月之影 影之海 3 · DVD 封绘](https://www.suruga-ya.jp/kaitori/kaitori_detail/128008022)　动画设定画集 8 页，姬路展目 191。左下鼠形，仰头，颈部有系带，身体局部被标题挡住。未见完整双鞋或四足。 · [出版色，已看包装缩图，非正片](https://cdn.suruga-ya.jp/pics_webp/boxart_m/128008022m.jpg.webp)
+[DVD008-C003 月之影 影之海 3 · DVD 封绘](https://www.suruga-ya.jp/kaitori/kaitori_detail/128008022)　动画设定画集 8 页，姬路展目 191。前景鼠形向右仰头，浅灰毛、白颊、圆耳及颈下褐色系带可见，尾巴沿左下角回卷。片名横过身体，足部不全。 · [出版色，已看包装缩图，非正片](https://cdn.suruga-ya.jp/pics_webp/boxart_m/128008022m.jpg.webp)
 
 ![月の影 影の海 黑白插画局部](https://www.shinchosha.co.jp/12kokuki/img/log/20120803_1.png)
 

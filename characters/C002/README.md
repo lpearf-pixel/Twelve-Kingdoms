@@ -172,7 +172,7 @@ AC14532 · 近正面 · 见鞋　人形，浅色长发，黑衣宽袖，裤脚�
 
 ![风之万里 黎明之空 6 DVD 封绘](https://cdn.suruga-ya.jp/database/pics_webp/game/128010221.jpg.webp)
 
-[DVD018-C002 风之万里 黎明之空 6 · DVD 封绘](https://www.suruga-ya.jp/product/detail/128010221)　动画设定画集 18 页，姬路展目 258。下方麒麟形，向右低头，浅色长鬃，后躯和四足未完整入画。未见完整双鞋或四足。 · [出版色，已看包装缩图，非正片](https://cdn.suruga-ya.jp/database/pics_webp/game/128010221.jpg.webp)
+[DVD018-C002 风之万里 黎明之空 6 · DVD 封绘](https://www.suruga-ya.jp/product/detail/128010221)　动画设定画集 18 页，姬路展目 258。浅色兽形斜向右下，长鬃向左上散开，躯干和向后伸的腿可见，左缘截蹄。与阳子衣褶重叠，不能作四足站姿。 · [出版色，已看包装缩图，非正片](https://cdn.suruga-ya.jp/database/pics_webp/game/128010221.jpg.webp)
 
 ![風の海 迷宮の岸 黑白插画局部](https://www.shinchosha.co.jp/12kokuki/img/log/20121005_1.png)
 
@@ -184,6 +184,6 @@ AC14532 · 近正面 · 见鞋　人形，浅色长发，黑衣宽袖，裤脚�
 
 ![十二国记的世界 · 风之万里 黎明之空篇 DVD 封绘](https://cdn.suruga-ya.jp/pics_webp/boxart_m/128013446m.jpg.webp)
 
-[DVD023-C002 十二国记的世界 · 风之万里 黎明之空篇 · DVD 封绘](https://www.suruga-ya.jp/kaitori/kaitori_detail/128013446)　动画设定画集 23 页，姬路展目 295。转变后兽形，浅色长吻斜向左下，金黄鬃毛沿画面右侧展开。躯干与四足不完整。未见完整双鞋或四足。 · [出版色，已看包装缩图，非正片](https://cdn.suruga-ya.jp/pics_webp/boxart_m/128013446m.jpg.webp)
+[DVD023-C002 十二国记的世界 · 风之万里 黎明之空篇 · DVD 封绘](https://www.suruga-ya.jp/kaitori/kaitori_detail/128013446)　动画设定画集 23 页，姬路展目 295。画右上浅色兽首朝右，长角斜指右上，浅色鬃毛垂在脸侧。前景人物遮住躯干，未见四足。 · [出版色，已看包装缩图，非正片](https://cdn.suruga-ya.jp/pics_webp/boxart_m/128013446m.jpg.webp)
 
 候选集号　1 2 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 32 33 34 36 38 39

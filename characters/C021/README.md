@@ -38,6 +38,8 @@
 
 **TV · 蓬莱幼年雪庭** `snow21`　高里要短黑发，双手收在胸前。浅色长袖，长裤遮膝，裤脚近踝处有褶。双足下方留有地面，鞋袜分界不清。勿用小说露膝描写补画。　暂无已归类镜头
 
+**出版 · DVD 十二国记的世界 · 风之海篇** `dvd022`　仅封绘，出版色。中央深色长发侧向左，蓝色长衣袖端有浅边。标题遮住下摆，底缘露鞋，足部与背后人物重叠。仅作篇章封绘，不能据此核定年龄或回戴装束。　暂无已归类镜头
+
 ## 人物关系与发生时点
 
 - [白汕子](../C024/) → [泰麒](../C021/)　女怪照护 · 蓬山幼年　[风之海 迷宫之岸](https://www.shinchosha.co.jp/12kokuki/series/3.html)
@@ -258,7 +260,7 @@ AC14550 · 正面 · 见鞋 · 项目已采纳（child）　蓬山幼年，黑�
 
 ![十二国记的世界 · 风之海 迷宫之岸篇 DVD 封绘](https://cdn.suruga-ya.jp/pics_webp/boxart_m/128013445m.jpg.webp)
 
-[DVD022-C021 十二国记的世界 · 风之海 迷宫之岸篇 · DVD 封绘](https://www.suruga-ya.jp/kaitori/kaitori_detail/128013445)　动画设定画集 22 页，姬路展目 294。黑发幼年人形，侧脸朝画面左侧，发束向背后展开。肩下与其他人物重叠。未见完整双鞋或四足。 · [出版色，已看包装缩图，非正片](https://cdn.suruga-ya.jp/pics_webp/boxart_m/128013445m.jpg.webp)
+[DVD022-C021 十二国记的世界 · 风之海 迷宫之岸篇 · DVD 封绘](https://www.suruga-ya.jp/kaitori/kaitori_detail/128013445)　动画设定画集 22 页，姬路展目 294。中央深色长发侧向左，蓝色长衣袖端有浅边。标题遮住下摆，底缘露鞋，足部与背后人物重叠。仅作篇章封绘，不能据此核定年龄或回戴装束。 · [出版色，已看包装缩图，非正片](https://cdn.suruga-ya.jp/pics_webp/boxart_m/128013445m.jpg.webp)
 
 ![BOX2 盒内总览 发行方包装缩图](https://nbcuni.co.jp/rondorobe/anime/blu-ray/12kokuki/images/tokutenBox2.png)
 
