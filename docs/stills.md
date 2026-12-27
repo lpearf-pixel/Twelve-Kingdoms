@@ -167,10 +167,10 @@ DVD021-C001 · 右侧红发，脸向画左，浅色衣肩与手臂可见。下�
 
 |画面|出处与可见范围|
 |---|---|
-|[![中岛阳子 正面全身](../assets/stills/ep06/21-34.jpg)](../assets/stills/ep06/21-34.jpg)|[第 6 集](https://tubitv.com/tv-shows/556870/s01-e06-shadow-of-the-moon-sea-of-the-shadow-pt-6) **21:34** · Y0601<br>**正面全身**<br>右侧头顶至双鞋入画。灰紫上衣、浅色腰片、收脚裤和黑鞋，双手在腹前横持包裹的剑，手臂挡腰。双脚鞋尖分向两侧，裤口收在踝上，裤脚与低口鞋之间露出一段脚踝。剑带在画右垂成弧。画左脚踝露肤处位于裤口下方，取样避开裤脚与鞋面。持剑时画左前臂横在腰片前，灰紫袖面与深色剑带分开。|
+|[![中岛阳子 正面全身](../assets/stills/ep06/21-34.jpg)](../assets/stills/ep06/21-34.jpg)|[第 6 集](https://tubitv.com/tv-shows/556870/s01-e06-shadow-of-the-moon-sea-of-the-shadow-pt-6) **21:34** · Y0601<br>**正面全身**<br>右侧头顶至双鞋入画。灰紫上衣、浅色腰片、收脚裤和黑鞋，双手在腹前横持包裹的剑，手臂挡腰。双脚鞋尖分向两侧，裤口收在踝上，裤脚与低口鞋之间露出一段脚踝。剑带在画右垂成弧。画左脚踝露肤处位于裤口下方，取样避开裤脚与鞋面。持剑时画左前臂横在腰片前，灰紫袖面与深色剑带分开。两条垂带下方仍有一段灰绿色腰片，下缘中央低于两侧，盖住深色裤腿上端。|
 |[![中岛阳子 正面服装细节](../assets/stills/ep06/16-00.jpg)](../assets/stills/ep06/16-00.jpg)|[第 6 集](https://tubitv.com/tv-shows/556870/s01-e06-shadow-of-the-moon-sea-of-the-shadow-pt-6) **16:00** · Y0602<br>**正面服装细节**<br>包布剑柄露于画面左肩上，细带斜过胸前。翻袖、腰间浅色褶片与正中系结清楚，小腿下段出画。高束发髻，两侧各留一缕卷发垂至胸前。斜带自画左肩延至画右腰，腰结下分两条垂带。画右垂带末端分叉，颜色比下方腰片浅。|
 |[![中岛阳子 右向斜背全身](../assets/stills/ep06/22-16.jpg)](../assets/stills/ep06/22-16.jpg)|[第 6 集](https://tubitv.com/tv-shows/556870/s01-e06-shadow-of-the-moon-sea-of-the-shadow-pt-6) **22:16** · Y0603<br>**右向斜背全身**<br>画面中间红发人物，束发盖住后颈，腰围后片与鞋入画。人物小，不能当作严格侧面。发束在背部上半段形成暗红色块，画右手垂在浅色腰围旁，双脚轮廓相叠。腰围后片有纵向暗线，远景取色可能混入褶影，不能推定拼缝。浅色腰围下，灰裤腿向脚踝收窄，深鞋尖朝画右。两腿重合，无法分辨内侧裤缝。|
-|[![中岛阳子 初敕近正面站姿](../assets/stills/ep39/22-56.jpg)](../assets/stills/ep39/22-56.jpg)|[第 39 集](https://tubitv.com/tv-shows/556903/s01-e39-a-great-distance-in-the-wind-the-sky-at-dawn-the-final-chapter) **22:56** · Y3901<br>**初敕近正面站姿**<br>左侧从头顶至白色下层可见，黑色外袍金边交领、金腰带、紫袖白袖口、浅紫褶层。台阶遮脚，不能推断鞋型。黑色外袍下缘有一条窄金边，浅紫褶层下另露白层。画右袖口下垂的浅紫布片末端斜收。画左袖外侧较亮，袖口下露少量手指，画右袖口下的长垂片在左侧未见全貌。金色斜襟下方、腰带上方可见横向深色衣褶，不另判作第二条腰带。画左袖口受光较强，画右袖口偏暗，两处应分开取色。金边横过黑袍下部，边下仍留有一段黑布。腰带在画左露出一小块金色亮面，向画面中央转暗。|
+|[![中岛阳子 初敕近正面站姿](../assets/stills/ep39/22-56.jpg)](../assets/stills/ep39/22-56.jpg)|[第 39 集](https://tubitv.com/tv-shows/556903/s01-e39-a-great-distance-in-the-wind-the-sky-at-dawn-the-final-chapter) **22:56** · Y3901<br>**初敕近正面站姿**<br>左侧从头顶至白色下层可见，黑色外袍金边交领、金腰带、紫袖白袖口、浅紫褶层。台阶遮脚，不能推断鞋型。黑色外袍下缘有一条窄金边，浅紫褶层下另露白层。画右袖口下垂的浅紫布片末端斜收。画左袖外侧较亮，袖口下露少量手指，画右袖口下的长垂片在左侧未见全貌。金色斜襟下方、腰带上方可见横向深色衣褶，不另判作第二条腰带。画左袖口受光较强，画右袖口偏暗，两处应分开取色。金边横过黑袍下部，边下仍留有一段黑布。腰带在画左露出一小块金色亮面，向画面中央转暗。黑袍下露出的褶裙左亮右暗，画右垂片压在裙褶前。下方白层止于台阶遮挡处。|
 |[![中岛阳子 初敕左侧脸](../assets/stills/ep39/20-39.jpg)](../assets/stills/ep39/20-39.jpg)|[第 39 集](https://tubitv.com/tv-shows/556903/s01-e39-a-great-distance-in-the-wind-the-sky-at-dawn-the-final-chapter) **20:39** · Y3902<br>**初敕左侧脸**<br>金色发饰、束起的长发、紫色立领和金色斜襟。仅见头肩。眉头压低，唇微启。鬓发收至耳后，马尾根部有金色束饰，发尾出画。眼尾上挑，虹膜下缘偏灰绿，上缘被深色眼线遮住。|
 |[![中岛阳子 右侧坐姿](../assets/stills/ep01/10-36.jpg)](../assets/stills/ep01/10-36.jpg)|[第 1 集](https://tubitv.com/tv-shows/556865/s01-e01-shadow-of-the-moon-sea-of-the-shadow-pt-1) **10:36** · Y0102<br>**右侧坐姿**<br>左侧第二人，红发后收，校服长袖至腕。桌面及前排遮挡腰腿。|
 |[![中岛阳子 斜背回头](../assets/stills/ep01/11-28.jpg)](../assets/stills/ep01/11-28.jpg)|[第 1 集](https://tubitv.com/tv-shows/556865/s01-e01-shadow-of-the-moon-sea-of-the-shadow-pt-1) **11:28** · Y0103<br>**斜背回头**<br>右下红发半束，淡蓝发圈，下层长发披肩。仅见后领一角。|
@@ -521,7 +521,7 @@ BOOK2R-C003 · 鼠形仰望阳子，圆耳、眼周深浅毛色分界、口鼻�
 |[![珠晶 左向托腮](../assets/stills/ep27/04-40.jpg)](../assets/stills/ep27/04-40.jpg)|[第 27 集](https://tubitv.com/tv-shows/556891/s01-e27-a-great-distance-in-the-wind-the-sky-at-dawn-pt-5) **04:40** · Z2703<br>**左向托腮**<br>右侧坐姿，闭眼低头，一手托腮。发髻后方有红绳环与垂穗，长鬓发绕至肩前，绿坠下方露出腰结。画左供麒见 K2703。裙摆与鞋出画，侧脸不能作侧身站姿。|
 |[![珠晶 近正面抬手](../assets/stills/ep28/17-49.jpg)](../assets/stills/ep28/17-49.jpg)|[第 28 集](https://tubitv.com/tv-shows/556892/s01-e28-a-great-distance-in-the-wind-the-sky-at-dawn-pt-6) **17:49** · Z2801<br>**近正面抬手**<br>左侧冠饰、额发和颈圈可见，裁至领口。眉峰向内下压，口微张，画左手指伸至鬓发旁。冠中央有深色圆点，额前一束发向下弯成环。鞋出画。画右眼上睑压低，虹膜下缘较亮，靠近眼白。|
 |[![珠晶 背面站姿](../assets/stills/ep28/18-40-shushou.jpg)](../assets/stills/ep28/18-40-shushou.jpg)|[第 28 集](https://tubitv.com/tv-shows/556892/s01-e28-a-great-distance-in-the-wind-the-sky-at-dawn-pt-6) **18:40** · Z2806<br>**背面站姿**<br>后腰横带下方左右各有两根棕带，分别汇入一枚金环，环下各垂一条。深灰背片的白边斜向下收，边下只露少量粉紫裙料。头顶与鞋出画。此裁图不能确认背片下端全形。|
-|[![珠晶 偏正面站姿](../assets/stills/ep28/18-47.jpg)](../assets/stills/ep28/18-47.jpg)|[第 28 集](https://tubitv.com/tv-shows/556892/s01-e28-a-great-distance-in-the-wind-the-sky-at-dawn-pt-6) **18:47** · Z2805<br>**偏正面站姿**<br>发髻贴上缘，粉紫裙下仅露一窄段浅色褶层。前景遮住左右部分衣摆，画面下缘截断长裙，双脚出画。张口，头向画右偏转。中央金饰下垂绿珠，腰结两侧各有一枚圆环接棕色垂带。|
+|[![珠晶 偏正面站姿](../assets/stills/ep28/18-47.jpg)](../assets/stills/ep28/18-47.jpg)|[第 28 集](https://tubitv.com/tv-shows/556892/s01-e28-a-great-distance-in-the-wind-the-sky-at-dawn-pt-6) **18:47** · Z2805<br>**偏正面站姿**<br>发髻贴上缘，粉紫裙下仅露一窄段浅色褶层。前景遮住左右部分衣摆，画面下缘截断长裙，双脚出画。张口，头向画右偏转。中央金饰下垂绿珠，腰结两侧各有一枚圆环接棕色垂带。画左肩穗沿深色外层白边排列，红穗间露出金棕小饰。可与斜背 Z2808 的肩穗对照。|
 
 ### 供麒
 
@@ -532,7 +532,7 @@ BOOK2R-C003 · 鼠形仰望阳子，圆耳、眼周深浅毛色分界、口鼻�
 |---|---|
 |[![供麒 俯拍背面全身](../assets/stills/ep28/17-36.jpg)](../assets/stills/ep28/17-36.jpg)|[第 28 集](https://tubitv.com/tv-shows/556892/s01-e28-a-great-distance-in-the-wind-the-sky-at-dawn-pt-6) **17:36** · K2803<br>**俯拍背面全身**<br>左侧金发至发梢、宽袖、深色袍摆和双鞋完整入画。长发遮后领，俯视透视缩短身高。发尾分束偏向画面右侧，在袍摆之上结束，两侧袖口垂在身侧。画左袖外缘近竖直，袖下部向内收。发束与袖之间可见窄暗缝，后领仍被遮。金发下半段夹有红褐色暗束。双鞋后缘呈深色弧形，内有浅色小块，分辨率不足以判断是否露跟。|
 |[![供麒 近正面上身](../assets/stills/ep28/17-41.jpg)](../assets/stills/ep28/17-41.jpg)|[第 28 集](https://tubitv.com/tv-shows/556892/s01-e28-a-great-distance-in-the-wind-the-sky-at-dawn-pt-6) **17:41** · K2804<br>**近正面上身**<br>金发向后分束，眉间微蹙，灰青高领与金色横扣清楚，裁至胸前。画右眼虹膜偏蓝灰，瞳孔附近有亮点。领下横扣中央有圆形亮点，两侧横片各有一道深色细槽。|
-|[![供麒 斜正面屈膝](../assets/stills/ep28/18-13.jpg)](../assets/stills/ep28/18-13.jpg)|[第 28 集](https://tubitv.com/tv-shows/556892/s01-e28-a-great-distance-in-the-wind-the-sky-at-dawn-pt-6) **18:13** · K2805<br>**斜正面屈膝**<br>右侧抬头，脸颊红痕、白袖口、门襟扣件与手背可见。非站姿。眉梢下垂，口微张。额发向后分束，耳旁发梢转红棕，脚出画。画右外袖呈灰紫色，领边的浅色折线沿胸前向下延伸。画面左侧的手搭在抬起的膝上，手指弯曲。|
+|[![供麒 斜正面屈膝](../assets/stills/ep28/18-13.jpg)](../assets/stills/ep28/18-13.jpg)|[第 28 集](https://tubitv.com/tv-shows/556892/s01-e28-a-great-distance-in-the-wind-the-sky-at-dawn-pt-6) **18:13** · K2805<br>**斜正面屈膝**<br>右侧抬头，脸颊红痕、白袖口、门襟扣件与手背可见。非站姿。眉梢下垂，口微张。额发向后分束，耳旁发梢转红棕，脚出画。画右外袖呈灰紫色，领边的浅色折线沿胸前向下延伸。画面左侧的手搭在抬起的膝上，手指弯曲。画右耳后的红棕发束沿肩向外翻，发梢压在浅色领边上方。可与背面 K2705 的长发末端对照。|
 |[![供麒 正面上身](../assets/stills/ep27/05-23.jpg)](../assets/stills/ep27/05-23.jpg)|[第 27 集](https://tubitv.com/tv-shows/556891/s01-e27-a-great-distance-in-the-wind-the-sky-at-dawn-pt-5) **05:23** · K2704<br>**正面上身**<br>高领至腰上，灰青门襟沿白边转折，四处扣件可见。前景手属于珠晶。眉头内抬，嘴角向下。领扣下白边在胸前收成尖角，领扣与下方三枚横扣分列。|
 |[![供麒 背面站姿](../assets/stills/ep27/05-42.jpg)](../assets/stills/ep27/05-42.jpg)|[第 27 集](https://tubitv.com/tv-shows/556891/s01-e27-a-great-distance-in-the-wind-the-sky-at-dawn-pt-5) **05:42** · K2705<br>**背面站姿**<br>左侧金发末端渐深，发尖高于袍摆，宽袖、束脚裤和脚踝可辨。鞋底被截，后领被发遮挡。背面两袖下端呈尖角，发尾在背中分成数束，低于袖中段、高于袍摆。深色宽裤在踝上束口，右鞋只露上缘。|
 |[![供麒 站姿远景](../assets/stills/ep27/04-36.jpg)](../assets/stills/ep27/04-36.jpg)|[第 27 集](https://tubitv.com/tv-shows/556891/s01-e27-a-great-distance-in-the-wind-the-sky-at-dawn-pt-5) **04:36** · K2701<br>**站姿远景**<br>桌左头脚入画。可看袍长，朝向与鞋形难辨|
@@ -916,7 +916,7 @@ BOOK10V4-C029 · 白銀の墟 玄の月（四） · [旧注待复核](design-rev
 
 |画面|出处与可见范围|
 |---|---|
-|[![更夜 幼年右侧面](../assets/stills/ep41/09-16.jpg)](../assets/stills/ep41/09-16.jpg)|[第 41 集](https://tubitv.com/tv-shows/556905/s01-e41-sea-god-of-the-east-azure-sea-of-the-west-pt-1) **09:16** · TV41-23<br>**幼年右侧面**<br>月下与妖魔同行。短发，浅色披布在肩头打结。发尾止于颈侧，翻袖下露前臂。手、下摆与脚出画，月光下的青色亮部不能作日景发色。短袖下端向上翻折，翻边与裸露前臂之间有一条暗线。|
+|[![更夜 幼年右侧面](../assets/stills/ep41/09-16.jpg)](../assets/stills/ep41/09-16.jpg)|[第 41 集](https://tubitv.com/tv-shows/556905/s01-e41-sea-god-of-the-east-azure-sea-of-the-west-pt-1) **09:16** · TV41-23<br>**幼年右侧面**<br>月下与妖魔同行。短发，浅色披布在肩头打结。发尾止于颈侧，翻袖下露前臂。手、下摆与脚出画，月光下的青色亮部不能作日景发色。短袖下端向上翻折，翻边与裸露前臂之间有一条暗线。披布在颈后收成深灰色结，布端向画左翘起，另一侧沿胸前垂下。|
 |[![更夜 青年左侧面](../assets/stills/ep41/14-04.jpg)](../assets/stills/ep41/14-04.jpg)|[第 41 集](https://tubitv.com/tv-shows/556905/s01-e41-sea-god-of-the-east-azure-sea-of-the-west-pt-1) **14:04** · TV41-24<br>**青年左侧面**<br>深青发束起，额前碎发，灰褐外衣。与幼年分开使用。画右上露白色束带一角，鬓发分束贴近耳前，领口有浅色窄边。发尾、腰以下和鞋均出画。|
 
 ### 斡由
@@ -964,7 +964,7 @@ DVD020-C036 · DVD 封绘，出版色。动画设定画集 20 页，姬路展目
 
 |画面|出处与可见范围|
 |---|---|
-|[![天犬 右向头部侧面](../assets/stills/ep41/09-16.jpg)](../assets/stills/ep41/09-16.jpg)|[第 41 集](https://tubitv.com/tv-shows/556905/s01-e41-sea-god-of-the-east-azure-sea-of-the-west-pt-1) **09:16** · D4101<br>**右向头部侧面**<br>月光下画左的尖耳、浅色眼、斑点和深色长喙。颈后与四足出画，体色受夜景影响。浅色眼内有竖向深色瞳孔，眼后可见一块浅斑。|
+|[![天犬 右向头部侧面](../assets/stills/ep41/09-16.jpg)](../assets/stills/ep41/09-16.jpg)|[第 41 集](https://tubitv.com/tv-shows/556905/s01-e41-sea-god-of-the-east-azure-sea-of-the-west-pt-1) **09:16** · D4101<br>**右向头部侧面**<br>月光下画左的尖耳、浅色眼、斑点和深色长喙。颈后与四足出画，体色受夜景影响。浅色眼内有竖向深色瞳孔，眼后可见一块浅斑。耳下有数块带深色轮廓的灰紫浅斑，画左下方的斑纹被边框截断。|
 
 ### 铭心
 
