@@ -38,7 +38,7 @@
 
 **第30集 · 垂眼与浅粉内领** `down30`　EP30-C005 · 发束沿肩垂下，不能核对整套衣服。　暂无已归类镜头
 
-**第31集 · 倾头泪眼** `tears31`　EP31-C005 · 口部裁切，与包头巾画面分查。　暂无已归类镜头
+**第31集 · 倾头泪眼** `tears31`　EP31-C005 · 口部裁切，与包头巾画面分查。HU31 补闭唇与下颌。　暂无已归类镜头
 
 **第31集 · 握披巾边缘** `wrap31`　DA31-C005 · 侧视，包头巾可见，不能据此补出鞋履。　暂无已归类镜头
 
@@ -145,6 +145,10 @@ Hulu 日本 第 35 集 · HU35-C005　左向斜面特写。眉头微收，紫瞳
 [![Hulu 日本 第 38 集 · HU38-C005](https://images.prod.hjholdings.tv/d3urerHm/uploads/migration/3fb59510-3d19-4f26-8f17-d7a8e55e62c1.jpg?h=447&q=80&w=331)](https://www.hulu.jp/the-twelve-kingdoms/assets?ht=episode&so=ena)
 
 Hulu 日本 第 38 集 · HU38-C005　左向侧面。居中，蓝紫卷发越过粉领，发尾向画左回卷，肩胸受遮，腰以下出画。仅补 AT38 视野。 配图取色 耳前卷发 `#525A7A` [154, 26]
+
+[![Hulu 日本 第 31 集 · HU31-C005](https://images.prod.hjholdings.tv/d3urerHm/uploads/migration/253c90e6-1d40-44dc-9f98-0b2e4e8d22e1.jpg?h=447&q=80&w=331)](https://www.hulu.jp/the-twelve-kingdoms/assets?ht=episode&so=ena)
+
+Hulu 日本 第 31 集 · HU31-C005　倾头特写。眼角含泪，双唇闭合，下颌轮廓完整，蓝紫发束垂至颈旁。头顶与肩下出画，未见鞋。仅补 EP31 视野。 配图取色 画左发束 `#545C78` [110, 110]
 
 ## [第三方造型参考](../../docs/design-references.md) · 原稿及官方颜色待核
 

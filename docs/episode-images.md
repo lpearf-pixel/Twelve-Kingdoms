@@ -1,5 +1,20 @@
 # 分集彩色参考
 
+## 兰玉与阳子夕照侧面
+
+Hulu 日本，2026-12-27 核看。各图时间码待核。取样来自返回的 331×186 配图，坐标与摘要见[配图表](../data/episode-images.csv)。绿光、夕照和夜景只记录画面色，不能据此确定常光衣色。
+
+|分集配图|逐人观察|
+|---|---|
+|[![第 28 集](https://images.prod.hjholdings.tv/d3urerHm/uploads/migration/67a317df-3eca-448f-8779-2d8fb0f2d260.jpg?h=447&q=80&w=331)](https://www.hulu.jp/the-twelve-kingdoms/assets?ht=episode&so=ena)|[兰玉](../characters/C012/) · HU28-C012 · 右向侧面。画左前景，齐刘海、耳前长鬓和颈后浅褐色结带可辨，浅黄立领外叠深边。头顶和肩下出画，未见鞋。 夕照领面 <code>#DAC69B</code><br>[中岛阳子](../characters/C001/) · HU28-C001 · 右向侧面。画右后方，红色额发分束，长发垂过下颌，后脑受遮。肩下及鞋出画，无法核对整套服装。 夕照额发 <code>#B26646</code>|
+|[![第 3 集](https://images.prod.hjholdings.tv/d3urerHm/uploads/migration/15c486c7-5435-407d-82ff-c5afe0fafb76.jpg?h=447&q=80&w=331)](https://www.hulu.jp/the-twelve-kingdoms/assets?ht=episode&so=ena)|[中岛阳子](../characters/C001/) · HU03-C001 · 近正面。头巾下露出额发，手指抵唇，画左肩后露出斜向包布剑柄。头巾顶端及胸下裁切，鞋出画。全图偏绿。 绿光头巾 <code>#374F3A</code>|
+|[![第 13 集](https://images.prod.hjholdings.tv/d3urerHm/uploads/migration/836eeb52-18fd-48e6-bd0f-8e429e736837.jpg?h=447&q=80&w=331)](https://www.hulu.jp/the-twelve-kingdoms/assets?ht=episode&so=ena)|[景麒](../characters/C002/) · HU13-C002 · 受缚近正面。低头，面前细带交叉，肩上多层包布向胸前斜绕，深色披布的亮褶向下分叉。下摆及脚出画。仅补 AT13 视野。 披布暗面 <code>#070906</code>|
+|[![第 31 集](https://images.prod.hjholdings.tv/d3urerHm/uploads/migration/253c90e6-1d40-44dc-9f98-0b2e4e8d22e1.jpg?h=447&q=80&w=331)](https://www.hulu.jp/the-twelve-kingdoms/assets?ht=episode&so=ena)|[祥琼](../characters/C005/) · HU31-C005 · 倾头特写。眼角含泪，双唇闭合，下颌轮廓完整，蓝紫发束垂至颈旁。头顶与肩下出画，未见鞋。仅补 EP31 视野。 画左发束 <code>#545C78</code>|
+
+第 28 集前景的齐刘海、颊侧发束、颈后结带和浅领深边与[兰玉已采纳参考 AC14536](../characters/C012/)相符。仅据此辅助辨认，裙鞋仍待正片核对。同框不能证明兰玉当时知道阳子是景王。阳子用 `sunset28` 分查，不拼入行旅装或朝服。
+
+第 3 集可与 DA03 对照头巾和肩后剑柄。第 13、31 集只补披布与下颌的可见范围，不增加独立图数。
+
 ## 桓魋与月溪夜景及三人侧面
 
 Hulu 日本分集配图，2026-12-27 核看。下表色值为本次返回的 331×186 图像取样，坐标与文件摘要见[配图表](../data/episode-images.csv)。两图均无秒级时间码，未见鞋履。

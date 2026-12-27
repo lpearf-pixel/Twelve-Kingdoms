@@ -26,7 +26,7 @@
 
 **渡海早期 · 散发粉衣** `early_pink`　第4、6集散发造型。与戴头巾及束发灰衣分查。　暂无已归类镜头
 
-**渡海早期 · 粉色头巾** `headscarf`　只依据可见头巾与上衣分组，裤鞋待核。　暂无已归类镜头
+**渡海早期 · 粉色头巾** `headscarf`　只依据可见头巾与上衣分组，裤鞋待核。HU03 绿光下抬手触唇，不作常光核色。　暂无已归类镜头
 
 **庆国 · 离宫骑乘** `kei_ride`　第27集灰衣高束发，按在位时期存放。骑乘不作行旅站姿。　暂无已归类镜头
 
@@ -87,6 +87,8 @@
 **第38集 · 泪痕近景** `tears38`　DA38-C001 · 与三人侧面同框分查，服装待核。　暂无已归类镜头
 
 **第8集 · 暮色下的低垂眼睑** `sunset08`　DA08-C001 · 暖光影响发色，衣装待核。　暂无已归类镜头
+
+**第28集 · 夕照侧面** `sunset28`　兰玉身后，衣身未见，不推定同装。　暂无已归类镜头
 
 ## 人物关系与发生时点
 
@@ -385,6 +387,14 @@ Hulu 日本 第 1 集 · HU01-C001　左向侧面。画右，低头迈步，深�
 [![Hulu 日本 第 38 集 · HU38-C001](https://images.prod.hjholdings.tv/d3urerHm/uploads/migration/3fb59510-3d19-4f26-8f17-d7a8e55e62c1.jpg?h=447&q=80&w=331)](https://www.hulu.jp/the-twelve-kingdoms/assets?ht=episode&so=ena)
 
 Hulu 日本 第 38 集 · HU38-C001　左向侧面。左后方高领下露棕红外衣和黑底白色放射纹，头顶与腰以下出画。仅补 AT38 视野。 配图取色 画左外衣 `#815F5B` [46, 146]
+
+[![Hulu 日本 第 28 集 · HU28-C001](https://images.prod.hjholdings.tv/d3urerHm/uploads/migration/67a317df-3eca-448f-8779-2d8fb0f2d260.jpg?h=447&q=80&w=331)](https://www.hulu.jp/the-twelve-kingdoms/assets?ht=episode&so=ena)
+
+Hulu 日本 第 28 集 · HU28-C001　右向侧面。画右后方，红色额发分束，长发垂过下颌，后脑受遮。肩下及鞋出画，无法核对整套服装。 配图取色 夕照额发 `#B26646` [202, 38]
+
+[![Hulu 日本 第 3 集 · HU03-C001](https://images.prod.hjholdings.tv/d3urerHm/uploads/migration/15c486c7-5435-407d-82ff-c5afe0fafb76.jpg?h=447&q=80&w=331)](https://www.hulu.jp/the-twelve-kingdoms/assets?ht=episode&so=ena)
+
+Hulu 日本 第 3 集 · HU03-C001　近正面。头巾下露出额发，手指抵唇，画左肩后露出斜向包布剑柄。头巾顶端及胸下裁切，鞋出画。全图偏绿。 配图取色 绿光头巾 `#374F3A` [233, 59]
 
 ## [第三方造型参考](../../docs/design-references.md) · 原稿及官方颜色待核
 

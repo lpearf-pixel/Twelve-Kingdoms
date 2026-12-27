@@ -7,12 +7,12 @@
   ],
   "group": "庆国及庆国相关人物",
   "role": "里家人物",
-  "focus": "里家日常衣着",
+  "focus": "里家日常衣着，第28集夕照侧面仅见领口与发结",
   "variants": [
     {
       "id": "daily",
       "title": "里家日常装",
-      "note": "粉色交领外衣、深色围幅和浅色褶裙。",
+      "note": "粉色交领外衣、深色围幅和浅色褶裙。HU28 仅见侧脸、发结与领口，裙鞋见第三方参考。",
       "frame_ids": []
     }
   ],
@@ -80,6 +80,37 @@
   "turnaround": "未核齐",
   "missing": "首张可辨认正片图",
   "production_ready": false,
+  "episode_images": [
+    {
+      "id": "HU28-C012",
+      "episode": 28,
+      "time": null,
+      "source": "https://www.hulu.jp/the-twelve-kingdoms/assets?ht=episode&so=ena",
+      "image": "https://images.prod.hjholdings.tv/d3urerHm/uploads/migration/67a317df-3eca-448f-8779-2d8fb0f2d260.jpg?h=447&q=80&w=331",
+      "sha256": "d35209a94a66c1583b052086e2f92ff01bc49f4dffe32132ff76a1f8cc8bbb42",
+      "view": "右向侧面",
+      "variant": "daily",
+      "notes": "右向侧面。画左前景，齐刘海、耳前长鬓和颈后浅褐色结带可辨，浅黄立领外叠深边。头顶和肩下出画，未见鞋。",
+      "status": "已验图，时间码待核",
+      "date": "2026-12-27",
+      "feet_visible": false,
+      "full_body": false,
+      "preview_sample": {
+        "part": "夕照领面",
+        "xy": [
+          81,
+          161
+        ],
+        "hex": "#DAC69B"
+      },
+      "provider": "Hulu 日本",
+      "size": [
+        331,
+        186
+      ],
+      "supplemental_view": false
+    }
+  ],
   "design_references": [
     {
       "id": "AC14536",

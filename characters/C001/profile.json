@@ -77,7 +77,7 @@
     {
       "id": "headscarf",
       "title": "渡海早期 · 粉色头巾",
-      "note": "只依据可见头巾与上衣分组，裤鞋待核。",
+      "note": "只依据可见头巾与上衣分组，裤鞋待核。HU03 绿光下抬手触唇，不作常光核色。",
       "frame_ids": []
     },
     {
@@ -258,6 +258,12 @@
       "id": "sunset08",
       "title": "第8集 · 暮色下的低垂眼睑",
       "note": "DA08-C001 · 暖光影响发色，衣装待核。",
+      "frame_ids": []
+    },
+    {
+      "id": "sunset28",
+      "title": "第28集 · 夕照侧面",
+      "note": "兰玉身后，衣身未见，不推定同装。",
       "frame_ids": []
     }
   ],
@@ -2412,6 +2418,64 @@
         186
       ],
       "supplemental_view": true
+    },
+    {
+      "id": "HU28-C001",
+      "episode": 28,
+      "time": null,
+      "source": "https://www.hulu.jp/the-twelve-kingdoms/assets?ht=episode&so=ena",
+      "image": "https://images.prod.hjholdings.tv/d3urerHm/uploads/migration/67a317df-3eca-448f-8779-2d8fb0f2d260.jpg?h=447&q=80&w=331",
+      "sha256": "d35209a94a66c1583b052086e2f92ff01bc49f4dffe32132ff76a1f8cc8bbb42",
+      "view": "右向侧面",
+      "variant": "sunset28",
+      "notes": "右向侧面。画右后方，红色额发分束，长发垂过下颌，后脑受遮。肩下及鞋出画，无法核对整套服装。",
+      "status": "已验图，时间码待核",
+      "date": "2026-12-27",
+      "feet_visible": false,
+      "full_body": false,
+      "preview_sample": {
+        "part": "夕照额发",
+        "xy": [
+          202,
+          38
+        ],
+        "hex": "#B26646"
+      },
+      "provider": "Hulu 日本",
+      "size": [
+        331,
+        186
+      ],
+      "supplemental_view": false
+    },
+    {
+      "id": "HU03-C001",
+      "episode": 3,
+      "time": null,
+      "source": "https://www.hulu.jp/the-twelve-kingdoms/assets?ht=episode&so=ena",
+      "image": "https://images.prod.hjholdings.tv/d3urerHm/uploads/migration/15c486c7-5435-407d-82ff-c5afe0fafb76.jpg?h=447&q=80&w=331",
+      "sha256": "b424cdd22296f4d6af4d294add61a25692dbd5e14a4f2e9d1c9ae68fac3d67fe",
+      "view": "近正面",
+      "variant": "headscarf",
+      "notes": "近正面。头巾下露出额发，手指抵唇，画左肩后露出斜向包布剑柄。头巾顶端及胸下裁切，鞋出画。全图偏绿。",
+      "status": "已验图，时间码待核",
+      "date": "2026-12-27",
+      "feet_visible": false,
+      "full_body": false,
+      "preview_sample": {
+        "part": "绿光头巾",
+        "xy": [
+          233,
+          59
+        ],
+        "hex": "#374F3A"
+      },
+      "provider": "Hulu 日本",
+      "size": [
+        331,
+        186
+      ],
+      "supplemental_view": false
     }
   ],
   "design_references": [

@@ -39,7 +39,7 @@
     {
       "id": "bound",
       "title": "庆国 · 受缚",
-      "note": "第13集额面覆索与深色包覆限此场景，不作常服。",
+      "note": "第13集额面覆索与深色包覆限此场景，不作常服。HU13 可查胸前斜绕与披布长褶。",
       "frame_ids": []
     },
     {
@@ -717,6 +717,35 @@
         117
       ],
       "supplemental_view": false
+    },
+    {
+      "id": "HU13-C002",
+      "episode": 13,
+      "time": null,
+      "source": "https://www.hulu.jp/the-twelve-kingdoms/assets?ht=episode&so=ena",
+      "image": "https://images.prod.hjholdings.tv/d3urerHm/uploads/migration/836eeb52-18fd-48e6-bd0f-8e429e736837.jpg?h=447&q=80&w=331",
+      "sha256": "11d63f1af330ad3e3e7abcee07c0c12350d0e369df2dc5d4b51ab6d67f47a448",
+      "view": "受缚近正面",
+      "variant": "bound",
+      "notes": "受缚近正面。低头，面前细带交叉，肩上多层包布向胸前斜绕，深色披布的亮褶向下分叉。下摆及脚出画。仅补 AT13 视野。",
+      "status": "已验图，时间码待核",
+      "date": "2026-12-27",
+      "feet_visible": false,
+      "full_body": false,
+      "preview_sample": {
+        "part": "披布暗面",
+        "xy": [
+          102,
+          150
+        ],
+        "hex": "#070906"
+      },
+      "provider": "Hulu 日本",
+      "size": [
+        331,
+        186
+      ],
+      "supplemental_view": true
     }
   ],
   "design_references": [

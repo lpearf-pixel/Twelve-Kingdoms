@@ -18,7 +18,7 @@
 
 **初敕 · 人形** `edict`　鞋被台阶挡住。　J3901
 
-**庆国 · 受缚** `bound`　第13集额面覆索与深色包覆限此场景，不作常服。　暂无已归类镜头
+**庆国 · 受缚** `bound`　第13集额面覆索与深色包覆限此场景，不作常服。HU13 可查胸前斜绕与披布长褶。　暂无已归类镜头
 
 **蓬山 · 与幼年泰麒同场** `houzan`　仅出版插画，不回填蓬莱、受缚或初敕场景。　暂无已归类镜头
 
@@ -127,6 +127,10 @@ Hulu 日本 第 1 集 · HU01-C002　右向侧面屈膝。画左，低头，手�
 [![dアニメストア 第 17 集 · DA17-C002](https://cs1.animestore.docomo.ne.jp/anime/1/12/96/dYyHew/017/SfeAxg/11296017_1_6.png?1427216400000)](https://animestore.docomo.ne.jp/animestore/cd_pc?partId=11296017)
 
 dアニメストア 第 17 集 · DA17-C002　兽形左向侧面。画右长角斜伸向左上方，浅色长鬃分束垂下，单眼和鼻端可见。耳尖贴近上缘，躯干与四蹄出画。
+
+[![Hulu 日本 第 13 集 · HU13-C002](https://images.prod.hjholdings.tv/d3urerHm/uploads/migration/836eeb52-18fd-48e6-bd0f-8e429e736837.jpg?h=447&q=80&w=331)](https://www.hulu.jp/the-twelve-kingdoms/assets?ht=episode&so=ena)
+
+Hulu 日本 第 13 集 · HU13-C002　受缚近正面。低头，面前细带交叉，肩上多层包布向胸前斜绕，深色披布的亮褶向下分叉。下摆及脚出画。仅补 AT13 视野。 配图取色 披布暗面 `#070906` [102, 150]
 
 ## [第三方造型参考](../../docs/design-references.md) · 原稿及官方颜色待核
 
