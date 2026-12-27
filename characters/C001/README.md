@@ -382,6 +382,10 @@ Hulu 日本 第 33 集 · HU33-C001　右向侧面。左前，棕色宽檐笠下
 
 Hulu 日本 第 1 集 · HU01-C001　左向侧面。画右，低头迈步，深色水手服和百褶裙，白袜露出。前脚黑鞋可见，后脚鞋被前景遮挡，不能核双鞋。仅补教室视野。 配图取色 裙身暗部 `#151515` [235, 91]
 
+[![Hulu 日本 第 38 集 · HU38-C001](https://images.prod.hjholdings.tv/d3urerHm/uploads/migration/3fb59510-3d19-4f26-8f17-d7a8e55e62c1.jpg?h=447&q=80&w=331)](https://www.hulu.jp/the-twelve-kingdoms/assets?ht=episode&so=ena)
+
+Hulu 日本 第 38 集 · HU38-C001　左向侧面。左后方高领下露棕红外衣和黑底白色放射纹，头顶与腰以下出画。仅补 AT38 视野。 配图取色 画左外衣 `#815F5B` [46, 146]
+
 ## [第三方造型参考](../../docs/design-references.md) · 原稿及官方颜色待核
 
 [![AC14552 · 正面 · 见鞋 · 项目已采纳（school）](https://ami.animecharactersdatabase.com/images/TwelveKingdoms/Youko_Nakajima_thumb.jpg)](https://www.animecharactersdatabase.com/characters.php?id=14552)

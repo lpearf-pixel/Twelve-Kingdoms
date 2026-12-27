@@ -1,5 +1,18 @@
 # 分集彩色参考
 
+## 桓魋与月溪夜景及三人侧面
+
+Hulu 日本分集配图，2026-12-27 核看。下表色值为本次返回的 331×186 图像取样，坐标与文件摘要见[配图表](../data/episode-images.csv)。两图均无秒级时间码，未见鞋履。
+
+|分集配图|逐人观察|
+|---|---|
+|[![第 40 集](https://images.prod.hjholdings.tv/d3urerHm/uploads/migration/96372759-3bb1-43fb-ae62-717eb0dd68b8.jpg?h=447&q=80&w=331)](https://www.hulu.jp/the-twelve-kingdoms/assets?ht=episode&so=ena)|[桓魋](../characters/C009/) · HU40-C009 · 左向侧面。左后方额发分束，冠顶完整，冠下横带有圆饰。浅色高领外露蓝灰领边，胸以下出画。夜景高领 <code>#455167</code><br>[月溪](../characters/C041/) · HU40-C041 · 左向侧面。右前方眉尾上扬，鬓角折入耳前，绿领外叠深色披风。发顶和胸以下出画。夜景披风 <code>#21252E</code>|
+|[![第 38 集](https://images.prod.hjholdings.tv/d3urerHm/uploads/migration/3fb59510-3d19-4f26-8f17-d7a8e55e62c1.jpg?h=447&q=80&w=331)](https://www.hulu.jp/the-twelve-kingdoms/assets?ht=episode&so=ena)|[中岛阳子](../characters/C001/) · HU38-C001 · 左向侧面。左后方高领下露棕红外衣和黑底白色放射纹，头顶与腰以下出画。仅补 AT38 视野。画左外衣 <code>#815F5B</code><br>[祥琼](../characters/C005/) · HU38-C005 · 左向侧面。居中，蓝紫卷发越过粉领，发尾向画左回卷，肩胸受遮，腰以下出画。仅补 AT38 视野。耳前卷发 <code>#525A7A</code><br>[大木铃](../characters/C004/) · HU38-C004 · 左向侧面。右前方耳前长发垂过下颌，耳后露青色束发处，后脑和下身出画。仅补 AT38 视野。束发 <code>#504845</code>|
+
+第 40 集用 `night40` 查询。桓魋可与 DA40-C009 的斜正面对照，月溪的鬓角、绿领和披风可与[室内 11:40](../assets/stills/ep40/11-40.jpg)对照。夜景同框仅表明两人在画中，不据此判断月溪是否接受推举。
+
+第 38 集用 `group38` 查询。与 AT38 同构图，仅补下缘细节，计一张补充视野、三条标注。阳子的衣纹不归入行旅、初敕或冠服。
+
 ## 苍猿持面具与景麒兽形
 
 [第4集与第17集配图出处](https://otenki-girl.jp/anime-11296/) · 图见下方 d 动画商城表。两集均无秒级时间码。

@@ -142,6 +142,10 @@ U-NEXT 第 24 集 · UN24-C005　左向侧脸。雪中压眉向下看，浅色�
 
 Hulu 日本 第 35 集 · HU35-C005　左向斜面特写。眉头微收，紫瞳向画左，双唇闭合。蓝紫长发沿脸侧弯曲，画右发束向后梳。头顶、衣身和鞋出画。 配图取色 画右发束 `#2B313D` [278, 86]
 
+[![Hulu 日本 第 38 集 · HU38-C005](https://images.prod.hjholdings.tv/d3urerHm/uploads/migration/3fb59510-3d19-4f26-8f17-d7a8e55e62c1.jpg?h=447&q=80&w=331)](https://www.hulu.jp/the-twelve-kingdoms/assets?ht=episode&so=ena)
+
+Hulu 日本 第 38 集 · HU38-C005　左向侧面。居中，蓝紫卷发越过粉领，发尾向画左回卷，肩胸受遮，腰以下出画。仅补 AT38 视野。 配图取色 耳前卷发 `#525A7A` [154, 26]
+
 ## [第三方造型参考](../../docs/design-references.md) · 原稿及官方颜色待核
 
 [![AC14545 · 斜正 · 见鞋](https://ami.animecharactersdatabase.com/images/TwelveKingdoms/Shoukei_thumb.jpg)](https://www.animecharactersdatabase.com/characters.php?id=14545)

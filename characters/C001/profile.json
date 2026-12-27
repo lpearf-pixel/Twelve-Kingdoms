@@ -2383,6 +2383,35 @@
         186
       ],
       "supplemental_view": true
+    },
+    {
+      "id": "HU38-C001",
+      "episode": 38,
+      "time": null,
+      "source": "https://www.hulu.jp/the-twelve-kingdoms/assets?ht=episode&so=ena",
+      "image": "https://images.prod.hjholdings.tv/d3urerHm/uploads/migration/3fb59510-3d19-4f26-8f17-d7a8e55e62c1.jpg?h=447&q=80&w=331",
+      "sha256": "9dc7fee4f92e595b5dc85910fab696b955291eca5b94cc08c1c0d8959e1abf11",
+      "view": "左向侧面",
+      "variant": "group38",
+      "notes": "左向侧面。左后方高领下露棕红外衣和黑底白色放射纹，头顶与腰以下出画。仅补 AT38 视野。",
+      "status": "已验图，时间码待核",
+      "date": "2026-12-27",
+      "feet_visible": false,
+      "full_body": false,
+      "preview_sample": {
+        "part": "画左外衣",
+        "xy": [
+          46,
+          146
+        ],
+        "hex": "#815F5B"
+      },
+      "provider": "Hulu 日本",
+      "size": [
+        331,
+        186
+      ],
+      "supplemental_view": true
     }
   ],
   "design_references": [

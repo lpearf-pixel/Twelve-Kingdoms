@@ -7,7 +7,7 @@
   ],
   "group": "其他国家与使令",
   "role": "芳国人物",
-  "focus": "军装与朝服",
+  "focus": "军装与朝服，夜景披风与室内分查",
   "variants": [
     {
       "id": "visit40",
@@ -22,6 +22,12 @@
       "id": "winter26",
       "title": "芳国 · 第26集户外",
       "note": "蓝灰软帽、深额带与毛领。与第40集室内披风分查。",
+      "frame_ids": []
+    },
+    {
+      "id": "night40",
+      "title": "第40集 · 夜景披风",
+      "note": "左向侧脸，绿领外叠深色披风。与室内来访及冬装分查，夜景不定固有色。",
       "frame_ids": []
     }
   ],
@@ -188,6 +194,35 @@
       "feet_visible": false,
       "full_body": false,
       "preview_sample": null
+    },
+    {
+      "id": "HU40-C041",
+      "episode": 40,
+      "time": null,
+      "source": "https://www.hulu.jp/the-twelve-kingdoms/assets?ht=episode&so=ena",
+      "image": "https://images.prod.hjholdings.tv/d3urerHm/uploads/migration/96372759-3bb1-43fb-ae62-717eb0dd68b8.jpg?h=447&q=80&w=331",
+      "sha256": "255c72aac7e40db5304ad8d80b9858eae527d0007491d91a139f4e337d67d8ea",
+      "view": "左向侧面",
+      "variant": "night40",
+      "notes": "左向侧面。右前方眉尾上扬，鬓角折入耳前，绿领外叠深色披风。发顶和胸以下出画。",
+      "status": "已验图，时间码待核",
+      "date": "2026-12-27",
+      "feet_visible": false,
+      "full_body": false,
+      "preview_sample": {
+        "part": "夜景披风",
+        "xy": [
+          266,
+          138
+        ],
+        "hex": "#21252E"
+      },
+      "provider": "Hulu 日本",
+      "size": [
+        331,
+        186
+      ],
+      "supplemental_view": false
     }
   ]
 }

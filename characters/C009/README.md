@@ -4,7 +4,7 @@
 
 庆国将领　｜　庆国及庆国相关人物　｜　检索名 青辛
 
-**2 张电视画面**　人形、兽形与军装。画集查页 75a 青辛全身与背面（AG33b）、75b 表情6态（AG33a）（仅展目），青阳之曲18（据展目，已核出版社缩图），DVD 封绘 15。待补 同装全身正侧背核验。
+**2 张电视画面**　人形、兽形与军装，夜景冠饰与室内送信分查。画集查页 75a 青辛全身与背面（AG33b）、75b 表情6态（AG33a）（仅展目），青阳之曲18（据展目，已核出版社缩图），DVD 封绘 15。待补 同装全身正侧背核验。
 
 ![第 40 集 10:56 · 左侧面](../../assets/stills/ep40/10-56.jpg)
 
@@ -49,6 +49,10 @@
 [![dアニメストア 第 40 集 · DA40-C009](https://cs1.animestore.docomo.ne.jp/anime/1/12/96/dYyHew/040/NvTYpg/11296040_1_6.png?1427216400000)](https://animestore.docomo.ne.jp/animestore/cd_pc?partId=11296040)
 
 dアニメストア 第 40 集 · DA40-C009　斜正面，足部未完整显示。夜景，束发、浅色高领和金饰。暗处偏蓝。
+
+[![Hulu 日本 第 40 集 · HU40-C009](https://images.prod.hjholdings.tv/d3urerHm/uploads/migration/96372759-3bb1-43fb-ae62-717eb0dd68b8.jpg?h=447&q=80&w=331)](https://www.hulu.jp/the-twelve-kingdoms/assets?ht=episode&so=ena)
+
+Hulu 日本 第 40 集 · HU40-C009　左向侧面。左后方额发分束，冠顶完整，冠下横带有圆饰。浅色高领外露蓝灰领边，胸以下出画。 配图取色 夜景高领 `#455167` [141, 159]
 
 ## [第三方造型参考](../../docs/design-references.md) · 原稿及官方颜色待核
 

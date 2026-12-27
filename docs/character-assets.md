@@ -1,5 +1,7 @@
 # 人物模型资产总览
 
+[桓魋与月溪夜景及三人侧面](episode-images.md#桓魋与月溪夜景及三人侧面) · 第 40 集按 `night40` 分查桓魋、月溪。第 38 集阳子、祥琼、铃按 `group38` 查补充视野。
+
 ## 同装取色对照
 
 |人物与时期|正片位置|可复核的区别|
@@ -209,7 +211,7 @@
 |---|---|
 |[![第 17 集](https://is1-ssl.mzstatic.com/image/thumb/Q3dpNC2kSZvbMBAdMrsQkw/340x261KF.TVALC02.webp?color=969085&style=l)](https://tv.apple.com/jp/episode/%E9%A2%A8%E3%81%AE%E6%B5%B7-%E8%BF%B7%E5%AE%AE%E3%81%AE%E5%B2%B8--%E4%B8%89%E7%AB%A0/umc.cmc.4anx44yz8pwp8nf2jbanzoq4o?showId=umc.cmc.2dietkwrdddpedk32ar757bd5)|[![第 18 集](https://is1-ssl.mzstatic.com/image/thumb/jninUW9UaKRoaRLxAgwcIA/340x261KF.TVALC02.webp?color=356B52&style=l)](https://tv.apple.com/jp/episode/%E9%A2%A8%E3%81%AE%E6%B5%B7-%E8%BF%B7%E5%AE%AE%E3%81%AE%E5%B2%B8--%E5%9B%9B%E7%AB%A0/umc.cmc.5khuhsnm2tvtc7fkvay8asqjp?showId=umc.cmc.2dietkwrdddpedk32ar757bd5)|
 
-[蓬山衣领与腰带](episode-images.md#蓬山衣领与腰带) · [六太在蓬莱的幼年人形](episode-images.md#六太在蓬莱的幼年人形) · [元州额链与翻领](episode-images.md#元州额链与翻领) · [更夜与天犬的回述配图](episode-images.md#更夜与天犬的回述配图) · [虎啸与夕晖同框](episode-images.md#虎啸与夕晖同框) · [祥琼的鬓发与披巾](episode-images.md#祥琼的鬓发与披巾) · [按阶段查找局部画面](episode-images.md#按阶段查找局部画面) · [教室内的鞋与发梢](episode-images.md#教室内的鞋与发梢) · [103 张独立分集配图，涉及 28 人、147 条人物标注（含 7 张补充视野的 12 条标注）](episode-images.md)。外链配图单列，不计作带时间码截图或三视图验收。
+[蓬山衣领与腰带](episode-images.md#蓬山衣领与腰带) · [六太在蓬莱的幼年人形](episode-images.md#六太在蓬莱的幼年人形) · [元州额链与翻领](episode-images.md#元州额链与翻领) · [更夜与天犬的回述配图](episode-images.md#更夜与天犬的回述配图) · [虎啸与夕晖同框](episode-images.md#虎啸与夕晖同框) · [祥琼的鬓发与披巾](episode-images.md#祥琼的鬓发与披巾) · [按阶段查找局部画面](episode-images.md#按阶段查找局部画面) · [教室内的鞋与发梢](episode-images.md#教室内的鞋与发梢) · [104 张独立分集配图，涉及 28 人、152 条人物标注（含 8 张补充视野的 15 条标注）](episode-images.md)。外链配图单列，不计作带时间码截图或三视图验收。
 
 [逐镜看图](stills.md) · [按人物筛选](../data/character-assets.csv) · [取色坐标](../data/character-colors.csv) · [画集查页](model-sheets.md)
 
@@ -316,7 +318,7 @@
 |[**清秀**](stills.md#清秀)<br>[![清秀](../assets/stills/ep28/06-18.jpg)](stills.md#清秀)<br>28 集 06:18|马尾、领口与鞋履<br>前景橙红马尾、灰色束发圈及雀斑清晰，身躯出画|82<br>待补同装全身正侧背核验<br>[《风之万里》目录](#风之万里两版插画查页) · 旧版上263、新潮上363|
 |[**远甫**](stills.md#远甫)<br>[正片](../assets/stills/ep39/21-06.jpg)|常服、侧面与背面<br>第 39 集 21:06|83<br>白髻长须、深色交领、青蓝腰带与白袖口，跪坐遮住脚部。双手收在身前宽袖中，青蓝腰间垂下一条棕红窄带，末端有两道横边。白须在胸前分叉。<br>[《风之万里》目录](#风之万里两版插画查页) · 新潮上203、旧版下157|
 |[**浩瀚**](stills.md#浩瀚)<br>待截图|官服冠帽<br>优先查第 39、40 集|85a全身与背面 AG33c，85b表情6态 AG33d（姬路276、267），《黄昏之岸》旧版上83（李斋、阳子、景麒、浩瀚），新潮219（尚隆、阳子、景麒、浩瀚）。仅据展目，未验原页<br>待补首张可辨认正片图|
-|[**桓魋**](stills.md#桓魋)<br>[![桓魋](../assets/stills/ep40/10-56.jpg)](stills.md#桓魋)<br>40 集 10:56|人形、兽形与军装<br>黑发后束，额前尖发垂到眼前，眉头压低，双唇闭合。头顶出画，不能确认冠形，仅露少量灰蓝衣领，鞋出画。额上发亮带呈锯齿状，耳后发际沿颈部斜下，灰蓝领边从画右下角斜入。|[75a 青辛全身与背面（AG33b）、75b 表情6态（AG33a）](https://yamadakawaraban.ninja-web.net/TVanimationTwelveKingdomsCharacterBlueprintList_osaka20240502.pdf#page=2)（仅展目）<br>待补同装全身正侧背核验|
+|[**桓魋**](stills.md#桓魋)<br>[![桓魋](../assets/stills/ep40/10-56.jpg)](stills.md#桓魋)<br>40 集 10:56|人形、兽形与军装，夜景冠饰与室内送信分查<br>黑发后束，额前尖发垂到眼前，眉头压低，双唇闭合。头顶出画，不能确认冠形，仅露少量灰蓝衣领，鞋出画。额上发亮带呈锯齿状，耳后发际沿颈部斜下，灰蓝领边从画右下角斜入。|[75a 青辛全身与背面（AG33b）、75b 表情6态（AG33a）](https://yamadakawaraban.ninja-web.net/TVanimationTwelveKingdomsCharacterBlueprintList_osaka20240502.pdf#page=2)（仅展目）<br>待补同装全身正侧背核验|
 |[**虎啸**](stills.md#虎啸)<br>[![虎啸](../assets/stills/ep34/14-56.jpg)](stills.md#虎啸)<br>34 集 14:56|旅店与起事时期<br>后方裸臂、橄榄褐无袖衣、浅黄领巾。脸部和下身出画|77<br>[HU36-C010](episode-images.md#虎啸与夕晖同框) 近正面站姿<br>待补正片清晰正脸与含鞋全身|
 |[**夕晖**](stills.md#夕晖)<br>[![夕晖](../assets/stills/ep34/14-56.jpg)](stills.md#夕晖)<br>34 集 14:56|兄弟同框比例<br>中间黑发，浅蓝发带与淡黄领巾。可见侧脸和领结|76<br>[HU36-C011](episode-images.md#虎啸与夕晖同框) 左向斜面<br>待补无遮挡正脸、背面及含鞋全身|
 |[**兰玉**](stills.md#兰玉)<br>[已采纳造型](../characters/C012/) · 待截图|里家日常衣着<br>第 32 集简介提及兰玉向阳子讲述升纮，待核画面|《风之万里》新潮上203、下181，旧版下157（目录）<br>[分查两次遇袭](#固继里家两次遇袭)，待补首张可辨认正片图|
@@ -407,7 +409,7 @@
 |人物与参考图|可见特征与版本|画集页码与待补项|
 |---|---|---|
 |[**氾麟**](stills.md#氾麟) · [待核](design-review.md#黄昏之岸位置待核)|人形发式、衣层与兽形分查|《黄昏之岸》白心版下93页、新潮343页（展目154、155），未验原页。待查单人插画、服色和全身三面|
-|[**月溪**](stills.md#月溪)<br>[![月溪](../assets/stills/ep40/11-57.jpg)](stills.md#月溪)<br>40 集 11:57|军装与朝服<br>左侧人物回头，发髻至鞋履入画，披风近地。远景斜向。画左披风垂至足旁，白色前幅盖在绿袍上，袍下可见浅灰束裤与深鞋。下方桌角挡住部分衣缘，不能分辨鞋面纹样。|84a全身与背面 AG30a，84b表情5态 AG30b（仅展目）<br>待补正面与背面站姿|
+|[**月溪**](stills.md#月溪)<br>[![月溪](../assets/stills/ep40/11-57.jpg)](stills.md#月溪)<br>40 集 11:57|军装与朝服，夜景披风与室内分查<br>左侧人物回头，发髻至鞋履入画，披风近地。远景斜向。画左披风垂至足旁，白色前幅盖在绿袍上，袍下可见浅灰束裤与深鞋。下方桌角挡住部分衣缘，不能分辨鞋面纹样。|84a全身与背面 AG30a，84b表情5态 AG30b（仅展目）<br>待补正面与背面站姿|
 |[**仲鞑**](stills.md#仲鞑)<br>[![仲鞑](../assets/stills/ep40/13-49.jpg)](stills.md#仲鞑)<br>40 集 13:49|王服<br>画面右上。冠至袍摆可见，伸臂宽袖，逆光回忆镜头不宜定色。画左伸出的宽袖露深色内面，前幅有交叉金边，白褶下层触地，鞋被衣摆遮住。|页码待核<br>待补日常光线的侧背面|
 |[**峰麟**](stills.md#峰麟)<br>待截图|人形和兽形<br>优先查第 23 集|页码待核<br>待补首张可辨认正片图|
 |[**梨耀**](stills.md#梨耀)<br>[![梨耀](../assets/stills/ep27/09-41.jpg)](stills.md#梨耀)<br>27 集 09:41|发饰和常服<br>高髻两侧有深粉花饰，双金簪横穿，耳环下垂长坠。高髻上缘出画|[98a 翠微君全身与背面（AG31a）、98b 表情3态（AG31b）](https://yamadakawaraban.ninja-web.net/TVanimationTwelveKingdomsCharacterBlueprintList_osaka20240502.pdf#page=2)（仅展目）<br>待补同装全身正侧背核验|

@@ -7,7 +7,7 @@
   ],
   "group": "庆国及庆国相关人物",
   "role": "庆国将领",
-  "focus": "人形、兽形与军装",
+  "focus": "人形、兽形与军装，夜景冠饰与室内送信分查",
   "variants": [
     {
       "id": "envoy40",
@@ -193,6 +193,35 @@
       "size": [
         208,
         117
+      ],
+      "supplemental_view": false
+    },
+    {
+      "id": "HU40-C009",
+      "episode": 40,
+      "time": null,
+      "source": "https://www.hulu.jp/the-twelve-kingdoms/assets?ht=episode&so=ena",
+      "image": "https://images.prod.hjholdings.tv/d3urerHm/uploads/migration/96372759-3bb1-43fb-ae62-717eb0dd68b8.jpg?h=447&q=80&w=331",
+      "sha256": "255c72aac7e40db5304ad8d80b9858eae527d0007491d91a139f4e337d67d8ea",
+      "view": "左向侧面",
+      "variant": "night40",
+      "notes": "左向侧面。左后方额发分束，冠顶完整，冠下横带有圆饰。浅色高领外露蓝灰领边，胸以下出画。",
+      "status": "已验图，时间码待核",
+      "date": "2026-12-27",
+      "feet_visible": false,
+      "full_body": false,
+      "preview_sample": {
+        "part": "夜景高领",
+        "xy": [
+          141,
+          159
+        ],
+        "hex": "#455167"
+      },
+      "provider": "Hulu 日本",
+      "size": [
+        331,
+        186
       ],
       "supplemental_view": false
     }

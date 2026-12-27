@@ -130,6 +130,10 @@ U-NEXT 第 23 集 · UN23-C004　近正面。雪中眉心抬起，双唇微开�
 
 U-NEXT 第 26 集 · UN26-C004　仰视斜正面。低束发甩向画左，脸部半明半暗，白色宽袖向右上伸展，深交领和斜绳可见。腰以下出画。 配图取色 宽袖暗面 `#61615F` [213, 70]
 
+[![Hulu 日本 第 38 集 · HU38-C004](https://images.prod.hjholdings.tv/d3urerHm/uploads/migration/3fb59510-3d19-4f26-8f17-d7a8e55e62c1.jpg?h=447&q=80&w=331)](https://www.hulu.jp/the-twelve-kingdoms/assets?ht=episode&so=ena)
+
+Hulu 日本 第 38 集 · HU38-C004　左向侧面。右前方耳前长发垂过下颌，耳后露青色束发处，后脑和下身出画。仅补 AT38 视野。 配图取色 束发 `#504845` [261, 46]
+
 ## [第三方造型参考](../../docs/design-references.md) · 原稿及官方颜色待核
 
 [![AC14549 · 近正面 · 见鞋](https://ami.animecharactersdatabase.com/images/TwelveKingdoms/Suzu_thumb.jpg)](https://www.animecharactersdatabase.com/characters.php?id=14549)
