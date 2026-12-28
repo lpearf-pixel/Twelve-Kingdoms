@@ -11,7 +11,7 @@
   ],
   "group": "戴国与蓬山",
   "role": "戴国麒麟",
-  "focus": "蓬莱雪庭分小说与 TV，另分蓬莱学生、蓬山幼年（第21集微笑）、回戴和麒麟形态，第16集足部受遮，第18集查背面裤脚与鞋跟，第19集查散发肩线，第17集查耳后发丝，美术室坐姿短袖单查，分查草间坐姿与戴国赠花",
+  "focus": "蓬莱雪庭分小说与 TV，另分蓬莱学生、蓬山幼年（第21集微笑）、回戴和麒麟形态，第16集足部受遮，第18集查背面裤脚与鞋跟，第19集查散发肩线，第17集查耳后发丝，美术室坐姿短袖单查，分查草间坐姿与戴国赠花，第19集查金色小饰与窄白衣缘",
   "variants": [
     {
       "id": "child",
@@ -1289,6 +1289,35 @@
           390
         ],
         "hex": "#26271F"
+      },
+      "provider": "FOD",
+      "size": [
+        1000,
+        563
+      ],
+      "supplemental_view": true
+    },
+    {
+      "id": "FD19-C021",
+      "episode": 19,
+      "time": null,
+      "source": "https://bangumi.org/seasons/37904",
+      "image": "https://i.fod.fujitv.co.jp/img/program/5550/episode/5550110019_a2d037db9c549b54de9fb2e623dd85ba1.jpg?lt=Thu%2C+10+Aug+2023+09%3A25%3A02+GMT",
+      "sha256": "b41821d0f1de7329a332e7370f44ccfa5e9df7413861e1a382b269dee017b4af",
+      "view": "右向侧面",
+      "variant": "child",
+      "notes": "右向侧面。幼年人形在画左，垂发间露出金色小饰，下接窄白衣缘。画左肩袖呈灰紫色，深色发梢盖住肩线。腰以下及鞋出画。仅补 DA19-C021。",
+      "status": "已验图，时间码待核",
+      "date": "2026-12-29",
+      "feet_visible": false,
+      "full_body": false,
+      "preview_sample": {
+        "part": "肩袖",
+        "xy": [
+          220,
+          463
+        ],
+        "hex": "#626570"
       },
       "provider": "FOD",
       "size": [

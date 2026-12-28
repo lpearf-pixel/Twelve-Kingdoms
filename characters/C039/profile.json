@@ -5,7 +5,7 @@
   "aliases": [],
   "group": "蓬莱",
   "role": "阳子的同学",
-  "focus": "校服和旅装",
+  "focus": "校服和旅装，第28集查额带折面与围巾弧褶",
   "variants": [
     {
       "id": "ep01_rain",
@@ -179,6 +179,35 @@
         117
       ],
       "supplemental_view": false
+    },
+    {
+      "id": "FD28-C039",
+      "episode": 28,
+      "time": null,
+      "source": "https://bangumi.org/seasons/37904",
+      "image": "https://i.fod.fujitv.co.jp/img/program/5550/episode/5550110028_a2d03af5923ec1ca057dd3c146080c47e.jpg?lt=Thu%2C+10+Aug+2023+09%3A25%3A03+GMT",
+      "sha256": "de52db3e0c187d0779df661eab47ea7e3c1d26ffa0ccb1adc021926a3be04909",
+      "view": "近正面",
+      "variant": "headband",
+      "notes": "近正面。青灰额带在画右鬓角上方露出较亮的折面。眉心上抬，嘴角微扬，两颊有短斜线。围巾在下巴下叠成数道弧褶。头顶与胸以下裁切，鞋出画。仅补 DA28-C039。",
+      "status": "已验图，时间码待核",
+      "date": "2026-12-29",
+      "feet_visible": false,
+      "full_body": false,
+      "preview_sample": {
+        "part": "额带亮面",
+        "xy": [
+          691,
+          152
+        ],
+        "hex": "#485A50"
+      },
+      "provider": "FOD",
+      "size": [
+        1000,
+        563
+      ],
+      "supplemental_view": true
     }
   ],
   "design_references": [

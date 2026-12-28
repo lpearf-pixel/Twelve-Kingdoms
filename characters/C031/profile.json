@@ -9,7 +9,7 @@
   ],
   "group": "雁国",
   "role": "延麒",
-  "focus": "蓬莱四岁（小说与第11集分查）、常服和麒麟形态",
+  "focus": "蓬莱四岁（小说与第11集分查）、常服和麒麟形态，第20集查肩衣双边和颈绳串珠",
   "variants": [
     {
       "id": "horai_novel",
@@ -646,6 +646,35 @@
       "size": [
         331,
         186
+      ],
+      "supplemental_view": true
+    },
+    {
+      "id": "FD20-C031",
+      "episode": 20,
+      "time": null,
+      "source": "https://bangumi.org/seasons/37904",
+      "image": "https://i.fod.fujitv.co.jp/img/program/5550/episode/5550110020_a2d03626f56f235571729ef239ba738e4.jpg?lt=Thu%2C+10+Aug+2023+09%3A25%3A02+GMT",
+      "sha256": "71bbd5b9035e4744d7c293182293bfbb519c4296544ea9f6291af9c6ac9b61b2",
+      "view": "人形斜正面",
+      "variant": "ep20",
+      "notes": "人形斜正面。画右，金发向额心收尖。深色肩衣镶两条浅边，白袖交叠在胸前。两侧颈绳末端均可见粉色小珠与绿色长珠，下缘有版权字，鞋出画。仅补 DA20-C031。",
+      "status": "已验图，时间码待核",
+      "date": "2026-12-29",
+      "feet_visible": false,
+      "full_body": false,
+      "preview_sample": {
+        "part": "交臂白袖",
+        "xy": [
+          621,
+          491
+        ],
+        "hex": "#EEEFEA"
+      },
+      "provider": "FOD",
+      "size": [
+        1000,
+        563
       ],
       "supplemental_view": true
     }

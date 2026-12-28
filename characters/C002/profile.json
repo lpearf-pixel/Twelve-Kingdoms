@@ -8,7 +8,7 @@
   ],
   "group": "庆国及庆国相关人物",
   "role": "庆国麒麟",
-  "focus": "人形长袍与麒麟形态分开，教室屈膝分查低头与抬头，第1集站姿查腰带与袖口，第36集查青绿衣白领，第25集查人形领缘，第13集查遮眼发束，第17集查分枝与颌下毛束，草间坐姿核足部",
+  "focus": "人形长袍与麒麟形态分开，教室屈膝分查低头与抬头，第1集站姿查腰带与袖口，第36集查青绿衣白领，第25集查人形领缘，第13集查遮眼发束，第17集查分枝与颌下毛束，草间坐姿核足部，第20集查立领与胸前灰片，第39集兽形查耳内灰斑与鼻端",
   "variants": [
     {
       "id": "school",
@@ -922,6 +922,64 @@
           155
         ],
         "hex": "#967959"
+      },
+      "provider": "FOD",
+      "size": [
+        1000,
+        563
+      ],
+      "supplemental_view": true
+    },
+    {
+      "id": "FD20-C002",
+      "episode": 20,
+      "time": null,
+      "source": "https://bangumi.org/seasons/37904",
+      "image": "https://i.fod.fujitv.co.jp/img/program/5550/episode/5550110020_a2d03626f56f235571729ef239ba738e4.jpg?lt=Thu%2C+10+Aug+2023+09%3A25%3A02+GMT",
+      "sha256": "71bbd5b9035e4744d7c293182293bfbb519c4296544ea9f6291af9c6ac9b61b2",
+      "view": "人形斜正面",
+      "variant": "ep20",
+      "notes": "人形斜正面。画左，白色立领外有一圈灰色横边。两束浅发垂在胸前，画右一束稍长，胸前灰色衣片下端收尖。腰以下及鞋出画。仅补 DA20-C002。",
+      "status": "已验图，时间码待核",
+      "date": "2026-12-29",
+      "feet_visible": false,
+      "full_body": false,
+      "preview_sample": {
+        "part": "胸前灰片",
+        "xy": [
+          378,
+          425
+        ],
+        "hex": "#51545B"
+      },
+      "provider": "FOD",
+      "size": [
+        1000,
+        563
+      ],
+      "supplemental_view": true
+    },
+    {
+      "id": "FD39-C002",
+      "episode": 39,
+      "time": null,
+      "source": "https://bangumi.org/seasons/37904",
+      "image": "https://i.fod.fujitv.co.jp/img/program/5550/episode/5550110039_a2d037f4ded3f82388d87260d1b61b00a.jpg?lt=Thu%2C+10+Aug+2023+09%3A25%3A03+GMT",
+      "sha256": "8c5c0cf15a53afb07521bdd28fc39053091fcfe900d95cd76bc72e3fc43d8192",
+      "view": "兽形正面",
+      "variant": "beast",
+      "notes": "兽形正面。前景，独角中间有细长暗线，双耳内侧各有圆弧状灰斑。长鬃从两眼内侧垂到鼻端以下。胸下裁切，四蹄出画。仅补 DA39-C002。",
+      "status": "已验图，时间码待核",
+      "date": "2026-12-29",
+      "feet_visible": false,
+      "full_body": false,
+      "preview_sample": {
+        "part": "鼻端",
+        "xy": [
+          346,
+          378
+        ],
+        "hex": "#AAABA4"
       },
       "provider": "FOD",
       "size": [

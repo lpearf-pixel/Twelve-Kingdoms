@@ -8,7 +8,7 @@
   ],
   "group": "戴国与蓬山",
   "role": "戴国升山者，后为泰王",
-  "focus": "升山服、军装和王服，第19集查低束与披肩叠褶",
+  "focus": "升山服、军装和王服，第19集查低束与披肩叠褶，第19集查方片红边与灰绿袖褶",
   "variants": [
     {
       "id": "candidate",
@@ -334,6 +334,35 @@
         117
       ],
       "supplemental_view": false
+    },
+    {
+      "id": "FD19-C022",
+      "episode": 19,
+      "time": null,
+      "source": "https://bangumi.org/seasons/37904",
+      "image": "https://i.fod.fujitv.co.jp/img/program/5550/episode/5550110019_a2d037db9c549b54de9fb2e623dd85ba1.jpg?lt=Thu%2C+10+Aug+2023+09%3A25%3A02+GMT",
+      "sha256": "b41821d0f1de7329a332e7370f44ccfa5e9df7413861e1a382b269dee017b4af",
+      "view": "右向侧面",
+      "variant": "hunt",
+      "notes": "右向侧面。画右，披肩下露出成排深色方片，暗红宽边向下折回，围出直角。方片旁可见灰绿袖褶，腰部受版权字遮挡，鞋出画。仅补 DA19-C022。",
+      "status": "已验图，时间码待核",
+      "date": "2026-12-29",
+      "feet_visible": false,
+      "full_body": false,
+      "preview_sample": {
+        "part": "方片红边",
+        "xy": [
+          409,
+          367
+        ],
+        "hex": "#64464C"
+      },
+      "provider": "FOD",
+      "size": [
+        1000,
+        563
+      ],
+      "supplemental_view": true
     }
   ],
   "design_references": [

@@ -14,7 +14,7 @@
   ],
   "group": "庆国及庆国相关人物",
   "role": "景王，蓬莱出身",
-  "focus": "校服、行旅装、朝服分开，教室迈步核双鞋遮挡，第41集查行旅腰结，第1集回望查校服领结，第7集查行旅斜襟，第10集查发束，第25集查冠侧与耳饰，第2集查渡海校服后领，第35集查笠檐与垂布，画集花间持剑另查",
+  "focus": "校服、行旅装、朝服分开，教室迈步核双鞋遮挡，第41集查行旅腰结，第1集回望查校服领结，第7集查行旅斜襟，第10集查发束，第25集查冠侧与耳饰，第2集查渡海校服后领，第35集查笠檐与垂布，画集花间持剑另查，第39集骑乘甲装查护腕与肩甲",
   "variants": [
     {
       "id": "school",
@@ -2868,6 +2868,35 @@
         563
       ],
       "supplemental_view": false
+    },
+    {
+      "id": "FD39-C001",
+      "episode": 39,
+      "time": null,
+      "source": "https://bangumi.org/seasons/37904",
+      "image": "https://i.fod.fujitv.co.jp/img/program/5550/episode/5550110039_a2d037f4ded3f82388d87260d1b61b00a.jpg?lt=Thu%2C+10+Aug+2023+09%3A25%3A03+GMT",
+      "sha256": "8c5c0cf15a53afb07521bdd28fc39053091fcfe900d95cd76bc72e3fc43d8192",
+      "view": "仰视骑姿",
+      "variant": "armor",
+      "notes": "仰视骑姿。骑乘甲装。画右黑色肩甲下有棕色窄边，护腕近肘端有深色横边。胸前斜带压住格纹甲片，灰白腰结下端被鬃毛挡住。双鞋出画。仅补 DA39-C001。",
+      "status": "已验图，时间码待核",
+      "date": "2026-12-29",
+      "feet_visible": false,
+      "full_body": false,
+      "preview_sample": {
+        "part": "画右护腕",
+        "xy": [
+          616,
+          346
+        ],
+        "hex": "#90725A"
+      },
+      "provider": "FOD",
+      "size": [
+        1000,
+        563
+      ],
+      "supplemental_view": true
     }
   ],
   "design_references": [
