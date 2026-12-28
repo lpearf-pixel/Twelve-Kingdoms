@@ -1,5 +1,7 @@
 # 十二国记｜原著与动画补完研究
 
+[蓬山同帧明暗对照](docs/character-assets.md#蓬山同帧明暗对照) · 第 18 集三张已有截图补充泰麒、白汕子、骁宗和李斋的 4 条旧标注，新增 6 个取色点。
+
 [夕晖侧脸与虎啸背巾](docs/character-assets.md#拓峰旅店的侧脸与背巾) · 复核两条旧标注，新增 3 个取色点。[铃的听闻](characters/C004/)与[靖共的幕后支持](characters/C016/)按 TV 分集简介分开记录。
 
 [阳子腰前垂带、幼年泰麒背徽与恭国宫装](docs/character-assets.md#垂带与后领的局部取色) · 4 张已有截图补 5 条人物标注、6 个环境色样本。
@@ -180,7 +182,7 @@
 
 [景麒](characters/C002/) · [乐俊](characters/C003/) · [铃](characters/C004/) · [祥琼](characters/C005/) · [泰麒](characters/C021/) · [骁宗](characters/C022/) · [李斋](characters/C023/) · [尚隆](characters/C030/) · [六太](characters/C031/)
 
-[姓名查询](characters/index.json) · [关系表](characters/relations.json) · [单人数据示例](characters/C001/profile.json)。个人页包含同框补注和新增取色，[66 张正片截图、108 条人物标注](docs/stills.md)与[306 个实测取色点](docs/character-assets.md)分开计数。
+[姓名查询](characters/index.json) · [关系表](characters/relations.json) · [单人数据示例](characters/C001/profile.json)。个人页包含同框补注和新增取色，[66 张正片截图、108 条人物标注](docs/stills.md)与[312 个实测取色点](docs/character-assets.md)分开计数。
 
 |[渡边老师](characters/C053/) · 01 集 10:36|[天犬](characters/C052/)与更夜 · 41 集 09:16|
 |---|---|

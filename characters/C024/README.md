@@ -8,7 +8,7 @@
 
 ![第 18 集 04:04 · 斜正面](../../assets/stills/ep18/04-04.jpg)
 
-[第 18 集 04:04 · 斜正面](https://tubitv.com/tv-shows/556882/s01-e18-sea-of-the-wind-shore-of-the-labyrinth-pt-4) · TV18-08 · child　画左白发中分，两束垂在胸前，后发散至棕色兽身。左下深色斑环内呈褐色，四足出画。下方白底灰斑的前景动物另计，身份待核。
+[第 18 集 04:04 · 斜正面](https://tubitv.com/tv-shows/556882/s01-e18-sea-of-the-wind-shore-of-the-labyrinth-pt-4) · TV18-08 · child　画左白发中分，两束垂在胸前，后发散至棕色兽身。左下深色斑环内呈褐色，四足出画。下方白底灰斑的前景动物另计，身份待核。画左上臂外侧较亮，臂内与垂发之间可见一块褐灰色阴影。细发压在肩前，不能把阴影描成衣片。
 
 ## 剧情阶段与造型判断（含剧透）
 

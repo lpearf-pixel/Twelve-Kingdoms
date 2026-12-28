@@ -57,7 +57,7 @@
       "time": "04:04",
       "source": "https://tubitv.com/tv-shows/556882/s01-e18-sea-of-the-wind-shore-of-the-labyrinth-pt-4",
       "view": "斜正面",
-      "notes": "画左白发中分，两束垂在胸前，后发散至棕色兽身。左下深色斑环内呈褐色，四足出画。下方白底灰斑的前景动物另计，身份待核。",
+      "notes": "画左白发中分，两束垂在胸前，后发散至棕色兽身。左下深色斑环内呈褐色，四足出画。下方白底灰斑的前景动物另计，身份待核。画左上臂外侧较亮，臂内与垂发之间可见一块褐灰色阴影。细发压在肩前，不能把阴影描成衣片。",
       "variant": "child",
       "path": "assets/stills/ep18/04-04.jpg",
       "url": "https://raw.githubusercontent.com/lpearf-pixel/Twelve-Kingdoms/main/assets/stills/ep18/04-04.jpg",
@@ -139,6 +139,24 @@
         182
       ],
       "frame": "TV18-10"
+    },
+    {
+      "part": "上臂亮面",
+      "hex": "#E2DAD7",
+      "xy": [
+        164,
+        252
+      ],
+      "frame": "TV18-08"
+    },
+    {
+      "part": "臂内侧阴影",
+      "hex": "#AF9E92",
+      "xy": [
+        196,
+        260
+      ],
+      "frame": "TV18-08"
     }
   ],
   "publications": [

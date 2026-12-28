@@ -56,7 +56,7 @@
       "time": "11:35",
       "source": "https://tubitv.com/tv-shows/556882/s01-e18-sea-of-the-wind-shore-of-the-labyrinth-pt-4",
       "view": "正面上身",
-      "notes": "白发后束，两侧长鬓。青色内领外罩金边深袍。内领在喉下交叠，浅金宽边横过胸前，画右细杆遮住部分领缘。眉头内收，双唇微分。画左长鬓末端向外折至浅金领边，面颊画左侧有一块边界清楚的阴影。腰以下出画。",
+      "notes": "白发后束，两侧长鬓。青色内领外罩金边深袍。内领在喉下交叠，浅金宽边横过胸前，画右细杆遮住部分领缘。眉头内收，双唇微分。画左长鬓末端向外折至浅金领边，面颊画左侧有一块边界清楚的阴影。腰以下出画。青色交领画左较暗，画右有斜向亮面。浅金宽边下方可见一条近竖直的深线，从胸前延伸到画面底边。",
       "variant": "candidate",
       "path": "assets/stills/ep18/11-35.jpg",
       "url": "https://raw.githubusercontent.com/lpearf-pixel/Twelve-Kingdoms/main/assets/stills/ep18/11-35.jpg",
@@ -106,6 +106,24 @@
       "xy": [
         239,
         190
+      ],
+      "frame": "TV18-13"
+    },
+    {
+      "part": "升山内领亮面",
+      "hex": "#6E836F",
+      "xy": [
+        304,
+        275
+      ],
+      "frame": "TV18-13"
+    },
+    {
+      "part": "升山面颊亮面",
+      "hex": "#CB997E",
+      "xy": [
+        262,
+        182
       ],
       "frame": "TV18-13"
     }
