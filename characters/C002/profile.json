@@ -8,7 +8,7 @@
   ],
   "group": "庆国及庆国相关人物",
   "role": "庆国麒麟",
-  "focus": "人形长袍与麒麟形态分开，教室屈膝分查低头与抬头，第1集站姿查腰带与袖口",
+  "focus": "人形长袍与麒麟形态分开，教室屈膝分查低头与抬头，第1集站姿查腰带与袖口，第36集查青绿衣白领，第25集查人形领缘",
   "variants": [
     {
       "id": "school",
@@ -65,6 +65,12 @@
       "id": "meikaku33",
       "title": "庆国 · 赴明郭",
       "note": "右后，浅色兜帽罩住头发，额前露出浅发，颈前围布分层。肩以下出画，未见袍摆与鞋。",
+      "frame_ids": []
+    },
+    {
+      "id": "robe36",
+      "title": "庆国 · 第36集青绿衣",
+      "note": "FD36-C002 仅见青绿衣与白色交领，未见下摆和鞋。与赴明郭兜帽分开。",
       "frame_ids": []
     },
     {
@@ -797,6 +803,64 @@
         563
       ],
       "supplemental_view": false
+    },
+    {
+      "id": "FD36-C002",
+      "episode": 36,
+      "time": null,
+      "source": "https://bangumi.org/seasons/37904",
+      "image": "https://i.fod.fujitv.co.jp/img/program/5550/episode/5550110036_a2d03d4218f70f94ad4f4f22963046e27.jpg?lt=Thu%2C+10+Aug+2023+09%3A25%3A03+GMT",
+      "sha256": "d4cbc8aaff2cabc2e4446d15f6915b28f35e68a69047f8c98683b4672347f220",
+      "view": "俯视斜正面",
+      "variant": "robe36",
+      "notes": "俯视斜正面。画左仰面看向右前方，眉间收紧，双唇微启。浅金长发在肩前分束弯曲，白色宽领交叠在青绿衣上。前景挡住胸下，足部出画，不能判定站姿。",
+      "status": "已验图，时间码待核",
+      "date": "2026-12-28",
+      "feet_visible": false,
+      "full_body": false,
+      "preview_sample": {
+        "part": "青绿衣袖",
+        "xy": [
+          160,
+          425
+        ],
+        "hex": "#88AD9B"
+      },
+      "provider": "FOD",
+      "size": [
+        1000,
+        563
+      ],
+      "supplemental_view": false
+    },
+    {
+      "id": "FD25-C002",
+      "episode": 25,
+      "time": null,
+      "source": "https://bangumi.org/seasons/37904",
+      "image": "https://i.fod.fujitv.co.jp/img/program/5550/episode/5550110025_a2d032321a5b3f008cbab6618ead73943.jpg?lt=Thu%2C+10+Aug+2023+09%3A25%3A02+GMT",
+      "sha256": "cc203e10a34e95808e2fd2b7aa2e82463d723c494cb536ae60c9238062a35507",
+      "view": "左向斜侧",
+      "variant": "audience25",
+      "notes": "左向斜侧。画右浅金发沿两肩向前披下，近侧发尾收成尖角。深色衣领内露白色折边，灰蓝胸片下缘呈钝角。头顶与腰以下裁切，鞋出画。仅补 DA25 人形。",
+      "status": "已验图，时间码待核",
+      "date": "2026-12-28",
+      "feet_visible": false,
+      "full_body": false,
+      "preview_sample": {
+        "part": "胸前衣片",
+        "xy": [
+          683,
+          370
+        ],
+        "hex": "#51545B"
+      },
+      "provider": "FOD",
+      "size": [
+        1000,
+        563
+      ],
+      "supplemental_view": true
     }
   ],
   "design_references": [

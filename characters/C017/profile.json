@@ -10,7 +10,7 @@
   ],
   "group": "恭国与升山",
   "role": "供王",
-  "focus": "在位宫装追平视正背、严格侧身与鞋履，升山另核",
+  "focus": "在位宫装追平视正背、严格侧身与鞋履，升山另核，第27集开闭口分查",
   "variants": [
     {
       "id": "ascent",
@@ -21,7 +21,7 @@
     {
       "id": "court",
       "title": "在位 · 宫装",
-      "note": "金冠和环绳辨认头部，正腰金结和背后双带须对照。袖口与裙身不能套给升山期。",
+      "note": "Z2705 闭口与 FD27-C017 开口分查。金冠和环绳辨认头部，正腰金结和背后双带须对照。袖口与裙身不能套给升山期。",
       "frame_ids": [
         "Z2704",
         "Z2701",
@@ -761,6 +761,35 @@
         180
       ],
       "supplemental_view": false
+    },
+    {
+      "id": "FD27-C017",
+      "episode": 27,
+      "time": null,
+      "source": "https://bangumi.org/seasons/37904",
+      "image": "https://i.fod.fujitv.co.jp/img/program/5550/episode/5550110027_a2d0376027b0d4abcd3b5655181430159.jpg?lt=Thu%2C+10+Aug+2023+09%3A25%3A03+GMT",
+      "sha256": "57f625feadb9361212ade3a1baa60ff054cc81b05300b4cdac8457df17258ce0",
+      "view": "右向斜侧开口",
+      "variant": "court",
+      "notes": "右向斜侧开口。在位宫装，压眉开口。画左红绳下端呈半球形，底面暗红。额中发束绕出窄环，两侧长鬓环垂到立领下方。冠顶与肩下裁切，鞋出画。仅补 Z2705 表情，不作升山装。",
+      "status": "已验图，时间码待核",
+      "date": "2026-12-28",
+      "feet_visible": false,
+      "full_body": false,
+      "preview_sample": {
+        "part": "红绳末端亮面",
+        "xy": [
+          205,
+          293
+        ],
+        "hex": "#BC6880"
+      },
+      "provider": "FOD",
+      "size": [
+        1000,
+        563
+      ],
+      "supplemental_view": true
     }
   ],
   "design_references": [

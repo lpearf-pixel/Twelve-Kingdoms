@@ -1,5 +1,18 @@
 # 分集彩色参考
 
+## 珠晶开口与祥琼半束发
+
+2026-12-28 核看 [FOD 分集配图](https://bangumi.org/seasons/37904)。新增构图仅第 36 集。第 27 集可与[珠晶 05:14 闭口截图](../assets/stills/ep27/05-14.jpg)对照，开口画面本身没有时间码。第 25、33 集仅补原构图。第 33、36 集右侧人物身份未核，暂不归档。
+
+以下坐标以本次返回的 1000×563 PNG 预览左上角为原点，取 5×5 像素各通道中位数。仅记录配图光色，未并入正片色卡。
+
+|分集配图|人物与可见范围|
+|---|---|
+|[![第 36 集](https://i.fod.fujitv.co.jp/img/program/5550/episode/5550110036_a2d03d4218f70f94ad4f4f22963046e27.jpg?lt=Thu%2C+10+Aug+2023+09%3A25%3A03+GMT)](https://bangumi.org/seasons/37904)|[景麒](../characters/C002/) · FD36-C002 · 俯视斜正面。画左仰面看向右前方，眉间收紧，双唇微启。浅金长发在肩前分束弯曲，白色宽领交叠在青绿衣上。前景挡住胸下，足部出画，不能判定站姿。 青绿衣袖 160,425 `#88AD9B`|
+|[![第 27 集](https://i.fod.fujitv.co.jp/img/program/5550/episode/5550110027_a2d0376027b0d4abcd3b5655181430159.jpg?lt=Thu%2C+10+Aug+2023+09%3A25%3A03+GMT)](https://bangumi.org/seasons/37904)|[珠晶](../characters/C017/) · FD27-C017 · 右向斜侧开口。在位宫装，压眉开口。画左红绳下端呈半球形，底面暗红。额中发束绕出窄环，两侧长鬓环垂到立领下方。冠顶与肩下裁切，鞋出画。仅补 Z2705 表情，不作升山装。 红绳末端亮面 205,293 `#BC6880`|
+|[![第 25 集](https://i.fod.fujitv.co.jp/img/program/5550/episode/5550110025_a2d032321a5b3f008cbab6618ead73943.jpg?lt=Thu%2C+10+Aug+2023+09%3A25%3A02+GMT)](https://bangumi.org/seasons/37904)|[中岛阳子](../characters/C001/) · FD25-C001 · 左向侧坐。左侧冠后端向内卷，冠侧窄金饰垂至耳上，耳垂另有细长金饰。颌下两条浅色系带从双环结垂到胸前，末端一高一低。下身和鞋出画。仅补 DA25，不并入初敕或第40集冠服。 冠侧金面 420,100 `#B5A047`<br>[景麒](../characters/C002/) · FD25-C002 · 左向斜侧。画右浅金发沿两肩向前披下，近侧发尾收成尖角。深色衣领内露白色折边，灰蓝胸片下缘呈钝角。头顶与腰以下裁切，鞋出画。仅补 DA25 人形。 胸前衣片 683,370 `#51545B`|
+|[![第 33 集](https://i.fod.fujitv.co.jp/img/program/5550/episode/5550110033_a2d033a278f073120090d41afcc5e1ff0.jpg?lt=Thu%2C+10+Aug+2023+09%3A25%3A03+GMT)](https://bangumi.org/seasons/37904)|[祥琼](../characters/C005/) · FD33-C005 · 左向侧面。画左蓝紫鬓发向后拢，在脑后束成小环，下层长卷发披到背后。浅色斜带在胸下打结，露出粉色交领与灰绿外衣。腰以下与鞋出画。仅补 DA33。 外衣 425,373 `#63726D`|
+
 ## 幼年更夜的披布结与泰麒的裤脚
 
 2026-12-28 核看 FOD [前篇](https://bangumi.org/seasons/37904?order=DESC&page=2)与[后续分集图](https://bangumi.org/seasons/37904)。仅第 42 集为新增构图。幼年更夜的肩结和擦痕可对照 [TV41-23](../assets/stills/ep41/09-16.jpg) 与 DA41-C035。第 42 集的 HU42 是青年时期，分开查询。
@@ -318,7 +331,7 @@ U-NEXT · 2026-12-21 · 6 张配图，7 条标注。第 25 集同框按人分列
 |[![第 29 集](https://cs1.animestore.docomo.ne.jp/anime/1/12/96/dYyHew/029/0HrAtQ/11296029_1_6.png?1427216400000)](https://animestore.docomo.ne.jp/animestore/cd_pc?partId=11296029)|第 29 集<br>[远甫](../characters/C007/) · DA29-C007 · 左向侧面，足部未完整显示。左侧白眉、白须、后束发，身着深色衣服。<br>[中岛阳子](../characters/C001/) · DA29-C001 · 左向侧面，足部未完整显示。右侧束发，额带和耳侧碎发可见，脸部略仰，衣身出画。|
 |[![第 30 集](https://cs1.animestore.docomo.ne.jp/anime/1/12/96/dYyHew/030/pOR32Q/11296030_1_6.png?1427216400000)](https://animestore.docomo.ne.jp/animestore/cd_pc?partId=11296030)|第 30 集<br>[清秀](../characters/C006/) · DA30-C006 · 闭眼侧面，足部未完整显示。短发，口角有血迹。受伤场景，留作表情参考。|
 |[![第 31 集](https://cs1.animestore.docomo.ne.jp/anime/1/12/96/dYyHew/031/LKpv0w/11296031_1_6.png?1427216400000)](https://animestore.docomo.ne.jp/animestore/cd_pc?partId=11296031)|第 31 集<br>[乐俊](../characters/C003/) · DA31-C003 · 斜正面，足部未完整显示。左侧鼠形，浅色腹毛和橙色颈巾，前爪抬起。<br>[祥琼](../characters/C005/) · DA31-C005 · 斜正面，足部未完整显示。右侧包头巾，握住披巾边缘，视线向侧方。|
-|[![第 33 集](https://cs1.animestore.docomo.ne.jp/anime/1/12/96/dYyHew/033/gINJTQ/11296033_1_6.png?1427216400000)](https://animestore.docomo.ne.jp/animestore/cd_pc?partId=11296033)|第 33 集<br>[祥琼](../characters/C005/) · DA33-C005 · 左向侧面，足部未完整显示。左侧长发披散，灰绿外层、粉色交领，腰下被裁。|
+|[![第 33 集](https://cs1.animestore.docomo.ne.jp/anime/1/12/96/dYyHew/033/gINJTQ/11296033_1_6.png?1427216400000)](https://animestore.docomo.ne.jp/animestore/cd_pc?partId=11296033)|第 33 集<br>[祥琼](../characters/C005/) · DA33-C005 · 左向侧面，足部未完整显示。左侧长发下层披散，上层束环见 FD33-C005。灰绿外层、粉色交领，腰下被裁。|
 |[![第 36 集](https://cs1.animestore.docomo.ne.jp/anime/1/12/96/dYyHew/036/q-_hng/11296036_1_6.png?1427216400000)](https://animestore.docomo.ne.jp/animestore/cd_pc?partId=11296036)|第 36 集<br>[中岛阳子](../characters/C001/) · DA36-C001 · 左向站姿，鞋入画。右侧红发高束，甲片、浅色腰下衣层、绑腿和深鞋可辨，右缘有人物遮挡。武装不可代替初敕。|
 |[![第 37 集](https://cs1.animestore.docomo.ne.jp/anime/1/12/96/dYyHew/037/4KIDFQ/11296037_1_6.png?1427216400000)](https://animestore.docomo.ne.jp/animestore/cd_pc?partId=11296037)|第 37 集 · 足部不全<br>[中岛阳子](../characters/C001/) · DA37-C001 · 近正面　交锋时压眉咬牙，剑刃遮住面部边缘。|
 |[![第 38 集](https://cs1.animestore.docomo.ne.jp/anime/1/12/96/dYyHew/038/-ich1g/11296038_1_6.png?1427216400000)](https://animestore.docomo.ne.jp/animestore/cd_pc?partId=11296038)|第 38 集 · 足部不全<br>[中岛阳子](../characters/C001/) · DA38-C001 · 斜面特写　眼下泪痕与红发，不能据此判定服装。|

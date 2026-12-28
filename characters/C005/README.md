@@ -4,7 +4,7 @@
 
 芳国公主，后失去身份　｜　庆国及庆国相关人物　｜　检索名 祥瓊、しょうけい、孫昭、孙昭、そんしょう
 
-**1 张电视画面**　公主装、恭国服役装和旅装分开，第35集包头与露发近景分查。画集查页 十六岁72a全身与背面、72b表情6态，王宫73a全身与背面、73b表情3态（仅展目），青阳之曲16（据展目，已核出版社缩图），总集篇封绘23（仅列名，位置未核），DVD 封绘 13（仅列名），DVD 封绘 15，DVD 封绘 17。待补 同装全身正侧背核验。
+**1 张电视画面**　公主装、恭国服役装和旅装分开，第35集包头与露发近景分查，第33集查脑后发环。画集查页 十六岁72a全身与背面、72b表情6态，王宫73a全身与背面、73b表情3态（仅展目），青阳之曲16（据展目，已核出版社缩图），总集篇封绘23（仅列名，位置未核），DVD 封绘 13（仅列名），DVD 封绘 15，DVD 封绘 17。待补 同装全身正侧背核验。
 
 ![第 27 集 03:00 · 右向低头](../../assets/stills/ep27/03-00.jpg)
 
@@ -44,7 +44,7 @@
 
 **第31集 · 与乐俊同框的粉色交领** `pair31`　AT31-C005 · 衣摆模糊，与同集包头巾分查。　暂无已归类镜头
 
-**第33集 · 披发与粉色交领** `profile33`　DA33-C005 · 左向侧面，腰下出画。　暂无已归类镜头
+**第33集 · 半束发与粉色交领** `profile33`　DA33-C005 与 FD33-C005 同构图。鬓发向后收成小环，下层长发披散，腰下出画。　暂无已归类镜头
 
 **第34集 · 俯拍灰绿外衣** `overhead34`　EP34-C005 · 与第33集领色相近，尚无法核定同装。　暂无已归类镜头
 
@@ -132,7 +132,7 @@ dアニメストア 第 31 集 · DA31-C005　斜正面，足部未完整显示�
 
 [![dアニメストア 第 33 集 · DA33-C005](https://cs1.animestore.docomo.ne.jp/anime/1/12/96/dYyHew/033/gINJTQ/11296033_1_6.png?1427216400000)](https://animestore.docomo.ne.jp/animestore/cd_pc?partId=11296033)
 
-dアニメストア 第 33 集 · DA33-C005　左向侧面，足部未完整显示。左侧长发披散，灰绿外层、粉色交领，腰下被裁。
+dアニメストア 第 33 集 · DA33-C005　左向侧面，足部未完整显示。左侧长发下层披散，上层束环见 FD33-C005。灰绿外层、粉色交领，腰下被裁。
 
 [![Apple TV 日本 第 31 集 · AT31-C005](https://is1-ssl.mzstatic.com/image/thumb/D-5wWlbQuDw8ZniHD0YQmA/340x261KF.TVALC02.webp?color=B2D4F2&style=l)](https://tv.apple.com/jp/episode/%E9%A2%A8%E3%81%AE%E4%B8%87%E9%87%8C-%E9%BB%8E%E6%98%8E%E3%81%AE%E7%A9%BA--%E8%BB%A2%E7%AB%A0/umc.cmc.6yop6n3hh05a1wv70hk8nfbwt?showId=umc.cmc.2dietkwrdddpedk32ar757bd5)
 
@@ -157,6 +157,10 @@ Hulu 日本 第 38 集 · HU38-C005　左向侧面。居中，蓝紫卷发越过
 [![Hulu 日本 第 31 集 · HU31-C005](https://images.prod.hjholdings.tv/d3urerHm/uploads/migration/253c90e6-1d40-44dc-9f98-0b2e4e8d22e1.jpg?h=447&q=80&w=331)](https://www.hulu.jp/the-twelve-kingdoms/assets?ht=episode&so=ena)
 
 Hulu 日本 第 31 集 · HU31-C005　倾头特写。眼角含泪，双唇闭合，下颌轮廓完整，蓝紫发束垂至颈旁。头顶与肩下出画，未见鞋。仅补 EP31 视野。 配图取色 画左发束 `#545C78` [110, 110]
+
+[![FOD 第 33 集 · FD33-C005](https://i.fod.fujitv.co.jp/img/program/5550/episode/5550110033_a2d033a278f073120090d41afcc5e1ff0.jpg?lt=Thu%2C+10+Aug+2023+09%3A25%3A03+GMT)](https://bangumi.org/seasons/37904)
+
+FOD 第 33 集 · FD33-C005　左向侧面。画左蓝紫鬓发向后拢，在脑后束成小环，下层长卷发披到背后。浅色斜带在胸下打结，露出粉色交领与灰绿外衣。腰以下与鞋出画。仅补 DA33。 配图取色 外衣 `#63726D` [425, 373]
 
 ## [第三方造型参考](../../docs/design-references.md) · 原稿及官方颜色待核
 
