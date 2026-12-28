@@ -391,7 +391,7 @@ BOOK2R-C003 · 鼠形仰望阳子，圆耳、眼周深浅毛色分界、口鼻�
 |画面|出处与可见范围|
 |---|---|
 |[![虎啸 上身局部](../assets/stills/ep34/14-56.jpg)](../assets/stills/ep34/14-56.jpg)|[第 34 集](https://tubitv.com/tv-shows/556898/s01-e34-a-great-distance-in-the-wind-the-sky-at-dawn-pt-11) **14:56** · M34-10<br>**上身局部**<br>后方裸臂、橄榄褐无袖衣、浅黄领巾。脸部和下身出画|
-|[![虎啸 后颈与肩背](../assets/stills/ep34/15-12.jpg)](../assets/stills/ep34/15-12.jpg)|[第 34 集](https://tubitv.com/tv-shows/556898/s01-e34-a-great-distance-in-the-wind-the-sky-at-dawn-pt-11) **15:12** · M34-11<br>**后颈与肩背**<br>后脑白色系带垂至颈后，浅黄领巾横跨肩背|
+|[![虎啸 后颈与肩背](../assets/stills/ep34/15-12.jpg)](../assets/stills/ep34/15-12.jpg)|[第 34 集](https://tubitv.com/tv-shows/556898/s01-e34-a-great-distance-in-the-wind-the-sky-at-dawn-pt-11) **15:12** · M34-11<br>**后颈与肩背**<br>后脑白色系带垂至颈后，浅黄领巾横跨肩背。两条浅灰带尾落在领巾上沿，系结处在画外。领巾在背部折成斜角，画右可见深色袖窿和裸臂。头顶、腰腿和鞋出画。|
 |[![虎啸 后景肩臂](../assets/stills/ep34/15-00.jpg)](../assets/stills/ep34/15-00.jpg)|[第 34 集](https://tubitv.com/tv-shows/556898/s01-e34-a-great-distance-in-the-wind-the-sky-at-dawn-pt-11) **15:00** · M34-12<br>**后景肩臂**<br>左侧裸上臂，右上露橄榄褐衣身和浅黄领巾。夕晖发髻在前，与 14:56 对照。脸与脚出画。|
 
 ### 夕晖
@@ -405,7 +405,7 @@ BOOK2R-C003 · 鼠形仰望阳子，圆耳、眼周深浅毛色分界、口鼻�
 
 |画面|出处与可见范围|
 |---|---|
-|[![夕晖 右侧面](../assets/stills/ep34/14-56.jpg)](../assets/stills/ep34/14-56.jpg)|[第 34 集](https://tubitv.com/tv-shows/556898/s01-e34-a-great-distance-in-the-wind-the-sky-at-dawn-pt-11) **14:56** · M34-09<br>**右侧面**<br>中间黑发，浅蓝发带与淡黄领巾。可见侧脸和领结|
+|[![夕晖 右侧面](../assets/stills/ep34/14-56.jpg)](../assets/stills/ep34/14-56.jpg)|[第 34 集](https://tubitv.com/tv-shows/556898/s01-e34-a-great-distance-in-the-wind-the-sky-at-dawn-pt-11) **14:56** · M34-09<br>**右侧面**<br>中间黑发，浅蓝发带与淡黄领巾。可见侧脸和领结。长发绺从额前垂到领结旁，浅黄巾两端分垂在青灰衣领前。左下被铃的后脑遮挡，下缘裁去巾尾和腰腿，鞋未入画。|
 |[![夕晖 右侧局部](../assets/stills/ep34/15-00.jpg)](../assets/stills/ep34/15-00.jpg)|[第 34 集](https://tubitv.com/tv-shows/556898/s01-e34-a-great-distance-in-the-wind-the-sky-at-dawn-pt-11) **15:00** · M34-08<br>**右侧局部**<br>浅蓝布包发髻，两条飘带下垂。鼻下出画|
 |[![夕晖 右下角头部](../assets/stills/ep34/15-12.jpg)](../assets/stills/ep34/15-12.jpg)|[第 34 集](https://tubitv.com/tv-shows/556898/s01-e34-a-great-distance-in-the-wind-the-sky-at-dawn-pt-11) **15:12** · M34-13<br>**右下角头部**<br>右下只有额发、眉眼上缘和浅蓝发髻包布，左边为虎啸肩背。下半脸、衣身与脚出画。|
 
@@ -457,7 +457,7 @@ BOOK2R-C003 · 鼠形仰望阳子，圆耳、眼周深浅毛色分界、口鼻�
 
 [R016 第三方候选图，待核](../characters/C016/#待核图片)
 
-庆国官员 · 朝服  
+庆国前冢宰（[TV 第39集简介](../characters/C016/)） · 朝服待核  
 待截图，先查第 22、23、24、25、26、32、33、36、38、39 集。
 
 ### 舒觉

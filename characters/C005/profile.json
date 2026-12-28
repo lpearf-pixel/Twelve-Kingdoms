@@ -328,6 +328,17 @@
       "source": "TV 第26集 · Hulu 日本分集简介",
       "url": "https://www.hulu.jp/watch/60740254?sc=1",
       "evidence": "tv_synopsis"
+    },
+    {
+      "subject": "C009",
+      "object": "C005",
+      "subject_name": "桓魋",
+      "object_name": "祥琼",
+      "relation": "在明郭救下被士兵追赶的祥琼",
+      "period": "TV 第34集，在府邸谈话之前",
+      "source": "TV 第34集 · Apple TV 日本分集简介",
+      "url": "https://tv.apple.com/jp/episode/%E9%A2%A8%E3%81%AE%E4%B8%87%E9%87%8C-%E9%BB%8E%E6%98%8E%E3%81%AE%E7%A9%BA--%E5%8D%81%E4%B8%80%E7%AB%A0/umc.cmc.2svm7ozvnx2oocdwyilos4esd?showId=umc.cmc.2dietkwrdddpedk32ar757bd5",
+      "evidence": "tv_synopsis"
     }
   ],
   "candidate_episodes": [
@@ -744,6 +755,12 @@
       "url": "https://yamadakawaraban.ninja-web.net/event2025_12himeji_Episode_Novel_TwelveKingdoms_Illustration.pdf#page=3",
       "kind": "出版目录",
       "notes": "《风之万里》展目87（新潮上卷255页／画集64页）、90（旧版下卷27页／画集54页）、92（旧版下卷123页／画集55页）、93（新潮下卷131页／画集67页）、98（旧版下卷289页／画集58页）。旧版对《久远之庭》，新潮对《青阳之曲》。仅列名，未核画面。"
+    },
+    {
+      "source": "TV 第34集 · Apple TV 日本分集简介",
+      "url": "https://tv.apple.com/jp/episode/%E9%A2%A8%E3%81%AE%E4%B8%87%E9%87%8C-%E9%BB%8E%E6%98%8E%E3%81%AE%E7%A9%BA--%E5%8D%81%E4%B8%80%E7%AB%A0/umc.cmc.2svm7ozvnx2oocdwyilos4esd?showId=umc.cmc.2dietkwrdddpedk32ar757bd5",
+      "kind": "听闻",
+      "notes": "获救后在府邸听桓魋谈到和州的两人。简介未列出两人的姓名，不能把铃听到的内容一并算作祥琼已知。"
     }
   ]
 }

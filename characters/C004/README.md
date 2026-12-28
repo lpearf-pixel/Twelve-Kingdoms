@@ -70,6 +70,8 @@
 
 **小说正文 · 醒后** · [新潮文库《风之万里 黎明之空》上 · 序章第 16 页](https://www.shinchosha.co.jp/images_v2/book/browsing/124056/124056_2430.jpg)　铃第一次看见海，以为自己顺河漂到海上。这是她当时的理解，不能据此确定跨界路径或认定她已知身在异界。
 
+**转述** · [TV 第34集 · Apple TV 日本分集简介](https://tv.apple.com/jp/episode/%E9%A2%A8%E3%81%AE%E4%B8%87%E9%87%8C-%E9%BB%8E%E6%98%8E%E3%81%AE%E7%A9%BA--%E5%8D%81%E4%B8%80%E7%AB%A0/umc.cmc.2svm7ozvnx2oocdwyilos4esd?showId=umc.cmc.2dietkwrdddpedk32ar757bd5)　加入虎啸一行后，铃听说庇护升纮的和州州侯呀峰也是敌人。简介未指明告知者，也未说铃此时已知靖共参与。
+
 ## 出版目录线索
 
 **出版目录** · [姬路展《风之万里》小说插画目录第2页](https://yamadakawaraban.ninja-web.net/event2025_12himeji_Episode_Novel_TwelveKingdoms_Illustration.pdf#page=2)　《风之万里》展目83（旧版上卷105页／画集50页）。旧版对《久远之庭》，新潮对《青阳之曲》。仅列名，未核画面。

@@ -68,6 +68,8 @@
 
 - [祥琼](../C005/) → [月溪](../C041/)　被州师带去与月溪重逢 · TV 第26集，州师制止私刑后。与第27集安排赴恭分开。　[TV 第26集 · Hulu 日本分集简介](https://www.hulu.jp/watch/60740254?sc=1)
 
+- [桓魋](../C009/) → [祥琼](../C005/)　在明郭救下被士兵追赶的祥琼 · TV 第34集，在府邸谈话之前　[TV 第34集 · Apple TV 日本分集简介](https://tv.apple.com/jp/episode/%E9%A2%A8%E3%81%AE%E4%B8%87%E9%87%8C-%E9%BB%8E%E6%98%8E%E3%81%AE%E7%A9%BA--%E5%8D%81%E4%B8%80%E7%AB%A0/umc.cmc.2svm7ozvnx2oocdwyilos4esd?showId=umc.cmc.2dietkwrdddpedk32ar757bd5)
+
 ## 当时所知与行动
 
 **TV 分集简介** · [TV 第26集 · Hulu 日本分集简介](https://www.hulu.jp/watch/60740254?sc=1)　第26集里人已知她的身份，州师制止私刑。不能据此将知情时点提前到她刚到里家时。
@@ -75,6 +77,8 @@
 **出版简介 · 芳国** · [新潮社 · 祥瓊介绍](https://www.shinchosha.co.jp/12kokuki/series/5.html)　芳王之女在叛乱中失去双亲，之后被除去仙籍。简介没有写出双亲姓名。
 
 **二手索引 · 待核** · [十二国記史書編纂室 · 祥瓊（第三方索引）](https://hensan.sakura.ne.jp/db/database/12kokuki/data/jinbutsu/syohkei.htm)　《风之万里》上卷按 White Heart／新潮页码分查入住里家（31／36）和身份暴露（36／40）。不能反推入住时众人已知情。
+
+**听闻** · [TV 第34集 · Apple TV 日本分集简介](https://tv.apple.com/jp/episode/%E9%A2%A8%E3%81%AE%E4%B8%87%E9%87%8C-%E9%BB%8E%E6%98%8E%E3%81%AE%E7%A9%BA--%E5%8D%81%E4%B8%80%E7%AB%A0/umc.cmc.2svm7ozvnx2oocdwyilos4esd?showId=umc.cmc.2dietkwrdddpedk32ar757bd5)　获救后在府邸听桓魋谈到和州的两人。简介未列出两人的姓名，不能把铃听到的内容一并算作祥琼已知。
 
 ## 出版目录线索
 

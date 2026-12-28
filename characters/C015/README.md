@@ -12,7 +12,11 @@
 
 **和州侯官服** `official`　发髻、短须和深青宽袍，鞋被遮挡。　暂无已归类镜头
 
-人物关系待核，空表不代表没有交集。
+## 人物关系与发生时点
+
+- [呀峰](../C015/) → [升纮](../C014/)　庇护升纮（铃听到的说法） · TV 第34集，铃加入虎啸一行后　[TV 第34集 · Apple TV 日本分集简介](https://tv.apple.com/jp/episode/%E9%A2%A8%E3%81%AE%E4%B8%87%E9%87%8C-%E9%BB%8E%E6%98%8E%E3%81%AE%E7%A9%BA--%E5%8D%81%E4%B8%80%E7%AB%A0/umc.cmc.2svm7ozvnx2oocdwyilos4esd?showId=umc.cmc.2dietkwrdddpedk32ar757bd5)
+
+- [靖共](../C016/) → [呀峰](../C015/)　在幕后支持呀峰 · TV 第39集，禁军出现后阳子才察觉。支持始于何时未明　[TV 第39集 · Apple TV 日本分集简介](https://tv.apple.com/jp/episode/%E9%A2%A8%E3%81%AE%E4%B8%87%E9%87%8C-%E9%BB%8E%E6%98%8E%E3%81%AE%E7%A9%BA--%E7%B5%82%E7%AB%A0/umc.cmc.1vsvnnqc0ds93s42dm3wcgf58?showId=umc.cmc.2dietkwrdddpedk32ar757bd5)
 
 ## [第三方造型参考](../../docs/design-references.md) · 原稿及官方颜色待核
 

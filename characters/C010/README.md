@@ -44,7 +44,7 @@
 
 ![第 34 集 15:12 · 后颈与肩背](../../assets/stills/ep34/15-12.jpg)
 
-[第 34 集 15:12 · 后颈与肩背](https://tubitv.com/tv-shows/556898/s01-e34-a-great-distance-in-the-wind-the-sky-at-dawn-pt-11) · M34-11 · takuhou　后脑白色系带垂至颈后，浅黄领巾横跨肩背
+[第 34 集 15:12 · 后颈与肩背](https://tubitv.com/tv-shows/556898/s01-e34-a-great-distance-in-the-wind-the-sky-at-dawn-pt-11) · M34-11 · takuhou　后脑白色系带垂至颈后，浅黄领巾横跨肩背。两条浅灰带尾落在领巾上沿，系结处在画外。领巾在背部折成斜角，画右可见深色袖窿和裸臂。头顶、腰腿和鞋出画。
 
 ## [分集配图](../../docs/episode-images.md) · 平台外链，时间码待核
 

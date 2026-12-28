@@ -8,7 +8,7 @@
 
 ![第 34 集 14:56 · 右侧面](../../assets/stills/ep34/14-56.jpg)
 
-[第 34 集 14:56 · 右侧面](https://tubitv.com/tv-shows/556898/s01-e34-a-great-distance-in-the-wind-the-sky-at-dawn-pt-11) · M34-09 · takuhou　中间黑发，浅蓝发带与淡黄领巾。可见侧脸和领结
+[第 34 集 14:56 · 右侧面](https://tubitv.com/tv-shows/556898/s01-e34-a-great-distance-in-the-wind-the-sky-at-dawn-pt-11) · M34-09 · takuhou　中间黑发，浅蓝发带与淡黄领巾。可见侧脸和领结。长发绺从额前垂到领结旁，浅黄巾两端分垂在青灰衣领前。左下被铃的后脑遮挡，下缘裁去巾尾和腰腿，鞋未入画。
 
 ## 剧情阶段与造型判断（含剧透）
 

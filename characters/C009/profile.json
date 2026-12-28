@@ -157,6 +157,17 @@
       "source": "TV 第40集 · d动画商城剧情简介",
       "url": "https://animestore.docomo.ne.jp/animestore/ci_pc?partId=11296040&workId=11296",
       "evidence": "tv_synopsis"
+    },
+    {
+      "subject": "C009",
+      "object": "C005",
+      "subject_name": "桓魋",
+      "object_name": "祥琼",
+      "relation": "在明郭救下被士兵追赶的祥琼",
+      "period": "TV 第34集，在府邸谈话之前",
+      "source": "TV 第34集 · Apple TV 日本分集简介",
+      "url": "https://tv.apple.com/jp/episode/%E9%A2%A8%E3%81%AE%E4%B8%87%E9%87%8C-%E9%BB%8E%E6%98%8E%E3%81%AE%E7%A9%BA--%E5%8D%81%E4%B8%80%E7%AB%A0/umc.cmc.2svm7ozvnx2oocdwyilos4esd?showId=umc.cmc.2dietkwrdddpedk32ar757bd5",
+      "evidence": "tv_synopsis"
     }
   ],
   "candidate_episodes": [

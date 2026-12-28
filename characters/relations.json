@@ -1307,5 +1307,49 @@
     "source": "新潮文库《风之万里 黎明之空》下 · 第16页",
     "url": "https://www.shinchosha.co.jp/images_v2/book/browsing/124057/124057_2437.jpg",
     "evidence": "novel_text"
+  },
+  {
+    "subject": "C009",
+    "object": "C005",
+    "subject_name": "桓魋",
+    "object_name": "祥琼",
+    "relation": "在明郭救下被士兵追赶的祥琼",
+    "period": "TV 第34集，在府邸谈话之前",
+    "source": "TV 第34集 · Apple TV 日本分集简介",
+    "url": "https://tv.apple.com/jp/episode/%E9%A2%A8%E3%81%AE%E4%B8%87%E9%87%8C-%E9%BB%8E%E6%98%8E%E3%81%AE%E7%A9%BA--%E5%8D%81%E4%B8%80%E7%AB%A0/umc.cmc.2svm7ozvnx2oocdwyilos4esd?showId=umc.cmc.2dietkwrdddpedk32ar757bd5",
+    "evidence": "tv_synopsis"
+  },
+  {
+    "subject": "C015",
+    "object": "C014",
+    "subject_name": "呀峰",
+    "object_name": "升纮",
+    "relation": "庇护升纮（铃听到的说法）",
+    "period": "TV 第34集，铃加入虎啸一行后",
+    "source": "TV 第34集 · Apple TV 日本分集简介",
+    "url": "https://tv.apple.com/jp/episode/%E9%A2%A8%E3%81%AE%E4%B8%87%E9%87%8C-%E9%BB%8E%E6%98%8E%E3%81%AE%E7%A9%BA--%E5%8D%81%E4%B8%80%E7%AB%A0/umc.cmc.2svm7ozvnx2oocdwyilos4esd?showId=umc.cmc.2dietkwrdddpedk32ar757bd5",
+    "evidence": "tv_synopsis"
+  },
+  {
+    "subject": "C016",
+    "object": "C015",
+    "subject_name": "靖共",
+    "object_name": "呀峰",
+    "relation": "在幕后支持呀峰",
+    "period": "TV 第39集，禁军出现后阳子才察觉。支持始于何时未明",
+    "source": "TV 第39集 · Apple TV 日本分集简介",
+    "url": "https://tv.apple.com/jp/episode/%E9%A2%A8%E3%81%AE%E4%B8%87%E9%87%8C-%E9%BB%8E%E6%98%8E%E3%81%AE%E7%A9%BA--%E7%B5%82%E7%AB%A0/umc.cmc.1vsvnnqc0ds93s42dm3wcgf58?showId=umc.cmc.2dietkwrdddpedk32ar757bd5",
+    "evidence": "tv_synopsis"
+  },
+  {
+    "subject": "C016",
+    "object": "C014",
+    "subject_name": "靖共",
+    "object_name": "升纮",
+    "relation": "在幕后支持升纮",
+    "period": "TV 第39集，禁军出现后阳子才察觉。支持始于何时未明",
+    "source": "TV 第39集 · Apple TV 日本分集简介",
+    "url": "https://tv.apple.com/jp/episode/%E9%A2%A8%E3%81%AE%E4%B8%87%E9%87%8C-%E9%BB%8E%E6%98%8E%E3%81%AE%E7%A9%BA--%E7%B5%82%E7%AB%A0/umc.cmc.1vsvnnqc0ds93s42dm3wcgf58?showId=umc.cmc.2dietkwrdddpedk32ar757bd5",
+    "evidence": "tv_synopsis"
   }
 ]

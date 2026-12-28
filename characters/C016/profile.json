@@ -4,7 +4,7 @@
   "name": "靖共",
   "aliases": [],
   "group": "庆国及庆国相关人物",
-  "role": "庆国官员",
+  "role": "庆国前冢宰（TV 第39集简介）",
   "focus": "朝服",
   "variants": [],
   "frames": [],
@@ -20,6 +20,28 @@
       "period": "TV 第39集禁军出现后。此前不预设阳子已知",
       "source": "TV 第39集 · d动画商城剧情简介",
       "url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=11296&partId=11296039",
+      "evidence": "tv_synopsis"
+    },
+    {
+      "subject": "C016",
+      "object": "C015",
+      "subject_name": "靖共",
+      "object_name": "呀峰",
+      "relation": "在幕后支持呀峰",
+      "period": "TV 第39集，禁军出现后阳子才察觉。支持始于何时未明",
+      "source": "TV 第39集 · Apple TV 日本分集简介",
+      "url": "https://tv.apple.com/jp/episode/%E9%A2%A8%E3%81%AE%E4%B8%87%E9%87%8C-%E9%BB%8E%E6%98%8E%E3%81%AE%E7%A9%BA--%E7%B5%82%E7%AB%A0/umc.cmc.1vsvnnqc0ds93s42dm3wcgf58?showId=umc.cmc.2dietkwrdddpedk32ar757bd5",
+      "evidence": "tv_synopsis"
+    },
+    {
+      "subject": "C016",
+      "object": "C014",
+      "subject_name": "靖共",
+      "object_name": "升纮",
+      "relation": "在幕后支持升纮",
+      "period": "TV 第39集，禁军出现后阳子才察觉。支持始于何时未明",
+      "source": "TV 第39集 · Apple TV 日本分集简介",
+      "url": "https://tv.apple.com/jp/episode/%E9%A2%A8%E3%81%AE%E4%B8%87%E9%87%8C-%E9%BB%8E%E6%98%8E%E3%81%AE%E7%A9%BA--%E7%B5%82%E7%AB%A0/umc.cmc.1vsvnnqc0ds93s42dm3wcgf58?showId=umc.cmc.2dietkwrdddpedk32ar757bd5",
       "evidence": "tv_synopsis"
     }
   ],
@@ -62,6 +84,12 @@
       "url": "https://www.mau2.com/anime/juunikokuki/ep/22",
       "kind": "TV 配音定位",
       "notes": "第22集《书简》列靖共（佐々木誠二）。只定位集数，同框身份与时间码待核。"
+    },
+    {
+      "source": "TV 第39集 · Apple TV 日本分集简介",
+      "url": "https://tv.apple.com/jp/episode/%E9%A2%A8%E3%81%AE%E4%B8%87%E9%87%8C-%E9%BB%8E%E6%98%8E%E3%81%AE%E7%A9%BA--%E7%B5%82%E7%AB%A0/umc.cmc.1vsvnnqc0ds93s42dm3wcgf58?showId=umc.cmc.2dietkwrdddpedk32ar757bd5",
+      "kind": "TV 分集简介",
+      "notes": "简介称靖共为前冢宰。阳子由未经自己许可的禁军出动察觉他在幕后支持呀峰和升纮。仅凭简介无法确定直接下令调兵的人。"
     }
   ]
 }

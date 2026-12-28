@@ -2,7 +2,7 @@
 
 [人物目录](../) · [读取 JSON](profile.json) · [画集索引](../../docs/model-sheets.md)
 
-庆国官员　｜　庆国及庆国相关人物　｜　检索名 靖共
+庆国前冢宰（TV 第39集简介）　｜　庆国及庆国相关人物　｜　检索名 靖共
 
 **0 张电视画面**　朝服。画集查页 待查。待补 首张可辨认正片图。
 
@@ -12,9 +12,17 @@
 
 - [中岛阳子](../C001/) → [靖共](../C016/)　察觉其在幕后支持呀峰、升纮 · TV 第39集禁军出现后。此前不预设阳子已知　[TV 第39集 · d动画商城剧情简介](https://animestore.docomo.ne.jp/animestore/ci_pc?workId=11296&partId=11296039)
 
+- [靖共](../C016/) → [呀峰](../C015/)　在幕后支持呀峰 · TV 第39集，禁军出现后阳子才察觉。支持始于何时未明　[TV 第39集 · Apple TV 日本分集简介](https://tv.apple.com/jp/episode/%E9%A2%A8%E3%81%AE%E4%B8%87%E9%87%8C-%E9%BB%8E%E6%98%8E%E3%81%AE%E7%A9%BA--%E7%B5%82%E7%AB%A0/umc.cmc.1vsvnnqc0ds93s42dm3wcgf58?showId=umc.cmc.2dietkwrdddpedk32ar757bd5)
+
+- [靖共](../C016/) → [升纮](../C014/)　在幕后支持升纮 · TV 第39集，禁军出现后阳子才察觉。支持始于何时未明　[TV 第39集 · Apple TV 日本分集简介](https://tv.apple.com/jp/episode/%E9%A2%A8%E3%81%AE%E4%B8%87%E9%87%8C-%E9%BB%8E%E6%98%8E%E3%81%AE%E7%A9%BA--%E7%B5%82%E7%AB%A0/umc.cmc.1vsvnnqc0ds93s42dm3wcgf58?showId=umc.cmc.2dietkwrdddpedk32ar757bd5)
+
 ## 配音与辨认线索
 
 **TV 配音定位** · [第 22 集《书简》配音表](https://www.mau2.com/anime/juunikokuki/ep/22)　第22集《书简》列靖共（佐々木誠二）。只定位集数，同框身份与时间码待核。
+
+## 当时所知与行动
+
+**TV 分集简介** · [TV 第39集 · Apple TV 日本分集简介](https://tv.apple.com/jp/episode/%E9%A2%A8%E3%81%AE%E4%B8%87%E9%87%8C-%E9%BB%8E%E6%98%8E%E3%81%AE%E7%A9%BA--%E7%B5%82%E7%AB%A0/umc.cmc.1vsvnnqc0ds93s42dm3wcgf58?showId=umc.cmc.2dietkwrdddpedk32ar757bd5)　简介称靖共为前冢宰。阳子由未经自己许可的禁军出动察觉他在幕后支持呀峰和升纮。仅凭简介无法确定直接下令调兵的人。
 
 ## 待核图片
 
