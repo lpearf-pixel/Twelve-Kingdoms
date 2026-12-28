@@ -1428,5 +1428,16 @@
     "source": "姬路展目 135、136",
     "url": "https://yamadakawaraban.ninja-web.net/event2025_12himeji_Episode_Novel_TwelveKingdoms_Illustration.pdf#page=3",
     "evidence": "catalog"
+  },
+  {
+    "subject": "C021",
+    "object": "C023",
+    "subject_name": "泰麒",
+    "object_name": "李斋",
+    "relation": "赠花祝贺李斋升任将军",
+    "period": "戴国失踪前。出版社说明泰麒尚不知将遭遇的灾祸，未说明李斋当时的知情范围。",
+    "source": "新潮社《黄昏之岸》插画说明（2014-04-15）",
+    "url": "https://www.shinchosha.co.jp/12kokuki/log/65.html",
+    "evidence": "publisher_commentary"
   }
 ]

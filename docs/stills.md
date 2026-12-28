@@ -1,5 +1,7 @@
 # 按角色查动画画面
 
+[阳子花间持剑](portraits.md#阳子花间持剑) · [泰麒赠花与草间坐姿](portraits.md#幼年泰麒的两处出版插画) · 新增两幅出版图，撤下校样照片的两条误注，更正草间坐姿左右与足部。
+
 [莲花首张出版图](portraits.md#风信扉绘中的莲花) · [高里要与广濑同框](portraits.md#美术室中的高里要与广濑) · 两幅黑白图，按人物分列三条，不计正片或核色。
 
 [蓉可的交领与更夜的兜帽](episode-images.md#蓉可的交领与更夜的兜帽) · 第 15、19 集各补一张分集参考，均未露鞋，正片截图数不变。
@@ -242,7 +244,7 @@ DVD021-C002 · DVD 封绘，出版色。动画设定画集 21 页，姬路展目
 
 分集配图 · 时间码待核 · UN25-C002 景麒 · 兽形左向侧面。右侧角和耳朵靠近上缘，浅色长鬃沿胸前下垂。后躯出右框，蹄被前缘遮挡。与人形 DA25-C002 分开。 躯干 240,89 取样 #BEB6AF。
 
-[<img src="https://www.shinchosha.co.jp/12kokuki/img/log/20121005_1.png" width="160" alt="BOOK3P147-C002">](https://www.shinchosha.co.jp/12kokuki/log/28.html) [BOOK3P147-C002 · 新潮文库147页，姬路展目52，《青阳之曲》52页](portraits.md#幼年泰麒的两处出版插画) · 画右长发垂落，向左下方俯视，手臂交叠，袍褶可见，脚在画外。 黑白出版局部，颜色待定。
+[![BOOK3P147-C002](https://www.shinchosha.co.jp/12kokuki/img/log/20121005_1.png)](https://www.shinchosha.co.jp/12kokuki/log/28.html) [BOOK3P147-C002 · 上下图对照](portraits.md#幼年泰麒的两处出版插画) · 画左，浅色长发沿肩背下垂，向画左下方看，深色宽袍，屈腿坐姿，下摆可见裸足，非站姿。 黑白出版图，颜色待定。
 
 [![第 13 集](https://is1-ssl.mzstatic.com/image/thumb/qCjtYHayngUZQN2K-0u22w/340x261KF.TVALC02.webp?color=1E2025&style=l)](https://tv.apple.com/jp/episode/%E6%9C%88%E3%81%AE%E5%BD%B1-%E5%BD%B1%E3%81%AE%E6%B5%B7--%E7%B5%82%E7%AB%A0/umc.cmc.6zcin3fqqzp8stdx129yh0dwz?showId=umc.cmc.2dietkwrdddpedk32ar757bd5)
 
@@ -690,9 +692,9 @@ DVD022-C021 · DVD 封绘，出版色。动画设定画集 22 页，姬路展目
 
 [BOOK1V1991-C021 初版出版色](portraits.md#魔性之子初版对照) · 不计正片。
 
-[<img src="https://www.shinchosha.co.jp/12kokuki/img/log/20140314.png" width="160" alt="BOOK9P43-C021">](https://www.shinchosha.co.jp/12kokuki/log/63.html) [BOOK9P43-C021 · 新潮文库43页，姬路展目145，《青阳之曲》85页](portraits.md#幼年泰麒的两处出版插画) · 画左朝右上方仰视，短发、交领，张口抬手，腰以下及脚裁切。 黑白出版局部，颜色待定。
+[![BOOK9FLOWER-C021](https://www.shinchosha.co.jp/12kokuki/img/log/20140415_1.png)](https://www.shinchosha.co.jp/12kokuki/log/65.html) [BOOK9FLOWER-C021 · 上下图对照](portraits.md#幼年泰麒的两处出版插画) · 画右，深色长发，低头向左捧花，花束遮住胸腹，深色外层带浅边，浅色下摆旁露出鞋尖。略俯视，双鞋不完整。 黑白出版图，颜色待定。
 
-[<img src="https://www.shinchosha.co.jp/12kokuki/img/log/20121005_1.png" width="160" alt="BOOK3P147-C021">](https://www.shinchosha.co.jp/12kokuki/log/28.html) [BOOK3P147-C021 · 新潮文库147页，姬路展目52，《青阳之曲》52页](portraits.md#幼年泰麒的两处出版插画) · 画左面向右，低头坐在高处，宽袖垂下，双足赤裸悬空，脚趾可辨。非含鞋站姿。 黑白出版局部，颜色待定。
+[![BOOK3P147-C021](https://www.shinchosha.co.jp/12kokuki/img/log/20121005_1.png)](https://www.shinchosha.co.jp/12kokuki/log/28.html) [BOOK3P147-C021 · 上下图对照](portraits.md#幼年泰麒的两处出版插画) · 画右，长直深发，垂眼低头坐在草间，宽袖覆膝，足尖从衣摆下露出，草叶与衣褶遮挡足部。 黑白出版图，颜色待定。
 
 [<img width="145" src="https://www.shinchosha.co.jp/12kokuki/img/common/book/124051/pc_book.png" alt="魔性の子封面">](https://www.shinchosha.co.jp/12kokuki/series/1.html)
 
@@ -745,7 +747,7 @@ BOOK10V2-C022 · 白銀の墟 玄の月（二） · [旧注待复核](design-rev
 
 ### 李斋
 
-[<img src="https://www.shinchosha.co.jp/12kokuki/img/log/20140314.png" width="160" alt="BOOK9P43-C023">](https://www.shinchosha.co.jp/12kokuki/log/63.html) [BOOK9P43-C023 · 新潮文库43页，姬路展目145，《青阳之曲》85页](portraits.md#幼年泰麒的两处出版插画) · 画右向左下方低头，束发、肩部甲片与纹饰可见，手搭剑柄，腿脚裁切。 黑白出版局部，颜色待定。
+[![BOOK9FLOWER-C023](https://www.shinchosha.co.jp/12kokuki/img/log/20140415_1.png)](https://www.shinchosha.co.jp/12kokuki/log/65.html) [BOOK9FLOWER-C023 · 上下图对照](portraits.md#幼年泰麒的两处出版插画) · 画左斜背朝右，长发半束，宽袖抬起，腰带垂条落在身后，屈身低坐，衣摆铺地遮足。 黑白出版图，颜色待定。
 
 [![李斋](https://www.shinchosha.co.jp/12kokuki/img/common/book/124064/pc_book.png)](https://www.shinchosha.co.jp/12kokuki/series/10.html)
 

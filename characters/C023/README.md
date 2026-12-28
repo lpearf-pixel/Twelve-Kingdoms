@@ -4,7 +4,7 @@
 
 戴国将军　｜　戴国与蓬山　｜　检索名 李斎
 
-**1 张电视画面**　升山装、骑装与铠甲。画集查页 66全身与背面 AG25b，67表情7态 AG25a（仅展目），白银卷3封面（青阳之曲 32），《黄昏の岸 暁の天》43页（出版局部），黄昏卷封（青阳之曲26，已核出版社图），白心《风之海》下25页（54）、《黄昏之岸》下177页（157），仅展目，白银卷三125页（青阳之曲101，展目177，仅目录），白银卷一215页（展目165，仅目录）。待补 同装全身正侧背核验。
+**1 张电视画面**　升山装、骑装与铠甲，受花斜背另查。画集查页 66全身与背面 AG25b，67表情7态 AG25a（仅展目），白银卷3封面（青阳之曲 32），《黄昏之岸》赠花图（页码待核），43页仅展目，黄昏卷封（青阳之曲26，已核出版社图），白心《风之海》下25页（54）、《黄昏之岸》下177页（157），仅展目，白银卷三125页（青阳之曲101，展目177，仅目录），白银卷一215页（展目165，仅目录）。待补 同装全身正侧背核验。
 
 ![第 18 集 20:05 · 正面至腰](../../assets/stills/ep18/20-05.jpg)
 
@@ -18,7 +18,7 @@
 
 **回戴** `return`　与泰麒寻王。　暂无已归类镜头
 
-**戴国 · 失踪前的幼年泰麒与李斋** `tai_before`　《黄昏之岸》第一章插画，按画面年龄隔离，勿作回戴寻王造型。　暂无已归类镜头
+**戴国 · 失踪前的幼年泰麒与李斋** `tai_before`　李斋升任将军时赠花，未核页码。与蓬山和回戴寻王分查。　暂无已归类镜头
 
 **出版 · 黄昏之岸卷封** `twilight_cover`　失踪与搜寻阶段的组合构图，不能据此认定同场或回戴造型。　暂无已归类镜头
 
@@ -36,9 +36,13 @@
 
 - [泰麒](../C021/) → [李斋](../C023/)　在蓬山频繁探访对方 · TV 第19集，随行狩猎之前。泰麒此时尚未认出戴王，探访不表示已选王。　[TV 第19集 · Hulu 日本分集简介](https://www.hulu.jp/watch/60740293)
 
+- [泰麒](../C021/) → [李斋](../C023/)　赠花祝贺李斋升任将军 · 戴国失踪前。出版社说明泰麒尚不知将遭遇的灾祸，未说明李斋当时的知情范围。　[新潮社《黄昏之岸》插画说明（2014-04-15）](https://www.shinchosha.co.jp/12kokuki/log/65.html)
+
 ## 当时所知与行动
 
 **TV 第19集 · 洞外转述** · [TV 第19集 · 英文维基分集梗概（二手）](https://en.wikipedia.org/wiki/List_of_Twelve_Kingdoms_episodes)　据二手梗概，白汕子在洞外告诉李斋，此前没有麒麟收服过饕餮。这里记录李斋听到的说法，不能推定她目睹洞内收服全过程。
+
+**出版社插画说明** · [新潮社《黄昏之岸》插画说明（2014-04-15）](https://www.shinchosha.co.jp/12kokuki/log/65.html)　泰麒向李斋赠花祝贺。旧编号 BOOK9P43-C023 所引 2014-03-14 校样照不作人物图，赠花图未与第43页配对。
 
 ## 镜头色样
 
@@ -70,9 +74,9 @@ AC14538 · 近正面 · 见鞋　紫色外衣配浅色下裳，深靴，附正�
 
 [BOOK10V3-C023 白銀の墟 玄の月（三） · 新潮文库卷封](https://www.shinchosha.co.jp/12kokuki/series/10.html)　旧注待复核 · 姬路展目 174。面向画面左侧，褐发向右飘，浅色领缘。上身局部，未见鞋，不能判定完整甲胄。 · [卷封外链，构图有出入，暂缓取色](https://www.shinchosha.co.jp/12kokuki/img/common/book/124064/pc_book.png)
 
-![黄昏の岸 暁の天 黑白插画局部](https://www.shinchosha.co.jp/12kokuki/img/log/20140314.png)
+<a href="https://www.shinchosha.co.jp/12kokuki/log/65.html"><img src="https://www.shinchosha.co.jp/12kokuki/img/log/20140415_1.png" width="339" alt="黄昏の岸 暁の天（上）"><br><img src="https://www.shinchosha.co.jp/12kokuki/img/log/20140415_2.png" width="339" alt="黄昏の岸 暁の天（下）"></a>
 
-[BOOK9P43-C023 黄昏の岸 暁の天 · 黑白插画局部](https://www.shinchosha.co.jp/12kokuki/log/63.html)　新潮文库43页，姬路展目145，《青阳之曲》85页。画右向左下方低头，束发、肩部甲片与纹饰可见，手搭剑柄，腿脚裁切。 · [出版社公开局部，页码据目录，颜色待定](https://www.shinchosha.co.jp/12kokuki/img/log/20140314.png)
+[BOOK9FLOWER-C023 黄昏の岸 暁の天 · 黑白插画](https://www.shinchosha.co.jp/12kokuki/log/65.html)　李斋升任将军，泰麒赠花。画左斜背朝右，长发半束，宽袖抬起，腰带垂条落在身后，屈身低坐，衣摆铺地遮足。 · [已核上下图，页码与颜色待核](https://www.shinchosha.co.jp/12kokuki/img/log/20140415_1.png)
 
 <a href="https://www.shinchosha.co.jp/12kokuki/log/62.html"><img src="https://www.shinchosha.co.jp/12kokuki/img/log/20140227_1.png" width="339" alt="黄昏の岸 暁の天（上）"><br><img src="https://www.shinchosha.co.jp/12kokuki/img/log/20140227_2.png" width="339" alt="黄昏の岸 暁の天（下）"></a>
 

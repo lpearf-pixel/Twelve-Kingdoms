@@ -4,7 +4,7 @@
 
 庆国麒麟　｜　庆国及庆国相关人物　｜　检索名 ケイキ、けいき
 
-**7 张电视画面**　人形长袍与麒麟形态分开，教室屈膝分查低头与抬头，第1集站姿查腰带与袖口，第36集查青绿衣白领，第25集查人形领缘，第13集查遮眼发束，第17集查分枝与颌下毛束。画集查页 常服46、32、33，兽形47，DVD 封绘 2，DVD 封绘 12，DVD 封绘 14，DVD 封绘 18，《風の海 迷宮の岸》147页（出版局部），总集篇封绘21（已核包装），总集篇封绘23（已核包装）。待补 同装全身正侧背核验。
+**7 张电视画面**　人形长袍与麒麟形态分开，教室屈膝分查低头与抬头，第1集站姿查腰带与袖口，第36集查青绿衣白领，第25集查人形领缘，第13集查遮眼发束，第17集查分枝与颌下毛束，草间坐姿核足部。画集查页 常服46、32、33，兽形47，DVD 封绘 2，DVD 封绘 12，DVD 封绘 14，DVD 封绘 18，《風の海 迷宮の岸》147页（已核上下图，页码据展目），总集篇封绘21（已核包装），总集篇封绘23（已核包装）。待补 同装全身正侧背核验。
 
 ![第 1 集 11:52 · 向右站立](../../assets/stills/ep01/11-52.jpg)
 
@@ -198,9 +198,9 @@ AC14532 · 近正面 · 见鞋　人形，浅色长发，黑衣宽袖，裤脚�
 
 [DVD018-C002 风之万里 黎明之空 6 · DVD 封绘](https://www.suruga-ya.jp/product/detail/128010221)　动画设定画集 18 页，姬路展目 258。浅色兽形斜向右下，长鬃向左上散开，躯干和向后伸的腿可见，左缘截蹄。与阳子衣褶重叠，不能作四足站姿。 · [出版色，已看包装缩图，非正片](https://cdn.suruga-ya.jp/database/pics_webp/game/128010221.jpg.webp)
 
-![風の海 迷宮の岸 黑白插画局部](https://www.shinchosha.co.jp/12kokuki/img/log/20121005_1.png)
+<a href="https://www.shinchosha.co.jp/12kokuki/log/28.html"><img src="https://www.shinchosha.co.jp/12kokuki/img/log/20121005_1.png" width="650" alt="左初版，右新版（上）"><br><img src="https://www.shinchosha.co.jp/12kokuki/img/log/20121005_2.png" width="650" alt="左初版，右新版（下）"></a>
 
-[BOOK3P147-C002 風の海 迷宮の岸 · 黑白插画局部](https://www.shinchosha.co.jp/12kokuki/log/28.html)　新潮文库147页，姬路展目52，《青阳之曲》52页。画右长发垂落，向左下方俯视，手臂交叠，袍褶可见，脚在画外。 · [出版社公开局部，页码据目录，颜色待定](https://www.shinchosha.co.jp/12kokuki/img/log/20121005_1.png)
+[BOOK3P147-C002 風の海 迷宮の岸 · 黑白插画](https://www.shinchosha.co.jp/12kokuki/log/28.html)　展目52对应新潮147页、《青阳之曲》52页。画左，浅色长发沿肩背下垂，向画左下方看，深色宽袍，屈腿坐姿，下摆可见裸足，非站姿。 · [已核上下图，页码据展目，颜色待定](https://www.shinchosha.co.jp/12kokuki/img/log/20121005_1.png)
 
 ![十二国记的世界 · 月之影 影之海篇 DVD 封绘](https://cdn.suruga-ya.jp/pics_webp/boxart_m/128013444m.jpg.webp)
 

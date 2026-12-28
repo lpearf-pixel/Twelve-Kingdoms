@@ -428,6 +428,12 @@
         "月之影 · 与鼠形乐俊同图",
         "",
         "新潮社黑白局部。与 TV 行旅装分查。"
+      ],
+      [
+        "kuon_cover",
+        "《久远之庭》画集封绘",
+        "",
+        "花间持剑，独立出版色，具体剧情时期未指定。不可补 TV 行旅、初敕或冠服。"
       ]
     ],
     "景麒": [
@@ -611,7 +617,7 @@
         "tai_before",
         "戴国 · 失踪前的幼年泰麒与李斋",
         "",
-        "《黄昏之岸》第一章插画，按画面年龄隔离，勿作回戴寻王造型。"
+        "李斋升任将军时赠花，未核页码。与蓬山和回戴寻王分查。"
       ],
       [
         "cover_1991",
@@ -735,7 +741,7 @@
         "tai_before",
         "戴国 · 失踪前的幼年泰麒与李斋",
         "",
-        "《黄昏之岸》第一章插画，按画面年龄隔离，勿作回戴寻王造型。"
+        "李斋升任将军时赠花，未核页码。与蓬山和回戴寻王分查。"
       ],
       [
         "twilight_cover",
@@ -2799,6 +2805,13 @@
       "展目同列（利広、風漢）",
       "《归山》两版插图检索，无法据此判断双方是否知道对方身份。",
       "kizan135"
+    ],
+    [
+      "泰麒",
+      "李斋",
+      "赠花祝贺李斋升任将军",
+      "戴国失踪前。出版社说明泰麒尚不知将遭遇的灾祸，未说明李斋当时的知情范围。",
+      "flowers65"
     ]
   ],
   "approved_designs": {
@@ -4179,6 +4192,18 @@
       "moon40",
       "展目索引",
       "《月之影 影之海》下卷七章玄英宫，阳子、乐俊、尚隆、六太。新潮197页（青阳之曲49），旧版188–189页（久远之庭30–31）。仅核列名，形态、衣饰、角度和足部待核。"
+    ],
+    [
+      "泰麒",
+      "flowers65",
+      "出版社插画说明",
+      "泰麒向李斋赠花祝贺。旧编号 BOOK9P43-C021 所引 2014-03-14 校样照不作人物图，赠花图未与第43页配对。"
+    ],
+    [
+      "李斋",
+      "flowers65",
+      "出版社插画说明",
+      "泰麒向李斋赠花祝贺。旧编号 BOOK9P43-C023 所引 2014-03-14 校样照不作人物图，赠花图未与第43页配对。"
     ]
   ],
   "publication_variants": {
@@ -4189,7 +4214,6 @@
       "DVD012-C021": "beast",
       "BOOK1-C021": "student",
       "BOOK3P147-C021": "child",
-      "BOOK9P43-C021": "tai_before",
       "BOOK1V1991-C021": "cover_1991",
       "BOOK9-C021": "twilight_cover",
       "BOOK3-C021": "sea_cover",
@@ -4197,12 +4221,13 @@
       "TAI11-17-C021": "age11_17",
       "DVD022-C021": "dvd022",
       "BX2I-C021": "box2_inner",
-      "BOOK1P055-C021": "art_room"
+      "BOOK1P055-C021": "art_room",
+      "BOOK9FLOWER-C021": "tai_before"
     },
     "李斋": {
       "BOOK10V3-C023": "return",
-      "BOOK9P43-C023": "tai_before",
-      "BOOK9": "twilight_cover"
+      "BOOK9": "twilight_cover",
+      "BOOK9FLOWER-C023": "tai_before"
     },
     "珠晶": {
       "Z01": "ascent"
@@ -4232,7 +4257,8 @@
       "DVD002-C001": "dvd002",
       "DVD014-C001": "dvd014",
       "DVD021-C001": "dvd021",
-      "BOOK2R-C001": "moon_rat"
+      "BOOK2R-C001": "moon_rat",
+      "BOOKKUON-C001": "kuon_cover"
     },
     "乐俊": {
       "DVD008-C003": "dvd008",
@@ -4651,6 +4677,10 @@
     "en43name": [
       "第 43 集配音表",
       "https://www.mau2.com/anime/juunikokuki/casts?page=4"
+    ],
+    "flowers65": [
+      "新潮社《黄昏之岸》插画说明（2014-04-15）",
+      "https://www.shinchosha.co.jp/12kokuki/log/65.html"
     ]
   },
   "publication_panels": {
@@ -4683,7 +4713,11 @@
     "BOOK8P185-C103": "https://www.shinchosha.co.jp/12kokuki/img/log/20140117_2.png",
     "BOOK6P285-C107": "https://www.shinchosha.co.jp/12kokuki/img/log/20130718_2.png",
     "BOOK1P055-C021": "https://www.shinchosha.co.jp/12kokuki/img/log/20120615_2.png",
-    "BOOK1P055-C040": "https://www.shinchosha.co.jp/12kokuki/img/log/20120615_2.png"
+    "BOOK1P055-C040": "https://www.shinchosha.co.jp/12kokuki/img/log/20120615_2.png",
+    "BOOK3P147-C021": "https://www.shinchosha.co.jp/12kokuki/img/log/20121005_2.png",
+    "BOOK3P147-C002": "https://www.shinchosha.co.jp/12kokuki/img/log/20121005_2.png",
+    "BOOK9FLOWER-C021": "https://www.shinchosha.co.jp/12kokuki/img/log/20140415_2.png",
+    "BOOK9FLOWER-C023": "https://www.shinchosha.co.jp/12kokuki/img/log/20140415_2.png"
   },
   "knowledge_variants": {
     "泰麒": {
@@ -4692,7 +4726,8 @@
       "seaP14": "snow_novel",
       "seaP15": "snow_novel",
       "seaP16": "snow_novel",
-      "H19": "child"
+      "H19": "child",
+      "flowers65": "tai_before"
     },
     "砥尚": {
       "kasho185": "kasho185"
@@ -4782,6 +4817,9 @@
     },
     "乐俊": {
       "moon40": "genEi"
+    },
+    "李斋": {
+      "flowers65": "tai_before"
     }
   },
   "cast_namesakes": {

@@ -7,7 +7,7 @@
   ],
   "group": "戴国与蓬山",
   "role": "戴国将军",
-  "focus": "升山装、骑装与铠甲",
+  "focus": "升山装、骑装与铠甲，受花斜背另查",
   "variants": [
     {
       "id": "candidate",
@@ -32,7 +32,7 @@
     {
       "id": "tai_before",
       "title": "戴国 · 失踪前的幼年泰麒与李斋",
-      "note": "《黄昏之岸》第一章插画，按画面年龄隔离，勿作回戴寻王造型。",
+      "note": "李斋升任将军时赠花，未核页码。与蓬山和回戴寻王分查。",
       "frame_ids": []
     },
     {
@@ -173,14 +173,15 @@
       "variant": "return"
     },
     {
-      "id": "BOOK9P43-C023",
+      "id": "BOOK9FLOWER-C023",
       "work": "黄昏の岸 暁の天",
-      "type": "黑白插画局部",
-      "notes": "新潮文库43页，姬路展目145，《青阳之曲》85页。画右向左下方低头，束发、肩部甲片与纹饰可见，手搭剑柄，腿脚裁切。",
-      "source": "https://www.shinchosha.co.jp/12kokuki/log/63.html",
-      "image": "https://www.shinchosha.co.jp/12kokuki/img/log/20140314.png",
-      "status": "出版社公开局部，页码据目录，颜色待定",
-      "date": "2026-12-20",
+      "type": "黑白插画",
+      "notes": "李斋升任将军，泰麒赠花。画左斜背朝右，长发半束，宽袖抬起，腰带垂条落在身后，屈身低坐，衣摆铺地遮足。",
+      "source": "https://www.shinchosha.co.jp/12kokuki/log/65.html",
+      "image": "https://www.shinchosha.co.jp/12kokuki/img/log/20140415_1.png",
+      "status": "已核上下图，页码与颜色待核",
+      "date": "2026-12-29",
+      "image_bottom": "https://www.shinchosha.co.jp/12kokuki/img/log/20140415_2.png",
       "variant": "tai_before"
     },
     {
@@ -262,13 +263,24 @@
       "source": "TV 第19集 · Hulu 日本分集简介",
       "url": "https://www.hulu.jp/watch/60740293",
       "evidence": "tv_synopsis"
+    },
+    {
+      "subject": "C021",
+      "object": "C023",
+      "subject_name": "泰麒",
+      "object_name": "李斋",
+      "relation": "赠花祝贺李斋升任将军",
+      "period": "戴国失踪前。出版社说明泰麒尚不知将遭遇的灾祸，未说明李斋当时的知情范围。",
+      "source": "新潮社《黄昏之岸》插画说明（2014-04-15）",
+      "url": "https://www.shinchosha.co.jp/12kokuki/log/65.html",
+      "evidence": "publisher_commentary"
     }
   ],
   "candidate_episodes": [
     18,
     19
   ],
-  "artbook_pages": "66全身与背面 AG25b，67表情7态 AG25a（仅展目），白银卷3封面（青阳之曲 32），《黄昏の岸 暁の天》43页（出版局部），黄昏卷封（青阳之曲26，已核出版社图），白心《风之海》下25页（54）、《黄昏之岸》下177页（157），仅展目，白银卷三125页（青阳之曲101，展目177，仅目录），白银卷一215页（展目165，仅目录）",
+  "artbook_pages": "66全身与背面 AG25b，67表情7态 AG25a（仅展目），白银卷3封面（青阳之曲 32），《黄昏之岸》赠花图（页码待核），43页仅展目，黄昏卷封（青阳之曲26，已核出版社图），白心《风之海》下25页（54）、《黄昏之岸》下177页（157），仅展目，白银卷三125页（青阳之曲101，展目177，仅目录），白银卷一215页（展目165，仅目录）",
   "turnaround": "未核齐",
   "missing": "同装全身正侧背核验",
   "production_ready": false,
@@ -300,6 +312,13 @@
       "url": "https://en.wikipedia.org/wiki/List_of_Twelve_Kingdoms_episodes",
       "kind": "TV 第19集 · 洞外转述",
       "notes": "据二手梗概，白汕子在洞外告诉李斋，此前没有麒麟收服过饕餮。这里记录李斋听到的说法，不能推定她目睹洞内收服全过程。"
+    },
+    {
+      "source": "新潮社《黄昏之岸》插画说明（2014-04-15）",
+      "url": "https://www.shinchosha.co.jp/12kokuki/log/65.html",
+      "kind": "出版社插画说明",
+      "notes": "泰麒向李斋赠花祝贺。旧编号 BOOK9P43-C023 所引 2014-03-14 校样照不作人物图，赠花图未与第43页配对。",
+      "variant": "tai_before"
     }
   ]
 }

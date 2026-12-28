@@ -1,5 +1,11 @@
 # 人物定装与造型参考
 
+## 阳子花间持剑
+
+[![久远之庭封绘](https://www.shinchosha.co.jp/12kokuki/img/log/20140627.png)](https://www.shinchosha.co.jp/12kokuki/log/67.html)
+
+- [BOOKKUON-C001 中岛阳子](../characters/C001/) · 脸朝画左，身体斜侧站立。红发与浅色发带向右飘，白色宽袍有花枝纹，浅紫腰带，深红褐剑鞘斜向画右下，蓝绿色坠饰。裙摆遮脚，不能核鞋。 2014-06-27 新潮社公开封绘，独立查 kuon_cover，不计 TV 侧身全身。
+
 ## 风信扉绘中的莲花
 
 <a href="https://www.shinchosha.co.jp/12kokuki/log/51.html"><img src="https://www.shinchosha.co.jp/12kokuki/img/log/20130718_1.png" width="339" alt="丕緒の鳥（上）"><br><img src="https://www.shinchosha.co.jp/12kokuki/img/log/20130718_2.png" width="339" alt="丕緒の鳥（下）"></a>
@@ -391,21 +397,23 @@ U-NEXT · 2026-12-26 · 第 2 集补展开翼与校服侧坐。第 10 集和 AT1
 
 ## 幼年泰麒的两处出版插画
 
-同一张插画按人物分别标注。以下两张为新潮社公开的黑白局部，页码依展目配对，未见整页。未核同版彩色依据，颜色待定。
+新潮社每幅分上下两段发布，均已对照。黑白图颜色待定。
 
-[<img src="https://www.shinchosha.co.jp/12kokuki/img/log/20121005_1.png" width="300" alt="風の海 迷宮の岸">](https://www.shinchosha.co.jp/12kokuki/log/28.html)
+<a href="https://www.shinchosha.co.jp/12kokuki/log/28.html"><img src="https://www.shinchosha.co.jp/12kokuki/img/log/20121005_1.png" width="339" alt="風の海 迷宮の岸（上）"><br><img src="https://www.shinchosha.co.jp/12kokuki/img/log/20121005_2.png" width="339" alt="風の海 迷宮の岸（下）"></a>
 
-[《風の海 迷宮の岸》新潮文库147页，姬路展目52，《青阳之曲》52页](https://yamadakawaraban.ninja-web.net/event2025_12himeji_Episode_Novel_TwelveKingdoms_Illustration.pdf#page=2)
+[《风之海》展目52](https://yamadakawaraban.ninja-web.net/event2025_12himeji_Episode_Novel_TwelveKingdoms_Illustration.pdf#page=2)对应新潮147页、《青阳之曲》52页。坐姿左右以读者视角为准。
 
-- [BOOK3P147-C021 泰麒](../characters/C021/) · 画左面向右，低头坐在高处，宽袖垂下，双足赤裸悬空，脚趾可辨。非含鞋站姿。
-- [BOOK3P147-C002 景麒](../characters/C002/) · 画右长发垂落，向左下方俯视，手臂交叠，袍褶可见，脚在画外。
+- [BOOK3P147-C021 泰麒](../characters/C021/) · 画右，长直深发，垂眼低头坐在草间，宽袖覆膝，足尖从衣摆下露出，草叶与衣褶遮挡足部。
+- [BOOK3P147-C002 景麒](../characters/C002/) · 画左，浅色长发沿肩背下垂，向画左下方看，深色宽袍，屈腿坐姿，下摆可见裸足，非站姿。
 
-[<img src="https://www.shinchosha.co.jp/12kokuki/img/log/20140314.png" width="300" alt="黄昏の岸 暁の天">](https://www.shinchosha.co.jp/12kokuki/log/63.html)
+<a href="https://www.shinchosha.co.jp/12kokuki/log/65.html"><img src="https://www.shinchosha.co.jp/12kokuki/img/log/20140415_1.png" width="339" alt="黄昏の岸 暁の天（上）"><br><img src="https://www.shinchosha.co.jp/12kokuki/img/log/20140415_2.png" width="339" alt="黄昏の岸 暁の天（下）"></a>
 
-[《黄昏の岸 暁の天》新潮文库43页，姬路展目145，《青阳之曲》85页](https://yamadakawaraban.ninja-web.net/event2025_12himeji_Episode_Novel_TwelveKingdoms_Illustration.pdf#page=4)
+[新潮社 2014-04-15](https://www.shinchosha.co.jp/12kokuki/log/65.html)说明泰麒赠花祝贺李斋升任将军。此时泰麒尚不知日后的灾祸。画面不能证明李斋当时知道什么。
 
-- [BOOK9P43-C021 泰麒](../characters/C021/) · 画左朝右上方仰视，短发、交领，张口抬手，腰以下及脚裁切。
-- [BOOK9P43-C023 李斋](../characters/C023/) · 画右向左下方低头，束发、肩部甲片与纹饰可见，手搭剑柄，腿脚裁切。
+- [BOOK9FLOWER-C021 泰麒](../characters/C021/) · 画右，深色长发，低头向左捧花，花束遮住胸腹，深色外层带浅边，浅色下摆旁露出鞋尖。略俯视，双鞋不完整。
+- [BOOK9FLOWER-C023 李斋](../characters/C023/) · 画左斜背朝右，长发半束，宽袖抬起，腰带垂条落在身后，屈身低坐，衣摆铺地遮足。
+
+**旧编号更正**　BOOK9P43-C021、BOOK9P43-C023 原引[2014-03-14 校样照片](https://www.shinchosha.co.jp/12kokuki/log/63.html)，撤下两条人物图注，旧号停用。[展目145](https://yamadakawaraban.ninja-web.net/event2025_12himeji_Episode_Novel_TwelveKingdoms_Illustration.pdf#page=4)列新潮43页、《青阳之曲》85页的泰麒与李斋，未核原页，不将页码移给赠花图。
 
 ## 风之万里封面与插画
 
