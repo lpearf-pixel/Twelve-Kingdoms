@@ -10,12 +10,12 @@
   ],
   "group": "雁国",
   "role": "与六太相识的少年",
-  "focus": "幼年、青年（第42集浅蓝衣与第45集回述配图分查）与犬狼真君分开（第19集兜帽近景）",
+  "focus": "幼年、青年（第42集浅蓝衣与第45集回述配图分查）与犬狼真君分开（第19集兜帽近景），第42集幼年正面查右肩结",
   "variants": [
     {
       "id": "child",
       "title": "幼年",
-      "note": "TV41-23 看肩结侧面，DA41-C035 看额颊擦痕与颈前布结。两图的光照不同。",
+      "note": "TV41-23 看肩结侧面，DA41-C035 看额颊擦痕与颈前布结。两图的光照不同。FD42-C035 可核幼年正面右肩布结与额颊擦痕，勿与 HU42 青年浅蓝衣混用。",
       "frame_ids": [
         "TV41-23"
       ]
@@ -510,6 +510,35 @@
       "size": [
         408,
         583
+      ],
+      "supplemental_view": false
+    },
+    {
+      "id": "FD42-C035",
+      "episode": 42,
+      "time": null,
+      "source": "https://bangumi.org/seasons/37904",
+      "image": "https://i.fod.fujitv.co.jp/img/program/5550/episode/5550110042_a2d03f96922cc45f16a0381b7e7cd826b.jpg?lt=Thu%2C+10+Aug+2023+09%3A25%3A03+GMT",
+      "sha256": "63855796fefca29e95f83bbc720b87b018246f30e37e4349867c862c4d0d6a5b",
+      "view": "正面仰望",
+      "variant": "child",
+      "notes": "正面仰望。短黑发贴颊，额前一绺垂到眉间，额头、鼻梁、两颊和下巴可见擦痕。眼睛上抬，嘴微张。灰褐披布在本人右肩（画左）打结，结上方布环外翻，内层深灰领横过胸前。胸下与鞋出画。",
+      "status": "已验图，时间码待核",
+      "date": "2026-12-28",
+      "feet_visible": false,
+      "full_body": false,
+      "preview_sample": {
+        "part": "披布结",
+        "xy": [
+          358,
+          453
+        ],
+        "hex": "#A49D93"
+      },
+      "provider": "FOD",
+      "size": [
+        1000,
+        563
       ],
       "supplemental_view": false
     }

@@ -14,7 +14,7 @@
   ],
   "group": "庆国及庆国相关人物",
   "role": "景王，蓬莱出身",
-  "focus": "校服、行旅装、朝服分开，教室迈步核双鞋遮挡，第41集查行旅腰结，第1集回望查校服领结",
+  "focus": "校服、行旅装、朝服分开，教室迈步核双鞋遮挡，第41集查行旅腰结，第1集回望查校服领结，第7集查行旅斜襟，第10集查发束",
   "variants": [
     {
       "id": "school",
@@ -2659,6 +2659,64 @@
         563
       ],
       "supplemental_view": false
+    },
+    {
+      "id": "FD07-C001",
+      "episode": 7,
+      "time": null,
+      "source": "https://bangumi.org/seasons/37904?order=DESC&page=2",
+      "image": "https://i.fod.fujitv.co.jp/img/program/5550/episode/5550110007_a2d03123351fc5305779ca196699b874f.jpg?lt=Thu%2C+10+Aug+2023+09%3A25%3A02+GMT",
+      "sha256": "a8538baaf0ee42ff56b9ed3165c51c2dd68d6a3b1dce4e9604fd2376fcd61fd4",
+      "view": "仰视近正面",
+      "variant": "journey",
+      "notes": "仰视近正面。深色高领在颈前交叠，斜襟线往画左腋下延伸，画右肩前有大片暗影。眉心上提，眼眶下缘有亮点。腰下和鞋出画，仰拍不补平视侧背。仅补 DA07 视野。",
+      "status": "已验图，时间码待核",
+      "date": "2026-12-28",
+      "feet_visible": false,
+      "full_body": false,
+      "preview_sample": {
+        "part": "灰紫衣身",
+        "xy": [
+          539,
+          407
+        ],
+        "hex": "#6B6768"
+      },
+      "provider": "FOD",
+      "size": [
+        1000,
+        563
+      ],
+      "supplemental_view": true
+    },
+    {
+      "id": "FD10-C001",
+      "episode": 10,
+      "time": null,
+      "source": "https://bangumi.org/seasons/37904?order=DESC&page=2",
+      "image": "https://i.fod.fujitv.co.jp/img/program/5550/episode/5550110010_a2d03a20b00fd34294ed60fbab926972c.jpg?lt=Thu%2C+10+Aug+2023+09%3A25%3A02+GMT",
+      "sha256": "e019fa538b03e45c7ff460efa29f94b637fb841346ec05d9946bd5bd402f4b0a",
+      "view": "右向侧脸",
+      "variant": "wind10",
+      "notes": "右向侧脸。右后低头，高束处有数道深色横带，一绺红发从耳前垂至胸口。肩后斜露缠布剑柄，肩胸被乐俊遮挡，腰以下与鞋出画。仅补 DA10 视野。",
+      "status": "已验图，时间码待核",
+      "date": "2026-12-28",
+      "feet_visible": false,
+      "full_body": false,
+      "preview_sample": {
+        "part": "束发亮面",
+        "xy": [
+          504,
+          42
+        ],
+        "hex": "#90564B"
+      },
+      "provider": "FOD",
+      "size": [
+        1000,
+        563
+      ],
+      "supplemental_view": true
     }
   ],
   "design_references": [

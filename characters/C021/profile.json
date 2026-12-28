@@ -11,7 +11,7 @@
   ],
   "group": "戴国与蓬山",
   "role": "戴国麒麟",
-  "focus": "蓬莱雪庭分小说与 TV，另分蓬莱学生、蓬山幼年（第21集微笑）、回戴和麒麟形态，第16集足部受遮",
+  "focus": "蓬莱雪庭分小说与 TV，另分蓬莱学生、蓬山幼年（第21集微笑）、回戴和麒麟形态，第16集足部受遮，第18集查背面裤脚与鞋跟",
   "variants": [
     {
       "id": "child",
@@ -1207,6 +1207,35 @@
         563
       ],
       "supplemental_view": false
+    },
+    {
+      "id": "FD18-C021",
+      "episode": 18,
+      "time": null,
+      "source": "https://bangumi.org/seasons/37904",
+      "image": "https://i.fod.fujitv.co.jp/img/program/5550/episode/5550110018_a2d03af8c8afddffc6bb95e80270a311a.jpg?lt=Thu%2C+10+Aug+2023+09%3A25%3A02+GMT",
+      "sha256": "9a3a5db11fc06fccfa0042b1ed11d9d51d20f88141e5c35581ef7b1a4a22d210",
+      "view": "远景背面站姿",
+      "variant": "child",
+      "notes": "远景背面站姿。风把黑发和浅色褶摆吹向画左。深色外衣下缘有两道浅线，深裤在踝上堆褶，画左鞋尖向外，另一脚露后跟。双鞋入画但人物小，无法核鞋面纹样。仅补 DA18 视野。",
+      "status": "已验图，时间码待核",
+      "date": "2026-12-28",
+      "feet_visible": true,
+      "full_body": true,
+      "preview_sample": {
+        "part": "外衣背部",
+        "xy": [
+          685,
+          268
+        ],
+        "hex": "#4E5356"
+      },
+      "provider": "FOD",
+      "size": [
+        1000,
+        563
+      ],
+      "supplemental_view": true
     }
   ],
   "design_references": [
