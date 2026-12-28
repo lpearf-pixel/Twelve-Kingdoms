@@ -1,5 +1,12 @@
 # 造型确认记录
 
+## 蓬山画左女仙
+
+[<img src="https://m.media-amazon.com/images/S/pv-target-images/6746640f89d0ff24add003b6d19fde0be417b8b11f6564f0b41ea592afa5e7e3._BR-6_AC_SX720_FMjpg_.jpg)
+【turn826930933view0】" width="320" alt="PV15 画左女仙"/>](https://www.primevideo.com/-/zh_TW/detail/0MA4SZJMYA9Y9HUXZ04KL9W7XU)
+
+PV15-L · [Prime Video 第 15 集](https://www.primevideo.com/-/zh_TW/detail/0MA4SZJMYA9Y9HUXZ04KL9W7XU)。画左棕发束成横环，蓝灰交领。与下方 R026 的发色和衣领相似，但只见一侧发环，未核对称呼和口型。暂不归入祯卫或其他女仙。画右的碧霞玄君单列 PV15-C027。
+
 ## 元州篇两幅未归人配图
 
 2026-12-29 核看 [FOD 分集目录](https://bangumi.org/seasons/37904)。均无时间码，暂不计入人物档案或色卡。与 HU43 分开核对。
@@ -132,7 +139,7 @@ R056B · [RENOTE 图注](https://renote.net/articles/9630/page/2) · 暗红背�
 
 图号与档案 | 原站配图 | 可见范围 | 疑点
 ---|---|---|---
-[R026 祯卫](../characters/C026/) | [<img src="https://renote.net/files/blobs/proxy/eyJfcmFpbHMiOnsiZGF0YSI6MTAxMzcyLCJwdXIiOiJibG9iX2lkIn19--fa5ad434af67271a8b03a369509d7cd7ced3314a/Teitei.png" width="150" alt="祯卫候选图">](https://renote.net/articles/9630/page/16) [RENOTE](https://renote.net/articles/9630/page/16) | 面向画右的斜侧胸像，黑发高髻、金色发饰、浅黄外衣与粉色领缘。髻顶及脚裁切。 | 条目署禎衛，待与原案70a核对髻形及其他女仙的区别。
+[R026 祯卫](../characters/C026/) | [<img src="https://renote.net/files/blobs/proxy/eyJfcmFpbHMiOnsiZGF0YSI6MTAxMzcyLCJwdXIiOiJibG9iX2lkIn19--fa5ad434af67271a8b03a369509d7cd7ced3314a/Teitei.png" width="150" alt="祯卫候选图">](https://renote.net/articles/9630/page/16) [RENOTE](https://renote.net/articles/9630/page/16) | 2026-12-29 回读为近正面胸像，棕红发在两侧束成环，蓝灰交领叠在浅青衣上。发环边缘与下身出画。旧注与当前返回图不符。 | 条目署禎衛，待与原案70a核对髻形及其他女仙的区别。
 [R054 中岛正志](../characters/C054/) | [<img src="https://renote.net/files/blobs/proxy/eyJfcmFpbHMiOnsiZGF0YSI6MTA3ODIyLCJwdXIiOiJibG9iX2lkIn19--8107b9298528418f991a1ae18d1efa74748d312e/Youko_27s_father.png" width="150" alt="中岛正志候选图">](https://renote.net/articles/9630/page/17) [RENOTE](https://renote.net/articles/9630/page/17) | 朝画右的斜侧胸像，短发、方框眼镜、白衬衣、蓝领带。裁脚。 | 原图无场次署名。仅凭衬衣和领带无法认定外出场景。
 [R055 中岛律子](../characters/C055/) | [<img src="https://renote.net/files/blobs/proxy/eyJfcmFpbHMiOnsiZGF0YSI6MTA3ODIxLCJwdXIiOiJibG9iX2lkIn19--a229c00da142bd4e3093a733e326e0eb4de3d7bb/Ritsuko_nakajima.png" width="150" alt="中岛律子候选图">](https://renote.net/articles/9630/page/17) [RENOTE](https://renote.net/articles/9630/page/17) | 近正面略偏画左，棕发后束、浅紫衣、双手交握于胸前。裁脚。 | 整理页列紗ゆり，分集配音表列さとうあい。须独立核对画面身份，不能据此更改声优。
 

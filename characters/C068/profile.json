@@ -7,19 +7,38 @@
   ],
   "group": "其他国家与使令",
   "role": "景麒的使令，种类为宾满（二手索引）",
-  "focus": "单体轮廓与附身表现分开",
-  "variants": [],
+  "focus": "单体轮廓与附身表现分开，第12集查水状外显，另找面部成形与脱离后的轮廓",
+  "variants": [
+    {
+      "id": "water12",
+      "title": "TV 第12集 · 水状外显",
+      "note": "只见水状轮廓与阳子相连。面部、稳定单体及附身后的宿主另查。",
+      "frame_ids": []
+    }
+  ],
   "frames": [],
   "colors": [],
   "publications": [],
-  "relations": [],
+  "relations": [
+    {
+      "subject": "C068",
+      "object": "C001",
+      "subject_name": "冗祐",
+      "object_name": "中岛阳子",
+      "relation": "在阳子自疑时劝她接受王位",
+      "period": "TV 第12集，阳子听到冗祐开口后，尚未据此作出答复",
+      "source": "TV 第12集 · 英文字幕转录，待对日语原声",
+      "url": "https://subtitlecat.com/subs/1691/The%20Twelve%20Kingdoms%20-%2012.html",
+      "evidence": "tv_dialogue_secondary"
+    }
+  ],
   "candidate_episodes": [
     12,
     13
   ],
   "artbook_pages": "",
   "turnaround": "未核齐",
-  "missing": "首张可辨认正片图",
+  "missing": "首张带时间码正片图、水状轮廓至独立形态的连续变化",
   "production_ready": false,
   "review_candidates": [
     {
@@ -36,6 +55,46 @@
       "variant": null,
       "episode": null,
       "time": null
+    }
+  ],
+  "episode_images": [
+    {
+      "id": "PV12-C068",
+      "episode": 12,
+      "time": null,
+      "source": "https://www.primevideo.com/-/zh_TW/detail/0MA4SZJMYA9Y9HUXZ04KL9W7XU",
+      "image": "https://m.media-amazon.com/images/S/pv-target-images/86ab3b637083297309384398f32088870451b7299cbb2c36e5485aad210369f5._BR-6_AC_SX720_FMjpg_.jpg)\n【turn227247131view0】",
+      "sha256": "ffcad29148eacd0f3ec431887d354d8fa1767fcd04244330a1404e46624b8edb",
+      "view": "水状外显",
+      "variant": "water12",
+      "notes": "水状外显。画左浅蓝灰色水状轮廓自地面向上旋起，细流连到阳子胸前，底部水面入画。未见可辨五官或四肢，鞋履不适用。只记这一瞬，单帧不能判断流向。",
+      "status": "已验图，时间码待核",
+      "date": "2026-12-29",
+      "feet_visible": false,
+      "full_body": false,
+      "preview_sample": {
+        "part": "水纹暗面",
+        "xy": [
+          264,
+          267
+        ],
+        "hex": "#7D8AAA"
+      },
+      "provider": "Prime Video",
+      "size": [
+        720,
+        405
+      ],
+      "supplemental_view": false
+    }
+  ],
+  "knowledge_notes": [
+    {
+      "source": "TV 第12集 · 英文字幕转录，待对日语原声",
+      "url": "https://subtitlecat.com/subs/1691/The%20Twelve%20Kingdoms%20-%2012.html",
+      "kind": "TV 字幕转录",
+      "notes": "冗祐自述见证了阳子的经历，并据此劝她受位。不能由此推论他了解所有人的想法。",
+      "variant": "water12"
     }
   ]
 }

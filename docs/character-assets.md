@@ -1,5 +1,7 @@
 # 人物模型资产总览
 
+[冗祐的水状轮廓与玉叶的侧面](episode-images.md#冗祐的水状轮廓与玉叶的侧面) · 两人首张分集配图，另补阳子行旅坐姿、肩带与乐俊合爪。三张图均无时间码。
+
 [蓬山衣饰与明郭骑乘甲装](episode-images.md#蓬山衣饰与明郭骑乘甲装) · 第 19、20、28、39 集四幅同构图补七条人物标注与配图取色，含浅野额带、六太串珠和阳子护腕。正片截图及色卡计数不变。
 
 ## 同场衣层与遮挡
@@ -403,7 +405,7 @@ Tubi 第 18 集 11:45，画左白汕子与画右蓉可低头，泰麒在前景�
 |---|---|
 |[![第 17 集](https://is1-ssl.mzstatic.com/image/thumb/Q3dpNC2kSZvbMBAdMrsQkw/340x261KF.TVALC02.webp?color=969085&style=l)](https://tv.apple.com/jp/episode/%E9%A2%A8%E3%81%AE%E6%B5%B7-%E8%BF%B7%E5%AE%AE%E3%81%AE%E5%B2%B8--%E4%B8%89%E7%AB%A0/umc.cmc.4anx44yz8pwp8nf2jbanzoq4o?showId=umc.cmc.2dietkwrdddpedk32ar757bd5)|[![第 18 集](https://is1-ssl.mzstatic.com/image/thumb/jninUW9UaKRoaRLxAgwcIA/340x261KF.TVALC02.webp?color=356B52&style=l)](https://tv.apple.com/jp/episode/%E9%A2%A8%E3%81%AE%E6%B5%B7-%E8%BF%B7%E5%AE%AE%E3%81%AE%E5%B2%B8--%E5%9B%9B%E7%AB%A0/umc.cmc.5khuhsnm2tvtc7fkvay8asqjp?showId=umc.cmc.2dietkwrdddpedk32ar757bd5)|
 
-[蓬山衣领与腰带](episode-images.md#蓬山衣领与腰带) · [六太在蓬莱的幼年人形](episode-images.md#六太在蓬莱的幼年人形) · [元州额链与翻领](episode-images.md#元州额链与翻领) · [更夜与天犬的回述配图](episode-images.md#更夜与天犬的回述配图) · [虎啸与夕晖同框](episode-images.md#虎啸与夕晖同框) · [祥琼的鬓发与披巾](episode-images.md#祥琼的鬓发与披巾) · [按阶段查找局部画面](episode-images.md#按阶段查找局部画面) · [教室内的鞋与发梢](episode-images.md#教室内的鞋与发梢) · [120 张独立分集配图，涉及 30 人、199 条人物标注（含 25 张补充视野的 41 条标注）](episode-images.md)。外链配图单列，不计作带时间码截图或三视图验收。
+[蓬山衣领与腰带](episode-images.md#蓬山衣领与腰带) · [六太在蓬莱的幼年人形](episode-images.md#六太在蓬莱的幼年人形) · [元州额链与翻领](episode-images.md#元州额链与翻领) · [更夜与天犬的回述配图](episode-images.md#更夜与天犬的回述配图) · [虎啸与夕晖同框](episode-images.md#虎啸与夕晖同框) · [祥琼的鬓发与披巾](episode-images.md#祥琼的鬓发与披巾) · [按阶段查找局部画面](episode-images.md#按阶段查找局部画面) · [教室内的鞋与发梢](episode-images.md#教室内的鞋与发梢) · [123 张独立分集配图，涉及 32 人、204 条人物标注（含 25 张补充视野的 41 条标注）](episode-images.md)。外链配图单列，不计作带时间码截图或三视图验收。
 
 [逐镜看图](stills.md) · [按人物筛选](../data/character-assets.csv) · [取色坐标](../data/character-colors.csv) · [画集查页](model-sheets.md)
 
@@ -553,7 +555,7 @@ Tubi 第 18 集 11:45，画左白汕子与画右蓉可低头，泰麒在前景�
 |[**白汕子**](stills.md#白汕子)<br>[![白汕子](../assets/stills/ep18/04-04.jpg)](stills.md#白汕子)<br>18 集 04:04|白发、露齿表情、兽身、四足与尾部<br>白发分束，棕底褐斑。前景白兽另计。|白心《风之海》上 103 页（展目 51）与新潮版 55 页（展目 49），仅目录<br>第16集配图见四爪与尾尖，仍缺无遮挡四肢与完整正侧背|
 |[**蓉可**](stills.md#蓉可)<br>[![蓉可](../assets/stills/ep18/11-45.jpg)](stills.md#蓉可)<br>18 集 11:45|双环髻、花饰与披帛<br>画右低头，眉心抬起，眼望左下，双唇微张。齐刘海下两鬓各有一朵粉花，长鬓垂在青绿外领前，内领浅灰。手指露在胸前白袖缘旁，发髻上缘与腰腿出画。|白心《风之海》下25页（仅展目）<br>待补同装全身正侧背核验|
 |[**祯卫**](stills.md#祯卫)<br>待截图|发髻、衣领与袖型<br>优先查[第 17 集女仙赶到](stills.md#祯卫)，另查第 11、15、16 集|70a 全身与背面、70b 表情6态（姬路242、243，仅展目）<br>待补首张可辨认正片图|
-|[**玉叶**](stills.md#玉叶)<br>待截图|碧霞玄君的冠饰与礼服<br>第 15、17、18、20、21 集|71a全身与背面 AG25c，71b表情4态 AG25d（姬路252、247，仅展目），白心《黄昏之岸》下177页（仅展目）<br>[新潮文库《风之海 迷宫之岸》55页，展目49与泰麒、白汕子同图](https://yamadakawaraban.ninja-web.net/event2025_12himeji_Episode_Novel_TwelveKingdoms_Illustration.pdf#page=2)，仅目录<br>待补首张可辨认正片图|
+|[**玉叶**](stills.md#玉叶)<br>待截图<br>[PV15-C027 分集图](episode-images.md#冗祐的水状轮廓与玉叶的侧面)|碧霞玄君的冠饰与礼服<br>第 15、17、18、20、21 集|71a全身与背面 AG25c，71b表情4态 AG25d（姬路252、247，仅展目），白心《黄昏之岸》下177页（仅展目）<br>[新潮文库《风之海 迷宫之岸》55页，展目49与泰麒、白汕子同图](https://yamadakawaraban.ninja-web.net/event2025_12himeji_Episode_Novel_TwelveKingdoms_Illustration.pdf#page=2)，仅目录<br>待补首张可辨认正片图|
 |[**傲滥**](stills.md#傲滥)<br>[正片](../assets/stills/ep19/11-01.jpg)|兽身轮廓<br>第 19 集 11:01，待查完整兽身|[《青阳之曲》6、7、53 页查页](stills.md#傲滥)<br>泰麒与饕餮对峙时，暗处可辨一对大红眼。两眼上部暗红，下缘亮红，瞳孔旁各有白色高光。外围散布蓝绿、棕黄等小光点，未见与兽身相连的轮廓，不能判作额外眼睛。头部外缘、躯干、四足及尾均不可辨。|
 |[**阿选**](stills.md#阿选)<br>[![阿选](https://www.shinchosha.co.jp/12kokuki/img/common/book/124065/pc_book.png)](https://www.shinchosha.co.jp/12kokuki/series/10.html)|出版卷封，肩部可见，鞋未入画|白银卷四<br>待补军装全身与侧背|
 |[**醐孙**](stills.md#醐孙)<br>待截图|锁链与同行者分辨|第 16 至 18 集待核<br>[讲谈社白心版《风之海 迷宫之岸》上卷103页，展目51与泰麒、白汕子同图](https://yamadakawaraban.ninja-web.net/event2025_12himeji_Episode_Novel_TwelveKingdoms_Illustration.pdf#page=2)，仅目录|
@@ -624,7 +626,7 @@ Tubi 第 18 集 11:45，画左白汕子与画右蓉可低头，泰麒在前景�
 |[**卖糖玉叶**](stills.md#卖糖玉叶)<br>[R065 待核](../characters/C065/#待核图片)|发饰、衣袖与糖艺道具<br>第 3、5、7、8、27、28 集|59（AG21a，姬路208），母女共四态，未验图|
 |[**微真**](stills.md#微真)<br>[R066 待核](../characters/C066/#待核图片)|发髻、衣领与母女同框<br>第 5、7、8、27、28 集|59（AG21a，姬路208），母女共四态，未验图|
 |[**黄铁**](stills.md#黄铁)<br>[R067 待核](../characters/C067/#待核图片)|头巾、侧脸与旅装|第 7、8、28 集待核|
-|[**冗祐**](stills.md#冗祐)<br>待截图|单体与附身分开|第 12、13 集待核|
+|[**冗祐**](stills.md#冗祐)<br>待截图<br>[PV12-C068 分集图](episode-images.md#冗祐的水状轮廓与玉叶的侧面)|单体与附身分开|第 12、13 集待核|
 |[**尹洒**](stills.md#尹洒)<br>待截图|翼端、尾部、四肢与足爪<br>第 10、12 集|首张可辨认正片图待补|
 |[**沍姆**](stills.md#沍姆)<br>待截图|分查祥琼入住与身份暴露后的头巾、发髻及里家衣着<br>第24、25、26集|首张可辨认正片图待补|
 |[**砥尚**](stills.md#砥尚)<br>先查出版资料|王服、冠饰与站姿|[《华胥》扉绘](portraits.md#采麟与华胥扉绘) · 仅列名，位置与色彩待核|

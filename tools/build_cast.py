@@ -55,6 +55,7 @@ sources['D40'] = ('TV 第40集 · d动画商城剧情简介', 'https://animestor
 for number in (39,43):
     sources[f'D{number}'] = (f'TV 第{number}集 · d动画商城剧情简介',
         f'https://animestore.docomo.ne.jp/animestore/ci_pc?workId=11296&partId=11296{number:03}')
+sources.update(data.get('tv_dialogue_sources', {}))
 sources.update(data.get('tv_sources', {}))
 sources.update(data.get('credit_sources', {}))
 edges = []
@@ -62,7 +63,7 @@ for a, b, label, period, key in data['edges']:
     title, url = sources[key]
     edges.append(dict(subject=ids[a], object=ids[b], subject_name=a, object_name=b,
                       relation=label, period=period, source=title, url=url,
-                      evidence='tv_synopsis' if key in data.get('tv_sources', {}) else {'windLower12':'novel_text','windLower16':'novel_text','tonan13':'novel_text','bird13':'novel_text','kokeiText':'novel_excerpt_secondary','flowers65':'publisher_commentary','kasho185':'publisher_commentary','D39':'tv_synopsis','D43':'tv_synopsis','D40':'tv_synopsis','T03':'tv_preview','KEI94':'provisional','EN7':'provisional','EN8':'provisional','HOU11':'provisional','KOU9':'provisional','K23':'provisional','R':'provisional','TV':'tv','F41':'tv','F01':'tv','CV15':'cast_credit','kizan135':'catalog','tonan114':'catalog','wind47':'catalog','silver177':'catalog','silver_tai':'catalog','AG13':'catalog','AG59':'catalog'}.get(key,'publisher_synopsis')))
+                      evidence='tv_dialogue_secondary' if key in data.get('tv_dialogue_sources', {}) else 'tv_synopsis' if key in data.get('tv_sources', {}) else {'windLower12':'novel_text','windLower16':'novel_text','tonan13':'novel_text','bird13':'novel_text','kokeiText':'novel_excerpt_secondary','flowers65':'publisher_commentary','kasho185':'publisher_commentary','D39':'tv_synopsis','D43':'tv_synopsis','D40':'tv_synopsis','T03':'tv_preview','KEI94':'provisional','EN7':'provisional','EN8':'provisional','HOU11':'provisional','KOU9':'provisional','K23':'provisional','R':'provisional','TV':'tv','F41':'tv','F01':'tv','CV15':'cast_credit','kizan135':'catalog','tonan114':'catalog','wind47':'catalog','silver177':'catalog','silver_tai':'catalog','AG13':'catalog','AG59':'catalog'}.get(key,'publisher_synopsis')))
 save(out / 'relations.json', edges)
 colors = read('character-colors') + data['extra_colors']
 sample_points = {}
@@ -119,7 +120,7 @@ seen = set()
 for key, ep, cid, view, phase, digest, part, x, y, rgb, feet, body, supplement in read('episode-images'):
     _, who, _, _, notes, source, image, status, date = external[key]
     prefix = key[:2]
-    assert prefix in ('EP', 'DA', 'UN', 'AT', 'HU', 'BC', 'FD')
+    assert prefix in ('EP', 'DA', 'UN', 'AT', 'HU', 'BC', 'FD', 'PV')
     assert key == f'{prefix}{int(ep):02}-{cid}' and ids[who] == cid and key not in seen
     assert not phase or phase in {v[0] for v in data['variants'][who]}
     seen.add(key)
@@ -140,6 +141,9 @@ for key, ep, cid, view, phase, digest, part, x, y, rgb, feet, body, supplement i
             supplemental_view=(supplement == '1'))
     elif prefix == 'BC':
         previews[cid][-1].update(provider='Bandai Channel', size=[960,540],
+            supplemental_view=(supplement == '1'))
+    elif prefix == 'PV':
+        previews[cid][-1].update(provider='Prime Video', size=[720,405],
             supplemental_view=(supplement == '1'))
     elif prefix == 'FD':
         previews[cid][-1].update(provider='FOD', size=[1000,563],

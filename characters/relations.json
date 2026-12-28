@@ -1,5 +1,16 @@
 [
   {
+    "subject": "C068",
+    "object": "C001",
+    "subject_name": "冗祐",
+    "object_name": "中岛阳子",
+    "relation": "在阳子自疑时劝她接受王位",
+    "period": "TV 第12集，阳子听到冗祐开口后，尚未据此作出答复",
+    "source": "TV 第12集 · 英文字幕转录，待对日语原声",
+    "url": "https://subtitlecat.com/subs/1691/The%20Twelve%20Kingdoms%20-%2012.html",
+    "evidence": "tv_dialogue_secondary"
+  },
+  {
     "subject": "C002",
     "object": "C001",
     "subject_name": "景麒",

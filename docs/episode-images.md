@@ -1,5 +1,22 @@
 # 分集彩色参考
 
+## 冗祐的水状轮廓与玉叶的侧面
+
+2026-12-29 核看 [Prime Video 分集页](https://www.primevideo.com/-/zh_TW/detail/0MA4SZJMYA9Y9HUXZ04KL9W7XU)。三张彩色配图，五条人物标注。时间码待核。取色按返回的 720×405 PNG，左上角为原点，取 5×5 像素各通道中位数，保留夜景与室内光偏色。
+
+|分集配图|分人标注与环境色|
+|---|---|
+|[![第 12 集](https://m.media-amazon.com/images/S/pv-target-images/86ab3b637083297309384398f32088870451b7299cbb2c36e5485aad210369f5._BR-6_AC_SX720_FMjpg_.jpg)
+【turn227247131view0】)](https://www.primevideo.com/-/zh_TW/detail/0MA4SZJMYA9Y9HUXZ04KL9W7XU)|[冗祐](../characters/C068/) · PV12-C068 · `water12` · 水状外显。画左浅蓝灰色水状轮廓自地面向上旋起，细流连到阳子胸前，底部水面入画。未见可辨五官或四肢，鞋履不适用。只记这一瞬，单帧不能判断流向。水纹暗面 (264, 267) `#7D8AAA`<br><br>[中岛阳子](../characters/C001/) · PV12-C001 · `journey` · 坐姿斜正面。画右后仰，双手分置身侧，灰紫上衣下露出浅色腰片，裤腿在身前折叠。画右露一段脚踝与深色鞋，另一足被遮，不能补站姿。上衣明面 (549, 246) `#58575F`|
+|[![第 14 集](https://m.media-amazon.com/images/S/pv-target-images/ae28f46de26a87d8261d8c2b1ddf0296d1d05d7fd6279271f821116381822156._BR-6_AC_SX720_FMjpg_.jpg)
+【turn668131798view0】)](https://www.primevideo.com/-/zh_TW/detail/0MA4SZJMYA9Y9HUXZ04KL9W7XU)|[中岛阳子](../characters/C001/) · PV14-C001 · `journey` · 俯拍斜正面。画左闭眼微笑，手握肩带，布包长物沿画左肩后斜向腰侧。浅色腰片在结下呈放射状褶，桌边挡住小腿和双鞋。腰片亮褶 (262, 307) `#9A9987`<br><br>[乐俊](../characters/C003/) · PV14-C003 · `rat` · 鼠形左向斜面。画右仰头，双爪在颈下相合，橙色颈巾与浅色颊毛相接。笼顶挡住胸腹，尾巴向画右伸出，尾尖、后足不全。颊毛 (487, 167) `#DEC195`|
+|[![第 15 集](https://m.media-amazon.com/images/S/pv-target-images/6746640f89d0ff24add003b6d19fde0be417b8b11f6564f0b41ea592afa5e7e3._BR-6_AC_SX720_FMjpg_.jpg)
+【turn826930933view0】)](https://www.primevideo.com/-/zh_TW/detail/0MA4SZJMYA9Y9HUXZ04KL9W7XU)|[玉叶](../characters/C027/) · PV15-C027 · `hou15` · 左向侧面。画右，深紫发在耳后卷成环，金色翼状发饰旁有粉花，绿圆坠垂至颌侧。白立领有两枚金色花扣，浅青衣襟上可见粉色花纹。头饰近上缘，胸以下和鞋出画。浅青衣身 (550, 314) `#9DD1C5`|
+
+第 12 集画面只证明水状轮廓与阳子相连。结合[英文字幕转录](https://subtitlecat.com/subs/1691/The%20Twelve%20Kingdoms%20-%2012.html)中阳子呼名、冗祐回应与[分集叙述](https://en.wikipedia.org/wiki/List_of_Twelve_Kingdoms_episodes)定位人物。劝阳子受位的方向来自对白，未逐帧对时。第 14 集的俯拍不能补行旅装平视侧背。
+
+第 15 集按蓬山场景、[碧霞玄君条目](https://renote.net/articles/9630/page/16)的紫发环、金饰、圆坠和立领组合核对。仅收画右玉叶。画左人物[另待核](design-review.md#蓬山画左女仙)。第三方图 R027、R068 仍待审。
+
 ## 蓬山衣饰与明郭骑乘甲装
 
 2026-12-29 对照 [FOD 分集目录](https://bangumi.org/seasons/37904)。以下四幅与已有 d 动画商城配图同构图，补七条分人标注，不增加独立镜头或全身视角。时间码待核。取色按本次返回的 1000×563 PNG，左上角为原点，计算 5×5 像素逐通道中位数。暗场和逆光会影响色值。

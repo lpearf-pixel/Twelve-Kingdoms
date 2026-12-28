@@ -11,8 +11,15 @@
   ],
   "group": "戴国与蓬山",
   "role": "碧霞玄君",
-  "focus": "冠饰与礼服",
-  "variants": [],
+  "focus": "冠饰与礼服，第15集查耳后发环、圆坠与领扣",
+  "variants": [
+    {
+      "id": "hou15",
+      "title": "TV 第15集 · 碧霞玄君",
+      "note": "仅按蓬山场景检索，未判定回忆时点。与卖糖玉叶、庆国女官分开。",
+      "frame_ids": []
+    }
+  ],
   "frames": [],
   "colors": [],
   "publications": [],
@@ -38,7 +45,7 @@
   ],
   "artbook_pages": "71a全身与背面 AG25c，71b表情4态 AG25d（姬路252、247，仅展目），新潮文库《风之海 迷宫之岸》55页，展目49与泰麒、白汕子同图（仅目录），白心《黄昏之岸》下177页（展目157），与李斋同列，仅目录",
   "turnaround": "未核齐",
-  "missing": "首张可辨认正片图",
+  "missing": "首张带时间码正片图、同装含鞋正侧背与发饰背面",
   "production_ready": false,
   "review_candidates": [
     {
@@ -71,6 +78,37 @@
       "episode": null,
       "time": null,
       "image_bottom": "https://www.shinchosha.co.jp/12kokuki/img/log/20140227_2.png"
+    }
+  ],
+  "episode_images": [
+    {
+      "id": "PV15-C027",
+      "episode": 15,
+      "time": null,
+      "source": "https://www.primevideo.com/-/zh_TW/detail/0MA4SZJMYA9Y9HUXZ04KL9W7XU",
+      "image": "https://m.media-amazon.com/images/S/pv-target-images/6746640f89d0ff24add003b6d19fde0be417b8b11f6564f0b41ea592afa5e7e3._BR-6_AC_SX720_FMjpg_.jpg)\n【turn826930933view0】",
+      "sha256": "6bc09ea5556c9b8fa8d954e71d75a9cd014cca5404488b9b240a6cb987a939d7",
+      "view": "左向侧面",
+      "variant": "hou15",
+      "notes": "左向侧面。画右，深紫发在耳后卷成环，金色翼状发饰旁有粉花，绿圆坠垂至颌侧。白立领有两枚金色花扣，浅青衣襟上可见粉色花纹。头饰近上缘，胸以下和鞋出画。",
+      "status": "已验图，时间码待核",
+      "date": "2026-12-29",
+      "feet_visible": false,
+      "full_body": false,
+      "preview_sample": {
+        "part": "浅青衣身",
+        "xy": [
+          550,
+          314
+        ],
+        "hex": "#9DD1C5"
+      },
+      "provider": "Prime Video",
+      "size": [
+        720,
+        405
+      ],
+      "supplemental_view": false
     }
   ],
   "knowledge_notes": [
