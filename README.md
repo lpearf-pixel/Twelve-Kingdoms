@@ -1,5 +1,7 @@
 # 十二国记｜原著与动画补完研究
 
+[蓬山篇第 18 集](docs/character-assets.md#蓬山的发束与袖褶) · 3 张既有截图补充 4 条人物说明和 4 个色样。[幼年泰麒](characters/C021/README.md)另列第 19 集探访李斋、骁宗时的选王进度。
+
 [采王与梨耀的领缘和耳饰](docs/character-assets.md#采王与梨耀的领缘和耳饰) · 第 27 集复核 3 张旧图，新增 4 个取色点。两人仍缺同装全身正侧背。
 
 [傲滥眼部明暗](docs/character-assets.md#傲滥眼部明暗) · 第 19 集 11:01 更正 1 条旧标注，新增 4 个取色点。外围光点不计作眼睛，仍缺完整兽身。
@@ -190,7 +192,7 @@
 
 [景麒](characters/C002/) · [乐俊](characters/C003/) · [铃](characters/C004/) · [祥琼](characters/C005/) · [泰麒](characters/C021/) · [骁宗](characters/C022/) · [李斋](characters/C023/) · [尚隆](characters/C030/) · [六太](characters/C031/)
 
-[姓名查询](characters/index.json) · [关系表](characters/relations.json) · [单人数据示例](characters/C001/profile.json)。个人页包含同框补注和新增取色，[66 张正片截图、108 条人物标注](docs/stills.md)与[320 个实测取色点](docs/character-assets.md)分开计数。
+[姓名查询](characters/index.json) · [关系表](characters/relations.json) · [单人数据示例](characters/C001/profile.json)。个人页包含同框补注和新增取色，[66 张正片截图、108 条人物标注](docs/stills.md)与[324 个实测取色点](docs/character-assets.md)分开计数。
 
 |[渡边老师](characters/C053/) · 01 集 10:36|[天犬](characters/C052/)与更夜 · 41 集 09:16|
 |---|---|

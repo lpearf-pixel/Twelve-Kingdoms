@@ -106,7 +106,7 @@
       "time": "04:04",
       "source": "https://tubitv.com/tv-shows/556882/s01-e18-sea-of-the-wind-shore-of-the-labyrinth-pt-4",
       "view": "幼年正面",
-      "notes": "右侧黑发、灰白交领和金色双扣，前景遮住腰部。两侧圆扣由短横件连接，正中两道浅色窄条向下延伸。额前露出弧形发际，画右鬓发上有灰蓝亮带。脚部出画。双扣下方，画右胸前的亮面沿斜线转暗，止于袖内侧。深色区延伸到画面底边，未见腰带轮廓。",
+      "notes": "右侧黑发、灰白交领和金色双扣，前景遮住腰部。两侧圆扣由短横件连接，正中两道浅色窄条向下延伸。额前露出弧形发际，画右鬓发上有灰蓝亮带。脚部出画。双扣下方，画右胸前的亮面沿斜线转暗，止于袖内侧。深色区延伸到画面底边，未见腰带轮廓。目光偏向画左，嘴角微扬。画右鬓发贴着面颊垂至领口，颊部亮面和鬓发之间有一道窄影。",
       "variant": "child",
       "path": "assets/stills/ep18/04-04.jpg",
       "url": "https://raw.githubusercontent.com/lpearf-pixel/Twelve-Kingdoms/main/assets/stills/ep18/04-04.jpg",
@@ -327,6 +327,15 @@
       "xy": [
         378,
         431
+      ],
+      "frame": "TV18-09"
+    },
+    {
+      "part": "双扣装颊部",
+      "hex": "#E8C4B0",
+      "xy": [
+        339,
+        307
       ],
       "frame": "TV18-09"
     }
@@ -735,6 +744,28 @@
       "period": "TV 第19集狩猎途中。据二手分集梗概，救人后才尝试收服饕餮。G1901 仅见眼部，不能据此确定救人或收服的时间码。",
       "source": "TV 第19集 · 英文维基分集梗概（二手）",
       "url": "https://en.wikipedia.org/wiki/List_of_Twelve_Kingdoms_episodes",
+      "evidence": "tv_synopsis"
+    },
+    {
+      "subject": "C021",
+      "object": "C023",
+      "subject_name": "泰麒",
+      "object_name": "李斋",
+      "relation": "在蓬山频繁探访对方",
+      "period": "TV 第19集，随行狩猎之前。泰麒此时尚未认出戴王，探访不表示已选王。",
+      "source": "TV 第19集 · Hulu 日本分集简介",
+      "url": "https://www.hulu.jp/watch/60740293",
+      "evidence": "tv_synopsis"
+    },
+    {
+      "subject": "C021",
+      "object": "C022",
+      "subject_name": "泰麒",
+      "object_name": "骁宗",
+      "relation": "在蓬山频繁探访对方",
+      "period": "TV 第19集，随行狩猎之前。泰麒此时尚未认出戴王，探访不表示已选王。",
+      "source": "TV 第19集 · Hulu 日本分集简介",
+      "url": "https://www.hulu.jp/watch/60740293",
       "evidence": "tv_synopsis"
     }
   ],
@@ -1236,6 +1267,13 @@
       "kind": "小说正文 · 雪庭",
       "notes": "把前臂的动作理解为招手，朝暖风方向走去。雪上留下小脚印，鞋式仍不明。",
       "variant": "snow_novel"
+    },
+    {
+      "source": "TV 第19集 · Hulu 日本分集简介",
+      "url": "https://www.hulu.jp/watch/60740293",
+      "kind": "TV 第19集 · 狩猎前",
+      "notes": "尚未找到戴王，几乎每天去见李斋和骁宗。临行时女仙们担忧泰麒安危，言语间轻慢了二人。简介未指明发言者。",
+      "variant": "child"
     }
   ]
 }

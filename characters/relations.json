@@ -1395,5 +1395,27 @@
     "source": "TV 第24集 · Hulu 日本分集简介",
     "url": "https://www.hulu.jp/watch/60740262",
     "evidence": "tv_synopsis"
+  },
+  {
+    "subject": "C021",
+    "object": "C023",
+    "subject_name": "泰麒",
+    "object_name": "李斋",
+    "relation": "在蓬山频繁探访对方",
+    "period": "TV 第19集，随行狩猎之前。泰麒此时尚未认出戴王，探访不表示已选王。",
+    "source": "TV 第19集 · Hulu 日本分集简介",
+    "url": "https://www.hulu.jp/watch/60740293",
+    "evidence": "tv_synopsis"
+  },
+  {
+    "subject": "C021",
+    "object": "C022",
+    "subject_name": "泰麒",
+    "object_name": "骁宗",
+    "relation": "在蓬山频繁探访对方",
+    "period": "TV 第19集，随行狩猎之前。泰麒此时尚未认出戴王，探访不表示已选王。",
+    "source": "TV 第19集 · Hulu 日本分集简介",
+    "url": "https://www.hulu.jp/watch/60740293",
+    "evidence": "tv_synopsis"
   }
 ]
