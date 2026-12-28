@@ -328,7 +328,7 @@ dアニメストア 第 12 集 · DA12-C001　斜背，足部未完整显示。�
 
 [![dアニメストア 第 25 集 · DA25-C001](https://cs1.animestore.docomo.ne.jp/anime/1/12/96/dYyHew/025/G1tR2Q/11296025_1_6.png?1427216400000)](https://animestore.docomo.ne.jp/animestore/cd_pc?partId=11296025)
 
-dアニメストア 第 25 集 · DA25-C001　左向侧坐，足部未完整显示。左侧宫廷高冠、红发与层叠领缘，坐姿。未核同装，不并入初敕或第40集冠服。
+dアニメストア 第 25 集 · DA25-C001　左向侧坐，足部未完整显示。左侧宫廷高冠、红发与层叠领缘，坐姿。冠侧细带沿鬓角绕至颌下打结，后髻露出两截浅蓝色带尾。未核同装，不并入初敕或第40集冠服。
 
 [![dアニメストア 第 29 集 · DA29-C001](https://cs1.animestore.docomo.ne.jp/anime/1/12/96/dYyHew/029/0HrAtQ/11296029_1_6.png?1427216400000)](https://animestore.docomo.ne.jp/animestore/cd_pc?partId=11296029)
 

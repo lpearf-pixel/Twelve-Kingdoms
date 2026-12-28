@@ -5,7 +5,7 @@
   "aliases": [],
   "group": "庆国及庆国相关人物",
   "role": "里家人物",
-  "focus": "儿童比例",
+  "focus": "儿童比例，第29集可查高束发和袖色",
   "variants": [
     {
       "id": "daily",
@@ -57,6 +57,37 @@
   "turnaround": "未核齐",
   "missing": "首张可辨认正片图",
   "production_ready": false,
+  "episode_images": [
+    {
+      "id": "FD29-C013",
+      "episode": 29,
+      "time": null,
+      "source": "https://bangumi.org/seasons/37904",
+      "image": "https://i.fod.fujitv.co.jp/img/program/5550/episode/5550110029_a2d03a341fa69f62b6076306eb6b37713.jpg?lt=Thu%2C+10+Aug+2023+09%3A25%3A03+GMT",
+      "sha256": "2053bece5112fecfb800d3e2d85d4834fcc6c61fb6654fc11fbdb2afc0727e33",
+      "view": "左向斜面",
+      "variant": "daily",
+      "notes": "左向斜面，抬眼微张口。深色高束发上缘出画，浅色发带下方的尖刘海分落眉间。下巴靠在交叠的青绿衣袖上，腰、腿和鞋均出画。",
+      "status": "已验图，时间码待核",
+      "date": "2026-12-28",
+      "feet_visible": false,
+      "full_body": false,
+      "preview_sample": {
+        "part": "前臂衣袖",
+        "xy": [
+          705,
+          450
+        ],
+        "hex": "#35534E"
+      },
+      "provider": "FOD",
+      "size": [
+        1000,
+        563
+      ],
+      "supplemental_view": false
+    }
+  ],
   "design_references": [
     {
       "id": "AC14531",

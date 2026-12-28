@@ -70,7 +70,7 @@
 
 第 6 集 · 阳子行旅装与鼠形乐俊。侧面局部，腿脚未入画。
 
-[白汕子露齿、泰麒雪庭、清秀侧脸与阳子远甫同框](episode-images.md#雪庭与室内同框) · [阳子与景麒赴明郭](episode-images.md#赴明郭) · [蓬山衣领与腰带](episode-images.md#蓬山衣领与腰带) · [六太在蓬莱的幼年人形](episode-images.md#六太在蓬莱的幼年人形) · [元州额链与翻领](episode-images.md#元州额链与翻领) · [更夜与天犬的回述配图](episode-images.md#更夜与天犬的回述配图) · [虎啸与夕晖同框](episode-images.md#虎啸与夕晖同框) · [祥琼的鬓发与披巾](episode-images.md#祥琼的鬓发与披巾) · [风之万里两版插画查页](character-assets.md#风之万里两版插画查页) · [按阶段查找局部画面](episode-images.md#按阶段查找局部画面) · [教室内的鞋与发梢](episode-images.md#教室内的鞋与发梢) · [109 张独立分集配图，涉及 29 人、161 条人物标注（含 10 张补充视野的 18 条标注）](episode-images.md)。外链配图单列，不计作带时间码截图或三视图验收。
+[白汕子露齿、泰麒雪庭、清秀侧脸与阳子远甫同框](episode-images.md#雪庭与室内同框) · [阳子与景麒赴明郭](episode-images.md#赴明郭) · [蓬山衣领与腰带](episode-images.md#蓬山衣领与腰带) · [六太在蓬莱的幼年人形](episode-images.md#六太在蓬莱的幼年人形) · [元州额链与翻领](episode-images.md#元州额链与翻领) · [更夜与天犬的回述配图](episode-images.md#更夜与天犬的回述配图) · [虎啸与夕晖同框](episode-images.md#虎啸与夕晖同框) · [祥琼的鬓发与披巾](episode-images.md#祥琼的鬓发与披巾) · [风之万里两版插画查页](character-assets.md#风之万里两版插画查页) · [按阶段查找局部画面](episode-images.md#按阶段查找局部画面) · [教室内的鞋与发梢](episode-images.md#教室内的鞋与发梢) · [110 张独立分集配图，涉及 30 人、162 条人物标注（含 10 张补充视野的 18 条标注）](episode-images.md)。外链配图单列，不计作带时间码截图或三视图验收。
 
 [人物模型资产总览](character-assets.md) · [实测取色](../data/character-colors.csv)
 
@@ -425,6 +425,8 @@ BOOK2R-C003 · 鼠形仰望阳子，圆耳、眼周深浅毛色分界、口鼻�
 ### 桂桂
 
 区分大门檐下惊呼、走廊倒地及送往金波宫。[两次遇袭的证据](character-assets.md#固继里家两次遇袭)中，第35集简介仅供定位后续。
+
+[FD29-C013 · 第 29 集分集配图](episode-images.md#桂桂的高束发与青绿衣袖)只见头肩与衣袖，待核时间码。
 
 [AC14531 · 已采纳的第三方造型](../characters/C013/)，见鞋，未核正片。
 

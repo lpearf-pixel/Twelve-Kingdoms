@@ -110,7 +110,7 @@ dアニメストア 第 20 集 · DA20-C002　斜正面，足部未完整显示�
 
 [![dアニメストア 第 25 集 · DA25-C002](https://cs1.animestore.docomo.ne.jp/anime/1/12/96/dYyHew/025/G1tR2Q/11296025_1_6.png?1427216400000)](https://animestore.docomo.ne.jp/animestore/cd_pc?partId=11296025)
 
-dアニメストア 第 25 集 · DA25-C002　左向侧面，足部未完整显示。右侧人形，浅金长发垂肩，衣领和深色外层可辨，腰下截断。
+dアニメストア 第 25 集 · DA25-C002　左向侧面，足部未完整显示。右侧人形，浅金长发垂肩，衣领和深色外层可辨，腰下截断。浅金长发分落肩前，胸前灰蓝衣片下缘向中间收拢。
 
 [![dアニメストア 第 39 集 · DA39-C002](https://cs1.animestore.docomo.ne.jp/anime/1/12/96/dYyHew/039/81vtww/11296039_1_6.png?1427216400000)](https://animestore.docomo.ne.jp/animestore/cd_pc?partId=11296039)
 

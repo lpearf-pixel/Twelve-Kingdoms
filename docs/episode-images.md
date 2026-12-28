@@ -1,5 +1,17 @@
 # 分集彩色参考
 
+## 桂桂的高束发与青绿衣袖
+
+[分集目录](https://bangumi.org/seasons/37904) · FOD 第 29 集《風の万里 黎明の空》七章，2026-12-28 核看。按高束发、发带、额发分束和青绿衣袖与[桂桂档案](../characters/C013/)中的 AC14531 对照。仅归入里家日常装，不能从画面判断他目击了哪次袭击。
+
+|分集配图|人物与可见范围|
+|---|---|
+|[![第 29 集](https://i.fod.fujitv.co.jp/img/program/5550/episode/5550110029_a2d03a341fa69f62b6076306eb6b37713.jpg?lt=Thu%2C+10+Aug+2023+09%3A25%3A03+GMT)](https://bangumi.org/seasons/37904)|[桂桂](../characters/C013/) · FD29-C013 · 左向斜面，抬眼微张口。深色高束发上缘出画，浅色发带下方的尖刘海分落眉间。下巴靠在交叠的青绿衣袖上，腰、腿和鞋均出画。|
+
+[取样表](../data/episode-images.csv)的摘要对应本次读取的 1000×563 PNG 预览。左上为原点，前臂衣袖 (705, 450) 周围 5×5 像素各通道中位数为 `#35534E`。这是阴影中的画面色，未列入正片色卡。
+
+[第 25 集 FOD 同构图](https://i.fod.fujitv.co.jp/img/program/5550/episode/5550110025_a2d032321a5b3f008cbab6618ead73943.jpg?lt=Thu%2C+10+Aug+2023+09%3A25%3A02+GMT)用于复核 DA25-C001 与 DA25-C002，沿用 `audience25`。阳子侧坐，冠侧细带沿鬓角绕至颌下打结，后髻露出两截浅蓝色带尾。景麒为人形，浅金长发分落肩前，胸前灰蓝衣片下缘向中间收拢。两人均未见鞋。两集配图都没有时间码。
+
 ## 行旅侧面与骑乘甲装
 
 [Hulu 日本分集页](https://www.hulu.jp/the-twelve-kingdoms/assets?ht=episode&so=ena)的两张横图用于核对下列局部。沿用原编号，取色坐标仍指向原平台图。两图都无时间码。
@@ -266,7 +278,7 @@ U-NEXT · 2026-12-21 · 6 张配图，7 条标注。第 25 集同框按人分列
 |[![第 22 集](https://cs1.animestore.docomo.ne.jp/anime/1/12/96/dYyHew/022/avwt0Q/11296022_1_6.png?1427216400000)](https://animestore.docomo.ne.jp/animestore/cd_pc?partId=11296022)|第 22 集<br>[乐俊](../characters/C003/) · DA22-C003 · 右向侧面，足部未完整显示。鼠形与小鸟相对，颈巾、前爪、胸腹可见，右爪向前。|
 |[![第 23 集](https://cs1.animestore.docomo.ne.jp/anime/1/12/96/dYyHew/023/GFP9pQ/11296023_1_6.png?1427216400000)](https://animestore.docomo.ne.jp/animestore/cd_pc?partId=11296023)|第 23 集<br>[祥琼](../characters/C005/) · DA23-C005 · 正面特写，足部未完整显示。蓝紫发、眼睛睁大、嘴微张，双侧手部遮挡，衣身不可见。|
 |[![第 24 集](https://cs1.animestore.docomo.ne.jp/anime/1/12/96/dYyHew/024/nDAraQ/11296024_1_6.png?1427216400000)](https://animestore.docomo.ne.jp/animestore/cd_pc?partId=11296024)|第 24 集<br>[梨耀](../characters/C044/) · DA24-C044 · 右向斜面，足部未完整显示。鬓花、金色长耳饰和红指甲，手指抬至面前。|
-|[![第 25 集](https://cs1.animestore.docomo.ne.jp/anime/1/12/96/dYyHew/025/G1tR2Q/11296025_1_6.png?1427216400000)](https://animestore.docomo.ne.jp/animestore/cd_pc?partId=11296025)|第 25 集<br>[中岛阳子](../characters/C001/) · DA25-C001 · 左向侧坐，足部未完整显示。左侧宫廷高冠、红发与层叠领缘，坐姿。未核同装，不并入初敕或第40集冠服。<br>[景麒](../characters/C002/) · DA25-C002 · 左向侧面，足部未完整显示。右侧人形，浅金长发垂肩，衣领和深色外层可辨，腰下截断。|
+|[![第 25 集](https://cs1.animestore.docomo.ne.jp/anime/1/12/96/dYyHew/025/G1tR2Q/11296025_1_6.png?1427216400000)](https://animestore.docomo.ne.jp/animestore/cd_pc?partId=11296025)|第 25 集<br>[中岛阳子](../characters/C001/) · DA25-C001 · 左向侧坐，足部未完整显示。左侧宫廷高冠、红发与层叠领缘，坐姿。冠侧细带沿鬓角绕至颌下打结，后髻露出两截浅蓝色带尾。未核同装，不并入初敕或第40集冠服。<br>[景麒](../characters/C002/) · DA25-C002 · 左向侧面，足部未完整显示。右侧人形，浅金长发垂肩，衣领和深色外层可辨，腰下截断。浅金长发分落肩前，胸前灰蓝衣片下缘向中间收拢。|
 |[![第 28 集](https://cs1.animestore.docomo.ne.jp/anime/1/12/96/dYyHew/028/CZZDZg/11296028_1_6.png?1427216400000)](https://animestore.docomo.ne.jp/animestore/cd_pc?partId=11296028)|第 28 集<br>[浅野郁也](../characters/C039/) · DA28-C039 · 近正面，足部未完整显示。额头布带，短发、浅色围巾，面部处在阴影中。|
 |[![第 29 集](https://cs1.animestore.docomo.ne.jp/anime/1/12/96/dYyHew/029/0HrAtQ/11296029_1_6.png?1427216400000)](https://animestore.docomo.ne.jp/animestore/cd_pc?partId=11296029)|第 29 集<br>[远甫](../characters/C007/) · DA29-C007 · 左向侧面，足部未完整显示。左侧白眉、白须、后束发，身着深色衣服。<br>[中岛阳子](../characters/C001/) · DA29-C001 · 左向侧面，足部未完整显示。右侧束发，额带和耳侧碎发可见，脸部略仰，衣身出画。|
 |[![第 30 集](https://cs1.animestore.docomo.ne.jp/anime/1/12/96/dYyHew/030/pOR32Q/11296030_1_6.png?1427216400000)](https://animestore.docomo.ne.jp/animestore/cd_pc?partId=11296030)|第 30 集<br>[清秀](../characters/C006/) · DA30-C006 · 闭眼侧面，足部未完整显示。短发，口角有血迹。受伤场景，留作表情参考。|
