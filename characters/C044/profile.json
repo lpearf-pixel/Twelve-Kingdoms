@@ -7,7 +7,7 @@
   ],
   "group": "其他国家与使令",
   "role": "翠微君",
-  "focus": "发饰和常服",
+  "focus": "发饰和常服，第24集查三根耳坠与指环",
   "variants": [
     {
       "id": "court27",
@@ -155,6 +155,35 @@
         117
       ],
       "supplemental_view": false
+    },
+    {
+      "id": "FD24-C044",
+      "episode": 24,
+      "time": null,
+      "source": "https://bangumi.org/seasons/37904",
+      "image": "https://i.fod.fujitv.co.jp/img/program/5550/episode/5550110024_a2d03c7974864f166a3d761aa4e31e7d2.jpg?lt=Thu%2C+10+Aug+2023+09%3A25%3A02+GMT",
+      "sha256": "a284045c39fe8e1cc3b9066dadbd858bfe83962b683d4121a161aecdd3a7651c",
+      "view": "右向斜面",
+      "variant": "flower24",
+      "notes": "右向斜面。画左金色耳环下悬三根细坠，中间稍长。鬓花后斜伸两支金色长饰，手指戴多道金环，指甲深红。肩以下及鞋出画。仅补 DA24 细节。",
+      "status": "已验图，时间码待核",
+      "date": "2026-12-28",
+      "feet_visible": false,
+      "full_body": false,
+      "preview_sample": {
+        "part": "鬓花",
+        "xy": [
+          376,
+          67
+        ],
+        "hex": "#B86C86"
+      },
+      "provider": "FOD",
+      "size": [
+        1000,
+        563
+      ],
+      "supplemental_view": true
     }
   ],
   "design_references": [

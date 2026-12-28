@@ -1,5 +1,25 @@
 # 分集彩色参考
 
+## 祥琼持杯与渡海时的芥瑚
+
+2026-12-28 核看 FOD 分集配图。仅第 40 集为新增人物构图，右前方人物暂不归档。其余四幅与对应 DA 构图合并统计。第 15 集可见双眼，原侧面改为俯首。均无时间码。色样来自返回的 1000×563 PNG，以左上为原点取 5×5 像素各通道中位数，仅供配图对照。
+
+|分集配图与出处|人物与可见范围|
+|---|---|
+|[![第 40 集](https://i.fod.fujitv.co.jp/img/program/5550/episode/5550110040_a2d03684caec74056b11643d5bed4cc2f.jpg?lt=Thu%2C+10+Aug+2023+09%3A25%3A03+GMT)](https://bangumi.org/seasons/37904)|[祥琼](../characters/C005/) · FD40-C005 · 近正面持杯。左后方蓝紫长发分垂，额前两绺向内弯。砖红肩衣内露粉色交领和金色颈饰，一手扶白杯、一手托底。腰以下及鞋出画，站坐待核。 外层肩衣 (420,435) `#AA5C52`|
+|[![第 2 集](https://i.fod.fujitv.co.jp/img/program/5550/episode/5550110002_a2d037cfe1e8bbf201b0f4e858126a1e3.jpg?lt=Thu%2C+10+Aug+2023+09%3A25%3A02+GMT)](https://bangumi.org/seasons/37904?order=DESC&page=2)|[芥瑚](../characters/C051/) · FD02-C051 · 左向斜面。额心有纵向紫纹，画右颊纹上宽下尖，眼尾向外拉长。颈侧羽片向胸前翻，翼端与下身出画。仅补 DA02 细节。 颊纹 (674,249) `#8E808D`<br>[中岛阳子](../characters/C001/) · FD02-C001 · 左向回首。画左张口回望，耳前一绺头发向外弯。水手领浅线沿肩背下折，长发盖住后领，羽片遮身，鞋出画。仅补 DA02 细节。 发束暗面 (458,348) `#544133`|
+|[![第 4 集](https://i.fod.fujitv.co.jp/img/program/5550/episode/5550110004_a2d03f3da3bdb440268b752ba5a8d9bb6.jpg?lt=Thu%2C+10+Aug+2023+09%3A25%3A02+GMT)](https://bangumi.org/seasons/37904?order=DESC&page=2)|[苍猿](../characters/C049/) · FD04-C049 · 近正面托面具。画左手从下方托住斜置面具，画右手扣住另一面具的侧缘。两腕浅色袖口外翻，腰结下端和脚出画。绿光偏色。仅补 DA04 细节。 外衣受光面 (452,363) `#6FA26A`|
+|[![第 15 集](https://i.fod.fujitv.co.jp/img/program/5550/episode/5550110015_a2d03bf1a067c9db7dca412dd487aa9ef.jpg?lt=Thu%2C+10+Aug+2023+09%3A25%3A02+GMT)](https://bangumi.org/seasons/37904?order=DESC&page=2)|[白汕子](../characters/C024/) · FD15-C024 · 闭眼俯首偏左。双眼闭合，白发从额中分向两侧。双手在金色卵果旁相叠，细长指尖朝上，近侧肩头可见，兽身和足部出画。仅补 DA15 细节。 手背亮面 (365,392) `#E5E2D9`|
+|[![第 24 集](https://i.fod.fujitv.co.jp/img/program/5550/episode/5550110024_a2d03c7974864f166a3d761aa4e31e7d2.jpg?lt=Thu%2C+10+Aug+2023+09%3A25%3A02+GMT)](https://bangumi.org/seasons/37904)|[梨耀](../characters/C044/) · FD24-C044 · 右向斜面。画左金色耳环下悬三根细坠，中间稍长。鬓花后斜伸两支金色长饰，手指戴多道金环，指甲深红。肩以下及鞋出画。仅补 DA24 细节。 鬓花 (376,67) `#B86C86`|
+
+### FD26 赤虎
+
+[![第 26 集赤虎](https://i.fod.fujitv.co.jp/img/program/5550/episode/5550110026_a2d03637c5dd548420301ee4e4dbc5ed2.jpg?lt=Thu%2C+10+Aug+2023+09%3A25%3A03+GMT)](https://bangumi.org/seasons/37904)
+
+[第 26 集简介](https://bangumi.org/seasons/37904)说明赤虎是梨耀的骑兽，救下坠崖的铃。配图只见赤虎朝右露齿，耳内浅粉，额头、眼周和肩背有深色条纹，四足和尾部出画。背毛 (345,178) `#8D4C52`。两人均未入画，此图不计人物图数。对照[新潮上卷第 111 页 BOOK5P111-C004](portraits.md#风之万里封面与插画)，动画色不能直接作为黑白插画的出版色。
+
+预览 SHA-256 `d5dbe3b8a848eb82ff2cd9ffb9e2b0fd741a61c6b4eaea1920504ceb3ff04b78`。
+
 ## 泰麒与骁宗的发束对照及乐俊的颈巾结
 
 2026-12-28 核看 [Hulu 日本分集目录](https://www.hulu.jp/the-twelve-kingdoms/assets?ht=episode&so=ena)。按原编号补注，时间码待核。第 19 集两人同向，画面右侧的亮处无法辨认兽身，不能补傲滥。第 22 集用画面方位记录前爪，不判定解剖左右。
@@ -331,7 +351,7 @@ U-NEXT · 2026-12-21 · 6 张配图，7 条标注。第 25 集同框按人分列
 |[![第 10 集](https://cs1.animestore.docomo.ne.jp/anime/1/12/96/dYyHew/010/Um_uhA/11296010_1_6.png?1427216400000)](https://animestore.docomo.ne.jp/animestore/cd_pc?partId=11296010)|第 10 集<br>[乐俊](../characters/C003/) · DA10-C003 · 右向侧面，足部未完整显示。左前鼠形，耳廓、吻部、胡须和前爪可见，身体出画。<br>[中岛阳子](../characters/C001/) · DA10-C001 · 右向侧面，足部未完整显示。右后，风吹红发，头部倾向下方，肩臂受前景遮挡。|
 |[![第 11 集](https://cs1.animestore.docomo.ne.jp/anime/1/12/96/dYyHew/011/NoqBkg/11296011_1_6.png?1427216400000)](https://animestore.docomo.ne.jp/animestore/cd_pc?partId=11296011)|第 11 集<br>[六太](../characters/C031/) · DA11-C031 · 左向侧面，足部未完整显示。兽形头部，角、长耳、浅色面部和金鬃可见，角尖与躯干不全。|
 |[![第 12 集](https://cs1.animestore.docomo.ne.jp/anime/1/12/96/dYyHew/012/24o3Pg/11296012_1_6.png?1427216400000)](https://animestore.docomo.ne.jp/animestore/cd_pc?partId=11296012)|第 12 集<br>[杉本优香](../characters/C038/) · DA12-C038 · 右向斜面，足部未完整显示。前景短发，俯身持剑，手腕与衣袖可辨，下身被裁。<br>[中岛阳子](../characters/C001/) · DA12-C001 · 斜背，足部未完整显示。后方红发高束，肩背与杉本重叠。不能算行旅装背面全身。|
-|[![第 15 集](https://cs1.animestore.docomo.ne.jp/anime/1/12/96/dYyHew/015/n3AGKw/11296015_1_6.png?1427216400000)](https://animestore.docomo.ne.jp/animestore/cd_pc?partId=11296015)|第 15 集<br>[白汕子](../characters/C024/) · DA15-C024 · 闭眼侧面，足部未完整显示。白发，双手贴近金色卵果，肩下出画。蓬山守护期。|
+|[![第 15 集](https://cs1.animestore.docomo.ne.jp/anime/1/12/96/dYyHew/015/n3AGKw/11296015_1_6.png?1427216400000)](https://animestore.docomo.ne.jp/animestore/cd_pc?partId=11296015)|第 15 集<br>[白汕子](../characters/C024/) · DA15-C024 · 闭眼俯首，双眼均可见。白发，双手贴近金色卵果，肩下及足部出画。蓬山守护期，角度参照 FD15-C024。|
 |[![第 16 集](https://cs1.animestore.docomo.ne.jp/anime/1/12/96/dYyHew/016/b6EfXg/11296016_1_6.png?1427216400000)](https://animestore.docomo.ne.jp/animestore/cd_pc?partId=11296016)|第 16 集<br>[泰麒](../characters/C021/) · DA16-C021 · 近正面，足部未完整显示。幼年笑容，灰衣浅色交领与双金扣，窗格逆光。|
 |[![第 17 集](https://cs1.animestore.docomo.ne.jp/anime/1/12/96/dYyHew/017/SfeAxg/11296017_1_6.png?1427216400000)](https://animestore.docomo.ne.jp/animestore/cd_pc?partId=11296017)|第 17 集<br>[泰麒](../characters/C021/) · DA17-C021 · 右向侧面。左下幼年泰麒仰头望向景麒，黑发亮带横过耳上，露出浅色领缘。胸以下与脚出画。<br>[景麒](../characters/C002/) · DA17-C002 · 兽形左向侧面。画右长角斜伸向左上方，浅色长鬃分束垂下，单眼和鼻端可见。耳尖贴近上缘，躯干与四蹄出画。|
 |[![第 18 集](https://cs1.animestore.docomo.ne.jp/anime/1/12/96/dYyHew/018/JqQw1A/11296018_1_6.png?1427216400000)](https://animestore.docomo.ne.jp/animestore/cd_pc?partId=11296018)|第 18 集<br>[泰麒](../characters/C021/) · DA18-C021 · 远景背面，鞋入画。临崖站立，深衣、浅色下摆、深色鞋入画。人物过小，站姿仅供构图。<br>[白汕子](../characters/C024/) · DA18-C024 · 斜背局部，足部未完整显示。右侧白发垂在斑纹兽身上，后躯及四足不完整。|

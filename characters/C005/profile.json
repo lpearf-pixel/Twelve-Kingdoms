@@ -11,7 +11,7 @@
   ],
   "group": "庆国及庆国相关人物",
   "role": "芳国公主，后失去身份",
-  "focus": "公主装、恭国服役装和旅装分开，第35集包头与露发近景分查，第33集查脑后发环",
+  "focus": "公主装、恭国服役装和旅装分开，第35集包头与露发近景分查，第33集查脑后发环，第40集查持杯手势与肩衣",
   "variants": [
     {
       "id": "princess",
@@ -61,6 +61,12 @@
       "id": "dvd017",
       "title": "出版 · 风之万里 DVD 第5卷",
       "note": "仅封绘，出版色。画右向右转头，浅色长发外散，粉衣配浅色宽袖，右下可见鞋尖。箱体及片名遮腿，站坐待核。",
+      "frame_ids": []
+    },
+    {
+      "id": "cup40",
+      "title": "乘月 · 室内持杯",
+      "note": "第40集分集配图，双手持杯。腰以下出画，不能确认站坐或鞋履。",
       "frame_ids": []
     },
     {
@@ -734,6 +740,35 @@
         563
       ],
       "supplemental_view": true
+    },
+    {
+      "id": "FD40-C005",
+      "episode": 40,
+      "time": null,
+      "source": "https://bangumi.org/seasons/37904",
+      "image": "https://i.fod.fujitv.co.jp/img/program/5550/episode/5550110040_a2d03684caec74056b11643d5bed4cc2f.jpg?lt=Thu%2C+10+Aug+2023+09%3A25%3A03+GMT",
+      "sha256": "5bfd8cf09790cb3cbffa77b8372f669b0c6997d5261c90ea33c10a16e155d31d",
+      "view": "近正面持杯",
+      "variant": "cup40",
+      "notes": "近正面持杯。左后方蓝紫长发分垂，额前两绺向内弯。砖红肩衣内露粉色交领和金色颈饰，一手扶白杯、一手托底。腰以下及鞋出画，站坐待核。",
+      "status": "已验图，时间码待核",
+      "date": "2026-12-28",
+      "feet_visible": false,
+      "full_body": false,
+      "preview_sample": {
+        "part": "外层肩衣",
+        "xy": [
+          420,
+          435
+        ],
+        "hex": "#AA5C52"
+      },
+      "provider": "FOD",
+      "size": [
+        1000,
+        563
+      ],
+      "supplemental_view": false
     }
   ],
   "design_references": [

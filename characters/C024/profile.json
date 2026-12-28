@@ -8,7 +8,7 @@
   ],
   "group": "戴国与蓬山",
   "role": "泰麒的女怪",
-  "focus": "白发、露齿表情、兽身、四足与尾部，颈部、后肢与尾部分查，第16集查四爪与尾尖，第18集查前腿斑纹",
+  "focus": "白发、露齿表情、兽身、四足与尾部，颈部、后肢与尾部分查，第16集查四爪与尾尖，第18集查前腿斑纹，第15集查守卵手势",
   "variants": [
     {
       "id": "egg",
@@ -297,9 +297,9 @@
       "source": "https://animestore.docomo.ne.jp/animestore/cd_pc?partId=11296015",
       "image": "https://cs1.animestore.docomo.ne.jp/anime/1/12/96/dYyHew/015/n3AGKw/11296015_1_6.png?1427216400000",
       "sha256": "7666c4c4209df6ca84f2de207aa3d2c3d555d68a281be5e728ffbcf3ca000121",
-      "view": "闭眼侧面",
+      "view": "闭眼俯首",
       "variant": "egg",
-      "notes": "闭眼侧面，足部未完整显示。白发，双手贴近金色卵果，肩下出画。蓬山守护期。",
+      "notes": "闭眼俯首，双眼均可见。白发，双手贴近金色卵果，肩下及足部出画。蓬山守护期，角度参照 FD15-C024。",
       "status": "已验图，时间码待核",
       "date": "2026-12-19",
       "feet_visible": false,
@@ -442,6 +442,35 @@
           365
         ],
         "hex": "#B1AD9D"
+      },
+      "provider": "FOD",
+      "size": [
+        1000,
+        563
+      ],
+      "supplemental_view": true
+    },
+    {
+      "id": "FD15-C024",
+      "episode": 15,
+      "time": null,
+      "source": "https://bangumi.org/seasons/37904?order=DESC&page=2",
+      "image": "https://i.fod.fujitv.co.jp/img/program/5550/episode/5550110015_a2d03bf1a067c9db7dca412dd487aa9ef.jpg?lt=Thu%2C+10+Aug+2023+09%3A25%3A02+GMT",
+      "sha256": "b36f2c26648ef7c0fd96bd9e7cf64b5201eebe97641ce7264f2eef5eb1fa5165",
+      "view": "闭眼俯首偏左",
+      "variant": "egg",
+      "notes": "闭眼俯首偏左。双眼闭合，白发从额中分向两侧。双手在金色卵果旁相叠，细长指尖朝上，近侧肩头可见，兽身和足部出画。仅补 DA15 细节。",
+      "status": "已验图，时间码待核",
+      "date": "2026-12-28",
+      "feet_visible": false,
+      "full_body": false,
+      "preview_sample": {
+        "part": "手背亮面",
+        "xy": [
+          365,
+          392
+        ],
+        "hex": "#E5E2D9"
       },
       "provider": "FOD",
       "size": [

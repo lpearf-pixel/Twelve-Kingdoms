@@ -5,7 +5,7 @@
   "aliases": [],
   "group": "其他国家与使令",
   "role": "景麒的女怪",
-  "focus": "兽形与面部，受召时的羽毛与离去时的背纹",
+  "focus": "兽形与面部，受召时的羽毛与离去时的背纹，第2集查额纹与颊纹",
   "variants": [
     {
       "id": "crossing02",
@@ -95,6 +95,35 @@
         393
       ],
       "supplemental_view": false
+    },
+    {
+      "id": "FD02-C051",
+      "episode": 2,
+      "time": null,
+      "source": "https://bangumi.org/seasons/37904?order=DESC&page=2",
+      "image": "https://i.fod.fujitv.co.jp/img/program/5550/episode/5550110002_a2d037cfe1e8bbf201b0f4e858126a1e3.jpg?lt=Thu%2C+10+Aug+2023+09%3A25%3A02+GMT",
+      "sha256": "c818a83c9d6ae705a26601a0e479314aaaabe0c3a7587fc3e0ef7562b8d1b27b",
+      "view": "左向斜面",
+      "variant": "crossing02",
+      "notes": "左向斜面。额心有纵向紫纹，画右颊纹上宽下尖，眼尾向外拉长。颈侧羽片向胸前翻，翼端与下身出画。仅补 DA02 细节。",
+      "status": "已验图，时间码待核",
+      "date": "2026-12-28",
+      "feet_visible": false,
+      "full_body": false,
+      "preview_sample": {
+        "part": "颊纹",
+        "xy": [
+          674,
+          249
+        ],
+        "hex": "#8E808D"
+      },
+      "provider": "FOD",
+      "size": [
+        1000,
+        563
+      ],
+      "supplemental_view": true
     }
   ],
   "knowledge_notes": [

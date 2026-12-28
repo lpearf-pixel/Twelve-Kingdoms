@@ -7,7 +7,7 @@
   ],
   "group": "其他国家与使令",
   "role": "与水禺刀相关的幻象",
-  "focus": "持面具手势与腰结，另查自然光全身",
+  "focus": "持面具手势与腰结，另查自然光全身，第4集查双手托面具的差别",
   "variants": [
     {
       "id": "blue",
@@ -121,6 +121,35 @@
         117
       ],
       "supplemental_view": false
+    },
+    {
+      "id": "FD04-C049",
+      "episode": 4,
+      "time": null,
+      "source": "https://bangumi.org/seasons/37904?order=DESC&page=2",
+      "image": "https://i.fod.fujitv.co.jp/img/program/5550/episode/5550110004_a2d03f3da3bdb440268b752ba5a8d9bb6.jpg?lt=Thu%2C+10+Aug+2023+09%3A25%3A02+GMT",
+      "sha256": "edeebc5362892369079bac8cceab821a2da6aef0a016626e1295fa3dab7f6410",
+      "view": "近正面托面具",
+      "variant": "mask04",
+      "notes": "近正面托面具。画左手从下方托住斜置面具，画右手扣住另一面具的侧缘。两腕浅色袖口外翻，腰结下端和脚出画。绿光偏色。仅补 DA04 细节。",
+      "status": "已验图，时间码待核",
+      "date": "2026-12-28",
+      "feet_visible": false,
+      "full_body": false,
+      "preview_sample": {
+        "part": "外衣受光面",
+        "xy": [
+          452,
+          363
+        ],
+        "hex": "#6FA26A"
+      },
+      "provider": "FOD",
+      "size": [
+        1000,
+        563
+      ],
+      "supplemental_view": true
     }
   ],
   "design_references": [
