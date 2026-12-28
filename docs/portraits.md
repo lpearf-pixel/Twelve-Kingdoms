@@ -1,5 +1,25 @@
 # 人物定装与造型参考
 
+## 风信扉绘中的莲花
+
+<a href="https://www.shinchosha.co.jp/12kokuki/log/51.html"><img src="https://www.shinchosha.co.jp/12kokuki/img/log/20130718_1.png" width="339" alt="丕緒の鳥（上）"><br><img src="https://www.shinchosha.co.jp/12kokuki/img/log/20130718_2.png" width="339" alt="丕緒の鳥（下）"></a>
+
+[新潮社 2013-07-18](https://www.shinchosha.co.jp/12kokuki/log/51.html) · [姬路展目107，新潮285页，《青阳之曲》74页](https://yamadakawaraban.ninja-web.net/event2025_12himeji_Episode_Novel_TwelveKingdoms_Illustration.pdf#page=3)。新潮社上下图已核，黑白待定色，页码据展目，未验画集原页。
+
+[莲花 · BOOK6P285-C107](../characters/C107/) · 斜侧仰视画右，长发向后飘，深色交领外露浅色宽袖，腰后可见编织容器。衣摆与腿部重叠，鞋履未完整画出，背面待补。
+
+## 美术室中的高里要与广濑
+
+<a href="https://www.shinchosha.co.jp/12kokuki/log/16.html"><img src="https://www.shinchosha.co.jp/12kokuki/img/log/20120615_1.png" width="339" alt="魔性の子（上）"><br><img src="https://www.shinchosha.co.jp/12kokuki/img/log/20120615_2.png" width="339" alt="魔性の子（下）"></a>
+
+[新潮社 2012-06-15](https://www.shinchosha.co.jp/12kokuki/log/16.html) · [姬路展目9，新潮55页，《青阳之曲》36页](https://yamadakawaraban.ninja-web.net/event2025_12himeji_Episode_Novel_TwelveKingdoms_Illustration.pdf#page=1)。新潮社上下图已核，黑白待定色，页码据展目，未验画集原页。
+
+[泰麒 · BOOK1P055-C021](../characters/C021/) · 前景坐姿朝画左，短发露耳，浅色短袖衬衫配深领带，腕表、画笔与调色板可见。画架遮前臂局部，膝下出画。
+
+[广濑 · BOOK1P055-C040](../characters/C040/) · 后景站立，短发侧分，视线向画左，手抵唇边。浅色外套、斜纹领带及腕表可见，高里遮住腰部，腿脚出画。
+
+美术室只记录高里作画与广濑在旁观看，不能据图认定广濑已知其麒麟身份。
+
 [阳子笠下正脸与乐俊托鸟](episode-images.md#阳子笠下正脸与乐俊托鸟) · 新增第 13、22、35 集配图，第 17 集仅补同框细节。
 
 [祥琼持杯与渡海时的芥瑚](episode-images.md#祥琼持杯与渡海时的芥瑚) · 第 40 集新增一幅人物构图。另补四幅旧构图的细节，第 26 集赤虎单列。
@@ -270,7 +290,7 @@ BOOK2R-C003 · 鼠形仰望阳子，圆耳、眼周深浅毛色分界、口鼻�
 
 [蓬山衣饰与转章对谈](character-assets.md#蓬山衣饰与转章对谈) · 泰麒背徽、蓉可披帛和阳子分期查询。第 20 集六太双臂交叠，已更正手势。
 
-[正片取色覆盖](character-assets.md#正片取色覆盖) · 32 名有截图的角色均有镜头色样。全库 106 人中尚有 74 人缺首张正片图，同装三视图另行核验。
+[正片取色覆盖](character-assets.md#正片取色覆盖) · 32 名有截图的角色均有镜头色样。全库 107 人中尚有 75 人缺首张正片图，同装三视图另行核验。
 
 [雁国官服与李斋升山装](character-assets.md#雁国官服与李斋升山装) · 帷湍、成笙和李斋首次有镜头色卡。第 28 集 18:13 的珠晶与供麒仅用于在位期，阳子第 6 集行旅装和第 39 集初敕分开取色。
 

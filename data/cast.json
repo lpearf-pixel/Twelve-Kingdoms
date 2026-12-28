@@ -105,7 +105,8 @@
     "青喜": "C103",
     "丕绪": "C104",
     "遂良": "C105",
-    "小明": "C106"
+    "小明": "C106",
+    "莲花": "C107"
   },
   "extra_colors": [],
   "aliases": {
@@ -665,6 +666,12 @@
         "出版 · DVD 十二国记的世界 · 风之海篇",
         "",
         "仅封绘，出版色。中央深色长发侧向左，蓝色长衣袖端有浅边。标题遮住下摆，底缘露鞋，足部与背后人物重叠。仅作篇章封绘，不能据此核定年龄或回戴装束。"
+      ],
+      [
+        "art_room",
+        "蓬莱学生 · 美术室",
+        "",
+        "仅核黑白出版图。不套用封面或 TV 配色。"
       ]
     ],
     "骁宗": [
@@ -1469,6 +1476,12 @@
         "蓬莱 · 《魔性之子》1991 初版",
         "",
         "仅初版出版色，不与新版或 TV 互用。"
+      ],
+      [
+        "art_room",
+        "教育实习 · 美术室",
+        "",
+        "仅核黑白出版图。不套用封面或 TV 配色。"
       ]
     ],
     "傲滥": [
@@ -1853,6 +1866,14 @@
         "论文表列形态，时期待核",
         "",
         "二手文献线索，未核译本原页。翼、兽足与尾的描述出处待核。"
+      ]
+    ],
+    "莲花": [
+      [
+        "fuushin",
+        "庆国 · 《风信》扉绘",
+        "",
+        "仅核黑白出版图。未核同版彩稿。"
       ]
     ]
   },
@@ -4175,7 +4196,8 @@
       "TAI10-C021": "age10",
       "TAI11-17-C021": "age11_17",
       "DVD022-C021": "dvd022",
-      "BX2I-C021": "box2_inner"
+      "BX2I-C021": "box2_inner",
+      "BOOK1P055-C021": "art_room"
     },
     "李斋": {
       "BOOK10V3-C023": "return",
@@ -4247,7 +4269,8 @@
     },
     "广濑": {
       "BOOK1-C040": "intern",
-      "BOOK1V1991-C040": "cover_1991"
+      "BOOK1V1991-C040": "cover_1991",
+      "BOOK1P055-C040": "art_room"
     },
     "白汕子": {
       "BOOK1-C024": "horai",
@@ -4323,6 +4346,9 @@
     },
     "丕绪": {
       "BOOK6-C104": "cover6"
+    },
+    "莲花": {
+      "BOOK6P285-C107": "fuushin"
     }
   },
   "credit_sources": {
@@ -4654,7 +4680,10 @@
     "BOOK8P185-C100": "https://www.shinchosha.co.jp/12kokuki/img/log/20140117_2.png",
     "BOOK8P185-C101": "https://www.shinchosha.co.jp/12kokuki/img/log/20140117_2.png",
     "BOOK8P185-C102": "https://www.shinchosha.co.jp/12kokuki/img/log/20140117_2.png",
-    "BOOK8P185-C103": "https://www.shinchosha.co.jp/12kokuki/img/log/20140117_2.png"
+    "BOOK8P185-C103": "https://www.shinchosha.co.jp/12kokuki/img/log/20140117_2.png",
+    "BOOK6P285-C107": "https://www.shinchosha.co.jp/12kokuki/img/log/20130718_2.png",
+    "BOOK1P055-C021": "https://www.shinchosha.co.jp/12kokuki/img/log/20120615_2.png",
+    "BOOK1P055-C040": "https://www.shinchosha.co.jp/12kokuki/img/log/20120615_2.png"
   },
   "knowledge_variants": {
     "泰麒": {

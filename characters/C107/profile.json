@@ -1,0 +1,42 @@
+{
+  "schema": 1,
+  "id": "C107",
+  "name": "莲花",
+  "aliases": [
+    "蓮花",
+    "れんか"
+  ],
+  "group": "庆国及庆国相关人物",
+  "role": "《丕绪之鸟·风信》中的少女",
+  "focus": "仰视与长发、交领、宽袖和腰后编织容器",
+  "variants": [
+    {
+      "id": "fuushin",
+      "title": "庆国 · 《风信》扉绘",
+      "note": "仅核黑白出版图。未核同版彩稿。",
+      "frame_ids": []
+    }
+  ],
+  "frames": [],
+  "colors": [],
+  "publications": [
+    {
+      "id": "BOOK6P285-C107",
+      "work": "丕緒の鳥",
+      "type": "黑白扉绘",
+      "notes": "展目107，新潮285页，《青阳之曲》74页。斜侧仰视画右，长发向后飘，深色交领外露浅色宽袖，腰后可见编织容器。衣摆与腿部重叠，鞋履未完整画出，背面待补。",
+      "source": "https://www.shinchosha.co.jp/12kokuki/log/51.html",
+      "image": "https://www.shinchosha.co.jp/12kokuki/img/log/20130718_1.png",
+      "status": "新潮社上下图已核，黑白待定色，页码据展目，未验画集原页",
+      "date": "2026-12-29",
+      "image_bottom": "https://www.shinchosha.co.jp/12kokuki/img/log/20130718_2.png",
+      "variant": "fuushin"
+    }
+  ],
+  "relations": [],
+  "candidate_episodes": [],
+  "artbook_pages": "《风信》新潮285页（青阳之曲74，已核出版社黑白扉绘）",
+  "turnaround": "未核齐",
+  "missing": "同版彩色依据、正侧背全身及鞋履",
+  "production_ready": false
+}
