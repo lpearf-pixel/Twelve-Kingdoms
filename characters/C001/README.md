@@ -182,6 +182,8 @@
 
 **小说正文** · [新潮文库《风之万里 黎明之空》下 · 第16页](https://www.shinchosha.co.jp/images_v2/book/browsing/124057/124057_2437.jpg)　兰玉提醒她换衣，担心桂桂看见血迹受惊。阳子随即去书房向远甫核实七成税的说法，正文未交代她已换衣。
 
+**TV 改编 · 墓前听述** · [TV《东之海神 西之沧海》· 发行方简介](https://www.nbcuni.co.jp/rondorobe/anime/blu-ray/12kokuki/)　发行方简介记载阳子一行去见延王时来到元斡由墓前。尚隆此时开始讲述即位约二十年后的往事。这个年数限定的是回忆中的事件，不能用来推算阳子到访时的在位年数。
+
 ## 出版目录线索
 
 **出版目录** · [姬路展《风之万里》小说插画目录第2页](https://yamadakawaraban.ninja-web.net/event2025_12himeji_Episode_Novel_TwelveKingdoms_Illustration.pdf#page=2)　《风之万里》展目81（旧版上卷49页／画集49页）、80（新潮上卷53页／画集61页）、85（旧版上卷191页／画集52页）。旧版对《久远之庭》，新潮对《青阳之曲》。仅列名，未核画面。

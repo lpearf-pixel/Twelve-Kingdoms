@@ -98,6 +98,12 @@
       "title": "出版 · DVD 东之海神第一卷",
       "note": "仅封绘，出版色。画左金发，黑色外层配浅色长袖，屈腿坐在高处，脚部与岩石重叠，双鞋不清。",
       "frame_ids": []
+    },
+    {
+      "id": "promo_da",
+      "title": "出版参考 · 系列宣传图",
+      "note": "左侧尚隆下方，左向侧脸。金色额发向上翘起，尖发束向脑后散开，耳前一缕长发垂至下颌。下方被杉本和阳子遮挡，衣摆与鞋不可见。",
+      "frame_ids": []
     }
   ],
   "frames": [
@@ -107,7 +113,7 @@
       "time": "04:23",
       "source": "https://tubitv.com/tv-shows/556904/s01-e40-ally-of-the-moon",
       "view": "斜面仰视",
-      "notes": "金发在额前分束，两侧长发垂过肩。视线朝画左上方，嘴微张。深蓝灰领上有白色折线，红褐细绳从下颌斜过领口。头顶和胸以下出画。",
+      "notes": "金发在额前分束，两侧长发垂过肩。视线朝画左上方，嘴微张。深蓝灰领上有白色折线，红褐细绳从下颌斜过领口。头顶和胸以下出画。画右鬓发在耳前分作两束，短束尖端靠近下颌，长束越过领口伸出画面。耳内呈暗红褐色。",
       "variant": "present",
       "path": "assets/stills/ep40/04-23.jpg",
       "url": "https://raw.githubusercontent.com/lpearf-pixel/Twelve-Kingdoms/main/assets/stills/ep40/04-23.jpg",
@@ -192,6 +198,24 @@
         267
       ],
       "frame": "R4101"
+    },
+    {
+      "part": "耳前长发",
+      "hex": "#D7BC65",
+      "xy": [
+        542,
+        370
+      ],
+      "frame": "R4001"
+    },
+    {
+      "part": "耳内暗部",
+      "hex": "#AA7E6D",
+      "xy": [
+        585,
+        263
+      ],
+      "frame": "R4001"
     }
   ],
   "publications": [
@@ -281,6 +305,17 @@
       "status": "已看包装缩图，出版色，画集内页未核",
       "date": "2026-12-26",
       "variant": "box4_inner"
+    },
+    {
+      "id": "PROMO1-C031",
+      "work": "dアニメストア",
+      "type": "平台宣传图",
+      "notes": "左侧尚隆下方，左向侧脸。金色额发向上翘起，尖发束向脑后散开，耳前一缕长发垂至下颌。下方被杉本和阳子遮挡，衣摆与鞋不可见。",
+      "source": "https://animestore.docomo.ne.jp/animestore/ci_pc?partId=11296043&workId=11296",
+      "image": "https://cs1.animestore.docomo.ne.jp/anime/1/12/96/dYyHew/11296_1_1.png?1747876897035=",
+      "status": "已看平台宣传图，非分集画面",
+      "date": "2026-12-28",
+      "variant": "promo_da"
     },
     {
       "id": "BOOK4",

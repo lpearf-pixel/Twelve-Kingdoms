@@ -849,7 +849,7 @@ BOOK10V4-C029 · 白銀の墟 玄の月（四） · [旧注待复核](design-rev
 
 |画面|出处与可见范围|
 |---|---|
-|[![尚隆 偏正面](../assets/stills/ep41/21-06.jpg)](../assets/stills/ep41/21-06.jpg)|[第 41 集](https://tubitv.com/tv-shows/556905/s01-e41-sea-god-of-the-east-azure-sea-of-the-west-pt-1) **21:06** · TV41-25<br>**偏正面**<br>右侧红绳束发，白色高领和金色领边。眉峰向内压，目光偏向画左，嘴闭合。高领两角向外翻，画左领面处于阴影，束发顶端与胸以下出画。|
+|[![尚隆 偏正面](../assets/stills/ep41/21-06.jpg)](../assets/stills/ep41/21-06.jpg)|[第 41 集](https://tubitv.com/tv-shows/556905/s01-e41-sea-god-of-the-east-azure-sea-of-the-west-pt-1) **21:06** · TV41-25<br>**偏正面**<br>右侧红绳束发，白色高领和金色领边。眉峰向内压，目光偏向画左，嘴闭合。高领两角向外翻，画左领面处于阴影，束发顶端与胸以下出画。额前发际中间呈尖角，两侧短发垂近眉尾。画左发束上的灰绿亮带呈锯齿形，与靠近中分线的深色发面分开。|
 |[![尚隆 左向站姿](../assets/stills/ep41/21-16.jpg)](../assets/stills/ep41/21-16.jpg)|[第 41 集](https://tubitv.com/tv-shows/556905/s01-e41-sea-god-of-the-east-azure-sea-of-the-west-pt-1) **21:16** · TV41-27<br>**左向站姿**<br>左起第二，深色长袍和长马尾，脚出画。马尾沿背部垂下，深色大袖末端露窄金边。腰下两片蓝灰衣料之间露出深色竖条，身前部分被成笙遮挡。|
 |[![尚隆 斜背上身](../assets/stills/ep41/21-48.jpg)](../assets/stills/ep41/21-48.jpg)|[第 41 集](https://tubitv.com/tv-shows/556905/s01-e41-sea-god-of-the-east-azure-sea-of-the-west-pt-1) **21:48** · TV41-31<br>**斜背上身**<br>后脑红色系绳与金色回纹领边，发尾出画。白色高领高出金边，马尾垂在画左，遮住部分后领纹样。|
 
@@ -876,7 +876,7 @@ BOOK10V4-C029 · 白銀の墟 玄の月（四） · [旧注待复核](design-rev
 |---|---|
 |[![六太 远景坐姿](../assets/stills/ep41/03-49.jpg)](../assets/stills/ep41/03-49.jpg)|[第 41 集](https://tubitv.com/tv-shows/556905/s01-e41-sea-god-of-the-east-azure-sea-of-the-west-pt-1) **03:49** · R4101<br>**远景坐姿**<br>左侧朱衡身后，可见金发、深色上衣和白袖，人物小且有遮挡。两段白袖斜向膝前并拢，画左袖上方有深色衣层。双足无法辨认，不作站姿。|
 |[![六太 左向侧坐局部](../assets/stills/ep40/04-14.jpg)](../assets/stills/ep40/04-14.jpg)|[第 40 集](https://tubitv.com/tv-shows/556904/s01-e40-ally-of-the-moon) **04:14** · R4002<br>**左向侧坐局部**<br>最右侧仅见部分金发、侧脸、白色袖口与手。脸和下肢均被裁切。|
-|[![六太 斜面仰视](../assets/stills/ep40/04-23.jpg)](../assets/stills/ep40/04-23.jpg)|[第 40 集](https://tubitv.com/tv-shows/556904/s01-e40-ally-of-the-moon) **04:23** · R4001<br>**斜面仰视**<br>金发在额前分束，两侧长发垂过肩。视线朝画左上方，嘴微张。深蓝灰领上有白色折线，红褐细绳从下颌斜过领口。头顶和胸以下出画。|
+|[![六太 斜面仰视](../assets/stills/ep40/04-23.jpg)](../assets/stills/ep40/04-23.jpg)|[第 40 集](https://tubitv.com/tv-shows/556904/s01-e40-ally-of-the-moon) **04:23** · R4001<br>**斜面仰视**<br>金发在额前分束，两侧长发垂过肩。视线朝画左上方，嘴微张。深蓝灰领上有白色折线，红褐细绳从下颌斜过领口。头顶和胸以下出画。画右鬓发在耳前分作两束，短束尖端靠近下颌，长束越过领口伸出画面。耳内呈暗红褐色。|
 
 ### 朱衡
 

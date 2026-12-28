@@ -8,7 +8,7 @@
 
 ![第 41 集 21:06 · 偏正面](../../assets/stills/ep41/21-06.jpg)
 
-[第 41 集 21:06 · 偏正面](https://tubitv.com/tv-shows/556905/s01-e41-sea-god-of-the-east-azure-sea-of-the-west-pt-1) · TV41-25 · early　右侧红绳束发，白色高领和金色领边。眉峰向内压，目光偏向画左，嘴闭合。高领两角向外翻，画左领面处于阴影，束发顶端与胸以下出画。
+[第 41 集 21:06 · 偏正面](https://tubitv.com/tv-shows/556905/s01-e41-sea-god-of-the-east-azure-sea-of-the-west-pt-1) · TV41-25 · early　右侧红绳束发，白色高领和金色领边。眉峰向内压，目光偏向画左，嘴闭合。高领两角向外翻，画左领面处于阴影，束发顶端与胸以下出画。额前发际中间呈尖角，两侧短发垂近眉尾。画左发束上的灰绿亮带呈锯齿形，与靠近中分线的深色发面分开。
 
 ## 剧情阶段与造型判断（含剧透）
 
@@ -31,6 +31,8 @@
 **第20集 · 俯拍宽袖与蓝腰带** `sleeve20`　EP20-C030 · 手抵面颊，屈臂遮衣，不并入雁国往事。　暂无已归类镜头
 
 **第10集 · 宽翻领与蓝灰袖** `encounter10`　UN10 画右局部，与第41集往事、第45集瀑布旁对谈分查。　暂无已归类镜头
+
+**出版参考 · 系列宣传图** `promo_da`　左上黑发高束，红色发绳露在发根，额角两缕发丝垂过眉侧。头向画左下，耳下可见浅色立领，胸前被六太挡住，双脚不可见。　暂无已归类镜头
 
 ## 人物关系与发生时点
 
@@ -129,6 +131,10 @@ AC14547 · 正面 · 遮足　深青王服，金色领缘和浅色褶摆，手�
 ![BOX4 盒内总览 发行方包装缩图](https://www.nbcuni.co.jp/rondorobe/anime/blu-ray/12kokuki/images/tokutenBox4.png)
 
 [BX4I-C030 BOX4 盒内总览 · 发行方包装缩图](https://www.nbcuni.co.jp/rondorobe/anime/blu-ray/12kokuki/)　画集第125页对应姬路展目337。右页靠右的人物披分层甲片，肩甲外扩，腰侧有佩刀，腿部分立。足端细节不清，不能据此定靴形或套用雁国朝服。 · [已看包装缩图，出版色，画集内页未核](https://www.nbcuni.co.jp/rondorobe/anime/blu-ray/12kokuki/images/tokutenBox4.png)
+
+![dアニメストア 平台宣传图](https://cs1.animestore.docomo.ne.jp/anime/1/12/96/dYyHew/11296_1_1.png?1747876897035=)
+
+[PROMO1-C030 dアニメストア · 平台宣传图](https://animestore.docomo.ne.jp/animestore/ci_pc?partId=11296043&workId=11296)　左上黑发高束，红色发绳露在发根，额角两缕发丝垂过眉侧。头向画左下，耳下可见浅色立领，胸前被六太挡住，双脚不可见。 · [已看平台宣传图，非分集画面](https://cs1.animestore.docomo.ne.jp/anime/1/12/96/dYyHew/11296_1_1.png?1747876897035=)
 
 ![东之海神 西之沧海 卷封](https://www.shinchosha.co.jp/12kokuki/img/common/book/124055/pc_book.png)
 

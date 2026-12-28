@@ -1,5 +1,7 @@
 # 十二国记｜原著与动画补完研究
 
+[雁国发束对照](docs/character-assets.md#尚隆与六太的发束) · 尚隆、六太在原宣传图各补 1 条标注，第 40、41 集旧帧补 4 个色样。[阳子档案](characters/C001/)区分墓前听述与元州往事。
+
 [蓬山篇第 18 集](docs/character-assets.md#蓬山的发束与袖褶) · 3 张既有截图补充 4 条人物说明和 4 个色样。[幼年泰麒](characters/C021/README.md)另列第 19 集探访李斋、骁宗时的选王进度。
 
 [采王与梨耀的领缘和耳饰](docs/character-assets.md#采王与梨耀的领缘和耳饰) · 第 27 集复核 3 张旧图，新增 4 个取色点。两人仍缺同装全身正侧背。
@@ -64,7 +66,7 @@
 
 [采麟与华胥扉绘](docs/portraits.md#采麟与华胥扉绘) · 采麒 C046 的彩封 `kasho` 与黑白扉绘 `kasho185` 分查。扉绘只见头颈，未计入正片。
 
-[系列宣传图](docs/portraits.md#系列宣传图) · `promo_da` 分查阳子、苍猿、乐俊、杉本和浅野。[蓝光第四盒内封](docs/portraits.md#蓝光第四盒内封) · `box4_inner` 分查尚隆甲胄与六太舟中坐姿。两图均为外链，不计入正片或分集配图。
+[系列宣传图](docs/portraits.md#系列宣传图) · `promo_da` 分查阳子、苍猿、乐俊、杉本、浅野、尚隆和六太。[蓝光第四盒内封](docs/portraits.md#蓝光第四盒内封) · `box4_inner` 分查尚隆甲胄与六太舟中坐姿。两图均为外链，不计入正片或分集配图。
 
 [芳国送信场次取色](docs/character-assets.md#芳国送信场次取色) · 第 40 集桓魋的灰蓝衣领、额发亮带与月溪的髻饰、肘前镶边。
 
@@ -192,7 +194,7 @@
 
 [景麒](characters/C002/) · [乐俊](characters/C003/) · [铃](characters/C004/) · [祥琼](characters/C005/) · [泰麒](characters/C021/) · [骁宗](characters/C022/) · [李斋](characters/C023/) · [尚隆](characters/C030/) · [六太](characters/C031/)
 
-[姓名查询](characters/index.json) · [关系表](characters/relations.json) · [单人数据示例](characters/C001/profile.json)。个人页包含同框补注和新增取色，[66 张正片截图、108 条人物标注](docs/stills.md)与[324 个实测取色点](docs/character-assets.md)分开计数。
+[姓名查询](characters/index.json) · [关系表](characters/relations.json) · [单人数据示例](characters/C001/profile.json)。个人页包含同框补注和新增取色，[66 张正片截图、108 条人物标注](docs/stills.md)与[328 个实测取色点](docs/character-assets.md)分开计数。
 
 |[渡边老师](characters/C053/) · 01 集 10:36|[天犬](characters/C052/)与更夜 · 41 集 09:16|
 |---|---|

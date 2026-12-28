@@ -8,7 +8,7 @@
 
 ![第 40 集 04:23 · 斜面仰视](../../assets/stills/ep40/04-23.jpg)
 
-[第 40 集 04:23 · 斜面仰视](https://tubitv.com/tv-shows/556904/s01-e40-ally-of-the-moon) · R4001 · present　金发在额前分束，两侧长发垂过肩。视线朝画左上方，嘴微张。深蓝灰领上有白色折线，红褐细绳从下颌斜过领口。头顶和胸以下出画。
+[第 40 集 04:23 · 斜面仰视](https://tubitv.com/tv-shows/556904/s01-e40-ally-of-the-moon) · R4001 · present　金发在额前分束，两侧长发垂过肩。视线朝画左上方，嘴微张。深蓝灰领上有白色折线，红褐细绳从下颌斜过领口。头顶和胸以下出画。画右鬓发在耳前分作两束，短束尖端靠近下颌，长束越过领口伸出画面。耳内呈暗红褐色。
 
 ## 剧情阶段与造型判断（含剧透）
 
@@ -39,6 +39,8 @@
 **出版 · DVD 月之影 影之海 转章** `dvd012`　仅封绘，出版色。左侧浅发，蓝衣白袖，坐在横栏上俯身低头，露出一只鞋。另一脚被挡，年代待核。　暂无已归类镜头
 
 **出版 · DVD 东之海神第一卷** `dvd019`　仅封绘，出版色。画左金发，黑色外层配浅色长袖，屈腿坐在高处，脚部与岩石重叠，双鞋不清。　暂无已归类镜头
+
+**出版参考 · 系列宣传图** `promo_da`　左侧尚隆下方，左向侧脸。金色额发向上翘起，尖发束向脑后散开，耳前一缕长发垂至下颌。下方被杉本和阳子遮挡，衣摆与鞋不可见。　暂无已归类镜头
 
 ## 人物关系与发生时点
 
@@ -171,6 +173,10 @@ AC14540 · 近正面 · 见鞋　人形金发束起，黑白袖层、系带与�
 ![BOX4 盒内总览 发行方包装缩图](https://www.nbcuni.co.jp/rondorobe/anime/blu-ray/12kokuki/images/tokutenBox4.png)
 
 [BX4I-C031 BOX4 盒内总览 · 发行方包装缩图](https://www.nbcuni.co.jp/rondorobe/anime/blu-ray/12kokuki/)　画集第125页对应姬路展目337。右页靠左，浅色长发、蓝色衣层，坐在木舟中，下身被船舷遮挡。与第42集额链造型分开。 · [已看包装缩图，出版色，画集内页未核](https://www.nbcuni.co.jp/rondorobe/anime/blu-ray/12kokuki/images/tokutenBox4.png)
+
+![dアニメストア 平台宣传图](https://cs1.animestore.docomo.ne.jp/anime/1/12/96/dYyHew/11296_1_1.png?1747876897035=)
+
+[PROMO1-C031 dアニメストア · 平台宣传图](https://animestore.docomo.ne.jp/animestore/ci_pc?partId=11296043&workId=11296)　左侧尚隆下方，左向侧脸。金色额发向上翘起，尖发束向脑后散开，耳前一缕长发垂至下颌。下方被杉本和阳子遮挡，衣摆与鞋不可见。 · [已看平台宣传图，非分集画面](https://cs1.animestore.docomo.ne.jp/anime/1/12/96/dYyHew/11296_1_1.png?1747876897035=)
 
 ![东之海神 西之沧海 卷封](https://www.shinchosha.co.jp/12kokuki/img/common/book/124055/pc_book.png)
 
