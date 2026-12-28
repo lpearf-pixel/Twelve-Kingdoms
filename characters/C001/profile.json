@@ -14,7 +14,7 @@
   ],
   "group": "庆国及庆国相关人物",
   "role": "景王，蓬莱出身",
-  "focus": "校服、行旅装、朝服分开，教室迈步核双鞋遮挡，第41集查行旅腰结，第1集回望查校服领结，第7集查行旅斜襟，第10集查发束，第25集查冠侧与耳饰，第2集查渡海校服后领",
+  "focus": "校服、行旅装、朝服分开，教室迈步核双鞋遮挡，第41集查行旅腰结，第1集回望查校服领结，第7集查行旅斜襟，第10集查发束，第25集查冠侧与耳饰，第2集查渡海校服后领，第35集查笠檐与垂布",
   "variants": [
     {
       "id": "school",
@@ -195,6 +195,12 @@
       "id": "room32",
       "title": "庆国 · 第32集与远甫同框",
       "note": "画左后方，红发束起，灰蓝高领外叠深色交领和褐粉宽袖，浅色腰结两端垂下。下摆与鞋出画。与行旅装、初敕朝服和冠服分开。",
+      "frame_ids": []
+    },
+    {
+      "id": "hat35",
+      "title": "庆国 · 第35集笠下持剑",
+      "note": "只见笠、垂布、眼眉和手部。可与 meikaku33 对照，不能据此合并衣装，也不补早期行旅装。",
       "frame_ids": []
     },
     {
@@ -2059,7 +2065,7 @@
       "sha256": "e603044b2503bc2baeaed67db0b4e5e13ea549e217079cd30ff5ee89451a8dce",
       "view": "斜面特写",
       "variant": "tears38",
-      "notes": "斜面特写，足部未完整显示。眼下泪痕与红发，不能据此判定服装。",
+      "notes": "斜面特写，足部未完整显示。眼下亮线与红发，不能据此判定服装。",
       "status": "已验图，时间码待核",
       "date": "2026-12-19",
       "feet_visible": false,
@@ -2775,6 +2781,35 @@
         563
       ],
       "supplemental_view": true
+    },
+    {
+      "id": "FD35-C001",
+      "episode": 35,
+      "time": null,
+      "source": "https://bangumi.org/seasons/37904",
+      "image": "https://i.fod.fujitv.co.jp/img/program/5550/episode/5550110035_a2d03cfb20b6cfdbba5f6e3ae0b46ce06.jpg?lt=Thu%2C+10+Aug+2023+09%3A25%3A03+GMT",
+      "sha256": "d09c673ffe25690032c1eb29aae65db48516ad5e2271d3f39df6e794a8b1a98d",
+      "view": "笠下近正面",
+      "variant": "hat35",
+      "notes": "笠下近正面。宽檐下沿呈黑色弧带，浅灰垂布分列脸侧。短额发从檐下露出，双眉向内压低，绿眼下视。画右手指搭在前景黑金剑具上。笠顶、衣身和鞋出画。",
+      "status": "已验图，时间码待核",
+      "date": "2026-12-29",
+      "feet_visible": false,
+      "full_body": false,
+      "preview_sample": {
+        "part": "笠面暗部",
+        "xy": [
+          520,
+          87
+        ],
+        "hex": "#535145"
+      },
+      "provider": "FOD",
+      "size": [
+        1000,
+        563
+      ],
+      "supplemental_view": false
     }
   ],
   "design_references": [

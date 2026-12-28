@@ -11,7 +11,7 @@
   ],
   "group": "戴国与蓬山",
   "role": "戴国麒麟",
-  "focus": "蓬莱雪庭分小说与 TV，另分蓬莱学生、蓬山幼年（第21集微笑）、回戴和麒麟形态，第16集足部受遮，第18集查背面裤脚与鞋跟，第19集查散发肩线",
+  "focus": "蓬莱雪庭分小说与 TV，另分蓬莱学生、蓬山幼年（第21集微笑）、回戴和麒麟形态，第16集足部受遮，第18集查背面裤脚与鞋跟，第19集查散发肩线，第17集查耳后发丝",
   "variants": [
     {
       "id": "child",
@@ -1229,6 +1229,35 @@
           268
         ],
         "hex": "#4E5356"
+      },
+      "provider": "FOD",
+      "size": [
+        1000,
+        563
+      ],
+      "supplemental_view": true
+    },
+    {
+      "id": "FD17-C021",
+      "episode": 17,
+      "time": null,
+      "source": "https://bangumi.org/seasons/37904",
+      "image": "https://i.fod.fujitv.co.jp/img/program/5550/episode/5550110017_a2d0341d611e4418809abfdcf8aa89336.jpg?lt=Thu%2C+10+Aug+2023+09%3A25%3A02+GMT",
+      "sha256": "defb65a11958e0f0e3013ec450c73f595e12fc491b7497ae16956de2c241f97e",
+      "view": "右向仰头侧脸",
+      "variant": "child",
+      "notes": "右向仰头侧脸。画左，黑发亮带在鬓角上方折转，发丝贴着耳后垂下。下巴抬起，浅领下有深色窄边。头肩以外及鞋出画。仅补 DA17。",
+      "status": "已验图，时间码待核",
+      "date": "2026-12-29",
+      "feet_visible": false,
+      "full_body": false,
+      "preview_sample": {
+        "part": "耳前暗发",
+        "xy": [
+          276,
+          390
+        ],
+        "hex": "#26271F"
       },
       "provider": "FOD",
       "size": [

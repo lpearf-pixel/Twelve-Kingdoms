@@ -7,7 +7,7 @@
   ],
   "group": "庆国及庆国相关人物",
   "role": "巧国出身的半兽，阳子的旅伴",
-  "focus": "鼠形查背负方式与尾端，人形另查含鞋站姿，第41集查颈巾结，第10集查颊毛与前爪，第22集查颈巾双尾",
+  "focus": "鼠形查背负方式与尾端，人形另查含鞋站姿，第41集查颈巾结，第10集查颊毛与前爪，第22集查颈巾双尾，第22集分查托鸟与伸爪",
   "variants": [
     {
       "id": "rat",
@@ -692,6 +692,35 @@
         563
       ],
       "supplemental_view": true
+    },
+    {
+      "id": "FD22-C003",
+      "episode": 22,
+      "time": null,
+      "source": "https://bangumi.org/seasons/37904",
+      "image": "https://i.fod.fujitv.co.jp/img/program/5550/episode/5550110022_a2d03757d5acc1fee639c2e4084cce69d.jpg?lt=Thu%2C+10+Aug+2023+09%3A25%3A02+GMT",
+      "sha256": "d4deb285c5edae9213b26246da8907b5ab2f91fc2a34b0e1f0cf39c164eeb0b6",
+      "view": "鼠形右向侧面",
+      "variant": "rat",
+      "notes": "鼠形右向侧面。小鸟双足落在抬起的前爪上，尾羽沿画右垂下。眉上长毛上翘，颊下长须垂到颈巾旁。耳顶、后足和鼠尾出画。与 DA22 鸟停书上的构图区分。",
+      "status": "已验图，时间码待核",
+      "date": "2026-12-29",
+      "feet_visible": false,
+      "full_body": false,
+      "preview_sample": {
+        "part": "颊毛",
+        "xy": [
+          339,
+          202
+        ],
+        "hex": "#E7D0A7"
+      },
+      "provider": "FOD",
+      "size": [
+        1000,
+        563
+      ],
+      "supplemental_view": false
     }
   ],
   "knowledge_notes": [

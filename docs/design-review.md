@@ -1,5 +1,14 @@
 # 造型确认记录
 
+## 元州篇两幅未归人配图
+
+2026-12-29 核看 [FOD 分集目录](https://bangumi.org/seasons/37904)。均无时间码，暂不计入人物档案或色卡。与 HU43 分开核对。
+
+|图号与出处|待核内容|
+|---|---|
+|[<img src="https://i.fod.fujitv.co.jp/img/program/5550/episode/5550110043_a2d03567f720e531e079e7b0abdb419e2.jpg?lt=Thu%2C+10+Aug+2023+09%3A25%3A03+GMT" width="260" alt="FD43"/>](https://bangumi.org/seasons/37904)|FD43 · 第 43 集。黑发低束、红紫发带、浅色翻领，背景为山石。仅见头肩，缺少相邻称呼，不能仅凭束发归为尚隆。|
+|[<img src="https://i.fod.fujitv.co.jp/img/program/5550/episode/5550110044_a2d033748b8f0959b20ecef2521c2030f.jpg?lt=Thu%2C+10+Aug+2023+09%3A25%3A04+GMT" width="260" alt="FD44"/>](https://bangumi.org/seasons/37904)|FD44 · 第 44 集。左侧浅色包头、鬓边露金发，右侧黑发男子侧脸。肩部重叠，下身出画。尚隆与六太的身份及是否背负均需前后镜头确认。|
+
 ## 第 43 集侧脸待核
 
 [![HU43 侧脸待核](https://images.prod.hjholdings.tv/d3urerHm/uploads/migration/77de32f3-9be6-43d0-9c32-3104944b70be.jpg?h=447&q=80&w=331)](https://www.hulu.jp/watch/60740278)

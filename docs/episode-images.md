@@ -1,5 +1,18 @@
 # 分集彩色参考
 
+## 阳子笠下正脸与乐俊托鸟
+
+2026-12-29 核看 FOD 分集配图。第 35 集按 `hat35` 查询，可与 HU33 侧脸对照。两图都看不到整套衣服。第 22 集的鸟停在乐俊前爪上，第 13 集的月轮位于景麒脸侧。第 17 集沿用 DA17 构图，只补两人细节。
+
+时间码均待核。取样基于返回的 1000×563 PNG，坐标从左上起，取 5×5 像素各通道中位数。配图色与正片色卡分列。
+
+|分集配图与出处|人物与可见范围|
+|---|---|
+|[![第 35 集](https://i.fod.fujitv.co.jp/img/program/5550/episode/5550110035_a2d03cfb20b6cfdbba5f6e3ae0b46ce06.jpg?lt=Thu%2C+10+Aug+2023+09%3A25%3A03+GMT)](https://bangumi.org/seasons/37904)|[中岛阳子](../characters/C001/) · FD35-C001 · 笠下近正面。宽檐下沿呈黑色弧带，浅灰垂布分列脸侧。短额发从檐下露出，双眉向内压低，绿眼下视。画右手指搭在前景黑金剑具上。笠顶、衣身和鞋出画。 笠面暗部 (520,87) `#535145`|
+|[![第 22 集](https://i.fod.fujitv.co.jp/img/program/5550/episode/5550110022_a2d03757d5acc1fee639c2e4084cce69d.jpg?lt=Thu%2C+10+Aug+2023+09%3A25%3A02+GMT)](https://bangumi.org/seasons/37904)|[乐俊](../characters/C003/) · FD22-C003 · 鼠形右向侧面。小鸟双足落在抬起的前爪上，尾羽沿画右垂下。眉上长毛上翘，颊下长须垂到颈巾旁。耳顶、后足和鼠尾出画。与 DA22 鸟停书上的构图区分。 颊毛 (339,202) `#E7D0A7`|
+|[![第 13 集](https://i.fod.fujitv.co.jp/img/program/5550/episode/5550110013_a2d03c7188c8dbfbae1ebb3adea2e09a6.jpg?lt=Thu%2C+10+Aug+2023+09%3A25%3A02+GMT)](https://bangumi.org/seasons/37904?order=DESC&page=2)|[景麒](../characters/C002/) · FD13-C002 · 受缚近正面特写。画左有月轮，浅发弧形垂下，遮住一眼。另一眼下有细亮线，几绺细发斜过面颊，嘴唇微分。头顶、肩下及鞋出画。夜景不定常光发色。 浅发暗面 (493,86) `#888A7D`|
+|[![第 17 集](https://i.fod.fujitv.co.jp/img/program/5550/episode/5550110017_a2d0341d611e4418809abfdcf8aa89336.jpg?lt=Thu%2C+10+Aug+2023+09%3A25%3A02+GMT)](https://bangumi.org/seasons/37904)|[泰麒](../characters/C021/) · FD17-C021 · 右向仰头侧脸。画左，黑发亮带在鬓角上方折转，发丝贴着耳后垂下。下巴抬起，浅领下有深色窄边。头肩以外及鞋出画。仅补 DA17。 耳前暗发 (276,390) `#26271F`<br>[景麒](../characters/C002/) · FD17-C002 · 兽形左向侧面。画右，角干向左上伸出，两处分枝可辨。浅鬃分束垂过颊侧，鼻端下方另有细长毛束。耳尖、躯干和四蹄不全。仅补 DA17。 角干 (451,155) `#967959`|
+
 ## 祥琼持杯与渡海时的芥瑚
 
 2026-12-28 核看 FOD 分集配图。仅第 40 集为新增人物构图，右前方人物暂不归档。其余四幅与对应 DA 构图合并统计。第 15 集可见双眼，原侧面改为俯首。均无时间码。色样来自返回的 1000×563 PNG，以左上为原点取 5×5 像素各通道中位数，仅供配图对照。
@@ -368,7 +381,7 @@ U-NEXT · 2026-12-21 · 6 张配图，7 条标注。第 25 集同框按人分列
 |[![第 33 集](https://cs1.animestore.docomo.ne.jp/anime/1/12/96/dYyHew/033/gINJTQ/11296033_1_6.png?1427216400000)](https://animestore.docomo.ne.jp/animestore/cd_pc?partId=11296033)|第 33 集<br>[祥琼](../characters/C005/) · DA33-C005 · 左向侧面，足部未完整显示。左侧长发下层披散，上层束环见 FD33-C005。灰绿外层、粉色交领，腰下被裁。|
 |[![第 36 集](https://cs1.animestore.docomo.ne.jp/anime/1/12/96/dYyHew/036/q-_hng/11296036_1_6.png?1427216400000)](https://animestore.docomo.ne.jp/animestore/cd_pc?partId=11296036)|第 36 集<br>[中岛阳子](../characters/C001/) · DA36-C001 · 左向站姿，鞋入画。右侧红发高束，甲片、浅色腰下衣层、绑腿和深鞋可辨，右缘有人物遮挡。武装不可代替初敕。|
 |[![第 37 集](https://cs1.animestore.docomo.ne.jp/anime/1/12/96/dYyHew/037/4KIDFQ/11296037_1_6.png?1427216400000)](https://animestore.docomo.ne.jp/animestore/cd_pc?partId=11296037)|第 37 集 · 足部不全<br>[中岛阳子](../characters/C001/) · DA37-C001 · 近正面　交锋时压眉咬牙，剑刃遮住面部边缘。|
-|[![第 38 集](https://cs1.animestore.docomo.ne.jp/anime/1/12/96/dYyHew/038/-ich1g/11296038_1_6.png?1427216400000)](https://animestore.docomo.ne.jp/animestore/cd_pc?partId=11296038)|第 38 集 · 足部不全<br>[中岛阳子](../characters/C001/) · DA38-C001 · 斜面特写　眼下泪痕与红发，不能据此判定服装。|
+|[![第 38 集](https://cs1.animestore.docomo.ne.jp/anime/1/12/96/dYyHew/038/-ich1g/11296038_1_6.png?1427216400000)](https://animestore.docomo.ne.jp/animestore/cd_pc?partId=11296038)|第 38 集 · 足部不全<br>[中岛阳子](../characters/C001/) · DA38-C001 · 斜面特写　眼下亮线与红发，不能据此判定服装。|
 |[![第 39 集](https://cs1.animestore.docomo.ne.jp/anime/1/12/96/dYyHew/039/81vtww/11296039_1_6.png?1427216400000)](https://animestore.docomo.ne.jp/animestore/cd_pc?partId=11296039)|第 39 集 · 足部不全<br>[中岛阳子](../characters/C001/) · DA39-C001 · 仰视骑姿　红发后扬，胸甲、斜带、腰结、护腕可见，骑乘遮腿。与初敕、冠服隔离。Hulu 同构图补注：画左肩后露剑柄，斜带横过胸甲，画右肩甲下的衣袖在肘部收拢。<br>[景麒](../characters/C002/) · DA39-C002 · 正面兽形　前景独角、长耳、浅金鬃毛，胸以下出画。与人形分开。Hulu 同构图补注：双耳向两侧伸展，独角两侧的长鬃垂过眼旁，画右鬃发向外翻起。|
 |[![第 40 集](https://cs1.animestore.docomo.ne.jp/anime/1/12/96/dYyHew/040/NvTYpg/11296040_1_6.png?1427216400000)](https://animestore.docomo.ne.jp/animestore/cd_pc?partId=11296040)|第 40 集 · 足部不全<br>[桓魋](../characters/C009/) · DA40-C009 · 斜正面　夜景，束发、浅色高领和金饰。暗处偏蓝。|
 |[![第 41 集](https://cs1.animestore.docomo.ne.jp/anime/1/12/96/dYyHew/041/t9Umow/11296041_1_6.png?1427216400000)](https://animestore.docomo.ne.jp/animestore/cd_pc?partId=11296041)|第 41 集 · 足部不全<br>[六太](../characters/C031/) · DA41-C031 · 斜正面　左侧金发，垂眼看向画面下方。深衣领口有浅边，肩下可见浅色横条，胸前串珠上段橙红、下段青绿。头顶及腰以下出画。<br>[更夜](../characters/C035/) · DA41-C035 · 斜侧　右侧幼年更夜，短发贴颊，眉心收紧，额头、鼻梁与面颊有擦痕。灰褐披布在下颌偏画左处打结，腰以下出画。|

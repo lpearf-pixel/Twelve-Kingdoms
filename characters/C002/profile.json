@@ -8,7 +8,7 @@
   ],
   "group": "庆国及庆国相关人物",
   "role": "庆国麒麟",
-  "focus": "人形长袍与麒麟形态分开，教室屈膝分查低头与抬头，第1集站姿查腰带与袖口，第36集查青绿衣白领，第25集查人形领缘",
+  "focus": "人形长袍与麒麟形态分开，教室屈膝分查低头与抬头，第1集站姿查腰带与袖口，第36集查青绿衣白领，第25集查人形领缘，第13集查遮眼发束，第17集查分枝与颌下毛束",
   "variants": [
     {
       "id": "school",
@@ -40,7 +40,7 @@
     {
       "id": "bound",
       "title": "庆国 · 受缚",
-      "note": "第13集额面覆索与深色包覆限此场景，不作常服。HU13 可查胸前斜绕与披布长褶。",
+      "note": "第13集额面覆索与深色包覆限此场景，不作常服。HU13 可查胸前斜绕与披布长褶，FD13 查垂发与眼下亮线。",
       "frame_ids": []
     },
     {
@@ -854,6 +854,64 @@
           370
         ],
         "hex": "#51545B"
+      },
+      "provider": "FOD",
+      "size": [
+        1000,
+        563
+      ],
+      "supplemental_view": true
+    },
+    {
+      "id": "FD13-C002",
+      "episode": 13,
+      "time": null,
+      "source": "https://bangumi.org/seasons/37904?order=DESC&page=2",
+      "image": "https://i.fod.fujitv.co.jp/img/program/5550/episode/5550110013_a2d03c7188c8dbfbae1ebb3adea2e09a6.jpg?lt=Thu%2C+10+Aug+2023+09%3A25%3A02+GMT",
+      "sha256": "4fe44aa240270bc4005c68135abd26fab30b8a9025a7b595b4bfc4fbe739fe2d",
+      "view": "受缚近正面特写",
+      "variant": "bound",
+      "notes": "受缚近正面特写。画左有月轮，浅发弧形垂下，遮住一眼。另一眼下有细亮线，几绺细发斜过面颊，嘴唇微分。头顶、肩下及鞋出画。夜景不定常光发色。",
+      "status": "已验图，时间码待核",
+      "date": "2026-12-29",
+      "feet_visible": false,
+      "full_body": false,
+      "preview_sample": {
+        "part": "浅发暗面",
+        "xy": [
+          493,
+          86
+        ],
+        "hex": "#888A7D"
+      },
+      "provider": "FOD",
+      "size": [
+        1000,
+        563
+      ],
+      "supplemental_view": false
+    },
+    {
+      "id": "FD17-C002",
+      "episode": 17,
+      "time": null,
+      "source": "https://bangumi.org/seasons/37904",
+      "image": "https://i.fod.fujitv.co.jp/img/program/5550/episode/5550110017_a2d0341d611e4418809abfdcf8aa89336.jpg?lt=Thu%2C+10+Aug+2023+09%3A25%3A02+GMT",
+      "sha256": "defb65a11958e0f0e3013ec450c73f595e12fc491b7497ae16956de2c241f97e",
+      "view": "兽形左向侧面",
+      "variant": "beast",
+      "notes": "兽形左向侧面。画右，角干向左上伸出，两处分枝可辨。浅鬃分束垂过颊侧，鼻端下方另有细长毛束。耳尖、躯干和四蹄不全。仅补 DA17。",
+      "status": "已验图，时间码待核",
+      "date": "2026-12-29",
+      "feet_visible": false,
+      "full_body": false,
+      "preview_sample": {
+        "part": "角干",
+        "xy": [
+          451,
+          155
+        ],
+        "hex": "#967959"
       },
       "provider": "FOD",
       "size": [
