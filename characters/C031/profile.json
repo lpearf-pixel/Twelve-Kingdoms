@@ -42,7 +42,7 @@
     {
       "id": "yuan",
       "title": "雁国往事 · 与幼年更夜同框",
-      "note": "第41集分集图，深衣浅领。第42集额链造型另查 captive。",
+      "note": "DA41-C031 深衣浅边，胸前可辨橙红与青绿色串珠。第42集额链造型另查 captive。",
       "frame_ids": []
     },
     {
@@ -402,6 +402,17 @@
       "source": "TV 第42集 · Filmarks 分集简介（二手）",
       "url": "https://filmarks.com/animes/324/486",
       "evidence": "tv_synopsis"
+    },
+    {
+      "subject": "C031",
+      "object": "C036",
+      "subject_name": "六太",
+      "object_name": "斡由",
+      "relation": "前往告知自己要回关弓",
+      "period": "TV 第44集，元州往事。简介只交代来意，未说明斡由是否同意或六太是否已经成行。",
+      "source": "TV 第44集 · U-NEXT 分集简介",
+      "url": "https://video.unext.jp/title/SID0002220",
+      "evidence": "tv_synopsis"
     }
   ],
   "candidate_episodes": [
@@ -504,7 +515,7 @@
       "sha256": "acc5b61ed1e5e538471c93c8889b83c93235ead825fa2c7bf0d6bfb5ff503fb4",
       "view": "斜正面",
       "variant": "yuan",
-      "notes": "斜正面，足部未完整显示。左侧金发，深衣浅领。雁国回忆。",
+      "notes": "斜正面，足部未完整显示。左侧金发，垂眼看向画面下方。深衣领口有浅边，肩下可见浅色横条，胸前串珠上段橙红、下段青绿。头顶及腰以下出画。",
       "status": "已验图，时间码待核",
       "date": "2026-12-19",
       "feet_visible": false,

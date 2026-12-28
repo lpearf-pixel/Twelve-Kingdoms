@@ -28,6 +28,10 @@
 
 **出版目录** · [姬路动画展目 298–315](https://yamadakawaraban.ninja-web.net/event2025_12himeji_Extra1_TVanimation_TwelveKingdoms_Illustration.pdf#page=3)　成笙，展号306对应94a，300对应94b。两份目录指向同一组设定，不重复计图。
 
+## 当时所知与行动
+
+**TV 第44集 · 决堤后** · [TV 第44集 · U-NEXT 分集简介](https://video.unext.jp/title/SID0002220)　部下报告民众与州师发生冲突后，成笙率先赶往现场救民。简介未说明他此时是否知道斡由下令。
+
 ## 镜头色样
 
 ![镜头色值与坐标](colors.svg)

@@ -1,5 +1,12 @@
 # 分集彩色参考
 
+## 六太的串珠与幼年更夜的披布
+
+[Hulu 日本第 41 集](https://www.hulu.jp/the-twelve-kingdoms/assets?ht=episode&so=ena)的[横版缩略图](https://images.prod.hjholdings.tv/d3urerHm/uploads/migration/4fbe89d4-03fc-4d72-87c2-4f3bad190208.jpg?h=447&q=80&w=331)与 DA41 两条记录所述同框构图一致。以下细节依据 Hulu 版补注，沿用原编号，不另计图。两人都看不到鞋，时间码待核。
+
+- [六太](../characters/C031/) DA41-C031 · 深色上衣的浅边折向胸前，串珠分橙红与青绿两段。只用于与幼年更夜同框的往事。
+- [更夜](../characters/C035/) DA41-C035 · 额颊可见擦痕，布结靠近下颌。对照[第 41 集 09:16](../assets/stills/ep41/09-16.jpg)的夜景侧面时，只比较布结位置，不套用亮度和颜色。
+
 ## 蓉可的交领与更夜的兜帽
 
 2026-12-27 核看 Tubi 竖版配图。每集只收一个构图，横版不另计。两图均无时间码，取样仅代表平台配图，坐标见[分集表](../data/episode-images.csv)。
@@ -261,7 +268,7 @@ U-NEXT · 2026-12-21 · 6 张配图，7 条标注。第 25 集同框按人分列
 |[![第 38 集](https://cs1.animestore.docomo.ne.jp/anime/1/12/96/dYyHew/038/-ich1g/11296038_1_6.png?1427216400000)](https://animestore.docomo.ne.jp/animestore/cd_pc?partId=11296038)|第 38 集 · 足部不全<br>[中岛阳子](../characters/C001/) · DA38-C001 · 斜面特写　眼下泪痕与红发，不能据此判定服装。|
 |[![第 39 集](https://cs1.animestore.docomo.ne.jp/anime/1/12/96/dYyHew/039/81vtww/11296039_1_6.png?1427216400000)](https://animestore.docomo.ne.jp/animestore/cd_pc?partId=11296039)|第 39 集 · 足部不全<br>[中岛阳子](../characters/C001/) · DA39-C001 · 仰视骑姿　红发后扬，胸甲、斜带、腰结、护腕可见，骑乘遮腿。与初敕、冠服隔离。<br>[景麒](../characters/C002/) · DA39-C002 · 正面兽形　前景独角、长耳、浅金鬃毛，胸以下出画。与人形分开。|
 |[![第 40 集](https://cs1.animestore.docomo.ne.jp/anime/1/12/96/dYyHew/040/NvTYpg/11296040_1_6.png?1427216400000)](https://animestore.docomo.ne.jp/animestore/cd_pc?partId=11296040)|第 40 集 · 足部不全<br>[桓魋](../characters/C009/) · DA40-C009 · 斜正面　夜景，束发、浅色高领和金饰。暗处偏蓝。|
-|[![第 41 集](https://cs1.animestore.docomo.ne.jp/anime/1/12/96/dYyHew/041/t9Umow/11296041_1_6.png?1427216400000)](https://animestore.docomo.ne.jp/animestore/cd_pc?partId=11296041)|第 41 集 · 足部不全<br>[六太](../characters/C031/) · DA41-C031 · 斜正面　左侧金发，深衣浅领。雁国回忆。<br>[更夜](../characters/C035/) · DA41-C035 · 斜侧　右侧短发，肩头系布，幼年与六太同框。|
+|[![第 41 集](https://cs1.animestore.docomo.ne.jp/anime/1/12/96/dYyHew/041/t9Umow/11296041_1_6.png?1427216400000)](https://animestore.docomo.ne.jp/animestore/cd_pc?partId=11296041)|第 41 集 · 足部不全<br>[六太](../characters/C031/) · DA41-C031 · 斜正面　左侧金发，垂眼看向画面下方。深衣领口有浅边，肩下可见浅色横条，胸前串珠上段橙红、下段青绿。头顶及腰以下出画。<br>[更夜](../characters/C035/) · DA41-C035 · 斜侧　右侧幼年更夜，短发贴颊，眉心收紧，额头、鼻梁与面颊有擦痕。灰褐披布在下颌偏画左处打结，腰以下出画。|
 |[![第 42 集](https://cs1.animestore.docomo.ne.jp/anime/1/12/96/dYyHew/042/qQASug/11296042_1_6.png?1427216400000)](https://animestore.docomo.ne.jp/animestore/cd_pc?partId=11296042)|第 42 集 · 足部不全<br>[六太](../characters/C031/) · DA42-C031 · 近正面　额前细链和中央珠饰，视线向下。与第41集衣饰分开。|
 |[![第 44 集](https://cs1.animestore.docomo.ne.jp/anime/1/12/96/dYyHew/044/AwJA6g/11296044_1_6.png?1427216400000)](https://animestore.docomo.ne.jp/animestore/cd_pc?partId=11296044)|第 44 集 · 足部不全<br>[更夜](../characters/C035/) · DA44-C035 · 左向侧面　右侧长发束起，浅色宽袖，手抚天犬。<br>[天犬](../characters/C052/) · DA44-C052 · 右向侧面　左侧红紫毛、浅色斑纹及眼部，吻部受手掌遮挡。|
 |[![第 45 集](https://cs1.animestore.docomo.ne.jp/anime/1/12/96/dYyHew/045/g_CEsw/11296045_1_6.png?1427216400000)](https://animestore.docomo.ne.jp/animestore/cd_pc?partId=11296045)|第 45 集 · 足部不全<br>[中岛阳子](../characters/C001/) · DA45-C001 · 右向侧面　瀑布前画左，红发高束，怀抱浅色物件，下摆出画。与第6集行旅装分开。<br>[尚隆](../characters/C030/) · DA45-C030 · 斜正面　瀑布前画右，蓝灰外衣、浅色领巾，腰间佩剑，转章对谈。|

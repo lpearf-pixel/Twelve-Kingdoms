@@ -129,6 +129,17 @@
       "source": "TV 第42集 · Filmarks 分集简介（二手）",
       "url": "https://filmarks.com/animes/324/486",
       "evidence": "tv_synopsis"
+    },
+    {
+      "subject": "C031",
+      "object": "C036",
+      "subject_name": "六太",
+      "object_name": "斡由",
+      "relation": "前往告知自己要回关弓",
+      "period": "TV 第44集，元州往事。简介只交代来意，未说明斡由是否同意或六太是否已经成行。",
+      "source": "TV 第44集 · U-NEXT 分集简介",
+      "url": "https://video.unext.jp/title/SID0002220",
+      "evidence": "tv_synopsis"
     }
   ],
   "candidate_episodes": [
@@ -199,6 +210,13 @@
       "url": "https://yamadakawaraban.ninja-web.net/event2025_12himeji_Extra1_TVanimation_TwelveKingdoms_Illustration.pdf#page=3",
       "kind": "出版目录",
       "notes": "斡由，展号313对应92a，298对应92b。两份目录指向同一组设定，不重复计图。"
+    },
+    {
+      "source": "TV 第44集 · U-NEXT 分集简介",
+      "url": "https://video.unext.jp/title/SID0002220",
+      "kind": "TV 第44集 · 堤防",
+      "notes": "奉命赴现场的州师部队动手破堤。简介未交代命令原话，不能据此断定斡由明确下令破堤。",
+      "variant": "yuan"
     }
   ]
 }

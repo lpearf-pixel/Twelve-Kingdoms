@@ -1351,5 +1351,16 @@
     "source": "TV 第39集 · Apple TV 日本分集简介",
     "url": "https://tv.apple.com/jp/episode/%E9%A2%A8%E3%81%AE%E4%B8%87%E9%87%8C-%E9%BB%8E%E6%98%8E%E3%81%AE%E7%A9%BA--%E7%B5%82%E7%AB%A0/umc.cmc.1vsvnnqc0ds93s42dm3wcgf58?showId=umc.cmc.2dietkwrdddpedk32ar757bd5",
     "evidence": "tv_synopsis"
+  },
+  {
+    "subject": "C031",
+    "object": "C036",
+    "subject_name": "六太",
+    "object_name": "斡由",
+    "relation": "前往告知自己要回关弓",
+    "period": "TV 第44集，元州往事。简介只交代来意，未说明斡由是否同意或六太是否已经成行。",
+    "source": "TV 第44集 · U-NEXT 分集简介",
+    "url": "https://video.unext.jp/title/SID0002220",
+    "evidence": "tv_synopsis"
   }
 ]

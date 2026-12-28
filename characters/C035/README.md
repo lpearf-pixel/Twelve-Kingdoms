@@ -12,7 +12,7 @@
 
 ## 剧情阶段与造型判断（含剧透）
 
-**幼年** `child`　肩结披布。　TV41-23
+**幼年** `child`　TV41-23 看肩结侧面，DA41-C035 看额颊擦痕与颈前布结。两图的光照不同。　TV41-23
 
 **青年** `youth`　束发，灰褐外衣。　TV41-24
 
@@ -56,7 +56,7 @@
 
 [![dアニメストア 第 41 集 · DA41-C035](https://cs1.animestore.docomo.ne.jp/anime/1/12/96/dYyHew/041/t9Umow/11296041_1_6.png?1427216400000)](https://animestore.docomo.ne.jp/animestore/cd_pc?partId=11296041)
 
-dアニメストア 第 41 集 · DA41-C035　斜侧，足部未完整显示。右侧短发，肩头系布，幼年与六太同框。
+dアニメストア 第 41 集 · DA41-C035　斜侧，足部未完整显示。右侧幼年更夜，短发贴颊，眉心收紧，额头、鼻梁与面颊有擦痕。灰褐披布在下颌偏画左处打结，腰以下出画。
 
 [![dアニメストア 第 44 集 · DA44-C035](https://cs1.animestore.docomo.ne.jp/anime/1/12/96/dYyHew/044/AwJA6g/11296044_1_6.png?1427216400000)](https://animestore.docomo.ne.jp/animestore/cd_pc?partId=11296044)
 
