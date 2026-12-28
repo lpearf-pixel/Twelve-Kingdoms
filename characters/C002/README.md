@@ -112,7 +112,7 @@ dアニメストア 第 25 集 · DA25-C002　左向侧面，足部未完整显�
 
 [![dアニメストア 第 39 集 · DA39-C002](https://cs1.animestore.docomo.ne.jp/anime/1/12/96/dYyHew/039/81vtww/11296039_1_6.png?1427216400000)](https://animestore.docomo.ne.jp/animestore/cd_pc?partId=11296039)
 
-dアニメストア 第 39 集 · DA39-C002　正面兽形，足部未完整显示。前景独角、长耳、浅金鬃毛，胸以下出画。与人形分开。
+dアニメストア 第 39 集 · DA39-C002　正面兽形，足部未完整显示。前景独角、长耳、浅金鬃毛，胸以下出画。与人形分开。Hulu 同构图补注：双耳向两侧伸展，独角两侧的长鬃垂过眼旁，画右鬃发向外翻起。
 
 [![Apple TV 日本 第 13 集 · AT13-C002](https://is1-ssl.mzstatic.com/image/thumb/qCjtYHayngUZQN2K-0u22w/340x261KF.TVALC02.webp?color=1E2025&style=l)](https://tv.apple.com/jp/episode/%E6%9C%88%E3%81%AE%E5%BD%B1-%E5%BD%B1%E3%81%AE%E6%B5%B7--%E7%B5%82%E7%AB%A0/umc.cmc.6zcin3fqqzp8stdx129yh0dwz?showId=umc.cmc.2dietkwrdddpedk32ar757bd5)
 

@@ -56,6 +56,8 @@
 
 - [大木铃](../C004/) → [升纮](../C014/)　得知清秀死因后决意找升纮报仇 · TV 第32集，简介仅确认铃的意图，不能据此认定双方已见面或升纮知情　[TV 第32集 · Apple TV 日本分集简介](https://tv.apple.com/jp/episode/%E9%A2%A8%E3%81%AE%E4%B8%87%E9%87%8C-%E9%BB%8E%E6%98%8E%E3%81%AE%E7%A9%BA--%E4%B9%9D%E7%AB%A0/umc.cmc.2nd9qaoeuj0ik0i1zbhapf32t?showId=umc.cmc.2dietkwrdddpedk32ar757bd5)
 
+- [虎啸](../C010/) → [大木铃](../C004/)　托铃采购并运送冬器 · TV 第35集。与祥琼受托运货分开，不能据此认定两人已约好交接。　[TV 第35集 · Hulu 日本分集简介](https://www.hulu.jp/the-twelve-kingdoms/assets?ht=episode&so=ena)
+
 ## 当时所知与行动
 
 **传闻** · [TV 第33集 · Hulu 日本分集简介](https://www.hulu.jp/watch/60740282)　听说景王包庇升纮，前往王宫。不能据此认定阳子包庇升纮。

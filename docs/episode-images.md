@@ -1,5 +1,14 @@
 # 分集彩色参考
 
+## 行旅侧面与骑乘甲装
+
+[Hulu 日本分集页](https://www.hulu.jp/the-twelve-kingdoms/assets?ht=episode&so=ena)的两张横图用于核对下列局部。沿用原编号，取色坐标仍指向原平台图。两图都无时间码。
+
+|对照图|人物与可见范围|
+|---|---|
+|[第 6 集横图](https://images.prod.hjholdings.tv/d3urerHm/uploads/migration/005ea163-cdb1-4c1a-8742-a66c311009a5.jpg?h=447&q=80&w=331)|[阳子](../characters/C001/) UN06-C001 · 耳前细发越过高领，背后的剑柄斜向左上。图下缘裁至腰际，无法核脚。<br>[乐俊](../characters/C003/) UN06-C003 · 仰头衔草，颈后绳索交叉，下身出画。|
+|[第 39 集横图](https://images.prod.hjholdings.tv/d3urerHm/uploads/migration/d44ed780-7ade-498e-9328-2dcd3ae2e38d.jpg?h=447&q=80&w=331)|[阳子](../characters/C001/) DA39-C001 · 胸甲前有斜带，肩甲下的袖子在肘部收拢，腿脚受遮。<br>[景麒](../characters/C002/) DA39-C002 · 正面独角，长鬃分垂在双眼外侧，躯干和四足不全。|
+
 ## 六太的串珠与幼年更夜的披布
 
 [Hulu 日本第 41 集](https://www.hulu.jp/the-twelve-kingdoms/assets?ht=episode&so=ena)的[横版缩略图](https://images.prod.hjholdings.tv/d3urerHm/uploads/migration/4fbe89d4-03fc-4d72-87c2-4f3bad190208.jpg?h=447&q=80&w=331)与 DA41 两条记录所述同框构图一致。以下细节依据 Hulu 版补注，沿用原编号，不另计图。两人都看不到鞋，时间码待核。
@@ -222,7 +231,7 @@ U-NEXT · 2026-12-21 · 6 张配图，7 条标注。第 25 集同框按人分列
 |---|---|
 |[![第 4 集](https://imgc.nxtv.jp/img/info/eps/00004/ED00004740.png?p=W700&q=L&f=webp)](https://www.video.unext.jp/title/SID0002220)|[中岛阳子](../characters/C001/) · UN04-C001 · 俯视回首。左侧散发，粉红外衣束深色腰带，双手持剑，裙摆下缘及鞋出画。|
 |[![第 5 集](https://imgc.nxtv.jp/img/info/eps/00004/ED00004741.png?p=W700&q=L&f=webp)](https://www.video.unext.jp/title/SID0002220)|[塙麟](../characters/C048/) · UN05-C048 · 人形正面。夜景头肩，浅色侧分长发，垂耳饰，深色高领有浅色滚边。腰脚出画，不据夜色定常光色。|
-|[![第 6 集](https://imgc.nxtv.jp/img/info/eps/00004/ED00004742.png?p=W700&q=L&f=webp)](https://www.video.unext.jp/title/SID0002220)|[中岛阳子](../characters/C001/) · UN06-C001 · 右向侧面。右侧高束红发，背后露包布剑柄，灰紫立领上衣、胸前细带与浅色腰片可辨。腰片下缘至鞋出画。<br>[乐俊](../characters/C003/) · UN06-C003 · 右向仰头。左侧鼠形，口衔草叶，圆耳与背负绳结可辨，下身及脚出画。|
+|[![第 6 集](https://imgc.nxtv.jp/img/info/eps/00004/ED00004742.png?p=W700&q=L&f=webp)](https://www.video.unext.jp/title/SID0002220)|[中岛阳子](../characters/C001/) · UN06-C001 · 右向侧面。右侧高束红发，背后露包布剑柄，灰紫立领上衣、胸前细带与浅色腰片可辨。腰片下缘至鞋出画。Hulu 同构图补注：高马尾根部有窄束带，耳前细发垂过立领，背后包布剑柄斜向画左上。<br>[乐俊](../characters/C003/) · UN06-C003 · 右向仰头。左侧鼠形，口衔草叶，圆耳与背负绳结可辨，下身及脚出画。Hulu 同构图补注：草叶从嘴边弯向画面下方，颈后绳索交叉压在土黄布面上。|
 |[![第 7 集](https://imgc.nxtv.jp/img/info/eps/00004/ED00004743.png?p=W700&q=L&f=webp)](https://www.video.unext.jp/title/SID0002220)|[中岛阳子](../characters/C001/) · UN07-C001 · 仰视左向侧面。俯身持剑，发束后扬，翻袖、浅色腰片与深裤可辨。腿部截断，未见鞋，不能作平视站姿。|
 |[![第 9 集](https://imgc.nxtv.jp/img/info/eps/00004/ED00004745.png?p=W700&q=L&f=webp)](https://www.video.unext.jp/title/SID0002220)|[杉本优香](../characters/C038/) · UN09-C038 · 左向斜面。右侧短黑发，眉头收紧，回首露红褐高领和肩带。左缘另有人物，腰脚出画。|
 
@@ -266,7 +275,7 @@ U-NEXT · 2026-12-21 · 6 张配图，7 条标注。第 25 集同框按人分列
 |[![第 36 集](https://cs1.animestore.docomo.ne.jp/anime/1/12/96/dYyHew/036/q-_hng/11296036_1_6.png?1427216400000)](https://animestore.docomo.ne.jp/animestore/cd_pc?partId=11296036)|第 36 集<br>[中岛阳子](../characters/C001/) · DA36-C001 · 左向站姿，鞋入画。右侧红发高束，甲片、浅色腰下衣层、绑腿和深鞋可辨，右缘有人物遮挡。武装不可代替初敕。|
 |[![第 37 集](https://cs1.animestore.docomo.ne.jp/anime/1/12/96/dYyHew/037/4KIDFQ/11296037_1_6.png?1427216400000)](https://animestore.docomo.ne.jp/animestore/cd_pc?partId=11296037)|第 37 集 · 足部不全<br>[中岛阳子](../characters/C001/) · DA37-C001 · 近正面　交锋时压眉咬牙，剑刃遮住面部边缘。|
 |[![第 38 集](https://cs1.animestore.docomo.ne.jp/anime/1/12/96/dYyHew/038/-ich1g/11296038_1_6.png?1427216400000)](https://animestore.docomo.ne.jp/animestore/cd_pc?partId=11296038)|第 38 集 · 足部不全<br>[中岛阳子](../characters/C001/) · DA38-C001 · 斜面特写　眼下泪痕与红发，不能据此判定服装。|
-|[![第 39 集](https://cs1.animestore.docomo.ne.jp/anime/1/12/96/dYyHew/039/81vtww/11296039_1_6.png?1427216400000)](https://animestore.docomo.ne.jp/animestore/cd_pc?partId=11296039)|第 39 集 · 足部不全<br>[中岛阳子](../characters/C001/) · DA39-C001 · 仰视骑姿　红发后扬，胸甲、斜带、腰结、护腕可见，骑乘遮腿。与初敕、冠服隔离。<br>[景麒](../characters/C002/) · DA39-C002 · 正面兽形　前景独角、长耳、浅金鬃毛，胸以下出画。与人形分开。|
+|[![第 39 集](https://cs1.animestore.docomo.ne.jp/anime/1/12/96/dYyHew/039/81vtww/11296039_1_6.png?1427216400000)](https://animestore.docomo.ne.jp/animestore/cd_pc?partId=11296039)|第 39 集 · 足部不全<br>[中岛阳子](../characters/C001/) · DA39-C001 · 仰视骑姿　红发后扬，胸甲、斜带、腰结、护腕可见，骑乘遮腿。与初敕、冠服隔离。Hulu 同构图补注：画左肩后露剑柄，斜带横过胸甲，画右肩甲下的衣袖在肘部收拢。<br>[景麒](../characters/C002/) · DA39-C002 · 正面兽形　前景独角、长耳、浅金鬃毛，胸以下出画。与人形分开。Hulu 同构图补注：双耳向两侧伸展，独角两侧的长鬃垂过眼旁，画右鬃发向外翻起。|
 |[![第 40 集](https://cs1.animestore.docomo.ne.jp/anime/1/12/96/dYyHew/040/NvTYpg/11296040_1_6.png?1427216400000)](https://animestore.docomo.ne.jp/animestore/cd_pc?partId=11296040)|第 40 集 · 足部不全<br>[桓魋](../characters/C009/) · DA40-C009 · 斜正面　夜景，束发、浅色高领和金饰。暗处偏蓝。|
 |[![第 41 集](https://cs1.animestore.docomo.ne.jp/anime/1/12/96/dYyHew/041/t9Umow/11296041_1_6.png?1427216400000)](https://animestore.docomo.ne.jp/animestore/cd_pc?partId=11296041)|第 41 集 · 足部不全<br>[六太](../characters/C031/) · DA41-C031 · 斜正面　左侧金发，垂眼看向画面下方。深衣领口有浅边，肩下可见浅色横条，胸前串珠上段橙红、下段青绿。头顶及腰以下出画。<br>[更夜](../characters/C035/) · DA41-C035 · 斜侧　右侧幼年更夜，短发贴颊，眉心收紧，额头、鼻梁与面颊有擦痕。灰褐披布在下颌偏画左处打结，腰以下出画。|
 |[![第 42 集](https://cs1.animestore.docomo.ne.jp/anime/1/12/96/dYyHew/042/qQASug/11296042_1_6.png?1427216400000)](https://animestore.docomo.ne.jp/animestore/cd_pc?partId=11296042)|第 42 集 · 足部不全<br>[六太](../characters/C031/) · DA42-C031 · 近正面　额前细链和中央珠饰，视线向下。与第41集衣饰分开。|

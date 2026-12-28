@@ -344,7 +344,7 @@ dアニメストア 第 38 集 · DA38-C001　斜面特写，足部未完整显�
 
 [![dアニメストア 第 39 集 · DA39-C001](https://cs1.animestore.docomo.ne.jp/anime/1/12/96/dYyHew/039/81vtww/11296039_1_6.png?1427216400000)](https://animestore.docomo.ne.jp/animestore/cd_pc?partId=11296039)
 
-dアニメストア 第 39 集 · DA39-C001　仰视骑姿，足部未完整显示。红发后扬，胸甲、斜带、腰结、护腕可见，骑乘遮腿。与初敕、冠服隔离。
+dアニメストア 第 39 集 · DA39-C001　仰视骑姿，足部未完整显示。红发后扬，胸甲、斜带、腰结、护腕可见，骑乘遮腿。与初敕、冠服隔离。Hulu 同构图补注：画左肩后露剑柄，斜带横过胸甲，画右肩甲下的衣袖在肘部收拢。
 
 [![dアニメストア 第 45 集 · DA45-C001](https://cs1.animestore.docomo.ne.jp/anime/1/12/96/dYyHew/045/g_CEsw/11296045_1_6.png?1427216400000)](https://animestore.docomo.ne.jp/animestore/cd_pc?partId=11296045)
 
@@ -356,7 +356,7 @@ U-NEXT 第 4 集 · UN04-C001　俯视回首。左侧散发，粉红外衣束深
 
 [![U-NEXT 第 6 集 · UN06-C001](https://imgc.nxtv.jp/img/info/eps/00004/ED00004742.png?p=W700&q=L&f=webp)](https://www.video.unext.jp/title/SID0002220)
 
-U-NEXT 第 6 集 · UN06-C001　右向侧面。右侧高束红发，背后露包布剑柄，灰紫立领上衣、胸前细带与浅色腰片可辨。腰片下缘至鞋出画。 配图取色 行旅上衣 `#4B464A` [757, 490]
+U-NEXT 第 6 集 · UN06-C001　右向侧面。右侧高束红发，背后露包布剑柄，灰紫立领上衣、胸前细带与浅色腰片可辨。腰片下缘至鞋出画。Hulu 同构图补注：高马尾根部有窄束带，耳前细发垂过立领，背后包布剑柄斜向画左上。 配图取色 行旅上衣 `#4B464A` [757, 490]
 
 [![U-NEXT 第 7 集 · UN07-C001](https://imgc.nxtv.jp/img/info/eps/00004/ED00004743.png?p=W700&q=L&f=webp)](https://www.video.unext.jp/title/SID0002220)
 

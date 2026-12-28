@@ -195,6 +195,17 @@
       "source": "待逐章复核 · 项目工作表",
       "url": "https://raw.githubusercontent.com/lpearf-pixel/Twelve-Kingdoms/main/data/characters.csv",
       "evidence": "provisional"
+    },
+    {
+      "subject": "C010",
+      "object": "C004",
+      "subject_name": "虎啸",
+      "object_name": "大木铃",
+      "relation": "托铃采购并运送冬器",
+      "period": "TV 第35集。与祥琼受托运货分开，不能据此认定两人已约好交接。",
+      "source": "TV 第35集 · Hulu 日本分集简介",
+      "url": "https://www.hulu.jp/the-twelve-kingdoms/assets?ht=episode&so=ena",
+      "evidence": "tv_synopsis"
     }
   ],
   "candidate_episodes": [

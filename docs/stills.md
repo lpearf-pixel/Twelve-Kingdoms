@@ -494,6 +494,8 @@ BOOK2R-C003 · 鼠形仰望阳子，圆耳、眼周深浅毛色分界、口鼻�
 
 [労蕃生 · C088](../characters/C088/) · [第 30 集配音表](https://www.mau2.com/anime/juunikokuki/casts?page=3)列斉藤次郎。第35集仅署労且声优相同，待称呼或连续场景确认，暂不合并。待查发型、外衣及携带物。
 
+[第 35 集简介](https://www.hulu.jp/the-twelve-kingdoms/assets?ht=episode&so=ena) · 第35集简介称阳子为追查里家遇袭，前往曾为远甫访客牵线的「労」家。未写全名，也未说明阳子是否见到本人。仅作比对线索，不增加出场集。
+
 ### 革牛
 
 [革牛 · C089](../characters/C089/) · [第 32、37、38 集配音表](https://www.mau2.com/anime/juunikokuki/casts?page=3)列室園丈裕。第39集州师将军虽为相同声优，不能据此认定是革牛。待查体态、服饰与同框位置。

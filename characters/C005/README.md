@@ -80,6 +80,8 @@
 
 **听闻** · [TV 第34集 · Apple TV 日本分集简介](https://tv.apple.com/jp/episode/%E9%A2%A8%E3%81%AE%E4%B8%87%E9%87%8C-%E9%BB%8E%E6%98%8E%E3%81%AE%E7%A9%BA--%E5%8D%81%E4%B8%80%E7%AB%A0/umc.cmc.2svm7ozvnx2oocdwyilos4esd?showId=umc.cmc.2dietkwrdddpedk32ar757bd5)　获救后在府邸听桓魋谈到和州的两人。简介未列出两人的姓名，不能把铃听到的内容一并算作祥琼已知。
 
+**TV 第35集 · 运送冬器** · [TV 第35集 · Hulu 日本分集简介](https://www.hulu.jp/the-twelve-kingdoms/assets?ht=episode&so=ena)　加入桓魋一行后，祥琼受托运送冬器以筹集军资。简介没有点名委托人，也没有说明她是否知道铃的任务。
+
 ## 出版目录线索
 
 **出版目录** · [姬路展《风之万里》小说插画目录第2页](https://yamadakawaraban.ninja-web.net/event2025_12himeji_Episode_Novel_TwelveKingdoms_Illustration.pdf#page=2)　《风之万里》展目84（旧版上卷129页／画集51页）。旧版对《久远之庭》，新潮对《青阳之曲》。仅列名，未核画面。

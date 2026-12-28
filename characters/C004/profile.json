@@ -432,6 +432,17 @@
       "source": "TV 第32集 · Apple TV 日本分集简介",
       "url": "https://tv.apple.com/jp/episode/%E9%A2%A8%E3%81%AE%E4%B8%87%E9%87%8C-%E9%BB%8E%E6%98%8E%E3%81%AE%E7%A9%BA--%E4%B9%9D%E7%AB%A0/umc.cmc.2nd9qaoeuj0ik0i1zbhapf32t?showId=umc.cmc.2dietkwrdddpedk32ar757bd5",
       "evidence": "tv_synopsis"
+    },
+    {
+      "subject": "C010",
+      "object": "C004",
+      "subject_name": "虎啸",
+      "object_name": "大木铃",
+      "relation": "托铃采购并运送冬器",
+      "period": "TV 第35集。与祥琼受托运货分开，不能据此认定两人已约好交接。",
+      "source": "TV 第35集 · Hulu 日本分集简介",
+      "url": "https://www.hulu.jp/the-twelve-kingdoms/assets?ht=episode&so=ena",
+      "evidence": "tv_synopsis"
     }
   ],
   "candidate_episodes": [
