@@ -5,6 +5,12 @@
   "aliases": [
     "延王尚隆",
     "尚隆",
+    "風漢",
+    "风汉",
+    "ふうかん",
+    "小松三郎尚隆",
+    "こまつさぶろうなおたか",
+    "しょうりゅう",
     "小松尚隆"
   ],
   "group": "雁国",
@@ -85,6 +91,18 @@
       "id": "promo_da",
       "title": "出版参考 · 系列宣传图",
       "note": "左上黑发高束，红色发绳露在发根，额角两缕发丝垂过眉侧。头向画左下，耳下可见浅色立领，胸前被六太挡住，双脚不可见。",
+      "frame_ids": []
+    },
+    {
+      "id": "kizan",
+      "title": "归山 · 利広与風漢",
+      "note": "仅据展目，未验两版原图。",
+      "frame_ids": []
+    },
+    {
+      "id": "genEi",
+      "title": "月之影下 · 玄英宫",
+      "note": "仅据展目，未验两版原图。",
       "frame_ids": []
     }
   ],
@@ -413,6 +431,17 @@
       "source": "TV 第45集 · Filmarks 分集简介（二手）",
       "url": "https://filmarks.com/animes/324/486",
       "evidence": "tv_synopsis"
+    },
+    {
+      "subject": "C020",
+      "object": "C030",
+      "subject_name": "利广",
+      "object_name": "尚隆",
+      "relation": "展目同列（利広、風漢）",
+      "period": "《归山》两版插图检索，无法据此判断双方是否知道对方身份。",
+      "source": "姬路展目 135、136",
+      "url": "https://yamadakawaraban.ninja-web.net/event2025_12himeji_Episode_Novel_TwelveKingdoms_Illustration.pdf#page=3",
+      "evidence": "catalog"
     }
   ],
   "candidate_episodes": [
@@ -434,7 +463,7 @@
     44,
     45
   ],
-  "artbook_pages": "宫中34、35，蓬莱88，DVD 封绘 20（站姿单鞋），《青阳之曲》14页（卷封已核，内页未验），总集篇封绘22（仅列名，位置未核）。《东之海神》第一章，新潮51页、白心43页（仅展目），DVD 封绘 9，蓝光内封125（已看内容物缩图）",
+  "artbook_pages": "宫中34、35，蓬莱88，DVD 封绘 20（站姿单鞋），《青阳之曲》14页（卷封已核，内页未验），总集篇封绘22（仅列名，位置未核）。《东之海神》第一章，新潮51页、白心43页（仅展目），DVD 封绘 9，蓝光内封125（已看内容物缩图），归山新潮299、旧版327（展目135、136，未验图），玄英宫新潮197、旧版188–189（展目40、41，未验图）",
   "turnaround": "未核齐",
   "missing": "同装全身正侧背核验",
   "production_ready": false,
@@ -602,6 +631,32 @@
       "url": "https://yamadakawaraban.ninja-web.net/event2025_12himeji_Episode_Novel_TwelveKingdoms_Illustration.pdf#page=2",
       "kind": "出版目录",
       "notes": "《风之万里》展目81（旧版上卷49页／画集49页）、80（新潮上卷53页／画集61页）。旧版对《久远之庭》，新潮对《青阳之曲》。仅列名，未核画面。"
+    },
+    {
+      "source": "十二国記史書編纂室 · 尚隆（二手索引）",
+      "url": "https://hensan.sakura.ne.jp/db/database/12kokuki/data/jinbutsu/syohryu.htm",
+      "kind": "别名索引",
+      "notes": "蓬莱名小松三郎尚隆（こまつさぶろうなおたか），字尚隆（しょうりゅう），偽字風漢（ふうかん）。《东之海神》蓬莱名旧版138、新潮150，偽字旧版264、新潮282，未核正文。"
+    },
+    {
+      "source": "第 43 集配音表",
+      "url": "https://www.mau2.com/anime/juunikokuki/casts?page=4",
+      "kind": "TV 配音署名",
+      "notes": "尚隆（相沢正輝）与風漢の部下（風間勇刀）分别署名。后者指下属，无法据此判断谁已识破化名或定位出镜时间。"
+    },
+    {
+      "source": "姬路展目 135、136",
+      "url": "https://yamadakawaraban.ninja-web.net/event2025_12himeji_Episode_Novel_TwelveKingdoms_Illustration.pdf#page=3",
+      "kind": "展目索引",
+      "notes": "《华胥之幽梦·归山》利広与風漢。新潮扉绘299页（青阳之曲84），旧版插画327页（久远之庭81）。仅核列名，形态、衣饰、角度和足部待核。",
+      "variant": "kizan"
+    },
+    {
+      "source": "姬路展目 40、41",
+      "url": "https://yamadakawaraban.ninja-web.net/event2025_12himeji_Episode_Novel_TwelveKingdoms_Illustration.pdf#page=2",
+      "kind": "展目索引",
+      "notes": "《月之影 影之海》下卷七章玄英宫，阳子、乐俊、尚隆、六太。新潮197页（青阳之曲49），旧版188–189页（久远之庭30–31）。仅核列名，形态、衣饰、角度和足部待核。",
+      "variant": "genEi"
     }
   ]
 }

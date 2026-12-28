@@ -1,5 +1,12 @@
 # 人物模型资产总览
 
+## 阳子与鼠形乐俊的出版插图
+
+[BOOK2R-C001 与 C003](portraits.md#乐俊鼠形仰视) 共用一张黑白局部。阳子补注额发、视线与肩袖，未见鞋，不取色。以下两组只登记展目，不能用来给这张局部定页。
+
+- [展目 40、41](https://yamadakawaraban.ninja-web.net/event2025_12himeji_Episode_Novel_TwelveKingdoms_Illustration.pdf#page=2) · 《月之影 影之海》下卷七章玄英宫，阳子、乐俊、尚隆、六太。新潮197页（青阳之曲49），旧版188–189页（久远之庭30–31）。查 genEi，乐俊形态待核。
+- [展目 135、136](https://yamadakawaraban.ninja-web.net/event2025_12himeji_Episode_Novel_TwelveKingdoms_Illustration.pdf#page=3) · 《华胥之幽梦·归山》利広与風漢。新潮扉绘299页（青阳之曲84），旧版插画327页（久远之庭81）。查 kizan，利广升山装另查。两版均未核原页，人物同列不证明彼此知情。
+
 [阳子笠下正脸与乐俊托鸟](episode-images.md#阳子笠下正脸与乐俊托鸟) · 新增第 13、22、35 集配图，第 17 集仅补同框细节。
 
 [祥琼持杯与渡海时的芥瑚](episode-images.md#祥琼持杯与渡海时的芥瑚) · 第 40 集新增一幅人物构图。另补四幅旧构图的细节，第 26 集赤虎单列。

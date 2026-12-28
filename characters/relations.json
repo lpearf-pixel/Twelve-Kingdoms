@@ -1417,5 +1417,16 @@
     "source": "TV 第19集 · Hulu 日本分集简介",
     "url": "https://www.hulu.jp/watch/60740293",
     "evidence": "tv_synopsis"
+  },
+  {
+    "subject": "C020",
+    "object": "C030",
+    "subject_name": "利广",
+    "object_name": "尚隆",
+    "relation": "展目同列（利広、風漢）",
+    "period": "《归山》两版插图检索，无法据此判断双方是否知道对方身份。",
+    "source": "姬路展目 135、136",
+    "url": "https://yamadakawaraban.ninja-web.net/event2025_12himeji_Episode_Novel_TwelveKingdoms_Illustration.pdf#page=3",
+    "evidence": "catalog"
   }
 ]

@@ -1,5 +1,7 @@
 # 人物档案库
 
+用 `python tools/lookup.py 風漢 --variant kizan` 查《归山》展目，换用 `尚隆 --variant genEi` 查玄英宫。阳子与鼠形乐俊的出版局部用 `阳子 --variant moon_rat`，与 TV journey 分开。
+
 [丕绪与遂良](../docs/portraits.md#丕绪与遂良初见) · `cover6` 查丕绪彩封，`audience` 查两人各自的初见记录。
 
 [蓉可的交领与更夜的兜帽](../docs/episode-images.md#蓉可的交领与更夜的兜帽) · 第 15、19 集各补一张分集参考，均未露鞋，正片截图数不变。

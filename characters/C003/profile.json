@@ -38,6 +38,12 @@
       "title": "出版 · DVD 月之影第三卷",
       "note": "仅封绘，出版色。前景鼠形向右仰头，浅灰毛、白颊、圆耳及颈下褐色系带可见，尾巴沿左下角回卷。片名横过身体，足部不全。",
       "frame_ids": []
+    },
+    {
+      "id": "genEi",
+      "title": "月之影下 · 玄英宫",
+      "note": "仅据展目，未验两版原图。",
+      "frame_ids": []
     }
   ],
   "frames": [
@@ -359,7 +365,7 @@
     43,
     45
   ],
-  "artbook_pages": "鼠形50、51，人形52，DVD 封绘 8，总集篇封绘21（仅列名，位置未核），总集篇封绘23（仅列名，位置未核）",
+  "artbook_pages": "鼠形50、51，人形52，DVD 封绘 8，总集篇封绘21（仅列名，位置未核），总集篇封绘23（仅列名，位置未核），玄英宫新潮197、旧版188–189（展目40、41，未验图）",
   "turnaround": "未核齐",
   "missing": "人形含鞋站姿、同装正侧背，鼠形严格侧背",
   "production_ready": false,
@@ -735,6 +741,13 @@
       "url": "https://yamadakawaraban.ninja-web.net/event2025_12himeji_Episode_Novel_TwelveKingdoms_Illustration.pdf#page=3",
       "kind": "出版目录",
       "notes": "《风之万里》展目90（旧版下卷27页／画集54页）。旧版对《久远之庭》，新潮对《青阳之曲》。仅列名，未核画面。"
+    },
+    {
+      "source": "姬路展目 40、41",
+      "url": "https://yamadakawaraban.ninja-web.net/event2025_12himeji_Episode_Novel_TwelveKingdoms_Illustration.pdf#page=2",
+      "kind": "展目索引",
+      "notes": "《月之影 影之海》下卷七章玄英宫，阳子、乐俊、尚隆、六太。新潮197页（青阳之曲49），旧版188–189页（久远之庭30–31）。仅核列名，形态、衣饰、角度和足部待核。",
+      "variant": "genEi"
     }
   ]
 }

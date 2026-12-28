@@ -4,7 +4,7 @@
 
 奏国二王子，升山途中相识　｜　恭国与升山　｜　检索名 利広、りこう
 
-**0 张电视画面**　旅装和随行装备。画集查页 新潮图南305，旧版123与驺虞星彩同列（展目114，未验原页）。待补 全身出版图与动画出处。
+**0 张电视画面**　旅装和随行装备。画集查页 新潮图南305，旧版123与驺虞星彩同列（展目114，未验原页），归山新潮299、旧版327（展目135、136，未验图）。待补 全身出版图与动画出处。
 
 [升山时期的服装证据与画集页码](../../docs/tonan.md)
 
@@ -14,15 +14,21 @@
 
 **小说插画 · 升山途中** `ascent`　仅出版插画，页码按展目推定，不对应 TV 服装。　暂无已归类镜头
 
+**归山 · 利広与風漢** `kizan`　仅据展目，未验两版原图。　暂无已归类镜头
+
 ## 人物关系与发生时点
 
 - [利广](../C020/) → [珠晶](../C017/)　旅途相助 · 黄海重逢　[图南之翼](https://www.shinchosha.co.jp/12kokuki/series/7.html)
 
 - [利广](../C020/) → [星彩](../C099/)　插画目录同列 · 旧版《图南之翼》第二章。未见原页，不据目录判断骑乘姿势、装备或知情范围。　[姬路展目114 · White Heart《图南之翼》第二章第123页](https://yamadakawaraban.ninja-web.net/event2025_12himeji_Episode_Novel_TwelveKingdoms_Illustration.pdf#page=3)
 
+- [利广](../C020/) → [尚隆](../C030/)　展目同列（利広、風漢） · 《归山》两版插图检索，无法据此判断双方是否知道对方身份。　[姬路展目 135、136](https://yamadakawaraban.ninja-web.net/event2025_12himeji_Episode_Novel_TwelveKingdoms_Illustration.pdf#page=3)
+
 ## 当时所知与行动
 
 **出版方名单 · 检索名与读音** · [新潮社 · 十二国记30周年角色投票名单](https://www.shinchosha.co.jp/12kokuki/campaign/character30th_result.html)　利広 りこう。仅据名单同项收录，假名去空格。
+
+**展目索引** · [姬路展目 135、136](https://yamadakawaraban.ninja-web.net/event2025_12himeji_Episode_Novel_TwelveKingdoms_Illustration.pdf#page=3)　《华胥之幽梦·归山》利広与風漢。新潮扉绘299页（青阳之曲84），旧版插画327页（久远之庭81）。仅核列名，形态、衣饰、角度和足部待核。
 
 ## 出版图与辅助线索 · 外链可能失效
 
