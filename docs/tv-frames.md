@@ -48,8 +48,8 @@ Tubi S01 版，播放器显示全长 25:11。点击集号打开正片，再按�
 |[K2801](../assets/stills/ep28/17-49.jpg)|[28](https://tubitv.com/tv-shows/556892/s01-e28-a-great-distance-in-the-wind-the-sky-at-dawn-pt-6)|17:49|供麒|左向侧脸|右侧金发向后梳，脸颊有红痕。下颌出画。眉头压低，眼角外侧见一滴亮色汗珠，颊部多条斜红痕限此场次。肩以下出画，不能用作侧身全身。|
 |Z2802|[28](https://tubitv.com/tv-shows/556892/s01-e28-a-great-distance-in-the-wind-the-sky-at-dawn-pt-6)|17:53|珠晶|领口特写|淡紫粉立领镶白边，中央圆形扣饰，红色环绳垂穗|
 |Z2803|[28](https://tubitv.com/tv-shows/556892/s01-e28-a-great-distance-in-the-wind-the-sky-at-dawn-pt-6)|18:10|珠晶|俯拍斜背|画面左下可见发髻后方的红绳结、两条垂穗与白领，腰背不全|
-|[Z2806](../assets/stills/ep28/18-40-shushou.jpg)|[28](https://tubitv.com/tv-shows/556892/s01-e28-a-great-distance-in-the-wind-the-sky-at-dawn-pt-6)|18:40|珠晶|背面站姿|后腰横带下方左右各有两根棕带，分别汇入一枚金环，环下各垂一条。深灰背片的白边斜向下收，边下只露少量粉紫裙料。头顶与鞋出画。此裁图不能确认背片下端全形。|
-|[K2802](../assets/stills/ep28/18-40-kyouki.jpg)|[28](https://tubitv.com/tv-shows/556892/s01-e28-a-great-distance-in-the-wind-the-sky-at-dawn-pt-6)|18:40|供麒|屈膝姿态局部|闭眼低头，眉头上提，嘴微张。青绿覆布从头顶垂到画右肩，斜折处颜色较暗。画左可见白边门襟和横扣。只见上身与一只手的局部，膝、脚出画，覆布不作常服领片。|
+|[Z2806](../assets/stills/ep28/18-40-shushou.jpg)|[28](https://tubitv.com/tv-shows/556892/s01-e28-a-great-distance-in-the-wind-the-sky-at-dawn-pt-6)|18:40|珠晶|背面站姿|后腰横带下方左右各有两根棕带，分别汇入一枚金环，环下各垂一条。深灰背片的白边斜向下收，边下只露少量粉紫裙料。头顶与鞋出画。此裁图不能确认背片下端全形。横带下中央露出倒三角形深色布角。画右环下的棕带沿背片外缘垂下，越过白边高度后仍延伸到画外。|
+|[K2802](../assets/stills/ep28/18-40-kyouki.jpg)|[28](https://tubitv.com/tv-shows/556892/s01-e28-a-great-distance-in-the-wind-the-sky-at-dawn-pt-6)|18:40|供麒|屈膝姿态局部|闭眼低头，眉头上提，嘴微张。青绿覆布从头顶垂到画右肩，斜折处颜色较暗。画左可见白边门襟和横扣。只见上身与一只手的局部，膝、脚出画，覆布不作常服领片。画右覆布在肩头翻折，尖端垂在袍袖外。露出的胸口有灰绿色小片，下缘呈尖角，夹在上下两道横扣之间。|
 |Z2804|[28](https://tubitv.com/tv-shows/556892/s01-e28-a-great-distance-in-the-wind-the-sky-at-dawn-pt-6)|18:43|珠晶|下摆局部|左缘粉紫裙层下露出白色长褶层，结合下一站姿辨认，足部不可见|
 |Z2805|[28](https://tubitv.com/tv-shows/556892/s01-e28-a-great-distance-in-the-wind-the-sky-at-dawn-pt-6)|18:47–18:48|珠晶|仰拍偏正站姿|头饰至粉紫裙下缘，宽金色腰结、两侧金环垂带清楚，前景遮挡，鞋未入画。张口，头向画右偏转，中央金饰下垂绿珠|
 

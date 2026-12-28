@@ -1,5 +1,7 @@
 # 人物定装与造型参考
 
+[同场衣层与遮挡](character-assets.md#同场衣层与遮挡) · 第 6 集阳子与乐俊、第 28 集珠晶与供麒、第 39 集阳子与景麒。沿用原图号。
+
 ## 阳子花间持剑
 
 [![久远之庭封绘](https://www.shinchosha.co.jp/12kokuki/img/log/20140627.png)](https://www.shinchosha.co.jp/12kokuki/log/67.html)

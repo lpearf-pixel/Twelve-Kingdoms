@@ -86,7 +86,7 @@
 
 ![第 28 集 18:40 · 背面站姿](../../assets/stills/ep28/18-40-shushou.jpg)
 
-[第 28 集 18:40 · 背面站姿](https://tubitv.com/tv-shows/556892/s01-e28-a-great-distance-in-the-wind-the-sky-at-dawn-pt-6) · Z2806 · court　后腰横带下方左右各有两根棕带，分别汇入一枚金环，环下各垂一条。深灰背片的白边斜向下收，边下只露少量粉紫裙料。头顶与鞋出画。此裁图不能确认背片下端全形。
+[第 28 集 18:40 · 背面站姿](https://tubitv.com/tv-shows/556892/s01-e28-a-great-distance-in-the-wind-the-sky-at-dawn-pt-6) · Z2806 · court　后腰横带下方左右各有两根棕带，分别汇入一枚金环，环下各垂一条。深灰背片的白边斜向下收，边下只露少量粉紫裙料。头顶与鞋出画。此裁图不能确认背片下端全形。横带下中央露出倒三角形深色布角。画右环下的棕带沿背片外缘垂下，越过白边高度后仍延伸到画外。
 
 仅定位 · [Z2702 第 27 集 05:22](https://tubitv.com/tv-shows/556891/s01-e27-a-great-distance-in-the-wind-the-sky-at-dawn-pt-5)　淡黄绿袖身与白袖口，手指伸至供麒身前
 

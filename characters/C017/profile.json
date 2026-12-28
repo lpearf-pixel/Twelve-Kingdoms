@@ -230,7 +230,7 @@
       "time": "18:40",
       "source": "https://tubitv.com/tv-shows/556892/s01-e28-a-great-distance-in-the-wind-the-sky-at-dawn-pt-6",
       "view": "背面站姿",
-      "notes": "后腰横带下方左右各有两根棕带，分别汇入一枚金环，环下各垂一条。深灰背片的白边斜向下收，边下只露少量粉紫裙料。头顶与鞋出画。此裁图不能确认背片下端全形。",
+      "notes": "后腰横带下方左右各有两根棕带，分别汇入一枚金环，环下各垂一条。深灰背片的白边斜向下收，边下只露少量粉紫裙料。头顶与鞋出画。此裁图不能确认背片下端全形。横带下中央露出倒三角形深色布角。画右环下的棕带沿背片外缘垂下，越过白边高度后仍延伸到画外。",
       "variant": "court",
       "path": "assets/stills/ep28/18-40-shushou.jpg",
       "url": "https://raw.githubusercontent.com/lpearf-pixel/Twelve-Kingdoms/main/assets/stills/ep28/18-40-shushou.jpg",
@@ -600,6 +600,24 @@
         352
       ],
       "frame": "Z2807"
+    },
+    {
+      "part": "背片画右垂带",
+      "hex": "#B38A67",
+      "xy": [
+        249,
+        430
+      ],
+      "frame": "Z2806"
+    },
+    {
+      "part": "横带下布角",
+      "hex": "#212121",
+      "xy": [
+        159,
+        300
+      ],
+      "frame": "Z2806"
     }
   ],
   "publications": [

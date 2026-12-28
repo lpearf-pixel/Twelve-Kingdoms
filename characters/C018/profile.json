@@ -161,7 +161,7 @@
       "time": "18:40",
       "source": "https://tubitv.com/tv-shows/556892/s01-e28-a-great-distance-in-the-wind-the-sky-at-dawn-pt-6",
       "view": "屈膝姿态局部",
-      "notes": "闭眼低头，眉头上提，嘴微张。青绿覆布从头顶垂到画右肩，斜折处颜色较暗。画左可见白边门襟和横扣。只见上身与一只手的局部，膝、脚出画，覆布不作常服领片。",
+      "notes": "闭眼低头，眉头上提，嘴微张。青绿覆布从头顶垂到画右肩，斜折处颜色较暗。画左可见白边门襟和横扣。只见上身与一只手的局部，膝、脚出画，覆布不作常服领片。画右覆布在肩头翻折，尖端垂在袍袖外。露出的胸口有灰绿色小片，下缘呈尖角，夹在上下两道横扣之间。",
       "variant": "covered",
       "path": "assets/stills/ep28/18-40-kyouki.jpg",
       "url": "https://raw.githubusercontent.com/lpearf-pixel/Twelve-Kingdoms/main/assets/stills/ep28/18-40-kyouki.jpg",
@@ -456,6 +456,24 @@
         431
       ],
       "frame": "K2803"
+    },
+    {
+      "part": "覆布下胸片",
+      "hex": "#6D7C7C",
+      "xy": [
+        128,
+        202
+      ],
+      "frame": "K2802"
+    },
+    {
+      "part": "覆布下袍袖",
+      "hex": "#4C4A57",
+      "xy": [
+        233,
+        286
+      ],
+      "frame": "K2802"
     }
   ],
   "publications": [

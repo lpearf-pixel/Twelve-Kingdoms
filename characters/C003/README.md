@@ -60,7 +60,7 @@
 
 ![第 6 集 21:34 · 鼠形正面全身](../../assets/stills/ep06/21-34.jpg)
 
-[第 6 集 21:34 · 鼠形正面全身](https://tubitv.com/tv-shows/556870/s01-e06-shadow-of-the-moon-sea-of-the-shadow-pt-6) · R0601 · rat　画左低头，浅色腹毛延伸至下腹，两前爪在胸前分开。画右肩旁见黄褐色颈巾，尾巴向画右伸出，尾尖上翘。双后足入画。
+[第 6 集 21:34 · 鼠形正面全身](https://tubitv.com/tv-shows/556870/s01-e06-shadow-of-the-moon-sea-of-the-shadow-pt-6) · R0601 · rat　画左低头，浅色腹毛延伸至下腹，两前爪在胸前分开。画右肩旁见黄褐色颈巾，尾巴向画右伸出，尾尖上翘。双后足入画。灰色额毛下方，浅色鼻梁两旁各有深色眼斑，耳尖向两侧伸出。
 
 ![第 6 集 22:16 · 鼠形斜背远景](../../assets/stills/ep06/22-16.jpg)
 
