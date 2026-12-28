@@ -14,7 +14,7 @@
   ],
   "group": "庆国及庆国相关人物",
   "role": "景王，蓬莱出身",
-  "focus": "校服、行旅装、朝服分开，教室迈步核双鞋遮挡",
+  "focus": "校服、行旅装、朝服分开，教室迈步核双鞋遮挡，第41集查行旅腰结",
   "variants": [
     {
       "id": "school",
@@ -2599,6 +2599,35 @@
       "size": [
         331,
         186
+      ],
+      "supplemental_view": false
+    },
+    {
+      "id": "FD41-C001",
+      "episode": 41,
+      "time": null,
+      "source": "https://bangumi.org/seasons/37904",
+      "image": "https://i.fod.fujitv.co.jp/img/program/5550/episode/5550110041_a2d03038ca99eff57c23e28029847dac7.jpg?lt=Thu%2C+10+Aug+2023+09%3A25%3A03+GMT",
+      "sha256": "acf6ca7242f49a0a91a52efaae75328d6275179d641e55f02ecef2195f663481",
+      "view": "近正面站姿",
+      "variant": "journey",
+      "notes": "近正面站姿。画左高束红发，肩后露包布剑柄。细带横过深色交领，浅灰腰带在身前打结，两端垂过腰片，下摆下露灰裤。小腿与鞋出画。",
+      "status": "已验图，时间码待核",
+      "date": "2026-12-28",
+      "feet_visible": false,
+      "full_body": false,
+      "preview_sample": {
+        "part": "画左袖部",
+        "xy": [
+          217,
+          316
+        ],
+        "hex": "#584247"
+      },
+      "provider": "FOD",
+      "size": [
+        1000,
+        563
       ],
       "supplemental_view": false
     }

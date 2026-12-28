@@ -1,5 +1,7 @@
 # 人物模型资产总览
 
+[白汕子的四爪与阳子的行旅腰结](episode-images.md#白汕子的四爪与阳子的行旅腰结) · 第 16、41 集新增两张分集图、五条人物标注。第 5 集塙麟补注耳饰。三集均未取得新时间码。
+
 ## 芳国绿袍与王服领缘
 
 第 40 集 11:57 月溪的绿色袍摆与画左披风可分辨，鞋边和地面阴影相连。13:47 仲鞑的领缘和肩衣取自回忆镜头，不能代作第 23 集常光色。坐标以原截图左上角为原点，取 5×5 像素中位数。
@@ -363,7 +365,7 @@ Tubi 第 18 集 11:45，画左白汕子与画右蓉可低头，泰麒在前景�
 |---|---|
 |[![第 17 集](https://is1-ssl.mzstatic.com/image/thumb/Q3dpNC2kSZvbMBAdMrsQkw/340x261KF.TVALC02.webp?color=969085&style=l)](https://tv.apple.com/jp/episode/%E9%A2%A8%E3%81%AE%E6%B5%B7-%E8%BF%B7%E5%AE%AE%E3%81%AE%E5%B2%B8--%E4%B8%89%E7%AB%A0/umc.cmc.4anx44yz8pwp8nf2jbanzoq4o?showId=umc.cmc.2dietkwrdddpedk32ar757bd5)|[![第 18 集](https://is1-ssl.mzstatic.com/image/thumb/jninUW9UaKRoaRLxAgwcIA/340x261KF.TVALC02.webp?color=356B52&style=l)](https://tv.apple.com/jp/episode/%E9%A2%A8%E3%81%AE%E6%B5%B7-%E8%BF%B7%E5%AE%AE%E3%81%AE%E5%B2%B8--%E5%9B%9B%E7%AB%A0/umc.cmc.5khuhsnm2tvtc7fkvay8asqjp?showId=umc.cmc.2dietkwrdddpedk32ar757bd5)|
 
-[蓬山衣领与腰带](episode-images.md#蓬山衣领与腰带) · [六太在蓬莱的幼年人形](episode-images.md#六太在蓬莱的幼年人形) · [元州额链与翻领](episode-images.md#元州额链与翻领) · [更夜与天犬的回述配图](episode-images.md#更夜与天犬的回述配图) · [虎啸与夕晖同框](episode-images.md#虎啸与夕晖同框) · [祥琼的鬓发与披巾](episode-images.md#祥琼的鬓发与披巾) · [按阶段查找局部画面](episode-images.md#按阶段查找局部画面) · [教室内的鞋与发梢](episode-images.md#教室内的鞋与发梢) · [110 张独立分集配图，涉及 30 人、162 条人物标注（含 10 张补充视野的 18 条标注）](episode-images.md)。外链配图单列，不计作带时间码截图或三视图验收。
+[蓬山衣领与腰带](episode-images.md#蓬山衣领与腰带) · [六太在蓬莱的幼年人形](episode-images.md#六太在蓬莱的幼年人形) · [元州额链与翻领](episode-images.md#元州额链与翻领) · [更夜与天犬的回述配图](episode-images.md#更夜与天犬的回述配图) · [虎啸与夕晖同框](episode-images.md#虎啸与夕晖同框) · [祥琼的鬓发与披巾](episode-images.md#祥琼的鬓发与披巾) · [按阶段查找局部画面](episode-images.md#按阶段查找局部画面) · [教室内的鞋与发梢](episode-images.md#教室内的鞋与发梢) · [112 张独立分集配图，涉及 30 人、167 条人物标注（含 10 张补充视野的 18 条标注）](episode-images.md)。外链配图单列，不计作带时间码截图或三视图验收。
 
 [逐镜看图](stills.md) · [按人物筛选](../data/character-assets.csv) · [取色坐标](../data/character-colors.csv) · [画集查页](model-sheets.md)
 
@@ -509,7 +511,7 @@ Tubi 第 18 集 11:45，画左白汕子与画右蓉可低头，泰麒在前景�
 |[**泰麒**](stills.md#泰麒)<br>[![泰麒](../assets/stills/ep18/04-04.jpg)](stills.md#泰麒)<br>18 集 04:04|蓬莱雪庭分小说与 TV，另分蓬莱学生、蓬山幼年、回戴和麒麟形态<br>右侧黑发、灰白交领和金色双扣，前景遮住腰部。两侧圆扣由短横件连接，正中两道浅色窄条向下延伸。额前露出弧形发际，画右鬓发上有灰蓝亮带。脚部出画。|高里要60校服全身、背面及西装外套，61表情7态。幼年人形62全身、背面及胸扣，63表情7态（仅展目）<br>待补同装全身正侧背核验|
 |[**骁宗**](stills.md#骁宗)<br>[![骁宗](../assets/stills/ep18/11-35.jpg)](stills.md#骁宗)<br>18 集 11:35|升山服、军装和王服<br>白发后束，两侧长鬓。青色内领外罩金边深袍。内领在喉下交叠，浅金宽边横过胸前，画右细杆遮住部分领缘。眉头内收，双唇微分。画左长鬓末端向外折至浅金领边，面颊画左侧有一块边界清楚的阴影。腰以下出画。|64全身与背面 AG24a，65表情6态 AG24b（仅展目）<br>待补同装全身正侧背核验|
 |[**李斋**](stills.md#李斋)<br>[![李斋](../assets/stills/ep18/20-05.jpg)](stills.md#李斋)<br>18 集 20:05|升山装、骑装与铠甲<br>红棕长发，青领紫衣、金色扣饰与深红腰带。内领灰白，青领外叠斜向滚边，画左锁骨下有两枚圆扣，腰带下缘另有金饰。双脚出画。额前头发向后梳起，画左鬓发亮带分段。两枚圆扣右低左高，连接带从画左斜向胸前，沿领侧转折。眉梢上挑，唇微启。|66全身与背面 AG25b，67表情7态 AG25a（仅展目）<br>待补同装全身正侧背核验|
-|[**白汕子**](stills.md#白汕子)<br>[![白汕子](../assets/stills/ep18/04-04.jpg)](stills.md#白汕子)<br>18 集 04:04|白发、露齿表情、兽身、四足与尾部<br>白发分束，棕底褐斑。前景白兽另计。|白心《风之海》上 103 页（展目 51）与新潮版 55 页（展目 49），仅目录<br>缺四足、尾部与完整正侧背|
+|[**白汕子**](stills.md#白汕子)<br>[![白汕子](../assets/stills/ep18/04-04.jpg)](stills.md#白汕子)<br>18 集 04:04|白发、露齿表情、兽身、四足与尾部<br>白发分束，棕底褐斑。前景白兽另计。|白心《风之海》上 103 页（展目 51）与新潮版 55 页（展目 49），仅目录<br>第16集配图见四爪与尾尖，仍缺无遮挡四肢与完整正侧背|
 |[**蓉可**](stills.md#蓉可)<br>[![蓉可](../assets/stills/ep18/11-45.jpg)](stills.md#蓉可)<br>18 集 11:45|双环髻、花饰与披帛<br>画右低头，眉心抬起，眼望左下，双唇微张。齐刘海下两鬓各有一朵粉花，长鬓垂在青绿外领前，内领浅灰。手指露在胸前白袖缘旁，发髻上缘与腰腿出画。|白心《风之海》下25页（仅展目）<br>待补同装全身正侧背核验|
 |[**祯卫**](stills.md#祯卫)<br>待截图|发髻、衣领与袖型<br>优先查[第 17 集女仙赶到](stills.md#祯卫)，另查第 11、15、16 集|70a 全身与背面、70b 表情6态（姬路242、243，仅展目）<br>待补首张可辨认正片图|
 |[**玉叶**](stills.md#玉叶)<br>待截图|碧霞玄君的冠饰与礼服<br>第 15、17、18、20、21 集|71a全身与背面 AG25c，71b表情4态 AG25d（姬路252、247，仅展目），白心《黄昏之岸》下177页（仅展目）<br>[新潮文库《风之海 迷宫之岸》55页，展目49与泰麒、白汕子同图](https://yamadakawaraban.ninja-web.net/event2025_12himeji_Episode_Novel_TwelveKingdoms_Illustration.pdf#page=2)，仅目录<br>待补首张可辨认正片图|

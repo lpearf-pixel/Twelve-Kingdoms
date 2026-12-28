@@ -30,7 +30,7 @@
 
 [![dアニメストア 第 5 集 · DA05-C048](https://cs1.animestore.docomo.ne.jp/anime/1/12/96/dYyHew/005/mtquUg/11296005_1_6.png?1427216400000)](https://animestore.docomo.ne.jp/animestore/cd_pc?partId=11296005)
 
-dアニメストア 第 5 集 · DA05-C048　人形正面，足部未完整显示。浅色长发侧分，垂耳饰、深衣浅滚边，肩旁有鸟。逆光，不能据此定常光发色。
+dアニメストア 第 5 集 · DA05-C048　人形正面，足部未完整显示。浅色长发侧分，垂耳饰、深衣浅滚边，肩旁有鸟。画右耳垂下方有细珠串，末端呈浅色扇形，上缘有一道深色横纹。逆光，不能据此定常光发色。
 
 [![U-NEXT 第 5 集 · UN05-C048](https://imgc.nxtv.jp/img/info/eps/00004/ED00004741.png?p=W700&q=L&f=webp)](https://www.video.unext.jp/title/SID0002220)
 

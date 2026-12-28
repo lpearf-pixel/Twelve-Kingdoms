@@ -1,5 +1,18 @@
 # 分集彩色参考
 
+## 白汕子的四爪与阳子的行旅腰结
+
+[FOD 分集图目录](https://bangumi.org/seasons/37904) · 2026-12-28 核看。两图均无时间码。表中为本次返回的 1000×563 PNG 预览取样，坐标从左上起，取 5×5 像素各通道中位数。仅用于比较此图光色，未并入正片色卡。
+
+|分集配图|人物与可见范围|
+|---|---|
+|[![第 16 集](https://i.fod.fujitv.co.jp/img/program/5550/episode/5550110016_a2d03ddbb9d8593c38c1c947c0830d9a4.jpg?lt=Thu%2C+10+Aug+2023+09%3A25%3A02+GMT)](https://bangumi.org/seasons/37904)|[泰麒](../characters/C021/) · FD16-C021 · 近正面站姿。中央浅青衣裤，袖口与裤脚有深色窄边。头贴白汕子脸侧，胸前被手臂遮住。画左裤脚下露出脚趾，另一足被前爪遮住，不能据此定鞋。 上衣 460,252 `#8DACAE`<br>[白汕子](../characters/C024/) · FD16-C024 · 左向侧身俯首。白发披至棕底深斑的兽身，伸臂环抱泰麒。前后四爪均可辨，远侧腿根受遮。青绿长尾从臀后向右伸，向下回弯，尖端朝左。俯视远景，不能当平视侧身。 尾部 720,300 `#8FAFA2`|
+|[![第 41 集](https://i.fod.fujitv.co.jp/img/program/5550/episode/5550110041_a2d03038ca99eff57c23e28029847dac7.jpg?lt=Thu%2C+10+Aug+2023+09%3A25%3A03+GMT)](https://bangumi.org/seasons/37904)|[中岛阳子](../characters/C001/) · FD41-C001 · 近正面站姿。画左高束红发，肩后露包布剑柄。细带横过深色交领，浅灰腰带在身前打结，两端垂过腰片，下摆下露灰裤。小腿与鞋出画。 画左袖部 217,316 `#584247`<br>[乐俊](../characters/C003/) · FD41-C003 · 鼠形近正面。居中，双耳竖起，黄褐颈巾在下颌下方打结。画左前爪下垂，右侧身躯被尚隆挡住，后足与尾端不可核。 颈巾 449,395 `#D5A465`<br>[尚隆](../characters/C030/) · FD41-C030 · 右向斜正面。右前方，黑发后束，耳后露红色系带。白色翻领敞开，蓝灰外衣有深色宽边，黑金剑鞘斜过肩前。腰以下与鞋出画。 蓝灰外衣 558,458 `#8DA1AC`|
+
+白汕子的爪部按兽形记录，不套用鞋履字段。尚隆按 `travel41` 检索，与同集雁国往事分开。阳子仍缺平视侧背。
+
+[第 5 集 FOD 同构图](https://i.fod.fujitv.co.jp/img/program/5550/episode/5550110005_a2d0330687b4ed631b975767d1b757ccb.jpg?lt=Thu%2C+10+Aug+2023+09%3A25%3A02+GMT)补核 DA05-C048 塙麟耳坠的串珠与扇形末端。沿用原编号，鸟的身份未据此判定。
+
 ## 桂桂的高束发与青绿衣袖
 
 [分集目录](https://bangumi.org/seasons/37904) · FOD 第 29 集《風の万里 黎明の空》七章，2026-12-28 核看。按高束发、发带、额发分束和青绿衣袖与[桂桂档案](../characters/C013/)中的 AC14531 对照。仅归入里家日常装，不能从画面判断他目击了哪次袭击。
@@ -261,7 +274,7 @@ U-NEXT · 2026-12-21 · 6 张配图，7 条标注。第 25 集同框按人分列
 |[![第 2 集](https://cs1.animestore.docomo.ne.jp/anime/1/12/96/dYyHew/002/efqVzA/11296002_1_6.png?1427216400000)](https://animestore.docomo.ne.jp/animestore/cd_pc?partId=11296002)|第 2 集<br>[芥瑚](../characters/C051/) · DA02-C051 · 左向斜面，足部未完整显示。右前白羽环身，额侧翎羽、紫色颊纹和眼妆可见，翼端、下身出画。<br>[中岛阳子](../characters/C001/) · DA02-C001 · 左向斜面，足部未完整显示。左侧棕红长发，水手服领线露出，身体被羽翼遮挡。渡海途中。|
 |[![第 3 集](https://cs1.animestore.docomo.ne.jp/anime/1/12/96/dYyHew/003/B_-ttA/11296003_1_6.png?1427216400000)](https://animestore.docomo.ne.jp/animestore/cd_pc?partId=11296003)|第 3 集<br>[中岛阳子](../characters/C001/) · DA03-C001 · 近正面，足部未完整显示。初期行旅，粉色包头巾、交领，斜带自肩向胸前延伸。与灰紫束发行旅装分开。|
 |[![第 4 集](https://cs1.animestore.docomo.ne.jp/anime/1/12/96/dYyHew/004/62GueA/11296004_1_6.png?1427216400000)](https://animestore.docomo.ne.jp/animestore/cd_pc?partId=11296004)|第 4 集<br>[苍猿](../characters/C049/) · DA04-C049 · 近正面。中央尖发向上，耳尖向两侧伸出，双手各托一副面具。宽袖露出浅色袖口，腰前浅色带结可见，腰下出画。全图偏绿，不据此核蓝衣本色。|
-|[![第 5 集](https://cs1.animestore.docomo.ne.jp/anime/1/12/96/dYyHew/005/mtquUg/11296005_1_6.png?1427216400000)](https://animestore.docomo.ne.jp/animestore/cd_pc?partId=11296005)|第 5 集<br>[塙麟](../characters/C048/) · DA05-C048 · 人形正面，足部未完整显示。浅色长发侧分，垂耳饰、深衣浅滚边，肩旁有鸟。逆光，不能据此定常光发色。|
+|[![第 5 集](https://cs1.animestore.docomo.ne.jp/anime/1/12/96/dYyHew/005/mtquUg/11296005_1_6.png?1427216400000)](https://animestore.docomo.ne.jp/animestore/cd_pc?partId=11296005)|第 5 集<br>[塙麟](../characters/C048/) · DA05-C048 · 人形正面，足部未完整显示。浅色长发侧分，垂耳饰、深衣浅滚边，肩旁有鸟。画右耳垂下方有细珠串，末端呈浅色扇形，上缘有一道深色横纹。逆光，不能据此定常光发色。|
 |[![第 6 集](https://cs1.animestore.docomo.ne.jp/anime/1/12/96/dYyHew/006/3yzIGQ/11296006_1_6.png?1427216400000)](https://animestore.docomo.ne.jp/animestore/cd_pc?partId=11296006)|第 6 集<br>[中岛阳子](../characters/C001/) · DA06-C001 · 右向侧坐，足部未完整显示。左侧穿红色上衣，前倾伸手对弈。桌沿挡腰，腿部可见。暖光坐姿，不能补灰紫行旅装侧身。<br>[乐俊](../characters/C003/) · DA06-C003 · 左向侧坐，足部未完整显示。右侧鼠形对弈，耳、长吻、腹部及尾巴可辨，桌面挡住前肢。|
 |[![第 7 集](https://cs1.animestore.docomo.ne.jp/anime/1/12/96/dYyHew/007/7PNNng/11296007_1_6.png?1427216400000)](https://animestore.docomo.ne.jp/animestore/cd_pc?partId=11296007)|第 7 集<br>[中岛阳子](../characters/C001/) · DA07-C001 · 仰视斜正面，足部未完整显示。黄昏逆光，灰上衣、深色高领，长发向画右扬起，画左一绺红发垂至胸前。仅作行旅装上身参考，腰以下缺失。|
 |[![第 8 集](https://cs1.animestore.docomo.ne.jp/anime/1/12/96/dYyHew/008/NvpRlQ/11296008_1_6.png?1427216400000)](https://animestore.docomo.ne.jp/animestore/cd_pc?partId=11296008)|第 8 集<br>[中岛阳子](../characters/C001/) · DA08-C001 · 斜面特写，足部未完整显示。眼睑压低，眉头内收，颊侧两绺发丝。落日暖光，不能用作固有色。|

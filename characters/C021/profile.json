@@ -11,7 +11,7 @@
   ],
   "group": "戴国与蓬山",
   "role": "戴国麒麟",
-  "focus": "蓬莱雪庭分小说与 TV，另分蓬莱学生、蓬山幼年（第21集微笑）、回戴和麒麟形态",
+  "focus": "蓬莱雪庭分小说与 TV，另分蓬莱学生、蓬山幼年（第21集微笑）、回戴和麒麟形态，第16集足部受遮",
   "variants": [
     {
       "id": "child",
@@ -1176,6 +1176,35 @@
       "size": [
         208,
         117
+      ],
+      "supplemental_view": false
+    },
+    {
+      "id": "FD16-C021",
+      "episode": 16,
+      "time": null,
+      "source": "https://bangumi.org/seasons/37904",
+      "image": "https://i.fod.fujitv.co.jp/img/program/5550/episode/5550110016_a2d03ddbb9d8593c38c1c947c0830d9a4.jpg?lt=Thu%2C+10+Aug+2023+09%3A25%3A02+GMT",
+      "sha256": "cae87b8c379b037a4d33fb5c97de31744dc39c4729f3a58e20e341a7134f883a",
+      "view": "近正面站姿",
+      "variant": "child",
+      "notes": "近正面站姿。中央浅青衣裤，袖口与裤脚有深色窄边。头贴白汕子脸侧，胸前被手臂遮住。画左裤脚下露出脚趾，另一足被前爪遮住，不能据此定鞋。",
+      "status": "已验图，时间码待核",
+      "date": "2026-12-28",
+      "feet_visible": false,
+      "full_body": false,
+      "preview_sample": {
+        "part": "上衣",
+        "xy": [
+          460,
+          252
+        ],
+        "hex": "#8DACAE"
+      },
+      "provider": "FOD",
+      "size": [
+        1000,
+        563
       ],
       "supplemental_view": false
     }

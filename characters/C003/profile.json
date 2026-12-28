@@ -7,7 +7,7 @@
   ],
   "group": "庆国及庆国相关人物",
   "role": "巧国出身的半兽，阳子的旅伴",
-  "focus": "鼠形查背负方式与尾端，人形另查含鞋站姿",
+  "focus": "鼠形查背负方式与尾端，人形另查含鞋站姿，第41集查颈巾结",
   "variants": [
     {
       "id": "rat",
@@ -634,6 +634,35 @@
         393
       ],
       "supplemental_view": true
+    },
+    {
+      "id": "FD41-C003",
+      "episode": 41,
+      "time": null,
+      "source": "https://bangumi.org/seasons/37904",
+      "image": "https://i.fod.fujitv.co.jp/img/program/5550/episode/5550110041_a2d03038ca99eff57c23e28029847dac7.jpg?lt=Thu%2C+10+Aug+2023+09%3A25%3A03+GMT",
+      "sha256": "acf6ca7242f49a0a91a52efaae75328d6275179d641e55f02ecef2195f663481",
+      "view": "鼠形近正面",
+      "variant": "rat",
+      "notes": "鼠形近正面。居中，双耳竖起，黄褐颈巾在下颌下方打结。画左前爪下垂，右侧身躯被尚隆挡住，后足与尾端不可核。",
+      "status": "已验图，时间码待核",
+      "date": "2026-12-28",
+      "feet_visible": false,
+      "full_body": false,
+      "preview_sample": {
+        "part": "颈巾",
+        "xy": [
+          449,
+          395
+        ],
+        "hex": "#D5A465"
+      },
+      "provider": "FOD",
+      "size": [
+        1000,
+        563
+      ],
+      "supplemental_view": false
     }
   ],
   "knowledge_notes": [
