@@ -1,5 +1,7 @@
 # 十二国记｜原著与动画补完研究
 
+[芳国第 40 集](docs/character-assets.md#芳国绿袍与王服领缘) · 月溪和仲鞑的两张既有截图补 4 个色样。按[新潮社名单](https://www.shinchosha.co.jp/12kokuki/campaign/character30th_result.html)补充 14 人检索名与读音。孫昭归[祥琼](characters/C005/)，蒿里归[泰麒](characters/C021/)。查询供麒用 `きょうき`，景麒用 `けいき`。
+
 [雁国发束对照](docs/character-assets.md#尚隆与六太的发束) · 尚隆、六太在原宣传图各补 1 条标注，第 40、41 集旧帧补 4 个色样。[阳子档案](characters/C001/)区分墓前听述与元州往事。
 
 [蓬山篇第 18 集](docs/character-assets.md#蓬山的发束与袖褶) · 3 张既有截图补充 4 条人物说明和 4 个色样。[幼年泰麒](characters/C021/README.md)另列第 19 集探访李斋、骁宗时的选王进度。
@@ -194,7 +196,7 @@
 
 [景麒](characters/C002/) · [乐俊](characters/C003/) · [铃](characters/C004/) · [祥琼](characters/C005/) · [泰麒](characters/C021/) · [骁宗](characters/C022/) · [李斋](characters/C023/) · [尚隆](characters/C030/) · [六太](characters/C031/)
 
-[姓名查询](characters/index.json) · [关系表](characters/relations.json) · [单人数据示例](characters/C001/profile.json)。个人页包含同框补注和新增取色，[66 张正片截图、108 条人物标注](docs/stills.md)与[328 个实测取色点](docs/character-assets.md)分开计数。
+[姓名查询](characters/index.json) · [关系表](characters/relations.json) · [单人数据示例](characters/C001/profile.json)。个人页包含同框补注和新增取色，[66 张正片截图、108 条人物标注](docs/stills.md)与[332 个实测取色点](docs/character-assets.md)分开计数。
 
 |[渡边老师](characters/C053/) · 01 集 10:36|[天犬](characters/C052/)与更夜 · 41 集 09:16|
 |---|---|

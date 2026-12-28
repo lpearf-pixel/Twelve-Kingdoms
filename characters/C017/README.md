@@ -2,7 +2,7 @@
 
 [人物目录](../) · [读取 JSON](profile.json) · [画集索引](../../docs/model-sheets.md)
 
-供王　｜　恭国与升山　｜　检索名 供王、供王珠晶
+供王　｜　恭国与升山　｜　检索名 供王、供王珠晶、しゅしょう、きょうおう
 
 **13 张电视画面**　在位宫装追平视正背、严格侧身与鞋履，升山另核。画集查页 78。待补 仰视已见腰结与袖口，缺平视三面含鞋站姿。
 
@@ -27,6 +27,10 @@
 - [供麒](../C018/) → [珠晶](../C017/)　恭国麒麟与供王 · 选定之后　[待逐章复核 · 项目工作表](https://raw.githubusercontent.com/lpearf-pixel/Twelve-Kingdoms/main/data/characters.csv)
 
 - [祥琼](../C005/) → [珠晶](../C017/)　在宫中服侍供王 · TV 第27集，珠晶已在位，不能回填升山时期　[TV 第27集 · Hulu 日本分集简介](https://www.hulu.jp/watch/60740271)
+
+## 当时所知与行动
+
+**出版方名单 · 检索名与读音** · [新潮社 · 十二国记30周年角色投票名单](https://www.shinchosha.co.jp/12kokuki/campaign/character30th_result.html)　珠晶 しゅしょう 供王 きょうおう。仅据名单同项收录，假名去空格。
 
 ## 镜头色样
 

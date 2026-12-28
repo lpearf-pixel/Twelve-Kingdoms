@@ -2,7 +2,7 @@
 
 [人物目录](../) · [读取 JSON](profile.json) · [画集索引](../../docs/model-sheets.md)
 
-芳国前王　｜　其他国家与使令　｜　检索名 峯王仲韃
+芳国前王　｜　其他国家与使令　｜　检索名 峯王仲韃、仲韃、ちゅうたつ
 
 **2 张电视画面**　王服。画集查页 待查。待补 日常光线的侧背面。
 
@@ -30,6 +30,8 @@
 
 **二手索引 · 待核** · [十二国記史書編纂室 · 祥瓊（第三方索引）](https://hensan.sakura.ne.jp/db/database/12kokuki/data/jinbutsu/syohkei.htm)　祥瓊条将双亲姓名指向《风之万里》上卷 White Heart 第 17 页、新潮第 21 页。待核正文。
 
+**出版方名单 · 检索名与读音** · [新潮社 · 十二国记30周年角色投票名单](https://www.shinchosha.co.jp/12kokuki/campaign/character30th_result.html)　仲韃 ちゅうたつ。仅据名单同项收录，假名去空格。
+
 ## 镜头色样
 
 ![镜头色值与坐标](colors.svg)
@@ -40,7 +42,7 @@
 
 ![第 40 集 13:47 · 正面特写](../../assets/stills/ep40/13-47.jpg)
 
-[第 40 集 13:47 · 正面特写](https://tubitv.com/tv-shows/556904/s01-e40-ally-of-the-moon) · M40-16 · flashback40　金色高冠、浓眉与连鬓胡须。回忆画面，冠顶被截。冠身正中有菱形线框，下接两条竖线。双眉内压，嘴角向下，胡须下缘及肩以下出画。
+[第 40 集 13:47 · 正面特写](https://tubitv.com/tv-shows/556904/s01-e40-ally-of-the-moon) · M40-16 · flashback40　金色高冠、浓眉与连鬓胡须。回忆画面，冠顶被截。冠身正中有菱形线框，下接两条竖线。双眉内压，嘴角向下，胡须下缘及肩以下出画。画左下方棕金色领缘沿胡须外侧向下弯，外接深色肩衣。画右领缘陷在阴影里。
 
 ## [分集配图](../../docs/episode-images.md) · 平台外链，时间码待核
 

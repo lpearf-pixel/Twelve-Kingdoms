@@ -4,7 +4,9 @@
   "name": "珠晶",
   "aliases": [
     "供王",
-    "供王珠晶"
+    "供王珠晶",
+    "しゅしょう",
+    "きょうおう"
   ],
   "group": "恭国与升山",
   "role": "供王",
@@ -782,6 +784,14 @@
       "official_color": false,
       "turnaround_verified": false,
       "project_approved": true
+    }
+  ],
+  "knowledge_notes": [
+    {
+      "source": "新潮社 · 十二国记30周年角色投票名单",
+      "url": "https://www.shinchosha.co.jp/12kokuki/campaign/character30th_result.html",
+      "kind": "出版方名单 · 检索名与读音",
+      "notes": "珠晶 しゅしょう 供王 きょうおう。仅据名单同项收录，假名去空格。"
     }
   ]
 }

@@ -3,7 +3,8 @@
   "id": "C026",
   "name": "祯卫",
   "aliases": [
-    "禎衛"
+    "禎衛",
+    "ていえい"
   ],
   "group": "戴国与蓬山",
   "role": "蓬山女仙",
@@ -73,6 +74,12 @@
       "url": "https://www.mau2.com/anime/juunikokuki/ep/19",
       "kind": "TV 配音定位",
       "notes": "第19集禎衛署豊口めぐみ。另有三条女仙達署名，不能仅凭与蓉可同框或站位指认。"
+    },
+    {
+      "source": "新潮社 · 十二国记30周年角色投票名单",
+      "url": "https://www.shinchosha.co.jp/12kokuki/campaign/character30th_result.html",
+      "kind": "出版方名单 · 检索名与读音",
+      "notes": "禎衛 ていえい。仅据名单同项收录，假名去空格。"
     }
   ]
 }

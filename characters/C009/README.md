@@ -2,7 +2,7 @@
 
 [人物目录](../) · [读取 JSON](profile.json) · [画集索引](../../docs/model-sheets.md)
 
-庆国将领　｜　庆国及庆国相关人物　｜　检索名 青辛
+庆国将领　｜　庆国及庆国相关人物　｜　检索名 青辛、かんたい、せいしん
 
 **2 张电视画面**　人形、兽形与军装，夜景冠饰与室内送信分查。画集查页 75a 青辛全身与背面（AG33b）、75b 表情6态（AG33a）（仅展目），青阳之曲18（据展目，已核出版社缩图），DVD 封绘 15。待补 同装全身正侧背核验。
 
@@ -33,6 +33,10 @@
 **出版目录** · [大阪展设定目录第 2 页](https://yamadakawaraban.ninja-web.net/TVanimationTwelveKingdomsCharacterBlueprintList_osaka20240502.pdf#page=2)　75a 青辛全身与背面（AG33b）、75b 表情6态（AG33a）。未核原稿，不能补作正片视角。
 
 **出版目录** · [姬路展《风之万里》小说插画目录第3页](https://yamadakawaraban.ninja-web.net/event2025_12himeji_Episode_Novel_TwelveKingdoms_Illustration.pdf#page=3)　《风之万里》展目92（旧版下卷123页／画集55页）、93（新潮下卷131页／画集67页）。旧版对《久远之庭》，新潮对《青阳之曲》。仅列名，未核画面。
+
+## 当时所知与行动
+
+**出版方名单 · 检索名与读音** · [新潮社 · 十二国记30周年角色投票名单](https://www.shinchosha.co.jp/12kokuki/campaign/character30th_result.html)　桓魋 かんたい 青辛 せいしん。仅据名单同项收录，假名去空格。
 
 ## 镜头色样
 

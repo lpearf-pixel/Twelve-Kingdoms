@@ -2,7 +2,7 @@
 
 [人物目录](../) · [读取 JSON](profile.json) · [画集索引](../../docs/model-sheets.md)
 
-芳国公主，后失去身份　｜　庆国及庆国相关人物　｜　检索名 祥瓊
+芳国公主，后失去身份　｜　庆国及庆国相关人物　｜　检索名 祥瓊、しょうけい、孫昭、孙昭、そんしょう
 
 **1 张电视画面**　公主装、恭国服役装和旅装分开，第35集包头与露发近景分查。画集查页 十六岁72a全身与背面、72b表情6态，王宫73a全身与背面、73b表情3态（仅展目），青阳之曲16（据展目，已核出版社缩图），总集篇封绘23（仅列名，位置未核），DVD 封绘 13（仅列名），DVD 封绘 15，DVD 封绘 17。待补 同装全身正侧背核验。
 
@@ -81,6 +81,8 @@
 **听闻** · [TV 第34集 · Apple TV 日本分集简介](https://tv.apple.com/jp/episode/%E9%A2%A8%E3%81%AE%E4%B8%87%E9%87%8C-%E9%BB%8E%E6%98%8E%E3%81%AE%E7%A9%BA--%E5%8D%81%E4%B8%80%E7%AB%A0/umc.cmc.2svm7ozvnx2oocdwyilos4esd?showId=umc.cmc.2dietkwrdddpedk32ar757bd5)　获救后在府邸听桓魋谈到和州的两人。简介未列出两人的姓名，不能把铃听到的内容一并算作祥琼已知。
 
 **TV 第35集 · 运送冬器** · [TV 第35集 · Hulu 日本分集简介](https://www.hulu.jp/the-twelve-kingdoms/assets?ht=episode&so=ena)　加入桓魋一行后，祥琼受托运送冬器以筹集军资。简介没有点名委托人，也没有说明她是否知道铃的任务。
+
+**出版方名单 · 检索名与读音** · [新潮社 · 十二国记30周年角色投票名单](https://www.shinchosha.co.jp/12kokuki/campaign/character30th_result.html)　祥瓊 しょうけい 孫昭 孙昭 そんしょう。仅据名单同项收录，假名去空格。
 
 ## 出版目录线索
 

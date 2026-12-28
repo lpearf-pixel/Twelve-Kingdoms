@@ -3,7 +3,8 @@
   "id": "C020",
   "name": "利广",
   "aliases": [
-    "利広"
+    "利広",
+    "りこう"
   ],
   "group": "恭国与升山",
   "role": "奏国二王子，升山途中相识",
@@ -69,5 +70,13 @@
   "artbook_pages": "新潮图南305，旧版123与驺虞星彩同列（展目114，未验原页）",
   "turnaround": "未核齐",
   "missing": "全身出版图与动画出处",
-  "production_ready": false
+  "production_ready": false,
+  "knowledge_notes": [
+    {
+      "source": "新潮社 · 十二国记30周年角色投票名单",
+      "url": "https://www.shinchosha.co.jp/12kokuki/campaign/character30th_result.html",
+      "kind": "出版方名单 · 检索名与读音",
+      "notes": "利広 りこう。仅据名单同项收录，假名去空格。"
+    }
+  ]
 }

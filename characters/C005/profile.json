@@ -3,7 +3,11 @@
   "id": "C005",
   "name": "祥琼",
   "aliases": [
-    "祥瓊"
+    "祥瓊",
+    "しょうけい",
+    "孫昭",
+    "孙昭",
+    "そんしょう"
   ],
   "group": "庆国及庆国相关人物",
   "role": "芳国公主，后失去身份",
@@ -767,6 +771,12 @@
       "url": "https://www.hulu.jp/the-twelve-kingdoms/assets?ht=episode&so=ena",
       "kind": "TV 第35集 · 运送冬器",
       "notes": "加入桓魋一行后，祥琼受托运送冬器以筹集军资。简介没有点名委托人，也没有说明她是否知道铃的任务。"
+    },
+    {
+      "source": "新潮社 · 十二国记30周年角色投票名单",
+      "url": "https://www.shinchosha.co.jp/12kokuki/campaign/character30th_result.html",
+      "kind": "出版方名单 · 检索名与读音",
+      "notes": "祥瓊 しょうけい 孫昭 孙昭 そんしょう。仅据名单同项收录，假名去空格。"
     }
   ]
 }

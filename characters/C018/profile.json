@@ -2,7 +2,9 @@
   "schema": 1,
   "id": "C018",
   "name": "供麒",
-  "aliases": [],
+  "aliases": [
+    "きょうき"
+  ],
   "group": "恭国与升山",
   "role": "恭国麒麟",
   "focus": "正面、严格侧面、背面与兽形",
@@ -498,5 +500,13 @@
   "artbook_pages": "79",
   "turnaround": "未核齐",
   "missing": "同装严格侧面、清晰正面全身与平视背面",
-  "production_ready": false
+  "production_ready": false,
+  "knowledge_notes": [
+    {
+      "source": "新潮社 · 十二国记30周年角色投票名单",
+      "url": "https://www.shinchosha.co.jp/12kokuki/campaign/character30th_result.html",
+      "kind": "出版方名单 · 检索名与读音",
+      "notes": "供麒 きょうき。仅据名单同项收录，假名去空格。"
+    }
+  ]
 }

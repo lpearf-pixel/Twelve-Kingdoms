@@ -2,7 +2,7 @@
 
 [人物目录](../) · [读取 JSON](profile.json) · [画集索引](../../docs/model-sheets.md)
 
-恭国麒麟　｜　恭国与升山　｜　检索名 供麒
+恭国麒麟　｜　恭国与升山　｜　检索名 きょうき
 
 **9 张电视画面**　正面、严格侧面、背面与兽形。画集查页 79。待补 同装严格侧面、清晰正面全身与平视背面。
 
@@ -25,6 +25,10 @@
 ## 人物关系与发生时点
 
 - [供麒](../C018/) → [珠晶](../C017/)　恭国麒麟与供王 · 选定之后　[待逐章复核 · 项目工作表](https://raw.githubusercontent.com/lpearf-pixel/Twelve-Kingdoms/main/data/characters.csv)
+
+## 当时所知与行动
+
+**出版方名单 · 检索名与读音** · [新潮社 · 十二国记30周年角色投票名单](https://www.shinchosha.co.jp/12kokuki/campaign/character30th_result.html)　供麒 きょうき。仅据名单同项收录，假名去空格。
 
 ## 镜头色样
 

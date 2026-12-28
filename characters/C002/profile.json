@@ -3,7 +3,8 @@
   "id": "C002",
   "name": "景麒",
   "aliases": [
-    "ケイキ"
+    "ケイキ",
+    "けいき"
   ],
   "group": "庆国及庆国相关人物",
   "role": "庆国麒麟",
@@ -803,6 +804,12 @@
       "url": "https://yamadakawaraban.ninja-web.net/event2025_12himeji_Episode_Novel_TwelveKingdoms_Illustration.pdf#page=3",
       "kind": "出版目录",
       "notes": "《风之万里》展目91（新潮下卷61页／画集66页）、99（旧版下卷339页／画集59页）、100（新潮下卷361页／画集70页）。旧版对《久远之庭》，新潮对《青阳之曲》。仅列名，未核画面。"
+    },
+    {
+      "source": "新潮社 · 十二国记30周年角色投票名单",
+      "url": "https://www.shinchosha.co.jp/12kokuki/campaign/character30th_result.html",
+      "kind": "出版方名单 · 检索名与读音",
+      "notes": "景麒 けいき。仅据名单同项收录，假名去空格。"
     }
   ]
 }

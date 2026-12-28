@@ -2,7 +2,7 @@
 
 [人物目录](../) · [读取 JSON](profile.json) · [画集索引](../../docs/model-sheets.md)
 
-奏国二王子，升山途中相识　｜　恭国与升山　｜　检索名 利広
+奏国二王子，升山途中相识　｜　恭国与升山　｜　检索名 利広、りこう
 
 **0 张电视画面**　旅装和随行装备。画集查页 新潮图南305，旧版123与驺虞星彩同列（展目114，未验原页）。待补 全身出版图与动画出处。
 
@@ -19,6 +19,10 @@
 - [利广](../C020/) → [珠晶](../C017/)　旅途相助 · 黄海重逢　[图南之翼](https://www.shinchosha.co.jp/12kokuki/series/7.html)
 
 - [利广](../C020/) → [星彩](../C099/)　插画目录同列 · 旧版《图南之翼》第二章。未见原页，不据目录判断骑乘姿势、装备或知情范围。　[姬路展目114 · White Heart《图南之翼》第二章第123页](https://yamadakawaraban.ninja-web.net/event2025_12himeji_Episode_Novel_TwelveKingdoms_Illustration.pdf#page=3)
+
+## 当时所知与行动
+
+**出版方名单 · 检索名与读音** · [新潮社 · 十二国记30周年角色投票名单](https://www.shinchosha.co.jp/12kokuki/campaign/character30th_result.html)　利広 りこう。仅据名单同项收录，假名去空格。
 
 ## 出版图与辅助线索 · 外链可能失效
 

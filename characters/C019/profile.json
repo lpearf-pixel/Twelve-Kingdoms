@@ -3,7 +3,8 @@
   "id": "C019",
   "name": "顽丘",
   "aliases": [
-    "頑丘"
+    "頑丘",
+    "がんきゅう"
   ],
   "group": "恭国与升山",
   "role": "朱氏，珠晶的升山旅伴",
@@ -90,6 +91,12 @@
       "kind": "小说正文",
       "notes": "给少年零钱，卸下行李，轻拍骑兽腹侧和少年头顶，随后穿过有顶的小院进屋。",
       "variant": "inn"
+    },
+    {
+      "source": "新潮社 · 十二国记30周年角色投票名单",
+      "url": "https://www.shinchosha.co.jp/12kokuki/campaign/character30th_result.html",
+      "kind": "出版方名单 · 检索名与读音",
+      "notes": "頑丘 がんきゅう。仅据名单同项收录，假名去空格。"
     }
   ]
 }
