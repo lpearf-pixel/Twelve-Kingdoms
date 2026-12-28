@@ -789,7 +789,7 @@ BOOK10V3-C023 · 白銀の墟 玄の月（三） · [旧注待复核](design-rev
 
 |画面|出处与可见范围|
 |---|---|
-|[![傲滥 暗处眼部](../assets/stills/ep19/11-01.jpg)](../assets/stills/ep19/11-01.jpg)|[第 19 集](https://tubitv.com/tv-shows/556883/s01-e19-sea-of-the-wind-shore-of-the-labyrinth-pt-5) **11:01** · G1901<br>**暗处眼部**<br>泰麒降伏饕餮段，黑暗中一对大红眼与周边小眼。仅作局部参考，不能推断兽身外形。两只大眼上部暗红，下部亮红，瞳孔旁各有白色亮点。外围小亮点未见相连的轮廓，不能据此统计眼数。|
+|[![傲滥 暗处眼部](../assets/stills/ep19/11-01.jpg)](../assets/stills/ep19/11-01.jpg)|[第 19 集](https://tubitv.com/tv-shows/556883/s01-e19-sea-of-the-wind-shore-of-the-labyrinth-pt-5) **11:01** · G1901<br>**暗处眼部**<br>泰麒与饕餮对峙时，暗处可辨一对大红眼。两眼上部暗红，下缘亮红，瞳孔旁各有白色高光。外围散布蓝绿、棕黄等小光点，未见与兽身相连的轮廓，不能判作额外眼睛。头部外缘、躯干、四足及尾均不可辨。|
 
 ### 阿选
 

@@ -74,6 +74,8 @@
 
 - [泰麒](../C021/) → [李斋](../C023/)　向对方说明自己还没有使令，也不会转变 · TV 第19集，随行狩猎一事引起误会后。仅据分集梗概，不能把这次告知提前到第18集初见，也不能据此认定对方已知此后降伏的经过。　[TV 第19集 · Bangumi 分集梗概（二手）](https://bgm.tv/ep/8872)
 
+- [泰麒](../C021/) → [李斋](../C023/)　追入险境救下李斋 · TV 第19集狩猎途中。据二手分集梗概，救人后才尝试收服饕餮。G1901 仅见眼部，不能据此确定救人或收服的时间码。　[TV 第19集 · 英文维基分集梗概（二手）](https://en.wikipedia.org/wiki/List_of_Twelve_Kingdoms_episodes)
+
 ## 当时所知与行动
 
 **知情时点** · [TV 第16集 · Apple TV 日本分集简介](https://tv.apple.com/jp/episode/%E9%A2%A8%E3%81%AE%E6%B5%B7-%E8%BF%B7%E5%AE%AE%E3%81%AE%E5%B2%B8--%E4%BA%8C%E7%AB%A0/umc.cmc.4165dpf209up8zpptt6xlxfcw?showId=umc.cmc.2dietkwrdddpedk32ar757bd5)　蓬山幼年听过身世说明，接受与故乡离别。不得把此时所知回填蓬莱更早的经历。

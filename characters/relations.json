@@ -1373,5 +1373,16 @@
     "source": "TV 第35集 · Hulu 日本分集简介",
     "url": "https://www.hulu.jp/the-twelve-kingdoms/assets?ht=episode&so=ena",
     "evidence": "tv_synopsis"
+  },
+  {
+    "subject": "C021",
+    "object": "C023",
+    "subject_name": "泰麒",
+    "object_name": "李斋",
+    "relation": "追入险境救下李斋",
+    "period": "TV 第19集狩猎途中。据二手分集梗概，救人后才尝试收服饕餮。G1901 仅见眼部，不能据此确定救人或收服的时间码。",
+    "source": "TV 第19集 · 英文维基分集梗概（二手）",
+    "url": "https://en.wikipedia.org/wiki/List_of_Twelve_Kingdoms_episodes",
+    "evidence": "tv_synopsis"
   }
 ]
