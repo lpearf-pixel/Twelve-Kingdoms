@@ -58,6 +58,8 @@
 
 - [虎啸](../C010/) → [大木铃](../C004/)　托铃采购并运送冬器 · TV 第35集。与祥琼受托运货分开，不能据此认定两人已约好交接。　[TV 第35集 · Hulu 日本分集简介](https://www.hulu.jp/the-twelve-kingdoms/assets?ht=episode&so=ena)
 
+- [梨耀](../C044/) → [大木铃](../C004/)　告知庆国新女王即位的消息 · TV 第24集，梨耀返回翠微洞后　[TV 第24集 · Hulu 日本分集简介](https://www.hulu.jp/watch/60740262)
+
 ## 当时所知与行动
 
 **传闻** · [TV 第33集 · Hulu 日本分集简介](https://www.hulu.jp/watch/60740282)　听说景王包庇升纮，前往王宫。不能据此认定阳子包庇升纮。
@@ -73,6 +75,10 @@
 **小说正文 · 醒后** · [新潮文库《风之万里 黎明之空》上 · 序章第 16 页](https://www.shinchosha.co.jp/images_v2/book/browsing/124056/124056_2430.jpg)　铃第一次看见海，以为自己顺河漂到海上。这是她当时的理解，不能据此确定跨界路径或认定她已知身在异界。
 
 **转述** · [TV 第34集 · Apple TV 日本分集简介](https://tv.apple.com/jp/episode/%E9%A2%A8%E3%81%AE%E4%B8%87%E9%87%8C-%E9%BB%8E%E6%98%8E%E3%81%AE%E7%A9%BA--%E5%8D%81%E4%B8%80%E7%AB%A0/umc.cmc.2svm7ozvnx2oocdwyilos4esd?showId=umc.cmc.2dietkwrdddpedk32ar757bd5)　加入虎啸一行后，铃听说庇护升纮的和州州侯呀峰也是敌人。简介未指明告知者，也未说铃此时已知靖共参与。
+
+**TV 第24集 · 翠微洞** · [TV 第24集 · Hulu 日本分集简介](https://www.hulu.jp/watch/60740262)　从梨耀处听说庆国有新女王。简介没有说明梨耀是否同时告知女王来自蓬莱。
+
+**TV 第25集 · 求助的期待** · [TV 第25集 · Hulu 日本分集简介](https://www.hulu.jp/watch/60740276)　此时已知景王来自蓬莱，认为只要见面就能获救。这是铃的期待，不能据此认定阳子已知铃的处境或答应相救。
 
 ## 出版目录线索
 

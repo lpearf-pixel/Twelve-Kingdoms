@@ -32,7 +32,7 @@
       "time": "09:41",
       "source": "https://tubitv.com/tv-shows/556891/s01-e27-a-great-distance-in-the-wind-the-sky-at-dawn-pt-5",
       "view": "偏正面",
-      "notes": "高髻两侧有深粉花饰，双金簪横穿，耳环下垂长坠。高髻上缘出画",
+      "notes": "高髻两侧有深粉花饰，双金簪横穿，耳环下垂长坠。高髻上缘出画。画左耳饰为椭圆金环，下接两条窄坠，另一侧环身被下颌遮住。红唇下方偏画右有一小黑点。仅露浅褐领缘，鞋出画。",
       "variant": "court27",
       "path": "assets/stills/ep27/09-41.jpg",
       "url": "https://raw.githubusercontent.com/lpearf-pixel/Twelve-Kingdoms/main/assets/stills/ep27/09-41.jpg",
@@ -78,6 +78,24 @@
         205
       ],
       "frame": "M27-03"
+    },
+    {
+      "part": "浅褐领缘",
+      "hex": "#A08A73",
+      "xy": [
+        166,
+        413
+      ],
+      "frame": "M27-03"
+    },
+    {
+      "part": "下唇暗部",
+      "hex": "#A24147",
+      "xy": [
+        345,
+        323
+      ],
+      "frame": "M27-03"
     }
   ],
   "publications": [],
@@ -91,6 +109,17 @@
       "period": "TV 第25集，铃离开前，尚寄望景王能救她",
       "source": "TV 第25集 · Hulu 日本分集简介",
       "url": "https://www.hulu.jp/watch/60740276",
+      "evidence": "tv_synopsis"
+    },
+    {
+      "subject": "C044",
+      "object": "C004",
+      "subject_name": "梨耀",
+      "object_name": "大木铃",
+      "relation": "告知庆国新女王即位的消息",
+      "period": "TV 第24集，梨耀返回翠微洞后",
+      "source": "TV 第24集 · Hulu 日本分集简介",
+      "url": "https://www.hulu.jp/watch/60740262",
       "evidence": "tv_synopsis"
     }
   ],

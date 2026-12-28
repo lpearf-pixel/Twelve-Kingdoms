@@ -1187,7 +1187,7 @@ DVD020-C036 · DVD 封绘，出版色。动画设定画集 20 页，姬路展目
 |画面|出处与可见范围|
 |---|---|
 |[![梨耀 低眉俯视](../assets/stills/ep27/08-51.jpg)](../assets/stills/ep27/08-51.jpg)|[第 27 集](https://tubitv.com/tv-shows/556891/s01-e27-a-great-distance-in-the-wind-the-sky-at-dawn-pt-5) **08:51** · M27-04<br>**低眉俯视**<br>细眉与眼尾上挑，低头时耳饰靠近颈侧|
-|[![梨耀 偏正面](../assets/stills/ep27/09-41.jpg)](../assets/stills/ep27/09-41.jpg)|[第 27 集](https://tubitv.com/tv-shows/556891/s01-e27-a-great-distance-in-the-wind-the-sky-at-dawn-pt-5) **09:41** · M27-03<br>**偏正面**<br>高髻两侧有深粉花饰，双金簪横穿，耳环下垂长坠。高髻上缘出画|
+|[![梨耀 偏正面](../assets/stills/ep27/09-41.jpg)](../assets/stills/ep27/09-41.jpg)|[第 27 集](https://tubitv.com/tv-shows/556891/s01-e27-a-great-distance-in-the-wind-the-sky-at-dawn-pt-5) **09:41** · M27-03<br>**偏正面**<br>高髻两侧有深粉花饰，双金簪横穿，耳环下垂长坠。高髻上缘出画。画左耳饰为椭圆金环，下接两条窄坠，另一侧环身被下颌遮住。红唇下方偏画右有一小黑点。仅露浅褐领缘，鞋出画。|
 
 ### 采王
 
@@ -1196,8 +1196,8 @@ DVD020-C036 · DVD 封绘，出版色。动画设定画集 20 页，姬路展目
 
 |画面|出处与可见范围|
 |---|---|
-|[![采王 正面特写](../assets/stills/ep27/08-56.jpg)](../assets/stills/ep27/08-56.jpg)|[第 27 集](https://tubitv.com/tv-shows/556891/s01-e27-a-great-distance-in-the-wind-the-sky-at-dawn-pt-5) **08:56** · M27-01<br>**正面特写**<br>灰发后梳，双排青绿耳坠。眼睑下垂，嘴微张|
-|[![采王 正面至领口](../assets/stills/ep27/10-39.jpg)](../assets/stills/ep27/10-39.jpg)|[第 27 集](https://tubitv.com/tv-shows/556891/s01-e27-a-great-distance-in-the-wind-the-sky-at-dawn-pt-5) **10:39** · M27-02<br>**正面至领口**<br>金簪、灰发、垂珠、蓝灰领边和金色滚边。可与低眉表情对照|
+|[![采王 正面特写](../assets/stills/ep27/08-56.jpg)](../assets/stills/ep27/08-56.jpg)|[第 27 集](https://tubitv.com/tv-shows/556891/s01-e27-a-great-distance-in-the-wind-the-sky-at-dawn-pt-5) **08:56** · M27-01<br>**正面特写**<br>灰发后梳，双排青绿耳坠。眼睑下垂，嘴微张。两耳下各有两串青绿珠，画左两串末端错开。额角和眼尾有横纹，画面下缘只露一段金边，鞋未入画。|
+|[![采王 正面至领口](../assets/stills/ep27/10-39.jpg)](../assets/stills/ep27/10-39.jpg)|[第 27 集](https://tubitv.com/tv-shows/556891/s01-e27-a-great-distance-in-the-wind-the-sky-at-dawn-pt-5) **10:39** · M27-02<br>**正面至领口**<br>金簪、灰发、垂珠、蓝灰领边和金色滚边。可与低眉表情对照。双唇合拢，嘴角下垂。金边在颈下交叠，画左下缘露出半枚花形饰件。蓝灰领边外侧是米白肩片，胸以下和鞋出画。|
 
 ### 采麒
 

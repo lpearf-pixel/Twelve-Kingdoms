@@ -443,6 +443,17 @@
       "source": "TV 第35集 · Hulu 日本分集简介",
       "url": "https://www.hulu.jp/the-twelve-kingdoms/assets?ht=episode&so=ena",
       "evidence": "tv_synopsis"
+    },
+    {
+      "subject": "C044",
+      "object": "C004",
+      "subject_name": "梨耀",
+      "object_name": "大木铃",
+      "relation": "告知庆国新女王即位的消息",
+      "period": "TV 第24集，梨耀返回翠微洞后",
+      "source": "TV 第24集 · Hulu 日本分集简介",
+      "url": "https://www.hulu.jp/watch/60740262",
+      "evidence": "tv_synopsis"
     }
   ],
   "candidate_episodes": [
@@ -729,6 +740,18 @@
       "kind": "转述",
       "notes": "加入虎啸一行后，铃听说庇护升纮的和州州侯呀峰也是敌人。简介未指明告知者，也未说铃此时已知靖共参与。",
       "variant": "takuhou"
+    },
+    {
+      "source": "TV 第24集 · Hulu 日本分集简介",
+      "url": "https://www.hulu.jp/watch/60740262",
+      "kind": "TV 第24集 · 翠微洞",
+      "notes": "从梨耀处听说庆国有新女王。简介没有说明梨耀是否同时告知女王来自蓬莱。"
+    },
+    {
+      "source": "TV 第25集 · Hulu 日本分集简介",
+      "url": "https://www.hulu.jp/watch/60740276",
+      "kind": "TV 第25集 · 求助的期待",
+      "notes": "此时已知景王来自蓬莱，认为只要见面就能获救。这是铃的期待，不能据此认定阳子已知铃的处境或答应相救。"
     }
   ]
 }

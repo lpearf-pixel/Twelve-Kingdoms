@@ -26,7 +26,7 @@
       "time": "10:39",
       "source": "https://tubitv.com/tv-shows/556891/s01-e27-a-great-distance-in-the-wind-the-sky-at-dawn-pt-5",
       "view": "正面至领口",
-      "notes": "金簪、灰发、垂珠、蓝灰领边和金色滚边。可与低眉表情对照",
+      "notes": "金簪、灰发、垂珠、蓝灰领边和金色滚边。可与低眉表情对照。双唇合拢，嘴角下垂。金边在颈下交叠，画左下缘露出半枚花形饰件。蓝灰领边外侧是米白肩片，胸以下和鞋出画。",
       "variant": "court27",
       "path": "assets/stills/ep27/10-39.jpg",
       "url": "https://raw.githubusercontent.com/lpearf-pixel/Twelve-Kingdoms/main/assets/stills/ep27/10-39.jpg",
@@ -38,7 +38,7 @@
       "time": "08:56",
       "source": "https://tubitv.com/tv-shows/556891/s01-e27-a-great-distance-in-the-wind-the-sky-at-dawn-pt-5",
       "view": "正面特写",
-      "notes": "灰发后梳，双排青绿耳坠。眼睑下垂，嘴微张",
+      "notes": "灰发后梳，双排青绿耳坠。眼睑下垂，嘴微张。两耳下各有两串青绿珠，画左两串末端错开。额角和眼尾有横纹，画面下缘只露一段金边，鞋未入画。",
       "variant": "court27",
       "path": "assets/stills/ep27/08-56.jpg",
       "url": "https://raw.githubusercontent.com/lpearf-pixel/Twelve-Kingdoms/main/assets/stills/ep27/08-56.jpg",
@@ -70,6 +70,24 @@
       "xy": [
         385,
         296
+      ],
+      "frame": "M27-02"
+    },
+    {
+      "part": "米白肩片",
+      "hex": "#D6CABA",
+      "xy": [
+        564,
+        310
+      ],
+      "frame": "M27-02"
+    },
+    {
+      "part": "青色领面",
+      "hex": "#4F6E82",
+      "xy": [
+        493,
+        316
       ],
       "frame": "M27-02"
     }

@@ -1384,5 +1384,16 @@
     "source": "TV 第19集 · 英文维基分集梗概（二手）",
     "url": "https://en.wikipedia.org/wiki/List_of_Twelve_Kingdoms_episodes",
     "evidence": "tv_synopsis"
+  },
+  {
+    "subject": "C044",
+    "object": "C004",
+    "subject_name": "梨耀",
+    "object_name": "大木铃",
+    "relation": "告知庆国新女王即位的消息",
+    "period": "TV 第24集，梨耀返回翠微洞后",
+    "source": "TV 第24集 · Hulu 日本分集简介",
+    "url": "https://www.hulu.jp/watch/60740262",
+    "evidence": "tv_synopsis"
   }
 ]

@@ -8,7 +8,7 @@
 
 ![第 27 集 10:39 · 正面至领口](../../assets/stills/ep27/10-39.jpg)
 
-[第 27 集 10:39 · 正面至领口](https://tubitv.com/tv-shows/556891/s01-e27-a-great-distance-in-the-wind-the-sky-at-dawn-pt-5) · M27-02 · court27　金簪、灰发、垂珠、蓝灰领边和金色滚边。可与低眉表情对照
+[第 27 集 10:39 · 正面至领口](https://tubitv.com/tv-shows/556891/s01-e27-a-great-distance-in-the-wind-the-sky-at-dawn-pt-5) · M27-02 · court27　金簪、灰发、垂珠、蓝灰领边和金色滚边。可与低眉表情对照。双唇合拢，嘴角下垂。金边在颈下交叠，画左下缘露出半枚花形饰件。蓝灰领边外侧是米白肩片，胸以下和鞋出画。
 
 ## 剧情阶段与造型判断（含剧透）
 
@@ -34,7 +34,7 @@
 
 ![第 27 集 08:56 · 正面特写](../../assets/stills/ep27/08-56.jpg)
 
-[第 27 集 08:56 · 正面特写](https://tubitv.com/tv-shows/556891/s01-e27-a-great-distance-in-the-wind-the-sky-at-dawn-pt-5) · M27-01 · court27　灰发后梳，双排青绿耳坠。眼睑下垂，嘴微张
+[第 27 集 08:56 · 正面特写](https://tubitv.com/tv-shows/556891/s01-e27-a-great-distance-in-the-wind-the-sky-at-dawn-pt-5) · M27-01 · court27　灰发后梳，双排青绿耳坠。眼睑下垂，嘴微张。两耳下各有两串青绿珠，画左两串末端错开。额角和眼尾有横纹，画面下缘只露一段金边，鞋未入画。
 
 ## [第三方造型参考](../../docs/design-references.md) · 原稿及官方颜色待核
 
