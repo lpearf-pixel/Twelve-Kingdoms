@@ -1,5 +1,18 @@
 # 分集彩色参考
 
+## 树荫下的校服与梨耀身前的铃
+
+2026-12-29 核看 [Prime Video 分集页](https://www.primevideo.com/detail/0MA4SZJMYA9Y9HUXZ04KL9W7XU?tr=im)。四张配图均未见鞋，时间码待核。取色按返回的 720×405 PNG，左上角为原点，取 5×5 像素各通道中位数。阴影和暮光保留，仅作画面环境色。
+
+|分集配图|分人标注与环境色|
+|---|---|
+|[![第 1 集](https://m.media-amazon.com/images/S/pv-target-images/2ff80b4bc4296344eba7f8e7c339c5a9b108222f3cd30848896e4455c0ea3641._BR-6_AC_SX720_FMjpg_.jpg)](https://www.primevideo.com/detail/0MA4SZJMYA9Y9HUXZ04KL9W7XU?tr=im)|[中岛阳子](../characters/C001/) · PV01-C001 · school · 近正面站姿。画右低头看向左下，眉心上提。深灰水手服胸结下方可见上衣平直下摆与百褶裙的衔接，双袖垂至腕部。裙下段与鞋出画。裙褶 (468, 367) #2D2D2B<br><br>[杉本优香](../characters/C038/) · PV01-C038 · shade01 · 正面低头。画左短发内扣至下颌，刘海斜压眉间。深色水手领有浅色细线，胸结两尾分开。腰下和鞋出画。左侧袖面 (152, 321) #2D2D2B|
+|[![第 8 集](https://m.media-amazon.com/images/S/pv-target-images/16fb47df66aab626ded8478a6ca78c6a00b84bca7502612e82fbff571201d309._BR-6_AC_SX720_FMjpg_.jpg)](https://www.primevideo.com/detail/0MA4SZJMYA9Y9HUXZ04KL9W7XU?tr=im)|[中岛阳子](../characters/C001/) · PV08-C001 · journey · 右向斜正面。眉头内收，嘴角微扬，手握浅褐色环带。绿色发带绕住高马尾，两侧细发落至灰色立领前。发顶、胸下和鞋出画，缺平视侧背全身。灰衣前幅 (356, 360) #5D575B|
+|[![第 21 集](https://m.media-amazon.com/images/S/pv-target-images/93a455918fa67d98d462153f1ac9c4d56befb0e435e55340b0ce82f0b73815d9._BR-6_AC_SX720_FMjpg_.jpg)](https://www.primevideo.com/detail/0MA4SZJMYA9Y9HUXZ04KL9W7XU?tr=im)|[泰麒](../characters/C021/) · PV21-C021 · child · 俯拍斜正面。蓬山幼年人形。双眼紧闭，眉间挤出竖纹，咬紧露齿。黑发贴颊，浅色内领外有黑底金边，粉色花饰下露出绿珠。头顶、胸下与脚出画。外袖亮面 (490, 234) #464652|
+|[![第 24 集](https://m.media-amazon.com/images/S/pv-target-images/70dde7db0a473787ac0fd8fd5f4e6a8b3615cb6e280a74c59e0c404d1b8ff616._BR-6_AC_SX720_FMjpg_.jpg)](https://www.primevideo.com/detail/0MA4SZJMYA9Y9HUXZ04KL9W7XU?tr=im)|[大木铃](../characters/C004/) · PV24-C004 · service · 左向斜面俯身。画左前方闭眼，黑发向后低束，浅色发绳绕在颈后。白袖上叠灰紫色肩布，身前有浅色织物。腰下与鞋出画。肩布 (445, 323) #5D575B<br><br>[梨耀](../characters/C044/) · PV24-C044 · flower24 · 近正面。画右俯视，张口，手指靠近铃的肩背。双层金色颈圈下有长链，红衣下缘接青色腰带，画右上臂有金色宽环。发顶、腰下与鞋出画。红衣前幅 (500, 270) #B24B4E|
+
+第 1 集可与教室 Y0105 对照校服下摆。第 24 集可与 DA24、FD24 对照梨耀的鬓花和耳饰。手指与衣物的距离不足以判定动作先后。
+
 ## 冗祐的水状轮廓与玉叶的侧面
 
 2026-12-29 核看 [Prime Video 分集页](https://www.primevideo.com/-/zh_TW/detail/0MA4SZJMYA9Y9HUXZ04KL9W7XU)。三张彩色配图，五条人物标注。时间码待核。取色按返回的 720×405 PNG，左上角为原点，取 5×5 像素各通道中位数，保留夜景与室内光偏色。

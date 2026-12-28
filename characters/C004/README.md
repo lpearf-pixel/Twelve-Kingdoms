@@ -4,7 +4,7 @@
 
 铃，蓬莱出身　｜　庆国及庆国相关人物　｜　检索名 鈴、木鈴、木铃、铃、大木鈴
 
-**5 张电视画面**　蓬莱离家、仙籍时期与旅装分开。画集查页 74a全身与背面、74b表情（木鈴），青阳之曲16、62（据展目，已核出版社缩图），总集篇封绘23（仅列名，位置未核），DVD 封绘 13（仅列名），DVD 封绘 16，DVD 封绘 17。待补 同装全身正侧背核验。
+**5 张电视画面**　蓬莱离家、仙籍时期与旅装分开，第24集低束发与肩布。画集查页 74a全身与背面、74b表情（木鈴），青阳之曲16、62（据展目，已核出版社缩图），总集篇封绘23（仅列名，位置未核），DVD 封绘 13（仅列名），DVD 封绘 16，DVD 封绘 17。待补 同装全身正侧背核验。
 
 ![第 34 集 15:07 · 近正面](../../assets/stills/ep34/15-07.jpg)
 
@@ -143,6 +143,10 @@ U-NEXT 第 26 集 · UN26-C004　仰视斜正面。低束发甩向画左，脸�
 [![Hulu 日本 第 38 集 · HU38-C004](https://images.prod.hjholdings.tv/d3urerHm/uploads/migration/3fb59510-3d19-4f26-8f17-d7a8e55e62c1.jpg?h=447&q=80&w=331)](https://www.hulu.jp/the-twelve-kingdoms/assets?ht=episode&so=ena)
 
 Hulu 日本 第 38 集 · HU38-C004　左向侧面。右前方耳前长发垂过下颌，耳后露青色束发处，后脑和下身出画。仅补 AT38 视野。 配图取色 束发 `#504845` [261, 46]
+
+[![Prime Video 第 24 集 · PV24-C004](https://m.media-amazon.com/images/S/pv-target-images/70dde7db0a473787ac0fd8fd5f4e6a8b3615cb6e280a74c59e0c404d1b8ff616._BR-6_AC_SX720_FMjpg_.jpg)](https://www.primevideo.com/detail/0MA4SZJMYA9Y9HUXZ04KL9W7XU?tr=im)
+
+Prime Video 第 24 集 · PV24-C004　左向斜面俯身。画左前方闭眼，黑发向后低束，浅色发绳绕在颈后。白袖上叠灰紫色肩布，身前有浅色织物。腰下与鞋出画。 配图取色 肩布 `#5D575B` [445, 323]
 
 ## [第三方造型参考](../../docs/design-references.md) · 原稿及官方颜色待核
 

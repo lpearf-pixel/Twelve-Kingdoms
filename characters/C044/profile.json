@@ -7,7 +7,7 @@
   ],
   "group": "其他国家与使令",
   "role": "翠微君",
-  "focus": "发饰和常服，第24集查三根耳坠与指环",
+  "focus": "发饰和常服，第24集查三根耳坠与指环，第24集颈圈、长链与臂环",
   "variants": [
     {
       "id": "court27",
@@ -184,6 +184,35 @@
         563
       ],
       "supplemental_view": true
+    },
+    {
+      "id": "PV24-C044",
+      "episode": 24,
+      "time": null,
+      "source": "https://www.primevideo.com/detail/0MA4SZJMYA9Y9HUXZ04KL9W7XU?tr=im",
+      "image": "https://m.media-amazon.com/images/S/pv-target-images/70dde7db0a473787ac0fd8fd5f4e6a8b3615cb6e280a74c59e0c404d1b8ff616._BR-6_AC_SX720_FMjpg_.jpg",
+      "sha256": "2ecd4c072afd9e6c45b4e10211fac60c57fb15ad269b8ef1a4f2ca4cb612d6aa",
+      "view": "近正面",
+      "variant": "flower24",
+      "notes": "近正面。画右俯视，张口，手指靠近铃的肩背。双层金色颈圈下有长链，红衣下缘接青色腰带，画右上臂有金色宽环。发顶、腰下与鞋出画。",
+      "status": "已验图，时间码待核",
+      "date": "2026-12-29",
+      "feet_visible": false,
+      "full_body": false,
+      "preview_sample": {
+        "part": "红衣前幅",
+        "xy": [
+          500,
+          270
+        ],
+        "hex": "#B24B4E"
+      },
+      "provider": "Prime Video",
+      "size": [
+        720,
+        405
+      ],
+      "supplemental_view": false
     }
   ],
   "design_references": [

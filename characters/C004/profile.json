@@ -11,7 +11,7 @@
   ],
   "group": "庆国及庆国相关人物",
   "role": "铃，蓬莱出身",
-  "focus": "蓬莱离家、仙籍时期与旅装分开",
+  "focus": "蓬莱离家、仙籍时期与旅装分开，第24集低束发与肩布",
   "variants": [
     {
       "id": "horai_prologue",
@@ -661,6 +661,35 @@
         186
       ],
       "supplemental_view": true
+    },
+    {
+      "id": "PV24-C004",
+      "episode": 24,
+      "time": null,
+      "source": "https://www.primevideo.com/detail/0MA4SZJMYA9Y9HUXZ04KL9W7XU?tr=im",
+      "image": "https://m.media-amazon.com/images/S/pv-target-images/70dde7db0a473787ac0fd8fd5f4e6a8b3615cb6e280a74c59e0c404d1b8ff616._BR-6_AC_SX720_FMjpg_.jpg",
+      "sha256": "2ecd4c072afd9e6c45b4e10211fac60c57fb15ad269b8ef1a4f2ca4cb612d6aa",
+      "view": "左向斜面俯身",
+      "variant": "service",
+      "notes": "左向斜面俯身。画左前方闭眼，黑发向后低束，浅色发绳绕在颈后。白袖上叠灰紫色肩布，身前有浅色织物。腰下与鞋出画。",
+      "status": "已验图，时间码待核",
+      "date": "2026-12-29",
+      "feet_visible": false,
+      "full_body": false,
+      "preview_sample": {
+        "part": "肩布",
+        "xy": [
+          445,
+          323
+        ],
+        "hex": "#5D575B"
+      },
+      "provider": "Prime Video",
+      "size": [
+        720,
+        405
+      ],
+      "supplemental_view": false
     }
   ],
   "design_references": [

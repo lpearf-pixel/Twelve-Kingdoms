@@ -14,7 +14,7 @@
   ],
   "group": "庆国及庆国相关人物",
   "role": "景王，蓬莱出身",
-  "focus": "校服、行旅装、朝服分开，教室迈步核双鞋遮挡，第41集查行旅腰结，第1集回望查校服领结，第7集查行旅斜襟，第10集查发束，第25集查冠侧与耳饰，第2集查渡海校服后领，第35集查笠檐与垂布，画集花间持剑另查，第39集骑乘甲装查护腕与肩甲，第12集查行旅坐姿裤腿，第14集查行旅肩带和腰片褶",
+  "focus": "校服、行旅装、朝服分开，教室迈步核双鞋遮挡，第41集查行旅腰结，第1集回望查校服领结，第7集查行旅斜襟，第10集查发束，第25集查冠侧与耳饰，第2集查渡海校服后领，第35集查笠檐与垂布，画集花间持剑另查，第39集骑乘甲装查护腕与肩甲，第12集查行旅坐姿裤腿，第14集查行旅肩带和腰片褶，第1集树荫下校服裙腰，第8集行旅立领与发带",
   "variants": [
     {
       "id": "school",
@@ -2959,6 +2959,64 @@
           307
         ],
         "hex": "#9A9987"
+      },
+      "provider": "Prime Video",
+      "size": [
+        720,
+        405
+      ],
+      "supplemental_view": false
+    },
+    {
+      "id": "PV01-C001",
+      "episode": 1,
+      "time": null,
+      "source": "https://www.primevideo.com/detail/0MA4SZJMYA9Y9HUXZ04KL9W7XU?tr=im",
+      "image": "https://m.media-amazon.com/images/S/pv-target-images/2ff80b4bc4296344eba7f8e7c339c5a9b108222f3cd30848896e4455c0ea3641._BR-6_AC_SX720_FMjpg_.jpg",
+      "sha256": "f51fd78d07b50aa6222dfbe85788820e955a00c3c6aab3b7a03a63461bfe6723",
+      "view": "近正面站姿",
+      "variant": "school",
+      "notes": "近正面站姿。画右低头看向左下，眉心上提。深灰水手服胸结下方可见上衣平直下摆与百褶裙的衔接，双袖垂至腕部。裙下段与鞋出画。",
+      "status": "已验图，时间码待核",
+      "date": "2026-12-29",
+      "feet_visible": false,
+      "full_body": false,
+      "preview_sample": {
+        "part": "裙褶",
+        "xy": [
+          468,
+          367
+        ],
+        "hex": "#2D2D2B"
+      },
+      "provider": "Prime Video",
+      "size": [
+        720,
+        405
+      ],
+      "supplemental_view": false
+    },
+    {
+      "id": "PV08-C001",
+      "episode": 8,
+      "time": null,
+      "source": "https://www.primevideo.com/detail/0MA4SZJMYA9Y9HUXZ04KL9W7XU?tr=im",
+      "image": "https://m.media-amazon.com/images/S/pv-target-images/16fb47df66aab626ded8478a6ca78c6a00b84bca7502612e82fbff571201d309._BR-6_AC_SX720_FMjpg_.jpg",
+      "sha256": "c86f6bc1bf1692ead6f10bd97d804fa86f988f02b1dceafa53e5b88bcbcbd8f6",
+      "view": "右向斜正面",
+      "variant": "journey",
+      "notes": "右向斜正面。眉头内收，嘴角微扬，手握浅褐色环带。绿色发带绕住高马尾，两侧细发落至灰色立领前。发顶、胸下和鞋出画，缺平视侧背全身。",
+      "status": "已验图，时间码待核",
+      "date": "2026-12-29",
+      "feet_visible": false,
+      "full_body": false,
+      "preview_sample": {
+        "part": "灰衣前幅",
+        "xy": [
+          356,
+          360
+        ],
+        "hex": "#5D575B"
       },
       "provider": "Prime Video",
       "size": [

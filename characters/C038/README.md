@@ -4,13 +4,15 @@
 
 阳子的同学　｜　蓬莱　｜　检索名 杉本優香
 
-**2 张电视画面**　水手服和异世界装束。画集查页 38，DVD 封绘 7，总集篇封绘21（仅列名，位置未核）。待补 第2至3集水手服、第9集红褐领及第12集持剑装各缺含鞋正侧背。
+**2 张电视画面**　水手服和异世界装束，第1集树荫下校服胸结。画集查页 38，DVD 封绘 7，总集篇封绘21（仅列名，位置未核）。待补 第2至3集水手服、第9集红褐领及第12集持剑装各缺含鞋正侧背。
 
 ![第 1 集 18:13 · 俯身全身](../../assets/stills/ep01/18-13.jpg)
 
 [第 1 集 18:13 · 俯身全身](https://tubitv.com/tv-shows/556865/s01-e01-shadow-of-the-moon-sea-of-the-shadow-pt-1) · TV01-03 · ep01_rain　左侧双手撑膝，深色百褶裙、白袜和黑鞋。雨夜远景，不能作直立比例
 
 ## 剧情阶段与造型判断（含剧透）
+
+**第1集 · 树荫下的校服** `shade01`　与阳子同框，单帧不判断两人的谈话内容。　暂无已归类镜头
 
 **第1集 · 雨夜校服** `ep01_rain`　俯身远景仅看鞋袜位置，后领和短发取自斜背近景。　TV01-03 / TV01-05
 
@@ -75,6 +77,10 @@ U-NEXT 第 9 集 · UN09-C038　左向斜面。右侧短黑发，眉头收紧，
 [![U-NEXT 第 12 集 · UN12-C038](https://imgc.nxtv.jp/img/info/eps/00004/ED00004748.png?f=jpg&q=H&p=W320)](https://video.unext.jp/episode/SID0002220/ED00004748)
 
 U-NEXT 第 12 集 · UN12-C038　左向侧脸。短黑发贴颊，侧目，唇微张，褐色高领只露一角，肩以下及脚出画。 配图取色 耳前短发 `#14100F` [233, 108]
+
+[![Prime Video 第 1 集 · PV01-C038](https://m.media-amazon.com/images/S/pv-target-images/2ff80b4bc4296344eba7f8e7c339c5a9b108222f3cd30848896e4455c0ea3641._BR-6_AC_SX720_FMjpg_.jpg)](https://www.primevideo.com/detail/0MA4SZJMYA9Y9HUXZ04KL9W7XU?tr=im)
+
+Prime Video 第 1 集 · PV01-C038　正面低头。画左短发内扣至下颌，刘海斜压眉间。深色水手领有浅色细线，胸结两尾分开。腰下和鞋出画。 配图取色 左侧袖面 `#2D2D2B` [152, 321]
 
 ## [第三方造型参考](../../docs/design-references.md) · 原稿及官方颜色待核
 

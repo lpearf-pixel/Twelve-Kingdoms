@@ -4,7 +4,7 @@
 
 翠微君　｜　其他国家与使令　｜　检索名 翠微君梨耀
 
-**2 张电视画面**　发饰和常服，第24集查三根耳坠与指环。画集查页 98a 翠微君全身与背面（AG31a）、98b 表情3态（AG31b）（仅展目）。待补 同装全身正侧背核验。
+**2 张电视画面**　发饰和常服，第24集查三根耳坠与指环，第24集颈圈、长链与臂环。画集查页 98a 翠微君全身与背面（AG31a）、98b 表情3态（AG31b）（仅展目）。待补 同装全身正侧背核验。
 
 ![第 27 集 09:41 · 偏正面](../../assets/stills/ep27/09-41.jpg)
 
@@ -47,6 +47,10 @@ dアニメストア 第 24 集 · DA24-C044　右向斜面，足部未完整显�
 [![FOD 第 24 集 · FD24-C044](https://i.fod.fujitv.co.jp/img/program/5550/episode/5550110024_a2d03c7974864f166a3d761aa4e31e7d2.jpg?lt=Thu%2C+10+Aug+2023+09%3A25%3A02+GMT)](https://bangumi.org/seasons/37904)
 
 FOD 第 24 集 · FD24-C044　右向斜面。画左金色耳环下悬三根细坠，中间稍长。鬓花后斜伸两支金色长饰，手指戴多道金环，指甲深红。肩以下及鞋出画。仅补 DA24 细节。 配图取色 鬓花 `#B86C86` [376, 67]
+
+[![Prime Video 第 24 集 · PV24-C044](https://m.media-amazon.com/images/S/pv-target-images/70dde7db0a473787ac0fd8fd5f4e6a8b3615cb6e280a74c59e0c404d1b8ff616._BR-6_AC_SX720_FMjpg_.jpg)](https://www.primevideo.com/detail/0MA4SZJMYA9Y9HUXZ04KL9W7XU?tr=im)
+
+Prime Video 第 24 集 · PV24-C044　近正面。画右俯视，张口，手指靠近铃的肩背。双层金色颈圈下有长链，红衣下缘接青色腰带，画右上臂有金色宽环。发顶、腰下与鞋出画。 配图取色 红衣前幅 `#B24B4E` [500, 270]
 
 ## [第三方造型参考](../../docs/design-references.md) · 原稿及官方颜色待核
 

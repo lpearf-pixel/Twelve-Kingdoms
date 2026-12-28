@@ -7,8 +7,14 @@
   ],
   "group": "蓬莱",
   "role": "阳子的同学",
-  "focus": "水手服和异世界装束",
+  "focus": "水手服和异世界装束，第1集树荫下校服胸结",
   "variants": [
+    {
+      "id": "shade01",
+      "title": "第1集 · 树荫下的校服",
+      "note": "与阳子同框，单帧不判断两人的谈话内容。",
+      "frame_ids": []
+    },
     {
       "id": "ep01_rain",
       "title": "第1集 · 雨夜校服",
@@ -356,6 +362,35 @@
       "size": [
         320,
         180
+      ],
+      "supplemental_view": false
+    },
+    {
+      "id": "PV01-C038",
+      "episode": 1,
+      "time": null,
+      "source": "https://www.primevideo.com/detail/0MA4SZJMYA9Y9HUXZ04KL9W7XU?tr=im",
+      "image": "https://m.media-amazon.com/images/S/pv-target-images/2ff80b4bc4296344eba7f8e7c339c5a9b108222f3cd30848896e4455c0ea3641._BR-6_AC_SX720_FMjpg_.jpg",
+      "sha256": "f51fd78d07b50aa6222dfbe85788820e955a00c3c6aab3b7a03a63461bfe6723",
+      "view": "正面低头",
+      "variant": "shade01",
+      "notes": "正面低头。画左短发内扣至下颌，刘海斜压眉间。深色水手领有浅色细线，胸结两尾分开。腰下和鞋出画。",
+      "status": "已验图，时间码待核",
+      "date": "2026-12-29",
+      "feet_visible": false,
+      "full_body": false,
+      "preview_sample": {
+        "part": "左侧袖面",
+        "xy": [
+          152,
+          321
+        ],
+        "hex": "#2D2D2B"
+      },
+      "provider": "Prime Video",
+      "size": [
+        720,
+        405
       ],
       "supplemental_view": false
     }
