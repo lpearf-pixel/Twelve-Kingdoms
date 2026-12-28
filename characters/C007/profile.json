@@ -7,7 +7,7 @@
   ],
   "group": "庆国及庆国相关人物",
   "role": "阳子的老师",
-  "focus": "常服、侧面与背面",
+  "focus": "常服、侧面与背面，第32集近景查眉须分束",
   "variants": [
     {
       "id": "edict",
@@ -19,8 +19,8 @@
     },
     {
       "id": "room32",
-      "title": "庆国 · 第32集与阳子同框",
-      "note": "画右前景，白发在脑后盘髻，眉须长而下垂，黑衣露出窄白领。肩下裁切，足部出画。与初敕朝堂分开。",
+      "title": "庆国 · 第32集远甫",
+      "note": "HU32 与阳子同框，侧面可查脑后盘髻与黑衣窄白领。FD32 单人近景可查白眉外缘和口髭分束。均未见足部，与初敕朝堂分开。",
       "frame_ids": []
     },
     {
@@ -197,6 +197,35 @@
       "size": [
         331,
         186
+      ],
+      "supplemental_view": false
+    },
+    {
+      "id": "FD32-C007",
+      "episode": 32,
+      "time": null,
+      "source": "https://bangumi.org/seasons/37904",
+      "image": "https://i.fod.fujitv.co.jp/img/program/5550/episode/5550110032_a2d03a6d0534c7d812dfbd0567cc25118.jpg?lt=Thu%2C+10+Aug+2023+09%3A25%3A03+GMT",
+      "sha256": "50aabc2f19586cb1015d87d87565d6b87140d14d02e8fc179d32e84aedcf7dc9",
+      "view": "近正面偏左",
+      "variant": "room32",
+      "notes": "近正面偏左。眉间紧收，两侧白眉外端分尖，嘴微张，长髭从上唇两侧垂下，颏下短须边缘呈锯齿状。发髻上缘与长须末端裁切，衣领仅露一角，鞋出画。",
+      "status": "已验图，时间码待核",
+      "date": "2026-12-28",
+      "feet_visible": false,
+      "full_body": false,
+      "preview_sample": {
+        "part": "口髭亮面",
+        "xy": [
+          370,
+          435
+        ],
+        "hex": "#DDE2DB"
+      },
+      "provider": "FOD",
+      "size": [
+        1000,
+        563
       ],
       "supplemental_view": false
     }

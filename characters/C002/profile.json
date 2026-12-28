@@ -8,7 +8,7 @@
   ],
   "group": "庆国及庆国相关人物",
   "role": "庆国麒麟",
-  "focus": "人形长袍与麒麟形态分开，教室屈膝分查低头与抬头",
+  "focus": "人形长袍与麒麟形态分开，教室屈膝分查低头与抬头，第1集站姿查腰带与袖口",
   "variants": [
     {
       "id": "school",
@@ -111,7 +111,7 @@
       "time": "11:28",
       "source": "https://tubitv.com/tv-shows/556865/s01-e01-shadow-of-the-moon-sea-of-the-shadow-pt-1",
       "view": "正面站姿",
-      "notes": "左侧浅金长发垂至胸前，右侧腰绳斜绕。逆光，下摆与足部出画。",
+      "notes": "左侧浅金长发垂至胸前，腰前细带交叉成扁长菱形。画左袖口下露出手指与两股下垂细绳。逆光，下摆与足部出画。",
       "variant": "school",
       "path": "assets/stills/ep01/11-28.jpg",
       "url": "https://raw.githubusercontent.com/lpearf-pixel/Twelve-Kingdoms/main/assets/stills/ep01/11-28.jpg",
@@ -768,6 +768,35 @@
         186
       ],
       "supplemental_view": true
+    },
+    {
+      "id": "FD01-C002",
+      "episode": 1,
+      "time": null,
+      "source": "https://bangumi.org/seasons/37904?order=DESC&page=2",
+      "image": "https://i.fod.fujitv.co.jp/img/program/5550/episode/5550110001_a2d03c310fe0563d102209ac79995e7b8.jpg?lt=Thu%2C+10+Aug+2023+09%3A25%3A01+GMT",
+      "sha256": "57567a5680556357254f92780334c7676344e781a27f000b5feb146c826137a2",
+      "view": "正面站姿",
+      "variant": "school",
+      "notes": "正面站姿。画左双臂下垂，白边交领下接灰紫亮面，腰带交叠成折线，画右手指露出袖口。长袍下摆与鞋出画。",
+      "status": "已验图，时间码待核",
+      "date": "2026-12-28",
+      "feet_visible": false,
+      "full_body": false,
+      "preview_sample": {
+        "part": "胸前亮面",
+        "xy": [
+          330,
+          256
+        ],
+        "hex": "#6E6B7E"
+      },
+      "provider": "FOD",
+      "size": [
+        1000,
+        563
+      ],
+      "supplemental_view": false
     }
   ],
   "design_references": [

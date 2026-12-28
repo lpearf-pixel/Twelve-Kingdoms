@@ -4,7 +4,7 @@
 
 庆国麒麟　｜　庆国及庆国相关人物　｜　检索名 ケイキ、けいき
 
-**7 张电视画面**　人形长袍与麒麟形态分开，教室屈膝分查低头与抬头。画集查页 常服46、32、33，兽形47，DVD 封绘 2，DVD 封绘 12，DVD 封绘 14，DVD 封绘 18，《風の海 迷宮の岸》147页（出版局部），总集篇封绘21（已核包装），总集篇封绘23（已核包装）。待补 同装全身正侧背核验。
+**7 张电视画面**　人形长袍与麒麟形态分开，教室屈膝分查低头与抬头，第1集站姿查腰带与袖口。画集查页 常服46、32、33，兽形47，DVD 封绘 2，DVD 封绘 12，DVD 封绘 14，DVD 封绘 18，《風の海 迷宮の岸》147页（出版局部），总集篇封绘21（已核包装），总集篇封绘23（已核包装）。待补 同装全身正侧背核验。
 
 ![第 1 集 11:52 · 向右站立](../../assets/stills/ep01/11-52.jpg)
 
@@ -76,7 +76,7 @@
 
 ![第 1 集 11:28 · 正面站姿](../../assets/stills/ep01/11-28.jpg)
 
-[第 1 集 11:28 · 正面站姿](https://tubitv.com/tv-shows/556865/s01-e01-shadow-of-the-moon-sea-of-the-shadow-pt-1) · J0101 · school　左侧浅金长发垂至胸前，右侧腰绳斜绕。逆光，下摆与足部出画。
+[第 1 集 11:28 · 正面站姿](https://tubitv.com/tv-shows/556865/s01-e01-shadow-of-the-moon-sea-of-the-shadow-pt-1) · J0101 · school　左侧浅金长发垂至胸前，腰前细带交叉成扁长菱形。画左袖口下露出手指与两股下垂细绳。逆光，下摆与足部出画。
 
 ![第 1 集 12:15 · 左前景肩背](../../assets/stills/ep01/12-15.jpg)
 
@@ -139,6 +139,10 @@ dアニメストア 第 17 集 · DA17-C002　兽形左向侧面。画右长角�
 [![Hulu 日本 第 13 集 · HU13-C002](https://images.prod.hjholdings.tv/d3urerHm/uploads/migration/836eeb52-18fd-48e6-bd0f-8e429e736837.jpg?h=447&q=80&w=331)](https://www.hulu.jp/the-twelve-kingdoms/assets?ht=episode&so=ena)
 
 Hulu 日本 第 13 集 · HU13-C002　受缚近正面。低头，面前细带交叉，肩上多层包布向胸前斜绕，深色披布的亮褶向下分叉。下摆及脚出画。仅补 AT13 视野。 配图取色 披布暗面 `#070906` [102, 150]
+
+[![FOD 第 1 集 · FD01-C002](https://i.fod.fujitv.co.jp/img/program/5550/episode/5550110001_a2d03c310fe0563d102209ac79995e7b8.jpg?lt=Thu%2C+10+Aug+2023+09%3A25%3A01+GMT)](https://bangumi.org/seasons/37904?order=DESC&page=2)
+
+FOD 第 1 集 · FD01-C002　正面站姿。画左双臂下垂，白边交领下接灰紫亮面，腰带交叠成折线，画右手指露出袖口。长袍下摆与鞋出画。 配图取色 胸前亮面 `#6E6B7E` [330, 256]
 
 ## [第三方造型参考](../../docs/design-references.md) · 原稿及官方颜色待核
 

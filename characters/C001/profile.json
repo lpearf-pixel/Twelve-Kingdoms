@@ -14,7 +14,7 @@
   ],
   "group": "庆国及庆国相关人物",
   "role": "景王，蓬莱出身",
-  "focus": "校服、行旅装、朝服分开，教室迈步核双鞋遮挡，第41集查行旅腰结",
+  "focus": "校服、行旅装、朝服分开，教室迈步核双鞋遮挡，第41集查行旅腰结，第1集回望查校服领结",
   "variants": [
     {
       "id": "school",
@@ -343,7 +343,7 @@
       "time": "11:28",
       "source": "https://tubitv.com/tv-shows/556865/s01-e01-shadow-of-the-moon-sea-of-the-shadow-pt-1",
       "view": "斜背回头",
-      "notes": "右下红发半束，淡蓝发圈，下层长发披肩。仅见后领一角。",
+      "notes": "右下低头向左，近侧耳廓露出，红发半束，淡蓝发圈下的长发沿肩向画右铺开。仅见后领一角，胸前领结与鞋均不可见。",
       "variant": "school",
       "path": "assets/stills/ep01/11-28.jpg",
       "url": "https://raw.githubusercontent.com/lpearf-pixel/Twelve-Kingdoms/main/assets/stills/ep01/11-28.jpg",
@@ -2623,6 +2623,35 @@
           316
         ],
         "hex": "#584247"
+      },
+      "provider": "FOD",
+      "size": [
+        1000,
+        563
+      ],
+      "supplemental_view": false
+    },
+    {
+      "id": "FD01-C001",
+      "episode": 1,
+      "time": null,
+      "source": "https://bangumi.org/seasons/37904?order=DESC&page=2",
+      "image": "https://i.fod.fujitv.co.jp/img/program/5550/episode/5550110001_a2d03c310fe0563d102209ac79995e7b8.jpg?lt=Thu%2C+10+Aug+2023+09%3A25%3A01+GMT",
+      "sha256": "57567a5680556357254f92780334c7676344e781a27f000b5feb146c826137a2",
+      "view": "左向侧脸",
+      "variant": "school",
+      "notes": "左向侧脸。画右抬头回望，蓝紫发圈束起上层红发。双肩朝前，水手领浅线斜向胸口，白色三角领片下露深色蝴蝶结。胸下及鞋出画。",
+      "status": "已验图，时间码待核",
+      "date": "2026-12-28",
+      "feet_visible": false,
+      "full_body": false,
+      "preview_sample": {
+        "part": "发圈",
+        "xy": [
+          745,
+          375
+        ],
+        "hex": "#8F98C4"
       },
       "provider": "FOD",
       "size": [
