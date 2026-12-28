@@ -1,5 +1,19 @@
 # 分集彩色参考
 
+## 泰麒与骁宗的发束对照及乐俊的颈巾结
+
+2026-12-28 核看 [Hulu 日本分集目录](https://www.hulu.jp/the-twelve-kingdoms/assets?ht=episode&so=ena)。按原编号补注，时间码待核。第 19 集两人同向，画面右侧的亮处无法辨认兽身，不能补傲滥。第 22 集用画面方位记录前爪，不判定解剖左右。
+
+|配图|可见细节|
+|---|---|
+|[![第 19 集](https://images.prod.hjholdings.tv/d3urerHm/uploads/migration/bb90ced5-e6a9-42e2-a00e-c3a1fed42b62.jpg?h=447&q=80&w=331)](https://images.prod.hjholdings.tv/d3urerHm/uploads/migration/bb90ced5-e6a9-42e2-a00e-c3a1fed42b62.jpg?h=447&q=80&w=331)|[泰麒](../characters/C021/) · DA19-C021 · 左侧幼年人形低头，黑发上横过一道灰亮带，外层发梢沿肩向画左弯，内侧细发垂到胸前。腰以下及鞋出画。 发亮带 (72,64) `#656B71`<br>[骁宗](../characters/C022/) · DA19-C022 · 银发在后颈低束，耳前长绺垂到披肩折线处。深灰披肩从肩头向胸前叠出数道斜褶，红带在下方露出。腰以下及鞋出画。 披肩暗面 (149,87) `#363636`|
+|[![第 22 集](https://images.prod.hjholdings.tv/d3urerHm/uploads/migration/22e6795f-659c-46b0-9e96-887da9771cae.jpg?h=447&q=80&w=331)](https://images.prod.hjholdings.tv/d3urerHm/uploads/migration/22e6795f-659c-46b0-9e96-887da9771cae.jpg?h=447&q=80&w=331)|[乐俊](../characters/C003/) · DA22-C003 · 鼠形，橙黄颈巾在颌下偏画右打结，两片尖尾一长一短，长片垂在浅色胸毛前。一只前爪伸向书堆，近侧前肢被下缘截断，后足和尾端出画。 颈巾 (78,106) `#C0935A`|
+
+取样仅对应 Hulu 返回的 331×186 PNG 预览。以左上为原点取 5×5 像素各通道中位数，保留洞内冷光与室内阴影，未并入正片色卡。预览 SHA-256 如下。
+
+- 第 19 集 `6f9d67bdffa2cb754676bdf6057485e8df592a0382fb539b8854c493b1f3af79`
+- 第 22 集 `7441cc2948a53dca4c1a756d69749a708a7320a5aad2bfcb84469dc8983ded7d`
+
 ## 珠晶开口与祥琼半束发
 
 2026-12-28 核看 [FOD 分集配图](https://bangumi.org/seasons/37904)。新增构图仅第 36 集。第 27 集可与[珠晶 05:14 闭口截图](../assets/stills/ep27/05-14.jpg)对照，开口画面本身没有时间码。第 25、33 集仅补原构图。第 33、36 集右侧人物身份未核，暂不归档。
@@ -321,9 +335,9 @@ U-NEXT · 2026-12-21 · 6 张配图，7 条标注。第 25 集同框按人分列
 |[![第 16 集](https://cs1.animestore.docomo.ne.jp/anime/1/12/96/dYyHew/016/b6EfXg/11296016_1_6.png?1427216400000)](https://animestore.docomo.ne.jp/animestore/cd_pc?partId=11296016)|第 16 集<br>[泰麒](../characters/C021/) · DA16-C021 · 近正面，足部未完整显示。幼年笑容，灰衣浅色交领与双金扣，窗格逆光。|
 |[![第 17 集](https://cs1.animestore.docomo.ne.jp/anime/1/12/96/dYyHew/017/SfeAxg/11296017_1_6.png?1427216400000)](https://animestore.docomo.ne.jp/animestore/cd_pc?partId=11296017)|第 17 集<br>[泰麒](../characters/C021/) · DA17-C021 · 右向侧面。左下幼年泰麒仰头望向景麒，黑发亮带横过耳上，露出浅色领缘。胸以下与脚出画。<br>[景麒](../characters/C002/) · DA17-C002 · 兽形左向侧面。画右长角斜伸向左上方，浅色长鬃分束垂下，单眼和鼻端可见。耳尖贴近上缘，躯干与四蹄出画。|
 |[![第 18 集](https://cs1.animestore.docomo.ne.jp/anime/1/12/96/dYyHew/018/JqQw1A/11296018_1_6.png?1427216400000)](https://animestore.docomo.ne.jp/animestore/cd_pc?partId=11296018)|第 18 集<br>[泰麒](../characters/C021/) · DA18-C021 · 远景背面，鞋入画。临崖站立，深衣、浅色下摆、深色鞋入画。人物过小，站姿仅供构图。<br>[白汕子](../characters/C024/) · DA18-C024 · 斜背局部，足部未完整显示。右侧白发垂在斑纹兽身上，后躯及四足不完整。|
-|[![第 19 集](https://cs1.animestore.docomo.ne.jp/anime/1/12/96/dYyHew/019/B8E45A/11296019_1_6.png?1427216400000)](https://animestore.docomo.ne.jp/animestore/cd_pc?partId=11296019)|第 19 集<br>[泰麒](../characters/C021/) · DA19-C021 · 右向侧面，足部未完整显示。左侧幼年低头，黑发、深色外衣，冷光，腰下出画。<br>[骁宗](../characters/C022/) · DA19-C022 · 右向侧面，足部未完整显示。右侧银发，深色披挂，红色绑带与肩部轮廓可见。|
+|[![第 19 集](https://cs1.animestore.docomo.ne.jp/anime/1/12/96/dYyHew/019/B8E45A/11296019_1_6.png?1427216400000)](https://animestore.docomo.ne.jp/animestore/cd_pc?partId=11296019)|第 19 集<br>[泰麒](../characters/C021/) · DA19-C021 · 右向侧面，足部未完整显示。左侧幼年低头，黑发、深色外衣，冷光，腰下出画。Hulu 同构图补注：左侧幼年人形低头，黑发上横过一道灰亮带，外层发梢沿肩向画左弯，内侧细发垂到胸前。腰以下及鞋出画。<br>[骁宗](../characters/C022/) · DA19-C022 · 右向侧面，足部未完整显示。右侧银发，深色披挂，红色绑带与肩部轮廓可见。Hulu 同构图补注：银发在后颈低束，耳前长绺垂到披肩折线处。深灰披肩从肩头向胸前叠出数道斜褶，红带在下方露出。腰以下及鞋出画。|
 |[![第 20 集](https://cs1.animestore.docomo.ne.jp/anime/1/12/96/dYyHew/020/rRSFog/11296020_1_6.png?1427216400000)](https://animestore.docomo.ne.jp/animestore/cd_pc?partId=11296020)|第 20 集<br>[景麒](../characters/C002/) · DA20-C002 · 斜正面，足部未完整显示。左侧人形，浅发垂胸，深衣交领，蓬山篇。<br>[六太](../characters/C031/) · DA20-C031 · 斜正面，足部未完整显示。右侧金发人形，双臂交叠在胸前，深色衣层和浅色袖口可辨。|
-|[![第 22 集](https://cs1.animestore.docomo.ne.jp/anime/1/12/96/dYyHew/022/avwt0Q/11296022_1_6.png?1427216400000)](https://animestore.docomo.ne.jp/animestore/cd_pc?partId=11296022)|第 22 集<br>[乐俊](../characters/C003/) · DA22-C003 · 右向侧面，足部未完整显示。鼠形与小鸟相对，颈巾、前爪、胸腹可见，右爪向前。|
+|[![第 22 集](https://cs1.animestore.docomo.ne.jp/anime/1/12/96/dYyHew/022/avwt0Q/11296022_1_6.png?1427216400000)](https://animestore.docomo.ne.jp/animestore/cd_pc?partId=11296022)|第 22 集<br>[乐俊](../characters/C003/) · DA22-C003 · 右向侧面，足部未完整显示。鼠形与小鸟相对，颈巾、前爪、胸腹可见，一只前爪向前。Hulu 同构图补注：鼠形，橙黄颈巾在颌下偏画右打结，两片尖尾一长一短，长片垂在浅色胸毛前。一只前爪伸向书堆，近侧前肢被下缘截断，后足和尾端出画。|
 |[![第 23 集](https://cs1.animestore.docomo.ne.jp/anime/1/12/96/dYyHew/023/GFP9pQ/11296023_1_6.png?1427216400000)](https://animestore.docomo.ne.jp/animestore/cd_pc?partId=11296023)|第 23 集<br>[祥琼](../characters/C005/) · DA23-C005 · 正面特写，足部未完整显示。蓝紫发、眼睛睁大、嘴微张，双侧手部遮挡，衣身不可见。|
 |[![第 24 集](https://cs1.animestore.docomo.ne.jp/anime/1/12/96/dYyHew/024/nDAraQ/11296024_1_6.png?1427216400000)](https://animestore.docomo.ne.jp/animestore/cd_pc?partId=11296024)|第 24 集<br>[梨耀](../characters/C044/) · DA24-C044 · 右向斜面，足部未完整显示。鬓花、金色长耳饰和红指甲，手指抬至面前。|
 |[![第 25 集](https://cs1.animestore.docomo.ne.jp/anime/1/12/96/dYyHew/025/G1tR2Q/11296025_1_6.png?1427216400000)](https://animestore.docomo.ne.jp/animestore/cd_pc?partId=11296025)|第 25 集<br>[中岛阳子](../characters/C001/) · DA25-C001 · 左向侧坐，足部未完整显示。左侧宫廷高冠、红发与层叠领缘，坐姿。冠侧细带沿鬓角绕至颌下打结，后髻露出两截浅蓝色带尾。未核同装，不并入初敕或第40集冠服。<br>[景麒](../characters/C002/) · DA25-C002 · 左向侧面，足部未完整显示。右侧人形，浅金长发垂肩，衣领和深色外层可辨，腰下截断。浅金长发分落肩前，胸前灰蓝衣片下缘向中间收拢。|
