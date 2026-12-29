@@ -5,12 +5,31 @@
   "aliases": [],
   "group": "其他国家与使令",
   "role": "动画原案第40页列名的妖魔",
-  "focus": "头面、四肢与整体轮廓",
-  "variants": [],
+  "focus": "头面、四肢与整体轮廓，小说另查受命保护阳子",
+  "variants": [
+    {
+      "id": "roof_port",
+      "title": "小说 · 屋顶至防波堤",
+      "note": "受命保护阳子。仅正文，不指认 TV 镜头。",
+      "frame_ids": []
+    }
+  ],
   "frames": [],
   "colors": [],
   "publications": [],
-  "relations": [],
+  "relations": [
+    {
+      "subject": "C002",
+      "object": "C098",
+      "subject_name": "景麒",
+      "object_name": "重朔",
+      "relation": "命其保护阳子",
+      "period": "小说《月之影》上卷，离开屋顶前，任务明确，兽形对应另列推断",
+      "source": "尖端《月之影 影之海》上卷 · 屋顶至防波堤（城邦试读，无印页）",
+      "url": "https://www.cite.com.tw/book?id=44315",
+      "evidence": "publisher_synopsis"
+    }
+  ],
   "candidate_episodes": [
     1
   ],
@@ -24,6 +43,13 @@
       "url": "https://yamadakawaraban.ninja-web.net/TVanimationTwelveKingdomsCharacterBlueprintList_osaka20240502.pdf#page=1",
       "kind": "目录列名",
       "notes": "与蠱雕、芥瑚、驃騎合计六态。第1集为整张设定的查找线索，个体形态、出场时间及从属关系待核。"
+    },
+    {
+      "source": "尖端《月之影 影之海》上卷 · 屋顶至防波堤（城邦试读，无印页）",
+      "url": "https://www.cite.com.tw/book?id=44315",
+      "kind": "小说正文",
+      "notes": "景麒点名令重朔保护阳子。随后狒狒状兽将阳子夹在腋下，越过围栏，辗转屋顶和电线杆，把她放在港边。由行动推断该兽是重朔，不能据此指认动画原案。",
+      "variant": "roof_port"
     }
   ]
 }

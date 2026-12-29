@@ -1560,5 +1560,60 @@
     "source": "尖端《丕绪之鸟》同名篇开篇 · 夏官府商议射仪（城邦试读，无印页）",
     "url": "https://www.cite.com.tw/book?id=57793",
     "evidence": "publisher_synopsis"
+  },
+  {
+    "subject": "C002",
+    "object": "C050",
+    "subject_name": "景麒",
+    "object_name": "班渠",
+    "relation": "把屋顶现场交给班渠",
+    "period": "小说《月之影》上卷，两兽同现后，直接指令可核，未据此判定永久从属",
+    "source": "尖端《月之影 影之海》上卷 · 屋顶至防波堤（城邦试读，无印页）",
+    "url": "https://www.cite.com.tw/book?id=44315",
+    "evidence": "publisher_synopsis"
+  },
+  {
+    "subject": "C002",
+    "object": "C098",
+    "subject_name": "景麒",
+    "object_name": "重朔",
+    "relation": "命其保护阳子",
+    "period": "小说《月之影》上卷，离开屋顶前，任务明确，兽形对应另列推断",
+    "source": "尖端《月之影 影之海》上卷 · 屋顶至防波堤（城邦试读，无印页）",
+    "url": "https://www.cite.com.tw/book?id=44315",
+    "evidence": "publisher_synopsis"
+  },
+  {
+    "subject": "C051",
+    "object": "C002",
+    "subject_name": "芥瑚",
+    "object_name": "景麒",
+    "relation": "抱来宝剑，由景麒接过",
+    "period": "小说《月之影》上卷，屋顶，阳子掷剑前",
+    "source": "尖端《月之影 影之海》上卷 · 屋顶至防波堤（城邦试读，无印页）",
+    "url": "https://www.cite.com.tw/book?id=44315",
+    "evidence": "publisher_synopsis"
+  },
+  {
+    "subject": "C056",
+    "object": "C002",
+    "subject_name": "骠骑",
+    "object_name": "景麒",
+    "relation": "衔回阳子掷出的剑",
+    "period": "小说《月之影》上卷，屋顶，阳子掷剑后",
+    "source": "尖端《月之影 影之海》上卷 · 屋顶至防波堤（城邦试读，无印页）",
+    "url": "https://www.cite.com.tw/book?id=44315",
+    "evidence": "publisher_synopsis"
+  },
+  {
+    "subject": "C068",
+    "object": "C001",
+    "subject_name": "冗祐",
+    "object_name": "中岛阳子",
+    "relation": "附身于阳子",
+    "period": "小说《月之影》上卷，港边，景麒随后说明。阳子此时尚未理清名称与种类",
+    "source": "尖端《月之影 影之海》上卷 · 屋顶至防波堤（城邦试读，无印页）",
+    "url": "https://www.cite.com.tw/book?id=44315",
+    "evidence": "publisher_synopsis"
   }
 ]

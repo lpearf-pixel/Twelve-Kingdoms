@@ -126,6 +126,8 @@
 
 ### 中岛阳子
 
+[小说上卷](portraits.md#屋顶交剑与港边附身)另记港边制服与随身物，与 TV 分查。
+
 [AB36a-C001 · ABEMA 分集配图](episode-images.md#阳子与浅野的室内近景) · 时间码待核。近正面。画右高束红发，额发分绺，两侧长发落在肩后。目光偏左，双唇微开。浅灰绿高领外叠深色交领和灰紫外衣。发顶与胸下出画，左前景人物未归档。
 
 [AB36b-C001 · ABEMA 分集配图](episode-images.md#阳子与浅野的室内近景) · 时间码待核。左前景斜背局部。朝画右，只露红色发束、耳廓和颈侧。肩旁剑柄斜向右上，末端有金色圆环与红穗。头顶、衣背及鞋均不可见。
@@ -243,7 +245,7 @@ DVD021-C001 · DVD 封绘，出版色。动画设定画集 21 页，姬路展目
 |[![中岛阳子 右侧坐姿](../assets/stills/ep01/10-36.jpg)](../assets/stills/ep01/10-36.jpg)|[第 1 集](https://tubitv.com/tv-shows/556865/s01-e01-shadow-of-the-moon-sea-of-the-shadow-pt-1) **10:36** · Y0102<br>**右侧坐姿**<br>左侧第二人，红发后收，校服长袖至腕。桌面及前排遮挡腰腿。|
 |[![中岛阳子 斜背回头](../assets/stills/ep01/11-28.jpg)](../assets/stills/ep01/11-28.jpg)|[第 1 集](https://tubitv.com/tv-shows/556865/s01-e01-shadow-of-the-moon-sea-of-the-shadow-pt-1) **11:28** · Y0103<br>**斜背回头**<br>右下低头向左，近侧耳廓露出，红发半束，淡蓝发圈下的长发沿肩向画右铺开。仅见后领一角，胸前领结与鞋均不可见。|
 |[![中岛阳子 仰视近景](../assets/stills/ep01/12-00.jpg)](../assets/stills/ep01/12-00.jpg)|[第 1 集](https://tubitv.com/tv-shows/556865/s01-e01-shadow-of-the-moon-sea-of-the-shadow-pt-1) **12:00** · Y0104<br>**仰视近景**<br>眉头抬起，眼向画面左上，嘴微张露齿，面颊有汗。明暗分界穿过鼻梁。画右眼下有两点汗珠，位于颊部暗面。画左鼻翼旁的亮面延伸至嘴角，头顶及肩下出画。|
-|[![中岛阳子 正面上身](../assets/stills/ep01/12-15.jpg)](../assets/stills/ep01/12-15.jpg)|[第 1 集](https://tubitv.com/tv-shows/556865/s01-e01-shadow-of-the-moon-sea-of-the-shadow-pt-1) **12:15** · Y0105<br>**正面上身**<br>画面右侧，深灰水手服白边领、灰色胸结与胸袋清晰。下摆和裙鞋不在画内。|
+|[![中岛阳子 正面上身](../assets/stills/ep01/12-15.jpg)](../assets/stills/ep01/12-15.jpg)|[第 1 集](https://tubitv.com/tv-shows/556865/s01-e01-shadow-of-the-moon-sea-of-the-shadow-pt-1) **12:15** · Y0105<br>**正面上身**<br>画面右侧，深灰水手服白边领、灰色胸结与胸袋清晰。下摆和裙鞋不在画内。胸结下垂两条短带，画右一条压在胸袋左上角。两侧领白边在胸前向内收拢。眉内端上抬，嘴微张，画右颊有一粒亮汗珠。|
 |[![中岛阳子 转头站姿](../assets/stills/ep01/12-49.jpg)](../assets/stills/ep01/12-49.jpg)|[第 1 集](https://tubitv.com/tv-shows/556865/s01-e01-shadow-of-the-moon-sea-of-the-shadow-pt-1) **12:49** · Y0106<br>**转头站姿**<br>中间双手合在胸前，脸转向右侧老师，腰下被桌椅遮挡。画左肩为灰色受光面，画右肩较暗，胸前浅色领片被手部分遮住。|
 |[![阳子 雨夜俯身局部](../assets/stills/ep01/18-13.jpg)](../assets/stills/ep01/18-13.jpg)|[第 1 集](https://tubitv.com/tv-shows/556865/s01-e01-shadow-of-the-moon-sea-of-the-shadow-pt-1) **18:13** · Y0107<br>**雨夜俯身局部**<br>画面最右，棕红长发向前垂，脸朝左下，一手撑地。身体被右边缘截断，鞋未见。不可据此定站姿比例或日光发色。|
 |[![中岛阳子 仰视右侧](../assets/stills/ep01/19-02.jpg)](../assets/stills/ep01/19-02.jpg)|[第 1 集](https://tubitv.com/tv-shows/556865/s01-e01-shadow-of-the-moon-sea-of-the-shadow-pt-1) **19:02** · Y0101<br>**仰视右侧**<br>中央棕红长发，侧脸及额发可辨，雨夜偏色。左侧短发是杉本，右侧为景麒。衣装不可判。|
@@ -251,6 +253,8 @@ DVD021-C001 · DVD 封绘，出版色。动画设定画集 21 页，姬路展目
 |[![中岛阳子 右向侧坐](../assets/stills/ep40/04-14.jpg)](../assets/stills/ep40/04-14.jpg)|[第 40 集](https://tubitv.com/tv-shows/556904/s01-e40-ally-of-the-moon) **04:14** · Y4001<br>**右向侧坐**<br>画面最左，黑金冠、红发、垂饰和白袖可见。画边截去后脑部分。冠缘金带下有细垂饰经过耳侧。画左白袖垂过桌沿，靠外袍一侧投影较深，中间有窄亮褶。坐姿，足部出画。|
 
 ### 景麒
+
+[小说上卷](portraits.md#屋顶交剑与港边附身)另记屋顶调度与港边报姓名，与 TV 分查。
 
 [UN01-C002 · 教室逆光](episode-images.md#教室抬头与低头对照) · 右向屈膝抬头。画左抬头，侧脸露在长发前方。前臂贴近屈膝处，白色袖缘下露出撑地的手。发梢落地，鞋被袍摆和头发遮住。仅补教室视野。时间码待核。
 
@@ -305,7 +309,7 @@ DVD021-C002 · DVD 封绘，出版色。动画设定画集 21 页，姬路展目
 |[![景麒 向右站立](../assets/stills/ep01/11-52.jpg)](../assets/stills/ep01/11-52.jpg)|[第 1 集](https://tubitv.com/tv-shows/556865/s01-e01-shadow-of-the-moon-sea-of-the-shadow-pt-1) **11:52** · TV01-02<br>**向右站立**<br>紫黑长衣、白色袖边与腰侧系绳，足部出画|
 |[![景麒 侧面屈膝](../assets/stills/ep01/12-24.jpg)](../assets/stills/ep01/12-24.jpg)|[第 1 集](https://tubitv.com/tv-shows/556865/s01-e01-shadow-of-the-moon-sea-of-the-shadow-pt-1) **12:24** · TV01-01<br>**侧面屈膝**<br>蓬莱教室。浅金长发盖住大半背部，膝下裁切。背部发束外缘有一条窄亮带，向内转为灰褐暗面。|
 |[![景麒 偏正面](../assets/stills/ep01/19-02.jpg)](../assets/stills/ep01/19-02.jpg)|[第 1 集](https://tubitv.com/tv-shows/556865/s01-e01-shadow-of-the-moon-sea-of-the-shadow-pt-1) **19:02** · TV01-06<br>**偏正面**<br>右侧长发垂胸，白边斜襟。雨中光线偏暗|
-|[![景麒 左前景肩背](../assets/stills/ep01/12-15.jpg)](../assets/stills/ep01/12-15.jpg)|[第 1 集](https://tubitv.com/tv-shows/556865/s01-e01-shadow-of-the-moon-sea-of-the-shadow-pt-1) **12:15** · J0103<br>**左前景肩背**<br>左侧逆光长发、灰紫肩袖与黑色衣身。头脸和脚出画，右侧阳子另见 Y0105。|
+|[![景麒 左前景肩背](../assets/stills/ep01/12-15.jpg)](../assets/stills/ep01/12-15.jpg)|[第 1 集](https://tubitv.com/tv-shows/556865/s01-e01-shadow-of-the-moon-sea-of-the-shadow-pt-1) **12:15** · J0103<br>**左前景肩背**<br>左侧逆光长发、灰紫肩袖与黑色衣身。头脸和脚出画，右侧阳子另见 Y0105。长发沿画左垂下，几根细发斜过肩袖。灰紫袖面在肩头较宽，向肘部收窄，靠画右的黑色衣身与袖面分界清楚。|
 
 ### 乐俊
 
@@ -1330,6 +1334,8 @@ DVD020-C036 · DVD 封绘，出版色。动画设定画集 20 页，姬路展目
 
 ### 重朔
 
+[小说上卷](portraits.md#屋顶交剑与港边附身)另记受命保护阳子，与 TV 分查。
+
 [重朔 · C098](../characters/C098/) · [大阪展目第52项](https://yamadakawaraban.ninja-web.net/TVanimationTwelveKingdomsCharacterBlueprintList_osaka20240502.pdf#page=1)把第1集标在整张原案上。尚无可单独辨认重朔的正片图，待核头面、四肢及全身轮廓。
 
 ### 氾麟
@@ -1459,6 +1465,8 @@ DVD007-C049 · DVD 封绘，出版色。动画设定画集 7 页，姬路展目 
 
 ### 班渠
 
+[小说上卷](portraits.md#屋顶交剑与港边附身)另记受命留守屋顶，与 TV 分查。
+
 [第 37 集简介](https://www.hulu.jp/the-twelve-kingdoms/assets?ht=episode&so=ena) · 先查突入乡城后，班渠和骠骑向阳子指出升纮所在的段落。须分辨两者是否现身。与[小说回宫传话](portraits.md#书房答复与回宫传话)分查，时间码待核。
 
 [R050 第三方候选图，待核](../characters/C050/#待核图片)
@@ -1467,6 +1475,8 @@ DVD007-C049 · DVD 封绘，出版色。动画设定画集 7 页，姬路展目 
 待截图，先查第 2、27、33、34、36、37、38 集。
 
 ### 芥瑚
+
+[小说上卷](portraits.md#屋顶交剑与港边附身)另记抱剑与腾空，与 TV 分查。
 
 [FD02-C051 · 第 2 集分集配图](episode-images.md#祥琼持杯与渡海时的芥瑚) · 左向斜面。额心有纵向紫纹，画右颊纹上宽下尖，眼尾向外拉长。颈侧羽片向胸前翻，翼端与下身出画。仅补 DA02 细节。
 
@@ -1486,6 +1496,8 @@ DVD007-C049 · DVD 封绘，出版色。动画设定画集 7 页，姬路展目 
 待截图，先查第 1、2 集。
 
 ### 骠骑
+
+[小说上卷](portraits.md#屋顶交剑与港边附身)另记豹形与衔剑，与 TV 分查。
 
 [渡海插画](portraits.md#三幅出版插画) · [R056B 待核](design-review.md#骠骑头肩待核) · [第 1、2 集](https://www.mau2.com/anime/juunikokuki/casts)与[第 29、35、37 集](https://www.mau2.com/anime/juunikokuki/casts?page=3)分开查。[展目 230](https://yamadakawaraban.ninja-web.net/event2025_12himeji_Extra1_TVanimation_TwelveKingdoms_Illustration.pdf#page=1)原案 40 页是四种使令合计六态，未核骠骑单独数量。
 
@@ -1534,11 +1546,13 @@ DVD007-C049 · DVD 封绘，出版色。动画设定画集 7 页，姬路展目 
 
 ### 冗祐
 
+[小说上卷](portraits.md#屋顶交剑与港边附身)另记附身前的面部与颈下轮廓，与 TV 分查。
+
 [PV12-C068 · 第 12 集分集配图](episode-images.md#冗祐的水状轮廓与玉叶的侧面) · 水状外显。画左浅蓝灰色水状轮廓自地面向上旋起，细流连到阳子胸前，底部水面入画。未见可辨五官或四肢，鞋履不适用。只记这一瞬，单帧不能判断流向。时间码待核。
 
 [R068 第三方候选图，待核](../characters/C068/#待核图片)
 
-[冗祐 · C068](../characters/C068/) · [第 12、13 集配音表](https://www.mau2.com/anime/juunikokuki/casts)列堀川仁。[人物索引](https://hensan.sakura.ne.jp/db/database/12kokuki/data/jinbutsu/johyu.htm)记作景麒的使令、宾满，原文待对页。待核单体出镜，附身时宿主的外观不能作为冗祐造型。[第 8 集简介](https://www.video.unext.jp/title/SID0002220)只提宾满，不能锁定个体。
+[冗祐 · C068](../characters/C068/) · [第 12、13 集配音表](https://www.mau2.com/anime/juunikokuki/casts)列堀川仁。[人物索引](https://hensan.sakura.ne.jp/db/database/12kokuki/data/jinbutsu/johyu.htm)记作景麒的使令、宾满。小说试读已核景麒借出宾满时呼其名，印页待查。待核单体出镜，附身时宿主的外观不能作为冗祐造型。[第 8 集简介](https://www.video.unext.jp/title/SID0002220)只提宾满，不能锁定个体。
 
 ### 尹洒
 

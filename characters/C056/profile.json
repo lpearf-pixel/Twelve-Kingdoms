@@ -8,12 +8,18 @@
   ],
   "group": "其他国家与使令",
   "role": "景麒使令",
-  "focus": "头部和兽身轮廓",
+  "focus": "头部和兽身轮廓，小说另查豹形与衔剑",
   "variants": [
     {
       "id": "novel_crossing",
       "title": "小说插画 · 渡海",
       "note": "仅出版插画，页码按展目推定，不对应 TV 服装。",
+      "frame_ids": []
+    },
+    {
+      "id": "roof_port",
+      "title": "小说 · 屋顶至防波堤",
+      "note": "豹形与衔剑。仅正文，不指认 TV 镜头。",
       "frame_ids": []
     }
   ],
@@ -54,6 +60,17 @@
       "source": "TV 第37集 · Apple TV 日本分集简介",
       "url": "https://tv.apple.com/jp/episode/%E9%A2%A8%E3%81%AE%E4%B8%87%E9%87%8C-%E9%BB%8E%E6%98%8E%E3%81%AE%E7%A9%BA--%E5%8D%81%E5%9B%9B%E7%AB%A0/umc.cmc.1wwc8r03osjy1uae9mjfusabj?showId=umc.cmc.2dietkwrdddpedk32ar757bd5",
       "evidence": "tv_synopsis"
+    },
+    {
+      "subject": "C056",
+      "object": "C002",
+      "subject_name": "骠骑",
+      "object_name": "景麒",
+      "relation": "衔回阳子掷出的剑",
+      "period": "小说《月之影》上卷，屋顶，阳子掷剑后",
+      "source": "尖端《月之影 影之海》上卷 · 屋顶至防波堤（城邦试读，无印页）",
+      "url": "https://www.cite.com.tw/book?id=44315",
+      "evidence": "publisher_synopsis"
     }
   ],
   "candidate_episodes": [
@@ -82,6 +99,15 @@
       "variant": null,
       "episode": null,
       "time": null
+    }
+  ],
+  "knowledge_notes": [
+    {
+      "source": "尖端《月之影 影之海》上卷 · 屋顶至防波堤（城邦试读，无印页）",
+      "url": "https://www.cite.com.tw/book?id=44315",
+      "kind": "小说正文",
+      "notes": "阳子听见呼名后，看见暗红毛、形似豹的兽。它松开巨鸟的翅膀，俯身衔起落剑，交给景麒。暗红是小说色词。",
+      "variant": "roof_port"
     }
   ]
 }

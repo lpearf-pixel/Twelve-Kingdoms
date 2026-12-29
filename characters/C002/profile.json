@@ -8,7 +8,7 @@
   ],
   "group": "庆国及庆国相关人物",
   "role": "庆国麒麟",
-  "focus": "人形长袍与麒麟形态分开，教室屈膝分查低头与抬头，第1集站姿查腰带与袖口，第36集查青绿衣白领，第25集查人形领缘，第13集查遮眼发束，第17集查分枝与颌下毛束，草间坐姿核足部，第20集查立领与胸前灰片，第39集兽形查耳内灰斑与鼻端，第1集屈膝抬头与第25集兽形胸毛分查，第39集人形黑袖与露手",
+  "focus": "人形长袍与麒麟形态分开，教室屈膝分查低头与抬头，第1集站姿查腰带与袖口，第36集查青绿衣白领，第25集查人形领缘，第13集查遮眼发束，第17集查分枝与颌下毛束，草间坐姿核足部，第20集查立领与胸前灰片，第39集兽形查耳内灰斑与鼻端，第1集屈膝抬头与第25集兽形胸毛分查，第39集人形黑袖与露手，小说另查屋顶调度与港边报姓名",
   "variants": [
     {
       "id": "school",
@@ -102,6 +102,12 @@
       "title": "小说 · 第十章止水消息",
       "note": "阳子指定的收信人。此处没有景麒出场、听取报告或答复的描写。",
       "frame_ids": []
+    },
+    {
+      "id": "roof_port",
+      "title": "小说 · 屋顶至防波堤",
+      "note": "屋顶调度与港边报姓名。仅正文，不指认 TV 镜头。",
+      "frame_ids": []
     }
   ],
   "frames": [
@@ -135,7 +141,7 @@
       "time": "12:15",
       "source": "https://tubitv.com/tv-shows/556865/s01-e01-shadow-of-the-moon-sea-of-the-shadow-pt-1",
       "view": "左前景肩背",
-      "notes": "左侧逆光长发、灰紫肩袖与黑色衣身。头脸和脚出画，右侧阳子另见 Y0105。",
+      "notes": "左侧逆光长发、灰紫肩袖与黑色衣身。头脸和脚出画，右侧阳子另见 Y0105。长发沿画左垂下，几根细发斜过肩袖。灰紫袖面在肩头较宽，向肘部收窄，靠画右的黑色衣身与袖面分界清楚。",
       "variant": "school",
       "path": "assets/stills/ep01/12-15.jpg",
       "url": "https://raw.githubusercontent.com/lpearf-pixel/Twelve-Kingdoms/main/assets/stills/ep01/12-15.jpg",
@@ -316,6 +322,24 @@
         268
       ],
       "frame": "J3901"
+    },
+    {
+      "part": "教室逆光长发",
+      "hex": "#68685E",
+      "xy": [
+        40,
+        146
+      ],
+      "frame": "J0103"
+    },
+    {
+      "part": "教室黑色衣身",
+      "hex": "#0A0A0A",
+      "xy": [
+        273,
+        337
+      ],
+      "frame": "J0103"
     }
   ],
   "publications": [
@@ -527,6 +551,50 @@
       "source": "TV 第33集 · Hulu 日本分集简介",
       "url": "https://www.hulu.jp/watch/60740282",
       "evidence": "tv_synopsis"
+    },
+    {
+      "subject": "C002",
+      "object": "C050",
+      "subject_name": "景麒",
+      "object_name": "班渠",
+      "relation": "把屋顶现场交给班渠",
+      "period": "小说《月之影》上卷，两兽同现后，直接指令可核，未据此判定永久从属",
+      "source": "尖端《月之影 影之海》上卷 · 屋顶至防波堤（城邦试读，无印页）",
+      "url": "https://www.cite.com.tw/book?id=44315",
+      "evidence": "publisher_synopsis"
+    },
+    {
+      "subject": "C002",
+      "object": "C098",
+      "subject_name": "景麒",
+      "object_name": "重朔",
+      "relation": "命其保护阳子",
+      "period": "小说《月之影》上卷，离开屋顶前，任务明确，兽形对应另列推断",
+      "source": "尖端《月之影 影之海》上卷 · 屋顶至防波堤（城邦试读，无印页）",
+      "url": "https://www.cite.com.tw/book?id=44315",
+      "evidence": "publisher_synopsis"
+    },
+    {
+      "subject": "C051",
+      "object": "C002",
+      "subject_name": "芥瑚",
+      "object_name": "景麒",
+      "relation": "抱来宝剑，由景麒接过",
+      "period": "小说《月之影》上卷，屋顶，阳子掷剑前",
+      "source": "尖端《月之影 影之海》上卷 · 屋顶至防波堤（城邦试读，无印页）",
+      "url": "https://www.cite.com.tw/book?id=44315",
+      "evidence": "publisher_synopsis"
+    },
+    {
+      "subject": "C056",
+      "object": "C002",
+      "subject_name": "骠骑",
+      "object_name": "景麒",
+      "relation": "衔回阳子掷出的剑",
+      "period": "小说《月之影》上卷，屋顶，阳子掷剑后",
+      "source": "尖端《月之影 影之海》上卷 · 屋顶至防波堤（城邦试读，无印页）",
+      "url": "https://www.cite.com.tw/book?id=44315",
+      "evidence": "publisher_synopsis"
     }
   ],
   "candidate_episodes": [
@@ -1089,6 +1157,13 @@
       "kind": "小说正文",
       "notes": "阳子要班渠转告景麒。这里只能确定传话对象，不能把阳子发出指示的时刻当作景麒得知消息的时刻。",
       "variant": "shisui10"
+    },
+    {
+      "source": "尖端《月之影 影之海》上卷 · 屋顶至防波堤（城邦试读，无印页）",
+      "url": "https://www.cite.com.tw/book?id=44315",
+      "kind": "小说正文",
+      "notes": "屋顶先从芥瑚手中接剑，交给阳子。阳子掷剑后由骠骑取回。在港边回答阳子询问才自报姓名，随后解释冗祐懂剑术。",
+      "variant": "roof_port"
     }
   ]
 }

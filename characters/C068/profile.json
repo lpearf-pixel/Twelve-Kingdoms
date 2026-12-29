@@ -6,13 +6,19 @@
     "じょうゆう"
   ],
   "group": "其他国家与使令",
-  "role": "景麒的使令，种类为宾满（二手索引）",
-  "focus": "单体轮廓与附身表现分开，第12集查水状外显，另找面部成形与脱离后的轮廓",
+  "role": "景麒的使令，景麒借出宾满时呼其名（小说上卷）",
+  "focus": "单体轮廓与附身表现分开，第12集查水状外显，另找面部成形与脱离后的轮廓，小说另查附身前的面部与颈下轮廓",
   "variants": [
     {
       "id": "water12",
       "title": "TV 第12集 · 水状外显",
       "note": "只见水状轮廓与阳子相连。面部、稳定单体及附身后的宿主另查。",
+      "frame_ids": []
+    },
+    {
+      "id": "roof_port",
+      "title": "小说 · 屋顶至防波堤",
+      "note": "附身前的面部与颈下轮廓。仅正文，不指认 TV 镜头。",
       "frame_ids": []
     }
   ],
@@ -30,6 +36,17 @@
       "source": "TV 第12集 · 英文字幕转录，待对日语原声",
       "url": "https://subtitlecat.com/subs/1691/The%20Twelve%20Kingdoms%20-%2012.html",
       "evidence": "tv_dialogue_secondary"
+    },
+    {
+      "subject": "C068",
+      "object": "C001",
+      "subject_name": "冗祐",
+      "object_name": "中岛阳子",
+      "relation": "附身于阳子",
+      "period": "小说《月之影》上卷，港边，景麒随后说明。阳子此时尚未理清名称与种类",
+      "source": "尖端《月之影 影之海》上卷 · 屋顶至防波堤（城邦试读，无印页）",
+      "url": "https://www.cite.com.tw/book?id=44315",
+      "evidence": "publisher_synopsis"
     }
   ],
   "candidate_episodes": [
@@ -95,6 +112,13 @@
       "kind": "TV 字幕转录",
       "notes": "冗祐自述见证了阳子的经历，并据此劝她受位。不能由此推论他了解所有人的想法。",
       "variant": "water12"
+    },
+    {
+      "source": "尖端《月之影 影之海》上卷 · 屋顶至防波堤（城邦试读，无印页）",
+      "url": "https://www.cite.com.tw/book?id=44315",
+      "kind": "小说正文",
+      "notes": "景麒说要借出宾满，随即呼唤冗祐。先从地面露出半张岩石般的男性面孔，双眼深陷、鲜红，颈下呈水母般的半透明胶状。阳子随后仍误以为宾满与冗祐是两个个体。",
+      "variant": "roof_port"
     }
   ]
 }

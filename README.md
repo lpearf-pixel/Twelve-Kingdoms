@@ -230,6 +230,8 @@
 
 [第 18 集白汕子与泰麒](docs/character-assets.md#第18集双人取色) · 04:04 同框补注两人、增加四点取色。[白圭宫凉亭](docs/portraits.md#白圭宫凉亭与文州遣使)与[广濑校门整装](docs/portraits.md#广濑在校门整理领带)单列小说证据。
 
+[屋顶交剑与港边附身](docs/portraits.md#屋顶交剑与港边附身) · 按小说核对景麒调遣班渠、重朔及冗祐的形态。另查[第 1 集教室同框](docs/character-assets.md#教室里的胸结与逆光肩背)的阳子校服与景麒肩背。
+
 ## [按人物查看彩色档案与关系](characters/)
 
 |[中岛阳子](characters/C001/) · 第 30 集|[珠晶](characters/C017/) · 第 28 集|[供麒](characters/C018/) · 第 27 集左侧|
@@ -246,7 +248,7 @@
 
 [景麒](characters/C002/) · [乐俊](characters/C003/) · [铃](characters/C004/) · [祥琼](characters/C005/) · [泰麒](characters/C021/) · [骁宗](characters/C022/) · [李斋](characters/C023/) · [尚隆](characters/C030/) · [六太](characters/C031/)
 
-[姓名查询](characters/index.json) · [关系表](characters/relations.json) · [单人数据示例](characters/C001/profile.json)。个人页包含同框补注和新增取色，[66 张正片截图、108 条人物标注](docs/stills.md)与[388 个实测取色点](docs/character-assets.md)分开计数。
+[姓名查询](characters/index.json) · [关系表](characters/relations.json) · [单人数据示例](characters/C001/profile.json)。个人页包含同框补注和新增取色，[66 张正片截图、108 条人物标注](docs/stills.md)与[392 个实测取色点](docs/character-assets.md)分开计数。
 
 |[渡边老师](characters/C053/) · 01 集 10:36|[天犬](characters/C052/)与更夜 · 41 集 09:16|
 |---|---|
