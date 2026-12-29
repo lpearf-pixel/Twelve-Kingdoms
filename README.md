@@ -1,5 +1,7 @@
 # 十二国记｜原著与动画补完研究
 
+[第 27 集 04:40 同框取色](docs/character-assets.md#校服袖口与行旅斜背及在位宫装) · 珠晶托腮时的垂饰外面与底面分采，供麒领内灰青片与扣间袍面分采。两人均未见鞋，仅用于在位期。
+
 [祥琼、乐俊与阳子的局部细节](docs/episode-images.md#祥琼的卷发与袖口与乐俊的前爪和阳子的眼部反光) · 第 23、31、38 集同构图补注 4 条，未新增独立镜头。
 
 [袖褶与交领的明暗对照](docs/character-assets.md#袖褶与交领的明暗对照) · 5 张既有截图补充 8 条人物记录和 16 个环境色样。阳子的校服、行旅、初敕和冠服分开取色。
@@ -230,7 +232,7 @@
 
 [景麒](characters/C002/) · [乐俊](characters/C003/) · [铃](characters/C004/) · [祥琼](characters/C005/) · [泰麒](characters/C021/) · [骁宗](characters/C022/) · [李斋](characters/C023/) · [尚隆](characters/C030/) · [六太](characters/C031/)
 
-[姓名查询](characters/index.json) · [关系表](characters/relations.json) · [单人数据示例](characters/C001/profile.json)。个人页包含同框补注和新增取色，[66 张正片截图、108 条人物标注](docs/stills.md)与[356 个实测取色点](docs/character-assets.md)分开计数。
+[姓名查询](characters/index.json) · [关系表](characters/relations.json) · [单人数据示例](characters/C001/profile.json)。个人页包含同框补注和新增取色，[66 张正片截图、108 条人物标注](docs/stills.md)与[364 个实测取色点](docs/character-assets.md)分开计数。
 
 |[渡边老师](characters/C053/) · 01 集 10:36|[天犬](characters/C052/)与更夜 · 41 集 09:16|
 |---|---|

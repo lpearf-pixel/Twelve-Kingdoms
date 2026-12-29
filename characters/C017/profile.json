@@ -10,7 +10,7 @@
   ],
   "group": "恭国与升山",
   "role": "供王",
-  "focus": "在位宫装追平视正背、严格侧身与鞋履，升山另核，第27集开闭口分查，第27集外袖褶影与白袖口分查",
+  "focus": "在位宫装追平视正背、严格侧身与鞋履，升山另核，第27集开闭口分查，第27集外袖褶影与白袖口分查，第27集托腮垂饰外面与底面",
   "variants": [
     {
       "id": "ascent",
@@ -86,7 +86,7 @@
       "time": "04:40",
       "source": "https://tubitv.com/tv-shows/556891/s01-e27-a-great-distance-in-the-wind-the-sky-at-dawn-pt-5",
       "view": "左向托腮",
-      "notes": "右侧坐姿，闭眼低头，一手托腮。发髻后方有红绳环与垂穗，长鬓发绕至肩前，绿坠下方露出腰结。画左供麒见 K2703。裙摆与鞋出画，侧脸不能作侧身站姿。",
+      "notes": "右侧坐姿，闭眼低头，一手托腮。发髻后方有红绳环与垂穗，长鬓发绕至肩前，绿坠下方露出腰结。画左供麒见 K2703。裙摆与鞋出画，侧脸不能作侧身站姿。画右红绳下端的半球形垂饰上缘分瓣，弧形轮廓隔开玫红外面和暗红底面。",
       "variant": "court",
       "path": "assets/stills/ep27/04-40.jpg",
       "url": "https://raw.githubusercontent.com/lpearf-pixel/Twelve-Kingdoms/main/assets/stills/ep27/04-40.jpg",
@@ -645,6 +645,24 @@
         338
       ],
       "frame": "Z2706"
+    },
+    {
+      "part": "托腮垂饰外面",
+      "hex": "#B76774",
+      "xy": [
+        612,
+        212
+      ],
+      "frame": "Z2703"
+    },
+    {
+      "part": "托腮垂饰底面",
+      "hex": "#683E4A",
+      "xy": [
+        612,
+        236
+      ],
+      "frame": "Z2703"
     }
   ],
   "publications": [
