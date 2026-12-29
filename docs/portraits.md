@@ -167,13 +167,20 @@
 
 ## 丕绪与遂良初见
 
+[尖端版同名篇试读](https://www.cite.com.tw/book?id=57793)（ISBN 9789571059945，夏官府初见，无印页）写明予青七年七月底。两人均用 audience 查询。
+
+- 遂良先拍掌搓手，提及听说新王又是女王时撇嘴。丕绪反问射仪构想，他闭口皱眉。听到讽刺后，他短暂露出不悦，又马上换回笑脸。
+- 射鸟氏指定射仪所需陶鹊，罗氏丕绪指挥冬官府工匠制作。遂良听说丕绪会包办一切，丕绪当面否认这是常规。借新王嘉奖谋利是丕绪对遂良用意的推测。
+
+这段只作表情与职掌的文字依据，不能从中确定官服色、鞋履或卷封场次。
+
 [![BOOK6-C104 丕绪](https://www.shinchosha.co.jp/12kokuki/img/common/book/124058/pc_book.png)](https://www.shinchosha.co.jp/12kokuki/series/6.html)
 
 **[丕绪](../characters/C104/) · BOOK6-C104**　圆窗内斜正面立姿，深褐长发披肩，浅色交领外罩赭黄宽袖，腰间系带。画左袖口下露手，前景鸟与花枝遮住部分腰腿，窗沿截断下身，双鞋不可见。[新潮社作品页](https://www.shinchosha.co.jp/12kokuki/series/6.html)说明其工匠身份。[姬路展目 102、104](https://yamadakawaraban.ninja-web.net/event2025_12himeji_Episode_Novel_TwelveKingdoms_Illustration.pdf#page=3)分别列出卷封和第 9 页扉绘，对应《青阳之曲》20、71 页。本次仅看到卷封，未看到扉绘及画集内页。
 
 出版色取自上图 281×406 像素版本，以左上为原点取 5×5 中位数。画左袖面 (62,217) `#D3996B`，发束 (76,128) `#4A332D`。不计入 TV 色卡，不推定初见时的衣着。
 
-**[遂良](../characters/C105/) → 丕绪**　[第 11 页](https://www.shinchosha.co.jp/images_v2/book/browsing/124058/124058_2440.jpg)定在青七年七月。[第 12 页](https://www.shinchosha.co.jp/images_v2/book/browsing/124058/124058_2441.jpg)中丕绪此前未见过来人，先按身份推测行礼。[第 13 页](https://www.shinchosha.co.jp/images_v2/book/browsing/124058/124058_2442.jpg)说明射鸟氏管辖罗氏，遂良向丕绪核实任职经历。[第 14 页](https://www.shinchosha.co.jp/images_v2/book/browsing/124058/124058_2443.jpg)才谈到新王即将登极。遂良的外貌仅据正文，未取得其图像。
+**[遂良](../characters/C105/) → 丕绪**　[第 11 页](https://www.shinchosha.co.jp/images_v2/book/browsing/124058/124058_2440.jpg)为初见开篇，纪年据上列尖端版校为予青七年七月。[第 12 页](https://www.shinchosha.co.jp/images_v2/book/browsing/124058/124058_2441.jpg)中丕绪此前未见过来人，先按身份推测行礼。[第 13 页](https://www.shinchosha.co.jp/images_v2/book/browsing/124058/124058_2442.jpg)说明射鸟氏管辖罗氏，遂良向丕绪核实任职经历。[第 14 页](https://www.shinchosha.co.jp/images_v2/book/browsing/124058/124058_2443.jpg)才谈到新王即将登极。遂良的外貌仅据正文，未取得其图像。
 
 [阳子腰片与初敕裙褶、珠晶肩穗、供麒发束及更夜与天犬夜景](character-assets.md#腰片与裙褶及夜景对照) · 5 张旧图补 6 处取色。
 

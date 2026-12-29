@@ -116,6 +116,8 @@
 
 ### 遂良
 
+[夏官府初见](portraits.md#丕绪与遂良初见)有拍掌搓手、撇嘴、皱眉与恢复笑容的文字描写，未见对应图。
+
 [C105](../characters/C105/) · [初见正文第 12 页](https://www.shinchosha.co.jp/images_v2/book/browsing/124058/124058_2441.jpg)写其体貌，尚无具名图。卷封人物为丕绪。两人均不计入 TV 截图。
 
 ### 女官玉叶
@@ -460,7 +462,7 @@ BOOK2R-C003 · 鼠形仰望阳子，圆耳、眼周深浅毛色分界、口鼻�
 
 |画面|出处与可见范围|
 |---|---|
-|[![远甫 朝堂跪坐](../assets/stills/ep39/21-06.jpg)](../assets/stills/ep39/21-06.jpg)|[第 39 集](https://tubitv.com/tv-shows/556903/s01-e39-a-great-distance-in-the-wind-the-sky-at-dawn-the-final-chapter) **21:06** · E3901<br>**朝堂跪坐**<br>白髻长须、深色交领、青蓝腰带与白袖口，跪坐遮住脚部。双手收在身前宽袖中，青蓝腰间垂下一条棕红窄带，末端有两道横边。白须在胸前分叉。|
+|[![远甫 朝堂跪坐](../assets/stills/ep39/21-06.jpg)](../assets/stills/ep39/21-06.jpg)|[第 39 集](https://tubitv.com/tv-shows/556903/s01-e39-a-great-distance-in-the-wind-the-sky-at-dawn-the-final-chapter) **21:06** · E3901<br>**朝堂跪坐**<br>白髻长须、深色交领、青蓝腰带与白袖口，跪坐遮住脚部。双手收在身前宽袖中，青蓝腰间垂下一条棕红窄带，末端有两道横边。白须在胸前分叉。画左深色领面斜向胸前，末段被白须遮住。棕红垂带在腰下较暗，中段被两袖遮断，近末端较亮，不能据此判为两条。|
 
 ### 浩瀚
 

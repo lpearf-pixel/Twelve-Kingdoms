@@ -7,7 +7,7 @@
   ],
   "group": "庆国及庆国相关人物",
   "role": "阳子的老师",
-  "focus": "常服、侧面与背面，第32集近景查眉须分束",
+  "focus": "常服、侧面与背面，第32集近景查眉须分束，初敕跪坐分查领面与垂带",
   "variants": [
     {
       "id": "edict",
@@ -43,7 +43,7 @@
       "time": "21:06",
       "source": "https://tubitv.com/tv-shows/556903/s01-e39-a-great-distance-in-the-wind-the-sky-at-dawn-the-final-chapter",
       "view": "朝堂跪坐",
-      "notes": "白髻长须、深色交领、青蓝腰带与白袖口，跪坐遮住脚部。双手收在身前宽袖中，青蓝腰间垂下一条棕红窄带，末端有两道横边。白须在胸前分叉。",
+      "notes": "白髻长须、深色交领、青蓝腰带与白袖口，跪坐遮住脚部。双手收在身前宽袖中，青蓝腰间垂下一条棕红窄带，末端有两道横边。白须在胸前分叉。画左深色领面斜向胸前，末段被白须遮住。棕红垂带在腰下较暗，中段被两袖遮断，近末端较亮，不能据此判为两条。",
       "variant": "edict",
       "path": "assets/stills/ep39/21-06.jpg",
       "url": "https://raw.githubusercontent.com/lpearf-pixel/Twelve-Kingdoms/main/assets/stills/ep39/21-06.jpg",
@@ -84,6 +84,42 @@
       "xy": [
         111,
         236
+      ],
+      "frame": "E3901"
+    },
+    {
+      "part": "朝堂髻侧",
+      "hex": "#9DA09C",
+      "xy": [
+        94,
+        52
+      ],
+      "frame": "E3901"
+    },
+    {
+      "part": "朝堂深色领面",
+      "hex": "#202020",
+      "xy": [
+        95,
+        133
+      ],
+      "frame": "E3901"
+    },
+    {
+      "part": "垂带腰下段",
+      "hex": "#4D3935",
+      "xy": [
+        107,
+        207
+      ],
+      "frame": "E3901"
+    },
+    {
+      "part": "垂带近末端",
+      "hex": "#765550",
+      "xy": [
+        138,
+        268
       ],
       "frame": "E3901"
     }
