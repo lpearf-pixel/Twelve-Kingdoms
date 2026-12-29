@@ -8,7 +8,7 @@
   ],
   "group": "雁国",
   "role": "雁国文官",
-  "focus": "高冠、白巾及衣摆",
+  "focus": "高冠、白巾及衣摆，第40集青襟与菱纹前片分查",
   "variants": [
     {
       "id": "present",
@@ -48,7 +48,7 @@
       "time": "04:14",
       "source": "https://tubitv.com/tv-shows/556904/s01-e40-ally-of-the-moon",
       "view": "近正面站姿",
-      "notes": "右侧高冠白巾，紫灰宽袍配青色斜襟、黄色菱纹前片。桌沿横过下身，鞋不完整。",
+      "notes": "右侧高冠白巾，紫灰宽袍配青色斜襟、黄色菱纹前片。桌沿横过下身，鞋不完整。青色斜襟在黄色弧边处收住，下接灰绿宽带。前片中央菱形内为土黄色，和外圈黄纹分开取色。",
       "variant": "present",
       "path": "assets/stills/ep40/04-14.jpg",
       "url": "https://raw.githubusercontent.com/lpearf-pixel/Twelve-Kingdoms/main/assets/stills/ep40/04-14.jpg",
@@ -115,6 +115,33 @@
         251
       ],
       "frame": "TV41-17"
+    },
+    {
+      "part": "青色斜襟",
+      "hex": "#71988B",
+      "xy": [
+        589,
+        163
+      ],
+      "frame": "H4001"
+    },
+    {
+      "part": "腰上绿带",
+      "hex": "#50625E",
+      "xy": [
+        583,
+        219
+      ],
+      "frame": "H4001"
+    },
+    {
+      "part": "前片菱心",
+      "hex": "#BA9D65",
+      "xy": [
+        592,
+        317
+      ],
+      "frame": "H4001"
     }
   ],
   "publications": [],

@@ -10,7 +10,7 @@
   ],
   "group": "恭国与升山",
   "role": "供王",
-  "focus": "在位宫装追平视正背、严格侧身与鞋履，升山另核，第27集开闭口分查",
+  "focus": "在位宫装追平视正背、严格侧身与鞋履，升山另核，第27集开闭口分查，第27集外袖褶影与白袖口分查",
   "variants": [
     {
       "id": "ascent",
@@ -122,7 +122,7 @@
       "time": "05:23",
       "source": "https://tubitv.com/tv-shows/556891/s01-e27-a-great-distance-in-the-wind-the-sky-at-dawn-pt-5",
       "view": "伸手局部",
-      "notes": "右方前景粉红指甲，白色宽袖口叠在浅黄绿袖内。人物主体为供麒。",
+      "notes": "右方前景粉红指甲，白色宽袖口叠在浅黄绿袖内。人物主体为供麒。画右外袖的浅黄绿亮面与白袖口相接，内侧有尖长的灰绿褶影。手背与下方手指明暗分开，头身及脚均未入画。",
       "variant": "court",
       "path": "assets/stills/ep27/05-23.jpg",
       "url": "https://raw.githubusercontent.com/lpearf-pixel/Twelve-Kingdoms/main/assets/stills/ep27/05-23.jpg",
@@ -618,6 +618,33 @@
         300
       ],
       "frame": "Z2806"
+    },
+    {
+      "part": "外袖受光面",
+      "hex": "#DCE5CA",
+      "xy": [
+        674,
+        412
+      ],
+      "frame": "Z2706"
+    },
+    {
+      "part": "外袖褶影",
+      "hex": "#9BA485",
+      "xy": [
+        599,
+        458
+      ],
+      "frame": "Z2706"
+    },
+    {
+      "part": "手背亮面",
+      "hex": "#E7CBC0",
+      "xy": [
+        503,
+        338
+      ],
+      "frame": "Z2706"
     }
   ],
   "publications": [

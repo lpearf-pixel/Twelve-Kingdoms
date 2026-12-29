@@ -7,7 +7,7 @@
   ],
   "group": "恭国与升山",
   "role": "恭国麒麟",
-  "focus": "正面、严格侧面、背面与兽形",
+  "focus": "正面、严格侧面、背面与兽形，第27集立领与灰青直条分查",
   "variants": [
     {
       "id": "ascent",
@@ -101,7 +101,7 @@
       "time": "05:23",
       "source": "https://tubitv.com/tv-shows/556891/s01-e27-a-great-distance-in-the-wind-the-sky-at-dawn-pt-5",
       "view": "正面上身",
-      "notes": "高领至腰上，灰青门襟沿白边转折，四处扣件可见。前景手属于珠晶。眉头内抬，嘴角向下。领扣下白边在胸前收成尖角，领扣与下方三枚横扣分列。",
+      "notes": "高领至腰上，灰青门襟沿白边转折，四处扣件可见。前景手属于珠晶。眉头内抬，嘴角向下。领扣下白边在胸前收成尖角，领扣与下方三枚横扣分列。立领两侧较暗，中央灰青襟片在横扣下方收尖。下方白边内侧为深色袍身，外侧另有灰青直条。腰下与鞋均出画。",
       "variant": "court",
       "path": "assets/stills/ep27/05-23.jpg",
       "url": "https://raw.githubusercontent.com/lpearf-pixel/Twelve-Kingdoms/main/assets/stills/ep27/05-23.jpg",
@@ -474,6 +474,33 @@
         286
       ],
       "frame": "K2802"
+    },
+    {
+      "part": "立领暗面",
+      "hex": "#4B5556",
+      "xy": [
+        194,
+        207
+      ],
+      "frame": "K2704"
+    },
+    {
+      "part": "领下襟片",
+      "hex": "#6B7B7B",
+      "xy": [
+        222,
+        265
+      ],
+      "frame": "K2704"
+    },
+    {
+      "part": "画右门襟",
+      "hex": "#6B7B7B",
+      "xy": [
+        295,
+        358
+      ],
+      "frame": "K2704"
     }
   ],
   "publications": [

@@ -9,7 +9,7 @@
   ],
   "group": "雁国",
   "role": "延麒",
-  "focus": "蓬莱四岁（小说与第11集分查）、常服和麒麟形态，第20集查肩衣双边和颈绳串珠",
+  "focus": "蓬莱四岁（小说与第11集分查）、常服和麒麟形态，第20集查肩衣双边和颈绳串珠，第40集桌边白袖仅局部",
   "variants": [
     {
       "id": "horai_novel",
@@ -131,7 +131,7 @@
       "time": "04:14",
       "source": "https://tubitv.com/tv-shows/556904/s01-e40-ally-of-the-moon",
       "view": "左向侧坐局部",
-      "notes": "最右侧仅见部分金发、侧脸、白色袖口与手。脸和下肢均被裁切。",
+      "notes": "最右侧仅见部分金发、侧脸、白色袖口与手。脸和下肢均被裁切。画右白袖向左铺至桌面，袖口露出的手指在朱衡前片下方，白袖下的深色衣层只露一角。",
       "variant": "present",
       "path": "assets/stills/ep40/04-14.jpg",
       "url": "https://raw.githubusercontent.com/lpearf-pixel/Twelve-Kingdoms/main/assets/stills/ep40/04-14.jpg",
@@ -222,6 +222,15 @@
         263
       ],
       "frame": "R4001"
+    },
+    {
+      "part": "桌边白袖",
+      "hex": "#EAEAEA",
+      "xy": [
+        670,
+        358
+      ],
+      "frame": "R4002"
     }
   ],
   "publications": [
