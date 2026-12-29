@@ -1472,5 +1472,27 @@
     "source": "尖端《风之万里 黎明之空》下卷第十章第1节 · 城邦内文试阅 P20",
     "url": "https://www.cite.com.tw/book?id=55752",
     "evidence": "publisher_synopsis"
+  },
+  {
+    "subject": "C017",
+    "object": "C019",
+    "subject_name": "珠晶",
+    "object_name": "顽丘",
+    "relation": "递出短皮衣，提出以十三枚银币雇他护送，旅费从中支付",
+    "period": "小说序章试读末段，乾城客舍。试读止于珠晶提议，尚未写顽丘答允",
+    "source": "尖端《图南之翼》序章试读末段 · 乾城客舍（城邦试读）",
+    "url": "https://www.cite.com.tw/book?id=59835",
+    "evidence": "publisher_synopsis"
+  },
+  {
+    "subject": "C026",
+    "object": "C027",
+    "subject_name": "祯卫",
+    "object_name": "玉叶",
+    "relation": "应询告知汕子的名字及所在",
+    "period": "小说第一章第2节，海桐泉。玉叶此前已听说戴国女怪孵化",
+    "source": "尖端新译《风之海 迷宫之岸》第一章第2节 · 海桐泉（城邦试读）",
+    "url": "https://www.cite.com.tw/book?id=103739",
+    "evidence": "publisher_synopsis"
   }
 ]

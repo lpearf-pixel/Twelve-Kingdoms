@@ -8,7 +8,7 @@
   ],
   "group": "恭国与升山",
   "role": "朱氏，珠晶的升山旅伴",
-  "focus": "黄海旅装",
+  "focus": "黄海旅装，小说另查乾城议价动作",
   "variants": [
     {
       "id": "inn",
@@ -70,6 +70,17 @@
       "source": "新潮文库《图南之翼》序章第13页",
       "url": "https://www.shinchosha.co.jp/images_v2/book/browsing/124059/124059_2448.jpg",
       "evidence": "novel_text"
+    },
+    {
+      "subject": "C017",
+      "object": "C019",
+      "subject_name": "珠晶",
+      "object_name": "顽丘",
+      "relation": "递出短皮衣，提出以十三枚银币雇他护送，旅费从中支付",
+      "period": "小说序章试读末段，乾城客舍。试读止于珠晶提议，尚未写顽丘答允",
+      "source": "尖端《图南之翼》序章试读末段 · 乾城客舍（城邦试读）",
+      "url": "https://www.cite.com.tw/book?id=59835",
+      "evidence": "publisher_synopsis"
     }
   ],
   "candidate_episodes": [],
@@ -97,6 +108,13 @@
       "url": "https://www.shinchosha.co.jp/12kokuki/campaign/character30th_result.html",
       "kind": "出版方名单 · 检索名与读音",
       "notes": "頑丘 がんきゅう。仅据名单同项收录，假名去空格。"
+    },
+    {
+      "source": "尖端《图南之翼》序章试读末段 · 乾城客舍（城邦试读）",
+      "url": "https://www.cite.com.tw/book?id=59835",
+      "kind": "小说正文",
+      "notes": "珠晶递来翻面的短皮衣，顽丘看见银币后愣住。这里没有写他穿着这件皮衣。",
+      "variant": "inn"
     }
   ]
 }

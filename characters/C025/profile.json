@@ -5,7 +5,7 @@
   "aliases": [],
   "group": "戴国与蓬山",
   "role": "照料泰麒的蓬山女仙",
-  "focus": "双环髻、花饰、袖口白边与上臂披帛（第15集交领配图独立查）",
+  "focus": "双环髻、花饰、袖口白边与上臂披帛（第15集交领配图独立查），小说另查海桐泉偏头与跪拜",
   "variants": [
     {
       "id": "preview15",
@@ -21,6 +21,12 @@
         "TV18-11",
         "TV18-12"
       ]
+    },
+    {
+      "id": "spring",
+      "title": "小说 · 海桐泉相遇",
+      "note": "十六岁，迁入蓬庐宫约半个月。落后祯卫两步，见陌生女子时偏头，随后跟着跪拜。",
+      "frame_ids": []
     }
   ],
   "frames": [
@@ -306,6 +312,15 @@
       "evidence": "third_party",
       "official_color": false,
       "turnaround_verified": false
+    }
+  ],
+  "knowledge_notes": [
+    {
+      "source": "尖端新译《风之海 迷宫之岸》第一章第2节 · 海桐泉（城邦试读）",
+      "url": "https://www.cite.com.tw/book?id=103739",
+      "kind": "小说正文",
+      "notes": "十六岁，迁入蓬庐宫约半个月。落后祯卫两步，见陌生女子时偏头，随后跟着跪拜。",
+      "variant": "spring"
     }
   ]
 }

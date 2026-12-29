@@ -11,12 +11,18 @@
   ],
   "group": "戴国与蓬山",
   "role": "碧霞玄君",
-  "focus": "冠饰与礼服，第15集查耳后发环、圆坠与领扣",
+  "focus": "冠饰与礼服，第15集查耳后发环、圆坠与领扣，小说另查海桐泉首饰与笑容",
   "variants": [
     {
       "id": "hou15",
       "title": "TV 第15集 · 碧霞玄君",
       "note": "仅按蓬山场景检索，未判定回忆时点。与卖糖玉叶、庆国女官分开。",
+      "frame_ids": []
+    },
+    {
+      "id": "spring",
+      "title": "小说 · 海桐泉相遇",
+      "note": "从海桐宫走出，衣着和首饰比女仙贵重，年龄难辨。听到汕子守在树下时微笑，唇色写作红色，未说明衣色。",
       "frame_ids": []
     }
   ],
@@ -34,6 +40,17 @@
       "source": "TV 第18集 · Apple TV 日本分集简介",
       "url": "https://tv.apple.com/jp/episode/%E9%A2%A8%E3%81%AE%E6%B5%B7-%E8%BF%B7%E5%AE%AE%E3%81%AE%E5%B2%B8--%E5%9B%9B%E7%AB%A0/umc.cmc.5khuhsnm2tvtc7fkvay8asqjp?showId=umc.cmc.2dietkwrdddpedk32ar757bd5",
       "evidence": "tv_synopsis"
+    },
+    {
+      "subject": "C026",
+      "object": "C027",
+      "subject_name": "祯卫",
+      "object_name": "玉叶",
+      "relation": "应询告知汕子的名字及所在",
+      "period": "小说第一章第2节，海桐泉。玉叶此前已听说戴国女怪孵化",
+      "source": "尖端新译《风之海 迷宫之岸》第一章第2节 · 海桐泉（城邦试读）",
+      "url": "https://www.cite.com.tw/book?id=103739",
+      "evidence": "publisher_synopsis"
     }
   ],
   "candidate_episodes": [
@@ -117,6 +134,13 @@
       "url": "https://www.mau2.com/anime/juunikokuki/casts?page=2",
       "kind": "TV 配音定位",
       "notes": "第15、17、18、20、21集碧霞玄君玉葉署名津田匠子。第22、24集同名者另见 C094。"
+    },
+    {
+      "source": "尖端新译《风之海 迷宫之岸》第一章第2节 · 海桐泉（城邦试读）",
+      "url": "https://www.cite.com.tw/book?id=103739",
+      "kind": "小说正文",
+      "notes": "从海桐宫走出，衣着和首饰比女仙贵重，年龄难辨。听到汕子守在树下时微笑，唇色写作红色，未说明衣色。",
+      "variant": "spring"
     }
   ],
   "cast_namesakes": {
