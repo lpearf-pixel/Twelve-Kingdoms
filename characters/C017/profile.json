@@ -10,7 +10,7 @@
   ],
   "group": "恭国与升山",
   "role": "供王",
-  "focus": "在位宫装追平视正背、严格侧身与鞋履，升山另核，第27集开闭口分查，第27集外袖褶影与白袖口分查，第27集托腮垂饰外面与底面，小说另查客舍棉袍与短皮衣",
+  "focus": "在位宫装追平视正背、严格侧身与鞋履，升山另核，第27集开闭口分查，第27集外袖褶影与白袖口分查，第27集托腮垂饰外面与底面，小说另查客舍棉袍与短皮衣，第27集坐姿裙层和垂带",
   "variants": [
     {
       "id": "ascent",
@@ -68,7 +68,7 @@
       "time": "03:49",
       "source": "https://tubitv.com/tv-shows/556891/s01-e27-a-great-distance-in-the-wind-the-sky-at-dawn-pt-5",
       "view": "斜正面说话",
-      "notes": "眉梢上挑，双眼睁开，唇微分。冠顶被裁，额前发束弯成环，画右耳下有绿坠。圆扣位于立领正中，白边沿深灰外层延至肩头。胸以下和鞋出画。",
+      "notes": "眉梢上挑，双眼睁开，唇微分。冠顶被裁，额前发束弯成环，画右耳下有绿坠。圆扣位于立领正中，白边沿深灰外层延至肩头。胸以下和鞋出画。立领圆扣的紫色内面与外围灰边分明。额前环发与冠下发面之间横过一条分段的浅色亮带。",
       "variant": "court",
       "path": "assets/stills/ep27/03-49.jpg",
       "url": "https://raw.githubusercontent.com/lpearf-pixel/Twelve-Kingdoms/main/assets/stills/ep27/03-49.jpg",
@@ -164,7 +164,7 @@
       "time": "05:42",
       "source": "https://tubitv.com/tv-shows/556891/s01-e27-a-great-distance-in-the-wind-the-sky-at-dawn-pt-5",
       "view": "正面坐姿",
-      "notes": "右侧石桌后，淡紫外裙与白色褶层叠穿，腰带垂至地面附近，不能推算站姿衣长。",
+      "notes": "右侧石桌后，淡紫外裙与白色褶层叠穿，腰带垂至地面附近，不能推算站姿衣长。画右粉紫裙层下缘向上斜折，棕色垂带从桌沿下方露出，越过白褶下缘。桌沿挡住垂带上端，裙下未见鞋。",
       "variant": "court",
       "path": "assets/stills/ep27/05-42.jpg",
       "url": "https://raw.githubusercontent.com/lpearf-pixel/Twelve-Kingdoms/main/assets/stills/ep27/05-42.jpg",
@@ -669,6 +669,42 @@
         236
       ],
       "frame": "Z2703"
+    },
+    {
+      "part": "坐姿粉紫裙层",
+      "hex": "#C4A1BD",
+      "xy": [
+        505,
+        343
+      ],
+      "frame": "Z2709"
+    },
+    {
+      "part": "坐姿画左外袖",
+      "hex": "#E0E2CB",
+      "xy": [
+        414,
+        296
+      ],
+      "frame": "Z2709"
+    },
+    {
+      "part": "宫装领扣内面",
+      "hex": "#7F6278",
+      "xy": [
+        417,
+        395
+      ],
+      "frame": "Z2704"
+    },
+    {
+      "part": "宫装冠下发面",
+      "hex": "#606257",
+      "xy": [
+        470,
+        127
+      ],
+      "frame": "Z2704"
     }
   ],
   "publications": [

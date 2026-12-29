@@ -1,5 +1,7 @@
 # 十二国记｜原著与动画补完研究
 
+[珠晶坐姿裙层与供麒束裤](docs/character-assets.md#珠晶坐姿裙层与供麒束裤) · 第 27 集 05:42，珠晶垂带越过白裙下缘，供麒露踝但鞋底出画。仅作在位宫装参考。
+
 [回戴篇插画查页](docs/portraits.md#回戴篇插画查页) · 园糸、栗、琅灿、惠栋、乌衡已建档。卷一上坡和火灾回忆的牵手对象分开记录，五页插画待核。
 
 [六太与尚隆初遇](docs/portraits.md#六太与尚隆初遇) · 分开记录六太的判断与尚隆的知情范围。[尚隆](characters/C030/)另补第 41 集斜背束发和后领取色。
@@ -254,7 +256,7 @@
 
 [景麒](characters/C002/) · [乐俊](characters/C003/) · [铃](characters/C004/) · [祥琼](characters/C005/) · [泰麒](characters/C021/) · [骁宗](characters/C022/) · [李斋](characters/C023/) · [尚隆](characters/C030/) · [六太](characters/C031/)
 
-[姓名查询](characters/index.json) · [关系表](characters/relations.json) · [单人数据示例](characters/C001/profile.json)。个人页包含同框补注和新增取色，[66 张正片截图、108 条人物标注](docs/stills.md)与[400 个实测取色点](docs/character-assets.md)分开计数。
+[姓名查询](characters/index.json) · [关系表](characters/relations.json) · [单人数据示例](characters/C001/profile.json)。个人页包含同框补注和新增取色，[66 张正片截图、108 条人物标注](docs/stills.md)与[410 个实测取色点](docs/character-assets.md)分开计数。
 
 |[渡边老师](characters/C053/) · 01 集 10:36|[天犬](characters/C052/)与更夜 · 41 集 09:16|
 |---|---|
