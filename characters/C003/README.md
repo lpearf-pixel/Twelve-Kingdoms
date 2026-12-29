@@ -4,7 +4,7 @@
 
 巧国出身的半兽，阳子的旅伴　｜　庆国及庆国相关人物　｜　检索名 楽俊
 
-**4 张电视画面**　鼠形查背负方式与尾端，人形另查含鞋站姿，第41集查颈巾结，第10集查颊毛与前爪，第22集查颈巾双尾，第22集分查托鸟与伸爪，第14集查鼠形合爪和颈巾，第6集室内耳廓与胸毛。画集查页 鼠形50、51，人形52，DVD 封绘 8，总集篇封绘21（仅列名，位置未核），总集篇封绘23（仅列名，位置未核），玄英宫新潮197、旧版188–189（展目40、41，未验图）。待补 人形含鞋站姿、同装正侧背，鼠形严格侧背。
+**4 张电视画面**　鼠形查背负方式与尾端，人形另查含鞋站姿，第41集查颈巾结，第10集查颊毛与前爪，第22集查颈巾双尾，第22集分查托鸟与伸爪，第14集查鼠形合爪和颈巾，第6集室内耳廓与胸毛，第31集查颈巾双尾与蜷爪。画集查页 鼠形50、51，人形52，DVD 封绘 8，总集篇封绘21（仅列名，位置未核），总集篇封绘23（仅列名，位置未核），玄英宫新潮197、旧版188–189（展目40、41，未验图）。待补 人形含鞋站姿、同装正侧背，鼠形严格侧背。
 
 ![第 6 集 05:39 · 鼠形仰头](../../assets/stills/ep06/05-39.jpg)
 
@@ -128,14 +128,17 @@ FOD 第 10 集 · FD10-C003　鼠形右向侧面。左前圆耳外沿出画，�
 
 FOD 第 22 集 · FD22-C003　鼠形右向侧面。小鸟双足落在抬起的前爪上，尾羽沿画右垂下。眉上长毛上翘，颊下长须垂到颈巾旁。耳顶、后足和鼠尾出画。与 DA22 鸟停书上的构图区分。 配图取色 颊毛 `#E7D0A7` [339, 202]
 
-[![Prime Video 第 14 集 · PV14-C003](https://m.media-amazon.com/images/S/pv-target-images/ae28f46de26a87d8261d8c2b1ddf0296d1d05d7fd6279271f821116381822156._BR-6_AC_SX720_FMjpg_.jpg)
-【turn668131798view0】)](https://www.primevideo.com/-/zh_TW/detail/0MA4SZJMYA9Y9HUXZ04KL9W7XU)
+[![Prime Video 第 14 集 · PV14-C003](https://m.media-amazon.com/images/S/pv-target-images/ae28f46de26a87d8261d8c2b1ddf0296d1d05d7fd6279271f821116381822156._BR-6_AC_SX720_FMjpg_.jpg)](https://www.primevideo.com/-/zh_TW/detail/0MA4SZJMYA9Y9HUXZ04KL9W7XU)
 
 Prime Video 第 14 集 · PV14-C003　鼠形左向斜面。画右仰头，双爪在颈下相合，橙色颈巾与浅色颊毛相接。笼顶挡住胸腹，尾巴向画右伸出，尾尖、后足不全。 配图取色 颊毛 `#DEC195` [487, 167]
 
 [![Prime Video 第 6 集 · PV06-C003](https://m.media-amazon.com/images/S/pv-target-images/bb0a463246546e0caed9024165d43a56b934929ef1dfa18afa09b4f4b7f2e8f5._BR-6_AC_SX720_FMjpg_.jpg)](https://www.primevideo.com/detail/0MA4SZJMYA9Y9HUXZ04KL9W7XU?tr=im)
 
 Prime Video 第 6 集 · PV06-C003　鼠形偏正面。口鼻略朝画左，耳内浅粉，眉上有短纹，左右胡须弯向下方。浅色颈毛延至胸前，画右面颊与胸口落在阴影里。下腹与足出画。 配图取色 胸毛亮部 `#D4C3B3` [393, 345]
+
+[![FOD 第 31 集 · FD31-C003](https://i.fod.fujitv.co.jp/img/program/5550/episode/5550110031_a2d03c9c90d874c48db491e7e1adf6ccd.jpg?lt=Thu%2C+10+Aug+2023+09%3A25%3A03+GMT)](https://bangumi.org/seasons/37904)
+
+FOD 第 31 集 · FD31-C003　斜正面。画左鼠形，前爪蜷在长须下方，颈巾结下两条布尾分开，靠画左的一条更宽。下腹、尾和脚出画。仅补 DA31-C003。 配图取色 颈巾宽尾 `#9E7D5C` [275, 374]
 
 ## 出版图与辅助线索 · 外链可能失效
 

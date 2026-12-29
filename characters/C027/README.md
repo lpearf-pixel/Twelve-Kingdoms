@@ -24,8 +24,7 @@
 
 ## [分集配图](../../docs/episode-images.md) · 平台外链，时间码待核
 
-[![Prime Video 第 15 集 · PV15-C027](https://m.media-amazon.com/images/S/pv-target-images/6746640f89d0ff24add003b6d19fde0be417b8b11f6564f0b41ea592afa5e7e3._BR-6_AC_SX720_FMjpg_.jpg)
-【turn826930933view0】)](https://www.primevideo.com/-/zh_TW/detail/0MA4SZJMYA9Y9HUXZ04KL9W7XU)
+[![Prime Video 第 15 集 · PV15-C027](https://m.media-amazon.com/images/S/pv-target-images/6746640f89d0ff24add003b6d19fde0be417b8b11f6564f0b41ea592afa5e7e3._BR-6_AC_SX720_FMjpg_.jpg)](https://www.primevideo.com/-/zh_TW/detail/0MA4SZJMYA9Y9HUXZ04KL9W7XU)
 
 Prime Video 第 15 集 · PV15-C027　左向侧面。画右，深紫发在耳后卷成环，金色翼状发饰旁有粉花，绿圆坠垂至颌侧。白立领有两枚金色花扣，浅青衣襟上可见粉色花纹。头饰近上缘，胸以下和鞋出画。 配图取色 浅青衣身 `#9DD1C5` [550, 314]
 

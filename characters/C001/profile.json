@@ -14,7 +14,7 @@
   ],
   "group": "庆国及庆国相关人物",
   "role": "景王，蓬莱出身",
-  "focus": "校服、行旅装、朝服分开，教室迈步核双鞋遮挡，第41集查行旅腰结，第1集回望查校服领结，第7集查行旅斜襟，第10集查发束，第25集查冠侧与耳饰，第2集查渡海校服后领，第35集查笠檐与垂布，画集花间持剑另查，第39集骑乘甲装查护腕与肩甲，第12集查行旅坐姿裤腿，第14集查行旅肩带和腰片褶，第1集树荫下校服裙腰，第8集行旅立领与发带，第9集散发与开领，第22集闭眼笑与黄边外衣，第40集冠服白袖亮褶与褶影分查",
+  "focus": "校服、行旅装、朝服分开，教室迈步核双鞋遮挡，第41集查行旅腰结，第1集回望查校服领结，第7集查行旅斜襟，第10集查发束，第25集查冠侧与耳饰，第2集查渡海校服后领，第35集查笠檐与垂布，画集花间持剑另查，第39集骑乘甲装查护腕与肩甲，第12集查行旅坐姿裤腿，第14集查行旅肩带和腰片褶，第1集树荫下校服裙腰，第8集行旅立领与发带，第9集散发与开领，第22集闭眼笑与黄边外衣，第40集冠服白袖亮褶与褶影分查，第38集查眼部反光，不据此定瞳色",
   "variants": [
     {
       "id": "loose09",
@@ -2980,7 +2980,7 @@
       "episode": 12,
       "time": null,
       "source": "https://www.primevideo.com/-/zh_TW/detail/0MA4SZJMYA9Y9HUXZ04KL9W7XU",
-      "image": "https://m.media-amazon.com/images/S/pv-target-images/86ab3b637083297309384398f32088870451b7299cbb2c36e5485aad210369f5._BR-6_AC_SX720_FMjpg_.jpg)\n【turn227247131view0】",
+      "image": "https://m.media-amazon.com/images/S/pv-target-images/86ab3b637083297309384398f32088870451b7299cbb2c36e5485aad210369f5._BR-6_AC_SX720_FMjpg_.jpg",
       "sha256": "ffcad29148eacd0f3ec431887d354d8fa1767fcd04244330a1404e46624b8edb",
       "view": "坐姿斜正面",
       "variant": "journey",
@@ -3009,7 +3009,7 @@
       "episode": 14,
       "time": null,
       "source": "https://www.primevideo.com/-/zh_TW/detail/0MA4SZJMYA9Y9HUXZ04KL9W7XU",
-      "image": "https://m.media-amazon.com/images/S/pv-target-images/ae28f46de26a87d8261d8c2b1ddf0296d1d05d7fd6279271f821116381822156._BR-6_AC_SX720_FMjpg_.jpg)\n【turn668131798view0】",
+      "image": "https://m.media-amazon.com/images/S/pv-target-images/ae28f46de26a87d8261d8c2b1ddf0296d1d05d7fd6279271f821116381822156._BR-6_AC_SX720_FMjpg_.jpg",
       "sha256": "a49c42a2c15c9745dbc9613ead1b2b0f7794c7077bf2a5e482fc25ef48d1cb6e",
       "view": "俯拍斜正面",
       "variant": "journey",
@@ -3148,6 +3148,35 @@
         405
       ],
       "supplemental_view": false
+    },
+    {
+      "id": "FD38-C001",
+      "episode": 38,
+      "time": null,
+      "source": "https://bangumi.org/seasons/37904",
+      "image": "https://i.fod.fujitv.co.jp/img/program/5550/episode/5550110038_a2d03d7cdc7b554248f5e0c058071a80d.jpg?lt=Thu%2C+10+Aug+2023+09%3A25%3A03+GMT",
+      "sha256": "b3ac7b5b240f80072e560e91918983d2353451d598af854366b378a1d03d09b2",
+      "view": "斜面特写",
+      "variant": "tears38",
+      "notes": "斜面特写。红发尖垂至眉间，双眉向内压低。两眼虹膜上部有红色亮点，下缘呈绿色，画右眼下有浅色亮痕。下颌至鞋出画，无法判定衣装或常态瞳色。仅补 DA38-C001。",
+      "status": "已验图，时间码待核",
+      "date": "2026-12-29",
+      "feet_visible": false,
+      "full_body": false,
+      "preview_sample": {
+        "part": "画右眉上发束",
+        "xy": [
+          658,
+          95
+        ],
+        "hex": "#AB4B4C"
+      },
+      "provider": "FOD",
+      "size": [
+        1000,
+        563
+      ],
+      "supplemental_view": true
     }
   ],
   "design_references": [

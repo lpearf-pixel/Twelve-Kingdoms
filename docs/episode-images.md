@@ -1,5 +1,15 @@
 # 分集彩色参考
 
+## 祥琼的卷发与袖口与乐俊的前爪和阳子的眼部反光
+
+2026-12-29 核看 [FOD 分集目录](https://bangumi.org/seasons/37904)。三幅均按已有构图补注，时间码待核。按返回的 1000×563 PNG 从左上角起算，取 5×5 像素各通道中位数，仅记环境色。
+
+|分集配图|分人标注与环境色|
+|---|---|
+|[![第 23 集](https://i.fod.fujitv.co.jp/img/program/5550/episode/5550110023_a2d0329557f7c75808a9e82a648195c7b.jpg?lt=Thu%2C+10+Aug+2023+09%3A25%3A02+GMT)](https://bangumi.org/seasons/37904)|[祥琼](../characters/C005/) · FD23-C005 · shock23 · 正面特写。双眉内端上抬，眼睑张开，嘴唇分开露齿。画左一绺蓝灰卷发绕过颊侧垂到领前，两侧有手入画。头顶、肩下与鞋出画。仅补 DA23-C005。画右发束 (742, 205) #596677|
+|[![第 31 集](https://i.fod.fujitv.co.jp/img/program/5550/episode/5550110031_a2d03c9c90d874c48db491e7e1adf6ccd.jpg?lt=Thu%2C+10+Aug+2023+09%3A25%3A03+GMT)](https://bangumi.org/seasons/37904)|[乐俊](../characters/C003/) · FD31-C003 · rat · 斜正面。画左鼠形，前爪蜷在长须下方，颈巾结下两条布尾分开，靠画左的一条更宽。下腹、尾和脚出画。仅补 DA31-C003。颈巾宽尾 (275, 374) #9E7D5C<br><br>[祥琼](../characters/C005/) · FD31-C005 · wrap31 · 斜正面。画右，浅粉头巾下露一绺蓝绿色卷发，发尾压在深绿袖上。粉色袖口外露出手背，另一侧被前景鼠爪遮住。腰以下与鞋不可辨。仅补 DA31-C005。袖身 (538, 477) #39433B|
+|[![第 38 集](https://i.fod.fujitv.co.jp/img/program/5550/episode/5550110038_a2d03d7cdc7b554248f5e0c058071a80d.jpg?lt=Thu%2C+10+Aug+2023+09%3A25%3A03+GMT)](https://bangumi.org/seasons/37904)|[中岛阳子](../characters/C001/) · FD38-C001 · tears38 · 斜面特写。红发尖垂至眉间，双眉向内压低。两眼虹膜上部有红色亮点，下缘呈绿色，画右眼下有浅色亮痕。下颌至鞋出画，无法判定衣装或常态瞳色。仅补 DA38-C001。画右眉上发束 (658, 95) #AB4B4C|
+
 ## 达姐门前正面与阳子两种领口
 
 2026-12-29 核看 [Prime Video 分集页](https://www.primevideo.com/detail/0MA4SZJMYA9Y9HUXZ04KL9W7XU?tr=im)。六张平台配图均未见足部，时间码待核。按返回的 720×405 PNG 从左上角起算，取 5×5 像素各通道中位数。仅记录画面环境色。
@@ -34,12 +44,9 @@
 
 |分集配图|分人标注与环境色|
 |---|---|
-|[![第 12 集](https://m.media-amazon.com/images/S/pv-target-images/86ab3b637083297309384398f32088870451b7299cbb2c36e5485aad210369f5._BR-6_AC_SX720_FMjpg_.jpg)
-【turn227247131view0】)](https://www.primevideo.com/-/zh_TW/detail/0MA4SZJMYA9Y9HUXZ04KL9W7XU)|[冗祐](../characters/C068/) · PV12-C068 · `water12` · 水状外显。画左浅蓝灰色水状轮廓自地面向上旋起，细流连到阳子胸前，底部水面入画。未见可辨五官或四肢，鞋履不适用。只记这一瞬，单帧不能判断流向。水纹暗面 (264, 267) `#7D8AAA`<br><br>[中岛阳子](../characters/C001/) · PV12-C001 · `journey` · 坐姿斜正面。画右后仰，双手分置身侧，灰紫上衣下露出浅色腰片，裤腿在身前折叠。画右露一段脚踝与深色鞋，另一足被遮，不能补站姿。上衣明面 (549, 246) `#58575F`|
-|[![第 14 集](https://m.media-amazon.com/images/S/pv-target-images/ae28f46de26a87d8261d8c2b1ddf0296d1d05d7fd6279271f821116381822156._BR-6_AC_SX720_FMjpg_.jpg)
-【turn668131798view0】)](https://www.primevideo.com/-/zh_TW/detail/0MA4SZJMYA9Y9HUXZ04KL9W7XU)|[中岛阳子](../characters/C001/) · PV14-C001 · `journey` · 俯拍斜正面。画左闭眼微笑，手握肩带，布包长物沿画左肩后斜向腰侧。浅色腰片在结下呈放射状褶，桌边挡住小腿和双鞋。腰片亮褶 (262, 307) `#9A9987`<br><br>[乐俊](../characters/C003/) · PV14-C003 · `rat` · 鼠形左向斜面。画右仰头，双爪在颈下相合，橙色颈巾与浅色颊毛相接。笼顶挡住胸腹，尾巴向画右伸出，尾尖、后足不全。颊毛 (487, 167) `#DEC195`|
-|[![第 15 集](https://m.media-amazon.com/images/S/pv-target-images/6746640f89d0ff24add003b6d19fde0be417b8b11f6564f0b41ea592afa5e7e3._BR-6_AC_SX720_FMjpg_.jpg)
-【turn826930933view0】)](https://www.primevideo.com/-/zh_TW/detail/0MA4SZJMYA9Y9HUXZ04KL9W7XU)|[玉叶](../characters/C027/) · PV15-C027 · `hou15` · 左向侧面。画右，深紫发在耳后卷成环，金色翼状发饰旁有粉花，绿圆坠垂至颌侧。白立领有两枚金色花扣，浅青衣襟上可见粉色花纹。头饰近上缘，胸以下和鞋出画。浅青衣身 (550, 314) `#9DD1C5`|
+|[![第 12 集](https://m.media-amazon.com/images/S/pv-target-images/86ab3b637083297309384398f32088870451b7299cbb2c36e5485aad210369f5._BR-6_AC_SX720_FMjpg_.jpg)](https://www.primevideo.com/-/zh_TW/detail/0MA4SZJMYA9Y9HUXZ04KL9W7XU)|[冗祐](../characters/C068/) · PV12-C068 · `water12` · 水状外显。画左浅蓝灰色水状轮廓自地面向上旋起，细流连到阳子胸前，底部水面入画。未见可辨五官或四肢，鞋履不适用。只记这一瞬，单帧不能判断流向。水纹暗面 (264, 267) `#7D8AAA`<br><br>[中岛阳子](../characters/C001/) · PV12-C001 · `journey` · 坐姿斜正面。画右后仰，双手分置身侧，灰紫上衣下露出浅色腰片，裤腿在身前折叠。画右露一段脚踝与深色鞋，另一足被遮，不能补站姿。上衣明面 (549, 246) `#58575F`|
+|[![第 14 集](https://m.media-amazon.com/images/S/pv-target-images/ae28f46de26a87d8261d8c2b1ddf0296d1d05d7fd6279271f821116381822156._BR-6_AC_SX720_FMjpg_.jpg)](https://www.primevideo.com/-/zh_TW/detail/0MA4SZJMYA9Y9HUXZ04KL9W7XU)|[中岛阳子](../characters/C001/) · PV14-C001 · `journey` · 俯拍斜正面。画左闭眼微笑，手握肩带，布包长物沿画左肩后斜向腰侧。浅色腰片在结下呈放射状褶，桌边挡住小腿和双鞋。腰片亮褶 (262, 307) `#9A9987`<br><br>[乐俊](../characters/C003/) · PV14-C003 · `rat` · 鼠形左向斜面。画右仰头，双爪在颈下相合，橙色颈巾与浅色颊毛相接。笼顶挡住胸腹，尾巴向画右伸出，尾尖、后足不全。颊毛 (487, 167) `#DEC195`|
+|[![第 15 集](https://m.media-amazon.com/images/S/pv-target-images/6746640f89d0ff24add003b6d19fde0be417b8b11f6564f0b41ea592afa5e7e3._BR-6_AC_SX720_FMjpg_.jpg)](https://www.primevideo.com/-/zh_TW/detail/0MA4SZJMYA9Y9HUXZ04KL9W7XU)|[玉叶](../characters/C027/) · PV15-C027 · `hou15` · 左向侧面。画右，深紫发在耳后卷成环，金色翼状发饰旁有粉花，绿圆坠垂至颌侧。白立领有两枚金色花扣，浅青衣襟上可见粉色花纹。头饰近上缘，胸以下和鞋出画。浅青衣身 (550, 314) `#9DD1C5`|
 
 第 12 集画面只证明水状轮廓与阳子相连。结合[英文字幕转录](https://subtitlecat.com/subs/1691/The%20Twelve%20Kingdoms%20-%2012.html)中阳子呼名、冗祐回应与[分集叙述](https://en.wikipedia.org/wiki/List_of_Twelve_Kingdoms_episodes)定位人物。劝阳子受位的方向来自对白，未逐帧对时。第 14 集的俯拍不能补行旅装平视侧背。
 

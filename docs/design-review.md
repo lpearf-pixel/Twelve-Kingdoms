@@ -2,8 +2,7 @@
 
 ## 蓬山画左女仙
 
-[<img src="https://m.media-amazon.com/images/S/pv-target-images/6746640f89d0ff24add003b6d19fde0be417b8b11f6564f0b41ea592afa5e7e3._BR-6_AC_SX720_FMjpg_.jpg)
-【turn826930933view0】" width="320" alt="PV15 画左女仙"/>](https://www.primevideo.com/-/zh_TW/detail/0MA4SZJMYA9Y9HUXZ04KL9W7XU)
+[<img src="https://m.media-amazon.com/images/S/pv-target-images/6746640f89d0ff24add003b6d19fde0be417b8b11f6564f0b41ea592afa5e7e3._BR-6_AC_SX720_FMjpg_.jpg" width="320" alt="PV15 画左女仙"/>](https://www.primevideo.com/-/zh_TW/detail/0MA4SZJMYA9Y9HUXZ04KL9W7XU)
 
 PV15-L · [Prime Video 第 15 集](https://www.primevideo.com/-/zh_TW/detail/0MA4SZJMYA9Y9HUXZ04KL9W7XU)。画左棕发束成横环，蓝灰交领。与下方 R026 的发色和衣领相似，但只见一侧发环，未核对称呼和口型。暂不归入祯卫或其他女仙。画右的碧霞玄君单列 PV15-C027。
 

@@ -11,7 +11,7 @@
   ],
   "group": "庆国及庆国相关人物",
   "role": "芳国公主，后失去身份",
-  "focus": "公主装、恭国服役装和旅装分开，第35集包头与露发近景分查，第33集查脑后发环，第40集查持杯手势与肩衣",
+  "focus": "公主装、恭国服役装和旅装分开，第35集包头与露发近景分查，第33集查脑后发环，第40集查持杯手势与肩衣，第23集查颊侧卷发，第31集查头巾下卷发与袖口",
   "variants": [
     {
       "id": "princess",
@@ -769,6 +769,64 @@
         563
       ],
       "supplemental_view": false
+    },
+    {
+      "id": "FD23-C005",
+      "episode": 23,
+      "time": null,
+      "source": "https://bangumi.org/seasons/37904",
+      "image": "https://i.fod.fujitv.co.jp/img/program/5550/episode/5550110023_a2d0329557f7c75808a9e82a648195c7b.jpg?lt=Thu%2C+10+Aug+2023+09%3A25%3A02+GMT",
+      "sha256": "0506467796cdd7c6ace04e3c2758e036da3e6139a4929acfb245396b8787ddd7",
+      "view": "正面特写",
+      "variant": "shock23",
+      "notes": "正面特写。双眉内端上抬，眼睑张开，嘴唇分开露齿。画左一绺蓝灰卷发绕过颊侧垂到领前，两侧有手入画。头顶、肩下与鞋出画。仅补 DA23-C005。",
+      "status": "已验图，时间码待核",
+      "date": "2026-12-29",
+      "feet_visible": false,
+      "full_body": false,
+      "preview_sample": {
+        "part": "画右发束",
+        "xy": [
+          742,
+          205
+        ],
+        "hex": "#596677"
+      },
+      "provider": "FOD",
+      "size": [
+        1000,
+        563
+      ],
+      "supplemental_view": true
+    },
+    {
+      "id": "FD31-C005",
+      "episode": 31,
+      "time": null,
+      "source": "https://bangumi.org/seasons/37904",
+      "image": "https://i.fod.fujitv.co.jp/img/program/5550/episode/5550110031_a2d03c9c90d874c48db491e7e1adf6ccd.jpg?lt=Thu%2C+10+Aug+2023+09%3A25%3A03+GMT",
+      "sha256": "62339abf63cee2df779d8bae858540c01053d19ee2c34c1f9498e8830d6776e5",
+      "view": "斜正面",
+      "variant": "wrap31",
+      "notes": "斜正面。画右，浅粉头巾下露一绺蓝绿色卷发，发尾压在深绿袖上。粉色袖口外露出手背，另一侧被前景鼠爪遮住。腰以下与鞋不可辨。仅补 DA31-C005。",
+      "status": "已验图，时间码待核",
+      "date": "2026-12-29",
+      "feet_visible": false,
+      "full_body": false,
+      "preview_sample": {
+        "part": "袖身",
+        "xy": [
+          538,
+          477
+        ],
+        "hex": "#39433B"
+      },
+      "provider": "FOD",
+      "size": [
+        1000,
+        563
+      ],
+      "supplemental_view": true
     }
   ],
   "design_references": [

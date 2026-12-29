@@ -22,8 +22,7 @@
 
 ## [分集配图](../../docs/episode-images.md) · 平台外链，时间码待核
 
-[![Prime Video 第 12 集 · PV12-C068](https://m.media-amazon.com/images/S/pv-target-images/86ab3b637083297309384398f32088870451b7299cbb2c36e5485aad210369f5._BR-6_AC_SX720_FMjpg_.jpg)
-【turn227247131view0】)](https://www.primevideo.com/-/zh_TW/detail/0MA4SZJMYA9Y9HUXZ04KL9W7XU)
+[![Prime Video 第 12 集 · PV12-C068](https://m.media-amazon.com/images/S/pv-target-images/86ab3b637083297309384398f32088870451b7299cbb2c36e5485aad210369f5._BR-6_AC_SX720_FMjpg_.jpg)](https://www.primevideo.com/-/zh_TW/detail/0MA4SZJMYA9Y9HUXZ04KL9W7XU)
 
 Prime Video 第 12 集 · PV12-C068　水状外显。画左浅蓝灰色水状轮廓自地面向上旋起，细流连到阳子胸前，底部水面入画。未见可辨五官或四肢，鞋履不适用。只记这一瞬，单帧不能判断流向。 配图取色 水纹暗面 `#7D8AAA` [264, 267]
 
