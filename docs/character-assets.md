@@ -1,5 +1,7 @@
 # 人物模型资产总览
 
+[教室抬头与低头对照](episode-images.md#教室抬头与低头对照) · 阳子后跟仍被挡。另补[塙麟耳饰、泰麒背纹与阳子、景麒衣饰和形态](episode-images.md#其他分集的局部对照)。
+
 ## 校服袖口与行旅斜背及在位宫装
 
 三帧均为已有 Tubi 正片截图。坐姿、遮挡和远景保留原判。色样以原图左上为原点，取 5×5 像素各通道中位数，仅反映画面环境色。
@@ -429,7 +431,7 @@ Tubi 第 18 集 11:45，画左白汕子与画右蓉可低头，泰麒在前景�
 |---|---|
 |[![第 17 集](https://is1-ssl.mzstatic.com/image/thumb/Q3dpNC2kSZvbMBAdMrsQkw/340x261KF.TVALC02.webp?color=969085&style=l)](https://tv.apple.com/jp/episode/%E9%A2%A8%E3%81%AE%E6%B5%B7-%E8%BF%B7%E5%AE%AE%E3%81%AE%E5%B2%B8--%E4%B8%89%E7%AB%A0/umc.cmc.4anx44yz8pwp8nf2jbanzoq4o?showId=umc.cmc.2dietkwrdddpedk32ar757bd5)|[![第 18 集](https://is1-ssl.mzstatic.com/image/thumb/jninUW9UaKRoaRLxAgwcIA/340x261KF.TVALC02.webp?color=356B52&style=l)](https://tv.apple.com/jp/episode/%E9%A2%A8%E3%81%AE%E6%B5%B7-%E8%BF%B7%E5%AE%AE%E3%81%AE%E5%B2%B8--%E5%9B%9B%E7%AB%A0/umc.cmc.5khuhsnm2tvtc7fkvay8asqjp?showId=umc.cmc.2dietkwrdddpedk32ar757bd5)|
 
-[蓬山衣领与腰带](episode-images.md#蓬山衣领与腰带) · [六太在蓬莱的幼年人形](episode-images.md#六太在蓬莱的幼年人形) · [元州额链与翻领](episode-images.md#元州额链与翻领) · [更夜与天犬的回述配图](episode-images.md#更夜与天犬的回述配图) · [虎啸与夕晖同框](episode-images.md#虎啸与夕晖同框) · [祥琼的鬓发与披巾](episode-images.md#祥琼的鬓发与披巾) · [按阶段查找局部画面](episode-images.md#按阶段查找局部画面) · [教室内的鞋与发梢](episode-images.md#教室内的鞋与发梢) · [133 张独立分集配图，涉及 32 人、220 条人物标注（含 28 张补充视野的 45 条标注）](episode-images.md)。外链配图单列，不计作带时间码截图或三视图验收。
+[蓬山衣领与腰带](episode-images.md#蓬山衣领与腰带) · [六太在蓬莱的幼年人形](episode-images.md#六太在蓬莱的幼年人形) · [元州额链与翻领](episode-images.md#元州额链与翻领) · [更夜与天犬的回述配图](episode-images.md#更夜与天犬的回述配图) · [虎啸与夕晖同框](episode-images.md#虎啸与夕晖同框) · [祥琼的鬓发与披巾](episode-images.md#祥琼的鬓发与披巾) · [按阶段查找局部画面](episode-images.md#按阶段查找局部画面) · [教室内的鞋与发梢](episode-images.md#教室内的鞋与发梢) · [133 张独立分集配图，涉及 32 人、222 条人物标注（含 29 张补充视野的 47 条标注）](episode-images.md)。外链配图单列，不计作带时间码截图或三视图验收。
 
 [逐镜看图](stills.md) · [按人物筛选](../data/character-assets.csv) · [取色坐标](../data/character-colors.csv) · [画集查页](model-sheets.md)
 

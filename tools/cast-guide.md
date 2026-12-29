@@ -1,5 +1,7 @@
 # 人物档案库
 
+[教室抬头与低头对照](../docs/episode-images.md#教室抬头与低头对照) · 阳子后跟仍被挡。另补[塙麟耳饰、泰麒背纹与阳子、景麒衣饰和形态](../docs/episode-images.md#其他分集的局部对照)。
+
 [祥琼、乐俊与阳子的局部细节](../docs/episode-images.md#祥琼的卷发与袖口与乐俊的前爪和阳子的眼部反光) · 第 23、31、38 集同构图补注 4 条，未新增独立镜头。
 
 [达姐门前正面与阳子两种领口](../docs/episode-images.md#达姐门前正面与阳子两种领口) · 另补乐俊鼠形、尚隆甲胄与白汕子握发。6 张分集配图，均待核时间码。
@@ -96,7 +98,7 @@
 
 阳子与景麒用 `meikaku33` 分查宽檐笠与兜帽。高里要用 `snow21` 查 TV 雪庭配图，用 `snow_novel` 查[小说雪庭衣着](../docs/character-assets.md#高里要的雪庭衣着)。后者只返回文字依据，图像状态仍为 missing。清秀用 `face30` 查睁眼侧脸，阳子和远甫各用 `room32` 查同框。
 
-[白汕子露齿、泰麒雪庭、清秀侧脸与阳子远甫同框](../docs/episode-images.md#雪庭与室内同框) · [阳子与景麒赴明郭](../docs/episode-images.md#赴明郭) · [蓬山衣领与腰带](../docs/episode-images.md#蓬山衣领与腰带) · [六太在蓬莱的幼年人形](../docs/episode-images.md#六太在蓬莱的幼年人形) · [元州额链与翻领](../docs/episode-images.md#元州额链与翻领) · [更夜与天犬的回述配图](../docs/episode-images.md#更夜与天犬的回述配图) · [虎啸与夕晖同框](../docs/episode-images.md#虎啸与夕晖同框) · [祥琼的鬓发与披巾](../docs/episode-images.md#祥琼的鬓发与披巾) · [风之万里两版插画查页](../docs/character-assets.md#风之万里两版插画查页) · [按阶段查找局部画面](../docs/episode-images.md#按阶段查找局部画面) · [教室内的鞋与发梢](../docs/episode-images.md#教室内的鞋与发梢) · [133 张独立分集配图，涉及 32 人、220 条人物标注（含 28 张补充视野的 45 条标注）](../docs/episode-images.md)。外链配图单列，不计作带时间码截图或三视图验收。 个人 JSON 的可选字段 episode_images 记录来源、SHA256、局部取色和裁切。time 为 null。按阶段查询返回已归类的本地镜头、取色和同阶段已采纳的造型图。同阶段分集配图也会在 episode_images 中单列，未定阶段的配图只保留在完整档案。若仅有配图或已采纳造型，状态为 partial，frames 仍为空。配图的 preview_sample 不并入正片取色。
+[白汕子露齿、泰麒雪庭、清秀侧脸与阳子远甫同框](../docs/episode-images.md#雪庭与室内同框) · [阳子与景麒赴明郭](../docs/episode-images.md#赴明郭) · [蓬山衣领与腰带](../docs/episode-images.md#蓬山衣领与腰带) · [六太在蓬莱的幼年人形](../docs/episode-images.md#六太在蓬莱的幼年人形) · [元州额链与翻领](../docs/episode-images.md#元州额链与翻领) · [更夜与天犬的回述配图](../docs/episode-images.md#更夜与天犬的回述配图) · [虎啸与夕晖同框](../docs/episode-images.md#虎啸与夕晖同框) · [祥琼的鬓发与披巾](../docs/episode-images.md#祥琼的鬓发与披巾) · [风之万里两版插画查页](../docs/character-assets.md#风之万里两版插画查页) · [按阶段查找局部画面](../docs/episode-images.md#按阶段查找局部画面) · [教室内的鞋与发梢](../docs/episode-images.md#教室内的鞋与发梢) · [133 张独立分集配图，涉及 32 人、222 条人物标注（含 29 张补充视野的 47 条标注）](../docs/episode-images.md)。外链配图单列，不计作带时间码截图或三视图验收。 个人 JSON 的可选字段 episode_images 记录来源、SHA256、局部取色和裁切。time 为 null。按阶段查询返回已归类的本地镜头、取色和同阶段已采纳的造型图。同阶段分集配图也会在 episode_images 中单列，未定阶段的配图只保留在完整档案。若仅有配图或已采纳造型，状态为 partial，frames 仍为空。配图的 preview_sample 不并入正片取色。
 
 [阳子](../characters/C001/) · [景麒](C002/) · [乐俊](C003/) · [珠晶](C017/) · [供麒](C018/) · [泰麒](C021/) · [李斋](C023/)　｜　[名字与编号](index.json) · [关系数据](relations.json)
 

@@ -1,5 +1,25 @@
 # 分集彩色参考
 
+## 教室抬头与低头对照
+
+2026-12-29 · [U-NEXT 第 1 集](https://www.video.unext.jp/title/SID0002220)与 [Hulu 低头图](#教室内的鞋与发梢)对照。景麒抬头的姿势与[正片局部](../assets/stills/ep01/12-24.jpg)接近，但分集配图没有时间码。仅补教室视野。两人同属 `school`，逆光色样按返回的 700×393 PNG 左上角起算，取 5×5 像素各通道中位数。
+
+[![第 1 集教室](https://imgc.nxtv.jp/img/info/eps/00004/ED00004737.png?f=webp&p=W700&q=L)](https://www.video.unext.jp/title/SID0002220)
+
+- [中岛阳子](../characters/C001/) · UN01-C001 · 左向侧面。画右低头迈步，近侧手垂到裙褶旁。前脚白袜与黑鞋相接，后脚仅鞋尖露在讲台边，后跟被挡。仅补教室视野。校服裙褶暗面 (465, 239) `#161617`
+- [景麒](../characters/C002/) · UN01-C002 · 右向屈膝抬头。画左抬头，侧脸露在长发前方。前臂贴近屈膝处，白色袖缘下露出撑地的手。发梢落地，鞋被袍摆和头发遮住。仅补教室视野。背发暗面 (222, 220) `#6A675D`
+
+### 其他分集的局部对照
+
+[Hulu 日本分集页](https://www.hulu.jp/the-twelve-kingdoms/assets?ht=episode&so=ena) · 以下按相近构图补注原编号，均无时间码，不增加独立图或站姿计数。
+
+|配图|原编号与可辨细节|
+|---|---|
+|[![第 4 集](https://images.prod.hjholdings.tv/d3urerHm/uploads/migration/a62f4b6e-df77-479c-b8e3-4d7ed1df74b6.jpg?h=447&q=80&w=331)](https://www.hulu.jp/the-twelve-kingdoms/assets?ht=episode&so=ena)|[中岛阳子](../characters/C001/) · UN04-C001 · 散发盖过肩头，宽腰带上缘比下缘深，粉红上衣在腰带下展开。剑格靠画左，双手相叠。下摆和鞋出画，与灰紫束发行旅装分查。|
+|[![第 5 集](https://images.prod.hjholdings.tv/d3urerHm/uploads/migration/06c27c4a-bdb5-4c12-bb13-abeb82f81ca2.jpg?h=447&q=80&w=331)](https://www.hulu.jp/the-twelve-kingdoms/assets?ht=episode&so=ena)|[塙麟](../characters/C048/) · UN05-C048 · 画右耳廓露出，扇形坠饰下缘分瓣。画左垂饰仅露窄面，其余被发丝遮住，不能据此认定两耳款式不同。白色领缘在颈下相交，肩下及鞋出画。|
+|[![第 18 集](https://images.prod.hjholdings.tv/d3urerHm/uploads/migration/dc4cc2a9-3d1e-42d8-b0da-8b423f5e58b7.jpg?h=447&q=80&w=331)](https://www.hulu.jp/the-twelve-kingdoms/assets?ht=episode&so=ena)|[泰麒](../characters/C021/) · UN18-C021 · 右向回首，发梢压住背部圆纹的右上缘，圆纹内下方的短瓣仍可辨。两袖向外张开，画右指尖入画。腰下与鞋出画，仅核蓬山幼年。|
+|[![第 25 集](https://images.prod.hjholdings.tv/d3urerHm/uploads/migration/dd7fec11-b2b9-425b-a772-3d56bb1e57c2.jpg?h=447&q=80&w=331)](https://www.hulu.jp/the-twelve-kingdoms/assets?ht=episode&so=ena)|[中岛阳子](../characters/C001/) · UN25-C001 · 高冠前方有下垂细饰，红腰带下的白袖口贴近膝部。坐姿未见鞋，与初敕站姿分开。<br><br>[景麒](../characters/C002/) · UN25-C002 · 兽形近侧眼旁垂下数绺浅鬃，胸毛下端分尖。前腿延伸到画面底边，蹄在这幅配图中出画，后躯被右边缘裁切。|
+
 ## 祥琼的卷发与袖口与乐俊的前爪和阳子的眼部反光
 
 2026-12-29 核看 [FOD 分集目录](https://bangumi.org/seasons/37904)。三幅均按已有构图补注，时间码待核。按返回的 1000×563 PNG 从左上角起算，取 5×5 像素各通道中位数，仅记环境色。
