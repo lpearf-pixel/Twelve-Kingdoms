@@ -1527,5 +1527,27 @@
     "source": "尖端《华胥之幽梦》〈冬荣〉开篇 · 庭院至云海石阶（城邦试读，无印页）",
     "url": "https://www.cite.com.tw/book?id=61837",
     "evidence": "publisher_synopsis"
+  },
+  {
+    "subject": "C021",
+    "object": "C024",
+    "subject_name": "泰麒",
+    "object_name": "白汕子",
+    "relation": "派往文州查探骁宗安危",
+    "period": "小说《黄昏之岸》序章，凉亭遇袭前。泰麒听到伏击传言，尚未确认战况",
+    "source": "尖端《黄昏之岸 晓之天》序章 · 白圭宫凉亭与文州遣使（城邦试读）",
+    "url": "https://www.cite.com.tw/book?id=64024",
+    "evidence": "publisher_synopsis"
+  },
+  {
+    "subject": "C021",
+    "object": "C028",
+    "subject_name": "泰麒",
+    "object_name": "傲滥",
+    "relation": "派往文州查探骁宗安危",
+    "period": "小说《黄昏之岸》序章，凉亭遇袭前。泰麒听到伏击传言，尚未确认战况",
+    "source": "尖端《黄昏之岸 晓之天》序章 · 白圭宫凉亭与文州遣使（城邦试读）",
+    "url": "https://www.cite.com.tw/book?id=64024",
+    "evidence": "publisher_synopsis"
   }
 ]

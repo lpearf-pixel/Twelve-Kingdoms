@@ -8,7 +8,7 @@
   ],
   "group": "戴国与蓬山",
   "role": "泰麒的使令",
-  "focus": "兽身轮廓，降伏时的连续变形与最终犬形分查",
+  "focus": "兽身轮廓，降伏时的连续变形与最终犬形分查，小说另查文州受命",
   "variants": [
     {
       "id": "horai",
@@ -28,6 +28,12 @@
       "id": "submission",
       "title": "《风之海》降伏过程",
       "note": "二手文献线索，未核译本原页。降伏时的连续变形与最终犬形分查。",
+      "frame_ids": []
+    },
+    {
+      "id": "pavilion",
+      "title": "小说 · 白圭宫遇袭前后",
+      "note": "文州受命。仅正文，未核画面。",
       "frame_ids": []
     }
   ],
@@ -116,6 +122,17 @@
       "source": "待逐章复核 · 项目工作表",
       "url": "https://raw.githubusercontent.com/lpearf-pixel/Twelve-Kingdoms/main/data/characters.csv",
       "evidence": "provisional"
+    },
+    {
+      "subject": "C021",
+      "object": "C028",
+      "subject_name": "泰麒",
+      "object_name": "傲滥",
+      "relation": "派往文州查探骁宗安危",
+      "period": "小说《黄昏之岸》序章，凉亭遇袭前。泰麒听到伏击传言，尚未确认战况",
+      "source": "尖端《黄昏之岸 晓之天》序章 · 白圭宫凉亭与文州遣使（城邦试读）",
+      "url": "https://www.cite.com.tw/book?id=64024",
+      "evidence": "publisher_synopsis"
     }
   ],
   "candidate_episodes": [
@@ -184,6 +201,13 @@
       "url": "https://www.shinchosha.co.jp/12kokuki/campaign/character30th_result.html",
       "kind": "出版方名单 · 检索名与读音",
       "notes": "傲濫 ごうらん。仅据名单同项收录，假名去空格。"
+    },
+    {
+      "source": "尖端《黄昏之岸 晓之天》序章 · 白圭宫凉亭与文州遣使（城邦试读）",
+      "url": "https://www.cite.com.tw/book?id=64024",
+      "kind": "小说正文",
+      "notes": "与汕子同受泰麒派遣，目的是探明骁宗安危，必要时助战。本段没有交代傲滥的外形，不能把汕子回追的动作移给它。",
+      "variant": "pavilion"
     }
   ]
 }
