@@ -106,7 +106,12 @@
     "丕绪": "C104",
     "遂良": "C105",
     "小明": "C106",
-    "莲花": "C107"
+    "莲花": "C107",
+    "园糸": "C108",
+    "栗": "C109",
+    "琅灿": "C110",
+    "惠栋": "C111",
+    "乌衡": "C112"
   },
   "extra_colors": [],
   "aliases": {
@@ -2048,6 +2053,12 @@
         "小说 · 冬荣 · 戴宫冬日",
         "",
         "牵骑兽、着皮甲。仅正文，未核画面。"
+      ],
+      [
+        "silver",
+        "出版 · 白银之墟",
+        "",
+        "仅为查页线索，未核插画。"
       ]
     ],
     "岩赵": [
@@ -2064,6 +2075,46 @@
         "小说 · 屋顶至防波堤",
         "",
         "受命保护阳子。仅正文，不指认 TV 镜头。"
+      ]
+    ],
+    "园糸": [
+      [
+        "silver",
+        "出版 · 白银之墟",
+        "",
+        "仅为查页线索，未核插画。"
+      ]
+    ],
+    "栗": [
+      [
+        "silver",
+        "出版 · 白银之墟",
+        "",
+        "仅为查页线索，未核插画。"
+      ]
+    ],
+    "琅灿": [
+      [
+        "silver",
+        "出版 · 白银之墟",
+        "",
+        "仅为查页线索，未核插画。"
+      ]
+    ],
+    "惠栋": [
+      [
+        "silver",
+        "出版 · 白银之墟",
+        "",
+        "仅为查页线索，未核插画。"
+      ]
+    ],
+    "乌衡": [
+      [
+        "silver",
+        "出版 · 白银之墟",
+        "",
+        "仅为查页线索，未核插画。"
       ]
     ]
   },
@@ -4691,6 +4742,102 @@
       "4",
       "出版简介",
       "出版社以小松尚隆列名。他原为濑户内水军小松家的继承人，战败后失去一切，遇见六太后获选为雁王。简介没有交代他何时理解六太的身份。"
+    ],
+    [
+      "园糸",
+      "taiList162",
+      "出版目录",
+      "卷一39页，《青阳之曲》90页。展目列园糸、栗、泰麒。未见内页，不据列名判断站位、服色或知情范围。"
+    ],
+    [
+      "泰麒",
+      "taiList162",
+      "出版目录",
+      "卷一39页，《青阳之曲》90页。展目列园糸、栗、泰麒。未见内页，不据列名判断站位、服色或知情范围。"
+    ],
+    [
+      "园糸",
+      "taiNames",
+      "别名索引",
+      "園糸，读音 えんし。只作检索。"
+    ],
+    [
+      "栗",
+      "taiList162",
+      "出版目录",
+      "卷一39页，《青阳之曲》90页。展目列园糸、栗、泰麒。未见内页，不据列名判断站位、服色或知情范围。"
+    ],
+    [
+      "栗",
+      "taiNames",
+      "别名索引",
+      "栗，读音 りつ。只作检索。"
+    ],
+    [
+      "琅灿",
+      "taiList169",
+      "出版目录",
+      "卷二31、197页，《青阳之曲》95、97页。展目列阿选、琅灿、泰麒、项梁，第九章另单列琅灿。未见内页，不据列名判断站位、服色或知情范围。"
+    ],
+    [
+      "琅灿",
+      "taiNames",
+      "别名索引",
+      "琅燦，读音 ろうさん。只作检索。"
+    ],
+    [
+      "惠栋",
+      "taiList172",
+      "出版目录",
+      "卷二307页，《青阳之曲》98页。展目列泰麒、项梁、惠栋。未见内页，不据列名判断站位、服色或知情范围。"
+    ],
+    [
+      "惠栋",
+      "taiNames",
+      "别名索引",
+      "恵棟，读音 けいとう。只作检索。"
+    ],
+    [
+      "乌衡",
+      "taiList185",
+      "出版目录",
+      "卷四221页，《青阳之曲》107页。展目列阿选、乌衡。未见内页，不据列名判断站位、服色或知情范围。"
+    ],
+    [
+      "阿选",
+      "taiList185",
+      "出版目录",
+      "卷四221页，《青阳之曲》107页。展目列阿选、乌衡。未见内页，不据列名判断站位、服色或知情范围。"
+    ],
+    [
+      "乌衡",
+      "taiNames",
+      "别名索引",
+      "烏衡，读音 うこう。只作检索。"
+    ],
+    [
+      "园糸",
+      "taiRoad",
+      "小说正文",
+      "正文写女子牵着约三岁的孩子上坡，同行者配合孩子的步幅。女子随后抬头。此页未写姓名，人物对照另据书评和人名索引，不能认定第39页画的就是此刻。"
+    ],
+    [
+      "栗",
+      "taiRoad",
+      "小说正文",
+      "正文写女子牵着约三岁的孩子上坡，同行者配合孩子的步幅。女子随后抬头。此页未写姓名，人物对照另据书评和人名索引，不能认定第39页画的就是此刻。"
+    ],
+    [
+      "园糸",
+      "taiFire",
+      "小说正文",
+      "三年前逃离火场时怀抱刚出生的儿子，牵着幼女。与上坡时牵幼儿的动作分开。只知穿着当时身上的衣服，款式、颜色待核。"
+    ],
+    [
+      "园糸",
+      "taiReview",
+      "出版书评",
+      "书评将开篇的承州女子指为园糸。幼女在流浪途中去世，此时同行的是三岁的儿子。书评此段未写儿子的名字。"
     ]
   ],
   "publication_variants": {
@@ -5204,6 +5351,38 @@
     "moonRoofTW": [
       "尖端《月之影 影之海》上卷 · 屋顶至防波堤（城邦试读，无印页）",
       "https://www.cite.com.tw/book?id=44315"
+    ],
+    "taiList162": [
+      "姬路展目 162 · 《白银之墟》插画目录",
+      "https://yamadakawaraban.ninja-web.net/event2025_12himeji_Episode_Novel_TwelveKingdoms_Illustration.pdf#page=4"
+    ],
+    "taiNames": [
+      "《白银之墟》人名索引 · 二手资料",
+      "https://12db.main.jp/db/haku_name"
+    ],
+    "taiList169": [
+      "姬路展目 169、171 · 《白银之墟》插画目录",
+      "https://yamadakawaraban.ninja-web.net/event2025_12himeji_Episode_Novel_TwelveKingdoms_Illustration.pdf#page=4"
+    ],
+    "taiList172": [
+      "姬路展目 172 · 《白银之墟》插画目录",
+      "https://yamadakawaraban.ninja-web.net/event2025_12himeji_Episode_Novel_TwelveKingdoms_Illustration.pdf#page=4"
+    ],
+    "taiList185": [
+      "姬路展目 185 · 《白银之墟》插画目录",
+      "https://yamadakawaraban.ninja-web.net/event2025_12himeji_Episode_Novel_TwelveKingdoms_Illustration.pdf#page=4"
+    ],
+    "taiRoad": [
+      "新潮文库卷一第一章第12页",
+      "https://www.shinchosha.co.jp/images_v2/book/browsing/124062/124062_50269.jpg"
+    ],
+    "taiFire": [
+      "新潮文库卷一第一章第13页",
+      "https://www.shinchosha.co.jp/images_v2/book/browsing/124062/124062_50270.jpg"
+    ],
+    "taiReview": [
+      "新潮社刊北上次郎书评 · 卷一开篇",
+      "https://www.shinchosha.co.jp/book/124062/"
     ]
   },
   "publication_panels": {
@@ -5256,7 +5435,8 @@
       "H19": "child",
       "flowers65": "tai_before",
       "winterTW": "winter",
-      "twilightGardenTW": "pavilion"
+      "twilightGardenTW": "pavilion",
+      "taiList162": "return"
     },
     "砥尚": {
       "kasho185": "kasho185"
@@ -5394,7 +5574,8 @@
       "winterTW": "winter"
     },
     "阿选": {
-      "winterTW": "winter"
+      "winterTW": "winter",
+      "taiList185": "silver"
     },
     "岩赵": {
       "winterTW": "winter"
@@ -5407,6 +5588,25 @@
     },
     "重朔": {
       "moonRoofTW": "roof_port"
+    },
+    "园糸": {
+      "taiList162": "silver",
+      "taiRoad": "silver",
+      "taiFire": "silver",
+      "taiReview": "silver"
+    },
+    "栗": {
+      "taiList162": "silver",
+      "taiRoad": "silver"
+    },
+    "琅灿": {
+      "taiList169": "silver"
+    },
+    "惠栋": {
+      "taiList172": "silver"
+    },
+    "乌衡": {
+      "taiList185": "silver"
     }
   },
   "cast_namesakes": {

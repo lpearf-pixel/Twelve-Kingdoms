@@ -56,7 +56,7 @@
 
 [蓬山衣饰与转章对谈](character-assets.md#蓬山衣饰与转章对谈) · 泰麒背徽、蓉可披帛和阳子分期查询。第 20 集六太双臂交叠，已更正手势。
 
-[正片取色覆盖](character-assets.md#正片取色覆盖) · 32 名有截图的角色均有镜头色样。全库 107 人中尚有 75 人缺首张正片图，同装三视图另行核验。
+[正片取色覆盖](character-assets.md#正片取色覆盖) · 32 名有截图的角色均有镜头色样。全库 112 人中尚有 80 人缺首张正片图，同装三视图另行核验。
 
 [雁国官服与李斋升山装](character-assets.md#雁国官服与李斋升山装) · 帷湍、成笙和李斋首次有镜头色卡。第 28 集 18:13 的珠晶与供麒仅用于在位期，阳子第 6 集行旅装和第 39 集初敕分开取色。
 
@@ -96,7 +96,7 @@
 
 先按人物找图。每张图都可点击放大，集号链接打开 Tubi 正片，时间按该版播放器读到秒，采集与读数有短暂时差，复查可前后找约 2 秒。部分画面裁去控件，只保留人物所在区域。图片权利归原权利人。
 
-**107 个角色档案中，32 个已有截图，57 个有候选集待截图，18 个先查出版资料。** 同框图按角色分别标注，66 个 JPG 对应 108 条图中人物记录。截到局部也会展示，完整三视图须同套衣装、站姿、头脚入画且方向可辨。
+**112 个角色档案中，32 个已有截图，57 个有候选集待截图，23 个先查出版资料。** 同框图按角色分别标注，66 个 JPG 对应 108 条图中人物记录。截到局部也会展示，完整三视图须同套衣装、站姿、头脚入画且方向可辨。
 
 候选集来自[第 1–13 集](https://www.mau2.com/anime/juunikokuki/casts)、[14–26 集](https://www.mau2.com/anime/juunikokuki/casts?page=2)、[27–39 集](https://www.mau2.com/anime/juunikokuki/casts?page=3)及[40–45 集](https://www.mau2.com/anime/juunikokuki/casts?page=4)的配音记录。仅用于找镜头，可能包含回顾或画外音。未列名也不能据此断言没有出镜。当前名单覆盖原图册人物并扩展到部分配角，仍可增加。
 
@@ -700,7 +700,27 @@ BOOK2R-C003 · 鼠形仰望阳子，圆耳、眼周深浅毛色分界、口鼻�
 
 ## 戴国与蓬山
 
-[泰麒](#泰麒) · [骁宗](#骁宗) · [李斋](#李斋) · [白汕子](#白汕子) · [蓉可](#蓉可) · [祯卫](#祯卫) · [玉叶](#玉叶) · [傲滥](#傲滥) · [阿选](#阿选) · [醐孙](#醐孙) · [吕迫](#吕迫) · [岩赵](#岩赵) · [少春](#少春) · [飞燕](#飞燕) · [计都](#计都) · [项梁](#项梁) · [耶利](#耶利)
+[泰麒](#泰麒) · [骁宗](#骁宗) · [李斋](#李斋) · [白汕子](#白汕子) · [蓉可](#蓉可) · [祯卫](#祯卫) · [玉叶](#玉叶) · [傲滥](#傲滥) · [阿选](#阿选) · [醐孙](#醐孙) · [吕迫](#吕迫) · [岩赵](#岩赵) · [少春](#少春) · [飞燕](#飞燕) · [计都](#计都) · [项梁](#项梁) · [耶利](#耶利) · [园糸](#园糸) · [栗](#栗) · [琅灿](#琅灿) · [惠栋](#惠栋) · [乌衡](#乌衡)
+
+### 园糸
+
+[园糸 · C108](../characters/C108/) · [展目 162](https://yamadakawaraban.ninja-web.net/event2025_12himeji_Episode_Novel_TwelveKingdoms_Illustration.pdf#page=4)，卷一39页，画集90页。秋日上坡时牵手与抬头，逃难回忆另查。[仅查页，未验图](portraits.md#回戴篇插画查页)。
+
+### 栗
+
+[栗 · C109](../characters/C109/) · [展目 162](https://yamadakawaraban.ninja-web.net/event2025_12himeji_Episode_Novel_TwelveKingdoms_Illustration.pdf#page=4)，卷一39页，画集90页。上坡步态和与成人牵手的高度。[仅查页，未验图](portraits.md#回戴篇插画查页)。
+
+### 琅灿
+
+[琅灿 · C110](../characters/C110/) · [展目 169、171](https://yamadakawaraban.ninja-web.net/event2025_12himeji_Episode_Novel_TwelveKingdoms_Illustration.pdf#page=4)，卷二31、197页，画集95、97页。先查第九章单列图，再与第七章比对。[仅查页，未验图](portraits.md#回戴篇插画查页)。
+
+### 惠栋
+
+[惠栋 · C111](../characters/C111/) · [展目 172](https://yamadakawaraban.ninja-web.net/event2025_12himeji_Episode_Novel_TwelveKingdoms_Illustration.pdf#page=4)，卷二307页，画集98页。与项梁分辨，核发冠与服装。[仅查页，未验图](portraits.md#回戴篇插画查页)。
+
+### 乌衡
+
+[乌衡 · C112](../characters/C112/) · [展目 185](https://yamadakawaraban.ninja-web.net/event2025_12himeji_Episode_Novel_TwelveKingdoms_Illustration.pdf#page=4)，卷四221页，画集107页。与阿选分辨，核衣层和足部。[仅查页，未验图](portraits.md#回戴篇插画查页)。
 
 ### 项梁
 

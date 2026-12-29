@@ -1,0 +1,44 @@
+{
+  "schema": 1,
+  "id": "C110",
+  "name": "琅灿",
+  "aliases": [
+    "琅燦",
+    "ろうさん"
+  ],
+  "group": "戴国与蓬山",
+  "role": "《白银之墟》人物，插画目录列名",
+  "focus": "先查第九章单列图，再与第七章比对",
+  "variants": [
+    {
+      "id": "silver",
+      "title": "出版 · 白银之墟",
+      "note": "仅为查页线索，未核插画。",
+      "frame_ids": []
+    }
+  ],
+  "frames": [],
+  "colors": [],
+  "publications": [],
+  "relations": [],
+  "candidate_episodes": [],
+  "artbook_pages": "卷二31、197页，《青阳之曲》95、97页，仅目录",
+  "turnaround": "未核齐",
+  "missing": "可辨认出版图及同装全身正侧背",
+  "production_ready": false,
+  "knowledge_notes": [
+    {
+      "source": "姬路展目 169、171 · 《白银之墟》插画目录",
+      "url": "https://yamadakawaraban.ninja-web.net/event2025_12himeji_Episode_Novel_TwelveKingdoms_Illustration.pdf#page=4",
+      "kind": "出版目录",
+      "notes": "卷二31、197页，《青阳之曲》95、97页。展目列阿选、琅灿、泰麒、项梁，第九章另单列琅灿。未见内页，不据列名判断站位、服色或知情范围。",
+      "variant": "silver"
+    },
+    {
+      "source": "《白银之墟》人名索引 · 二手资料",
+      "url": "https://12db.main.jp/db/haku_name",
+      "kind": "别名索引",
+      "notes": "琅燦，读音 ろうさん。只作检索。"
+    }
+  ]
+}

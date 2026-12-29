@@ -1,0 +1,45 @@
+{
+  "schema": 1,
+  "id": "C111",
+  "name": "惠栋",
+  "aliases": [
+    "恵棟",
+    "惠棟",
+    "けいとう"
+  ],
+  "group": "戴国与蓬山",
+  "role": "《白银之墟》人物，插画目录列名",
+  "focus": "与项梁分辨，核发冠与服装",
+  "variants": [
+    {
+      "id": "silver",
+      "title": "出版 · 白银之墟",
+      "note": "仅为查页线索，未核插画。",
+      "frame_ids": []
+    }
+  ],
+  "frames": [],
+  "colors": [],
+  "publications": [],
+  "relations": [],
+  "candidate_episodes": [],
+  "artbook_pages": "卷二307页，《青阳之曲》98页，仅目录",
+  "turnaround": "未核齐",
+  "missing": "可辨认出版图及同装全身正侧背",
+  "production_ready": false,
+  "knowledge_notes": [
+    {
+      "source": "姬路展目 172 · 《白银之墟》插画目录",
+      "url": "https://yamadakawaraban.ninja-web.net/event2025_12himeji_Episode_Novel_TwelveKingdoms_Illustration.pdf#page=4",
+      "kind": "出版目录",
+      "notes": "卷二307页，《青阳之曲》98页。展目列泰麒、项梁、惠栋。未见内页，不据列名判断站位、服色或知情范围。",
+      "variant": "silver"
+    },
+    {
+      "source": "《白银之墟》人名索引 · 二手资料",
+      "url": "https://12db.main.jp/db/haku_name",
+      "kind": "别名索引",
+      "notes": "恵棟，读音 けいとう。只作检索。"
+    }
+  ]
+}

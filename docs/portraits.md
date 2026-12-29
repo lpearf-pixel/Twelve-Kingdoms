@@ -398,7 +398,7 @@ BOOK2R-C003 · 鼠形仰望阳子，圆耳、眼周深浅毛色分界、口鼻�
 
 [蓬山衣饰与转章对谈](character-assets.md#蓬山衣饰与转章对谈) · 泰麒背徽、蓉可披帛和阳子分期查询。第 20 集六太双臂交叠，已更正手势。
 
-[正片取色覆盖](character-assets.md#正片取色覆盖) · 32 名有截图的角色均有镜头色样。全库 107 人中尚有 75 人缺首张正片图，同装三视图另行核验。
+[正片取色覆盖](character-assets.md#正片取色覆盖) · 32 名有截图的角色均有镜头色样。全库 112 人中尚有 80 人缺首张正片图，同装三视图另行核验。
 
 [雁国官服与李斋升山装](character-assets.md#雁国官服与李斋升山装) · 帷湍、成笙和李斋首次有镜头色卡。第 28 集 18:13 的珠晶与供麒仅用于在位期，阳子第 6 集行旅装和第 39 集初敕分开取色。
 
@@ -624,6 +624,20 @@ U-NEXT · 2026-12-26 · 第 2 集补展开翼与校服侧坐。第 10 集和 AT1
 [![舒荣所在的下卷群像](https://www.shinchosha.co.jp/12kokuki/img/common/book/124053/pc_book.png)](https://www.shinchosha.co.jp/book/124053/)
 
 **BOOK2L-C063** · [姬路展目 17](https://yamadakawaraban.ninja-web.net/event2025_12himeji_Episode_Novel_TwelveKingdoms_Illustration.pdf#page=1) · 展目 17 列阳子、景麒、舒荣。封面下方可见横卧人物的黑发、浅色衣层与红带，题字遮挡，鞋履不可辨。仅作出版群像参考，不能提取独立站姿或 TV 配色。
+
+## 回戴篇插画查页
+
+[姬路展目第 4 页](https://yamadakawaraban.ninja-web.net/event2025_12himeji_Episode_Novel_TwelveKingdoms_Illustration.pdf#page=4)列出以下姓名。画集指《青阳之曲》。尚未看到这五页插画，角色朝向、裁脚、衣色及相互位置均待核。泰麒只在回戴阶段关联第 162 项。
+
+|人物|展号|新潮文库与画集|展目列名|
+|---|---|---|---|
+|[园糸](../characters/C108/)|162|卷一39页，画集90页|园糸、栗、泰麒|
+|[栗](../characters/C109/)|162|卷一39页，画集90页|园糸、栗、泰麒|
+|[琅灿](../characters/C110/)|169、171|卷二31、197页，画集95、97页|阿选、琅灿、泰麒、项梁，第九章另单列琅灿|
+|[惠栋](../characters/C111/)|172|卷二307页，画集98页|泰麒、项梁、惠栋|
+|[乌衡](../characters/C112/)|185|卷四221页，画集107页|阿选、乌衡|
+
+**园糸牵的是谁**　[卷一第 12 页](https://www.shinchosha.co.jp/images_v2/book/browsing/124062/124062_50269.jpg)写秋日上坡，女子牵着约三岁的孩子。[第 13 页](https://www.shinchosha.co.jp/images_v2/book/browsing/124062/124062_50270.jpg)转入三年前的火灾，她怀抱新生儿，牵的是女儿。[北上次郎书评](https://www.shinchosha.co.jp/book/124062/)说明女子是园糸，女儿已在途中去世。[人名索引](https://12db.main.jp/db/haku_name)将儿子记为栗。这两页正文没有直接点名，不据此指认第 39 页的具体动作或同行男子。
 
 ## 白银四卷封面
 

@@ -7,12 +7,18 @@
   ],
   "group": "戴国与蓬山",
   "role": "戴国将领",
-  "focus": "军装，优先查出版资料，小说〈冬荣〉另查牵骑兽、着皮甲",
+  "focus": "军装，优先查出版资料，小说〈冬荣〉另查牵骑兽、着皮甲，另查白银卷四221页",
   "variants": [
     {
       "id": "winter",
       "title": "小说 · 冬荣 · 戴宫冬日",
       "note": "牵骑兽、着皮甲。仅正文，未核画面。",
+      "frame_ids": []
+    },
+    {
+      "id": "silver",
+      "title": "出版 · 白银之墟",
+      "note": "仅为查页线索，未核插画。",
       "frame_ids": []
     }
   ],
@@ -54,7 +60,7 @@
     }
   ],
   "candidate_episodes": [],
-  "artbook_pages": "白银卷4封面（青阳之曲 34），白银卷二31、卷三267页（展目169、179，仅目录）",
+  "artbook_pages": "白银卷4封面（青阳之曲 34），白银卷二31、卷三267页（展目169、179，仅目录），白银卷四221页（展目185，仅目录）",
   "turnaround": "未核齐",
   "missing": "含鞋全身与军装侧背，动画出场待核",
   "production_ready": false,
@@ -65,6 +71,13 @@
       "kind": "小说正文",
       "notes": "与岩赵同属庭院中穿皮甲、牵骑兽的一行。此处不指定坐骑姓名，也不以此认定卷封服色。",
       "variant": "winter"
+    },
+    {
+      "source": "姬路展目 185 · 《白银之墟》插画目录",
+      "url": "https://yamadakawaraban.ninja-web.net/event2025_12himeji_Episode_Novel_TwelveKingdoms_Illustration.pdf#page=4",
+      "kind": "出版目录",
+      "notes": "卷四221页，《青阳之曲》107页。展目列阿选、乌衡。未见内页，不据列名判断站位、服色或知情范围。",
+      "variant": "silver"
     }
   ]
 }
