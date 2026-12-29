@@ -4,7 +4,7 @@
 
 阳子早期旅途遇到的人物　｜　其他国家与使令　｜　检索名 達姐
 
-**0 张电视画面**　包头巾、深紫领与全身旅装。画集查页 旧版月之影上169。待补 首张带时间码正片图、全身及鞋履。
+**0 张电视画面**　包头巾、深紫领与全身旅装，第3集门前肩线与腰带。画集查页 旧版月之影上169。待补 首张带时间码正片图、全身及鞋履。
 
 暂无电视截图。候选集号仅作检索线索。
 
@@ -23,5 +23,9 @@
 [![Tubi 第 3 集 · EP03-C057](https://canvas-lb.tubitv.com/opts/1lNfjQEtj5s20A==/4c4e1934-73b0-41ad-846b-09beab57ea7a/CIAFEOgCOgUxLjEuOQ==)](https://tubitv.com/tv-shows/556867/s01-e03-shadow-of-the-moon-sea-of-the-shadow-pt-3)
 
 Tubi 第 3 集 · EP03-C057　近正面，脚部出画。左前，紫粉包头巾、深紫领、土黄外衣，肩头被杉本手臂遮挡。 配图取色 头巾 `#966678` [311, 57]
+
+[![Prime Video 第 3 集 · PV03-C057](https://m.media-amazon.com/images/S/pv-target-images/02d34b5371e15af01ddf0258091b1852477c68fe510b38cb91f6ec3eb1b5f259._BR-6_AC_SX720_FMjpg_.jpg)](https://www.primevideo.com/detail/0MA4SZJMYA9Y9HUXZ04KL9W7XU?tr=im)
+
+Prime Video 第 3 集 · PV03-C057　正面微仰视。门前皱眉微张口。紫红头巾下露一绺额发，深紫交领斜过土黄衣身，两肩外缘与灰紫袖相接。深色腰带下缘及双脚出画。 配图取色 外衣前幅 `#89674C` [445, 308]
 
 候选集号　3 4

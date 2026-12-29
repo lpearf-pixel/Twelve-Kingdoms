@@ -14,8 +14,20 @@
   ],
   "group": "庆国及庆国相关人物",
   "role": "景王，蓬莱出身",
-  "focus": "校服、行旅装、朝服分开，教室迈步核双鞋遮挡，第41集查行旅腰结，第1集回望查校服领结，第7集查行旅斜襟，第10集查发束，第25集查冠侧与耳饰，第2集查渡海校服后领，第35集查笠檐与垂布，画集花间持剑另查，第39集骑乘甲装查护腕与肩甲，第12集查行旅坐姿裤腿，第14集查行旅肩带和腰片褶，第1集树荫下校服裙腰，第8集行旅立领与发带",
+  "focus": "校服、行旅装、朝服分开，教室迈步核双鞋遮挡，第41集查行旅腰结，第1集回望查校服领结，第7集查行旅斜襟，第10集查发束，第25集查冠侧与耳饰，第2集查渡海校服后领，第35集查笠檐与垂布，画集花间持剑另查，第39集骑乘甲装查护腕与肩甲，第12集查行旅坐姿裤腿，第14集查行旅肩带和腰片褶，第1集树荫下校服裙腰，第8集行旅立领与发带，第9集散发与开领，第22集闭眼笑与黄边外衣",
   "variants": [
+    {
+      "id": "loose09",
+      "title": "第9集 · 散发开领",
+      "note": "与束发灰立领分查，未见腰下，不能据此拼接行旅全身。",
+      "frame_ids": []
+    },
+    {
+      "id": "smile22",
+      "title": "第22集 · 黄边外衣",
+      "note": "仅核肩部叠领和表情，冠服与初敕朝服另查。",
+      "frame_ids": []
+    },
     {
       "id": "school",
       "title": "蓬莱 · 学生",
@@ -3017,6 +3029,64 @@
           360
         ],
         "hex": "#5D575B"
+      },
+      "provider": "Prime Video",
+      "size": [
+        720,
+        405
+      ],
+      "supplemental_view": false
+    },
+    {
+      "id": "PV09-C001",
+      "episode": 9,
+      "time": null,
+      "source": "https://www.primevideo.com/detail/0MA4SZJMYA9Y9HUXZ04KL9W7XU?tr=im",
+      "image": "https://m.media-amazon.com/images/S/pv-target-images/141828a136ed5fd7f9a16ab9098c0636f91fb460810e384eb365220b3c5c5edc._BR-6_AC_SX720_FMjpg_.jpg",
+      "sha256": "4f0fd061af1ecedd62086f12fb8c42edabbebdc78323873a1e8d35158bc6174c",
+      "view": "正面",
+      "variant": "loose09",
+      "notes": "正面。红发散落两肩，耳侧发尾向外卷。眼睑半垂，双手各握浅蓝布的一端，深灰衣领向两边敞开，露出锁骨。胸下与鞋出画。",
+      "status": "已验图，时间码待核",
+      "date": "2026-12-29",
+      "feet_visible": false,
+      "full_body": false,
+      "preview_sample": {
+        "part": "浅蓝布亮面",
+        "xy": [
+          303,
+          360
+        ],
+        "hex": "#BDCED3"
+      },
+      "provider": "Prime Video",
+      "size": [
+        720,
+        405
+      ],
+      "supplemental_view": false
+    },
+    {
+      "id": "PV22-C001",
+      "episode": 22,
+      "time": null,
+      "source": "https://www.primevideo.com/detail/0MA4SZJMYA9Y9HUXZ04KL9W7XU?tr=im",
+      "image": "https://m.media-amazon.com/images/S/pv-target-images/69bfefe12422bf523cd364d4972029470f97305b7e6bcdee97606b4034a3c811._BR-6_AC_SX720_FMjpg_.jpg",
+      "sha256": "aa844247f943750893e2f591e3c69c848745087a11ae1e25c045c0f69447c465",
+      "view": "右向斜正面",
+      "variant": "smile22",
+      "notes": "右向斜正面。高束红发，闭眼张口笑。蓝灰立领外叠宽黄边，外衣灰紫，两肩各见一只手，手的主人未入画。发顶、胸下与鞋出画。",
+      "status": "已验图，时间码待核",
+      "date": "2026-12-29",
+      "feet_visible": false,
+      "full_body": false,
+      "preview_sample": {
+        "part": "外衣黄边",
+        "xy": [
+          393,
+          359
+        ],
+        "hex": "#B3A05B"
       },
       "provider": "Prime Video",
       "size": [

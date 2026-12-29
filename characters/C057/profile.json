@@ -7,7 +7,7 @@
   ],
   "group": "其他国家与使令",
   "role": "阳子早期旅途遇到的人物",
-  "focus": "包头巾、深紫领与全身旅装",
+  "focus": "包头巾、深紫领与全身旅装，第3集门前肩线与腰带",
   "variants": [
     {
       "id": "home03",
@@ -74,6 +74,35 @@
         ],
         "hex": "#966678"
       }
+    },
+    {
+      "id": "PV03-C057",
+      "episode": 3,
+      "time": null,
+      "source": "https://www.primevideo.com/detail/0MA4SZJMYA9Y9HUXZ04KL9W7XU?tr=im",
+      "image": "https://m.media-amazon.com/images/S/pv-target-images/02d34b5371e15af01ddf0258091b1852477c68fe510b38cb91f6ec3eb1b5f259._BR-6_AC_SX720_FMjpg_.jpg",
+      "sha256": "dd7e53b5761c46c4b32d5b5304732dc06a870ca61c120f8a1a3a997a17521cd8",
+      "view": "正面微仰视",
+      "variant": "home03",
+      "notes": "正面微仰视。门前皱眉微张口。紫红头巾下露一绺额发，深紫交领斜过土黄衣身，两肩外缘与灰紫袖相接。深色腰带下缘及双脚出画。",
+      "status": "已验图，时间码待核",
+      "date": "2026-12-29",
+      "feet_visible": false,
+      "full_body": false,
+      "preview_sample": {
+        "part": "外衣前幅",
+        "xy": [
+          445,
+          308
+        ],
+        "hex": "#89674C"
+      },
+      "provider": "Prime Video",
+      "size": [
+        720,
+        405
+      ],
+      "supplemental_view": false
     }
   ]
 }

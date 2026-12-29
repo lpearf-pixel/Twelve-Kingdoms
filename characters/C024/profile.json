@@ -8,7 +8,7 @@
   ],
   "group": "戴国与蓬山",
   "role": "泰麒的女怪",
-  "focus": "白发、露齿表情、兽身、四足与尾部，颈部、后肢与尾部分查，第16集查四爪与尾尖，第18集查前腿斑纹，第15集查守卵手势",
+  "focus": "白发、露齿表情、兽身、四足与尾部，颈部、后肢与尾部分查，第16集查四爪与尾尖，第18集查前腿斑纹，第15集查守卵手势，第19集握发与眉眼",
   "variants": [
     {
       "id": "egg",
@@ -478,6 +478,35 @@
         563
       ],
       "supplemental_view": true
+    },
+    {
+      "id": "PV19-C024",
+      "episode": 19,
+      "time": null,
+      "source": "https://www.primevideo.com/detail/0MA4SZJMYA9Y9HUXZ04KL9W7XU?tr=im",
+      "image": "https://m.media-amazon.com/images/S/pv-target-images/cc608eade22b1e12c0fc8d03617b483015e6c8c2f6a9e8daac2a86214a556e92._BR-6_AC_SX720_FMjpg_.jpg",
+      "sha256": "849a3acbc593b1a9456b24c78d74a1bea3be60050287d715bbc898cbb45c246a",
+      "view": "正面",
+      "variant": "child",
+      "notes": "正面。白发从额中向两侧分开，眉心抬起，双唇微分。手在胸前握住一绺长发，肩颈有青色光带。胸下与四足出画，无法辨认兽身。",
+      "status": "已验图，时间码待核",
+      "date": "2026-12-29",
+      "feet_visible": false,
+      "full_body": false,
+      "preview_sample": {
+        "part": "额侧白发暗面",
+        "xy": [
+          278,
+          119
+        ],
+        "hex": "#747474"
+      },
+      "provider": "Prime Video",
+      "size": [
+        720,
+        405
+      ],
+      "supplemental_view": false
     }
   ],
   "knowledge_notes": [

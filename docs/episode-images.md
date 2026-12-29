@@ -1,5 +1,20 @@
 # 分集彩色参考
 
+## 达姐门前正面与阳子两种领口
+
+2026-12-29 核看 [Prime Video 分集页](https://www.primevideo.com/detail/0MA4SZJMYA9Y9HUXZ04KL9W7XU?tr=im)。六张平台配图均未见足部，时间码待核。按返回的 720×405 PNG 从左上角起算，取 5×5 像素各通道中位数。仅记录画面环境色。
+
+|分集配图|分人标注与环境色|
+|---|---|
+|[![第 3 集](https://m.media-amazon.com/images/S/pv-target-images/02d34b5371e15af01ddf0258091b1852477c68fe510b38cb91f6ec3eb1b5f259._BR-6_AC_SX720_FMjpg_.jpg)](https://www.primevideo.com/detail/0MA4SZJMYA9Y9HUXZ04KL9W7XU?tr=im)|[达姐](../characters/C057/) · PV03-C057 · home03 · 正面微仰视。门前皱眉微张口。紫红头巾下露一绺额发，深紫交领斜过土黄衣身，两肩外缘与灰紫袖相接。深色腰带下缘及双脚出画。外衣前幅 (445, 308) #89674C|
+|[![第 6 集](https://m.media-amazon.com/images/S/pv-target-images/bb0a463246546e0caed9024165d43a56b934929ef1dfa18afa09b4f4b7f2e8f5._BR-6_AC_SX720_FMjpg_.jpg)](https://www.primevideo.com/detail/0MA4SZJMYA9Y9HUXZ04KL9W7XU?tr=im)|[乐俊](../characters/C003/) · PV06-C003 · rat · 鼠形偏正面。口鼻略朝画左，耳内浅粉，眉上有短纹，左右胡须弯向下方。浅色颈毛延至胸前，画右面颊与胸口落在阴影里。下腹与足出画。胸毛亮部 (393, 345) #D4C3B3|
+|[![第 9 集](https://m.media-amazon.com/images/S/pv-target-images/141828a136ed5fd7f9a16ab9098c0636f91fb460810e384eb365220b3c5c5edc._BR-6_AC_SX720_FMjpg_.jpg)](https://www.primevideo.com/detail/0MA4SZJMYA9Y9HUXZ04KL9W7XU?tr=im)|[中岛阳子](../characters/C001/) · PV09-C001 · loose09 · 正面。红发散落两肩，耳侧发尾向外卷。眼睑半垂，双手各握浅蓝布的一端，深灰衣领向两边敞开，露出锁骨。胸下与鞋出画。浅蓝布亮面 (303, 360) #BDCED3|
+|[![第 11 集](https://m.media-amazon.com/images/S/pv-target-images/81ec40f55397aa277b10f347dfa0e318a5e5cbbb9f908e384feded76942879ee._BR-6_AC_SX720_FMjpg_.jpg)](https://www.primevideo.com/detail/0MA4SZJMYA9Y9HUXZ04KL9W7XU?tr=im)|[尚隆](../characters/C030/) · PV11-C030 · armor11 · 微仰斜正面。红绳束黑发，闭眼张口笑。蓝灰交领露出白色内襟，两肩黑甲分片，金色胸片上沿镶红边。腰下及鞋出画，后景人物未标。胸甲金色面 (370, 309) #A19563|
+|[![第 19 集](https://m.media-amazon.com/images/S/pv-target-images/cc608eade22b1e12c0fc8d03617b483015e6c8c2f6a9e8daac2a86214a556e92._BR-6_AC_SX720_FMjpg_.jpg)](https://www.primevideo.com/detail/0MA4SZJMYA9Y9HUXZ04KL9W7XU?tr=im)|[白汕子](../characters/C024/) · PV19-C024 · child · 正面。白发从额中向两侧分开，眉心抬起，双唇微分。手在胸前握住一绺长发，肩颈有青色光带。胸下与四足出画，无法辨认兽身。额侧白发暗面 (278, 119) #747474|
+|[![第 22 集](https://m.media-amazon.com/images/S/pv-target-images/69bfefe12422bf523cd364d4972029470f97305b7e6bcdee97606b4034a3c811._BR-6_AC_SX720_FMjpg_.jpg)](https://www.primevideo.com/detail/0MA4SZJMYA9Y9HUXZ04KL9W7XU?tr=im)|[中岛阳子](../characters/C001/) · PV22-C001 · smile22 · 右向斜正面。高束红发，闭眼张口笑。蓝灰立领外叠宽黄边，外衣灰紫，两肩各见一只手，手的主人未入画。发顶、胸下与鞋出画。外衣黄边 (393, 359) #B3A05B|
+
+达姐的 EP03-C057 有手臂挡肩，PV03-C057 可对照两肩的拼接。阳子第 9 集散发开领与束发立领分查，第 22 集的黄边不足以认定为初敕朝服。第 19 集只记白汕子，傲滥仍缺兽身。
+
 ## 树荫下的校服与梨耀身前的铃
 
 2026-12-29 核看 [Prime Video 分集页](https://www.primevideo.com/detail/0MA4SZJMYA9Y9HUXZ04KL9W7XU?tr=im)。四张配图均未见鞋，时间码待核。取色按返回的 720×405 PNG，左上角为原点，取 5×5 像素各通道中位数。阴影和暮光保留，仅作画面环境色。

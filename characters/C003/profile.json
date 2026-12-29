@@ -7,7 +7,7 @@
   ],
   "group": "庆国及庆国相关人物",
   "role": "巧国出身的半兽，阳子的旅伴",
-  "focus": "鼠形查背负方式与尾端，人形另查含鞋站姿，第41集查颈巾结，第10集查颊毛与前爪，第22集查颈巾双尾，第22集分查托鸟与伸爪，第14集查鼠形合爪和颈巾",
+  "focus": "鼠形查背负方式与尾端，人形另查含鞋站姿，第41集查颈巾结，第10集查颊毛与前爪，第22集查颈巾双尾，第22集分查托鸟与伸爪，第14集查鼠形合爪和颈巾，第6集室内耳廓与胸毛",
   "variants": [
     {
       "id": "rat",
@@ -758,6 +758,35 @@
           167
         ],
         "hex": "#DEC195"
+      },
+      "provider": "Prime Video",
+      "size": [
+        720,
+        405
+      ],
+      "supplemental_view": false
+    },
+    {
+      "id": "PV06-C003",
+      "episode": 6,
+      "time": null,
+      "source": "https://www.primevideo.com/detail/0MA4SZJMYA9Y9HUXZ04KL9W7XU?tr=im",
+      "image": "https://m.media-amazon.com/images/S/pv-target-images/bb0a463246546e0caed9024165d43a56b934929ef1dfa18afa09b4f4b7f2e8f5._BR-6_AC_SX720_FMjpg_.jpg",
+      "sha256": "90fe510a4124445e6c5b26a1553ce48d4fd5e3d88538a519afdffeb48368a83a",
+      "view": "鼠形偏正面",
+      "variant": "rat",
+      "notes": "鼠形偏正面。口鼻略朝画左，耳内浅粉，眉上有短纹，左右胡须弯向下方。浅色颈毛延至胸前，画右面颊与胸口落在阴影里。下腹与足出画。",
+      "status": "已验图，时间码待核",
+      "date": "2026-12-29",
+      "feet_visible": false,
+      "full_body": false,
+      "preview_sample": {
+        "part": "胸毛亮部",
+        "xy": [
+          393,
+          345
+        ],
+        "hex": "#D4C3B3"
       },
       "provider": "Prime Video",
       "size": [

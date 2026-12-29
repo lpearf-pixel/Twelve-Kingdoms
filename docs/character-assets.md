@@ -1,5 +1,7 @@
 # 人物模型资产总览
 
+[达姐门前正面与阳子两种领口](episode-images.md#达姐门前正面与阳子两种领口) · 另补乐俊鼠形、尚隆甲胄与白汕子握发。6 张分集配图，均待核时间码。
+
 [树荫下的校服与梨耀身前的铃](episode-images.md#树荫下的校服与梨耀身前的铃) · 另见阳子行旅立领、幼年泰麒闭眼咬牙。4 张平台外链，6 条分人标注，未新增带时间码截图。
 
 [冗祐的水状轮廓与玉叶的侧面](episode-images.md#冗祐的水状轮廓与玉叶的侧面) · 两人首张分集配图，另补阳子行旅坐姿、肩带与乐俊合爪。三张图均无时间码。
@@ -407,7 +409,7 @@ Tubi 第 18 集 11:45，画左白汕子与画右蓉可低头，泰麒在前景�
 |---|---|
 |[![第 17 集](https://is1-ssl.mzstatic.com/image/thumb/Q3dpNC2kSZvbMBAdMrsQkw/340x261KF.TVALC02.webp?color=969085&style=l)](https://tv.apple.com/jp/episode/%E9%A2%A8%E3%81%AE%E6%B5%B7-%E8%BF%B7%E5%AE%AE%E3%81%AE%E5%B2%B8--%E4%B8%89%E7%AB%A0/umc.cmc.4anx44yz8pwp8nf2jbanzoq4o?showId=umc.cmc.2dietkwrdddpedk32ar757bd5)|[![第 18 集](https://is1-ssl.mzstatic.com/image/thumb/jninUW9UaKRoaRLxAgwcIA/340x261KF.TVALC02.webp?color=356B52&style=l)](https://tv.apple.com/jp/episode/%E9%A2%A8%E3%81%AE%E6%B5%B7-%E8%BF%B7%E5%AE%AE%E3%81%AE%E5%B2%B8--%E5%9B%9B%E7%AB%A0/umc.cmc.5khuhsnm2tvtc7fkvay8asqjp?showId=umc.cmc.2dietkwrdddpedk32ar757bd5)|
 
-[蓬山衣领与腰带](episode-images.md#蓬山衣领与腰带) · [六太在蓬莱的幼年人形](episode-images.md#六太在蓬莱的幼年人形) · [元州额链与翻领](episode-images.md#元州额链与翻领) · [更夜与天犬的回述配图](episode-images.md#更夜与天犬的回述配图) · [虎啸与夕晖同框](episode-images.md#虎啸与夕晖同框) · [祥琼的鬓发与披巾](episode-images.md#祥琼的鬓发与披巾) · [按阶段查找局部画面](episode-images.md#按阶段查找局部画面) · [教室内的鞋与发梢](episode-images.md#教室内的鞋与发梢) · [127 张独立分集配图，涉及 32 人、210 条人物标注（含 25 张补充视野的 41 条标注）](episode-images.md)。外链配图单列，不计作带时间码截图或三视图验收。
+[蓬山衣领与腰带](episode-images.md#蓬山衣领与腰带) · [六太在蓬莱的幼年人形](episode-images.md#六太在蓬莱的幼年人形) · [元州额链与翻领](episode-images.md#元州额链与翻领) · [更夜与天犬的回述配图](episode-images.md#更夜与天犬的回述配图) · [虎啸与夕晖同框](episode-images.md#虎啸与夕晖同框) · [祥琼的鬓发与披巾](episode-images.md#祥琼的鬓发与披巾) · [按阶段查找局部画面](episode-images.md#按阶段查找局部画面) · [教室内的鞋与发梢](episode-images.md#教室内的鞋与发梢) · [133 张独立分集配图，涉及 32 人、216 条人物标注（含 25 张补充视野的 41 条标注）](episode-images.md)。外链配图单列，不计作带时间码截图或三视图验收。
 
 [逐镜看图](stills.md) · [按人物筛选](../data/character-assets.csv) · [取色坐标](../data/character-colors.csv) · [画集查页](model-sheets.md)
 
@@ -622,7 +624,7 @@ Tubi 第 18 集 11:45，画左白汕子与画右蓉可低头，泰麒在前景�
 |[**芥瑚**](stills.md#芥瑚)<br>[第 2 集配图](../characters/C051/)，待截图|兽形与面部<br>[第2集展开翼和前臂](episode-images.md#渡海与雁国同行)，仍缺翼端与足部|40 · [出版兽形](portraits.md#三幅出版插画)<br>待补首张可辨认正片图|
 |[**重朔**](../characters/C098/)<br>待截图|头面、四肢与整体轮廓<br>第 1 集仅为整页线索|[原案40](portraits.md#重朔与同页妖魔)<br>待补首张可辨正片图与全身正侧背|
 |[**骠骑**](stills.md#骠骑)<br>待截图|头部和兽身轮廓<br>优先查第 1、2、29 集|40 · [出版兽形](portraits.md#三幅出版插画)<br>待补首张可辨认正片图|
-|[**达姐**](stills.md#达姐)<br>[第 3 集配图](../characters/C057/)，待截图|包头巾、深紫领与全身旅装<br>优先查第 3、4 集|旧版月之影上169<br>待补首张可辨认正片图|
+|[**达姐**](stills.md#达姐)<br>[第 3 集配图](../characters/C057/)，待截图|包头巾、深紫领与全身旅装，门前正面见 PV03-C057<br>优先查第 3、4 集|旧版月之影上169<br>待补首张可辨认正片图|
 |[**佳花**](stills.md#佳花)<br>待截图|芳国王宫，查第 23 集|人物位置待核|
 |[**廉麟**](stills.md#廉麟)<br>待截图 · [初版待核](design-review.md#初版封面位置待核)|人形、兽形与发饰|原案 99a 全身与背面、99b 表情（仅目录）<br>第 15 集待核|
 |[**卖糖玉叶**](stills.md#卖糖玉叶)<br>[R065 待核](../characters/C065/#待核图片)|发饰、衣袖与糖艺道具<br>第 3、5、7、8、27、28 集|59（AG21a，姬路208），母女共四态，未验图|

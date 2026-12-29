@@ -15,8 +15,14 @@
   ],
   "group": "雁国",
   "role": "延王，小松尚隆",
-  "focus": "雁国往事追含鞋侧身与正背全身，第10集宽翻领和蓬莱时期分查，第41集同行装另查",
+  "focus": "雁国往事追含鞋侧身与正背全身，第10集宽翻领和蓬莱时期分查，第41集同行装另查，第11集蓬莱甲片与扣带",
   "variants": [
+    {
+      "id": "armor11",
+      "title": "第11集 · 蓬莱甲胄",
+      "note": "甲胄与雁国时期长袍分查。",
+      "frame_ids": []
+    },
     {
       "id": "early",
       "title": "雁国往事",
@@ -593,6 +599,35 @@
       "size": [
         1000,
         563
+      ],
+      "supplemental_view": false
+    },
+    {
+      "id": "PV11-C030",
+      "episode": 11,
+      "time": null,
+      "source": "https://www.primevideo.com/detail/0MA4SZJMYA9Y9HUXZ04KL9W7XU?tr=im",
+      "image": "https://m.media-amazon.com/images/S/pv-target-images/81ec40f55397aa277b10f347dfa0e318a5e5cbbb9f908e384feded76942879ee._BR-6_AC_SX720_FMjpg_.jpg",
+      "sha256": "c7fae4ef8f8650f0b839b91c5951aa47ddb9dac64255054684e167727fae665c",
+      "view": "微仰斜正面",
+      "variant": "armor11",
+      "notes": "微仰斜正面。红绳束黑发，闭眼张口笑。蓝灰交领露出白色内襟，两肩黑甲分片，金色胸片上沿镶红边。腰下及鞋出画，后景人物未标。",
+      "status": "已验图，时间码待核",
+      "date": "2026-12-29",
+      "feet_visible": false,
+      "full_body": false,
+      "preview_sample": {
+        "part": "胸甲金色面",
+        "xy": [
+          370,
+          309
+        ],
+        "hex": "#A19563"
+      },
+      "provider": "Prime Video",
+      "size": [
+        720,
+        405
       ],
       "supplemental_view": false
     }
