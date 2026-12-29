@@ -86,7 +86,7 @@
 
 第 6 集 · 阳子行旅装与鼠形乐俊。侧面局部，腿脚未入画。
 
-[白汕子露齿、泰麒雪庭、清秀侧脸与阳子远甫同框](episode-images.md#雪庭与室内同框) · [阳子与景麒赴明郭](episode-images.md#赴明郭) · [蓬山衣领与腰带](episode-images.md#蓬山衣领与腰带) · [六太在蓬莱的幼年人形](episode-images.md#六太在蓬莱的幼年人形) · [元州额链与翻领](episode-images.md#元州额链与翻领) · [更夜与天犬的回述配图](episode-images.md#更夜与天犬的回述配图) · [虎啸与夕晖同框](episode-images.md#虎啸与夕晖同框) · [祥琼的鬓发与披巾](episode-images.md#祥琼的鬓发与披巾) · [风之万里两版插画查页](character-assets.md#风之万里两版插画查页) · [按阶段查找局部画面](episode-images.md#按阶段查找局部画面) · [教室内的鞋与发梢](episode-images.md#教室内的鞋与发梢) · [133 张独立分集配图，涉及 32 人、222 条人物标注（含 29 张补充视野的 47 条标注）](episode-images.md)。外链配图单列，不计作带时间码截图或三视图验收。
+[白汕子露齿、泰麒雪庭、清秀侧脸与阳子远甫同框](episode-images.md#雪庭与室内同框) · [阳子与景麒赴明郭](episode-images.md#赴明郭) · [蓬山衣领与腰带](episode-images.md#蓬山衣领与腰带) · [六太在蓬莱的幼年人形](episode-images.md#六太在蓬莱的幼年人形) · [元州额链与翻领](episode-images.md#元州额链与翻领) · [更夜与天犬的回述配图](episode-images.md#更夜与天犬的回述配图) · [虎啸与夕晖同框](episode-images.md#虎啸与夕晖同框) · [祥琼的鬓发与披巾](episode-images.md#祥琼的鬓发与披巾) · [风之万里两版插画查页](character-assets.md#风之万里两版插画查页) · [按阶段查找局部画面](episode-images.md#按阶段查找局部画面) · [教室内的鞋与发梢](episode-images.md#教室内的鞋与发梢) · [135 张独立分集配图，涉及 32 人、225 条人物标注（含 29 张补充视野的 47 条标注）](episode-images.md)。外链配图单列，不计作带时间码截图或三视图验收。
 
 [人物模型资产总览](character-assets.md) · [实测取色](../data/character-colors.csv)
 
@@ -123,6 +123,10 @@
 [女官玉叶 · C094](../characters/C094/) · [第 22、24 集](https://www.mau2.com/anime/juunikokuki/casts?page=2)与[第 33、39 集](https://www.mau2.com/anime/juunikokuki/casts?page=3)署名寺内よりえ。[角色条目](https://renote.net/articles/9630/page/2)将其列为阳子即位初期的侍奉者。待查金波宫同框与称呼，尚无正片截图。[R094 待核](design-review.md#女官玉叶待核)。
 
 ### 中岛阳子
+
+[AB36a-C001 · ABEMA 分集配图](episode-images.md#阳子与浅野的室内近景) · 时间码待核。近正面。画右高束红发，额发分绺，两侧长发落在肩后。目光偏左，双唇微开。浅灰绿高领外叠深色交领和灰紫外衣。发顶与胸下出画，左前景人物未归档。
+
+[AB36b-C001 · ABEMA 分集配图](episode-images.md#阳子与浅野的室内近景) · 时间码待核。左前景斜背局部。朝画右，只露红色发束、耳廓和颈侧。肩旁剑柄斜向右上，末端有金色圆环与红穗。头顶、衣背及鞋均不可见。
 
 [UN01-C001 · 教室逆光](episode-images.md#教室抬头与低头对照) · 左向侧面。画右低头迈步，近侧手垂到裙褶旁。前脚白袜与黑鞋相接，后脚仅鞋尖露在讲台边，后跟被挡。仅补教室视野。时间码待核。
 
@@ -1227,6 +1231,8 @@ DVD020-C036 · DVD 封绘，出版色。动画设定画集 20 页，姬路展目
 |[![杉本优香 斜背上身](../assets/stills/ep01/19-02.jpg)](../assets/stills/ep01/19-02.jpg)|[第 1 集](https://tubitv.com/tv-shows/556865/s01-e01-shadow-of-the-moon-sea-of-the-shadow-pt-1) **19:02** · TV01-05<br>**斜背上身**<br>左侧齐颈短发，水手服后领有白线。后领白线在画右沿肩折向上，发尾露出后颈，腰以下出画。|
 
 ### 浅野郁也
+
+[AB36b-C039 · ABEMA 分集配图](episode-images.md#阳子与浅野的室内近景) · 时间码待核。近正面。右侧望向阳子，眉心抬起，张口露齿。深色发束压在青绿额带上，灰色内领外交叠蓝灰衣缘。前景剑穗靠近颊侧，头顶与胸下出画。
 
 [FD28-C039 · 第 28 集分集配图](episode-images.md#蓬山衣饰与明郭骑乘甲装) · 近正面。青灰额带在画右鬓角上方露出较亮的折面。眉心上抬，嘴角微扬，两颊有短斜线。围巾在下巴下叠成数道弧褶。头顶与胸以下裁切，鞋出画。仅补 DA28-C039。时间码待核。
 

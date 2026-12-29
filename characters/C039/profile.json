@@ -5,7 +5,7 @@
   "aliases": [],
   "group": "蓬莱",
   "role": "阳子的同学",
-  "focus": "校服和旅装，第28集查额带折面与围巾弧褶",
+  "focus": "校服和旅装，第28集查额带折面与围巾弧褶，第36集查室内额带与交领",
   "variants": [
     {
       "id": "ep01_rain",
@@ -14,6 +14,12 @@
       "frame_ids": [
         "TV01-04"
       ]
+    },
+    {
+      "id": "indoor36",
+      "title": "第36集 · 室内青绿额带",
+      "note": "浅野与阳子同框，衣领交叠。第28集围巾另查，不能由同框推断浅野已知其王位。",
+      "frame_ids": []
     },
     {
       "id": "headband",
@@ -208,6 +214,35 @@
         563
       ],
       "supplemental_view": true
+    },
+    {
+      "id": "AB36b-C039",
+      "episode": 36,
+      "time": null,
+      "source": "https://abema.tv/channels/oldtime-anime/slots/Ea9dbkfBWdAkp7",
+      "image": "https://image.p-c2-x.abema-tv.com/image/programs/142-2_s1_p36/thumb003.png?height=146&quality=75&version=1627619096&width=256",
+      "sha256": "883eac394c8b90964bfdcb1a6a6ffe60bed2fd8c39e245da6c3302c3b1cc5fb5",
+      "view": "近正面",
+      "variant": "indoor36",
+      "notes": "近正面。右侧望向阳子，眉心抬起，张口露齿。深色发束压在青绿额带上，灰色内领外交叠蓝灰衣缘。前景剑穗靠近颊侧，头顶与胸下出画。",
+      "status": "已验图，时间码待核",
+      "date": "2026-12-29",
+      "feet_visible": false,
+      "full_body": false,
+      "preview_sample": {
+        "part": "额带",
+        "xy": [
+          130,
+          14
+        ],
+        "hex": "#89AB9D"
+      },
+      "provider": "ABEMA",
+      "size": [
+        189,
+        146
+      ],
+      "supplemental_view": false
     }
   ],
   "design_references": [

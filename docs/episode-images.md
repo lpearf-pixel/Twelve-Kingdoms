@@ -1,5 +1,14 @@
 # 分集彩色参考
 
+## 阳子与浅野的室内近景
+
+[ABEMA 第 36–37 集节目页](https://abema.tv/channels/oldtime-anime/slots/Ea9dbkfBWdAkp7)的两幅配图均来自第 36 集资源目录 `142-2_s1_p36`。按文件顺序区分 a（thumb002）与 b（thumb003），不据此排列剧情先后。2026-12-29 核看，时间码待核。下列坐标以实际返回的 189×146 PNG 左上角为原点，取 5×5 像素各通道中位数，仅作配图环境色。
+
+|配图|分人记录 · `indoor36`|
+|---|---|
+|[![AB36a](https://image.p-c2-x.abema-tv.com/image/programs/142-2_s1_p36/thumb002.png?height=146&quality=75&version=1627619096&width=256)](https://abema.tv/channels/oldtime-anime/slots/Ea9dbkfBWdAkp7)|[中岛阳子](../characters/C001/) · AB36a-C001 · 近正面。画右高束红发，额发分绺，两侧长发落在肩后。目光偏左，双唇微开。浅灰绿高领外叠深色交领和灰紫外衣。发顶与胸下出画，左前景人物未归档。 高领 (117, 101) `#9DAB9E`|
+|[![AB36b](https://image.p-c2-x.abema-tv.com/image/programs/142-2_s1_p36/thumb003.png?height=146&quality=75&version=1627619096&width=256)](https://abema.tv/channels/oldtime-anime/slots/Ea9dbkfBWdAkp7)|[中岛阳子](../characters/C001/) · AB36b-C001 · 左前景斜背局部。朝画右，只露红色发束、耳廓和颈侧。肩旁剑柄斜向右上，末端有金色圆环与红穗。头顶、衣背及鞋均不可见。 发束 (13, 43) `#A84959`<br>[浅野郁也](../characters/C039/) · AB36b-C039 · 近正面。右侧望向阳子，眉心抬起，张口露齿。深色发束压在青绿额带上，灰色内领外交叠蓝灰衣缘。前景剑穗靠近颊侧，头顶与胸下出画。 额带 (130, 14) `#89AB9D`|
+
 ## 行旅腰结与雪中发束
 
 [Hulu 日本分集页](https://www.hulu.jp/the-twelve-kingdoms/assets?ht=episode&so=ena) · 2026-12-29 核看。沿用四条 U-NEXT 编号，以下只描述 Hulu 可见范围，时间码待核。取色坐标仍对应原配图。铃在第 23 集与第 26 集均低束发，领口只露局部，不能合并为同装。

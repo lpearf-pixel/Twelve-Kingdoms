@@ -120,8 +120,12 @@ seen = set()
 for key, ep, cid, view, phase, digest, part, x, y, rgb, feet, body, supplement in read('episode-images'):
     _, who, _, _, notes, source, image, status, date = external[key]
     prefix = key[:2]
-    assert prefix in ('EP', 'DA', 'UN', 'AT', 'HU', 'BC', 'FD', 'PV')
-    assert key == f'{prefix}{int(ep):02}-{cid}' and ids[who] == cid and key not in seen
+    assert prefix in ('EP', 'DA', 'UN', 'AT', 'HU', 'BC', 'FD', 'PV', 'AB')
+    # ABEMA lists several different thumbnails per episode.
+    stem = f'{prefix}{int(ep):02}'
+    if prefix == 'AB':
+        stem += {'thumb002.png': 'a', 'thumb003.png': 'b'}[image.split('?')[0].split('/')[-1]]
+    assert key == f'{stem}-{cid}' and ids[who] == cid and key not in seen
     assert not phase or phase in {v[0] for v in data['variants'][who]}
     seen.add(key)
     sample = dict(part=part, xy=[int(x), int(y)], hex=rgb) if rgb else None
@@ -150,6 +154,9 @@ for key, ep, cid, view, phase, digest, part, x, y, rgb, feet, body, supplement i
             supplemental_view=(supplement == '1'))
     elif prefix == 'HU':
         previews[cid][-1].update(provider='Hulu 日本', size=[331,186],
+            supplemental_view=(supplement == '1'))
+    elif prefix == 'AB':
+        previews[cid][-1].update(provider='ABEMA', size=[189,146],
             supplemental_view=(supplement == '1'))
     elif prefix == 'AT':
         previews[cid][-1].update(provider='Apple TV 日本', size=[340,261],

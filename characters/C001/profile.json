@@ -14,7 +14,7 @@
   ],
   "group": "庆国及庆国相关人物",
   "role": "景王，蓬莱出身",
-  "focus": "校服、行旅装、朝服分开，教室迈步核双鞋遮挡，第41集查行旅腰结，第1集回望查校服领结，第7集查行旅斜襟，第10集查发束、腰结与翻袖，第25集查冠侧与耳饰，第2集查渡海校服后领，第35集查笠檐与垂布，画集花间持剑另查，第39集骑乘甲装查护腕与肩甲，第12集查行旅坐姿裤腿，第14集查行旅肩带和腰片褶，第1集树荫下校服裙腰，第8集行旅立领与发带，第9集散发与开领，第22集闭眼笑与黄边外衣，第40集冠服白袖亮褶与褶影分查，第38集查眼部反光，不据此定瞳色，第1集桌前校服袖与第6集行旅斜背上衣分查，第4集散发腰带与第25集冠下垂饰分查",
+  "focus": "校服、行旅装、朝服分开，教室迈步核双鞋遮挡，第41集查行旅腰结，第1集回望查校服领结，第7集查行旅斜襟，第10集查发束、腰结与翻袖，第25集查冠侧与耳饰，第2集查渡海校服后领，第35集查笠檐与垂布，第36集查室内高领与剑环，画集花间持剑另查，第39集骑乘甲装查护腕与肩甲，第12集查行旅坐姿裤腿，第14集查行旅肩带和腰片褶，第1集树荫下校服裙腰，第8集行旅立领与发带，第9集散发与开领，第22集闭眼笑与黄边外衣，第40集冠服白袖亮褶与褶影分查，第38集查眼部反光，不据此定瞳色，第1集桌前校服袖与第6集行旅斜背上衣分查，第4集散发腰带与第25集冠下垂饰分查",
   "variants": [
     {
       "id": "loose09",
@@ -255,6 +255,12 @@
       "id": "pair29",
       "title": "第29集 · 与远甫同框的束发侧脸",
       "note": "DA29-C001 · 可查额带与耳侧碎发，衣身出画。",
+      "frame_ids": []
+    },
+    {
+      "id": "indoor36",
+      "title": "第36集 · 室内浅色高领与束发",
+      "note": "AB36a 见深色交领，AB36b 只见头部与剑柄。后者不能补出前者的衣背，与武装和初敕分查。",
       "frame_ids": []
     },
     {
@@ -3233,6 +3239,64 @@
         393
       ],
       "supplemental_view": true
+    },
+    {
+      "id": "AB36a-C001",
+      "episode": 36,
+      "time": null,
+      "source": "https://abema.tv/channels/oldtime-anime/slots/Ea9dbkfBWdAkp7",
+      "image": "https://image.p-c2-x.abema-tv.com/image/programs/142-2_s1_p36/thumb002.png?height=146&quality=75&version=1627619096&width=256",
+      "sha256": "52da65eb5131986ec743f0dd6b418d9e210a6540e643d992e7083a7d75f10c76",
+      "view": "近正面",
+      "variant": "indoor36",
+      "notes": "近正面。画右高束红发，额发分绺，两侧长发落在肩后。目光偏左，双唇微开。浅灰绿高领外叠深色交领和灰紫外衣。发顶与胸下出画，左前景人物未归档。",
+      "status": "已验图，时间码待核",
+      "date": "2026-12-29",
+      "feet_visible": false,
+      "full_body": false,
+      "preview_sample": {
+        "part": "高领",
+        "xy": [
+          117,
+          101
+        ],
+        "hex": "#9DAB9E"
+      },
+      "provider": "ABEMA",
+      "size": [
+        189,
+        146
+      ],
+      "supplemental_view": false
+    },
+    {
+      "id": "AB36b-C001",
+      "episode": 36,
+      "time": null,
+      "source": "https://abema.tv/channels/oldtime-anime/slots/Ea9dbkfBWdAkp7",
+      "image": "https://image.p-c2-x.abema-tv.com/image/programs/142-2_s1_p36/thumb003.png?height=146&quality=75&version=1627619096&width=256",
+      "sha256": "883eac394c8b90964bfdcb1a6a6ffe60bed2fd8c39e245da6c3302c3b1cc5fb5",
+      "view": "左前景斜背局部",
+      "variant": "indoor36",
+      "notes": "左前景斜背局部。朝画右，只露红色发束、耳廓和颈侧。肩旁剑柄斜向右上，末端有金色圆环与红穗。头顶、衣背及鞋均不可见。",
+      "status": "已验图，时间码待核",
+      "date": "2026-12-29",
+      "feet_visible": false,
+      "full_body": false,
+      "preview_sample": {
+        "part": "发束",
+        "xy": [
+          13,
+          43
+        ],
+        "hex": "#A84959"
+      },
+      "provider": "ABEMA",
+      "size": [
+        189,
+        146
+      ],
+      "supplemental_view": false
     }
   ],
   "design_references": [
