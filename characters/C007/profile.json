@@ -133,6 +133,17 @@
       "source": "新潮文库《风之万里 黎明之空》下 · 第16页",
       "url": "https://www.shinchosha.co.jp/images_v2/book/browsing/124057/124057_2437.jpg",
       "evidence": "novel_text"
+    },
+    {
+      "subject": "C007",
+      "object": "C001",
+      "subject_name": "远甫",
+      "object_name": "中岛阳子",
+      "relation": "确认止水征收七成，并说明北韦为三成",
+      "period": "小说下卷第十章，书房问答续段。未确认升纮乘车",
+      "source": "尖端《风之万里 黎明之空》下卷第十章第1节 · 城邦内文试阅（P20 标记前）",
+      "url": "https://www.cite.com.tw/book?id=55752",
+      "evidence": "publisher_synopsis"
     }
   ],
   "candidate_episodes": [
@@ -270,6 +281,13 @@
       "url": "https://www.shinchosha.co.jp/images_v2/book/browsing/124057/124057_2437.jpg",
       "kind": "小说正文",
       "notes": "远甫先问血迹，再问阳子是否去了止水。页末阳子仍在追问，不能把远甫的反问记作确认税率。",
+      "variant": "shisui10"
+    },
+    {
+      "source": "尖端《风之万里 黎明之空》下卷第十章第1节 · 城邦内文试阅（P20 标记前）",
+      "url": "https://www.cite.com.tw/book?id=55752",
+      "kind": "小说正文",
+      "notes": "书房对话续段中，远甫肯定了止水七成的说法，又举出北韦三成作对照。他追问阳子凭什么认定升纮涉案，没有确认车中人的身份。",
       "variant": "shisui10"
     }
   ]

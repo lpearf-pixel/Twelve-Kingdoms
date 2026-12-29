@@ -96,6 +96,12 @@
       "title": "出版 · DVD 十二国记的世界 · 月之影 影之海篇",
       "note": "仅封绘，出版色。左上浅色长发，脸朝前，肩部被前景人物挡住。仅头部可辨，未见鞋履。",
       "frame_ids": []
+    },
+    {
+      "id": "shisui10",
+      "title": "小说 · 第十章止水消息",
+      "note": "阳子指定的收信人。此处没有景麒出场、听取报告或答复的描写。",
+      "frame_ids": []
     }
   ],
   "frames": [
@@ -439,8 +445,8 @@
       "object": "C002",
       "subject_name": "班渠",
       "object_name": "景麒",
-      "relation": "使令",
-      "period": "庆国",
+      "relation": "待核 · 使令归属",
+      "period": "庆国，传话任务本身不能证明从属关系",
       "source": "待逐章复核 · 项目工作表",
       "url": "https://raw.githubusercontent.com/lpearf-pixel/Twelve-Kingdoms/main/data/characters.csv",
       "evidence": "provisional"
@@ -1076,6 +1082,13 @@
       "url": "https://www.shinchosha.co.jp/12kokuki/campaign/character30th_result.html",
       "kind": "出版方名单 · 检索名与读音",
       "notes": "景麒 けいき。仅据名单同项收录，假名去空格。"
+    },
+    {
+      "source": "尖端《风之万里 黎明之空》下卷第十章第1节 · 城邦内文试阅 P20",
+      "url": "https://www.cite.com.tw/book?id=55752",
+      "kind": "小说正文",
+      "notes": "阳子要班渠转告景麒。这里只能确定传话对象，不能把阳子发出指示的时刻当作景麒得知消息的时刻。",
+      "variant": "shisui10"
     }
   ]
 }

@@ -72,7 +72,7 @@
 
 [泰麒、白汕子、蓉可同框与青年更夜侧面](docs/character-assets.md#俯首同框与青年更夜的领层) · 两张已有截图补六处取色。
 
-[兰玉为何猜是升纮](docs/portraits.md#止水消息传到里家) · 《风之万里》下卷第十章，四人档案可用 `--variant shisui10` 单查。
+[从兰玉的推测到班渠受命](docs/portraits.md#止水消息传到里家) · 《风之万里》下卷第十章，六人档案可用 `--variant shisui10` 单查。
 
 [六太在衣笠山的动作](docs/portraits.md#衣笠山的六太) · 小说第 13–15 页与第 11 集动画分查。[第 43 集侧脸](docs/design-review.md#第-43-集侧脸待核)尚未归人。
 

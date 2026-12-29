@@ -38,11 +38,13 @@
 
 **出版 · DVD 十二国记的世界 · 月之影 影之海篇** `dvd021`　仅封绘，出版色。左上浅色长发，脸朝前，肩部被前景人物挡住。仅头部可辨，未见鞋履。　暂无已归类镜头
 
+**小说 · 第十章止水消息** `shisui10`　阳子指定的收信人。此处没有景麒出场、听取报告或答复的描写。　暂无已归类镜头
+
 ## 人物关系与发生时点
 
 - [景麒](../C002/) → [中岛阳子](../C001/)　选定并立誓效忠 · 蓬莱初遇　[月之影 影之海](https://www.shinchosha.co.jp/12kokuki/series/2.html)
 
-- [班渠](../C050/) → [景麒](../C002/)　使令 · 庆国　[待逐章复核 · 项目工作表](https://raw.githubusercontent.com/lpearf-pixel/Twelve-Kingdoms/main/data/characters.csv)
+- [班渠](../C050/) → [景麒](../C002/)　待核 · 使令归属 · 庆国，传话任务本身不能证明从属关系　[待逐章复核 · 项目工作表](https://raw.githubusercontent.com/lpearf-pixel/Twelve-Kingdoms/main/data/characters.csv)
 
 - [芥瑚](../C051/) → [景麒](../C002/)　女怪 · 庆国　[待逐章复核 · 项目工作表](https://raw.githubusercontent.com/lpearf-pixel/Twelve-Kingdoms/main/data/characters.csv)
 
@@ -63,6 +65,8 @@
 **同行范围** · [TV 第33集 · Hulu 日本分集简介](https://www.hulu.jp/watch/60740282)　简介确认随阳子赴明郭，未说明他此时是否听到铃所闻的传言。
 
 **出版方名单 · 检索名与读音** · [新潮社 · 十二国记30周年角色投票名单](https://www.shinchosha.co.jp/12kokuki/campaign/character30th_result.html)　景麒 けいき。仅据名单同项收录，假名去空格。
+
+**小说正文** · [尖端《风之万里 黎明之空》下卷第十章第1节 · 城邦内文试阅 P20](https://www.cite.com.tw/book?id=55752)　阳子要班渠转告景麒。这里只能确定传话对象，不能把阳子发出指示的时刻当作景麒得知消息的时刻。
 
 ## 出版目录线索
 

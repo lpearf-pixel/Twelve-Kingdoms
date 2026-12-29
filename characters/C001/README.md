@@ -154,9 +154,9 @@
 
 - [兰玉](../C012/) → [中岛阳子](../C001/)　向阳子讲述止水乡长升纮的情况 · TV 第32集，仅确认消息传递，不推定兰玉知道阳子的身份　[TV 第32集 · Hulu 日本分集简介](https://www.hulu.jp/watch/60740253)
 
-- [班渠](../C050/) → [中岛阳子](../C001/)　与另一使令一同告知升纮所在 · TV 第37集，突入乡城后、找到升纮前　[TV 第37集 · Apple TV 日本分集简介](https://tv.apple.com/jp/episode/%E9%A2%A8%E3%81%AE%E4%B8%87%E9%87%8C-%E9%BB%8E%E6%98%8E%E3%81%AE%E7%A9%BA--%E5%8D%81%E5%9B%9B%E7%AB%A0/umc.cmc.1wwc8r03osjy1uae9mjfusabj?showId=umc.cmc.2dietkwrdddpedk32ar757bd5)
+- [班渠](../C050/) → [中岛阳子](../C001/)　与骠骑一同告知升纮所在 · TV 第37集，突入乡城后、找到升纮前　[TV 第37集 · Apple TV 日本分集简介](https://tv.apple.com/jp/episode/%E9%A2%A8%E3%81%AE%E4%B8%87%E9%87%8C-%E9%BB%8E%E6%98%8E%E3%81%AE%E7%A9%BA--%E5%8D%81%E5%9B%9B%E7%AB%A0/umc.cmc.1wwc8r03osjy1uae9mjfusabj?showId=umc.cmc.2dietkwrdddpedk32ar757bd5)
 
-- [骠骑](../C056/) → [中岛阳子](../C001/)　与另一使令一同告知升纮所在 · TV 第37集，突入乡城后、找到升纮前　[TV 第37集 · Apple TV 日本分集简介](https://tv.apple.com/jp/episode/%E9%A2%A8%E3%81%AE%E4%B8%87%E9%87%8C-%E9%BB%8E%E6%98%8E%E3%81%AE%E7%A9%BA--%E5%8D%81%E5%9B%9B%E7%AB%A0/umc.cmc.1wwc8r03osjy1uae9mjfusabj?showId=umc.cmc.2dietkwrdddpedk32ar757bd5)
+- [骠骑](../C056/) → [中岛阳子](../C001/)　与班渠一同告知升纮所在 · TV 第37集，突入乡城后、找到升纮前　[TV 第37集 · Apple TV 日本分集简介](https://tv.apple.com/jp/episode/%E9%A2%A8%E3%81%AE%E4%B8%87%E9%87%8C-%E9%BB%8E%E6%98%8E%E3%81%AE%E7%A9%BA--%E5%8D%81%E5%9B%9B%E7%AB%A0/umc.cmc.1wwc8r03osjy1uae9mjfusabj?showId=umc.cmc.2dietkwrdddpedk32ar757bd5)
 
 - [尚隆](../C030/) → [中岛阳子](../C001/)　向阳子讲述斡由的往事 · TV 第45集转章，阳子回想尚隆讲述的内容。阳子没有亲历元州之乱。　[TV 第45集 · Apple TV 日本分集简介](https://tv.apple.com/jp/episode/%E6%9D%B1%E3%81%AE%E6%B5%B7%E7%A5%9E-%E8%A5%BF%E3%81%AE%E6%BB%84%E6%B5%B7--%E8%BB%A2%E7%AB%A0/umc.cmc.2z50uifhf34c13qcv7xzf9053?showId=umc.cmc.2dietkwrdddpedk32ar757bd5)
 
@@ -182,6 +182,10 @@
 
 - [中岛阳子](../C001/) → [远甫](../C007/)　向远甫求证止水是否征税七成 · 小说下卷第十章，听兰玉说明后到书房询问，本页尚未得到明确答复　[新潮文库《风之万里 黎明之空》下 · 第16页](https://www.shinchosha.co.jp/images_v2/book/browsing/124057/124057_2437.jpg)
 
+- [远甫](../C007/) → [中岛阳子](../C001/)　确认止水征收七成，并说明北韦为三成 · 小说下卷第十章，书房问答续段。未确认升纮乘车　[尖端《风之万里 黎明之空》下卷第十章第1节 · 城邦内文试阅（P20 标记前）](https://www.cite.com.tw/book?id=55752)
+
+- [中岛阳子](../C001/) → [班渠](../C050/)　请班渠回金波宫转告景麒调查升纮一事并报告北韦情况 · 小说下卷第十章，离开书房后。班渠应允，送达时间未见　[尖端《风之万里 黎明之空》下卷第十章第1节 · 城邦内文试阅 P20](https://www.cite.com.tw/book?id=55752)
+
 ## 当时所知与行动
 
 **TV 字幕转录** · [TV 第12集 · 英文字幕转录，待对日语原声](https://subtitlecat.com/subs/1691/The%20Twelve%20Kingdoms%20-%2012.html)　听到回应后叫出冗祐的名字，对他会说话感到意外。不能把此刻的认识提前到渡海时。
@@ -205,6 +209,10 @@
 **出版方名单 · 检索名与读音** · [新潮社 · 十二国记30周年角色投票名单](https://www.shinchosha.co.jp/12kokuki/campaign/character30th_result.html)　中嶋陽子 なかじまようこ 景王 けいおう。仅据名单同项收录，假名去空格。
 
 **展目索引** · [姬路展目 40、41](https://yamadakawaraban.ninja-web.net/event2025_12himeji_Episode_Novel_TwelveKingdoms_Illustration.pdf#page=2)　《月之影 影之海》下卷七章玄英宫，阳子、乐俊、尚隆、六太。新潮197页（青阳之曲49），旧版188–189页（久远之庭30–31）。仅核列名，形态、衣饰、角度和足部待核。
+
+**小说正文** · [尖端《风之万里 黎明之空》下卷第十章第1节 · 城邦内文试阅（P20 标记前）](https://www.cite.com.tw/book?id=55752)　听到远甫答复后，阳子说自己没有同意这种征收。她先指认升纮，被追问时改用推测口吻。
+
+**小说正文** · [尖端《风之万里 黎明之空》下卷第十章第1节 · 城邦内文试阅 P20](https://www.cite.com.tw/book?id=55752)　关门后委托班渠回宫传话。阳子随后低头看衣上血迹，不能由兰玉先前的提醒推定她已换上干净衣物。她记起孩子提到铃，尚不清楚两人的关系。
 
 ## 出版目录线索
 

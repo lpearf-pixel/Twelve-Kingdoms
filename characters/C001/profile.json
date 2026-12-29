@@ -1579,7 +1579,7 @@
       "object": "C001",
       "subject_name": "班渠",
       "object_name": "中岛阳子",
-      "relation": "与另一使令一同告知升纮所在",
+      "relation": "与骠骑一同告知升纮所在",
       "period": "TV 第37集，突入乡城后、找到升纮前",
       "source": "TV 第37集 · Apple TV 日本分集简介",
       "url": "https://tv.apple.com/jp/episode/%E9%A2%A8%E3%81%AE%E4%B8%87%E9%87%8C-%E9%BB%8E%E6%98%8E%E3%81%AE%E7%A9%BA--%E5%8D%81%E5%9B%9B%E7%AB%A0/umc.cmc.1wwc8r03osjy1uae9mjfusabj?showId=umc.cmc.2dietkwrdddpedk32ar757bd5",
@@ -1590,7 +1590,7 @@
       "object": "C001",
       "subject_name": "骠骑",
       "object_name": "中岛阳子",
-      "relation": "与另一使令一同告知升纮所在",
+      "relation": "与班渠一同告知升纮所在",
       "period": "TV 第37集，突入乡城后、找到升纮前",
       "source": "TV 第37集 · Apple TV 日本分集简介",
       "url": "https://tv.apple.com/jp/episode/%E9%A2%A8%E3%81%AE%E4%B8%87%E9%87%8C-%E9%BB%8E%E6%98%8E%E3%81%AE%E7%A9%BA--%E5%8D%81%E5%9B%9B%E7%AB%A0/umc.cmc.1wwc8r03osjy1uae9mjfusabj?showId=umc.cmc.2dietkwrdddpedk32ar757bd5",
@@ -1727,6 +1727,28 @@
       "source": "新潮文库《风之万里 黎明之空》下 · 第16页",
       "url": "https://www.shinchosha.co.jp/images_v2/book/browsing/124057/124057_2437.jpg",
       "evidence": "novel_text"
+    },
+    {
+      "subject": "C007",
+      "object": "C001",
+      "subject_name": "远甫",
+      "object_name": "中岛阳子",
+      "relation": "确认止水征收七成，并说明北韦为三成",
+      "period": "小说下卷第十章，书房问答续段。未确认升纮乘车",
+      "source": "尖端《风之万里 黎明之空》下卷第十章第1节 · 城邦内文试阅（P20 标记前）",
+      "url": "https://www.cite.com.tw/book?id=55752",
+      "evidence": "publisher_synopsis"
+    },
+    {
+      "subject": "C001",
+      "object": "C050",
+      "subject_name": "中岛阳子",
+      "object_name": "班渠",
+      "relation": "请班渠回金波宫转告景麒调查升纮一事并报告北韦情况",
+      "period": "小说下卷第十章，离开书房后。班渠应允，送达时间未见",
+      "source": "尖端《风之万里 黎明之空》下卷第十章第1节 · 城邦内文试阅 P20",
+      "url": "https://www.cite.com.tw/book?id=55752",
+      "evidence": "publisher_synopsis"
     }
   ],
   "candidate_episodes": [
@@ -3404,6 +3426,20 @@
       "kind": "展目索引",
       "notes": "《月之影 影之海》下卷七章玄英宫，阳子、乐俊、尚隆、六太。新潮197页（青阳之曲49），旧版188–189页（久远之庭30–31）。仅核列名，形态、衣饰、角度和足部待核。",
       "variant": "genEi"
+    },
+    {
+      "source": "尖端《风之万里 黎明之空》下卷第十章第1节 · 城邦内文试阅（P20 标记前）",
+      "url": "https://www.cite.com.tw/book?id=55752",
+      "kind": "小说正文",
+      "notes": "听到远甫答复后，阳子说自己没有同意这种征收。她先指认升纮，被追问时改用推测口吻。",
+      "variant": "shisui10"
+    },
+    {
+      "source": "尖端《风之万里 黎明之空》下卷第十章第1节 · 城邦内文试阅 P20",
+      "url": "https://www.cite.com.tw/book?id=55752",
+      "kind": "小说正文",
+      "notes": "关门后委托班渠回宫传话。阳子随后低头看衣上血迹，不能由兰玉先前的提醒推定她已换上干净衣物。她记起孩子提到铃，尚不清楚两人的关系。",
+      "variant": "shisui10"
     }
   ]
 }
