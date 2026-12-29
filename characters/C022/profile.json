@@ -4,6 +4,9 @@
   "name": "骁宗",
   "aliases": [
     "驍宗",
+    "ぎょうそう",
+    "泰王",
+    "たいおう",
     "泰王骁宗"
   ],
   "group": "戴国与蓬山",
@@ -52,6 +55,12 @@
       "id": "winter",
       "title": "小说 · 冬荣 · 戴宫冬日",
       "note": "灰白发、红玉色眼睛。仅正文，未核画面。",
+      "frame_ids": []
+    },
+    {
+      "id": "silver",
+      "title": "出版 · 白银之墟 · 展目164",
+      "note": "仅查页，未核原图。",
       "frame_ids": []
     }
   ],
@@ -325,7 +334,7 @@
     20,
     21
   ],
-  "artbook_pages": "64全身与背面 AG24a，65表情6态 AG24b（仅展目），白银卷2封面（青阳之曲 30），DVD 封绘 11，风之海新潮卷封（青阳之曲12，展目46），总集篇封绘22（仅列名，位置未核），蓝光内封120（已看内容物缩图）",
+  "artbook_pages": "64全身与背面 AG24a，65表情6态 AG24b（仅展目），白银卷2封面（青阳之曲 30），DVD 封绘 11，风之海新潮卷封（青阳之曲12，展目46），总集篇封绘22（仅列名，位置未核），蓝光内封120（已看内容物缩图），白银卷一159页与英章同列（展目164，仅目录）",
   "turnaround": "未核齐",
   "missing": "同装全身正侧背核验",
   "production_ready": false,
@@ -411,6 +420,19 @@
       "kind": "小说正文",
       "notes": "庭院中站在众人后方，微笑，灰白发、红玉色眼睛。到窗边给泰麒披衣，下阶前拉整衣摆。",
       "variant": "winter"
+    },
+    {
+      "source": "姬路展目164 · 仅目录",
+      "url": "https://yamadakawaraban.ninja-web.net/event2025_12himeji_Episode_Novel_TwelveKingdoms_Illustration.pdf#page=4",
+      "kind": "出版目录",
+      "notes": "展目164列英章与骁宗。《白银之墟》新潮卷一第三章159页，《青阳之曲》92页。未见原页，位置、角度及是否裁脚待核。",
+      "variant": "silver"
+    },
+    {
+      "source": "新潮社 · 十二国记30周年角色投票名单",
+      "url": "https://www.shinchosha.co.jp/12kokuki/campaign/character30th_result.html",
+      "kind": "出版方名单 · 检索名与读音",
+      "notes": "骁宗 · ぎょうそう、泰王、たいおう。仅供检索，服装时期另核。"
     }
   ]
 }

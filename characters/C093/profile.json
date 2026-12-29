@@ -11,7 +11,14 @@
   "group": "其他国家与使令",
   "role": "与氾王同列于展目154，区别于峰麟 C043",
   "focus": "人形发式、衣层与兽形分查",
-  "variants": [],
+  "variants": [
+    {
+      "id": "twilight",
+      "title": "出版 · 黄昏之岸 · 展目154",
+      "note": "仅查页，未核原图。",
+      "frame_ids": []
+    }
+  ],
   "frames": [],
   "colors": [],
   "publications": [],
@@ -45,6 +52,13 @@
       "url": "https://www.shinchosha.co.jp/12kokuki/campaign/character30th_result.html",
       "kind": "出版方名单 · 检索名与读音",
       "notes": "氾麟 はんりん 梨雪 りせつ。仅据名单同项收录，假名去空格。"
+    },
+    {
+      "source": "姬路展目154 · 仅目录",
+      "url": "https://yamadakawaraban.ninja-web.net/event2025_12himeji_Episode_Novel_TwelveKingdoms_Illustration.pdf#page=4",
+      "kind": "出版目录",
+      "notes": "展目154列氾王与氾麟。《黄昏之岸》白心版下卷第五章93页，《久远之庭》71页。未见原页，位置、角度及是否裁脚待核。新潮343页的展目155仅列氾麟，不能据此认定氾王入画。",
+      "variant": "twilight"
     }
   ]
 }

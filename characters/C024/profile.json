@@ -4,7 +4,8 @@
   "name": "白汕子",
   "aliases": [
     "白仙子",
-    "汕子"
+    "汕子",
+    "はくさんし"
   ],
   "group": "戴国与蓬山",
   "role": "泰麒的女怪",
@@ -564,6 +565,12 @@
       "kind": "小说正文",
       "notes": "受命去文州，感到冲击后循地下的道赶回。只见亭旁扭曲的人影，未认出持剑者。追赶时伸出的手臂属于意识描写，不据此确定实体臂长。",
       "variant": "pavilion"
+    },
+    {
+      "source": "新潮社 · 十二国记30周年角色投票名单",
+      "url": "https://www.shinchosha.co.jp/12kokuki/campaign/character30th_result.html",
+      "kind": "出版方名单 · 检索名与读音",
+      "notes": "白汕子 · はくさんし。仅供检索，服装时期另核。"
     }
   ]
 }

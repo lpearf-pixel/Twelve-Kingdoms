@@ -2,7 +2,9 @@
   "schema": 1,
   "id": "C008",
   "name": "浩瀚",
-  "aliases": [],
+  "aliases": [
+    "こうかん"
+  ],
   "group": "庆国及庆国相关人物",
   "role": "庆国官员",
   "focus": "官服冠帽",
@@ -34,6 +36,14 @@
       "variant": null,
       "episode": null,
       "time": null
+    }
+  ],
+  "knowledge_notes": [
+    {
+      "source": "新潮社 · 十二国记30周年角色投票名单",
+      "url": "https://www.shinchosha.co.jp/12kokuki/campaign/character30th_result.html",
+      "kind": "出版方名单 · 检索名与读音",
+      "notes": "浩瀚 · こうかん。仅供检索，服装时期另核。"
     }
   ]
 }

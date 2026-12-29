@@ -5,6 +5,7 @@
   "aliases": [
     "延麒六太",
     "幼少の六太",
+    "延麒ろくた",
     "延麒"
   ],
   "group": "雁国",
@@ -782,6 +783,12 @@
       "kind": "出版简介",
       "notes": "初见尚隆时便认定他是王。这个判断属于六太，不能倒推四岁被弃时已知将遇到谁。",
       "variant": "selection"
+    },
+    {
+      "source": "新潮社 · 十二国记30周年角色投票名单",
+      "url": "https://www.shinchosha.co.jp/12kokuki/campaign/character30th_result.html",
+      "kind": "出版方名单 · 检索名与读音",
+      "notes": "新潮社列延麒、六太（ろくた）。合并检索用「延麒ろくた」，单查「ろくた」仍指天犬 C052。"
     }
   ]
 }

@@ -398,7 +398,7 @@ BOOK2R-C003 · 鼠形仰望阳子，圆耳、眼周深浅毛色分界、口鼻�
 
 [蓬山衣饰与转章对谈](character-assets.md#蓬山衣饰与转章对谈) · 泰麒背徽、蓉可披帛和阳子分期查询。第 20 集六太双臂交叠，已更正手势。
 
-[正片取色覆盖](character-assets.md#正片取色覆盖) · 32 名有截图的角色均有镜头色样。全库 112 人中尚有 80 人缺首张正片图，同装三视图另行核验。
+[正片取色覆盖](character-assets.md#正片取色覆盖) · 32 名有截图的角色均有镜头色样。全库 114 人中尚有 82 人缺首张正片图，同装三视图另行核验。
 
 [雁国官服与李斋升山装](character-assets.md#雁国官服与李斋升山装) · 帷湍、成笙和李斋首次有镜头色卡。第 28 集 18:13 的珠晶与供麒仅用于在位期，阳子第 6 集行旅装和第 39 集初敕分开取色。
 
@@ -624,6 +624,13 @@ U-NEXT · 2026-12-26 · 第 2 集补展开翼与校服侧坐。第 10 集和 AT1
 [![舒荣所在的下卷群像](https://www.shinchosha.co.jp/12kokuki/img/common/book/124053/pc_book.png)](https://www.shinchosha.co.jp/book/124053/)
 
 **BOOK2L-C063** · [姬路展目 17](https://yamadakawaraban.ninja-web.net/event2025_12himeji_Episode_Novel_TwelveKingdoms_Illustration.pdf#page=1) · 展目 17 列阳子、景麒、舒荣。封面下方可见横卧人物的黑发、浅色衣层与红带，题字遮挡，鞋履不可辨。仅作出版群像参考，不能提取独立站姿或 TV 配色。
+
+## 英章与氾王
+
+[新潮社人物名单](https://www.shinchosha.co.jp/12kokuki/campaign/character30th_result.html)用于核对称呼和读音。[姬路展目第 4 页](https://yamadakawaraban.ninja-web.net/event2025_12himeji_Episode_Novel_TwelveKingdoms_Illustration.pdf#page=4)只给出插画索引。同列姓名不能确定人物位置、关系、姿态或服色，以下均未见原页，不计入图数。
+
+- [英章](../characters/C113/)（えいしょう）展目164列英章与骁宗。《白银之墟》新潮卷一第三章159页，《青阳之曲》92页。未见原页，位置、角度及是否裁脚待核。
+- [氾王](../characters/C114/)（はんおう）展目154列氾王与氾麟。《黄昏之岸》白心版下卷第五章93页，《久远之庭》71页。未见原页，位置、角度及是否裁脚待核。新潮343页的展目155仅列氾麟，不能据此认定氾王入画。
 
 ## 回戴篇插画查页
 

@@ -1,0 +1,47 @@
+{
+  "schema": 1,
+  "id": "C114",
+  "name": "氾王",
+  "aliases": [
+    "はんおう",
+    "呉藍滌",
+    "吴蓝涤",
+    "ごらんじょう",
+    "泛王"
+  ],
+  "group": "其他国家与使令",
+  "role": "《黄昏之岸》展目154与氾麟同列",
+  "focus": "分辨氾王与氾麟的发饰、衣层和鞋履",
+  "variants": [
+    {
+      "id": "twilight",
+      "title": "出版 · 黄昏之岸 · 展目154",
+      "note": "仅查页，未核原图。",
+      "frame_ids": []
+    }
+  ],
+  "frames": [],
+  "colors": [],
+  "publications": [],
+  "relations": [],
+  "candidate_episodes": [],
+  "artbook_pages": "《黄昏之岸》白心版下卷第五章93页，《久远之庭》71页，仅目录",
+  "turnaround": "未核齐",
+  "missing": "可辨认出版图及同装全身正侧背",
+  "production_ready": false,
+  "knowledge_notes": [
+    {
+      "source": "姬路展目154 · 仅目录",
+      "url": "https://yamadakawaraban.ninja-web.net/event2025_12himeji_Episode_Novel_TwelveKingdoms_Illustration.pdf#page=4",
+      "kind": "出版目录",
+      "notes": "展目154列氾王与氾麟。《黄昏之岸》白心版下卷第五章93页，《久远之庭》71页。未见原页，位置、角度及是否裁脚待核。新潮343页的展目155仅列氾麟，不能据此认定氾王入画。",
+      "variant": "twilight"
+    },
+    {
+      "source": "新潮社 · 十二国记30周年角色投票名单",
+      "url": "https://www.shinchosha.co.jp/12kokuki/campaign/character30th_result.html",
+      "kind": "出版方名单 · 检索名与读音",
+      "notes": "氾王 · はんおう、呉藍滌、吴蓝涤、ごらんじょう、泛王。仅供检索，服装时期另核。"
+    }
+  ]
+}

@@ -3,7 +3,8 @@
   "id": "C023",
   "name": "李斋",
   "aliases": [
-    "李斎"
+    "李斎",
+    "りさい"
   ],
   "group": "戴国与蓬山",
   "role": "戴国将军",
@@ -343,6 +344,12 @@
       "kind": "小说正文",
       "notes": "穿皮甲，牵着自己的骑兽飞燕，先跪下向泰麒行礼。皮甲颜色和鞋履未明。",
       "variant": "winter"
+    },
+    {
+      "source": "新潮社 · 十二国记30周年角色投票名单",
+      "url": "https://www.shinchosha.co.jp/12kokuki/campaign/character30th_result.html",
+      "kind": "出版方名单 · 检索名与读音",
+      "notes": "李斋 · りさい。仅供检索，服装时期另核。"
     }
   ]
 }

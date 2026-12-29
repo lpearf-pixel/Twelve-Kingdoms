@@ -2,7 +2,7 @@
 
 [人物目录](../) · [读取 JSON](profile.json) · [画集索引](../../docs/model-sheets.md)
 
-奏国二王子，升山途中相识　｜　恭国与升山　｜　检索名 利広、りこう
+奏国二王子，升山途中相识　｜　恭国与升山　｜　检索名 利広、りこう、卓朗君、たくろうくん
 
 **0 张电视画面**　旅装和随行装备。画集查页 新潮图南305，旧版123与驺虞星彩同列（展目114，未验原页），归山新潮299、旧版327（展目135、136，未验图）。待补 全身出版图与动画出处。
 
@@ -26,7 +26,7 @@
 
 ## 当时所知与行动
 
-**出版方名单 · 检索名与读音** · [新潮社 · 十二国记30周年角色投票名单](https://www.shinchosha.co.jp/12kokuki/campaign/character30th_result.html)　利広 りこう。仅据名单同项收录，假名去空格。
+**出版方名单 · 检索名与读音** · [新潮社 · 十二国记30周年角色投票名单](https://www.shinchosha.co.jp/12kokuki/campaign/character30th_result.html)　利広 りこう、卓朗君 たくろうくん。仅据名单同项收录。
 
 **展目索引** · [姬路展目 135、136](https://yamadakawaraban.ninja-web.net/event2025_12himeji_Episode_Novel_TwelveKingdoms_Illustration.pdf#page=3)　《华胥之幽梦·归山》利広与風漢。新潮扉绘299页（青阳之曲84），旧版插画327页（久远之庭81）。仅核列名，形态、衣饰、角度和足部待核。
 

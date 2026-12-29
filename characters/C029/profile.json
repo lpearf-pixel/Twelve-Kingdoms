@@ -3,7 +3,8 @@
   "id": "C029",
   "name": "阿选",
   "aliases": [
-    "阿選"
+    "阿選",
+    "あせん"
   ],
   "group": "戴国与蓬山",
   "role": "戴国将领",
@@ -78,6 +79,12 @@
       "kind": "出版目录",
       "notes": "卷四221页，《青阳之曲》107页。展目列阿选、乌衡。未见内页，不据列名判断站位、服色或知情范围。",
       "variant": "silver"
+    },
+    {
+      "source": "新潮社 · 十二国记30周年角色投票名单",
+      "url": "https://www.shinchosha.co.jp/12kokuki/campaign/character30th_result.html",
+      "kind": "出版方名单 · 检索名与读音",
+      "notes": "阿选 · あせん。仅供检索，服装时期另核。"
     }
   ]
 }
