@@ -15,7 +15,7 @@
   ],
   "group": "雁国",
   "role": "延王，小松尚隆",
-  "focus": "雁国往事追含鞋侧身与正背全身，第10集宽翻领和蓬莱时期分查，第41集同行装另查，第11集蓬莱甲片与扣带",
+  "focus": "雁国往事追含鞋侧身与正背全身，第10集宽翻领和蓬莱时期分查，第41集同行装另查，第11集蓬莱甲片与扣带，第41集斜背查绳环与翻领",
   "variants": [
     {
       "id": "armor11",
@@ -110,6 +110,12 @@
       "title": "月之影下 · 玄英宫",
       "note": "仅据展目，未验两版原图。",
       "frame_ids": []
+    },
+    {
+      "id": "selection",
+      "title": "出版简介 · 蓬莱相遇与选王",
+      "note": "只记相遇时的身份和认知。服装不从动画回填。",
+      "frame_ids": []
     }
   ],
   "frames": [
@@ -143,7 +149,7 @@
       "time": "21:48",
       "source": "https://tubitv.com/tv-shows/556905/s01-e41-sea-god-of-the-east-azure-sea-of-the-west-pt-1",
       "view": "斜背上身",
-      "notes": "后脑红色系绳与金色回纹领边，发尾出画。白色高领高出金边，马尾垂在画左，遮住部分后领纹样。",
+      "notes": "后脑红色系绳与金色回纹领边，发尾出画。白色高领高出金边，马尾垂在画左，遮住部分后领纹样。红绳在发束根部向画右绕出一圈，马尾上端有折角状亮带。白领沿后颈向画右翻出灰色尖角，金色回纹位于白领下方。腰脚出画。",
       "variant": "early",
       "path": "assets/stills/ep41/21-48.jpg",
       "url": "https://raw.githubusercontent.com/lpearf-pixel/Twelve-Kingdoms/main/assets/stills/ep41/21-48.jpg",
@@ -249,6 +255,42 @@
         62
       ],
       "frame": "TV41-25"
+    },
+    {
+      "part": "雁国红绳环",
+      "hex": "#CD7369",
+      "xy": [
+        279,
+        19
+      ],
+      "frame": "TV41-31"
+    },
+    {
+      "part": "雁国马尾亮带",
+      "hex": "#708075",
+      "xy": [
+        184,
+        34
+      ],
+      "frame": "TV41-31"
+    },
+    {
+      "part": "雁国后领白面",
+      "hex": "#E9E9E9",
+      "xy": [
+        291,
+        264
+      ],
+      "frame": "TV41-31"
+    },
+    {
+      "part": "雁国翻领暗面",
+      "hex": "#7B7979",
+      "xy": [
+        339,
+        293
+      ],
+      "frame": "TV41-31"
     }
   ],
   "publications": [
@@ -356,7 +398,7 @@
       "subject_name": "六太",
       "object_name": "尚隆",
       "relation": "选王",
-      "period": "雁国往事",
+      "period": "蓬莱相遇。六太初见便认定尚隆是王。简介未说尚隆同时知晓自己的身份，也未给出宣誓时刻。",
       "source": "东之海神 西之沧海",
       "url": "https://www.shinchosha.co.jp/12kokuki/series/4.html",
       "evidence": "publisher_synopsis"
@@ -692,6 +734,13 @@
       "kind": "展目索引",
       "notes": "《月之影 影之海》下卷七章玄英宫，阳子、乐俊、尚隆、六太。新潮197页（青阳之曲49），旧版188–189页（久远之庭30–31）。仅核列名，形态、衣饰、角度和足部待核。",
       "variant": "genEi"
+    },
+    {
+      "source": "东之海神 西之沧海",
+      "url": "https://www.shinchosha.co.jp/12kokuki/series/4.html",
+      "kind": "出版简介",
+      "notes": "出版社以小松尚隆列名。他原为濑户内水军小松家的继承人，战败后失去一切，遇见六太后获选为雁王。简介没有交代他何时理解六太的身份。",
+      "variant": "selection"
     }
   ]
 }

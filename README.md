@@ -1,5 +1,7 @@
 # 十二国记｜原著与动画补完研究
 
+[六太与尚隆初遇](docs/portraits.md#六太与尚隆初遇) · 分开记录六太的判断与尚隆的知情范围。[尚隆](characters/C030/)另补第 41 集斜背束发和后领取色。
+
 [乐俊鼠形](docs/character-assets.md#乐俊鼠形的耳廓与颊毛) · 第 6 集两张旧图补注，新增耳内、颊下和颈侧四处取色。
 
 [珠晶在乾城客舍的穿着](docs/tonan.md#乾城客舍的两层衣物) · 脏棉袍内穿短皮衣，银币缝在皮衣下摆。只据小说序章，衣色与鞋履待核。[祯卫、蓉可和玉叶在海桐泉的外貌与动作](docs/portraits.md#海桐泉相遇)另列。
@@ -250,7 +252,7 @@
 
 [景麒](characters/C002/) · [乐俊](characters/C003/) · [铃](characters/C004/) · [祥琼](characters/C005/) · [泰麒](characters/C021/) · [骁宗](characters/C022/) · [李斋](characters/C023/) · [尚隆](characters/C030/) · [六太](characters/C031/)
 
-[姓名查询](characters/index.json) · [关系表](characters/relations.json) · [单人数据示例](characters/C001/profile.json)。个人页包含同框补注和新增取色，[66 张正片截图、108 条人物标注](docs/stills.md)与[396 个实测取色点](docs/character-assets.md)分开计数。
+[姓名查询](characters/index.json) · [关系表](characters/relations.json) · [单人数据示例](characters/C001/profile.json)。个人页包含同框补注和新增取色，[66 张正片截图、108 条人物标注](docs/stills.md)与[400 个实测取色点](docs/character-assets.md)分开计数。
 
 |[渡边老师](characters/C053/) · 01 集 10:36|[天犬](characters/C052/)与更夜 · 41 集 09:16|
 |---|---|

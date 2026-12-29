@@ -549,7 +549,7 @@ Tubi 第 18 集 11:45，画左白汕子与画右蓉可低头，泰麒在前景�
 |[![雨夜同框](../assets/stills/ep01/18-13.jpg)](stills.md#浅野郁也)|第 1 集 18:13，左侧[杉本优香](../characters/C038/)俯身，中间[浅野郁也](../characters/C039/)坐姿。浅野的外套和裤腿仅供远景明暗参考。杉本发色和后领取自 [19:02](../assets/stills/ep01/19-02.jpg)。两人用 ep01_rain 查询。|
 |[![骁宗](../assets/stills/ep18/11-35.jpg)](../characters/C022/)|第 18 集 11:35，骁宗升山时的白发、青色内领、浅金宽边和深袍。仅上身，不沿用到登极后。|
 |[![祥琼](../assets/stills/ep27/03-00.jpg)](../characters/C005/)|第 27 集 03:00，祥琼在恭国的侧脸。仅取发色明暗和脸颊，无法判断服装。|
-|[![尚隆后领](../assets/stills/ep41/21-48.jpg)](../characters/C030/)|第 41 集雁国往事。以 [21:06](../assets/stills/ep41/21-06.jpg) 对照正面高领，[21:16](../assets/stills/ep41/21-16.jpg) 看左起第二人的袍袖，21:48 分辨后领金纹和底色。站姿缺脚。|
+|[![尚隆后领](../assets/stills/ep41/21-48.jpg)](../characters/C030/)|第 41 集雁国往事。以 [21:06](../assets/stills/ep41/21-06.jpg) 对照正面高领，[21:16](../assets/stills/ep41/21-16.jpg) 看左起第二人的袍袖，21:48 分辨后领金纹和底色。红绳环 #CD7369、马尾亮带 #708075、后领白面 #E9E9E9、翻领暗面 #7B7979 均为夜景取样。站姿缺脚。|
 
 [浩瀚](../characters/C008/)仍缺首张正片图。[动画原案展目](https://yamadakawaraban.ninja-web.net/TVanimationTwelveKingdomsCharacterBlueprintList_osaka20240502.pdf#page=2)列 P085a 全身与背面、P085b 六种表情。[小说展目](https://yamadakawaraban.ninja-web.net/event2025_12himeji_Episode_Novel_TwelveKingdoms_Illustration.pdf#page=4)第 147、152 项章节及同场人物不同，不能按同图换版处理。均仅作查页线索。
 

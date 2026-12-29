@@ -44,9 +44,11 @@
 
 **月之影下 · 玄英宫** `genEi`　仅据展目，未验两版原图。　暂无已归类镜头
 
+**出版简介 · 蓬莱相遇与选王** `selection`　只记相遇时的身份和认知。服装不从动画回填。　暂无已归类镜头
+
 ## 人物关系与发生时点
 
-- [六太](../C031/) → [尚隆](../C030/)　选王 · 雁国往事　[东之海神 西之沧海](https://www.shinchosha.co.jp/12kokuki/series/4.html)
+- [六太](../C031/) → [尚隆](../C030/)　选王 · 蓬莱相遇。六太初见便认定尚隆是王。简介未说尚隆同时知晓自己的身份，也未给出宣誓时刻。　[东之海神 西之沧海](https://www.shinchosha.co.jp/12kokuki/series/4.html)
 
 - [更夜](../C035/) → [六太](../C031/)　与六太相识，后将他带走 · TV 元州之乱，尚隆即位约二十年后。初识年龄另核　[TV《东之海神 西之沧海》· 发行方简介](https://www.nbcuni.co.jp/rondorobe/anime/blu-ray/12kokuki/)
 
@@ -85,6 +87,8 @@
 **小说正文** · [新潮文库《东之海神 西之沧海》序章第15页](https://www.shinchosha.co.jp/images_v2/book/browsing/124055/124055_2422.jpg)　父亲消失后，他握拳望着离去的方向，决定不回家。他明白家人难以养活所有孩子，靠手边草根和露水维持，到第三天已无力移动。睡前只听见兽拨草的声音，未见其形。
 
 **展目索引** · [姬路展目 40、41](https://yamadakawaraban.ninja-web.net/event2025_12himeji_Episode_Novel_TwelveKingdoms_Illustration.pdf#page=2)　《月之影 影之海》下卷七章玄英宫，阳子、乐俊、尚隆、六太。新潮197页（青阳之曲49），旧版188–189页（久远之庭30–31）。仅核列名，形态、衣饰、角度和足部待核。
+
+**出版简介** · [东之海神 西之沧海](https://www.shinchosha.co.jp/12kokuki/series/4.html)　初见尚隆时便认定他是王。这个判断属于六太，不能倒推四岁被弃时已知将遇到谁。
 
 ## 出版目录线索
 

@@ -110,6 +110,12 @@
       "title": "月之影下 · 玄英宫",
       "note": "仅据展目，未验两版原图。",
       "frame_ids": []
+    },
+    {
+      "id": "selection",
+      "title": "出版简介 · 蓬莱相遇与选王",
+      "note": "只记相遇时的身份和认知。服装不从动画回填。",
+      "frame_ids": []
     }
   ],
   "frames": [
@@ -349,7 +355,7 @@
       "subject_name": "六太",
       "object_name": "尚隆",
       "relation": "选王",
-      "period": "雁国往事",
+      "period": "蓬莱相遇。六太初见便认定尚隆是王。简介未说尚隆同时知晓自己的身份，也未给出宣誓时刻。",
       "source": "东之海神 西之沧海",
       "url": "https://www.shinchosha.co.jp/12kokuki/series/4.html",
       "evidence": "publisher_synopsis"
@@ -769,6 +775,13 @@
       "kind": "展目索引",
       "notes": "《月之影 影之海》下卷七章玄英宫，阳子、乐俊、尚隆、六太。新潮197页（青阳之曲49），旧版188–189页（久远之庭30–31）。仅核列名，形态、衣饰、角度和足部待核。",
       "variant": "genEi"
+    },
+    {
+      "source": "东之海神 西之沧海",
+      "url": "https://www.shinchosha.co.jp/12kokuki/series/4.html",
+      "kind": "出版简介",
+      "notes": "初见尚隆时便认定他是王。这个判断属于六太，不能倒推四岁被弃时已知将遇到谁。",
+      "variant": "selection"
     }
   ]
 }

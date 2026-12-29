@@ -1029,7 +1029,7 @@ BOOK10V4-C029 · 白銀の墟 玄の月（四） · [旧注待复核](design-rev
 |---|---|
 |[![尚隆 偏正面](../assets/stills/ep41/21-06.jpg)](../assets/stills/ep41/21-06.jpg)|[第 41 集](https://tubitv.com/tv-shows/556905/s01-e41-sea-god-of-the-east-azure-sea-of-the-west-pt-1) **21:06** · TV41-25<br>**偏正面**<br>右侧红绳束发，白色高领和金色领边。眉峰向内压，目光偏向画左，嘴闭合。高领两角向外翻，画左领面处于阴影，束发顶端与胸以下出画。额前发际中间呈尖角，两侧短发垂近眉尾。画左发束上的灰绿亮带呈锯齿形，与靠近中分线的深色发面分开。|
 |[![尚隆 左向站姿](../assets/stills/ep41/21-16.jpg)](../assets/stills/ep41/21-16.jpg)|[第 41 集](https://tubitv.com/tv-shows/556905/s01-e41-sea-god-of-the-east-azure-sea-of-the-west-pt-1) **21:16** · TV41-27<br>**左向站姿**<br>左起第二，深色长袍和长马尾，脚出画。马尾沿背部垂下，深色大袖末端露窄金边。腰下两片蓝灰衣料之间露出深色竖条，身前部分被成笙遮挡。|
-|[![尚隆 斜背上身](../assets/stills/ep41/21-48.jpg)](../assets/stills/ep41/21-48.jpg)|[第 41 集](https://tubitv.com/tv-shows/556905/s01-e41-sea-god-of-the-east-azure-sea-of-the-west-pt-1) **21:48** · TV41-31<br>**斜背上身**<br>后脑红色系绳与金色回纹领边，发尾出画。白色高领高出金边，马尾垂在画左，遮住部分后领纹样。|
+|[![尚隆 斜背上身](../assets/stills/ep41/21-48.jpg)](../assets/stills/ep41/21-48.jpg)|[第 41 集](https://tubitv.com/tv-shows/556905/s01-e41-sea-god-of-the-east-azure-sea-of-the-west-pt-1) **21:48** · TV41-31<br>**斜背上身**<br>后脑红色系绳与金色回纹领边，发尾出画。白色高领高出金边，马尾垂在画左，遮住部分后领纹样。红绳在发束根部向画右绕出一圈，马尾上端有折角状亮带。白领沿后颈向画右翻出灰色尖角，金色回纹位于白领下方。腰脚出画。|
 
 ### 六太
 
