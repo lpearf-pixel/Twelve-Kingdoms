@@ -710,6 +710,8 @@ BOOK2R-C003 · 鼠形仰望阳子，圆耳、眼周深浅毛色分界、口鼻�
 
 ### 飞燕
 
+[小说〈冬荣〉](portraits.md#冬荣里的戴宫冬衣与皮甲)另记颈部与被毛，未计入正片。
+
 [姬路展目177](https://yamadakawaraban.ninja-web.net/event2025_12himeji_Episode_Novel_TwelveKingdoms_Illustration.pdf#page=4)另列《白银之墟》第三卷125页李斋与飞燕，未验图。
 
 [返回戴国与蓬山](#戴国与蓬山) · [个人档案](../characters/C092/) · [卷封待核](design-review.md#黄昏之岸位置待核)
@@ -717,6 +719,8 @@ BOOK2R-C003 · 鼠形仰望阳子，圆耳、眼周深浅毛色分界、口鼻�
 《青阳之曲》26、27页（展目143、144），未验原页。待查封底单独构图和全身三面。暂无正片截图。
 
 ### 泰麒
+
+[小说〈冬荣〉](portraits.md#冬荣里的戴宫冬衣与皮甲)另记厚长大衣、蓝灰鬣毛，未计入正片。
 
 [PV21-C021 · 第 21 集分集配图](episode-images.md#树荫下的校服与梨耀身前的铃) · 俯拍斜正面。蓬山幼年人形。双眼紧闭，眉间挤出竖纹，咬紧露齿。黑发贴颊，浅色内领外有黑底金边，粉色花饰下露出绿珠。头顶、胸下与脚出画。时间码待核。
 
@@ -796,6 +800,8 @@ BOOK10 · 白銀の墟 玄の月（一） · [旧注待复核](design-review.md#
 
 ### 骁宗
 
+[小说〈冬荣〉](portraits.md#冬荣里的戴宫冬衣与皮甲)另记灰白发、红玉色眼睛，未计入正片。
+
 [FD19-C022 · 第 19 集分集配图](episode-images.md#蓬山衣饰与明郭骑乘甲装) · 右向侧面。画右，披肩下露出成排深色方片，暗红宽边向下折回，围出直角。方片旁可见灰绿袖褶，腰部受版权字遮挡，鞋出画。仅补 DA19-C022。时间码待核。
 
 [DA19-C022 · 第 19 集分集配图](episode-images.md#泰麒与骁宗的发束对照及乐俊的颈巾结) · 银发在后颈低束，耳前长绺垂到披肩折线处。深灰披肩从肩头向胸前叠出数道斜褶，红带在下方露出。腰以下及鞋出画。
@@ -816,6 +822,8 @@ BOOK10V2-C022 · 白銀の墟 玄の月（二） · [旧注待复核](design-rev
 |[![骁宗 正面上身](../assets/stills/ep18/11-35.jpg)](../assets/stills/ep18/11-35.jpg)|[第 18 集](https://tubitv.com/tv-shows/556882/s01-e18-sea-of-the-wind-shore-of-the-labyrinth-pt-4) **11:35** · TV18-13<br>**正面上身**<br>白发后束，两侧长鬓。青色内领外罩金边深袍。内领在喉下交叠，浅金宽边横过胸前，画右细杆遮住部分领缘。眉头内收，双唇微分。画左长鬓末端向外折至浅金领边，面颊画左侧有一块边界清楚的阴影。腰以下出画。青色交领画左较暗，画右有斜向亮面。浅金宽边下方可见一条近竖直的深线，从胸前延伸到画面底边。|
 
 ### 李斋
+
+[小说〈冬荣〉](portraits.md#冬荣里的戴宫冬衣与皮甲)另记皮甲与骑兽，未计入正片。
 
 [![BOOK9FLOWER-C023](https://www.shinchosha.co.jp/12kokuki/img/log/20140415_1.png)](https://www.shinchosha.co.jp/12kokuki/log/65.html) [BOOK9FLOWER-C023 · 上下图对照](portraits.md#幼年泰麒的两处出版插画) · 画左斜背朝右，长发半束，宽袖抬起，腰带垂条落在身后，屈身低坐，衣摆铺地遮足。 黑白出版图，颜色待定。
 
@@ -943,6 +951,8 @@ BOOK10V3-C023 · 白銀の墟 玄の月（三） · [旧注待复核](design-rev
 
 ### 阿选
 
+[小说〈冬荣〉](portraits.md#冬荣里的戴宫冬衣与皮甲)另记牵骑兽、着皮甲，未计入正片。
+
 [![阿选](https://www.shinchosha.co.jp/12kokuki/img/common/book/124065/pc_book.png)](https://www.shinchosha.co.jp/12kokuki/series/10.html)
 
 BOOK10V4-C029 · 白銀の墟 玄の月（四） · [旧注待复核](design-review.md#出版封面复核) · 向画面右侧转头，深色长发、暗色肩部与棕金色衣缘。上身局部，未见鞋。
@@ -971,6 +981,8 @@ BOOK10V4-C029 · 白銀の墟 玄の月（四） · [旧注待复核](design-rev
 [呂迫 · C084](../characters/C084/) · [第 18、19 集配音表](https://www.mau2.com/anime/juunikokuki/casts?page=2)列島香裕。第18集另列醐孙，不把持链者或同行者归作吕迫。待查进香时服装、发式和鞋履。
 
 ### 岩赵
+
+[小说〈冬荣〉](portraits.md#冬荣里的戴宫冬衣与皮甲)另记牵骑兽、着皮甲，未计入正片。
 
 [RENOTE 第 12 页](https://renote.net/articles/9630/page/12)与第 19 集配音记录有出入。仅保留配音定位，是否实际入画待核。
 
@@ -1368,7 +1380,7 @@ DVD020-C036 · DVD 封绘，出版色。动画设定画集 20 页，姬路展目
 
 |画面|出处与可见范围|
 |---|---|
-|[![采王 正面特写](../assets/stills/ep27/08-56.jpg)](../assets/stills/ep27/08-56.jpg)|[第 27 集](https://tubitv.com/tv-shows/556891/s01-e27-a-great-distance-in-the-wind-the-sky-at-dawn-pt-5) **08:56** · M27-01<br>**正面特写**<br>灰发后梳，双排青绿耳坠。眼睑下垂，嘴微张。两耳下各有两串青绿珠，画左两串末端错开。额角和眼尾有横纹，画面下缘只露一段金边，鞋未入画。|
+|[![采王 正面特写](../assets/stills/ep27/08-56.jpg)](../assets/stills/ep27/08-56.jpg)|[第 27 集](https://tubitv.com/tv-shows/556891/s01-e27-a-great-distance-in-the-wind-the-sky-at-dawn-pt-5) **08:56** · M27-01<br>**正面特写**<br>灰发后梳，双排青绿耳坠。眼睑下垂，嘴微张。两耳下各有两串青绿珠，画左两串末端错开。额角和眼尾有横纹，画面下缘可见金边、青色领面和蓝灰外缘，画左肩还露出米白衣片。簪顶和胸以下出画，鞋不可见。|
 |[![采王 正面至领口](../assets/stills/ep27/10-39.jpg)](../assets/stills/ep27/10-39.jpg)|[第 27 集](https://tubitv.com/tv-shows/556891/s01-e27-a-great-distance-in-the-wind-the-sky-at-dawn-pt-5) **10:39** · M27-02<br>**正面至领口**<br>金簪、灰发、垂珠、蓝灰领边和金色滚边。可与低眉表情对照。双唇合拢，嘴角下垂。金边在颈下交叠，画左下缘露出半枚花形饰件。蓝灰领边外侧是米白肩片，胸以下和鞋出画。|
 
 ### 采麒

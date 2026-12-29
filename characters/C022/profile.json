@@ -8,7 +8,7 @@
   ],
   "group": "戴国与蓬山",
   "role": "戴国升山者，后为泰王",
-  "focus": "升山服、军装和王服，第19集查低束与披肩叠褶，第19集查方片红边与灰绿袖褶",
+  "focus": "升山服、军装和王服，第19集查低束与披肩叠褶，第19集查方片红边与灰绿袖褶，小说〈冬荣〉另查灰白发、红玉色眼睛",
   "variants": [
     {
       "id": "candidate",
@@ -46,6 +46,12 @@
       "id": "dvd011",
       "title": "出版 · DVD 风之海 迷宫之岸 2",
       "note": "仅封绘，出版色。左后方白发戴冠，浅青绿纹袍、交领、红褐腰带与白色飘带可辨。下身出画，登极前后待核。",
+      "frame_ids": []
+    },
+    {
+      "id": "winter",
+      "title": "小说 · 冬荣 · 戴宫冬日",
+      "note": "灰白发、红玉色眼睛。仅正文，未核画面。",
       "frame_ids": []
     }
   ],
@@ -300,6 +306,17 @@
       "source": "TV 第19集 · Hulu 日本分集简介",
       "url": "https://www.hulu.jp/watch/60740293",
       "evidence": "tv_synopsis"
+    },
+    {
+      "subject": "C022",
+      "object": "C021",
+      "subject_name": "骁宗",
+      "object_name": "泰麒",
+      "relation": "为其披衣，抱下石阶",
+      "period": "小说〈冬荣〉开篇，在告知出访任务之前",
+      "source": "尖端《华胥之幽梦》〈冬荣〉开篇 · 庭院至云海石阶（城邦试读，无印页）",
+      "url": "https://www.cite.com.tw/book?id=61837",
+      "evidence": "publisher_synopsis"
     }
   ],
   "candidate_episodes": [
@@ -385,6 +402,15 @@
       "evidence": "third_party",
       "official_color": false,
       "turnaround_verified": false
+    }
+  ],
+  "knowledge_notes": [
+    {
+      "source": "尖端《华胥之幽梦》〈冬荣〉开篇 · 庭院至云海石阶（城邦试读，无印页）",
+      "url": "https://www.cite.com.tw/book?id=61837",
+      "kind": "小说正文",
+      "notes": "庭院中站在众人后方，微笑，灰白发、红玉色眼睛。到窗边给泰麒披衣，下阶前拉整衣摆。",
+      "variant": "winter"
     }
   ]
 }

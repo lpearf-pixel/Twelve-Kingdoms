@@ -7,7 +7,7 @@
   ],
   "group": "戴国与蓬山",
   "role": "戴国将军",
-  "focus": "升山装、骑装与铠甲，受花斜背另查",
+  "focus": "升山装、骑装与铠甲，受花斜背另查，小说〈冬荣〉另查皮甲与骑兽",
   "variants": [
     {
       "id": "candidate",
@@ -39,6 +39,12 @@
       "id": "twilight_cover",
       "title": "出版 · 黄昏之岸卷封",
       "note": "失踪与搜寻阶段的组合构图，不能据此认定同场或回戴造型。",
+      "frame_ids": []
+    },
+    {
+      "id": "winter",
+      "title": "小说 · 冬荣 · 戴宫冬日",
+      "note": "皮甲与骑兽。仅正文，未核画面。",
       "frame_ids": []
     }
   ],
@@ -274,6 +280,17 @@
       "source": "新潮社《黄昏之岸》插画说明（2014-04-15）",
       "url": "https://www.shinchosha.co.jp/12kokuki/log/65.html",
       "evidence": "publisher_commentary"
+    },
+    {
+      "subject": "C023",
+      "object": "C092",
+      "subject_name": "李斋",
+      "object_name": "飞燕",
+      "relation": "牵自己的骑兽入庭",
+      "period": "小说〈冬荣〉开篇，戴宫庭院，尚未前往云海",
+      "source": "尖端《华胥之幽梦》〈冬荣〉开篇 · 庭院至云海石阶（城邦试读，无印页）",
+      "url": "https://www.cite.com.tw/book?id=61837",
+      "evidence": "publisher_synopsis"
     }
   ],
   "candidate_episodes": [
@@ -319,6 +336,13 @@
       "kind": "出版社插画说明",
       "notes": "泰麒向李斋赠花祝贺。旧编号 BOOK9P43-C023 所引 2014-03-14 校样照不作人物图，赠花图未与第43页配对。",
       "variant": "tai_before"
+    },
+    {
+      "source": "尖端《华胥之幽梦》〈冬荣〉开篇 · 庭院至云海石阶（城邦试读，无印页）",
+      "url": "https://www.cite.com.tw/book?id=61837",
+      "kind": "小说正文",
+      "notes": "穿皮甲，牵着自己的骑兽飞燕，先跪下向泰麒行礼。皮甲颜色和鞋履未明。",
+      "variant": "winter"
     }
   ]
 }

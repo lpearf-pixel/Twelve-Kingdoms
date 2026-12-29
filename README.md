@@ -226,6 +226,8 @@
 
 以小野不由美的原著为叙事依据，承接已播动画，保留传统二维手绘质感。世界资料库用于核对历史、人物和制度，不让模型自行续写历史。
 
+[〈冬荣〉戴宫六人](docs/portraits.md#冬荣里的戴宫冬衣与皮甲) · 小说补记泰麒长大衣与庭院皮甲。[采王 08:56](docs/stills.md#采王) 补核领面与耳珠，旧图增加 4 个取色点。正片数量不变。
+
 ## [按人物查看彩色档案与关系](characters/)
 
 |[中岛阳子](characters/C001/) · 第 30 集|[珠晶](characters/C017/) · 第 28 集|[供麒](characters/C018/) · 第 27 集左侧|
@@ -242,7 +244,7 @@
 
 [景麒](characters/C002/) · [乐俊](characters/C003/) · [铃](characters/C004/) · [祥琼](characters/C005/) · [泰麒](characters/C021/) · [骁宗](characters/C022/) · [李斋](characters/C023/) · [尚隆](characters/C030/) · [六太](characters/C031/)
 
-[姓名查询](characters/index.json) · [关系表](characters/relations.json) · [单人数据示例](characters/C001/profile.json)。个人页包含同框补注和新增取色，[66 张正片截图、108 条人物标注](docs/stills.md)与[376 个实测取色点](docs/character-assets.md)分开计数。
+[姓名查询](characters/index.json) · [关系表](characters/relations.json) · [单人数据示例](characters/C001/profile.json)。个人页包含同框补注和新增取色，[66 张正片截图、108 条人物标注](docs/stills.md)与[380 个实测取色点](docs/character-assets.md)分开计数。
 
 |[渡边老师](characters/C053/) · 01 集 10:36|[天犬](characters/C052/)与更夜 · 41 集 09:16|
 |---|---|

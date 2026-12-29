@@ -9,8 +9,15 @@
   ],
   "group": "戴国与蓬山",
   "role": "戴国相关，配音署名巌趙",
-  "focus": "发须、领缘和全身站姿",
-  "variants": [],
+  "focus": "发须、领缘和全身站姿，小说〈冬荣〉另查牵骑兽、着皮甲",
+  "variants": [
+    {
+      "id": "winter",
+      "title": "小说 · 冬荣 · 戴宫冬日",
+      "note": "牵骑兽、着皮甲。仅正文，未核画面。",
+      "frame_ids": []
+    }
+  ],
   "frames": [],
   "colors": [],
   "publications": [],
@@ -28,6 +35,13 @@
       "url": "https://www.mau2.com/anime/juunikokuki/casts?page=2",
       "kind": "TV 配音定位",
       "notes": "巌趙 · 立木文彦。第 19 集配音表列巌趙，RENOTE 第 12 页称动画未登场。保留配音线索，出镜与否待核，不能据此认定服装或军职。"
+    },
+    {
+      "source": "尖端《华胥之幽梦》〈冬荣〉开篇 · 庭院至云海石阶（城邦试读，无印页）",
+      "url": "https://www.cite.com.tw/book?id=61837",
+      "kind": "小说正文",
+      "notes": "身形高大，笑时身体随之晃动。与阿选同在牵骑兽的皮甲队列中，不能据此认定第19集穿同一套。",
+      "variant": "winter"
     }
   ]
 }

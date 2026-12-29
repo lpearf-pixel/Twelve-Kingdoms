@@ -7,7 +7,7 @@
   ],
   "group": "其他国家与使令",
   "role": "才国之王",
-  "focus": "朝服",
+  "focus": "朝服，第27集对照耳珠明暗与领面层次",
   "variants": [
     {
       "id": "court27",
@@ -38,7 +38,7 @@
       "time": "08:56",
       "source": "https://tubitv.com/tv-shows/556891/s01-e27-a-great-distance-in-the-wind-the-sky-at-dawn-pt-5",
       "view": "正面特写",
-      "notes": "灰发后梳，双排青绿耳坠。眼睑下垂，嘴微张。两耳下各有两串青绿珠，画左两串末端错开。额角和眼尾有横纹，画面下缘只露一段金边，鞋未入画。",
+      "notes": "灰发后梳，双排青绿耳坠。眼睑下垂，嘴微张。两耳下各有两串青绿珠，画左两串末端错开。额角和眼尾有横纹，画面下缘可见金边、青色领面和蓝灰外缘，画左肩还露出米白衣片。簪顶和胸以下出画，鞋不可见。",
       "variant": "court27",
       "path": "assets/stills/ep27/08-56.jpg",
       "url": "https://raw.githubusercontent.com/lpearf-pixel/Twelve-Kingdoms/main/assets/stills/ep27/08-56.jpg",
@@ -90,6 +90,42 @@
         316
       ],
       "frame": "M27-02"
+    },
+    {
+      "part": "额部",
+      "hex": "#CEBBAD",
+      "xy": [
+        310,
+        147
+      ],
+      "frame": "M27-01"
+    },
+    {
+      "part": "画右耳珠亮面",
+      "hex": "#32A091",
+      "xy": [
+        417,
+        336
+      ],
+      "frame": "M27-01"
+    },
+    {
+      "part": "画左蓝灰领缘",
+      "hex": "#8494AB",
+      "xy": [
+        190,
+        430
+      ],
+      "frame": "M27-01"
+    },
+    {
+      "part": "画左青色领面",
+      "hex": "#4F6F80",
+      "xy": [
+        225,
+        438
+      ],
+      "frame": "M27-01"
     }
   ],
   "publications": [

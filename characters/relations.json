@@ -1494,5 +1494,38 @@
     "source": "尖端新译《风之海 迷宫之岸》第一章第2节 · 海桐泉（城邦试读）",
     "url": "https://www.cite.com.tw/book?id=103739",
     "evidence": "publisher_synopsis"
+  },
+  {
+    "subject": "C022",
+    "object": "C021",
+    "subject_name": "骁宗",
+    "object_name": "泰麒",
+    "relation": "为其披衣，抱下石阶",
+    "period": "小说〈冬荣〉开篇，在告知出访任务之前",
+    "source": "尖端《华胥之幽梦》〈冬荣〉开篇 · 庭院至云海石阶（城邦试读，无印页）",
+    "url": "https://www.cite.com.tw/book?id=61837",
+    "evidence": "publisher_synopsis"
+  },
+  {
+    "subject": "C023",
+    "object": "C092",
+    "subject_name": "李斋",
+    "object_name": "飞燕",
+    "relation": "牵自己的骑兽入庭",
+    "period": "小说〈冬荣〉开篇，戴宫庭院，尚未前往云海",
+    "source": "尖端《华胥之幽梦》〈冬荣〉开篇 · 庭院至云海石阶（城邦试读，无印页）",
+    "url": "https://www.cite.com.tw/book?id=61837",
+    "evidence": "publisher_synopsis"
+  },
+  {
+    "subject": "C021",
+    "object": "C092",
+    "subject_name": "泰麒",
+    "object_name": "飞燕",
+    "relation": "征得李斋同意后抚摸",
+    "period": "小说〈冬荣〉开篇，庭院相遇，未发生换乘",
+    "source": "尖端《华胥之幽梦》〈冬荣〉开篇 · 庭院至云海石阶（城邦试读，无印页）",
+    "url": "https://www.cite.com.tw/book?id=61837",
+    "evidence": "publisher_synopsis"
   }
 ]

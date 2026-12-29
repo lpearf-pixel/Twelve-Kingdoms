@@ -7,8 +7,15 @@
   ],
   "group": "戴国与蓬山",
   "role": "戴国将领",
-  "focus": "军装，优先查出版资料",
-  "variants": [],
+  "focus": "军装，优先查出版资料，小说〈冬荣〉另查牵骑兽、着皮甲",
+  "variants": [
+    {
+      "id": "winter",
+      "title": "小说 · 冬荣 · 戴宫冬日",
+      "note": "牵骑兽、着皮甲。仅正文，未核画面。",
+      "frame_ids": []
+    }
+  ],
   "frames": [],
   "colors": [],
   "publications": [
@@ -50,5 +57,14 @@
   "artbook_pages": "白银卷4封面（青阳之曲 34），白银卷二31、卷三267页（展目169、179，仅目录）",
   "turnaround": "未核齐",
   "missing": "含鞋全身与军装侧背，动画出场待核",
-  "production_ready": false
+  "production_ready": false,
+  "knowledge_notes": [
+    {
+      "source": "尖端《华胥之幽梦》〈冬荣〉开篇 · 庭院至云海石阶（城邦试读，无印页）",
+      "url": "https://www.cite.com.tw/book?id=61837",
+      "kind": "小说正文",
+      "notes": "与岩赵同属庭院中穿皮甲、牵骑兽的一行。此处不指定坐骑姓名，也不以此认定卷封服色。",
+      "variant": "winter"
+    }
+  ]
 }
