@@ -8,7 +8,7 @@
   ],
   "group": "雁国",
   "role": "雁国文官",
-  "focus": "高冠、白巾及衣摆，第40集青襟与菱纹前片分查",
+  "focus": "高冠、白巾及衣摆，第40集青襟与菱纹前片、第41集往事棕带与青绿横边分查",
   "variants": [
     {
       "id": "present",
@@ -23,7 +23,7 @@
     {
       "id": "past",
       "title": "雁国 · 往事",
-      "note": "深色腰封。",
+      "note": "往事中紫灰上衣下有深色腰封，棕带横过腰间，深灰前片近画底处有青绿横边。脚出画。",
       "frame_ids": [
         "TV41-29"
       ]
@@ -72,7 +72,7 @@
       "time": "21:16",
       "source": "https://tubitv.com/tv-shows/556905/s01-e41-sea-god-of-the-east-azure-sea-of-the-west-pt-1",
       "view": "近正面",
-      "notes": "右起第二，白巾垂至肩，暗色腰封。高冠下两条白巾夹脸，画右衣袖受帷湍遮挡，脚出画。",
+      "notes": "右起第二，高冠下两条白巾沿脸侧垂至肩。往事中紫灰上衣下有深色腰封，棕带横过腰间，深灰前片近画底处有青绿横边。帷湍挡住画右衣袖，脚出画。",
       "variant": "past",
       "path": "assets/stills/ep41/21-16.jpg",
       "url": "https://raw.githubusercontent.com/lpearf-pixel/Twelve-Kingdoms/main/assets/stills/ep41/21-16.jpg",
@@ -142,6 +142,42 @@
         317
       ],
       "frame": "H4001"
+    },
+    {
+      "part": "往事紫灰上衣",
+      "hex": "#626078",
+      "xy": [
+        551,
+        178
+      ],
+      "frame": "TV41-29"
+    },
+    {
+      "part": "往事棕带",
+      "hex": "#3E392E",
+      "xy": [
+        536,
+        214
+      ],
+      "frame": "TV41-29"
+    },
+    {
+      "part": "往事深灰前片",
+      "hex": "#434343",
+      "xy": [
+        533,
+        252
+      ],
+      "frame": "TV41-29"
+    },
+    {
+      "part": "往事青绿横边",
+      "hex": "#7A998B",
+      "xy": [
+        532,
+        315
+      ],
+      "frame": "TV41-29"
     }
   ],
   "publications": [],
