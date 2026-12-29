@@ -366,8 +366,8 @@ BOOK2R-C003 · 鼠形仰望阳子，圆耳、眼周深浅毛色分界、口鼻�
 |---|---|
 |[![乐俊 人形右向侧坐](../assets/stills/ep40/04-14.jpg)](../assets/stills/ep40/04-14.jpg)|[第 40 集](https://tubitv.com/tv-shows/556904/s01-e40-ally-of-the-moon) **04:14** · L4001<br>**人形右向侧坐**<br>左起第二，身体斜向前，脸转向画面右侧，闭口平视。深灰短发向两侧分开，耳侧发梢外翘，灰绿交领露出白边，外袍蓝灰。桌沿遮腰，脚出画。 [同访玄英宫的剧情依据](https://www.myvideo.net.tw/details/amp/0/330245)|
 |[![乐俊 鼠形斜背远景](../assets/stills/ep06/22-16.jpg)](../assets/stills/ep06/22-16.jpg)|[第 6 集](https://tubitv.com/tv-shows/556870/s01-e06-shadow-of-the-moon-sea-of-the-shadow-pt-6) **22:16** · R0602<br>**鼠形斜背远景**<br>画左鼠形斜背，背上黄褐色斜带与浅色包裹相邻，连接处不清，无法确认是否为腰带。双脚可见，尾端出左边界。|
-|[![乐俊 鼠形正面全身](../assets/stills/ep06/21-34.jpg)](../assets/stills/ep06/21-34.jpg)|[第 6 集](https://tubitv.com/tv-shows/556870/s01-e06-shadow-of-the-moon-sea-of-the-shadow-pt-6) **21:34** · R0601<br>**鼠形正面全身**<br>画左低头，浅色腹毛延伸至下腹，两前爪在胸前分开。画右肩旁见黄褐色颈巾，尾巴向画右伸出，尾尖上翘。双后足入画。灰色额毛下方，浅色鼻梁两旁各有深色眼斑，耳尖向两侧伸出。|
-|[![乐俊 鼠形仰头](../assets/stills/ep06/05-39.jpg)](../assets/stills/ep06/05-39.jpg)|[第 6 集](https://tubitv.com/tv-shows/556870/s01-e06-shadow-of-the-moon-sea-of-the-shadow-pt-6) **05:39** · TV06-07<br>**鼠形仰头**<br>灰色背毛、米白口鼻和粉灰耳内，右耳外缘出画。|
+|[![乐俊 鼠形正面全身](../assets/stills/ep06/21-34.jpg)](../assets/stills/ep06/21-34.jpg)|[第 6 集](https://tubitv.com/tv-shows/556870/s01-e06-shadow-of-the-moon-sea-of-the-shadow-pt-6) **21:34** · R0601<br>**鼠形正面全身**<br>画左低头，浅色腹毛延伸至下腹，两前爪在胸前分开。画右肩旁见黄褐色颈巾，尾巴向画右伸出，尾尖上翘。双后足入画。灰色额毛下方，浅色鼻梁两旁各有深色眼斑，耳尖向两侧伸出。两后足脚尖朝外，尾巴从画右后足上方伸出，浅色尾端与地面之间有一线空隙。|
+|[![乐俊 鼠形仰头](../assets/stills/ep06/05-39.jpg)](../assets/stills/ep06/05-39.jpg)|[第 6 集](https://tubitv.com/tv-shows/556870/s01-e06-shadow-of-the-moon-sea-of-the-shadow-pt-6) **05:39** · TV06-07<br>**鼠形仰头**<br>灰色背毛、米白口鼻和粉灰耳内，画面右侧耳廓外缘出画。闭眼，口鼻朝画左上方，两侧长须向下弯。画右耳内有粉褐亮面和灰紫暗褶，颊下阴影延至颈前，足部出画。|
 
 ### 大木铃
 
