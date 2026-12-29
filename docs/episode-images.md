@@ -1,5 +1,16 @@
 # 分集彩色参考
 
+## 行旅腰结与雪中发束
+
+[Hulu 日本分集页](https://www.hulu.jp/the-twelve-kingdoms/assets?ht=episode&so=ena) · 2026-12-29 核看。沿用四条 U-NEXT 编号，以下只描述 Hulu 可见范围，时间码待核。取色坐标仍对应原配图。铃在第 23 集与第 26 集均低束发，领口只露局部，不能合并为同装。
+
+|Hulu 配图|人物与可见范围|
+|---|---|
+|[![第 10 集](https://images.prod.hjholdings.tv/d3urerHm/uploads/migration/215c7da8-e0c6-4b56-86a9-e44cc43a7e61.jpg?h=447&q=80&w=331)](https://images.prod.hjholdings.tv/d3urerHm/uploads/migration/215c7da8-e0c6-4b56-86a9-e44cc43a7e61.jpg?h=447&q=80&w=331)|[阳子](../characters/C001/) · UN10-C001 · `journey`<br>画面中央的浅色腰结向两侧展开，结下垂着窄布条。画右前臂抬起，深色袖口翻出一圈灰紫内面，手指搭在兽背上。下缘截断腰片，未见鞋。|
+|[![第 23 集](https://images.prod.hjholdings.tv/d3urerHm/uploads/migration/4bb80d7f-42b9-4f5f-b757-311deec228f0.jpg?h=447&q=80&w=331)](https://images.prod.hjholdings.tv/d3urerHm/uploads/migration/4bb80d7f-42b9-4f5f-b757-311deec228f0.jpg?h=447&q=80&w=331)|[铃](../characters/C004/) · UN23-C004 · `snow23`<br>额前两束细发分开，画右一绺压过眉尾，低马尾根部露出浅色束带。下缘只露一小段白领，肩下出画。|
+|[![第 24 集](https://images.prod.hjholdings.tv/d3urerHm/uploads/migration/750d3ada-7f36-4e36-9269-91747f4fc884.jpg?h=447&q=80&w=331)](https://images.prod.hjholdings.tv/d3urerHm/uploads/migration/750d3ada-7f36-4e36-9269-91747f4fc884.jpg?h=447&q=80&w=331)|[祥琼](../characters/C005/) · UN24-C005 · `village`<br>蓝紫发束从头巾下贴着眼尾垂到颊边，发梢向外挑。下唇与浅色领缘之间露出一小段下颌。肩下出画。|
+|[![第 26 集](https://images.prod.hjholdings.tv/d3urerHm/uploads/migration/79a2542d-a29b-4dcc-a557-58d12187b17b.jpg?h=447&q=80&w=331)](https://images.prod.hjholdings.tv/d3urerHm/uploads/migration/79a2542d-a29b-4dcc-a557-58d12187b17b.jpg?h=447&q=80&w=331)|[铃](../characters/C004/) · UN26-C004 · `rope26`<br>画左耳前的细发垂过颈侧。画右抬起的宽袖沿上缘露出两道尖角形亮面，下方有斜向褶线。手和鞋均出画。|
+
 ## 教室抬头与低头对照
 
 2026-12-29 · [U-NEXT 第 1 集](https://www.video.unext.jp/title/SID0002220)与 [Hulu 低头图](#教室内的鞋与发梢)对照。景麒抬头的姿势与[正片局部](../assets/stills/ep01/12-24.jpg)接近，但分集配图没有时间码。仅补教室视野。两人同属 `school`，逆光色样按返回的 700×393 PNG 左上角起算，取 5×5 像素各通道中位数。
