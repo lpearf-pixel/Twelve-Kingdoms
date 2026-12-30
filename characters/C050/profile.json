@@ -55,7 +55,7 @@
       "period": "小说下卷第十章，离开书房后。班渠应允，送达时间未见",
       "source": "尖端《风之万里 黎明之空》下卷第十章第1节 · 城邦内文试阅 P20",
       "url": "https://www.cite.com.tw/book?id=55752",
-      "evidence": "publisher_synopsis"
+      "evidence": "novel_text"
     },
     {
       "subject": "C002",
@@ -66,7 +66,7 @@
       "period": "小说《月之影》上卷，两兽同现后，直接指令可核，未据此判定永久从属",
       "source": "尖端《月之影 影之海》上卷 · 屋顶至防波堤（城邦试读，无印页）",
       "url": "https://www.cite.com.tw/book?id=44315",
-      "evidence": "publisher_synopsis"
+      "evidence": "novel_text"
     }
   ],
   "candidate_episodes": [

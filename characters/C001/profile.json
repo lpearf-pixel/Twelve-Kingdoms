@@ -1779,7 +1779,7 @@
       "period": "小说下卷第十章，书房问答续段。未确认升纮乘车",
       "source": "尖端《风之万里 黎明之空》下卷第十章第1节 · 城邦内文试阅（P20 标记前）",
       "url": "https://www.cite.com.tw/book?id=55752",
-      "evidence": "publisher_synopsis"
+      "evidence": "novel_text"
     },
     {
       "subject": "C001",
@@ -1790,7 +1790,7 @@
       "period": "小说下卷第十章，离开书房后。班渠应允，送达时间未见",
       "source": "尖端《风之万里 黎明之空》下卷第十章第1节 · 城邦内文试阅 P20",
       "url": "https://www.cite.com.tw/book?id=55752",
-      "evidence": "publisher_synopsis"
+      "evidence": "novel_text"
     },
     {
       "subject": "C068",
@@ -1801,7 +1801,7 @@
       "period": "小说《月之影》上卷，港边，景麒随后说明。阳子此时尚未理清名称与种类",
       "source": "尖端《月之影 影之海》上卷 · 屋顶至防波堤（城邦试读，无印页）",
       "url": "https://www.cite.com.tw/book?id=44315",
-      "evidence": "publisher_synopsis"
+      "evidence": "novel_text"
     }
   ],
   "candidate_episodes": [

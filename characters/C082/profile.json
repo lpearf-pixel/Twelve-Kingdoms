@@ -9,7 +9,7 @@
   ],
   "group": "蓬莱",
   "role": "高里要在蓬莱的弟弟",
-  "focus": "幼年和年长分查",
+  "focus": "幼年和年长分查，小说另查前一天取球回忆",
   "variants": [
     {
       "id": "child",
@@ -21,6 +21,12 @@
       "id": "older",
       "title": "蓬莱 · 年长",
       "note": "第15、16、20集署要の弟 卓。未核具体镜头。",
+      "frame_ids": []
+    },
+    {
+      "id": "snow_novel",
+      "title": "小说 · 雪庭前的回忆",
+      "note": "序章只称弟弟，沿用人物索引。电视版的幼年与年长镜头另查。",
       "frame_ids": []
     }
   ],
@@ -64,6 +70,15 @@
       "variant": null,
       "episode": null,
       "time": null
+    }
+  ],
+  "knowledge_notes": [
+    {
+      "source": "尖端《风之海 迷宫之岸》2025 新译 版 · 序章（城邦试读，无印页）",
+      "url": "https://www.cite.com.tw/book?id=103739",
+      "kind": "小说正文",
+      "notes": "弟弟指称哥哥弄湿了洗手间地面，哥哥否认。棒球落进仓库与墙的缝隙、弟弟因取不出而哭，是前一天的回忆。没有写弟弟目击伸手的一幕。",
+      "variant": "snow_novel"
     }
   ]
 }

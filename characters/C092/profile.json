@@ -40,7 +40,7 @@
       "period": "小说〈冬荣〉开篇，戴宫庭院，尚未前往云海",
       "source": "尖端《华胥之幽梦》〈冬荣〉开篇 · 庭院至云海石阶（城邦试读，无印页）",
       "url": "https://www.cite.com.tw/book?id=61837",
-      "evidence": "publisher_synopsis"
+      "evidence": "novel_text"
     },
     {
       "subject": "C021",
@@ -51,7 +51,7 @@
       "period": "小说〈冬荣〉开篇，庭院相遇，未发生换乘",
       "source": "尖端《华胥之幽梦》〈冬荣〉开篇 · 庭院至云海石阶（城邦试读，无印页）",
       "url": "https://www.cite.com.tw/book?id=61837",
-      "evidence": "publisher_synopsis"
+      "evidence": "novel_text"
     }
   ],
   "candidate_episodes": [],

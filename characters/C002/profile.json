@@ -561,7 +561,7 @@
       "period": "小说《月之影》上卷，两兽同现后，直接指令可核，未据此判定永久从属",
       "source": "尖端《月之影 影之海》上卷 · 屋顶至防波堤（城邦试读，无印页）",
       "url": "https://www.cite.com.tw/book?id=44315",
-      "evidence": "publisher_synopsis"
+      "evidence": "novel_text"
     },
     {
       "subject": "C002",
@@ -572,7 +572,7 @@
       "period": "小说《月之影》上卷，离开屋顶前，任务明确，兽形对应另列推断",
       "source": "尖端《月之影 影之海》上卷 · 屋顶至防波堤（城邦试读，无印页）",
       "url": "https://www.cite.com.tw/book?id=44315",
-      "evidence": "publisher_synopsis"
+      "evidence": "novel_text"
     },
     {
       "subject": "C051",
@@ -583,7 +583,7 @@
       "period": "小说《月之影》上卷，屋顶，阳子掷剑前",
       "source": "尖端《月之影 影之海》上卷 · 屋顶至防波堤（城邦试读，无印页）",
       "url": "https://www.cite.com.tw/book?id=44315",
-      "evidence": "publisher_synopsis"
+      "evidence": "novel_text"
     },
     {
       "subject": "C056",
@@ -594,7 +594,7 @@
       "period": "小说《月之影》上卷，屋顶，阳子掷剑后",
       "source": "尖端《月之影 影之海》上卷 · 屋顶至防波堤（城邦试读，无印页）",
       "url": "https://www.cite.com.tw/book?id=44315",
-      "evidence": "publisher_synopsis"
+      "evidence": "novel_text"
     }
   ],
   "candidate_episodes": [

@@ -58,12 +58,18 @@ for number in (39,43):
 sources.update(data.get('tv_dialogue_sources', {}))
 sources.update(data.get('tv_sources', {}))
 sources.update(data.get('credit_sources', {}))
+# Chapter excerpts are primary narrative text even when hosted on a book page.
+novel_text_sources = {
+    'windLower12', 'windLower16', 'tonan13', 'bird13',
+    'citeWind10', 'citeWind20', 'tonanInnTW', 'windSpringTW', 'winterTW',
+    'twilightGardenTW', 'birdTW', 'moonRoofTW', 'sea14Root', 'sea25Root', 'sea25Snow',
+}
 edges = []
 for a, b, label, period, key in data['edges']:
     title, url = sources[key]
     edges.append(dict(subject=ids[a], object=ids[b], subject_name=a, object_name=b,
                       relation=label, period=period, source=title, url=url,
-                      evidence='tv_dialogue_secondary' if key in data.get('tv_dialogue_sources', {}) else 'tv_synopsis' if key in data.get('tv_sources', {}) else {'windLower12':'novel_text','windLower16':'novel_text','tonan13':'novel_text','bird13':'novel_text','kokeiText':'novel_excerpt_secondary','flowers65':'publisher_commentary','kasho185':'publisher_commentary','D39':'tv_synopsis','D43':'tv_synopsis','D40':'tv_synopsis','T03':'tv_preview','KEI94':'provisional','EN7':'provisional','EN8':'provisional','HOU11':'provisional','KOU9':'provisional','K23':'provisional','R':'provisional','TV':'tv','F41':'tv','F01':'tv','CV15':'cast_credit','kizan135':'catalog','tonan114':'catalog','wind47':'catalog','silver177':'catalog','silver_tai':'catalog','AG13':'catalog','AG59':'catalog'}.get(key,'publisher_synopsis')))
+                      evidence='tv_dialogue_secondary' if key in data.get('tv_dialogue_sources', {}) else 'tv_synopsis' if key in data.get('tv_sources', {}) else 'novel_text' if key in novel_text_sources else {'kokeiText':'novel_excerpt_secondary','flowers65':'publisher_commentary','kasho185':'publisher_commentary','D39':'tv_synopsis','D43':'tv_synopsis','D40':'tv_synopsis','T03':'tv_preview','KEI94':'provisional','EN7':'provisional','EN8':'provisional','HOU11':'provisional','KOU9':'provisional','K23':'provisional','R':'provisional','TV':'tv','F41':'tv','F01':'tv','CV15':'cast_credit','kizan135':'catalog','tonan114':'catalog','wind47':'catalog','silver177':'catalog','silver_tai':'catalog','AG13':'catalog','AG59':'catalog'}.get(key,'publisher_synopsis')))
 save(out / 'relations.json', edges)
 colors = read('character-colors') + data['extra_colors']
 sample_points = {}
