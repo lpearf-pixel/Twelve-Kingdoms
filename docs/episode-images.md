@@ -1,5 +1,27 @@
 # 分集彩色参考
 
+## 行旅装袖口与祥琼眼部复核
+
+2026-12-30 对照 Bandai Channel 的四张同构图。下列图号沿用原平台记录，核对图只解释衣纹、表情与遮挡。取色坐标从核对图左上角起算，含左右黑边，按 960×540 返回图取 5×5 像素各通道中位数。时间码待核，色值仅代表该图光照。
+
+|核对图|原图号与可见细节|核对图局部色|
+|---|---|---|
+|[![第 10 集](https://image2.b-ch.com/ttl2/3246/3246010a.jpg?hh=540&impolicy=fitin&ww=960)](https://image2.b-ch.com/ttl2/3246/3246010a.jpg?hh=540&impolicy=fitin&ww=960)|[中岛阳子](../characters/C001/) · UN10-C001 · 画左手臂下垂，宽袖翻边下露出手腕和手指。画右屈肘，翻边外侧有一道窄暗线。浅灰腰结下两条宽布尾长短不一，画左一条外侧另垂窄带。仰拍至大腿，缺鞋。|下垂侧袖口 (301, 436) `#646466`|
+|[第 10 集](https://image2.b-ch.com/ttl2/3246/3246010a.jpg?hh=540&impolicy=fitin&ww=960)|[乐俊](../characters/C003/) · UN10-C003 · 鼠形仰头，颈巾结下两爪高低错开，画左爪较高。画右爪指尖向下，两腕间露出浅色腹毛。后足出画。|颈巾结 (179, 369) `#9D7757`|
+|[第 10 集](https://image2.b-ch.com/ttl2/3246/3246010a.jpg?hh=540&impolicy=fitin&ww=960)|[尚隆](../characters/C030/) · UN10-C030 · 画右腰带向左下倾斜，带下两枚黄褐圆饰中，靠画右的一枚被画缘截断。腿脚出画。|内侧圆饰 (822, 322) `#474531`|
+|[![第 3 集](https://image2.b-ch.com/ttl2/3246/3246003a.jpg?hh=540&impolicy=fitin&ww=960)](https://image2.b-ch.com/ttl2/3246/3246003a.jpg?hh=540&impolicy=fitin&ww=960)|[中岛阳子](../characters/C001/) · HU03-C001 · 头巾两侧在耳后向外鼓起，后片垂到肩头。画左袖口有宽浅边，手指在下唇下方，胸下出画。绿光下的包头巾装与束发行旅装分查。|绿光下袖口 (376, 492) `#51755D`|
+|[![第 9 集](https://image2.b-ch.com/ttl2/3246/3246009a.jpg?hh=540&impolicy=fitin&ww=960)](https://image2.b-ch.com/ttl2/3246/3246009a.jpg?hh=540&impolicy=fitin&ww=960)|[杉本优香](../characters/C038/) · UN09-C038 · 画右发尾在耳下分成尖束，后颈露出一小段皮肤。高领外沿压在肩部衣褶上方，黄褐肩带从画右下缘弯向肩后。胸下出画。|肩带 (739, 505) `#816A4B`|
+|[![第 31 集](https://image2.b-ch.com/ttl2/3246/3246031a.jpg?hh=540&impolicy=fitin&ww=960)](https://image2.b-ch.com/ttl2/3246/3246031a.jpg?hh=540&impolicy=fitin&ww=960)|[祥琼](../characters/C005/) · HU31-C005 · 双眼的圆形白亮点都落在虹膜下部，靠近下眼睑。未见沿面颊下滑的泪痕，无法仅凭亮点确定流泪。下唇有两处小亮点，肩下出画。|画左肩衣 (266, 519) `#5F6A6E`|
+
+<details><summary>核对图 SHA-256（按实际返回文件）</summary>
+
+- 第 3 集 `a1f8401cabbd46d013c2743683733f0ce9e279f9e955e4f6a77f63eba0362c5b`
+- 第 9 集 `52b8e2d59bd81200315888e7ab4c859c91743edc9f3472eebfba878b1b23c813`
+- 第 10 集 `9bb8709d5cdf214d71e7fbb3ff412f4c3afff85c5f129915dd4dc584ec1931ab`
+- 第 31 集 `bf523d1618b1f0eca2846ca99ca27e0acd59139b2da6bc65f5e467f50954ea61`
+
+</details>
+
 ## 巧国君臣与林间校服
 
 [ABEMA 第 3–4 集节目页](https://abema.tv/channels/everybody-anime/slots/DBQ5de3uyZ8LQ7)的第 3 集目录 `142-2_s1_p3`。2026-12-30 核看。AB03b 对应 thumb003，AB03c 对应 thumb001，编号不表示剧情顺序。按返回图像左上角起算，取 5×5 像素各通道中位数，保留林间偏色。两图均无时间码，不能据同框推断谈话内容或当时知情范围。
@@ -270,7 +292,7 @@ Hulu 日本，2026-12-27 核看。各图时间码待核。取样来自返回的 
 |[![第 28 集](https://images.prod.hjholdings.tv/d3urerHm/uploads/migration/67a317df-3eca-448f-8779-2d8fb0f2d260.jpg?h=447&q=80&w=331)](https://www.hulu.jp/the-twelve-kingdoms/assets?ht=episode&so=ena)|[兰玉](../characters/C012/) · HU28-C012 · 右向侧面。画左前景，齐刘海、耳前长鬓和颈后浅褐色结带可辨，浅黄立领外叠深边。头顶和肩下出画，未见鞋。 夕照领面 <code>#DAC69B</code><br>[中岛阳子](../characters/C001/) · HU28-C001 · 右向侧面。画右后方，红色额发分束，长发垂过下颌，后脑受遮。肩下及鞋出画，无法核对整套服装。 夕照额发 <code>#B26646</code>|
 |[![第 3 集](https://images.prod.hjholdings.tv/d3urerHm/uploads/migration/15c486c7-5435-407d-82ff-c5afe0fafb76.jpg?h=447&q=80&w=331)](https://www.hulu.jp/the-twelve-kingdoms/assets?ht=episode&so=ena)|[中岛阳子](../characters/C001/) · HU03-C001 · 近正面。头巾下露出额发，手指抵唇，画左肩后露出斜向包布剑柄。头巾顶端及胸下裁切，鞋出画。全图偏绿。 绿光头巾 <code>#374F3A</code>|
 |[![第 13 集](https://images.prod.hjholdings.tv/d3urerHm/uploads/migration/836eeb52-18fd-48e6-bd0f-8e429e736837.jpg?h=447&q=80&w=331)](https://www.hulu.jp/the-twelve-kingdoms/assets?ht=episode&so=ena)|[景麒](../characters/C002/) · HU13-C002 · 受缚近正面。低头，面前细带交叉，肩上多层包布向胸前斜绕，深色披布的亮褶向下分叉。下摆及脚出画。仅补 AT13 视野。 披布暗面 <code>#070906</code>|
-|[![第 31 集](https://images.prod.hjholdings.tv/d3urerHm/uploads/migration/253c90e6-1d40-44dc-9f98-0b2e4e8d22e1.jpg?h=447&q=80&w=331)](https://www.hulu.jp/the-twelve-kingdoms/assets?ht=episode&so=ena)|[祥琼](../characters/C005/) · HU31-C005 · 倾头特写。眼角含泪，双唇闭合，下颌轮廓完整，蓝紫发束垂至颈旁。头顶与肩下出画，未见鞋。仅补 EP31 视野。 画左发束 <code>#545C78</code>|
+|[![第 31 集](https://images.prod.hjholdings.tv/d3urerHm/uploads/migration/253c90e6-1d40-44dc-9f98-0b2e4e8d22e1.jpg?h=447&q=80&w=331)](https://www.hulu.jp/the-twelve-kingdoms/assets?ht=episode&so=ena)|[祥琼](../characters/C005/) · HU31-C005 · 倾头特写。虹膜下部有亮点，双唇闭合，下颌轮廓完整，蓝紫发束垂至颈旁。头顶与肩下出画，未见鞋。仅补 EP31 视野。 画左发束 <code>#545C78</code>|
 
 第 28 集前景的齐刘海、颊侧发束、颈后结带和浅领深边与[兰玉已采纳参考 AC14536](../characters/C012/)相符。仅据此辅助辨认，裙鞋仍待正片核对。同框不能证明兰玉当时知道阳子是景王。阳子用 `sunset28` 分查，不拼入行旅装或朝服。
 
@@ -538,7 +560,7 @@ U-NEXT · 2026-12-21 · 6 张配图，7 条标注。第 25 集同框按人分列
 |[![第 27 集](https://canvas-lb.tubitv.com/opts/kvHSCkrsVCPTqA==/5b2a7e77-0eff-4935-a570-9f2428b430cc/CIAFEOgCOgUxLjEuOQ==)](https://tubitv.com/tv-shows/556891/s01-e27-a-great-distance-in-the-wind-the-sky-at-dawn-pt-5)|第 27 集<br>[大木铃](../characters/C004/) · EP27-C004 · 斜正面　额发中分，长发垂下，眉头向上，眼角有泪。衣身不可见。|
 |[![第 28 集](https://canvas-lb.tubitv.com/opts/slZ8wbABOqk6Ow==/6cf0bb8f-eff6-4997-8a75-1eda61bbc022/CIAFEOgCOgUxLjEuOQ==)](https://tubitv.com/tv-shows/556892/s01-e28-a-great-distance-in-the-wind-the-sky-at-dawn-pt-6)|第 28 集<br>[祥琼](../characters/C005/) · EP28-C005 · 正面　紫色眼睛，蓝紫波浪长发，微张嘴，肩下出画。|
 |[![第 30 集](https://canvas-lb.tubitv.com/opts/3nXHko2GhnOgew==/e43a7565-a788-4d98-9e88-3c5259091dcb/CIAFEOgCOgUxLjEuOQ==)](https://tubitv.com/tv-shows/556894/s01-e30-a-great-distance-in-the-wind-the-sky-at-dawn-pt-8)|第 30 集<br>[祥琼](../characters/C005/) · EP30-C005 · 斜正面　低头垂眼，浅粉内领，深色波浪发沿两肩垂下。|
-|[![第 31 集](https://canvas-lb.tubitv.com/opts/wQhQWYTAhEcNlg==/edefdaa1-8a46-4ff0-9e63-cd371af00f4a/CIAFEOgCOgUxLjEuOQ==)](https://tubitv.com/tv-shows/556895/s01-e31-a-great-distance-in-the-wind-the-sky-at-dawn-reminiscence-chapter)|第 31 集<br>[祥琼](../characters/C005/) · EP31-C005 · 倾头特写　蓝紫发丝掠过眉旁，眼角带泪，口部局部出画。|
+|[![第 31 集](https://canvas-lb.tubitv.com/opts/wQhQWYTAhEcNlg==/edefdaa1-8a46-4ff0-9e63-cd371af00f4a/CIAFEOgCOgUxLjEuOQ==)](https://tubitv.com/tv-shows/556895/s01-e31-a-great-distance-in-the-wind-the-sky-at-dawn-reminiscence-chapter)|第 31 集<br>[祥琼](../characters/C005/) · EP31-C005 · 倾头特写　蓝紫发丝掠过眉旁，眼内亮点可见，泪水待核，口部局部出画。|
 |[![第 32 集](https://canvas-lb.tubitv.com/opts/0YQ4o0vFRu73NQ==/a7b98737-aba0-42e3-97f7-fb8b10df528c/CIAFEOgCOgUxLjEuOQ==)](https://tubitv.com/tv-shows/556896/s01-e32-a-great-distance-in-the-wind-the-sky-at-dawn-pt-9)|第 32 集<br>[大木铃](../characters/C004/) · EP32-C004 · 正面　束发，额前两缕碎发，抬眼皱眉，衣身不可见。|
 |[![第 33 集](https://canvas-lb.tubitv.com/opts/zs4qoACUKYTDog==/017679fb-ea76-4b25-85a6-1c0f2f118ebc/CIAFEOgCOgUxLjEuOQ==)](https://tubitv.com/tv-shows/556897/s01-e33-a-great-distance-in-the-wind-the-sky-at-dawn-pt-10)|第 33 集<br>[大木铃](../characters/C004/) · EP33-C004 · 近正面　束发，白色内领和深色交领，眉间收紧。|
 |[![第 34 集](https://canvas-lb.tubitv.com/opts/C1D47iMD7HSNrg==/8b14311a-7280-4fe4-af19-506c305ff2b2/CIAFEOgCOgUxLjEuOQ==)](https://tubitv.com/tv-shows/556898/s01-e34-a-great-distance-in-the-wind-the-sky-at-dawn-pt-11)|第 34 集<br>[祥琼](../characters/C005/) · EP34-C005 · 俯拍近正面　蓝紫长发，灰绿外层配粉色交领，发梢出画。|
