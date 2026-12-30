@@ -7,7 +7,7 @@
   ],
   "group": "其他国家与使令",
   "role": "芳国相关，配音署名小庸",
-  "focus": "冠帽、发须与官服",
+  "focus": "冠帽、发须与官服，分查使者到访与书房留信",
   "variants": [],
   "frames": [],
   "colors": [],
@@ -21,6 +21,18 @@
   "missing": "首张可辨认正片图",
   "production_ready": false,
   "knowledge_notes": [
+    {
+      "source": "十二国記データベース · 人名録「小庸」",
+      "url": "https://12db.main.jp/db/08.html",
+      "kind": "小说人名索引（待核）",
+      "notes": "《乘月》条目称小庸为年长男子，仲鞑在位时任天官长，政变后由月溪指名为冢宰。索引列 75、87、118 页，版本及原页待核。不可据此判定 TV 发须、冠帽或服色。"
+    },
+    {
+      "source": "びんのなか · 《华胥之幽梦》「乗月」读书笔记",
+      "url": "https://polyhedronglass.hatenablog.com/entry/2020/05/11/003757",
+      "kind": "小说二手梗概（待核）",
+      "notes": "先向来使青辛（桓魋）说明月溪拒收的缘由，再劝月溪收信。后在书房留下两封信。递信不等于在场读信。"
+    },
     {
       "source": "第 40 集配音表",
       "url": "https://www.mau2.com/anime/juunikokuki/ep/40",

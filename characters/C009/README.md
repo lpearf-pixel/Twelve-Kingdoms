@@ -28,6 +28,10 @@
 
 - [桓魋](../C009/) → [祥琼](../C005/)　在明郭救下被士兵追赶的祥琼 · TV 第34集，在府邸谈话之前　[TV 第34集 · Apple TV 日本分集简介](https://tv.apple.com/jp/episode/%E9%A2%A8%E3%81%AE%E4%B8%87%E9%87%8C-%E9%BB%8E%E6%98%8E%E3%81%AE%E7%A9%BA--%E5%8D%81%E4%B8%80%E7%AB%A0/umc.cmc.2svm7ozvnx2oocdwyilos4esd?showId=umc.cmc.2dietkwrdddpedk32ar757bd5)
 
+## 二手文献线索
+
+**小说二手梗概（待核）** · [びんのなか · 《华胥之幽梦》「乗月」读书笔记](https://polyhedronglass.hatenablog.com/entry/2020/05/11/003757)　《乘月》以青辛之名出使芳国。月溪拒收后，小庸向青辛解释缘由。与后来小庸留下两封信分开，不能由此推定青辛已知信中内容。
+
 ## 出版目录线索
 
 **出版目录** · [大阪展设定目录第 2 页](https://yamadakawaraban.ninja-web.net/TVanimationTwelveKingdomsCharacterBlueprintList_osaka20240502.pdf#page=2)　75a 青辛全身与背面（AG33b）、75b 表情6态（AG33a）。未核原稿，不能补作正片视角。
