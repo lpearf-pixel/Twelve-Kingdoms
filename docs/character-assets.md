@@ -1,5 +1,7 @@
 # 人物模型资产总览
 
+[风之海卷封复核](design-review.md#风之海卷封的三处出入) · 三处人物位置或姿态与旧注有出入。另核《魔性之子》美术室的高里要与广濑，查 `art_room`。
+
 ## 风之万里上卷的三人局部
 
 [![上卷封绘](https://www.shinchosha.co.jp/12kokuki/img/log/20130328_1.jpg)](https://www.shinchosha.co.jp/12kokuki/log/40.html)
@@ -536,7 +538,7 @@ Tubi 第 18 集 11:45，画左白汕子与画右蓉可低头，泰麒在前景�
 
 [东之海神卷封](portraits.md#东之海神卷封) · 尚隆、六太可用 `en_cover` 分查。另有[骊媚和斡由近景](design-review.md#雁国近景待核)待核，均缺首张正片。
 
-[风之海卷封](portraits.md#风之海卷封) · 泰麒、白汕子、骁宗可用 `sea_cover` 分查。新增[计都 C095](stills.md#计都)，仅有出版目录线索。
+[风之海卷封](portraits.md#风之海卷封) · 泰麒、白汕子、骁宗的 `sea_cover` 旧注待核，暂缓取色。新增[计都 C095](stills.md#计都)，仅有出版目录线索。
 
 ## 恭国与雁国同框取色
 

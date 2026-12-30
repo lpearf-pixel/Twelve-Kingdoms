@@ -8,7 +8,7 @@
   ],
   "group": "蓬莱",
   "role": "《魔性之子》教育实习生",
-  "focus": "先核出版图，勿用其他教师代替，美术室站姿西装单查，小说另查实习校门整装",
+  "focus": "先核出版图，勿用其他教师代替，美术室站姿西装单查，小说另查实习校门整装，P02 查美术室领带",
   "variants": [
     {
       "id": "intern",
@@ -42,11 +42,12 @@
       "id": "P02",
       "work": "魔性の子",
       "type": "头像",
-      "notes": "眼镜、短发、斜侧",
+      "notes": "近正面，眼睛望向画左，未见眼镜。短发侧分，手指抵唇，腕表为矩形表盘，领带有斜纹。胸下出画。与 BOOK1P055-C040 同图，黑白待定色。",
       "source": "https://www.shinchosha.co.jp/12kokuki/series/1.html",
       "image": "https://www.shinchosha.co.jp/12kokuki/img/common/chara/chara_thumb_11.jpg",
-      "status": "已查看",
-      "date": "2026-12-18"
+      "status": "出版局部，非正片",
+      "date": "2026-12-30",
+      "variant": "art_room"
     },
     {
       "id": "BOOK1-C040",

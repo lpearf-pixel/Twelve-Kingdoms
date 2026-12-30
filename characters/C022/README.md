@@ -4,13 +4,15 @@
 
 戴国升山者，后为泰王　｜　戴国与蓬山　｜　检索名 驍宗、ぎょうそう、泰王、たいおう、泰王骁宗
 
-**1 张电视画面**　升山服、军装和王服，第19集查低束与披肩叠褶，第19集查方片红边与灰绿袖褶，小说〈冬荣〉另查灰白发、红玉色眼睛，全集外封查宽袖与前幅，封绘查蓝袍金纹领，白银之墟人物栏 P22。画集查页 64全身与背面 AG24a，65表情6态 AG24b（仅展目），白银卷2封面（青阳之曲 30），DVD 封绘 11，风之海新潮卷封（青阳之曲12，展目46），总集篇封绘22（仅列名，位置未核），蓝光内封120（已看内容物缩图），白银卷一159页与英章同列（展目164，仅目录），附海报背面（展目340，仅核全集外封正面），CD 封绘 25（核发行方图）。待补 同装全身正侧背核验。
+**1 张电视画面**　升山服、军装和王服，第19集查低束与披肩叠褶，第19集查方片红边与灰绿袖褶，小说〈冬荣〉另查灰白发、红玉色眼睛，全集外封查宽袖与前幅，封绘查蓝袍金纹领，白银之墟人物栏 P22，P07 / P17 查人物栏近景。画集查页 64全身与背面 AG24a，65表情6态 AG24b（仅展目），白银卷2封面（青阳之曲 30），DVD 封绘 11，风之海新潮卷封（青阳之曲12，展目46），总集篇封绘22（仅列名，位置未核），蓝光内封120（已看内容物缩图），白银卷一159页与英章同列（展目164，仅目录），附海报背面（展目340，仅核全集外封正面），CD 封绘 25（核发行方图）。待补 同装全身正侧背核验。
 
 ![第 18 集 11:35 · 正面上身](../../assets/stills/ep18/11-35.jpg)
 
 [第 18 集 11:35 · 正面上身](https://tubitv.com/tv-shows/556882/s01-e18-sea-of-the-wind-shore-of-the-labyrinth-pt-4) · TV18-13 · candidate　白发后束，两侧长鬓。青色内领外罩金边深袍。内领在喉下交叠，浅金宽边横过胸前，画右细杆遮住部分领缘。眉头内收，双唇微分。画左长鬓末端向外折至浅金领边，面颊画左侧有一块边界清楚的阴影。腰以下出画。青色交领画左较暗，画右有斜向亮面。浅金宽边下方可见一条近竖直的深线，从胸前延伸到画面底边。
 
 ## 剧情阶段与造型判断（含剧透）
+
+**出版 · 风之海人物栏** `sea_portrait`　右向斜面，浅发低束，两侧长发垂过脸颊，红披肩下露出甲片。P07 和 P17 共用一图，不推定为两期造型。胸下出画。仅据人物栏，不据此认定卷封场次。　暂无已归类镜头
 
 **出版 · 白银之墟人物栏** `silver_portrait`　斜背向画右低头，浅发由红绳低束，卷曲发尾垂在背甲上。颊旁留长发，肩背布面有灰蓝卷纹，画右露出层叠甲片。仅限人物栏，具体场次待核。　暂无已归类镜头
 
@@ -24,7 +26,7 @@
 
 **第19集 · 披挂** `hunt`　按银发、灰色披挂与红色绑带查找。单独保留，勿与第18集金边深袍拼接。　暂无已归类镜头
 
-**出版 · 风之海新潮卷封** `sea_cover`　仅限这幅彩色封绘，勿与电视版服装或回戴期拼接。　暂无已归类镜头
+**出版 · 风之海新潮卷封** `sea_cover`　卷封构图与旧注有出入，暂缓取色和姿态判断。与电视版、回戴期分查。　暂无已归类镜头
 
 **出版 · 风之海蓝光内封** `box2_inner`　仅限发行方第二盒内容物缩图。右页上方白发人物，红色宽袍，双袖外展。下身被前景遮住，未见鞋。勿与第18集金边深袍拼接。　暂无已归类镜头
 
@@ -88,11 +90,11 @@ AC14527 · 近正面 · 见鞋　黑甲、红系带、披风与高靴，附正�
 
 ![風の海 迷宮の岸 头像](https://www.shinchosha.co.jp/12kokuki/img/common/chara/chara_thumb_5.jpg)
 
-[P07 風の海 迷宮の岸 · 头像](https://www.shinchosha.co.jp/12kokuki/series/3.html)　浅发、额间发束 · [已查看](https://www.shinchosha.co.jp/12kokuki/img/common/chara/chara_thumb_5.jpg)
+[P07 風の海 迷宮の岸 · 头像](https://www.shinchosha.co.jp/12kokuki/series/3.html)　右向斜面，浅发低束，两侧长发垂过脸颊，红披肩下露出甲片。P07 和 P17 共用一图，不推定为两期造型。胸下出画。仅据人物栏，不据此认定卷封场次。 · [出版局部，非正片](https://www.shinchosha.co.jp/12kokuki/img/common/chara/chara_thumb_5.jpg)
 
 ![黄昏の岸 暁の天 头像](https://www.shinchosha.co.jp/12kokuki/img/common/chara/chara_thumb_5.jpg)
 
-[P17 黄昏の岸 暁の天 · 头像](https://www.shinchosha.co.jp/12kokuki/series/9.html)　浅发、额间发束 · [已查看](https://www.shinchosha.co.jp/12kokuki/img/common/chara/chara_thumb_5.jpg)
+[P17 黄昏の岸 暁の天 · 头像](https://www.shinchosha.co.jp/12kokuki/series/9.html)　右向斜面，浅发低束，两侧长发垂过脸颊，红披肩下露出甲片。P07 和 P17 共用一图，不推定为两期造型。胸下出画。仅据人物栏，不据此认定卷封场次。 · [出版局部，非正片](https://www.shinchosha.co.jp/12kokuki/img/common/chara/chara_thumb_5.jpg)
 
 ![白銀の墟 玄の月 头像](https://www.shinchosha.co.jp/12kokuki/img/common/chara/chara_thumb_25.jpg)
 
@@ -112,7 +114,7 @@ AC14527 · 近正面 · 见鞋　黑甲、红系带、披风与高靴，附正�
 
 <a href="https://www.shinchosha.co.jp/12kokuki/log/26.html"><img src="https://www.shinchosha.co.jp/12kokuki/img/log/20120913_1.png" width="339" alt="風の海 迷宮の岸（上）"><br><img src="https://www.shinchosha.co.jp/12kokuki/img/log/20120913_2.png" width="339" alt="風の海 迷宮の岸（下）"></a>
 
-[BOOK3-C022 風の海 迷宮の岸 · 新潮文库彩色卷封](https://www.shinchosha.co.jp/12kokuki/log/26.html)　姬路展目46，《青阳之曲》12页。右下小比例人像，浅色长发向右飘，左向侧脸，深色衣层与红色飘带相邻。下缘截断，不能核鞋履或推定王服。 · [出版色，已核出版社上下图，未验画集内页](https://www.shinchosha.co.jp/12kokuki/img/log/20120913_1.png)
+[BOOK3-C022 風の海 迷宮の岸 · 新潮文库彩色卷封](https://www.shinchosha.co.jp/12kokuki/log/26.html)　旧注待复核 · 姬路展目46，《青阳之曲》12页。右下小比例人像，浅色长发向右飘，左向侧脸，深色衣层与红色飘带相邻。下缘截断，不能核鞋履或推定王服。 · [构图有出入，暂缓取色与姿态判断](https://www.shinchosha.co.jp/12kokuki/img/log/20120913_1.png)
 
 ![BOX2 盒内总览 发行方包装缩图](https://nbcuni.co.jp/rondorobe/anime/blu-ray/12kokuki/images/tokutenBox2.png)
 

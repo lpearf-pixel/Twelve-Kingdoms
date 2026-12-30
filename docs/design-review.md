@@ -1,5 +1,17 @@
 # 造型确认记录
 
+## 风之海卷封的三处出入
+
+[<img src="https://www.shinchosha.co.jp/12kokuki/img/common/book/124054/pc_book.png" width="220" alt="风之海书影">](https://www.shinchosha.co.jp/12kokuki/series/3.html) [<img src="https://www.shinchosha.co.jp/12kokuki/img/log/20120913_1.png" width="330" alt="新潮社上图">](https://www.shinchosha.co.jp/12kokuki/log/26.html)
+
+2026-12-30 对照[新潮社书影](https://www.shinchosha.co.jp/12kokuki/series/3.html)与[发布页](https://www.shinchosha.co.jp/12kokuki/log/26.html)。本次看到书影和上图，下图未能回读。三号对应同一卷封，旧注保留在索引供复核。以下只列疑点，暂缓按卷封取色或补姿态。
+
+|编号|旧注|本次书影中需核对的差异|
+|---|---|---|
+|BOOK3-C021 泰麒|左下坐姿，双手捧红花|黑发幼童在前景偏右，身穿深衣，手边未见红花。坐姿及持花者待核。|
+|BOOK3-C024 白汕子|上方低头朝左，白袖向右下|前景偏左的浅发人物近正面，粉色花朵靠近肩头。持花的手与衣袖待核。|
+|BOOK3-C022 骁宗|右下小像，面朝左|后景上方的浅发甲胄人物朝右，肩披红布。位置与朝向待核。|
+
 ## 蓬山画左女仙
 
 [<img src="https://m.media-amazon.com/images/S/pv-target-images/6746640f89d0ff24add003b6d19fde0be417b8b11f6564f0b41ea592afa5e7e3._BR-6_AC_SX720_FMjpg_.jpg" width="320" alt="PV15 画左女仙"/>](https://www.primevideo.com/-/zh_TW/detail/0MA4SZJMYA9Y9HUXZ04KL9W7XU)

@@ -4,7 +4,7 @@
 
 《魔性之子》教育实习生　｜　蓬莱　｜　检索名 広瀬、ひろせ
 
-**0 张电视画面**　先核出版图，勿用其他教师代替，美术室站姿西装单查，小说另查实习校门整装。画集查页 魔性の子封面（青阳之曲 6），初版《魔性之子》久远之庭5（已核封面），《魔性之子》55页美术室（青阳之曲36，已核出版社黑白图）。待补 全身出版图与动画出处。
+**0 张电视画面**　先核出版图，勿用其他教师代替，美术室站姿西装单查，小说另查实习校门整装，P02 查美术室领带。画集查页 魔性の子封面（青阳之曲 6），初版《魔性之子》久远之庭5（已核封面），《魔性之子》55页美术室（青阳之曲36，已核出版社黑白图）。待补 全身出版图与动画出处。
 
 暂无电视截图。候选集号仅作检索线索。
 
@@ -32,7 +32,7 @@
 
 ![魔性の子 头像](https://www.shinchosha.co.jp/12kokuki/img/common/chara/chara_thumb_11.jpg)
 
-[P02 魔性の子 · 头像](https://www.shinchosha.co.jp/12kokuki/series/1.html)　眼镜、短发、斜侧 · [已查看](https://www.shinchosha.co.jp/12kokuki/img/common/chara/chara_thumb_11.jpg)
+[P02 魔性の子 · 头像](https://www.shinchosha.co.jp/12kokuki/series/1.html)　近正面，眼睛望向画左，未见眼镜。短发侧分，手指抵唇，腕表为矩形表盘，领带有斜纹。胸下出画。与 BOOK1P055-C040 同图，黑白待定色。 · [出版局部，非正片](https://www.shinchosha.co.jp/12kokuki/img/common/chara/chara_thumb_11.jpg)
 
 ![魔性の子 新潮文库卷封](https://www.shinchosha.co.jp/12kokuki/img/common/book/124051/pc_book.png)
 

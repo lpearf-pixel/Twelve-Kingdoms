@@ -802,6 +802,8 @@ BOOK2R-C003 · 鼠形仰望阳子，圆耳、眼周深浅毛色分界、口鼻�
 
 ### 泰麒
 
+[P01 · 新潮社人物栏](https://www.shinchosha.co.jp/12kokuki/series/1.html) · 脸偏向画左，视线略向上，短黑发露耳，浅色翻领衬衫配深色领带。胸下出画。与 BOOK1P055-C021 同图，黑白待定色。
+
 [P21 · 白银之墟人物栏](character-assets.md#戴国人物栏的发型与衣领) · 正面平视，黑色卷发垂到眉间，耳侧有碎发。深红竖领内见白交领和灰蓝衣层，外披紫灰卷纹。后发长度无法判断。胸下出画，未计正片。
 
 [P06 / P18 · 幼年泰麒人物栏](character-assets.md#戴国人物栏的发型与衣领) · 幼年近正面，黑色直发垂到肩头，灰衣领口有浅色双边，两枚圆扣相连。胸下出画，未计正片。
@@ -844,7 +846,7 @@ DVD022-C021 · DVD 封绘，出版色。动画设定画集 22 页，姬路展目
 
 [泰麒年龄对照](portraits.md#泰麒年龄对照) · 10 岁蓬山与 11–17 岁蓬莱的出版局部分开，不计正片。
 
-[风之海卷封](portraits.md#风之海卷封) · BOOK3-C021 · 出版色。左下幼年人形，黑发向后散开，脸向右转，双手捧红花。浅色宽袖覆在深色衣层外，坐姿下摆铺开，未见完整双足。
+[风之海卷封](portraits.md#风之海卷封) · BOOK3-C021 · [旧注待复核](design-review.md#风之海卷封的三处出入) · 左下幼年人形，黑发向后散开，脸向右转，双手捧红花。浅色宽袖覆在深色衣层外，坐姿下摆铺开，未见完整双足。
 
 <a href="https://www.shinchosha.co.jp/12kokuki/log/26.html"><img src="https://www.shinchosha.co.jp/12kokuki/img/log/20120913_1.png" width="160" alt="风之海卷封上部"><br><img src="https://www.shinchosha.co.jp/12kokuki/img/log/20120913_2.png" width="160" alt="风之海卷封下部"></a>
 
@@ -890,6 +892,8 @@ BOOK10 · 白銀の墟 玄の月（一） · [旧注待复核](design-review.md#
 
 ### 骁宗
 
+[P07 / P17 · 新潮社人物栏](https://www.shinchosha.co.jp/12kokuki/series/3.html) · 右向斜面，浅发低束，两侧长发垂过脸颊，红披肩下露出甲片。P07 和 P17 共用一图，不推定为两期造型。胸下出画。仅据人物栏，不据此认定卷封场次。
+
 [P22 · 白银之墟人物栏](character-assets.md#戴国人物栏的发型与衣领) · 斜背向画右低头，浅发由红绳低束，卷曲发尾垂在背甲上。颊旁留长发，肩背布面有灰蓝卷纹，画右露出层叠甲片。胸下出画，未计正片。
 
 [CD025-C022 · 蓝袍金纹领](portraits.md#发行方四幅彩色封绘)。仅作出版参考，无正片时间码。
@@ -902,7 +906,7 @@ BOOK10 · 白銀の墟 玄の月（一） · [旧注待复核](design-review.md#
 
 [DA19-C022 · 第 19 集分集配图](episode-images.md#泰麒与骁宗的发束对照及乐俊的颈巾结) · 银发在后颈低束，耳前长绺垂到披肩折线处。深灰披肩从肩头向胸前叠出数道斜褶，红带在下方露出。腰以下及鞋出画。
 
-[风之海卷封](portraits.md#风之海卷封) · BOOK3-C022 · 出版色。右下小比例人像，浅色长发向右飘，左向侧脸，深色衣层与红色飘带相邻。下缘截断，不能核鞋履或推定王服。
+[风之海卷封](portraits.md#风之海卷封) · BOOK3-C022 · [旧注待复核](design-review.md#风之海卷封的三处出入) · 右下小比例人像，浅色长发向右飘，左向侧脸，深色衣层与红色飘带相邻。下缘截断，不能核鞋履或推定王服。
 
 <a href="https://www.shinchosha.co.jp/12kokuki/log/26.html"><img src="https://www.shinchosha.co.jp/12kokuki/img/log/20120913_1.png" width="160" alt="风之海卷封上部"><br><img src="https://www.shinchosha.co.jp/12kokuki/img/log/20120913_2.png" width="160" alt="风之海卷封下部"></a>
 
@@ -938,6 +942,8 @@ BOOK10V3-C023 · 白銀の墟 玄の月（三） · [旧注待复核](design-rev
 
 ### 白汕子
 
+[P08 · 新潮社人物栏](https://www.shinchosha.co.jp/12kokuki/series/3.html) · 近正面，浅色长发覆肩，嘴角上扬，胸前手握花茎，粉花在画左。未见兽身全貌。胸下出画。仅据人物栏，不据此认定卷封场次。
+
 [小说正文](portraits.md#白圭宫凉亭与文州遣使)另记奉命离宫与折返，不计入正片。
 
 [PV19-C024 · 第 19 集分集配图](episode-images.md#达姐门前正面与阳子两种领口) · 正面。白发从额中向两侧分开，眉心抬起，双唇微分。手在胸前握住一绺长发，肩颈有青色光带。胸下与四足出画，无法辨认兽身。时间码待核。
@@ -952,7 +958,7 @@ BOOK10V3-C023 · 白銀の墟 玄の月（三） · [旧注待复核](design-rev
 
 [Hulu 日本第 17 集](episode-images.md#雪庭与室内同框) · HU17-C024 · 左向斜面近景。白发分束垂下，青绿虹膜，眉间收紧，张口露出尖齿。头顶和下颌以下出画，不能判断四足与尾部。
 
-[风之海卷封](portraits.md#风之海卷封) · BOOK3-C024 · 出版色。上方浅色长发，低头朝画左，白色衣袖向右下延伸。下方斑纹兽身与云气交叠，四足与尾端不清。
+[风之海卷封](portraits.md#风之海卷封) · BOOK3-C024 · [旧注待复核](design-review.md#风之海卷封的三处出入) · 上方浅色长发，低头朝画左，白色衣袖向右下延伸。下方斑纹兽身与云气交叠，四足与尾端不清。
 
 <a href="https://www.shinchosha.co.jp/12kokuki/log/26.html"><img src="https://www.shinchosha.co.jp/12kokuki/img/log/20120913_1.png" width="160" alt="风之海卷封上部"><br><img src="https://www.shinchosha.co.jp/12kokuki/img/log/20120913_2.png" width="160" alt="风之海卷封下部"></a>
 
@@ -1402,6 +1408,8 @@ DVD020-C036 · DVD 封绘，出版色。动画设定画集 20 页，姬路展目
 |[![浅野郁也 坐姿全身](../assets/stills/ep01/18-13.jpg)](../assets/stills/ep01/18-13.jpg)|[第 1 集](https://tubitv.com/tv-shows/556865/s01-e01-shadow-of-the-moon-sea-of-the-shadow-pt-1) **18:13** · TV01-04<br>**坐姿全身**<br>中间向后支撑，外套敞开，双脚可见。远景。画左一膝抬高，另一腿横屈，浅色鞋尖朝画左。|
 
 ### 广濑
+
+[P02 · 新潮社人物栏](https://www.shinchosha.co.jp/12kokuki/series/1.html) · 近正面，眼睛望向画左，未见眼镜。短发侧分，手指抵唇，腕表为矩形表盘，领带有斜纹。胸下出画。与 BOOK1P055-C040 同图，黑白待定色。
 
 [小说正文](portraits.md#广濑在校门整理领带)另记实习校门整装，不计入正片。
 
