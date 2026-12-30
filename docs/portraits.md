@@ -856,6 +856,20 @@ U-NEXT · 2026-12-26 · 第 2 集补展开翼与校服侧坐。第 10 集和 AT1
 
 ## 蓝光包装参考
 
+### 蓝光全集外封与海报背面
+
+[![GNXA-1142 正面](https://www.neowing.co.jp/pictures/l/03/10/GNXA-1142.jpg?v=3)](https://www.neowing.co.jp/product/GNXA-1142)
+
+2015 年 11 月发行的全 45 集合装版，与分篇四盒分查。[姬路展目 340](https://yamadakawaraban.ninja-web.net/event2025_12himeji_Extra1_TVanimation_TwelveKingdoms_Illustration.pdf#page=3) 将整幅封绘对应到动画设定画集附海报背面。2026-12-30 看到的是 Neowing 商品正面，未见展开图或海报实物。按 `box2015` 查下列三人。取色以返回的 500 × 637 图左上角为零点，取 5 × 5 像素各通道中位数，仅代表该出版缩图。
+
+|人物与图号|画面范围|
+|---|---|
+|[中岛阳子 BD15-C001](../characters/C001/)|右上斜正面，红发高束，红披风立领下系蝴蝶结，手握前襟，内层露出花纹和浅褐褶裙。下摆被山石遮挡，未见鞋。披风 (443，243) #8F2909。与行旅装、初敕朝服、冠服分查。|
+|[尚隆 BD15-C030](../characters/C030/)|中央斜背向左回头，黑发以红绳高束。浅蓝外衣背部有绿竹纹，肩后垂红带，腰下被山石遮挡，未见鞋。肩背底色 (218，281) #8EBADC。|
+|[骁宗 BD15-C022](../characters/C022/)|左侧近正面，白发束起，双手握拳。深蓝宽袖饰卷纹，身前深色长幅有浅色曲折纹和红褐边。下缘裁腿，未见鞋。与第二盒内封红袍分查。|
+
+泰麒、六太、景麒在展目列名，正面未定位，暂不建立三人的图像记录。
+
 ### 第一盒外封三人分查
 
 [发行方外封](https://nbcuni.co.jp/rondorobe/anime/blu-ray/12kokuki/images/jacket1.png) · [姬路展目 326](https://yamadakawaraban.ninja-web.net/event2025_12himeji_Extra1_TVanimation_TwelveKingdoms_Illustration.pdf#page=3) 对应画集第 114 页。2026-12-30 复核发行方缩图，未见画集原页。用 `--variant box1_outer` 单查下列三人。三人均未见鞋。苍猿、景麒、乐俊只保留展目列名。
