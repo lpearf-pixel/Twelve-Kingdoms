@@ -1,5 +1,7 @@
 # 十二国记｜原著与动画补完研究
 
+[珠晶腰下衣片与垂带](docs/character-assets.md#珠晶腰下衣片与垂带) · 第 28 集 18:40 背面与 18:47 偏正面分查，垂带末端均不可见。另核供麒屈膝时的颊部红痕。仅限在位宫装。第 39 集阳子初敕袍摆金边下仍有黑布，双鞋被台阶遮住。
+
 [发行方四幅彩色封绘](docs/portraits.md#发行方四幅彩色封绘) · 6 人、8 条标注、8 处出版取色。阳子破损校服斜背查 `cd024`，花冠查 `cd026`。幼年泰麒坐姿双鞋查 `cd025`，六太与尚隆查 `cd027`。均不计正片站姿。
 
 [蓝光全集外封与海报背面](docs/portraits.md#蓝光全集外封与海报背面) · 1 张出版图，阳子、尚隆、骁宗 3 条标注。用 `box2015` 查红披风、竹纹肩背与卷纹宽袖，均未见鞋。
@@ -278,7 +280,7 @@
 
 [景麒](characters/C002/) · [乐俊](characters/C003/) · [铃](characters/C004/) · [祥琼](characters/C005/) · [泰麒](characters/C021/) · [骁宗](characters/C022/) · [李斋](characters/C023/) · [尚隆](characters/C030/) · [六太](characters/C031/)
 
-[姓名查询](characters/index.json) · [关系表](characters/relations.json) · [单人数据示例](characters/C001/profile.json)。个人页包含同框补注和新增取色，[66 张正片截图、108 条人物标注](docs/stills.md)与[416 个实测取色点](docs/character-assets.md)分开计数。
+[姓名查询](characters/index.json) · [关系表](characters/relations.json) · [单人数据示例](characters/C001/profile.json)。个人页包含同框补注和新增取色，[66 张正片截图、108 条人物标注](docs/stills.md)与[424 个实测取色点](docs/character-assets.md)分开计数。
 
 |[渡边老师](characters/C053/) · 01 集 10:36|[天犬](characters/C052/)与更夜 · 41 集 09:16|
 |---|---|
