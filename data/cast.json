@@ -161,6 +161,12 @@
     ],
     "中岛阳子": [
       [
+        "moon_portrait",
+        "出版 · 月之影人物栏",
+        "",
+        "近正面仰望画右，齐刘海，两侧长发越过肩头，画左发束垂至胸前。黑白局部，衣色与具体场次待核。未据头像判定校服或行旅装。"
+      ],
+      [
         "cd026",
         "出版 · 十二国記夢三章",
         "",
@@ -5329,6 +5335,9 @@
       "PROMO1-C030": "promo_da"
     },
     "中岛阳子": {
+      "P03": "moon_portrait",
+      "P11": "wind_cover",
+      "P20": "wind_cover",
       "CD026-C001": "cd026",
       "CD024-C001": "cd024",
       "BD15-C001": "box2015",
@@ -5411,6 +5420,7 @@
       "BOOK7P305-C020": "ascent"
     },
     "祥琼": {
+      "P13": "wind_cover",
       "BX3-C005": "box3_outer",
       "BOOK5U-C005": "wind_cover",
       "DVD013-C005": "dvd013",
@@ -5418,6 +5428,7 @@
       "DVD017-C005": "dvd017"
     },
     "大木铃": {
+      "P12": "wind_cover",
       "BX3-C004": "box3_outer",
       "BOOK5U-C004": "wind_cover",
       "BOOK5P111-C004": "wind_cliff",

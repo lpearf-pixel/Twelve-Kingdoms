@@ -4,7 +4,7 @@
 
 铃，蓬莱出身　｜　庆国及庆国相关人物　｜　检索名 鈴、木鈴、木铃、铃、大木鈴
 
-**5 张电视画面**　蓬莱离家、仙籍时期与旅装分开，第24集低束发与肩布，第23集查束带、第26集查抬袖。画集查页 74a全身与背面、74b表情（木鈴），青阳之曲16、62（据展目，已核出版社缩图），总集篇封绘23（仅列名，位置未核），DVD 封绘 13（仅列名），DVD 封绘 16，DVD 封绘 17。待补 同装全身正侧背核验。
+**5 张电视画面**　蓬莱离家、仙籍时期与旅装分开，第24集低束发与肩布，第23集查束带、第26集查抬袖，上卷封绘局部 P12。画集查页 74a全身与背面、74b表情（木鈴），青阳之曲16、62（据展目，已核出版社缩图），总集篇封绘23（仅列名，位置未核），DVD 封绘 13（仅列名），DVD 封绘 16，DVD 封绘 17。待补 同装全身正侧背核验。
 
 ![第 34 集 15:07 · 近正面](../../assets/stills/ep34/15-07.jpg)
 
@@ -160,7 +160,7 @@ AC14549 · 近正面 · 见鞋　束发，浅色外衣、深色前幅和宽裤�
 
 ![風の万里 黎明の空 头像](https://www.shinchosha.co.jp/12kokuki/img/common/chara/chara_thumb_15.jpg)
 
-[P12 風の万里 黎明の空 · 头像](https://www.shinchosha.co.jp/12kokuki/series/5.html)　额前碎发、低头 · [已查看](https://www.shinchosha.co.jp/12kokuki/img/common/chara/chara_thumb_15.jpg)
+[P12 風の万里 黎明の空 · 头像](https://www.shinchosha.co.jp/12kokuki/series/5.html)　右前景侧背，脸朝画右，目光向前。低束长发在背上弯成两道弧，橙褐色系绳两端垂在浅色肩布前。下身出画。BOOK5U-C004 局部，出版色 475×475，肩布 (190, 353) #DDD6C6、发束 (145, 417) #222321。 · [已核出版局部](https://www.shinchosha.co.jp/12kokuki/img/common/chara/chara_thumb_15.jpg)
 
 ![BOX3 外盒 发行方包装缩图](https://nbcuni.co.jp/rondorobe/anime/blu-ray/12kokuki/images/jacket3.png)
 

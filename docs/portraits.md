@@ -1,5 +1,7 @@
 # 人物定装与造型参考
 
+[风之万里上卷的三人局部](character-assets.md#风之万里上卷的三人局部) · P11 与 P20 共用阳子高髻图，P12 大木铃、P13 祥琼同出一幅封绘。按 `wind_cover` 查出版色。另查 `moon_portrait` 的阳子黑白发束。
+
 [戴国人物栏的发型与衣领](character-assets.md#戴国人物栏的发型与衣领) · 泰麒幼年 P06 与 P18 共用一图。P21 查《白银之墟》人物栏的额发与领口，另见骁宗、李斋、阿选。仅补注已有出版图，均未见鞋。
 
 [珠晶腰下衣片与垂带](character-assets.md#珠晶腰下衣片与垂带) · 第 28 集 18:40 背面与 18:47 偏正面分查，垂带末端均不可见。另核供麒屈膝时的颊部红痕。仅限在位宫装。第 39 集阳子初敕袍摆金边下仍有黑布，双鞋被台阶遮住。
@@ -744,7 +746,7 @@ U-NEXT · 2026-12-26 · 第 2 集补展开翼与校服侧坐。第 10 集和 AT1
 
 |索引|人物图|人物|对照部位|
 |---|:---:|---|---|
-|P03|<a href="https://www.shinchosha.co.jp/12kokuki/img/common/chara/chara_thumb_20.jpg"><img src="https://www.shinchosha.co.jp/12kokuki/img/common/chara/chara_thumb_20.jpg" alt="中岛阳子" width="86"></a>|[中岛阳子](https://www.shinchosha.co.jp/12kokuki/img/common/chara/chara_thumb_20.jpg)|短发、浅色领口|
+|P03|<a href="https://www.shinchosha.co.jp/12kokuki/img/common/chara/chara_thumb_20.jpg"><img src="https://www.shinchosha.co.jp/12kokuki/img/common/chara/chara_thumb_20.jpg" alt="中岛阳子" width="86"></a>|[中岛阳子](https://www.shinchosha.co.jp/12kokuki/series/2.html)| 近正面仰望画右，齐刘海，两侧长发越过肩头，画左发束垂至胸前。黑白局部，衣色与具体场次待核。下身出画。|
 |P04|<a href="https://www.shinchosha.co.jp/12kokuki/img/common/chara/chara_thumb_21.jpg"><img src="https://www.shinchosha.co.jp/12kokuki/img/common/chara/chara_thumb_21.jpg" alt="景麒" width="86"></a>|[景麒](https://www.shinchosha.co.jp/12kokuki/img/common/chara/chara_thumb_21.jpg)|浅色长发、侧转|
 |P05|<a href="https://www.shinchosha.co.jp/12kokuki/img/common/chara/chara_thumb_22.jpg"><img src="https://www.shinchosha.co.jp/12kokuki/img/common/chara/chara_thumb_22.jpg" alt="乐俊" width="86"></a>|[乐俊](https://www.shinchosha.co.jp/12kokuki/img/common/chara/chara_thumb_22.jpg)|鼠形、圆耳与长须|
 
@@ -767,9 +769,9 @@ U-NEXT · 2026-12-26 · 第 2 集补展开翼与校服侧坐。第 10 集和 AT1
 
 |索引|人物图|人物|对照部位|
 |---|:---:|---|---|
-|P11|<a href="https://www.shinchosha.co.jp/12kokuki/img/common/chara/chara_thumb_14.jpg"><img src="https://www.shinchosha.co.jp/12kokuki/img/common/chara/chara_thumb_14.jpg" alt="阳子" width="86"></a>|[阳子](https://www.shinchosha.co.jp/12kokuki/img/common/chara/chara_thumb_14.jpg)|长发、眉眼特写|
-|P12|<a href="https://www.shinchosha.co.jp/12kokuki/img/common/chara/chara_thumb_15.jpg"><img src="https://www.shinchosha.co.jp/12kokuki/img/common/chara/chara_thumb_15.jpg" alt="大木铃" width="86"></a>|[大木铃](https://www.shinchosha.co.jp/12kokuki/img/common/chara/chara_thumb_15.jpg)|额前碎发、低头|
-|P13|<a href="https://www.shinchosha.co.jp/12kokuki/img/common/chara/chara_thumb_16.jpg"><img src="https://www.shinchosha.co.jp/12kokuki/img/common/chara/chara_thumb_16.jpg" alt="祥琼" width="86"></a>|[祥琼](https://www.shinchosha.co.jp/12kokuki/img/common/chara/chara_thumb_16.jpg)|卷发、发饰|
+|P11|<a href="https://www.shinchosha.co.jp/12kokuki/img/common/chara/chara_thumb_14.jpg"><img src="https://www.shinchosha.co.jp/12kokuki/img/common/chara/chara_thumb_14.jpg" alt="阳子" width="86"></a>|[阳子](https://www.shinchosha.co.jp/12kokuki/series/5.html)|BOOK5 后景右向斜面。红发盘成高髻，金色鸟饰下垂蓝珠，耳侧另有长坠。白色交领外叠菱格纹。P11 与 P20 同图，不能补 TV 初敕或冠服。下身出画。|
+|P12|<a href="https://www.shinchosha.co.jp/12kokuki/img/common/chara/chara_thumb_15.jpg"><img src="https://www.shinchosha.co.jp/12kokuki/img/common/chara/chara_thumb_15.jpg" alt="大木铃" width="86"></a>|[大木铃](https://www.shinchosha.co.jp/12kokuki/series/5.html)|BOOK5U-C004 右前景侧背，脸朝画右，目光向前。低束长发在背上弯成两道弧，橙褐色系绳两端垂在浅色肩布前。下身出画。|
+|P13|<a href="https://www.shinchosha.co.jp/12kokuki/img/common/chara/chara_thumb_16.jpg"><img src="https://www.shinchosha.co.jp/12kokuki/img/common/chara/chara_thumb_16.jpg" alt="祥琼" width="86"></a>|[祥琼](https://www.shinchosha.co.jp/12kokuki/series/5.html)|BOOK5U-C005 左前景近正面，抬眼望向画右。粉色头巾遮住发顶，灰蓝卷发垂过颈巾，画面下缘露出陶罐口。下身出画。|
 
 ### [黄昏の岸 暁の天](https://www.shinchosha.co.jp/12kokuki/series/9.html)
 
@@ -778,7 +780,7 @@ U-NEXT · 2026-12-26 · 第 2 集补展开翼与校服侧坐。第 10 集和 AT1
 |P17|<a href="https://www.shinchosha.co.jp/12kokuki/img/common/chara/chara_thumb_5.jpg"><img src="https://www.shinchosha.co.jp/12kokuki/img/common/chara/chara_thumb_5.jpg" alt="骁宗" width="86"></a>|[骁宗](https://www.shinchosha.co.jp/12kokuki/img/common/chara/chara_thumb_5.jpg)|浅发、额间发束|
 |P18|<a href="https://www.shinchosha.co.jp/12kokuki/img/common/chara/chara_thumb_12.jpg"><img src="https://www.shinchosha.co.jp/12kokuki/img/common/chara/chara_thumb_12.jpg" alt="泰麒" width="86"></a>|[泰麒](https://www.shinchosha.co.jp/12kokuki/series/9.html)|幼年近正面，黑色直发垂到肩头，灰衣领口有浅色双边，两枚圆扣相连。胸下出画。P06 与 P18 同图。|
 |P19|<a href="https://www.shinchosha.co.jp/12kokuki/img/common/chara/chara_thumb_19.jpg"><img src="https://www.shinchosha.co.jp/12kokuki/img/common/chara/chara_thumb_19.jpg" alt="李斋" width="86"></a>|[李斋](https://www.shinchosha.co.jp/12kokuki/img/common/chara/chara_thumb_19.jpg)|面部朝向与发际线|
-|P20|<a href="https://www.shinchosha.co.jp/12kokuki/img/common/chara/chara_thumb_14.jpg"><img src="https://www.shinchosha.co.jp/12kokuki/img/common/chara/chara_thumb_14.jpg" alt="阳子" width="86"></a>|[阳子](https://www.shinchosha.co.jp/12kokuki/img/common/chara/chara_thumb_14.jpg)|长发、眉眼特写|
+|P20|<a href="https://www.shinchosha.co.jp/12kokuki/img/common/chara/chara_thumb_14.jpg"><img src="https://www.shinchosha.co.jp/12kokuki/img/common/chara/chara_thumb_14.jpg" alt="阳子" width="86"></a>|[阳子](https://www.shinchosha.co.jp/12kokuki/series/9.html)|BOOK5 后景右向斜面。红发盘成高髻，金色鸟饰下垂蓝珠，耳侧另有长坠。白色交领外叠菱格纹。P11 与 P20 同图，不能补 TV 初敕或冠服。下身出画。|
 
 ### [白銀の墟 玄の月](https://www.shinchosha.co.jp/12kokuki/series/10.html)
 

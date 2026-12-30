@@ -1,5 +1,23 @@
 # 人物模型资产总览
 
+## 风之万里上卷的三人局部
+
+[![上卷封绘](https://www.shinchosha.co.jp/12kokuki/img/log/20130328_1.jpg)](https://www.shinchosha.co.jp/12kokuki/log/40.html)
+
+[新潮社第五卷人物栏](https://www.shinchosha.co.jp/12kokuki/series/5.html)的三幅局部可对回上图。P11 与[第九卷](https://www.shinchosha.co.jp/12kokuki/series/9.html)的 P20 文件相同，不能凭卷名判为两期冠服。画中位置仅指封面构图。三人都没有露鞋。
+
+|人物栏与原图编号|可见细节|出版色|
+|---|---|---|
+|[中岛阳子 P11 / P20](../characters/C001/)<br>[<img src="https://www.shinchosha.co.jp/12kokuki/img/common/chara/chara_thumb_14.jpg" width="125" alt="中岛阳子">](https://www.shinchosha.co.jp/12kokuki/series/9.html)<br>BOOK5|后景右向斜面。红发盘成高髻，金色鸟饰下垂蓝珠，耳侧另有长坠。白色交领外叠菱格纹。P11 与 P20 同图，不能补 TV 初敕或冠服。|490 × 490<br>髻侧红发 (123, 179) #7A3E39<br>白领 (174, 376) #E3F2ED|
+|[大木铃 P12](../characters/C004/)<br>[<img src="https://www.shinchosha.co.jp/12kokuki/img/common/chara/chara_thumb_15.jpg" width="125" alt="大木铃">](https://www.shinchosha.co.jp/12kokuki/series/5.html)<br>BOOK5U-C004|右前景侧背，脸朝画右，目光向前。低束长发在背上弯成两道弧，橙褐色系绳两端垂在浅色肩布前。|475 × 475<br>肩布 (190, 353) #DDD6C6<br>发束 (145, 417) #222321|
+|[祥琼 P13](../characters/C005/)<br>[<img src="https://www.shinchosha.co.jp/12kokuki/img/common/chara/chara_thumb_16.jpg" width="125" alt="祥琼">](https://www.shinchosha.co.jp/12kokuki/series/5.html)<br>BOOK5U-C005|左前景近正面，抬眼望向画右。粉色头巾遮住发顶，灰蓝卷发垂过颈巾，画面下缘露出陶罐口。|490 × 490<br>头巾 (193, 59) #E3ADAF<br>颈巾 (283, 319) #E8BFBA|
+
+以人物栏图片左上角为原点，取 5×5 像素各通道中位数。仅供核对印刷插图的公开图像，不计入动画色卡。
+
+另卷对照 · [P03 月之影人物栏](https://www.shinchosha.co.jp/12kokuki/series/2.html) · 近正面仰望画右，齐刘海，两侧长发越过肩头，画左发束垂至胸前。黑白局部，衣色与具体场次待核。下身出画。
+
+[<img src="https://www.shinchosha.co.jp/12kokuki/img/common/chara/chara_thumb_20.jpg" alt="P03" width="125">](https://www.shinchosha.co.jp/12kokuki/series/2.html)
+
 ## 戴国人物栏的发型与衣领
 
 [风之海](https://www.shinchosha.co.jp/12kokuki/series/3.html)与[黄昏之岸](https://www.shinchosha.co.jp/12kokuki/series/9.html)的泰麒头像指向同一文件。两处保留原编号，合计一图。查 `young_portrait` 可回读两处出处。
