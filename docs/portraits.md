@@ -798,6 +798,19 @@ U-NEXT · 2026-12-26 · 第 2 集补展开翼与校服侧坐。第 10 集和 AT1
 
 2026-12-18 核对。图片权利归原权利人，正片截图与出版外链分别登记。
 
+## 发行方四幅彩色封绘
+
+[姬路展目 319、321、324、323](https://yamadakawaraban.ninja-web.net/event2025_12himeji_Extra1_TVanimation_TwelveKingdoms_Illustration.pdf#page=3) 对应动画设定画集第 24–27 页。2026-12-30 核看 FlyingDog 商品封绘，未见画集原页。第 25–27 页对照的是 2024 年再版商品图。点图到发行方。每张图独立查询，不能据同框推定相遇时间、身高比例或人物关系。
+
+色样取自本次返回的图片，以左上角为零点，取 5 × 5 像素各通道中位数。仅作出版色，保留局部明暗，不替换 TV 色卡。
+
+|封绘与查询|可见部位与遮挡|
+|---|---|
+|[<img src="https://www.jvcmusic.co.jp/img/jackets/VICL-35387.jpg?_c=54561739e7080077de0be6c5b0f2ce27" width="190" alt="月迷風影"/>](https://www.jvcmusic.co.jp/flyingdog/-/Discography/A014076/VICL-35387.html)<br>月迷風影 · VICL-35387<br>第 24 页 · `cd024` · 800 × 800|[中岛阳子 CD024-C001](../characters/C001/) · 斜背回头向右。长发盖住后领中央，双线沿领角折转。画右上臂外露，袖口仍在腕部，手边有剑柄。裙下段及鞋出画。不能补行旅装背面。发束 (370，203) #F64076。<br><br>[景麒 CD024-C002](../characters/C002/) · 左向侧脸，金发垂到眼前，颈下被前景遮挡，不能核对衣装或鞋。额发 (278，134) #EFED93。|
+|[<img src="https://www.jvcmusic.co.jp/img/jackets/VTCL-60627.jpg?_c=ca83b4ce4bc1954d7141b437bc55a250" width="190" alt="十二国記夢三章"/>](https://www.jvcmusic.co.jp/flyingdog/-/Discography/A010090/VTCL-60627.html)<br>十二国記夢三章 · VTCL-60627<br>第 26 页 · `cd026` · 460 × 650|[中岛阳子 CD026-C001](../characters/C001/) · 近正面垂眼，冠上有花枝，两侧珠串下垂紫穗。浅底纹领外叠绿衣与褐色外袍，袖口露紫层。腰下裁切，未见鞋。不能归入 TV 冠服或初敕朝服。外袍 (159，497) #835C44。<br><br>[尚隆 CD026-C030](../characters/C030/) · 左后方向画左侧身，红绳高束发，白领与蓝缘相叠，橙色袍上有蓝白纹样，腰侧露剑柄。身体部分被阳子遮挡，鞋出画。袍面 (101，351) #D4B483。|
+|[<img src="https://www.jvcmusic.co.jp/img/jackets/VTCL-60626.jpg?_c=d3cc8b0b141b5b3d34dc1016709d2e52" width="190" alt="十二幻夢絵巻"/>](https://www.jvcmusic.co.jp/flyingdog/-/Discography/A010090/VTCL-60626.html)<br>十二幻夢絵巻 · VTCL-60626<br>第 25 页 · `cd025` · 460 × 650|[泰麒 CD025-C021](../characters/C021/) · 正面坐姿，黑发披肩，深衣有双道浅边，胸前两枚圆扣以蓝带相连。浅色褶边下露宽裤，两只深鞋和浅底均入画，鞋沿部分相叠。不能当作站姿或回戴装。画右袖 (217，322) #6D6E60。<br><br>[骁宗 CD025-C022](../characters/C022/) · 斜正面低头，银发沿两肩垂落。蓝袍交领饰金色回纹，浅蓝袖，腰侧露青色剑柄。胸腹被幼年泰麒遮挡，未见鞋。肩衣 (350，310) #5CB9D1。|
+|[<img src="https://www.jvcmusic.co.jp/img/jackets/VTCL-60625.jpg?_c=0fd333d6e56aa739b2159259d284cceb" width="190" alt="十二幻夢組曲"/>](https://www.jvcmusic.co.jp/flyingdog/-/Discography/A018213/VTCL-60625.html)<br>十二幻夢組曲 · VTCL-60625<br>第 27 页 · `cd027` · 460 × 650|[六太 CD027-C031](../characters/C031/) · 斜正面歪头，蓝衣浅色滚边，颈绳垂到胸前。裤脚收束，画右蓝鞋完整，画左鞋尖被底边裁去。双脚高低不同，不能算平地站姿。画左袖 (62，289) #8096BF。<br><br>[尚隆 CD027-C030](../characters/C030/) · 画右向右转头，红绳束发，青袍领口叠红黑与浅绿纹边。腰缠黄绿色宽带，手在剑柄旁，另一侧被六太遮挡，下身和鞋出画。画右袖 (417，384) #319A9E。|
+
 ## 动画 DVD 封绘
 
 18 张包装缩图，涉及 19 人、40 条分人标注（含仅列名）。按[姬路展目录](https://yamadakawaraban.ninja-web.net/event2025_12himeji_Extra1_TVanimation_TwelveKingdoms_Illustration.pdf)的动画设定画集页码编号。已看商品页封面，未核画集内页。均为出版色，片名或前景常遮挡下身，无正片时间码，不计入三视图。点图查看来源。
