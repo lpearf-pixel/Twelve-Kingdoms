@@ -5,8 +5,15 @@
   "aliases": [],
   "group": "其他国家与使令",
   "role": "巧国之王",
-  "focus": "朝服",
-  "variants": [],
+  "focus": "朝服，第3集查鬓发",
+  "variants": [
+    {
+      "id": "profile03",
+      "title": "第3集 · 巧国侧脸",
+      "note": "衣装未明，不能据此确定朝服。",
+      "frame_ids": []
+    }
+  ],
   "frames": [],
   "colors": [],
   "publications": [],
@@ -79,7 +86,7 @@
   ],
   "artbook_pages": "57a 全身、表情与鹦鹉共4态（目录）",
   "turnaround": "未核齐",
-  "missing": "首张可辨认正片图",
+  "missing": "仅侧脸配图，缺带时间码正片与朝服全身",
   "production_ready": false,
   "review_candidates": [
     {
@@ -96,6 +103,37 @@
       "variant": null,
       "episode": null,
       "time": null
+    }
+  ],
+  "episode_images": [
+    {
+      "id": "AB03b-C047",
+      "episode": 3,
+      "time": null,
+      "source": "https://abema.tv/channels/everybody-anime/slots/DBQ5de3uyZ8LQ7",
+      "image": "https://image.p-c2-x.abema-tv.com/image/programs/142-2_s1_p3/thumb003.png?height=146&quality=75&version=1627619112&width=256",
+      "sha256": "c0a2275f1581dcdd9aa676ab85ab42daf8b264930b67162299f8db92826bf014",
+      "view": "左向侧脸",
+      "variant": "profile03",
+      "notes": "左向侧脸。右前景，眉峰上挑，露齿，灰白长须沿口角下垂。长发直落遮住部分耳廓。头顶、须尾及肩下出画，不能确认朝服。",
+      "status": "已验图，时间码待核",
+      "date": "2026-12-30",
+      "feet_visible": false,
+      "full_body": false,
+      "preview_sample": {
+        "part": "鬓发",
+        "xy": [
+          151,
+          45
+        ],
+        "hex": "#898E88"
+      },
+      "provider": "ABEMA",
+      "size": [
+        189,
+        146
+      ],
+      "supplemental_view": false
     }
   ]
 }

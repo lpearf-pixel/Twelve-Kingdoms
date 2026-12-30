@@ -7,7 +7,7 @@
   ],
   "group": "蓬莱",
   "role": "阳子的同学",
-  "focus": "水手服和异世界装束，第1集树荫下校服胸结",
+  "focus": "水手服和异世界装束，第1集树荫下校服胸结，第3集查胸结",
   "variants": [
     {
       "id": "shade01",
@@ -391,6 +391,35 @@
       "size": [
         720,
         405
+      ],
+      "supplemental_view": false
+    },
+    {
+      "id": "AB03c-C038",
+      "episode": 3,
+      "time": null,
+      "source": "https://abema.tv/channels/everybody-anime/slots/DBQ5de3uyZ8LQ7",
+      "image": "https://image.p-c2-x.abema-tv.com/image/programs/142-2_s1_p3/thumb001.png?background=000000&fit=fill&height=432&quality=75&version=1627619112&width=768",
+      "sha256": "683ae4d7d4afc6b588c9bd0f650d1186b45469f8c8d2382676fdea5d451eacec",
+      "view": "坐姿近正面",
+      "variant": "uniform",
+      "notes": "坐姿近正面。画右，双手按住屈膝处的浅色布，另一腿向左伸。水手领、胸结、浅袜和两只深色鞋均可见，伸出一腿的鞋底朝向镜头。腿部有遮挡。",
+      "status": "已验图，时间码待核",
+      "date": "2026-12-30",
+      "feet_visible": true,
+      "full_body": false,
+      "preview_sample": {
+        "part": "胸结",
+        "xy": [
+          558,
+          150
+        ],
+        "hex": "#676966"
+      },
+      "provider": "ABEMA",
+      "size": [
+        768,
+        432
       ],
       "supplemental_view": false
     }

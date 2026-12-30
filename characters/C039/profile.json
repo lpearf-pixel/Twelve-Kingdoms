@@ -5,8 +5,14 @@
   "aliases": [],
   "group": "蓬莱",
   "role": "阳子的同学",
-  "focus": "校服和旅装，第28集查额带折面与围巾弧褶，第36集查室内额带与交领",
+  "focus": "校服和旅装，第28集查额带折面与围巾弧褶，第36集查室内额带与交领，第3集查领带",
   "variants": [
+    {
+      "id": "uniform03",
+      "title": "第3集 · 林间校服",
+      "note": "仅作林间环境色参考。",
+      "frame_ids": []
+    },
     {
       "id": "ep01_rain",
       "title": "第1集 · 雨夜校服",
@@ -241,6 +247,35 @@
       "size": [
         189,
         146
+      ],
+      "supplemental_view": false
+    },
+    {
+      "id": "AB03c-C039",
+      "episode": 3,
+      "time": null,
+      "source": "https://abema.tv/channels/everybody-anime/slots/DBQ5de3uyZ8LQ7",
+      "image": "https://image.p-c2-x.abema-tv.com/image/programs/142-2_s1_p3/thumb001.png?background=000000&fit=fill&height=432&quality=75&version=1627619112&width=768",
+      "sha256": "683ae4d7d4afc6b588c9bd0f650d1186b45469f8c8d2382676fdea5d451eacec",
+      "view": "右向斜面",
+      "variant": "uniform03",
+      "notes": "右向斜面。左前景，短发侧分，眉头收紧，微张口。外套敞开，白衬衣领口松开，蓝绿领带下垂。胸下及鞋出画。",
+      "status": "已验图，时间码待核",
+      "date": "2026-12-30",
+      "feet_visible": false,
+      "full_body": false,
+      "preview_sample": {
+        "part": "领带",
+        "xy": [
+          275,
+          390
+        ],
+        "hex": "#374D4B"
+      },
+      "provider": "ABEMA",
+      "size": [
+        768,
+        432
       ],
       "supplemental_view": false
     }

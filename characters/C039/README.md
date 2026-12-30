@@ -4,13 +4,15 @@
 
 阳子的同学　｜　蓬莱　｜　检索名 浅野郁也
 
-**1 张电视画面**　校服和旅装，第28集查额带折面与围巾弧褶，第36集查室内额带与交领。画集查页 48、49，DVD 封绘 7，总集篇封绘23（仅列名，位置未核）。待补 同装全身正侧背核验。
+**1 张电视画面**　校服和旅装，第28集查额带折面与围巾弧褶，第36集查室内额带与交领，第3集查领带。画集查页 48、49，DVD 封绘 7，总集篇封绘23（仅列名，位置未核）。待补 同装全身正侧背核验。
 
 ![第 1 集 18:13 · 坐姿全身](../../assets/stills/ep01/18-13.jpg)
 
 [第 1 集 18:13 · 坐姿全身](https://tubitv.com/tv-shows/556865/s01-e01-shadow-of-the-moon-sea-of-the-shadow-pt-1) · TV01-04 · ep01_rain　中间向后支撑，外套敞开，双脚可见。远景。画左一膝抬高，另一腿横屈，浅色鞋尖朝画左。
 
 ## 剧情阶段与造型判断（含剧透）
+
+**第3集 · 林间校服** `uniform03`　仅作林间环境色参考。　暂无已归类镜头
 
 **第1集 · 雨夜校服** `ep01_rain`　坐姿远景，雨夜偏色明显，不可推定日光下的服色。　TV01-04
 
@@ -45,6 +47,10 @@ FOD 第 28 集 · FD28-C039　近正面。青灰额带在画右鬓角上方露�
 [![ABEMA 第 36 集 · AB36b-C039](https://image.p-c2-x.abema-tv.com/image/programs/142-2_s1_p36/thumb003.png?height=146&quality=75&version=1627619096&width=256)](https://abema.tv/channels/oldtime-anime/slots/Ea9dbkfBWdAkp7)
 
 ABEMA 第 36 集 · AB36b-C039　近正面。右侧望向阳子，眉心抬起，张口露齿。深色发束压在青绿额带上，灰色内领外交叠蓝灰衣缘。前景剑穗靠近颊侧，头顶与胸下出画。 配图取色 额带 `#89AB9D` [130, 14]
+
+[![ABEMA 第 3 集 · AB03c-C039](https://image.p-c2-x.abema-tv.com/image/programs/142-2_s1_p3/thumb001.png?background=000000&fit=fill&height=432&quality=75&version=1627619112&width=768)](https://abema.tv/channels/everybody-anime/slots/DBQ5de3uyZ8LQ7)
+
+ABEMA 第 3 集 · AB03c-C039　右向斜面。左前景，短发侧分，眉头收紧，微张口。外套敞开，白衬衣领口松开，蓝绿领带下垂。胸下及鞋出画。 配图取色 领带 `#374D4B` [275, 390]
 
 ## [第三方造型参考](../../docs/design-references.md) · 原稿及官方颜色待核
 

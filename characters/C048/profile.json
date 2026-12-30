@@ -5,7 +5,7 @@
   "aliases": [],
   "group": "其他国家与使令",
   "role": "巧国麒麟",
-  "focus": "人形和兽形，第5集查扇形耳坠与领缘",
+  "focus": "人形和兽形，第5集查扇形耳坠与领缘，第3集查发侧亮面",
   "variants": [
     {
       "id": "human",
@@ -93,7 +93,7 @@
   ],
   "artbook_pages": "57b 全身、表情与耳饰共5态，《月之影》新潮上257、旧版上249（目录）",
   "turnaround": "未核齐",
-  "missing": "人形仅有逆光和夜景配图，缺带时间码正片、全身与兽形",
+  "missing": "已有斜面与正面配图，缺带时间码正片、全身与兽形",
   "production_ready": false,
   "episode_images": [
     {
@@ -144,6 +144,35 @@
       "size": [
         1200,
         675
+      ],
+      "supplemental_view": false
+    },
+    {
+      "id": "AB03b-C048",
+      "episode": 3,
+      "time": null,
+      "source": "https://abema.tv/channels/everybody-anime/slots/DBQ5de3uyZ8LQ7",
+      "image": "https://image.p-c2-x.abema-tv.com/image/programs/142-2_s1_p3/thumb003.png?height=146&quality=75&version=1627619112&width=256",
+      "sha256": "c0a2275f1581dcdd9aa676ab85ab42daf8b264930b67162299f8db92826bf014",
+      "view": "左向斜面",
+      "variant": "human",
+      "notes": "左向斜面。左后方，垂眼蹙眉，浅色长发沿面侧直垂，深色高领外露灰紫衣缘。耳侧被发丝遮住，胸下及鞋出画。",
+      "status": "已验图，时间码待核",
+      "date": "2026-12-30",
+      "feet_visible": false,
+      "full_body": false,
+      "preview_sample": {
+        "part": "发侧亮面",
+        "xy": [
+          43,
+          105
+        ],
+        "hex": "#E5EBD1"
+      },
+      "provider": "ABEMA",
+      "size": [
+        189,
+        146
       ],
       "supplemental_view": false
     }

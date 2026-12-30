@@ -4,7 +4,7 @@
 
 阳子的同学　｜　蓬莱　｜　检索名 杉本優香
 
-**2 张电视画面**　水手服和异世界装束，第1集树荫下校服胸结。画集查页 38，DVD 封绘 7，总集篇封绘21（仅列名，位置未核）。待补 第2至3集水手服、第9集红褐领及第12集持剑装各缺含鞋正侧背。
+**2 张电视画面**　水手服和异世界装束，第1集树荫下校服胸结，第3集查胸结。画集查页 38，DVD 封绘 7，总集篇封绘21（仅列名，位置未核）。待补 第2至3集水手服、第9集红褐领及第12集持剑装各缺含鞋正侧背。
 
 ![第 1 集 18:13 · 俯身全身](../../assets/stills/ep01/18-13.jpg)
 
@@ -81,6 +81,10 @@ U-NEXT 第 12 集 · UN12-C038　左向侧脸。短黑发贴颊，侧目，唇�
 [![Prime Video 第 1 集 · PV01-C038](https://m.media-amazon.com/images/S/pv-target-images/2ff80b4bc4296344eba7f8e7c339c5a9b108222f3cd30848896e4455c0ea3641._BR-6_AC_SX720_FMjpg_.jpg)](https://www.primevideo.com/detail/0MA4SZJMYA9Y9HUXZ04KL9W7XU?tr=im)
 
 Prime Video 第 1 集 · PV01-C038　正面低头。画左短发内扣至下颌，刘海斜压眉间。深色水手领有浅色细线，胸结两尾分开。腰下和鞋出画。 配图取色 左侧袖面 `#2D2D2B` [152, 321]
+
+[![ABEMA 第 3 集 · AB03c-C038](https://image.p-c2-x.abema-tv.com/image/programs/142-2_s1_p3/thumb001.png?background=000000&fit=fill&height=432&quality=75&version=1627619112&width=768)](https://abema.tv/channels/everybody-anime/slots/DBQ5de3uyZ8LQ7)
+
+ABEMA 第 3 集 · AB03c-C038　坐姿近正面。画右，双手按住屈膝处的浅色布，另一腿向左伸。水手领、胸结、浅袜和两只深色鞋均可见，伸出一腿的鞋底朝向镜头。腿部有遮挡。 配图取色 胸结 `#676966` [558, 150]
 
 ## [第三方造型参考](../../docs/design-references.md) · 原稿及官方颜色待核
 

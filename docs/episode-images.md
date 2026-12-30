@@ -1,5 +1,14 @@
 # 分集彩色参考
 
+## 巧国君臣与林间校服
+
+[ABEMA 第 3–4 集节目页](https://abema.tv/channels/everybody-anime/slots/DBQ5de3uyZ8LQ7)的第 3 集目录 `142-2_s1_p3`。2026-12-30 核看。AB03b 对应 thumb003，AB03c 对应 thumb001，编号不表示剧情顺序。按返回图像左上角起算，取 5×5 像素各通道中位数，保留林间偏色。两图均无时间码，不能据同框推断谈话内容或当时知情范围。
+
+|平台配图|分人标注与环境色|
+|---|---|
+|[![AB03b](https://image.p-c2-x.abema-tv.com/image/programs/142-2_s1_p3/thumb003.png?height=146&quality=75&version=1627619112&width=256)](https://abema.tv/channels/everybody-anime/slots/DBQ5de3uyZ8LQ7)<br>189×146|[塙王](../characters/C047/) · AB03b-C047 · 左向侧脸。右前景，眉峰上挑，露齿，灰白长须沿口角下垂。长发直落遮住部分耳廓。头顶、须尾及肩下出画，不能确认朝服。 鬓发 (151, 45) `#898E88`<br>[塙麟](../characters/C048/) · AB03b-C048 · 左向斜面。左后方，垂眼蹙眉，浅色长发沿面侧直垂，深色高领外露灰紫衣缘。耳侧被发丝遮住，胸下及鞋出画。 发侧亮面 (43, 105) `#E5EBD1`|
+|[![AB03c](https://image.p-c2-x.abema-tv.com/image/programs/142-2_s1_p3/thumb001.png?background=000000&fit=fill&height=432&quality=75&version=1627619112&width=768)](https://abema.tv/channels/everybody-anime/slots/DBQ5de3uyZ8LQ7)<br>768×432|[中岛阳子](../characters/C001/) · AB03c-C001 · 侧坐回头。中央，长发披至腰后，转头望画左，手搭在深色褶裙上。袖口有浅色双线，小腿和鞋出画。 背后长发 (364, 240) `#413332`<br>[杉本优香](../characters/C038/) · AB03c-C038 · 坐姿近正面。画右，双手按住屈膝处的浅色布，另一腿向左伸。水手领、胸结、浅袜和两只深色鞋均可见，伸出一腿的鞋底朝向镜头。腿部有遮挡。 胸结 (558, 150) `#676966`<br>[浅野郁也](../characters/C039/) · AB03c-C039 · 右向斜面。左前景，短发侧分，眉头收紧，微张口。外套敞开，白衬衣领口松开，蓝绿领带下垂。胸下及鞋出画。 领带 (275, 390) `#374D4B`|
+
 ## 阳子与浅野的室内近景
 
 [ABEMA 第 36–37 集节目页](https://abema.tv/channels/oldtime-anime/slots/Ea9dbkfBWdAkp7)的两幅配图均来自第 36 集资源目录 `142-2_s1_p36`。按文件顺序区分 a（thumb002）与 b（thumb003），不据此排列剧情先后。2026-12-29 核看，时间码待核。下列坐标以实际返回的 189×146 PNG 左上角为原点，取 5×5 像素各通道中位数，仅作配图环境色。
