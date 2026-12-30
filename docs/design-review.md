@@ -1,5 +1,11 @@
 # 造型确认记录
 
+## 第三卷浅野的位置
+
+[<img src="https://cdn.suruga-ya.jp/pics_webp/boxart_m/128013446m.jpg.webp" width="137" alt="DVD023 风之万里篇">](https://www.suruga-ya.jp/kaitori/kaitori_detail/128013446) · [包装放大图](https://www.suruga-ya.jp/database/pics/game/128013446.jpg) · [姬路展目 295](https://yamadakawaraban.ninja-web.net/event2025_12himeji_Extra1_TVanimation_TwelveKingdoms_Illustration.pdf#page=3)
+
+DVD023-C039 候选。展目列浅野，画面左上有深发、橙色额带的人物，左下另见低头人物与枪形物。缩图和放大图都不能仅凭道具判断两处是否同一人物。保留列名，暂不分配服装、道具或阶段，不计入图册分人条目。
+
 ## 东之海神卷封与插画
 
 2026-12-31 回读新潮社两篇发布页。保留四个原编号，逐号待确认。下列差异不用于核色、鞋履或姿态补齐。

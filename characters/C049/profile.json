@@ -7,8 +7,14 @@
   ],
   "group": "其他国家与使令",
   "role": "与水禺刀相关的幻象",
-  "focus": "持面具手势与腰结，另查自然光全身，第4集查双手托面具的差别",
+  "focus": "持面具手势与腰结，另查自然光全身，第4集查双手托面具的差别，DVD021 分查出版局部",
   "variants": [
+    {
+      "id": "dvd021",
+      "title": "出版 · DVD 十二国记的世界 · 月之影 影之海篇",
+      "note": "仅封绘，出版色。右上少年侧脸转向画右，浅黄卷发，额前一绺弯卷，嘴角上扬。蓝色衣肩可见，下身被遮。",
+      "frame_ids": []
+    },
     {
       "id": "blue",
       "title": "蓝衣形态",
@@ -68,6 +74,17 @@
       "status": "已看平台宣传图，非分集画面",
       "date": "2026-12-26",
       "variant": "promo_da"
+    },
+    {
+      "id": "DVD021-C049",
+      "work": "十二国记的世界 · 月之影 影之海篇",
+      "type": "DVD 封绘",
+      "notes": "动画设定画集 21 页，姬路展目 293。右上少年侧脸转向画右，浅黄卷发，额前一绺弯卷，嘴角上扬。蓝色衣肩可见，下身被遮。",
+      "source": "https://www.suruga-ya.jp/kaitori/kaitori_detail/128013444",
+      "image": "https://cdn.suruga-ya.jp/pics_webp/boxart_m/128013444m.jpg.webp",
+      "status": "出版色，已核包装放大图，未核画集内页",
+      "date": "2026-12-31",
+      "variant": "dvd021"
     }
   ],
   "relations": [

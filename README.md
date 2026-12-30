@@ -1,5 +1,7 @@
 # 十二国记｜原著与动画补完研究
 
+[《十二国记的世界》三卷封绘](docs/character-assets.md#三卷总集篇封绘) · 已有三图新增 10 条分人标注，细化阳子与泰麒两条旧注。图册索引共 606 条。未增加正片截图。
+
 [第 28 集珠晶左袖与供麒袍边](docs/character-assets.md#束髻与领巾及宫装背面) · 17:36 俯拍同框补测，珠晶鞋仍被遮。另补阳子束髻与虎啸领巾，共 6 个取色点，未增截图。
 
 [景麒、乐俊与雁国主从的出版局部](docs/character-assets.md#两卷人物栏复核) · P04、P05、P09、P10 补注。[卷封与插画复核](docs/design-review.md#东之海神卷封与插画) · 暂缓使用卷封赤足和插画横卧等旧注。
@@ -70,7 +72,7 @@
 
 [阳子花间持剑](docs/portraits.md#阳子花间持剑) · [泰麒赠花与草间坐姿](docs/portraits.md#幼年泰麒的两处出版插画) · 新增两幅出版图，撤下校样照片的两条误注，更正草间坐姿左右与足部。
 
-[阳子与景麒对望](docs/portraits.md#动画-dvd-封绘) · DVD006 新增一张封绘、两条分人标注，双鞋均无法核清。图册索引共 596 条。
+[阳子与景麒对望](docs/portraits.md#动画-dvd-封绘) · DVD006 新增一张封绘、两条分人标注，双鞋均无法核清。
 
 [莲花首张出版图](docs/portraits.md#风信扉绘中的莲花) · [高里要与广濑同框](docs/portraits.md#美术室中的高里要与广濑) · 两幅黑白图，按人物分列三条，不计正片或核色。
 
@@ -306,7 +308,7 @@
 |---|---|---|---|
 |[![东之海神 西之沧海 2](https://cdn.suruga-ya.jp/database/pics_webp/game/128010899.jpg.webp)](https://www.suruga-ya.jp/product/detail/128010899)|[![月之影 影之海 2](https://cdn.suruga-ya.jp/database/pics_webp/game/128007817.jpg.webp)](https://www.suruga-ya.jp/product/detail/128007817)|[![月之影 影之海 3](https://cdn.suruga-ya.jp/pics_webp/boxart_m/128008022m.jpg.webp)](https://www.suruga-ya.jp/kaitori/kaitori_detail/128008022)|[![月之影 影之海 转章](https://cdn.suruga-ya.jp/database/pics_webp/game/128009024.jpg.webp)](https://www.suruga-ya.jp/product/detail/128009024)|
 
-[19 张动画 DVD 封绘与 42 条人物标注（含展目列名）](docs/portraits.md#动画-dvd-封绘) · 出版色，独立于带时间码截图。
+[19 张动画 DVD 封绘与 52 条人物标注（含展目列名）](docs/portraits.md#动画-dvd-封绘) · 出版色，独立于带时间码截图。
 
 ## [人物模型资产总览](docs/character-assets.md)
 

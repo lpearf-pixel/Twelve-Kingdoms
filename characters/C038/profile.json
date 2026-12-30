@@ -7,8 +7,14 @@
   ],
   "group": "蓬莱",
   "role": "阳子的同学",
-  "focus": "水手服和异世界装束，第1集树荫下校服胸结，第3集查胸结，第9集查肩带",
+  "focus": "水手服和异世界装束，第1集树荫下校服胸结，第3集查胸结，第9集查肩带，DVD021 分查出版局部",
   "variants": [
+    {
+      "id": "dvd021",
+      "title": "出版 · DVD 十二国记的世界 · 月之影 影之海篇",
+      "note": "仅封绘，出版色。画左低于景麒，深蓝短发斜覆额头，脸朝左。颈下衣领与竖直剑柄相邻，下身被挡。",
+      "frame_ids": []
+    },
     {
       "id": "box1_outer",
       "title": "出版 · 蓝光第一盒外封",
@@ -167,6 +173,17 @@
       "status": "已看平台宣传图，非分集画面",
       "date": "2026-12-26",
       "variant": "promo_da"
+    },
+    {
+      "id": "DVD021-C038",
+      "work": "十二国记的世界 · 月之影 影之海篇",
+      "type": "DVD 封绘",
+      "notes": "动画设定画集 21 页，姬路展目 293。画左低于景麒，深蓝短发斜覆额头，脸朝左。颈下衣领与竖直剑柄相邻，下身被挡。",
+      "source": "https://www.suruga-ya.jp/kaitori/kaitori_detail/128013444",
+      "image": "https://cdn.suruga-ya.jp/pics_webp/boxart_m/128013444m.jpg.webp",
+      "status": "出版色，已核包装放大图，未核画集内页",
+      "date": "2026-12-31",
+      "variant": "dvd021"
     }
   ],
   "relations": [
