@@ -7,7 +7,7 @@
   ],
   "group": "雁国",
   "role": "雁国官员",
-  "focus": "低冠、垂绳和胡须",
+  "focus": "低冠、垂绳和胡须，第41集查当下衣摆绿边",
   "variants": [
     {
       "id": "present",
@@ -34,7 +34,7 @@
       "time": "03:49",
       "source": "https://tubitv.com/tv-shows/556905/s01-e41-sea-god-of-the-east-azure-sea-of-the-west-pt-1",
       "view": "右向站姿",
-      "notes": "中间向右站立，灰紫袖下露深色衣片，浅绿层沿前缘下垂，在白褶上方形成横边。衣摆遮足，右下深色小块不足以确定鞋型。",
+      "notes": "中间向右站立，灰紫袖下露深色衣片，浅绿层沿前缘下垂，在白褶上方形成横边。衣摆遮足，右下深色小块不足以确定鞋型。绿边在画右侧向上折，白褶下缘向外展开，靠画右的一褶较短。",
       "variant": "present",
       "path": "assets/stills/ep41/03-49.jpg",
       "url": "https://raw.githubusercontent.com/lpearf-pixel/Twelve-Kingdoms/main/assets/stills/ep41/03-49.jpg",
@@ -108,6 +108,24 @@
       "xy": [
         219,
         267
+      ],
+      "frame": "TV41-18"
+    },
+    {
+      "part": "当下衣摆绿边",
+      "hex": "#7E9986",
+      "xy": [
+        224,
+        337
+      ],
+      "frame": "TV41-18"
+    },
+    {
+      "part": "当下白褶暗面",
+      "hex": "#9FA1A0",
+      "xy": [
+        229,
+        347
       ],
       "frame": "TV41-18"
     }

@@ -8,7 +8,7 @@
   ],
   "group": "雁国",
   "role": "雁国文官",
-  "focus": "高冠、白巾及衣摆，第40集青襟与菱纹前片、第41集往事棕带与青绿横边分查",
+  "focus": "高冠、白巾及衣摆，第40集青襟与菱纹前片、第41集往事棕带与青绿横边分查，第41集查当下袖下深片",
   "variants": [
     {
       "id": "present",
@@ -36,7 +36,7 @@
       "time": "03:49",
       "source": "https://tubitv.com/tv-shows/556905/s01-e41-sea-god-of-the-east-azure-sea-of-the-west-pt-1",
       "view": "侧后站姿",
-      "notes": "最左侧后站姿，高冠下白巾垂至肩。紫灰宽袖下露深色衣片，近下摆处有浅绿横边和白褶。椅背遮住部分下摆，鞋形不清。",
+      "notes": "最左侧后站姿，高冠下白巾垂至肩。紫灰宽袖下露深色衣片，近下摆处有浅绿横边和白褶。椅背遮住部分下摆，鞋形不清。近椅背的深色衣片上有一条向下弯的浅线，线尾在椅背后消失。",
       "variant": "present",
       "path": "assets/stills/ep41/03-49.jpg",
       "url": "https://raw.githubusercontent.com/lpearf-pixel/Twelve-Kingdoms/main/assets/stills/ep41/03-49.jpg",
@@ -178,6 +178,15 @@
         315
       ],
       "frame": "TV41-29"
+    },
+    {
+      "part": "当下袖下深片",
+      "hex": "#3D3A48",
+      "xy": [
+        126,
+        317
+      ],
+      "frame": "TV41-17"
     }
   ],
   "publications": [],

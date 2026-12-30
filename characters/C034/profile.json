@@ -5,7 +5,7 @@
   "aliases": [],
   "group": "雁国",
   "role": "雁国武官",
-  "focus": "披肩、铠甲和护腿",
+  "focus": "披肩、铠甲和护腿，第41集查当下右护腿亮面",
   "variants": [
     {
       "id": "present",
@@ -33,7 +33,7 @@
       "time": "03:49",
       "source": "https://tubitv.com/tv-shows/556905/s01-e41-sea-god-of-the-east-azure-sea-of-the-west-pt-1",
       "view": "偏正面全身",
-      "notes": "右侧抱臂，头转向画左。赭黄披肩下是深蓝灰护甲，腰下深色衣片呈梯形，下接灰绿分片与浅色横带。双腿分立，护腿与靴均在画内。远景只能核轮廓。灰绿分片下的浅色横带在正中向下折，两侧高于中央。取色避开分片及靴面。",
+      "notes": "右侧抱臂，头转向画左。赭黄披肩下是深蓝灰护甲，腰下深色衣片呈梯形，下接灰绿分片与浅色横带。双腿分立，护腿与靴均在画内。远景只能核轮廓。灰绿分片下的浅色横带在正中向下折，两侧高于中央。浅带取色避开分片及靴面。画右护腿中段比靴面亮，靴尖略向画右伸出。画左腿与帷湍的衣摆相邻，不能从这张远景判断两靴的纹样。",
       "variant": "present",
       "path": "assets/stills/ep41/03-49.jpg",
       "url": "https://raw.githubusercontent.com/lpearf-pixel/Twelve-Kingdoms/main/assets/stills/ep41/03-49.jpg",
@@ -128,6 +128,24 @@
       "xy": [
         280,
         310
+      ],
+      "frame": "TV41-19"
+    },
+    {
+      "part": "画右护腿亮面",
+      "hex": "#737278",
+      "xy": [
+        291,
+        328
+      ],
+      "frame": "TV41-19"
+    },
+    {
+      "part": "画右靴暗面",
+      "hex": "#272232",
+      "xy": [
+        294,
+        342
       ],
       "frame": "TV41-19"
     }

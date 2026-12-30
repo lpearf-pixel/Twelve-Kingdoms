@@ -1,5 +1,7 @@
 # 十二国记｜原著与动画补完研究
 
+[雁国三臣下摆与珠晶宫裙褶影](docs/character-assets.md#雁国三臣下摆与珠晶宫裙褶影) · 第 28 集 18:47 仅见珠晶宫装裙褶，双鞋出画。第 41 集 03:49 成笙的护腿与靴面分采，朱衡、帷湍均未核清鞋型。
+
 [行旅装袖口与祥琼眼部复核](docs/episode-images.md#行旅装袖口与祥琼眼部复核) · 4 组同构图补注 6 条。阳子第 10 集仍缺平视侧背和鞋。祥琼第 31 集仅能确认眼内亮点，保留原查询名 `tears31`。
 
 [巧国君臣与林间校服](docs/episode-images.md#巧国君臣与林间校服) · 第 3 集新增 2 张平台配图、5 条分人标注。塙王首次有分集配图，朝服待核。杉本坐姿可见双鞋，阳子与浅野均裁脚。
@@ -262,7 +264,7 @@
 
 [景麒](characters/C002/) · [乐俊](characters/C003/) · [铃](characters/C004/) · [祥琼](characters/C005/) · [泰麒](characters/C021/) · [骁宗](characters/C022/) · [李斋](characters/C023/) · [尚隆](characters/C030/) · [六太](characters/C031/)
 
-[姓名查询](characters/index.json) · [关系表](characters/relations.json) · [单人数据示例](characters/C001/profile.json)。个人页包含同框补注和新增取色，[66 张正片截图、108 条人物标注](docs/stills.md)与[410 个实测取色点](docs/character-assets.md)分开计数。
+[姓名查询](characters/index.json) · [关系表](characters/relations.json) · [单人数据示例](characters/C001/profile.json)。个人页包含同框补注和新增取色，[66 张正片截图、108 条人物标注](docs/stills.md)与[416 个实测取色点](docs/character-assets.md)分开计数。
 
 |[渡边老师](characters/C053/) · 01 集 10:36|[天犬](characters/C052/)与更夜 · 41 集 09:16|
 |---|---|
