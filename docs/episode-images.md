@@ -1,5 +1,23 @@
 # 分集彩色参考
 
+## 阳子暮色特写与六太及杉本的面部细节
+
+2026-12-30 查阅 [Hulu 日本分集页](https://www.hulu.jp/the-twelve-kingdoms/assets?ht=episode&so=ena)。按既有图号补注，不另计新图。三张均未见鞋，时间码待核。取色基于本次返回的 331 × 186 PNG，从左上角零起算，取 5 × 5 像素各通道中位数。仅代表该平台画面的光照，不替换正片色卡。
+
+|核对图|人物与可见范围|横图局部色|
+|---|---|---|
+|[![第 8 集](https://images.prod.hjholdings.tv/d3urerHm/uploads/migration/ab179795-e2ca-4de9-8763-9e19a196e5f6.jpg?h=447&q=80&w=331)](https://images.prod.hjholdings.tv/d3urerHm/uploads/migration/ab179795-e2ca-4de9-8763-9e19a196e5f6.jpg?h=447&q=80&w=331)|[中岛阳子](../characters/C001/) · DA08-C001 · `sunset08`<br>下眼睑边有亮点，画右眼下有一道向下的细亮痕。嘴角微抬，唇线闭合。额顶和下颌被裁，不能确认领型。|暖光面部 (152, 113) `#EAB372`|
+|[![第 11 集](https://images.prod.hjholdings.tv/d3urerHm/uploads/migration/29c238bf-97e4-46dd-a86e-d38c450050c8.jpg?h=447&q=80&w=331)](https://images.prod.hjholdings.tv/d3urerHm/uploads/migration/29c238bf-97e4-46dd-a86e-d38c450050c8.jpg?h=447&q=80&w=331)|[六太](../characters/C031/) · BC11-C031 · `horai11`<br>额前两束短发分开，头顶横过一道锯齿形亮带。双眉内端抬起，嘴微张，画左颊可见细小擦痕。仅限蓬莱幼年人形。|额部暖光 (171, 49) `#CC9D73`|
+|[![第 12 集](https://images.prod.hjholdings.tv/d3urerHm/uploads/migration/4f6667d2-1db2-4820-9923-cf4e5e19ac6e.jpg?h=447&q=80&w=331)](https://images.prod.hjholdings.tv/d3urerHm/uploads/migration/4f6667d2-1db2-4820-9923-cf4e5e19ac6e.jpg?h=447&q=80&w=331)|[杉本优香](../characters/C038/) · UN12-C038 · `overlap12`<br>左向侧脸，眼下有一小块三角亮斑，耳前短发斜贴颊侧。后脑与发顶出画，横图下沿只到颈部，不能据此核对高领。|侧颊 (175, 95) `#E6C1AE`|
+
+<details><summary>本次返回 PNG 的 SHA-256</summary>
+
+- 第 8 集 `9a38a416fe054276b621a66f5c8c56467103ef0f8e152c1ed3a202e864726a13`
+- 第 11 集 `15f910cb1adeab14795a180100e6f35098de83e597c3547874b4146d314fdf21`
+- 第 12 集 `5492a382e148dc1369e976735d8ad9335f3b09d02d9f458db1fb2639a37c8104`
+
+</details>
+
 ## 行旅装袖口与祥琼眼部复核
 
 2026-12-30 对照 Bandai Channel 的四张同构图。下列图号沿用原平台记录，核对图只解释衣纹、表情与遮挡。取色坐标从核对图左上角起算，含左右黑边，按 960×540 返回图取 5×5 像素各通道中位数。时间码待核，色值仅代表该图光照。

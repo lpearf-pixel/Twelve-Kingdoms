@@ -138,7 +138,7 @@ dアニメストア 第 42 集 · DA42-C031　近正面，足部未完整显示�
 
 [![Bandai Channel 第 11 集 · BC11-C031](https://image2.b-ch.com/ttl2/3246/3246011a.jpg?hh=540&impolicy=fitin&ww=960)](https://image2.b-ch.com/ttl2/3246/3246011a.jpg?hh=540&impolicy=fitin&ww=960)
 
-Bandai Channel 第 11 集 · BC11-C031　蓬莱幼年人形，俯拍近正面，低头垂眼。短发两侧贴颊，脸颊和胸前有擦痕，灰褐短衣敞领，肩下袖缘破损，浅带斜过两侧。腰以下及双脚出画。暖光下不定常光色。 配图取色 画左破袖 `#91887F` [370, 423]
+Bandai Channel 第 11 集 · BC11-C031　蓬莱幼年人形，俯拍近正面，低头垂眼。短发两侧贴颊，脸颊和胸前有擦痕，灰褐短衣敞领，肩下袖缘破损，浅带斜过两侧。腰以下及双脚出画。暖光下不定常光色。 Hulu 日本第11集横图补注（2026-12-30）：额前两束短发分开，头顶横过一道锯齿形亮带。双眉内端抬起，嘴微张，画左颊可见细小擦痕。仅限蓬莱幼年人形。 配图取色 画左破袖 `#91887F` [370, 423]
 
 [![Hulu 日本 第 42 集 · HU42-C031](https://images.prod.hjholdings.tv/d3urerHm/uploads/migration/c8436f4c-4b8d-466e-b91d-c23e49952e76.jpg?h=447&q=80&w=331)](https://www.hulu.jp/the-twelve-kingdoms/assets?ht=episode&so=ena)
 

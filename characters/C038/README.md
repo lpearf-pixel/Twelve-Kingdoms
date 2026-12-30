@@ -76,7 +76,7 @@ U-NEXT 第 9 集 · UN09-C038　左向斜面。右侧短黑发，眉头收紧，
 
 [![U-NEXT 第 12 集 · UN12-C038](https://imgc.nxtv.jp/img/info/eps/00004/ED00004748.png?f=jpg&q=H&p=W320)](https://video.unext.jp/episode/SID0002220/ED00004748)
 
-U-NEXT 第 12 集 · UN12-C038　左向侧脸。短黑发贴颊，侧目，唇微张，褐色高领只露一角，肩以下及脚出画。 配图取色 耳前短发 `#14100F` [233, 108]
+U-NEXT 第 12 集 · UN12-C038　左向侧脸。短黑发贴颊，侧目，唇微张，褐色高领只露一角，肩以下及脚出画。 Hulu 日本第12集横图补注（2026-12-30）：左向侧脸，眼下有一小块三角亮斑，耳前短发斜贴颊侧。后脑与发顶出画，横图下沿只到颈部，不能据此核对高领。 配图取色 耳前短发 `#14100F` [233, 108]
 
 [![Prime Video 第 1 集 · PV01-C038](https://m.media-amazon.com/images/S/pv-target-images/2ff80b4bc4296344eba7f8e7c339c5a9b108222f3cd30848896e4455c0ea3641._BR-6_AC_SX720_FMjpg_.jpg)](https://www.primevideo.com/detail/0MA4SZJMYA9Y9HUXZ04KL9W7XU?tr=im)
 

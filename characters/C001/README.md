@@ -352,7 +352,7 @@ dアニメストア 第 7 集 · DA07-C001　仰视斜正面，足部未完整�
 
 [![dアニメストア 第 8 集 · DA08-C001](https://cs1.animestore.docomo.ne.jp/anime/1/12/96/dYyHew/008/NvpRlQ/11296008_1_6.png?1427216400000)](https://animestore.docomo.ne.jp/animestore/cd_pc?partId=11296008)
 
-dアニメストア 第 8 集 · DA08-C001　斜面特写，足部未完整显示。眼睑压低，眉头内收，颊侧两绺发丝。落日暖光，不能用作固有色。
+dアニメストア 第 8 集 · DA08-C001　斜面特写，足部未完整显示。眼睑压低，眉头内收，颊侧两绺发丝。落日暖光，不能用作固有色。 Hulu 日本第8集横图补注（2026-12-30）：下眼睑边有亮点，画右眼下有一道向下的细亮痕。嘴角微抬，唇线闭合。额顶和下颌被裁，不能确认领型。
 
 [![dアニメストア 第 10 集 · DA10-C001](https://cs1.animestore.docomo.ne.jp/anime/1/12/96/dYyHew/010/Um_uhA/11296010_1_6.png?1427216400000)](https://animestore.docomo.ne.jp/animestore/cd_pc?partId=11296010)
 
