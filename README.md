@@ -64,7 +64,9 @@
 
 [蓬山衣饰与明郭骑乘甲装](docs/episode-images.md#蓬山衣饰与明郭骑乘甲装) · 第 19、20、28、39 集四幅同构图补七条人物标注与配图取色，含浅野额带、六太串珠和阳子护腕。正片截图及色卡计数不变。
 
-[阳子花间持剑](docs/portraits.md#阳子花间持剑) · [泰麒赠花与草间坐姿](docs/portraits.md#幼年泰麒的两处出版插画) · 新增两幅出版图，撤下校样照片的两条误注，更正草间坐姿左右与足部。图册索引共 594 条。
+[阳子花间持剑](docs/portraits.md#阳子花间持剑) · [泰麒赠花与草间坐姿](docs/portraits.md#幼年泰麒的两处出版插画) · 新增两幅出版图，撤下校样照片的两条误注，更正草间坐姿左右与足部。
+
+[阳子与景麒对望](docs/portraits.md#动画-dvd-封绘) · DVD006 新增一张封绘、两条分人标注，双鞋均无法核清。图册索引共 596 条。
 
 [莲花首张出版图](docs/portraits.md#风信扉绘中的莲花) · [高里要与广濑同框](docs/portraits.md#美术室中的高里要与广濑) · 两幅黑白图，按人物分列三条，不计正片或核色。
 
@@ -300,7 +302,7 @@
 |---|---|---|---|
 |[![东之海神 西之沧海 2](https://cdn.suruga-ya.jp/database/pics_webp/game/128010899.jpg.webp)](https://www.suruga-ya.jp/product/detail/128010899)|[![月之影 影之海 2](https://cdn.suruga-ya.jp/database/pics_webp/game/128007817.jpg.webp)](https://www.suruga-ya.jp/product/detail/128007817)|[![月之影 影之海 3](https://cdn.suruga-ya.jp/pics_webp/boxart_m/128008022m.jpg.webp)](https://www.suruga-ya.jp/kaitori/kaitori_detail/128008022)|[![月之影 影之海 转章](https://cdn.suruga-ya.jp/database/pics_webp/game/128009024.jpg.webp)](https://www.suruga-ya.jp/product/detail/128009024)|
 
-[18 张动画 DVD 封绘与 40 条人物标注（含展目列名）](docs/portraits.md#动画-dvd-封绘) · 出版色，独立于带时间码截图。
+[19 张动画 DVD 封绘与 42 条人物标注（含展目列名）](docs/portraits.md#动画-dvd-封绘) · 出版色，独立于带时间码截图。
 
 ## [人物模型资产总览](docs/character-assets.md)
 
