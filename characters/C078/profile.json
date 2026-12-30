@@ -7,7 +7,7 @@
   ],
   "group": "雁国",
   "role": "元州篇人物",
-  "focus": "先辨人形与衣饰，不按同声优合并悧角",
+  "focus": "第42集查称呼和官服，不套用后期大司马服制，不与悧角合并",
   "variants": [],
   "frames": [],
   "colors": [],
@@ -38,6 +38,12 @@
     }
   ],
   "knowledge_notes": [
+    {
+      "source": "十二国記データベース · 人名録（雁国）",
+      "url": "https://12db.main.jp/db/08.html",
+      "kind": "小说人名索引（待核）",
+      "notes": "索引列《东之海神 西之沧海》159、205 页，称毛旋在成笙麾下，职务依次为禁军师帅、小臣、大司马。第42集的职务和服制仍需独立确认。所列页码版本待核，仅供查找。"
+    },
     {
       "source": "大阪动画原案目录 92–97 页",
       "url": "https://yamadakawaraban.ninja-web.net/TVanimationTwelveKingdomsCharacterBlueprintList_osaka20240502.pdf#page=2",

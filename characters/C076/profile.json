@@ -7,7 +7,7 @@
   ],
   "group": "雁国",
   "role": "护卫（次级资料待核）",
-  "focus": "护卫场景、佩兵与全身",
+  "focus": "护卫随行时的佩兵与全身，分查毛旋",
   "variants": [],
   "frames": [],
   "colors": [],
@@ -31,5 +31,13 @@
   "artbook_pages": "",
   "turnaround": "未核齐",
   "missing": "首张可辨认正片图",
-  "production_ready": false
+  "production_ready": false,
+  "knowledge_notes": [
+    {
+      "source": "十二国記データベース · 人名録（雁国）",
+      "url": "https://12db.main.jp/db/08.html",
+      "kind": "小说人名索引（待核）",
+      "notes": "索引列《东之海神 西之沧海》78、85 页，称亦信是成笙部下、任小臣。毛旋也有小臣履历，不能仅凭职称或佩兵归人。所列页码版本待核，仅供查找。"
+    }
+  ]
 }

@@ -620,7 +620,7 @@ AC14552 · 正面 · 见鞋 · 项目已采纳（school）　蓬莱校服，深�
 
 ![dアニメストア 平台宣传图](https://cs1.animestore.docomo.ne.jp/anime/1/12/96/dYyHew/11296_1_1.png?1747876897035=)
 
-[PROMO1-C001 dアニメストア · 平台宣传图](https://animestore.docomo.ne.jp/animestore/ci_pc?partId=11296043&workId=11296)　前景红发，正面屈膝，双手叠握竖剑。深色衣裙边缘破损，画右小腿露出白袜与黑鞋，另一脚被遮。不可还原校服站姿或行旅装。 · [已看平台宣传图，非分集画面](https://cs1.animestore.docomo.ne.jp/anime/1/12/96/dYyHew/11296_1_1.png?1747876897035=)
+[PROMO1-C001 dアニメストア · 平台宣传图](https://animestore.docomo.ne.jp/animestore/ci_pc?partId=11296043&workId=11296)　前景红发，正面屈膝，双手叠握竖剑。深色衣裙边缘破损，画右白袜外缘在踝部内收，鞋面有弧形横线，鞋头圆钝，底缘较深。另一脚被遮。宣传图局部取色（640×360）白袜 (172，295) #FAFAFA、鞋面 (184，325) #474D54。仅限本图，不据此还原校服站姿、行旅装或初敕鞋履。 · [已看平台宣传图，非分集画面](https://cs1.animestore.docomo.ne.jp/anime/1/12/96/dYyHew/11296_1_1.png?1747876897035=)
 
 ![久遠の庭 画集封绘](https://www.shinchosha.co.jp/12kokuki/img/log/20140627.png)
 

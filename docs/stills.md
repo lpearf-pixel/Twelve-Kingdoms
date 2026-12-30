@@ -190,7 +190,7 @@
 
 [HU01-C001 · 第 1 集教室](episode-images.md#教室内的鞋与发梢) · 左向侧面。画右，低头迈步，深色水手服和百褶裙，白袜露出。前脚黑鞋可见，后脚鞋被前景遮挡，不能核双鞋。仅补视野，时间码待核。
 
-[系列宣传图](portraits.md#系列宣传图) · PROMO1-C001 · 前景红发，正面屈膝，双手叠握竖剑。深色衣裙边缘破损，画右小腿露出白袜与黑鞋，另一脚被遮。不可还原校服站姿或行旅装。
+[系列宣传图](portraits.md#系列宣传图) · PROMO1-C001 · 前景红发，正面屈膝，双手叠握竖剑。深色衣裙边缘破损，画右白袜外缘在踝部内收，鞋面有弧形横线，鞋头圆钝，底缘较深。另一脚被遮。宣传图局部取色（640×360）白袜 (172，295) #FAFAFA、鞋面 (184，325) #474D54。仅限本图，不据此还原校服站姿、行旅装或初敕鞋履。
 
 [第 33 集赴明郭](episode-images.md#赴明郭) · HU33-C001 · 右向侧面。左前，棕色宽檐笠下露出红色额发，灰白垂布遮住耳后与后颈，嘴微张。肩下及鞋出画。不可与早期行旅装拼接。
 
@@ -1266,6 +1266,8 @@ DVD020-C036 · DVD 封绘，出版色。动画设定画集 20 页，姬路展目
 
 ### 亦信
 
+[小说人名索引](https://12db.main.jp/db/08.html)（版本与原页待核）· 索引列《东之海神 西之沧海》78、85 页，称亦信是成笙部下、任小臣。毛旋也有小臣履历，不能仅凭职称或佩兵归人。
+
 [二手条目](https://renote.net/articles/9630/page/8) 提到六太带更夜出街时亦信随行。可从同行场景查找，未核具体镜头。
 
 [C076 · 亦信](../characters/C076/) · 小形満，候选第 [41](https://www.mau2.com/anime/juunikokuki/ep/41) 集。护卫场景、佩兵与全身。
@@ -1278,11 +1280,15 @@ DVD020-C036 · DVD 封绘，出版色。动画设定画集 20 页，姬路展目
 
 ### 毛旋
 
+[小说人名索引](https://12db.main.jp/db/08.html)（版本与原页待核）· 索引列《东之海神 西之沧海》159、205 页，称毛旋在成笙麾下，职务依次为禁军师帅、小臣、大司马。第42集的职务和服制仍需独立确认。
+
 [R078 第三方候选图，待核](../characters/C078/#待核图片) · 缺第42集同场身份依据，不能凭配音演员与悧角互认。
 
 [C078 · 毛旋](../characters/C078/) · 肥後誠，候选第 [42](https://www.mau2.com/anime/juunikokuki/ep/42) 集。先辨人形与衣饰，不按同声优合并悧角。 [大阪展目](https://yamadakawaraban.ninja-web.net/TVanimationTwelveKingdomsCharacterBlueprintList_osaka20240502.pdf)列 97a 全身及背面、97b 表情5态，[姬路展目](https://yamadakawaraban.ninja-web.net/event2025_12himeji_Extra1_TVanimation_TwelveKingdoms_Illustration.pdf#page=3)第 303、308 项可对照。未验原页。
 
 ### 勇前
+
+[小说人名索引](https://12db.main.jp/db/08.html)（版本与原页待核）· 勇前（ゆうぜん），索引列《东之海神 西之沧海》299 页，记为元州北围的农民，参与阻止元州师决堤。不能据护堤动作将同伴认作勇前。
 
 [C079 · 勇前](../characters/C079/) · 石野竜三，候选第 [43](https://www.mau2.com/anime/juunikokuki/ep/43)、[44](https://www.mau2.com/anime/juunikokuki/ep/44) 集。与第44集另署名的勇前の仲間分开。
 
