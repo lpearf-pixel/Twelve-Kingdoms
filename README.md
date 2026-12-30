@@ -1,5 +1,7 @@
 # 十二国记｜原著与动画补完研究
 
+[阳子、珠晶、供麒与夕晖的取色对照](docs/character-assets.md#同一镜头的明暗与遮挡) · 4 张已有截图补注，新增 10 个取色点。
+
 [斡由与尚隆的鞋履、阳子的蓝衣腰结](docs/character-assets.md#月之影与东之海神封绘细节) · 三张已有封绘细化六条人物记录。斡由仍缺正片，阳子蓝衣与第 6 集灰衣分查。
 
 [《魔性之子》封绘取色](docs/character-assets.md#魔性之子封绘取色) · 高里要、白汕子、傲滥与广濑补注四处出版色。傲滥封面可见单眼与牙列，第 19 集仍只核到眼部。
@@ -302,7 +304,7 @@
 
 [景麒](characters/C002/) · [乐俊](characters/C003/) · [铃](characters/C004/) · [祥琼](characters/C005/) · [泰麒](characters/C021/) · [骁宗](characters/C022/) · [李斋](characters/C023/) · [尚隆](characters/C030/) · [六太](characters/C031/)
 
-[姓名查询](characters/index.json) · [关系表](characters/relations.json) · [单人数据示例](characters/C001/profile.json)。个人页包含同框补注和新增取色，[66 张正片截图、108 条人物标注](docs/stills.md)与[430 个实测取色点](docs/character-assets.md)分开计数。
+[姓名查询](characters/index.json) · [关系表](characters/relations.json) · [单人数据示例](characters/C001/profile.json)。个人页包含同框补注和新增取色，[66 张正片截图、108 条人物标注](docs/stills.md)与[440 个实测取色点](docs/character-assets.md)分开计数。
 
 |[渡边老师](characters/C053/) · 01 集 10:36|[天犬](characters/C052/)与更夜 · 41 集 09:16|
 |---|---|
