@@ -12,6 +12,12 @@
   "focus": "人形、兽形与军装，夜景冠饰与室内送信分查",
   "variants": [
     {
+      "id": "box3_outer",
+      "title": "出版 · 蓝光第三盒外盒",
+      "note": "第122页外盒。仅依两展列名。未在缩图中独立辨认，不能据此确认人形、兽形或军装。",
+      "frame_ids": []
+    },
+    {
       "id": "envoy40",
       "title": "芳国送信 · 第40集",
       "note": "10:56 左侧脸，11:57 与月溪同框，画面右缘裁身，不能判定整套军装。",
@@ -108,11 +114,12 @@
       "id": "BX3-C009",
       "work": "BOX3 外盒",
       "type": "发行方包装缩图",
-      "notes": "第122页群像。中央红发阳子，未核定服装场次。外盒仅展示部分构图。",
-      "source": "https://www.nbcuni.co.jp/rondorobe/anime/blu-ray/12kokuki/",
-      "image": "https://www.nbcuni.co.jp/rondorobe/anime/blu-ray/12kokuki/images/jacket3.png",
-      "status": "已核商品图，人物依展目",
-      "date": "2026-12-19"
+      "notes": "第122页外盒。仅依两展列名。未在缩图中独立辨认，不能据此确认人形、兽形或军装。",
+      "source": "https://nbcuni.co.jp/rondorobe/anime/blu-ray/12kokuki/",
+      "image": "https://nbcuni.co.jp/rondorobe/anime/blu-ray/12kokuki/images/jacket3.png",
+      "status": "外盒仅展目列名，缩图未独立辨人",
+      "date": "2026-12-30",
+      "variant": "box3_outer"
     },
     {
       "id": "BOOK5L-C009",

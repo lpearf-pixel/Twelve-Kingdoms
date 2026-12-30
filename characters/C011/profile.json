@@ -10,6 +10,12 @@
   "focus": "兄弟同框比例",
   "variants": [
     {
+      "id": "box3_outer",
+      "title": "出版 · 蓝光第三盒外盒",
+      "note": "第122页外盒。仅依两展列名。不能凭外盒左缘局部辨认夕晖或推定与虎啸的身高差。",
+      "frame_ids": []
+    },
+    {
       "id": "takuhou",
       "title": "拓峰 · 第34集",
       "note": "仅按连续镜头归组，裁切影响兄弟身高比较。",
@@ -119,11 +125,12 @@
       "id": "BX3-C011",
       "work": "BOX3 外盒",
       "type": "发行方包装缩图",
-      "notes": "第122页群像。中央红发阳子，未核定服装场次。外盒仅展示部分构图。",
-      "source": "https://www.nbcuni.co.jp/rondorobe/anime/blu-ray/12kokuki/",
-      "image": "https://www.nbcuni.co.jp/rondorobe/anime/blu-ray/12kokuki/images/jacket3.png",
-      "status": "已核商品图，人物依展目",
-      "date": "2026-12-19"
+      "notes": "第122页外盒。仅依两展列名。不能凭外盒左缘局部辨认夕晖或推定与虎啸的身高差。",
+      "source": "https://nbcuni.co.jp/rondorobe/anime/blu-ray/12kokuki/",
+      "image": "https://nbcuni.co.jp/rondorobe/anime/blu-ray/12kokuki/images/jacket3.png",
+      "status": "外盒仅展目列名，缩图未独立辨人",
+      "date": "2026-12-30",
+      "variant": "box3_outer"
     },
     {
       "id": "BOOK5L-C011",

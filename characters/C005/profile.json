@@ -14,6 +14,12 @@
   "focus": "公主装、恭国服役装和旅装分开，第35集包头与露发近景分查，第33集查脑后发环，第40集查持杯手势与肩衣，第23集查颊侧卷发，第31集查头巾下卷发与袖口，第24集查雪中发束与领缘，第31集查眼内亮点与肩衣",
   "variants": [
     {
+      "id": "box3_outer",
+      "title": "出版 · 蓝光第三盒外盒",
+      "note": "第122页外盒。前景右侧，浅蓝长发向画右卷起，紫色宽袖，腰间有浅色系带。裙摆与鞋出画。",
+      "frame_ids": []
+    },
+    {
       "id": "princess",
       "title": "芳国公主",
       "note": "宫中生活限制了她对民间的了解。",
@@ -188,11 +194,12 @@
       "id": "BX3-C005",
       "work": "BOX3 外盒",
       "type": "发行方包装缩图",
-      "notes": "第122页群像。中央红发阳子，未核定服装场次。外盒仅展示部分构图。",
-      "source": "https://www.nbcuni.co.jp/rondorobe/anime/blu-ray/12kokuki/",
-      "image": "https://www.nbcuni.co.jp/rondorobe/anime/blu-ray/12kokuki/images/jacket3.png",
-      "status": "已核商品图，人物依展目",
-      "date": "2026-12-19"
+      "notes": "第122页外盒。前景右侧，浅蓝长发向画右卷起，紫色宽袖，腰间有浅色系带。裙摆与鞋出画。",
+      "source": "https://nbcuni.co.jp/rondorobe/anime/blu-ray/12kokuki/",
+      "image": "https://nbcuni.co.jp/rondorobe/anime/blu-ray/12kokuki/images/jacket3.png",
+      "status": "已核外盒缩图，服装场次待核",
+      "date": "2026-12-30",
+      "variant": "box3_outer"
     },
     {
       "id": "BOOK5U-C005",

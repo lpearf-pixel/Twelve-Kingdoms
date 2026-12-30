@@ -14,6 +14,8 @@
 
 ## 剧情阶段与造型判断（含剧透）
 
+**出版 · 蓝光第三盒内封** `box3_inner`　第121页，姬路335、大阪25列供王与供麒。仅查在位包装，不作升山或初遇依据。总览可见两幅彩绘，未据缩图给人物分配左右位置、衣色或鞋型。　暂无已归类镜头
+
 **升山故事 · 待核** `ascent`　相遇时形态及领袖鞋履未核。　暂无已归类镜头
 
 **在位 · 人形** `court`　远景可见袍长，近景核白边及金扣。　K2701 / K2703 / K2702 / K2801 / K2704 / K2705 / K2803 / K2804 / K2805
@@ -78,8 +80,8 @@
 
 [B02-K 周边 · Q版](https://store.shopping.yahoo.co.jp/kdmbz/p157632.html)　长发和长袍 · [已查看](https://item-shopping.c.yimg.jp/i/n/kdmbz_p157632)
 
-![BOX3 盒内总览 发行方包装缩图](https://www.nbcuni.co.jp/rondorobe/anime/blu-ray/12kokuki/images/tokutenBox3.png)
+![BOX3 盒内总览 发行方包装缩图](https://nbcuni.co.jp/rondorobe/anime/blu-ray/12kokuki/images/tokutenBox3.png)
 
-[BX3I-C018 BOX3 盒内总览 · 发行方包装缩图](https://www.nbcuni.co.jp/rondorobe/anime/blu-ray/12kokuki/)　121页对应供王与供麒，124页对应采王与采麟。只见内容物合照，不能分离核对人像、鞋履或定色。 · [已核商品图，人物依展目](https://www.nbcuni.co.jp/rondorobe/anime/blu-ray/12kokuki/images/tokutenBox3.png)
+[BX3I-C018 BOX3 盒内总览 · 发行方包装缩图](https://nbcuni.co.jp/rondorobe/anime/blu-ray/12kokuki/)　第121页，姬路335、大阪25列供王与供麒。仅查在位包装，不作升山或初遇依据。总览可见两幅彩绘，未据缩图给人物分配左右位置、衣色或鞋型。 · [已核内封总览及展目，未见画集单页](https://nbcuni.co.jp/rondorobe/anime/blu-ray/12kokuki/images/tokutenBox3.png)
 
 候选集号　27 28

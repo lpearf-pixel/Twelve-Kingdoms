@@ -12,6 +12,8 @@
 
 ## 剧情阶段与造型判断（含剧透）
 
+**出版 · 蓝光第三盒外盒** `box3_outer`　第122页外盒。姬路展目333列虎嘯，大阪展目43未单列。外盒左缘人物只露局部，不归作虎啸的可辨正侧面。　暂无已归类镜头
+
 **拓峰 · 第34集** `takuhou`　仅按连续镜头归组，裁切影响兄弟身高比较。　M34-10 / M34-11 / M34-12
 
 **庆国起事 · 第36集配图** `uprising36`　仅对照第34集服饰。前后景不同，不据此估算兄弟身高比。　暂无已归类镜头
@@ -62,9 +64,9 @@ AC14533 · 近正面 · 见鞋　黄巾、无袖深衣，双臂外露，交叉�
 
 ## 出版图与辅助线索 · 外链可能失效
 
-![BOX3 外盒 发行方包装缩图](https://www.nbcuni.co.jp/rondorobe/anime/blu-ray/12kokuki/images/jacket3.png)
+![BOX3 外盒 发行方包装缩图](https://nbcuni.co.jp/rondorobe/anime/blu-ray/12kokuki/images/jacket3.png)
 
-[BX3-C010 BOX3 外盒 · 发行方包装缩图](https://www.nbcuni.co.jp/rondorobe/anime/blu-ray/12kokuki/)　第122页群像。中央红发阳子，未核定服装场次。外盒仅展示部分构图。 · [已核商品图，人物依展目](https://www.nbcuni.co.jp/rondorobe/anime/blu-ray/12kokuki/images/jacket3.png)
+[BX3-C010 BOX3 外盒 · 发行方包装缩图](https://nbcuni.co.jp/rondorobe/anime/blu-ray/12kokuki/)　第122页外盒。姬路展目333列虎嘯，大阪展目43未单列。外盒左缘人物只露局部，不归作虎啸的可辨正侧面。 · [外盒仅展目列名，缩图未独立辨人](https://nbcuni.co.jp/rondorobe/anime/blu-ray/12kokuki/images/jacket3.png)
 
 ![风之万里 黎明之空 下卷彩封 彩色卷封](https://www.shinchosha.co.jp/12kokuki/img/log/20130328_2.jpg)
 

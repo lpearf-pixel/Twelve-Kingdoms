@@ -12,6 +12,8 @@
 
 ## 剧情阶段与造型判断（含剧透）
 
+**出版 · 蓝光第三盒外盒** `box3_outer`　第122页外盒。仅依两展列名。未在缩图中独立辨认，不能据此确认人形、兽形或军装。　暂无已归类镜头
+
 **芳国送信 · 第40集** `envoy40`　10:56 左侧脸，11:57 与月溪同框，画面右缘裁身，不能判定整套军装。　M40-12 / M40-17
 
 **出版 · 风之万里 下卷彩封** `wind_cover`　出版色，非动画核色。不与 TV 共用。　暂无已归类镜头
@@ -72,9 +74,9 @@ AC14530 · 斜正 · 见鞋　执长兵器，短甲、浅色褶片、绑腿。
 
 ## 出版图与辅助线索 · 外链可能失效
 
-![BOX3 外盒 发行方包装缩图](https://www.nbcuni.co.jp/rondorobe/anime/blu-ray/12kokuki/images/jacket3.png)
+![BOX3 外盒 发行方包装缩图](https://nbcuni.co.jp/rondorobe/anime/blu-ray/12kokuki/images/jacket3.png)
 
-[BX3-C009 BOX3 外盒 · 发行方包装缩图](https://www.nbcuni.co.jp/rondorobe/anime/blu-ray/12kokuki/)　第122页群像。中央红发阳子，未核定服装场次。外盒仅展示部分构图。 · [已核商品图，人物依展目](https://www.nbcuni.co.jp/rondorobe/anime/blu-ray/12kokuki/images/jacket3.png)
+[BX3-C009 BOX3 外盒 · 发行方包装缩图](https://nbcuni.co.jp/rondorobe/anime/blu-ray/12kokuki/)　第122页外盒。仅依两展列名。未在缩图中独立辨认，不能据此确认人形、兽形或军装。 · [外盒仅展目列名，缩图未独立辨人](https://nbcuni.co.jp/rondorobe/anime/blu-ray/12kokuki/images/jacket3.png)
 
 ![风之万里 黎明之空 下卷彩封 彩色卷封](https://www.shinchosha.co.jp/12kokuki/img/log/20130328_2.jpg)
 

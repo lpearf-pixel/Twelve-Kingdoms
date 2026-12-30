@@ -12,6 +12,8 @@
 
 ## 剧情阶段与造型判断（含剧透）
 
+**出版 · 蓝光第三盒外盒** `box3_outer`　第122页外盒。上方正面，红发向两侧卷散，双眼平视，唇微张。领下受前景遮挡，不能判为行旅装或初敕朝服。　暂无已归类镜头
+
 **第3集 · 林间校服** `uniform03`　仅作林间环境色参考。　暂无已归类镜头
 
 **第9集 · 散发开领** `loose09`　与束发灰立领分查，未见腰下，不能据此拼接行旅全身。　暂无已归类镜头
@@ -558,9 +560,9 @@ AC14552 · 正面 · 见鞋 · 项目已采纳（school）　蓬莱校服，深�
 
 [BX1-C001 BOX1 外盒 · 发行方包装缩图](https://www.nbcuni.co.jp/rondorobe/anime/blu-ray/12kokuki/)　第114页，姬路展目326。上方红发，双臂向右上伸出，腰下被遮。 · [已看外盒正面，出版色](https://www.nbcuni.co.jp/rondorobe/anime/blu-ray/12kokuki/images/jacket1.png)
 
-![BOX3 外盒 发行方包装缩图](https://www.nbcuni.co.jp/rondorobe/anime/blu-ray/12kokuki/images/jacket3.png)
+![BOX3 外盒 发行方包装缩图](https://nbcuni.co.jp/rondorobe/anime/blu-ray/12kokuki/images/jacket3.png)
 
-[BX3-C001 BOX3 外盒 · 发行方包装缩图](https://www.nbcuni.co.jp/rondorobe/anime/blu-ray/12kokuki/)　第122页群像。中央红发阳子，未核定服装场次。外盒仅展示部分构图。 · [已核商品图，人物依展目](https://www.nbcuni.co.jp/rondorobe/anime/blu-ray/12kokuki/images/jacket3.png)
+[BX3-C001 BOX3 外盒 · 发行方包装缩图](https://nbcuni.co.jp/rondorobe/anime/blu-ray/12kokuki/)　第122页外盒。上方正面，红发向两侧卷散，双眼平视，唇微张。领下受前景遮挡，不能判为行旅装或初敕朝服。 · [已核外盒缩图，服装场次待核](https://nbcuni.co.jp/rondorobe/anime/blu-ray/12kokuki/images/jacket3.png)
 
 ![BOX4 外盒 发行方包装缩图](https://www.nbcuni.co.jp/rondorobe/anime/blu-ray/12kokuki/images/jacket4.png)
 

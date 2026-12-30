@@ -856,18 +856,32 @@ U-NEXT · 2026-12-26 · 第 2 集补展开翼与校服侧坐。第 10 集和 AT1
 
 ## 蓝光包装参考
 
+### 第三盒内封与外盒分查
+
+[发行方](https://nbcuni.co.jp/rondorobe/anime/blu-ray/12kokuki/) · [姬路清单第 3 页](https://yamadakawaraban.ninja-web.net/event2025_12himeji_Extra1_TVanimation_TwelveKingdoms_Illustration.pdf#page=3) · [大阪清单](https://yamadakawaraban.ninja-web.net/TVanimationTwelveKingdomsIllustrationList_osaka20240502.pdf)。2026-12-30 核对。页码指画集，实际看到的是商品缩图与展目。
+
+|画集与查询|展号（姬路／大阪）|可核范围|
+|---|---|---|
+|121 · `box3_inner`|335／25|[珠晶](../characters/C017/)与[供麒](../characters/C018/)，目录署供王，单列出版参考。|
+|124 · `box3_inner`|334／24|[采王](../characters/C045/)与[采麒](../characters/C046/)，展目作采麟。|
+|122 · `box3_outer`|333／43|[外盒缩图](https://nbcuni.co.jp/rondorobe/anime/blu-ray/12kokuki/images/jacket3.png)上方阳子卷发，左下铃的灰蓝衣层，右下祥琼紫袖与浅色腰带。三人均未见鞋。|
+
+[内封总览](https://nbcuni.co.jp/rondorobe/anime/blu-ray/12kokuki/images/tokutenBox3.png)左幅有金褐色弧形背景和粉花，右幅见蓝色长衣与浅绿衣层。两幅都未见可读的页码，不据左右顺序给四人定色。外盒的夕晖、远甫、桓魋仅依展目检索。虎啸见姬路 333，大阪 43 未单列。保留旧图号，四人均不计可辨画面。
+
+### 四盒缩图对照
+
 [发行方商品页](https://www.nbcuni.co.jp/rondorobe/anime/blu-ray/12kokuki/) · [大阪展插画表](https://yamadakawaraban.ninja-web.net/TVanimationTwelveKingdomsIllustrationList_osaka20240502.pdf)。以下图片直接引用发行方缩图。展目记录完整插画的角色，缩图只展示部分画面，暂不作为个人正片或标准色。
 
 |第一盒 · 第114页|第二盒 · 第118页|第三盒 · 第122页|第四盒 · 第126页|
 |---|---|---|---|
-|![第一盒](https://www.nbcuni.co.jp/rondorobe/anime/blu-ray/12kokuki/images/jacket1.png)|![第二盒](https://www.nbcuni.co.jp/rondorobe/anime/blu-ray/12kokuki/images/jacket2.png)|![第三盒](https://www.nbcuni.co.jp/rondorobe/anime/blu-ray/12kokuki/images/jacket3.png)|![第四盒](https://www.nbcuni.co.jp/rondorobe/anime/blu-ray/12kokuki/images/jacket4.png)|
-|上方阳子，左下浅野，右前杉本。苍猿、景麒、乐俊仅列名|幼年泰麒|红发阳子|中间尚隆，右前六太。斡由、更夜、阳子、乐俊仅列名|
+|![第一盒](https://www.nbcuni.co.jp/rondorobe/anime/blu-ray/12kokuki/images/jacket1.png)|![第二盒](https://www.nbcuni.co.jp/rondorobe/anime/blu-ray/12kokuki/images/jacket2.png)|![第三盒](https://nbcuni.co.jp/rondorobe/anime/blu-ray/12kokuki/images/jacket3.png)|![第四盒](https://www.nbcuni.co.jp/rondorobe/anime/blu-ray/12kokuki/images/jacket4.png)|
+|上方阳子，左下浅野，右前杉本。苍猿、景麒、乐俊仅列名|幼年泰麒|上方阳子，左下铃，右下祥琼|中间尚隆，右前六太。斡由、更夜、阳子、乐俊仅列名|
 
 [![第二盒内容物](https://nbcuni.co.jp/rondorobe/anime/blu-ray/12kokuki/images/tokutenBox2.png)](https://nbcuni.co.jp/rondorobe/anime/blu-ray/12kokuki/)
 
 [姬路展目 330](https://yamadakawaraban.ninja-web.net/event2025_12himeji_Extra1_TVanimation_TwelveKingdoms_Illustration.pdf#page=3) 对应画集 120 页。内封上方为红袍[骁宗](../characters/C022/)（BX2I-C022），下方为黑发幼年[泰麒](../characters/C021/)（BX2I-C021）。仅核包装缩图，鞋履不清。展目 332 的盒脊面具另列，不能据此认作傲滥。
 
-![第三盒内容物](https://www.nbcuni.co.jp/rondorobe/anime/blu-ray/12kokuki/images/tokutenBox3.png)
+![第三盒内容物](https://nbcuni.co.jp/rondorobe/anime/blu-ray/12kokuki/images/tokutenBox3.png)
 
 第三盒内包装按[姬路展目](https://yamadakawaraban.ninja-web.net/event2025_12himeji_Extra1_TVanimation_TwelveKingdoms_Illustration.pdf#page=3)分查，335 对应第 121 页供王与供麒，334 对应第 124 页采王与采麟。总览不能分辨鞋底或后腰结构。
 

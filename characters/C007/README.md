@@ -12,6 +12,8 @@
 
 ## 剧情阶段与造型判断（含剧透）
 
+**出版 · 蓝光第三盒外盒** `box3_outer`　第122页外盒。大阪展目43列遠甫。未在缩图中独立辨认，不能据此确定冠帽或须发。　暂无已归类镜头
+
 **庆国 · 初敕朝堂** `edict`　跪坐，袖口与腰间垂带可查，常服另核。　E3901
 
 **庆国 · 第32集远甫** `room32`　HU32 与阳子同框，侧面可查脑后盘髻与黑衣窄白领。FD32 单人近景可查白眉外缘和口髭分束。均未见足部，与初敕朝堂分开。　暂无已归类镜头
@@ -70,8 +72,8 @@ AC14525 · 正面 · 遮足　深色外袍，褐色下裳，白须垂胸，附�
 
 ## 出版图与辅助线索 · 外链可能失效
 
-![BOX3 外盒 发行方包装缩图](https://www.nbcuni.co.jp/rondorobe/anime/blu-ray/12kokuki/images/jacket3.png)
+![BOX3 外盒 发行方包装缩图](https://nbcuni.co.jp/rondorobe/anime/blu-ray/12kokuki/images/jacket3.png)
 
-[BX3-C007 BOX3 外盒 · 发行方包装缩图](https://www.nbcuni.co.jp/rondorobe/anime/blu-ray/12kokuki/)　第122页群像。中央红发阳子，未核定服装场次。外盒仅展示部分构图。 · [已核商品图，人物依展目](https://www.nbcuni.co.jp/rondorobe/anime/blu-ray/12kokuki/images/jacket3.png)
+[BX3-C007 BOX3 外盒 · 发行方包装缩图](https://nbcuni.co.jp/rondorobe/anime/blu-ray/12kokuki/)　第122页外盒。大阪展目43列遠甫。未在缩图中独立辨认，不能据此确定冠帽或须发。 · [外盒仅展目列名，缩图未独立辨人](https://nbcuni.co.jp/rondorobe/anime/blu-ray/12kokuki/images/jacket3.png)
 
 候选集号　24 28 29 32 33 34 39

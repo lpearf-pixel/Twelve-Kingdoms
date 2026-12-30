@@ -12,6 +12,8 @@
 
 ## 剧情阶段与造型判断（含剧透）
 
+**出版 · 蓝光第三盒外盒** `box3_outer`　第122页外盒。前景右侧，浅蓝长发向画右卷起，紫色宽袖，腰间有浅色系带。裙摆与鞋出画。　暂无已归类镜头
+
 **芳国公主** `princess`　宫中生活限制了她对民间的了解。　暂无已归类镜头
 
 **失位后 · 芳国里家** `village`　第26集里人已知其公主身份，不能据此外推为此前人人知情。　暂无已归类镜头
@@ -188,9 +190,9 @@ AC14545 · 斜正 · 见鞋　蓝紫披发，灰绿宽袖与浅褐长裙，粉�
 
 [P13 風の万里 黎明の空 · 头像](https://www.shinchosha.co.jp/12kokuki/series/5.html)　卷发、发饰 · [已查看](https://www.shinchosha.co.jp/12kokuki/img/common/chara/chara_thumb_16.jpg)
 
-![BOX3 外盒 发行方包装缩图](https://www.nbcuni.co.jp/rondorobe/anime/blu-ray/12kokuki/images/jacket3.png)
+![BOX3 外盒 发行方包装缩图](https://nbcuni.co.jp/rondorobe/anime/blu-ray/12kokuki/images/jacket3.png)
 
-[BX3-C005 BOX3 外盒 · 发行方包装缩图](https://www.nbcuni.co.jp/rondorobe/anime/blu-ray/12kokuki/)　第122页群像。中央红发阳子，未核定服装场次。外盒仅展示部分构图。 · [已核商品图，人物依展目](https://www.nbcuni.co.jp/rondorobe/anime/blu-ray/12kokuki/images/jacket3.png)
+[BX3-C005 BOX3 外盒 · 发行方包装缩图](https://nbcuni.co.jp/rondorobe/anime/blu-ray/12kokuki/)　第122页外盒。前景右侧，浅蓝长发向画右卷起，紫色宽袖，腰间有浅色系带。裙摆与鞋出画。 · [已核外盒缩图，服装场次待核](https://nbcuni.co.jp/rondorobe/anime/blu-ray/12kokuki/images/jacket3.png)
 
 ![风之万里 黎明之空 上卷彩封 彩色卷封](https://www.shinchosha.co.jp/12kokuki/img/log/20130328_1.jpg)
 

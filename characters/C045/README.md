@@ -12,6 +12,8 @@
 
 ## 剧情阶段与造型判断（含剧透）
 
+**出版 · 蓝光第三盒内封** `box3_inner`　第124页，姬路334、大阪24列采王与采麟。与供王、供麒的第121页分查。总览可见两幅彩绘，未据缩图给人物分配左右位置、衣色或鞋型。　暂无已归类镜头
+
 **才宫 · 第27集** `court27`　08:56 垂眼微张嘴，10:39 闭口蹙眉，青绿耳坠垂在脸侧，后者可见金边交领，均未见鞋。　M27-01 / M27-02
 
 ## 人物关系与发生时点
@@ -44,8 +46,8 @@ AC14541 · 正面 · 遮足　灰蓝长袍，淡色外袖及冠饰，双袖展�
 
 ## 出版图与辅助线索 · 外链可能失效
 
-![BOX3 盒内总览 发行方包装缩图](https://www.nbcuni.co.jp/rondorobe/anime/blu-ray/12kokuki/images/tokutenBox3.png)
+![BOX3 盒内总览 发行方包装缩图](https://nbcuni.co.jp/rondorobe/anime/blu-ray/12kokuki/images/tokutenBox3.png)
 
-[BX3I-C045 BOX3 盒内总览 · 发行方包装缩图](https://www.nbcuni.co.jp/rondorobe/anime/blu-ray/12kokuki/)　121页对应供王与供麒，124页对应采王与采麟。只见内容物合照，不能分离核对人像、鞋履或定色。 · [已核商品图，人物依展目](https://www.nbcuni.co.jp/rondorobe/anime/blu-ray/12kokuki/images/tokutenBox3.png)
+[BX3I-C045 BOX3 盒内总览 · 发行方包装缩图](https://nbcuni.co.jp/rondorobe/anime/blu-ray/12kokuki/)　第124页，姬路334、大阪24列采王与采麟。与供王、供麒的第121页分查。总览可见两幅彩绘，未据缩图给人物分配左右位置、衣色或鞋型。 · [已核内封总览及展目，未见画集单页](https://nbcuni.co.jp/rondorobe/anime/blu-ray/12kokuki/images/tokutenBox3.png)
 
 候选集号　26 27

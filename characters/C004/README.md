@@ -12,6 +12,8 @@
 
 ## 剧情阶段与造型判断（含剧透）
 
+**出版 · 蓝光第三盒外盒** `box3_outer`　第122页外盒。前景左侧，深色短发，灰蓝衣层，双手靠近腰前。腰下被外盒画边截断，不能定鞋。　暂无已归类镜头
+
 **原著 · 蓬莱离家** `horai_prologue`　序章第 12–15 页仅据正文。袖子可遮脸，衣色与鞋履待核。　暂无已归类镜头
 
 **侍奉梨耀** `service`　长久受役，寄希望于同为蓬莱出身的景王。　暂无已归类镜头
@@ -160,9 +162,9 @@ AC14549 · 近正面 · 见鞋　束发，浅色外衣、深色前幅和宽裤�
 
 [P12 風の万里 黎明の空 · 头像](https://www.shinchosha.co.jp/12kokuki/series/5.html)　额前碎发、低头 · [已查看](https://www.shinchosha.co.jp/12kokuki/img/common/chara/chara_thumb_15.jpg)
 
-![BOX3 外盒 发行方包装缩图](https://www.nbcuni.co.jp/rondorobe/anime/blu-ray/12kokuki/images/jacket3.png)
+![BOX3 外盒 发行方包装缩图](https://nbcuni.co.jp/rondorobe/anime/blu-ray/12kokuki/images/jacket3.png)
 
-[BX3-C004 BOX3 外盒 · 发行方包装缩图](https://www.nbcuni.co.jp/rondorobe/anime/blu-ray/12kokuki/)　第122页群像。中央红发阳子，未核定服装场次。外盒仅展示部分构图。 · [已核商品图，人物依展目](https://www.nbcuni.co.jp/rondorobe/anime/blu-ray/12kokuki/images/jacket3.png)
+[BX3-C004 BOX3 外盒 · 发行方包装缩图](https://nbcuni.co.jp/rondorobe/anime/blu-ray/12kokuki/)　第122页外盒。前景左侧，深色短发，灰蓝衣层，双手靠近腰前。腰下被外盒画边截断，不能定鞋。 · [已核外盒缩图，服装场次待核](https://nbcuni.co.jp/rondorobe/anime/blu-ray/12kokuki/images/jacket3.png)
 
 ![风之万里 黎明之空 上卷彩封 彩色卷封](https://www.shinchosha.co.jp/12kokuki/img/log/20130328_1.jpg)
 

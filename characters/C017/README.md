@@ -14,6 +14,8 @@
 
 ## 剧情阶段与造型判断（含剧透）
 
+**出版 · 蓝光第三盒内封** `box3_inner`　第121页，姬路335、大阪25列供王与供麒。仅查在位包装，不作升山或初遇依据。总览可见两幅彩绘，未据缩图给人物分配左右位置、衣色或鞋型。　暂无已归类镜头
+
 **升山 · 十二岁** `ascent`　恭国久无王，主动雇请顽丘。此时只知自己的目标，不能预知选王结果。Z01 为卷封，红带、鞋履与升山场次均待核。乾城客舍的两层衣物另查 inn，沿途是否同装待核。　暂无已归类镜头
 
 **在位 · 宫装** `court`　Z2705 闭口与 FD27-C017 开口分查。金冠和环绳辨认头部，正腰金结和背后双带须对照。袖口与裙身不能套给升山期。　Z2704 / Z2701 / Z2703 / Z2702 / Z2801 / Z2802 / Z2803 / Z2806 / Z2804 / Z2805 / Z2705 / Z2706 / Z2707 / Z2708 / Z2709 / Z2807 / Z2808
@@ -136,8 +138,8 @@ AC14535 · 近正面 · 遮足 · 项目已采纳（court）　供王在位宫�
 
 [Z10 图南之翼 · 周边商品照片](https://www.suruga-ya.jp/product/detail/560430396)　辅助线索不计视角 · [仅核对商品图链接](https://cdn.suruga-ya.jp/database/pics_webp/game/560430396.jpg.webp)
 
-![BOX3 盒内总览 发行方包装缩图](https://www.nbcuni.co.jp/rondorobe/anime/blu-ray/12kokuki/images/tokutenBox3.png)
+![BOX3 盒内总览 发行方包装缩图](https://nbcuni.co.jp/rondorobe/anime/blu-ray/12kokuki/images/tokutenBox3.png)
 
-[BX3I-C017 BOX3 盒内总览 · 发行方包装缩图](https://www.nbcuni.co.jp/rondorobe/anime/blu-ray/12kokuki/)　121页对应供王与供麒，124页对应采王与采麟。只见内容物合照，不能分离核对人像、鞋履或定色。 · [已核商品图，人物依展目](https://www.nbcuni.co.jp/rondorobe/anime/blu-ray/12kokuki/images/tokutenBox3.png)
+[BX3I-C017 BOX3 盒内总览 · 发行方包装缩图](https://nbcuni.co.jp/rondorobe/anime/blu-ray/12kokuki/)　第121页，姬路335、大阪25列供王与供麒。仅查在位包装，不作升山或初遇依据。总览可见两幅彩绘，未据缩图给人物分配左右位置、衣色或鞋型。 · [已核内封总览及展目，未见画集单页](https://nbcuni.co.jp/rondorobe/anime/blu-ray/12kokuki/images/tokutenBox3.png)
 
 候选集号　26 27 28 40
