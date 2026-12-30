@@ -8,6 +8,12 @@
   "focus": "校服和旅装，第28集查额带折面与围巾弧褶，第36集查室内额带与交领，第3集查领带",
   "variants": [
     {
+      "id": "box1_outer",
+      "title": "出版 · 蓝光第一盒外封",
+      "note": "左下侧身回头，一手抬至耳旁，灰色衣袖弯折，深蓝色带沿背侧下垂。下身出画。仅作出版参考，未见鞋。",
+      "frame_ids": []
+    },
+    {
       "id": "uniform03",
       "title": "第3集 · 林间校服",
       "note": "仅作林间环境色参考。",
@@ -103,11 +109,12 @@
       "id": "BX1-C039",
       "work": "BOX1 外盒",
       "type": "发行方包装缩图",
-      "notes": "第114页，姬路展目326。左下短发，身穿灰色外套，肩侧有深色带子。下身出画。",
-      "source": "https://www.nbcuni.co.jp/rondorobe/anime/blu-ray/12kokuki/",
-      "image": "https://www.nbcuni.co.jp/rondorobe/anime/blu-ray/12kokuki/images/jacket1.png",
+      "notes": "第114页，姬路展目326。左下侧身回头，一手抬至耳旁，灰色衣袖弯折，深蓝色带沿背侧下垂。下身出画。未见鞋。",
+      "source": "https://nbcuni.co.jp/rondorobe/anime/blu-ray/12kokuki/",
+      "image": "https://nbcuni.co.jp/rondorobe/anime/blu-ray/12kokuki/images/jacket1.png",
       "status": "已看外盒正面，出版色",
-      "date": "2026-12-26"
+      "date": "2026-12-30",
+      "variant": "box1_outer"
     },
     {
       "id": "DVD007-C039",

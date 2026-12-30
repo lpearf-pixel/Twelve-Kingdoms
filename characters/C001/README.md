@@ -12,6 +12,8 @@
 
 ## 剧情阶段与造型判断（含剧透）
 
+**出版 · 蓝光第一盒外封** `box1_outer`　上方回首，红发向画左散开。灰色短袖有浅色双线，手臂伸向画右上，腰下被挡。仅作出版参考，未见鞋。　暂无已归类镜头
+
 **出版 · 蓝光第三盒外盒** `box3_outer`　第122页外盒。上方正面，红发向两侧卷散，双眼平视，唇微张。领下受前景遮挡，不能判为行旅装或初敕朝服。　暂无已归类镜头
 
 **第3集 · 林间校服** `uniform03`　仅作林间环境色参考。　暂无已归类镜头
@@ -556,9 +558,9 @@ AC14552 · 正面 · 见鞋 · 项目已采纳（school）　蓬莱校服，深�
 
 [P20 黄昏の岸 暁の天 · 头像](https://www.shinchosha.co.jp/12kokuki/series/9.html)　长发、眉眼特写 · [已查看](https://www.shinchosha.co.jp/12kokuki/img/common/chara/chara_thumb_14.jpg)
 
-![BOX1 外盒 发行方包装缩图](https://www.nbcuni.co.jp/rondorobe/anime/blu-ray/12kokuki/images/jacket1.png)
+![BOX1 外盒 发行方包装缩图](https://nbcuni.co.jp/rondorobe/anime/blu-ray/12kokuki/images/jacket1.png)
 
-[BX1-C001 BOX1 外盒 · 发行方包装缩图](https://www.nbcuni.co.jp/rondorobe/anime/blu-ray/12kokuki/)　第114页，姬路展目326。上方红发，双臂向右上伸出，腰下被遮。 · [已看外盒正面，出版色](https://www.nbcuni.co.jp/rondorobe/anime/blu-ray/12kokuki/images/jacket1.png)
+[BX1-C001 BOX1 外盒 · 发行方包装缩图](https://nbcuni.co.jp/rondorobe/anime/blu-ray/12kokuki/)　第114页，姬路展目326。上方回首，红发向画左散开。灰色短袖有浅色双线，手臂伸向画右上，腰下被挡。未见鞋。 · [已看外盒正面，出版色](https://nbcuni.co.jp/rondorobe/anime/blu-ray/12kokuki/images/jacket1.png)
 
 ![BOX3 外盒 发行方包装缩图](https://nbcuni.co.jp/rondorobe/anime/blu-ray/12kokuki/images/jacket3.png)
 

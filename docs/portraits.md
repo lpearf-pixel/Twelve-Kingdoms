@@ -856,6 +856,16 @@ U-NEXT · 2026-12-26 · 第 2 集补展开翼与校服侧坐。第 10 集和 AT1
 
 ## 蓝光包装参考
 
+### 第一盒外封三人分查
+
+[发行方外封](https://nbcuni.co.jp/rondorobe/anime/blu-ray/12kokuki/images/jacket1.png) · [姬路展目 326](https://yamadakawaraban.ninja-web.net/event2025_12himeji_Extra1_TVanimation_TwelveKingdoms_Illustration.pdf#page=3) 对应画集第 114 页。2026-12-30 复核发行方缩图，未见画集原页。用 `--variant box1_outer` 单查下列三人。三人均未见鞋。苍猿、景麒、乐俊只保留展目列名。
+
+|人物|编号|外封可见范围|
+|---|---|---|
+|[中岛阳子](../characters/C001/)|BX1-C001|上方回首，红发向画左散开。灰色短袖有浅色双线，手臂伸向画右上，腰下被挡。|
+|[浅野郁也](../characters/C039/)|BX1-C039|左下侧身回头，一手抬至耳旁，灰色衣袖弯折，深蓝色带沿背侧下垂。下身出画。|
+|[杉本优香](../characters/C038/)|BX1-C038|右前近正面，额发斜分，短发收至下颌两侧。水手领浅色双线在胸前靠拢，一侧肩胸被遮。下身出画。|
+
 ### 第三盒内封与外盒分查
 
 [发行方](https://nbcuni.co.jp/rondorobe/anime/blu-ray/12kokuki/) · [姬路清单第 3 页](https://yamadakawaraban.ninja-web.net/event2025_12himeji_Extra1_TVanimation_TwelveKingdoms_Illustration.pdf#page=3) · [大阪清单](https://yamadakawaraban.ninja-web.net/TVanimationTwelveKingdomsIllustrationList_osaka20240502.pdf)。2026-12-30 核对。页码指画集，实际看到的是商品缩图与展目。

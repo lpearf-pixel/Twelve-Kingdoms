@@ -12,6 +12,8 @@
 
 ## 剧情阶段与造型判断（含剧透）
 
+**出版 · 蓝光第一盒外封** `box1_outer`　左下侧身回头，一手抬至耳旁，灰色衣袖弯折，深蓝色带沿背侧下垂。下身出画。仅作出版参考，未见鞋。　暂无已归类镜头
+
 **第3集 · 林间校服** `uniform03`　仅作林间环境色参考。　暂无已归类镜头
 
 **第1集 · 雨夜校服** `ep01_rain`　坐姿远景，雨夜偏色明显，不可推定日光下的服色。　TV01-04
@@ -60,9 +62,9 @@ AC14528 · 正面 · 见鞋　蓬莱西式制服，领带与浅色鞋底可辨�
 
 ## 出版图与辅助线索 · 外链可能失效
 
-![BOX1 外盒 发行方包装缩图](https://www.nbcuni.co.jp/rondorobe/anime/blu-ray/12kokuki/images/jacket1.png)
+![BOX1 外盒 发行方包装缩图](https://nbcuni.co.jp/rondorobe/anime/blu-ray/12kokuki/images/jacket1.png)
 
-[BX1-C039 BOX1 外盒 · 发行方包装缩图](https://www.nbcuni.co.jp/rondorobe/anime/blu-ray/12kokuki/)　第114页，姬路展目326。左下短发，身穿灰色外套，肩侧有深色带子。下身出画。 · [已看外盒正面，出版色](https://www.nbcuni.co.jp/rondorobe/anime/blu-ray/12kokuki/images/jacket1.png)
+[BX1-C039 BOX1 外盒 · 发行方包装缩图](https://nbcuni.co.jp/rondorobe/anime/blu-ray/12kokuki/)　第114页，姬路展目326。左下侧身回头，一手抬至耳旁，灰色衣袖弯折，深蓝色带沿背侧下垂。下身出画。未见鞋。 · [已看外盒正面，出版色](https://nbcuni.co.jp/rondorobe/anime/blu-ray/12kokuki/images/jacket1.png)
 
 ![月之影 影之海 2 DVD 封绘](https://cdn.suruga-ya.jp/database/pics_webp/game/128007817.jpg.webp)
 

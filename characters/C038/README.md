@@ -12,6 +12,8 @@
 
 ## 剧情阶段与造型判断（含剧透）
 
+**出版 · 蓝光第一盒外封** `box1_outer`　右前近正面，额发斜分，短发收至下颌两侧。水手领浅色双线在胸前靠拢，一侧肩胸被遮。下身出画。仅作出版参考，未见鞋。　暂无已归类镜头
+
 **第1集 · 树荫下的校服** `shade01`　与阳子同框，单帧不判断两人的谈话内容。　暂无已归类镜头
 
 **第1集 · 雨夜校服** `ep01_rain`　俯身远景仅看鞋袜位置，后领和短发取自斜背近景。　TV01-03 / TV01-05
@@ -94,9 +96,9 @@ AC14553 · 斜正 · 见鞋　蓬莱水手服、百褶裙和白袜，单手扶�
 
 ## 出版图与辅助线索 · 外链可能失效
 
-![BOX1 外盒 发行方包装缩图](https://www.nbcuni.co.jp/rondorobe/anime/blu-ray/12kokuki/images/jacket1.png)
+![BOX1 外盒 发行方包装缩图](https://nbcuni.co.jp/rondorobe/anime/blu-ray/12kokuki/images/jacket1.png)
 
-[BX1-C038 BOX1 外盒 · 发行方包装缩图](https://www.nbcuni.co.jp/rondorobe/anime/blu-ray/12kokuki/)　第114页，姬路展目326。右前短发，深色水手领配浅色双线。下身出画。 · [已看外盒正面，出版色](https://www.nbcuni.co.jp/rondorobe/anime/blu-ray/12kokuki/images/jacket1.png)
+[BX1-C038 BOX1 外盒 · 发行方包装缩图](https://nbcuni.co.jp/rondorobe/anime/blu-ray/12kokuki/)　第114页，姬路展目326。右前近正面，额发斜分，短发收至下颌两侧。水手领浅色双线在胸前靠拢，一侧肩胸被遮。下身出画。未见鞋。 · [已看外盒正面，出版色](https://nbcuni.co.jp/rondorobe/anime/blu-ray/12kokuki/images/jacket1.png)
 
 ![月之影 影之海 2 DVD 封绘](https://cdn.suruga-ya.jp/database/pics_webp/game/128007817.jpg.webp)
 
