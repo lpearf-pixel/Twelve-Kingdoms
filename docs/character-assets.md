@@ -1,5 +1,20 @@
 # 人物模型资产总览
 
+## 月之影与东之海神封绘细节
+
+[图册与展目](portraits.md#动画-dvd-封绘) · 编号链接到取样的包装放大图。以左上角为原点，取 5×5 像素各通道中位数。仅记出版色，不写入正片色卡。
+
+|编号|人物|核对部位|取样|
+|---|---|---|---|
+|[DVD008-C001](https://www.suruga-ya.jp/database/pics/game/128008022.jpg)|[中岛阳子](../characters/C001/)|蓝衣腰结|蓝衣 (114，149) #466097|
+|[DVD008-C003](https://www.suruga-ya.jp/database/pics/game/128008022.jpg)|[乐俊](../characters/C003/)|鼠形颈结|鼠形下腹暗面 (143，366) #8E8FA4|
+|[DVD009-C030](https://www.suruga-ya.jp/database/pics/game/128008281.jpg)|[尚隆](../characters/C030/)|宽袍襟边|胸前深袍 (94，118) #3E3D41|
+|[DVD009-C031](https://www.suruga-ya.jp/database/pics/game/128008281.jpg)|[六太](../characters/C031/)|蓝衣白边|蓝衣画右侧 (181，223) #4B4974|
+|[DVD020-C030](https://www.suruga-ya.jp/database/pics/game/128010899.jpg)|[尚隆](../characters/C030/)|腰带与鞋底|腰带 (60，178) #99536E|
+|[DVD020-C036](https://www.suruga-ya.jp/database/pics/game/128010899.jpg)|[斡由](../characters/C036/)|绑腿与鞋缘|外袖 (225，215) #C73F37|
+
+DVD008 的蓝衣与第 6 集灰衣无法确认同装。DVD020 左侧尚隆站立，右侧斡由坐着，两人各能辨清一只鞋。斡由的绑腿和鞋边只据封绘，AC14524 仍独立列作第三方造型参考。
+
 ## 魔性之子封绘取色
 
 [成书封面与取样坐标](portraits.md#魔性の子) · [新潮社装画局部](https://www.shinchosha.co.jp/12kokuki/log/1.html)。同一图的上下局部不另计。下列样本仅供出版版对照，未写入正片色卡。
