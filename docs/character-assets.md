@@ -1,5 +1,21 @@
 # 人物模型资产总览
 
+## 戴国人物栏的发型与衣领
+
+[风之海](https://www.shinchosha.co.jp/12kokuki/series/3.html)与[黄昏之岸](https://www.shinchosha.co.jp/12kokuki/series/9.html)的泰麒头像指向同一文件。两处保留原编号，合计一图。查 `young_portrait` 可回读两处出处。
+
+[白银之墟](https://www.shinchosha.co.jp/12kokuki/series/10.html)人物简介写到泰麒回戴后与李斋寻王。下列四张人物图按 `silver_portrait` 查询。人物栏未标具体场次，不据此判断四人同场或已经知晓骁宗下落。[卷封复核](design-review.md#出版封面复核)另列。
+
+|人物与缩图|画面所见|出版色|
+|---|---|---|
+|[泰麒 P06 / P18](../characters/C021/)<br>[<img src="https://www.shinchosha.co.jp/12kokuki/img/common/chara/chara_thumb_12.jpg" width="120" alt="泰麒">](https://www.shinchosha.co.jp/12kokuki/series/9.html)|幼年近正面，黑色直发垂到肩头，灰衣领口有浅色双边，两枚圆扣相连。|363 × 363<br>灰衣 (183, 320) #9EA09D<br>圆扣 (141, 316) #BB9569|
+|[泰麒 P21](../characters/C021/)<br>[<img src="https://www.shinchosha.co.jp/12kokuki/img/common/chara/chara_thumb_24.jpg" width="120" alt="泰麒">](https://www.shinchosha.co.jp/12kokuki/series/10.html)|正面平视，黑色卷发垂到眉间，耳侧有碎发。深红竖领内见白交领和灰蓝衣层，外披紫灰卷纹。后发长度无法判断。|613 × 613<br>竖领 (206, 354) #773D3B<br>灰蓝衣层 (292, 559) #59595E|
+|[骁宗 P22](../characters/C022/)<br>[<img src="https://www.shinchosha.co.jp/12kokuki/img/common/chara/chara_thumb_25.jpg" width="120" alt="骁宗">](https://www.shinchosha.co.jp/12kokuki/series/10.html)|斜背向画右低头，浅发由红绳低束，卷曲发尾垂在背甲上。颊旁留长发，肩背布面有灰蓝卷纹，画右露出层叠甲片。|613 × 613<br>背部纹样 (309, 384) #6F7D81<br>肩甲 (392, 532) #7F766E|
+|[李斋 P23](../characters/C023/)<br>[<img src="https://www.shinchosha.co.jp/12kokuki/img/common/chara/chara_thumb_26.jpg" width="120" alt="李斋">](https://www.shinchosha.co.jp/12kokuki/series/10.html)|近正面，压眉望向画左。灰褐兜帽围脸，褐色长发向画右散开，颈下可见布结。|613 × 613<br>兜帽 (409, 101) #A19386<br>披布 (145, 552) #605342|
+|[阿选 P24](../characters/C029/)<br>[<img src="https://www.shinchosha.co.jp/12kokuki/img/common/chara/chara_thumb_27.jpg" width="120" alt="阿选">](https://www.shinchosha.co.jp/12kokuki/series/10.html)|左向斜面，深发贴颊，半边脸在阴影里。黑色交领外有细黄边，肩头可见蓝绿和红褐纹饰。|613 × 613<br>交领 (464, 409) #241B14<br>外衣 (602, 364) #BD6F6F|
+
+均为胸部以上局部。坐标以原图左上角为原点，取 5×5 像素各通道中位数。出版色独立记录，不计入动画色卡。
+
 ## 图南之翼人物栏的黑白局部
 
 [新潮社第七卷人物栏](https://www.shinchosha.co.jp/12kokuki/series/7.html)分别标明三人姓名。下表按画面左右描述。三图均裁脚，原页、场次及颜色待核。不能拼成同框，也不能从在位宫装或卷封移用配色。

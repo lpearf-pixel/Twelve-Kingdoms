@@ -8,8 +8,14 @@
   ],
   "group": "戴国与蓬山",
   "role": "戴国将军",
-  "focus": "升山装、骑装与铠甲，受花斜背另查，小说〈冬荣〉另查皮甲与骑兽",
+  "focus": "升山装、骑装与铠甲，受花斜背另查，小说〈冬荣〉另查皮甲与骑兽，白银之墟人物栏 P23",
   "variants": [
+    {
+      "id": "silver_portrait",
+      "title": "出版 · 白银之墟人物栏",
+      "note": "近正面，压眉望向画左。灰褐兜帽围脸，褐色长发向画右散开，颈下可见布结。仅限人物栏，具体场次待核。",
+      "frame_ids": []
+    },
     {
       "id": "candidate",
       "title": "升山",
@@ -152,11 +158,12 @@
       "id": "P23",
       "work": "白銀の墟 玄の月",
       "type": "头像",
-      "notes": "侧脸与发丝",
+      "notes": "近正面，压眉望向画左。灰褐兜帽围脸，褐色长发向画右散开，颈下可见布结。胸下出画。人物栏出版色 613×613，兜帽 (409, 101) #A19386、披布 (145, 552) #605342。",
       "source": "https://www.shinchosha.co.jp/12kokuki/series/10.html",
       "image": "https://www.shinchosha.co.jp/12kokuki/img/common/chara/chara_thumb_26.jpg",
-      "status": "已查看",
-      "date": "2026-12-18"
+      "status": "已核出版局部，场次待核",
+      "date": "2026-12-30",
+      "variant": "silver_portrait"
     },
     {
       "id": "BX2-C023",

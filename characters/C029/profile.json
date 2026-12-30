@@ -8,8 +8,14 @@
   ],
   "group": "戴国与蓬山",
   "role": "戴国将领",
-  "focus": "军装，优先查出版资料，小说〈冬荣〉另查牵骑兽、着皮甲，另查白银卷四221页",
+  "focus": "军装，优先查出版资料，小说〈冬荣〉另查牵骑兽、着皮甲，另查白银卷四221页，白银之墟人物栏 P24",
   "variants": [
+    {
+      "id": "silver_portrait",
+      "title": "出版 · 白银之墟人物栏",
+      "note": "左向斜面，深发贴颊，半边脸在阴影里。黑色交领外有细黄边，肩头可见蓝绿和红褐纹饰。仅限人物栏，具体场次待核。",
+      "frame_ids": []
+    },
     {
       "id": "winter",
       "title": "小说 · 冬荣 · 戴宫冬日",
@@ -30,11 +36,12 @@
       "id": "P24",
       "work": "白銀の墟 玄の月",
       "type": "头像",
-      "notes": "眉眼与面部阴影",
+      "notes": "左向斜面，深发贴颊，半边脸在阴影里。黑色交领外有细黄边，肩头可见蓝绿和红褐纹饰。胸下出画。人物栏出版色 613×613，交领 (464, 409) #241B14、外衣 (602, 364) #BD6F6F。",
       "source": "https://www.shinchosha.co.jp/12kokuki/series/10.html",
       "image": "https://www.shinchosha.co.jp/12kokuki/img/common/chara/chara_thumb_27.jpg",
-      "status": "已查看",
-      "date": "2026-12-18"
+      "status": "已核出版局部，场次待核",
+      "date": "2026-12-30",
+      "variant": "silver_portrait"
     },
     {
       "id": "BOOK10V4-C029",

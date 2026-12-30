@@ -1,5 +1,7 @@
 # 人物定装与造型参考
 
+[戴国人物栏的发型与衣领](character-assets.md#戴国人物栏的发型与衣领) · 泰麒幼年 P06 与 P18 共用一图。P21 查《白银之墟》人物栏的额发与领口，另见骁宗、李斋、阿选。仅补注已有出版图，均未见鞋。
+
 [珠晶腰下衣片与垂带](character-assets.md#珠晶腰下衣片与垂带) · 第 28 集 18:40 背面与 18:47 偏正面分查，垂带末端均不可见。另核供麒屈膝时的颊部红痕。仅限在位宫装。第 39 集阳子初敕袍摆金边下仍有黑布，双鞋被台阶遮住。
 
 [阳子暮色特写与六太及杉本的面部细节](episode-images.md#阳子暮色特写与六太及杉本的面部细节) · 第 8、11、12 集各补一条横图观察与局部取色。阳子衣装仍待核，六太只归蓬莱幼年。
@@ -750,7 +752,7 @@ U-NEXT · 2026-12-26 · 第 2 集补展开翼与校服侧坐。第 10 集和 AT1
 
 |索引|人物图|人物|对照部位|
 |---|:---:|---|---|
-|P06|<a href="https://www.shinchosha.co.jp/12kokuki/img/common/chara/chara_thumb_12.jpg"><img src="https://www.shinchosha.co.jp/12kokuki/img/common/chara/chara_thumb_12.jpg" alt="泰麒" width="86"></a>|[泰麒](https://www.shinchosha.co.jp/12kokuki/img/common/chara/chara_thumb_12.jpg)|深色短发、幼年|
+|P06|<a href="https://www.shinchosha.co.jp/12kokuki/img/common/chara/chara_thumb_12.jpg"><img src="https://www.shinchosha.co.jp/12kokuki/img/common/chara/chara_thumb_12.jpg" alt="泰麒" width="86"></a>|[泰麒](https://www.shinchosha.co.jp/12kokuki/series/3.html)|幼年近正面，黑色直发垂到肩头，灰衣领口有浅色双边，两枚圆扣相连。胸下出画。P06 与 P18 同图。|
 |P07|<a href="https://www.shinchosha.co.jp/12kokuki/img/common/chara/chara_thumb_5.jpg"><img src="https://www.shinchosha.co.jp/12kokuki/img/common/chara/chara_thumb_5.jpg" alt="骁宗" width="86"></a>|[骁宗](https://www.shinchosha.co.jp/12kokuki/img/common/chara/chara_thumb_5.jpg)|浅发、额间发束|
 |P08|<a href="https://www.shinchosha.co.jp/12kokuki/img/common/chara/chara_thumb_13.jpg"><img src="https://www.shinchosha.co.jp/12kokuki/img/common/chara/chara_thumb_13.jpg" alt="白汕子" width="86"></a>|[白汕子](https://www.shinchosha.co.jp/12kokuki/img/common/chara/chara_thumb_13.jpg)|侧脸与发丝|
 
@@ -774,7 +776,7 @@ U-NEXT · 2026-12-26 · 第 2 集补展开翼与校服侧坐。第 10 集和 AT1
 |索引|人物图|人物|对照部位|
 |---|:---:|---|---|
 |P17|<a href="https://www.shinchosha.co.jp/12kokuki/img/common/chara/chara_thumb_5.jpg"><img src="https://www.shinchosha.co.jp/12kokuki/img/common/chara/chara_thumb_5.jpg" alt="骁宗" width="86"></a>|[骁宗](https://www.shinchosha.co.jp/12kokuki/img/common/chara/chara_thumb_5.jpg)|浅发、额间发束|
-|P18|<a href="https://www.shinchosha.co.jp/12kokuki/img/common/chara/chara_thumb_12.jpg"><img src="https://www.shinchosha.co.jp/12kokuki/img/common/chara/chara_thumb_12.jpg" alt="泰麒" width="86"></a>|[泰麒](https://www.shinchosha.co.jp/12kokuki/img/common/chara/chara_thumb_12.jpg)|深色短发、幼年|
+|P18|<a href="https://www.shinchosha.co.jp/12kokuki/img/common/chara/chara_thumb_12.jpg"><img src="https://www.shinchosha.co.jp/12kokuki/img/common/chara/chara_thumb_12.jpg" alt="泰麒" width="86"></a>|[泰麒](https://www.shinchosha.co.jp/12kokuki/series/9.html)|幼年近正面，黑色直发垂到肩头，灰衣领口有浅色双边，两枚圆扣相连。胸下出画。P06 与 P18 同图。|
 |P19|<a href="https://www.shinchosha.co.jp/12kokuki/img/common/chara/chara_thumb_19.jpg"><img src="https://www.shinchosha.co.jp/12kokuki/img/common/chara/chara_thumb_19.jpg" alt="李斋" width="86"></a>|[李斋](https://www.shinchosha.co.jp/12kokuki/img/common/chara/chara_thumb_19.jpg)|面部朝向与发际线|
 |P20|<a href="https://www.shinchosha.co.jp/12kokuki/img/common/chara/chara_thumb_14.jpg"><img src="https://www.shinchosha.co.jp/12kokuki/img/common/chara/chara_thumb_14.jpg" alt="阳子" width="86"></a>|[阳子](https://www.shinchosha.co.jp/12kokuki/img/common/chara/chara_thumb_14.jpg)|长发、眉眼特写|
 
@@ -782,10 +784,10 @@ U-NEXT · 2026-12-26 · 第 2 集补展开翼与校服侧坐。第 10 集和 AT1
 
 |索引|人物图|人物|对照部位|
 |---|:---:|---|---|
-|P21|<a href="https://www.shinchosha.co.jp/12kokuki/img/common/chara/chara_thumb_24.jpg"><img src="https://www.shinchosha.co.jp/12kokuki/img/common/chara/chara_thumb_24.jpg" alt="泰麒" width="86"></a>|[泰麒](https://www.shinchosha.co.jp/12kokuki/img/common/chara/chara_thumb_24.jpg)|深色长发、青年|
-|P22|<a href="https://www.shinchosha.co.jp/12kokuki/img/common/chara/chara_thumb_25.jpg"><img src="https://www.shinchosha.co.jp/12kokuki/img/common/chara/chara_thumb_25.jpg" alt="骁宗" width="86"></a>|[骁宗](https://www.shinchosha.co.jp/12kokuki/img/common/chara/chara_thumb_25.jpg)|散发、垂眼|
-|P23|<a href="https://www.shinchosha.co.jp/12kokuki/img/common/chara/chara_thumb_26.jpg"><img src="https://www.shinchosha.co.jp/12kokuki/img/common/chara/chara_thumb_26.jpg" alt="李斋" width="86"></a>|[李斋](https://www.shinchosha.co.jp/12kokuki/img/common/chara/chara_thumb_26.jpg)|侧脸与发丝|
-|P24|<a href="https://www.shinchosha.co.jp/12kokuki/img/common/chara/chara_thumb_27.jpg"><img src="https://www.shinchosha.co.jp/12kokuki/img/common/chara/chara_thumb_27.jpg" alt="阿选" width="86"></a>|[阿选](https://www.shinchosha.co.jp/12kokuki/img/common/chara/chara_thumb_27.jpg)|眉眼与面部阴影|
+|P21|<a href="https://www.shinchosha.co.jp/12kokuki/img/common/chara/chara_thumb_24.jpg"><img src="https://www.shinchosha.co.jp/12kokuki/img/common/chara/chara_thumb_24.jpg" alt="泰麒" width="86"></a>|[泰麒](https://www.shinchosha.co.jp/12kokuki/series/10.html)|正面平视，黑色卷发垂到眉间，耳侧有碎发。深红竖领内见白交领和灰蓝衣层，外披紫灰卷纹。后发长度无法判断。胸下出画。|
+|P22|<a href="https://www.shinchosha.co.jp/12kokuki/img/common/chara/chara_thumb_25.jpg"><img src="https://www.shinchosha.co.jp/12kokuki/img/common/chara/chara_thumb_25.jpg" alt="骁宗" width="86"></a>|[骁宗](https://www.shinchosha.co.jp/12kokuki/series/10.html)|斜背向画右低头，浅发由红绳低束，卷曲发尾垂在背甲上。颊旁留长发，肩背布面有灰蓝卷纹，画右露出层叠甲片。胸下出画。|
+|P23|<a href="https://www.shinchosha.co.jp/12kokuki/img/common/chara/chara_thumb_26.jpg"><img src="https://www.shinchosha.co.jp/12kokuki/img/common/chara/chara_thumb_26.jpg" alt="李斋" width="86"></a>|[李斋](https://www.shinchosha.co.jp/12kokuki/series/10.html)|近正面，压眉望向画左。灰褐兜帽围脸，褐色长发向画右散开，颈下可见布结。胸下出画。|
+|P24|<a href="https://www.shinchosha.co.jp/12kokuki/img/common/chara/chara_thumb_27.jpg"><img src="https://www.shinchosha.co.jp/12kokuki/img/common/chara/chara_thumb_27.jpg" alt="阿选" width="86"></a>|[阿选](https://www.shinchosha.co.jp/12kokuki/series/10.html)|左向斜面，深发贴颊，半边脸在阴影里。黑色交领外有细黄边，肩头可见蓝绿和红褐纹饰。胸下出画。|
 
 ## 待验图清单
 
