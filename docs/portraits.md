@@ -392,12 +392,12 @@ BOOK2R-C003 · 鼠形仰望阳子，圆耳、眼周深浅毛色分界、口鼻�
 
 <a href="https://www.shinchosha.co.jp/12kokuki/log/29.html"><img src="https://www.shinchosha.co.jp/12kokuki/img/log/20121130_1.png" width="339" alt="东之海神卷封上部"><br><img src="https://www.shinchosha.co.jp/12kokuki/img/log/20121130_2.png" width="339" alt="东之海神卷封下部"></a>
 
-[新潮社公开稿](https://www.shinchosha.co.jp/12kokuki/log/29.html)对应[姬路展目62](https://yamadakawaraban.ninja-web.net/event2025_12himeji_Episode_Novel_TwelveKingdoms_Illustration.pdf#page=2)。上下两段为原 BOOK4 同一幅卷封，新增两条人物标注。用 `en_cover` 查询出版色，与树下黑白插画及 TV 回忆分开。
+[新潮社公开稿](https://www.shinchosha.co.jp/12kokuki/log/29.html)对应[姬路展目62](https://yamadakawaraban.ninja-web.net/event2025_12himeji_Episode_Novel_TwelveKingdoms_Illustration.pdf#page=2)。上下两段为原 BOOK4 同一幅卷封，新增两条人物标注。[卷封与插画复核](design-review.md#东之海神卷封与插画)。下表旧注暂停使用，具名局部另查 P09、P10。
 
 |角色与编号|可见部位与遮挡|
 |---|---|
-|[尚隆 BOOK4-C030](../characters/C030/)|左下前景，脸转向画面左侧，深色长发后束，蓝紫宽袍敞领，胸前有系带。屈膝侧坐，右下露出赤足，双足未完整展示。|
-|[六太 BOOK4-C031](../characters/C031/)|右上后景，浅金短发，脸朝画面左侧，浅青宽袖、浅色腰带与褐色裤腿可见，屈腿倚靠尚隆。下肢部分被遮，鞋履不清。|
+|[尚隆 BOOK4-C030](../characters/C030/)|旧注待核 · 左下前景，脸转向画面左侧，深色长发后束，蓝紫宽袍敞领，胸前有系带。屈膝侧坐，右下露出赤足，双足未完整展示。|
+|[六太 BOOK4-C031](../characters/C031/)|旧注待核 · 右上后景，浅金短发，脸朝画面左侧，浅青宽袖、浅色腰带与褐色裤腿可见，屈腿倚靠尚隆。下肢部分被遮，鞋履不清。|
 
 [骊媚 R037 与斡由 R036](design-review.md#雁国近景待核)仅列待审。
 
@@ -709,10 +709,10 @@ U-NEXT · 2026-12-26 · 第 2 集补展开翼与校服侧坐。第 10 集和 AT1
 
 [![東の海神 西の滄海 上部](https://www.shinchosha.co.jp/12kokuki/img/log/20130118_1.png)](https://www.shinchosha.co.jp/12kokuki/log/35.html)
 
-[新潮社](https://www.shinchosha.co.jp/12kokuki/log/35.html) · 新潮文库候选第 333 页，展目73，《青阳之曲》60页。
+[新潮社](https://www.shinchosha.co.jp/12kokuki/log/35.html) · [卷封与插画复核](design-review.md#东之海神卷封与插画)。原配页与室内群像不符，待核第 51、333 页。
 
-- [尚隆](../characters/C030/) · BOOK4P333-C030 · 右侧倚树而坐，长发披肩，宽袍敞领，屈膝，露出一侧赤足。
-- [六太](../characters/C031/) · BOOK4P333-C031 · 横卧在尚隆身前，短发，侧脸仰起，衣褶和腿部可辨，双足不全。
+- [尚隆](../characters/C030/) · BOOK4P333-C030 · 旧注待核 · 右侧倚树而坐，长发披肩，宽袍敞领，屈膝，露出一侧赤足。
+- [六太](../characters/C031/) · BOOK4P333-C031 · 旧注待核 · 横卧在尚隆身前，短发，侧脸仰起，衣褶和腿部可辨，双足不全。
 
 ### 図南の翼
 
@@ -747,8 +747,8 @@ U-NEXT · 2026-12-26 · 第 2 集补展开翼与校服侧坐。第 10 集和 AT1
 |索引|人物图|人物|对照部位|
 |---|:---:|---|---|
 |P03|<a href="https://www.shinchosha.co.jp/12kokuki/img/common/chara/chara_thumb_20.jpg"><img src="https://www.shinchosha.co.jp/12kokuki/img/common/chara/chara_thumb_20.jpg" alt="中岛阳子" width="86"></a>|[中岛阳子](https://www.shinchosha.co.jp/12kokuki/series/2.html)| 近正面仰望画右，齐刘海，两侧长发越过肩头，画左发束垂至胸前。黑白局部，衣色与具体场次待核。下身出画。|
-|P04|<a href="https://www.shinchosha.co.jp/12kokuki/img/common/chara/chara_thumb_21.jpg"><img src="https://www.shinchosha.co.jp/12kokuki/img/common/chara/chara_thumb_21.jpg" alt="景麒" width="86"></a>|[景麒](https://www.shinchosha.co.jp/12kokuki/img/common/chara/chara_thumb_21.jpg)|浅色长发、侧转|
-|P05|<a href="https://www.shinchosha.co.jp/12kokuki/img/common/chara/chara_thumb_22.jpg"><img src="https://www.shinchosha.co.jp/12kokuki/img/common/chara/chara_thumb_22.jpg" alt="乐俊" width="86"></a>|[乐俊](https://www.shinchosha.co.jp/12kokuki/img/common/chara/chara_thumb_22.jpg)|鼠形、圆耳与长须|
+|P04|<a href="https://www.shinchosha.co.jp/12kokuki/img/common/chara/chara_thumb_21.jpg"><img src="https://www.shinchosha.co.jp/12kokuki/img/common/chara/chara_thumb_21.jpg" alt="景麒" width="86"></a>|[景麒](https://www.shinchosha.co.jp/12kokuki/series/2.html)|人形，低视点近正面，眉眼微蹙，浅色长发向画右飘，前束斜过胸前。深色立领沿边留白。胸下出画，黑白待定色。|
+|P05|<a href="https://www.shinchosha.co.jp/12kokuki/img/common/chara/chara_thumb_22.jpg"><img src="https://www.shinchosha.co.jp/12kokuki/img/common/chara/chara_thumb_22.jpg" alt="乐俊" width="86"></a>|[乐俊](https://www.shinchosha.co.jp/12kokuki/series/2.html)|鼠形仰向画右，近耳内缘有深色毛簇，长须伸向两侧，颈前布结垂下两端。足爪出画，黑白待定色。|
 
 ### [風の海 迷宮の岸](https://www.shinchosha.co.jp/12kokuki/series/3.html)
 
@@ -762,8 +762,8 @@ U-NEXT · 2026-12-26 · 第 2 集补展开翼与校服侧坐。第 10 集和 AT1
 
 |索引|人物图|人物|对照部位|
 |---|:---:|---|---|
-|P09|<a href="https://www.shinchosha.co.jp/12kokuki/img/common/chara/chara_thumb_6.jpg"><img src="https://www.shinchosha.co.jp/12kokuki/img/common/chara/chara_thumb_6.jpg" alt="尚隆" width="86"></a>|[尚隆](https://www.shinchosha.co.jp/12kokuki/img/common/chara/chara_thumb_6.jpg)|发束后收、斜侧|
-|P10|<a href="https://www.shinchosha.co.jp/12kokuki/img/common/chara/chara_thumb_7.jpg"><img src="https://www.shinchosha.co.jp/12kokuki/img/common/chara/chara_thumb_7.jpg" alt="六太" width="86"></a>|[六太](https://www.shinchosha.co.jp/12kokuki/img/common/chara/chara_thumb_7.jpg)|浅色发束与眉眼|
+|P09|<a href="https://www.shinchosha.co.jp/12kokuki/img/common/chara/chara_thumb_6.jpg"><img src="https://www.shinchosha.co.jp/12kokuki/img/common/chara/chara_thumb_6.jpg" alt="尚隆" width="86"></a>|[尚隆](https://www.shinchosha.co.jp/12kokuki/series/4.html)|脸偏画左，深色长发用红绳高束，一绺垂过画右肩头。蓝色外层内叠青绿交领和黄色领边，胸前可见甲片。下身出画。|
+|P10|<a href="https://www.shinchosha.co.jp/12kokuki/img/common/chara/chara_thumb_7.jpg"><img src="https://www.shinchosha.co.jp/12kokuki/img/common/chara/chara_thumb_7.jpg" alt="六太" width="86"></a>|[六太](https://www.shinchosha.co.jp/12kokuki/series/4.html)|脸偏画左，浅金发垂至胸前，灰色外层叠白领，胸前细链间有蓝绿色小珠。手在左下，腿脚出画。|
 
 ### [風の万里 黎明の空](https://www.shinchosha.co.jp/12kokuki/series/5.html)
 

@@ -1,5 +1,7 @@
 # 十二国记｜原著与动画补完研究
 
+[景麒、乐俊与雁国主从的出版局部](docs/character-assets.md#两卷人物栏复核) · P04、P05、P09、P10 补注。[卷封与插画复核](docs/design-review.md#东之海神卷封与插画) · 暂缓使用卷封赤足和插画横卧等旧注。
+
 [风之海卷封复核](docs/design-review.md#风之海卷封的三处出入) · 三处人物位置或姿态与旧注有出入。另核《魔性之子》美术室的高里要与广濑，查 `art_room`。
 
 [风之万里上卷的三人局部](docs/character-assets.md#风之万里上卷的三人局部) · P11 与 P20 共用阳子高髻图，P12 大木铃、P13 祥琼同出一幅封绘。按 `wind_cover` 查出版色。另查 `moon_portrait` 的阳子黑白发束。
@@ -186,7 +188,7 @@
 
 [阳子持剑与鞋履](docs/portraits.md#月之影上卷阳子) · `moon_cover` 只查上卷出版色。[呀峰、升纮近景](docs/design-review.md#和州近景待核)待核，均缺首张正片。
 
-[东之海神卷封](docs/portraits.md#东之海神卷封) · 尚隆、六太可用 `en_cover` 分查。另有[骊媚和斡由近景](docs/design-review.md#雁国近景待核)待核，均缺首张正片。
+[东之海神卷封](docs/portraits.md#东之海神卷封) · 尚隆、六太卷封旧注待核，具名局部用 `en_detail` 分查。另有[骊媚和斡由近景](docs/design-review.md#雁国近景待核)待核，均缺首张正片。
 
 [风之海卷封](docs/portraits.md#风之海卷封) · 泰麒、白汕子、骁宗的 `sea_cover` 旧注待核，暂缓取色。新增[计都 C095](docs/stills.md#计都)，仅有出版目录线索。
 

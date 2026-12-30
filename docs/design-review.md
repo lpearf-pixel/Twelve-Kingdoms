@@ -1,5 +1,21 @@
 # 造型确认记录
 
+## 东之海神卷封与插画
+
+2026-12-31 回读新潮社两篇发布页。保留四个原编号，逐号待确认。下列差异不用于核色、鞋履或姿态补齐。
+
+[<img src="https://www.shinchosha.co.jp/12kokuki/img/log/20121130_1.png" width="275" alt="新潮社第29篇图1">](https://www.shinchosha.co.jp/12kokuki/log/29.html) [<img src="https://www.shinchosha.co.jp/12kokuki/img/log/20121130_2.png" width="275" alt="新潮社第29篇图2">](https://www.shinchosha.co.jp/12kokuki/log/29.html)
+
+- **BOOK4-C030**　旧注写赤足。下图右下可见灰色鞋面及鞋底边线，另侧仅露鞋尖。请核对鞋与前景人物的归属。
+- **BOOK4-C031**　旧注写短发、浅青宽袖。上图树枝旁人物有垂至胸前的金发和灰白衣袖，画左有褐色靴。需核对坐姿和双脚遮挡。
+
+[<img src="https://www.shinchosha.co.jp/12kokuki/img/log/20130118_1.png" width="275" alt="新潮社第35篇图1">](https://www.shinchosha.co.jp/12kokuki/log/35.html) [<img src="https://www.shinchosha.co.jp/12kokuki/img/log/20130118_2.png" width="275" alt="新潮社第35篇图2">](https://www.shinchosha.co.jp/12kokuki/log/35.html)
+
+- **BOOK4P333-C030**　上图可见室内多人，下图可见宽袖与深色几何栏板。旧注的倚树赤足没有对应画面，前景人物身份待核。
+- **BOOK4P333-C031**　未见旧注所述横卧人物，不能据发布页提及六太就指认具体位置。
+
+[姬路展目](https://yamadakawaraban.ninja-web.net/event2025_12himeji_Episode_Novel_TwelveKingdoms_Illustration.pdf#page=2)第 64 项列新潮第 51 页五人，第 73 项列第 333 页两人。多人构图提示应先查第 51 页。未看到带页码的书页，暂不改号。
+
 ## 风之海卷封的三处出入
 
 [<img src="https://www.shinchosha.co.jp/12kokuki/img/common/book/124054/pc_book.png" width="220" alt="风之海书影">](https://www.shinchosha.co.jp/12kokuki/series/3.html) [<img src="https://www.shinchosha.co.jp/12kokuki/img/log/20120913_1.png" width="330" alt="新潮社上图">](https://www.shinchosha.co.jp/12kokuki/log/26.html)

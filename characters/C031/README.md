@@ -4,13 +4,15 @@
 
 延麒　｜　雁国　｜　检索名 延麒六太、幼少の六太、延麒ろくた、延麒
 
-**3 张电视画面**　蓬莱四岁（小说与第11集分查）、常服和麒麟形态，第20集查肩衣双边和颈绳串珠，第40集桌边白袖仅局部，封绘查宽袖束脚裤。画集查页 36、37，幼年89，DVD 封绘 12，DVD 封绘 19（屈腿坐姿），《东之海神》新潮81页与更夜、219页与骊媚同列，白心121页与骊媚及斡由、209页与骊媚同列（仅展目），《青阳之曲》14页（卷封已核，内页未验），总集篇封绘22（仅列名，位置未核）。《东之海神》第一章，新潮51页、白心43页（仅展目），DVD 封绘 9，蓝光内封125（已看内容物缩图），玄英宫新潮197、旧版188–189（展目40、41，未验图），CD 封绘 27（核发行方图）。待补 蓬莱幼年仅见上身，缺下装与足部，元州额链与常服各缺含鞋正侧背，第42集同装下身与鞋履待核。
+**3 张电视画面**　蓬莱四岁（小说与第11集分查）、常服和麒麟形态，第20集查肩衣双边和颈绳串珠，第40集桌边白袖仅局部，封绘查宽袖束脚裤，P10 查出版局部。画集查页 36、37，幼年89，DVD 封绘 12，DVD 封绘 19（屈腿坐姿），《东之海神》新潮81页与更夜、219页与骊媚同列，白心121页与骊媚及斡由、209页与骊媚同列（仅展目），《青阳之曲》14页（卷封已核，内页未验），总集篇封绘22（仅列名，位置未核）。《东之海神》第一章，新潮51页、白心43页（仅展目），DVD 封绘 9，蓝光内封125（已看内容物缩图），玄英宫新潮197、旧版188–189（展目40、41，未验图），CD 封绘 27（核发行方图）。待补 蓬莱幼年仅见上身，缺下装与足部，元州额链与常服各缺含鞋正侧背，第42集同装下身与鞋履待核。
 
 ![第 40 集 04:23 · 斜面仰视](../../assets/stills/ep40/04-23.jpg)
 
 [第 40 集 04:23 · 斜面仰视](https://tubitv.com/tv-shows/556904/s01-e40-ally-of-the-moon) · R4001 · present　金发在额前分束，两侧长发垂过肩。视线朝画左上方，嘴微张。深蓝灰领上有白色折线，红褐细绳从下颌斜过领口。头顶和胸以下出画。画右鬓发在耳前分作两束，短束尖端靠近下颌，长束越过领口伸出画面。耳内呈暗红褐色。
 
 ## 剧情阶段与造型判断（含剧透）
+
+**出版 · 東の海神 西の滄海人物栏** `en_detail`　脸偏画左，浅金发垂至胸前，灰色外层叠白领，胸前细链间有蓝绿色小珠。手在左下，腿脚出画。　暂无已归类镜头
 
 **出版 · 十二幻夢組曲** `cd027`　斜正面歪头，蓝衣浅色滚边，颈绳垂到胸前。裤脚收束，画右蓝鞋完整，画左鞋尖被底边裁去。双脚高低不同，不能算平地站姿。画左袖 (62，289) #8096BF。仅作出版色。　暂无已归类镜头
 
@@ -26,11 +28,11 @@
 
 **元州被扣留 · 第42集** `captive`　DA42-C031 额前细链与中央珠饰。仅有分集图，不能据此还原脚部或判断第43集是否同装。　暂无已归类镜头
 
-**小说插画 · 树下** `novel_tree`　仅出版插画，页码按展目推定，不对应 TV 服装。　暂无已归类镜头
+**小说插画 · 旧注待复核** `novel_tree`　旧编号保留。公开图为室内群像，树下姿态、人物和页码均待核。　暂无已归类镜头
 
 **第20集 · 与景麒同框** `ep20`　双臂交叠，不套用元州往事的衣装。　暂无已归类镜头
 
-**出版 · 东之海神卷封** `en_cover`　仅限新潮文库卷封，不能给树下插画或 TV 定色。　暂无已归类镜头
+**出版 · 东之海神卷封** `en_cover`　卷封旧注待复核，暂停取色与姿态判断。具名局部查 en_detail。　暂无已归类镜头
 
 **第41集配图 · 束发细绳** `tied41`　EP41-C031 颈前细绳，脚部出画。时间码待核，暂不归入当下、与更夜同框或被扣留场次。　暂无已归类镜头
 
@@ -160,7 +162,7 @@ AC14540 · 近正面 · 见鞋　人形金发束起，黑白袖层、系带与�
 
 ![東の海神 西の滄海 头像](https://www.shinchosha.co.jp/12kokuki/img/common/chara/chara_thumb_7.jpg)
 
-[P10 東の海神 西の滄海 · 头像](https://www.shinchosha.co.jp/12kokuki/series/4.html)　浅色发束与眉眼 · [已查看](https://www.shinchosha.co.jp/12kokuki/img/common/chara/chara_thumb_7.jpg)
+[P10 東の海神 西の滄海 · 头像](https://www.shinchosha.co.jp/12kokuki/series/4.html)　脸偏画左，浅金发垂至胸前，灰色外层叠白领，胸前细链间有蓝绿色小珠。手在左下，腿脚出画。 · [出版色，卷封局部，不独立计图](https://www.shinchosha.co.jp/12kokuki/img/common/chara/chara_thumb_7.jpg)
 
 ![BOX4 外盒 发行方包装缩图](https://www.nbcuni.co.jp/rondorobe/anime/blu-ray/12kokuki/images/jacket4.png)
 
@@ -174,13 +176,13 @@ AC14540 · 近正面 · 见鞋　人形金发束起，黑白袖层、系带与�
 
 [DVD019-C031 东之海神 西之沧海 1 · DVD 封绘](https://www.suruga-ya.jp/kaitori/kaitori_detail/128010747)　动画设定画集 19 页，姬路展目 291。画左金发，黑色外层配浅色长袖，屈腿坐在高处，脚部与岩石重叠，双鞋不清。 · [出版色，已看包装缩图，非正片](https://cdn.suruga-ya.jp/pics_webp/boxart_m/128010747m.jpg.webp)
 
-![東の海神 西の滄海 黑白插画局部](https://www.shinchosha.co.jp/12kokuki/img/log/20130118_1.png)
+<a href="https://www.shinchosha.co.jp/12kokuki/log/35.html"><img src="https://www.shinchosha.co.jp/12kokuki/img/log/20130118_1.png" width="650" alt="左初版，右新版（上）"><br><img src="https://www.shinchosha.co.jp/12kokuki/img/log/20130118_2.png" width="650" alt="左初版，右新版（下）"></a>
 
-[BOOK4P333-C031 東の海神 西の滄海 · 黑白插画局部](https://www.shinchosha.co.jp/12kokuki/log/35.html)　新潮文库候选第333页，展目73，《青阳之曲》60页。横卧在尚隆身前，短发，侧脸仰起，衣褶和腿部可辨，双足不全。 · [出版局部已看，页码据展目推定，颜色待定](https://www.shinchosha.co.jp/12kokuki/img/log/20130118_1.png)
+[BOOK4P333-C031 東の海神 西の滄海 · 黑白插画局部](https://www.shinchosha.co.jp/12kokuki/log/35.html)　旧注待复核 · 新潮文库候选第333页，展目73，《青阳之曲》60页。横卧在尚隆身前，短发，侧脸仰起，衣褶和腿部可辨，双足不全。 · [构图有出入，暂缓取色与姿态判断](https://www.shinchosha.co.jp/12kokuki/img/log/20130118_1.png)
 
 <a href="https://www.shinchosha.co.jp/12kokuki/log/29.html"><img src="https://www.shinchosha.co.jp/12kokuki/img/log/20121130_1.png" width="339" alt="東の海神 西の滄海（上）"><br><img src="https://www.shinchosha.co.jp/12kokuki/img/log/20121130_2.png" width="339" alt="東の海神 西の滄海（下）"></a>
 
-[BOOK4-C031 東の海神 西の滄海 · 新潮文库彩色卷封](https://www.shinchosha.co.jp/12kokuki/log/29.html)　姬路展目62，《青阳之曲》14页。右上后景，浅金短发，脸朝画面左侧，浅青宽袖、浅色腰带与褐色裤腿可见，屈腿倚靠尚隆。下肢部分被遮，鞋履不清。 · [出版色，已核出版社上下图，未验画集内页](https://www.shinchosha.co.jp/12kokuki/img/log/20121130_1.png)
+[BOOK4-C031 東の海神 西の滄海 · 新潮文库彩色卷封](https://www.shinchosha.co.jp/12kokuki/log/29.html)　旧注待复核 · 姬路展目62，《青阳之曲》14页。右上后景，浅金短发，脸朝画面左侧，浅青宽袖、浅色腰带与褐色裤腿可见，屈腿倚靠尚隆。下肢部分被遮，鞋履不清。 · [构图有出入，暂缓取色与姿态判断](https://www.shinchosha.co.jp/12kokuki/img/log/20121130_1.png)
 
 ![月之影 影之海 4 DVD 封绘](https://cdn.suruga-ya.jp/pics_webp/boxart_m/128008281m.jpg.webp)
 

@@ -1,5 +1,9 @@
 # 人物模型资产总览
 
+## 两卷人物栏复核
+
+[新潮社《月之影》](https://www.shinchosha.co.jp/12kokuki/series/2.html)的景麒、乐俊用 `moon_detail` 分查黑白局部。[《东之海神》](https://www.shinchosha.co.jp/12kokuki/series/4.html)的尚隆、六太用 `en_detail` 查出版色。P09、P10 是同一卷封的两处裁切，不增加图片或全身覆盖。[卷封与插画复核](design-review.md#东之海神卷封与插画)。
+
 [风之海卷封复核](design-review.md#风之海卷封的三处出入) · 三处人物位置或姿态与旧注有出入。另核《魔性之子》美术室的高里要与广濑，查 `art_room`。
 
 ## 风之万里上卷的三人局部
@@ -538,7 +542,7 @@ Tubi 第 18 集 11:45，画左白汕子与画右蓉可低头，泰麒在前景�
 
 [阳子持剑与鞋履](portraits.md#月之影上卷阳子) · `moon_cover` 只查上卷出版色。[呀峰、升纮近景](design-review.md#和州近景待核)待核，均缺首张正片。
 
-[东之海神卷封](portraits.md#东之海神卷封) · 尚隆、六太可用 `en_cover` 分查。另有[骊媚和斡由近景](design-review.md#雁国近景待核)待核，均缺首张正片。
+[东之海神卷封](portraits.md#东之海神卷封) · 尚隆、六太卷封旧注待核，具名局部用 `en_detail` 分查。另有[骊媚和斡由近景](design-review.md#雁国近景待核)待核，均缺首张正片。
 
 [风之海卷封](portraits.md#风之海卷封) · 泰麒、白汕子、骁宗的 `sea_cover` 旧注待核，暂缓取色。新增[计都 C095](stills.md#计都)，仅有出版目录线索。
 

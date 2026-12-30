@@ -10,8 +10,14 @@
   ],
   "group": "雁国",
   "role": "延麒",
-  "focus": "蓬莱四岁（小说与第11集分查）、常服和麒麟形态，第20集查肩衣双边和颈绳串珠，第40集桌边白袖仅局部，封绘查宽袖束脚裤",
+  "focus": "蓬莱四岁（小说与第11集分查）、常服和麒麟形态，第20集查肩衣双边和颈绳串珠，第40集桌边白袖仅局部，封绘查宽袖束脚裤，P10 查出版局部",
   "variants": [
+    {
+      "id": "en_detail",
+      "title": "出版 · 東の海神 西の滄海人物栏",
+      "note": "脸偏画左，浅金发垂至胸前，灰色外层叠白领，胸前细链间有蓝绿色小珠。手在左下，腿脚出画。",
+      "frame_ids": []
+    },
     {
       "id": "cd027",
       "title": "出版 · 十二幻夢組曲",
@@ -60,8 +66,8 @@
     },
     {
       "id": "novel_tree",
-      "title": "小说插画 · 树下",
-      "note": "仅出版插画，页码按展目推定，不对应 TV 服装。",
+      "title": "小说插画 · 旧注待复核",
+      "note": "旧编号保留。公开图为室内群像，树下姿态、人物和页码均待核。",
       "frame_ids": []
     },
     {
@@ -73,7 +79,7 @@
     {
       "id": "en_cover",
       "title": "出版 · 东之海神卷封",
-      "note": "仅限新潮文库卷封，不能给树下插画或 TV 定色。",
+      "note": "卷封旧注待复核，暂停取色与姿态判断。具名局部查 en_detail。",
       "frame_ids": []
     },
     {
@@ -251,11 +257,12 @@
       "id": "P10",
       "work": "東の海神 西の滄海",
       "type": "头像",
-      "notes": "浅色发束与眉眼",
+      "notes": "脸偏画左，浅金发垂至胸前，灰色外层叠白领，胸前细链间有蓝绿色小珠。手在左下，腿脚出画。",
       "source": "https://www.shinchosha.co.jp/12kokuki/series/4.html",
       "image": "https://www.shinchosha.co.jp/12kokuki/img/common/chara/chara_thumb_7.jpg",
-      "status": "已查看",
-      "date": "2026-12-18"
+      "status": "出版色，卷封局部，不独立计图",
+      "date": "2026-12-31",
+      "variant": "en_detail"
     },
     {
       "id": "BX4-C031",
@@ -293,22 +300,23 @@
       "id": "BOOK4P333-C031",
       "work": "東の海神 西の滄海",
       "type": "黑白插画局部",
-      "notes": "新潮文库候选第333页，展目73，《青阳之曲》60页。横卧在尚隆身前，短发，侧脸仰起，衣褶和腿部可辨，双足不全。",
+      "notes": "旧注待复核 · 新潮文库候选第333页，展目73，《青阳之曲》60页。横卧在尚隆身前，短发，侧脸仰起，衣褶和腿部可辨，双足不全。",
       "source": "https://www.shinchosha.co.jp/12kokuki/log/35.html",
       "image": "https://www.shinchosha.co.jp/12kokuki/img/log/20130118_1.png",
-      "status": "出版局部已看，页码据展目推定，颜色待定",
-      "date": "2026-12-20",
+      "status": "构图有出入，暂缓取色与姿态判断",
+      "date": "2026-12-31",
+      "image_bottom": "https://www.shinchosha.co.jp/12kokuki/img/log/20130118_2.png",
       "variant": "novel_tree"
     },
     {
       "id": "BOOK4-C031",
       "work": "東の海神 西の滄海",
       "type": "新潮文库彩色卷封",
-      "notes": "姬路展目62，《青阳之曲》14页。右上后景，浅金短发，脸朝画面左侧，浅青宽袖、浅色腰带与褐色裤腿可见，屈腿倚靠尚隆。下肢部分被遮，鞋履不清。",
+      "notes": "旧注待复核 · 姬路展目62，《青阳之曲》14页。右上后景，浅金短发，脸朝画面左侧，浅青宽袖、浅色腰带与褐色裤腿可见，屈腿倚靠尚隆。下肢部分被遮，鞋履不清。",
       "source": "https://www.shinchosha.co.jp/12kokuki/log/29.html",
       "image": "https://www.shinchosha.co.jp/12kokuki/img/log/20121130_1.png",
-      "status": "出版色，已核出版社上下图，未验画集内页",
-      "date": "2026-12-21",
+      "status": "构图有出入，暂缓取色与姿态判断",
+      "date": "2026-12-31",
       "image_bottom": "https://www.shinchosha.co.jp/12kokuki/img/log/20121130_2.png",
       "variant": "en_cover"
     },
