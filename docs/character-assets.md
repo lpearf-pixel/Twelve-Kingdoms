@@ -1,5 +1,15 @@
 # 人物模型资产总览
 
+## 图南之翼人物栏的黑白局部
+
+[新潮社第七卷人物栏](https://www.shinchosha.co.jp/12kokuki/series/7.html)分别标明三人姓名。下表按画面左右描述。三图均裁脚，原页、场次及颜色待核。不能拼成同框，也不能从在位宫装或卷封移用配色。
+
+|人物与原图|可辨细节|
+|---|---|
+|[P14 · 珠晶](../characters/C017/)<br>[<img src="https://www.shinchosha.co.jp/12kokuki/img/common/chara/chara_thumb_23.jpg" width="135" alt="珠晶">](https://www.shinchosha.co.jp/12kokuki/series/7.html)|低头向画右，发束横过面颊。两条宽领边在胸前交叠，均有连续方折纹。画右袖边有两道平行线，腰间可见束带。画左下有斑点兽首与辔带。|
+|[P15 · 顽丘](../characters/C019/)<br>[<img src="https://www.shinchosha.co.jp/12kokuki/img/common/chara/chara_thumb_17.jpg" width="135" alt="顽丘">](https://www.shinchosha.co.jp/12kokuki/series/7.html)|右向侧脸，眉头下压，颏下留短须。耳后有垂带，肩上披布向后堆折，画面下缘只露出一部分带方折纹的衣袖。|
+|[P16 · 利广](../characters/C020/)<br>[<img src="https://www.shinchosha.co.jp/12kokuki/img/common/chara/chara_thumb_18.jpg" width="135" alt="利广">](https://www.shinchosha.co.jp/12kokuki/series/7.html)|向画左回首，嘴角微扬。一侧长刘海遮眼，另一侧露耳。双线衣领上方露出颈侧，披布横过肩背，在画面中部收束，下面露出带纹衣片。|
+
 ## 珠晶腰下衣片与垂带
 
 2026-12-30 复核四张存图。左右均按画面，前后两图的画左不对应人物同一侧。色样取自各自存图左上起算的 5 × 5 像素中位数，仅代表镜头环境色。点时间查看取色原图。

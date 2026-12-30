@@ -727,9 +727,9 @@ U-NEXT · 2026-12-26 · 第 2 集补展开翼与校服侧坐。第 10 集和 AT1
 
 |索引|人物图|人物|对照部位|
 |---|:---:|---|---|
-|P14|<a href="https://www.shinchosha.co.jp/12kokuki/img/common/chara/chara_thumb_23.jpg"><img src="https://www.shinchosha.co.jp/12kokuki/img/common/chara/chara_thumb_23.jpg" alt="珠晶" width="86"></a>|[珠晶](https://www.shinchosha.co.jp/12kokuki/img/common/chara/chara_thumb_23.jpg)|额前发束与发饰|
-|P15|<a href="https://www.shinchosha.co.jp/12kokuki/img/common/chara/chara_thumb_17.jpg"><img src="https://www.shinchosha.co.jp/12kokuki/img/common/chara/chara_thumb_17.jpg" alt="顽丘" width="86"></a>|[顽丘](https://www.shinchosha.co.jp/12kokuki/img/common/chara/chara_thumb_17.jpg)|头巾、侧脸|
-|P16|<a href="https://www.shinchosha.co.jp/12kokuki/img/common/chara/chara_thumb_18.jpg"><img src="https://www.shinchosha.co.jp/12kokuki/img/common/chara/chara_thumb_18.jpg" alt="利广" width="86"></a>|[利广](https://www.shinchosha.co.jp/12kokuki/img/common/chara/chara_thumb_18.jpg)|短发、笑容|
+|P14|<a href="https://www.shinchosha.co.jp/12kokuki/img/common/chara/chara_thumb_23.jpg"><img src="https://www.shinchosha.co.jp/12kokuki/img/common/chara/chara_thumb_23.jpg" alt="珠晶" width="86"></a>|[珠晶](https://www.shinchosha.co.jp/12kokuki/series/7.html)|低头向画右，发束横过面颊。两条宽领边在胸前交叠，均有连续方折纹。画右袖边有两道平行线，腰间可见束带。画左下有斑点兽首与辔带。下身出画，页码、场次和颜色待核。|
+|P15|<a href="https://www.shinchosha.co.jp/12kokuki/img/common/chara/chara_thumb_17.jpg"><img src="https://www.shinchosha.co.jp/12kokuki/img/common/chara/chara_thumb_17.jpg" alt="顽丘" width="86"></a>|[顽丘](https://www.shinchosha.co.jp/12kokuki/series/7.html)|右向侧脸，眉头下压，颏下留短须。耳后有垂带，肩上披布向后堆折，画面下缘只露出一部分带方折纹的衣袖。下身出画，页码、场次和颜色待核。|
+|P16|<a href="https://www.shinchosha.co.jp/12kokuki/img/common/chara/chara_thumb_18.jpg"><img src="https://www.shinchosha.co.jp/12kokuki/img/common/chara/chara_thumb_18.jpg" alt="利广" width="86"></a>|[利广](https://www.shinchosha.co.jp/12kokuki/series/7.html)|向画左回首，嘴角微扬。一侧长刘海遮眼，另一侧露耳。双线衣领上方露出颈侧，披布横过肩背，在画面中部收束，下面露出带纹衣片。下身出画，页码、场次和颜色待核。|
 
 ### [魔性の子](https://www.shinchosha.co.jp/12kokuki/series/1.html)
 

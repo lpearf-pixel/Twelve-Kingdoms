@@ -10,8 +10,14 @@
   ],
   "group": "恭国与升山",
   "role": "奏国二王子，升山途中相识",
-  "focus": "旅装和随行装备",
+  "focus": "旅装和随行装备，出版局部 P16 查回首时的刘海与肩背披布",
   "variants": [
+    {
+      "id": "tonan_portrait",
+      "title": "出版 · 图南之翼人物栏",
+      "note": "向画左回首，嘴角微扬。一侧长刘海遮眼，另一侧露耳。双线衣领上方露出颈侧，披布横过肩背，在画面中部收束，下面露出带纹衣片。下身出画，页码、场次和颜色待核。",
+      "frame_ids": []
+    },
     {
       "id": "ascent",
       "title": "小说插画 · 升山途中",
@@ -31,12 +37,13 @@
     {
       "id": "P16",
       "work": "図南の翼",
-      "type": "头像",
-      "notes": "短发、笑容",
+      "type": "人物栏黑白局部",
+      "notes": "向画左回首，嘴角微扬。一侧长刘海遮眼，另一侧露耳。双线衣领上方露出颈侧，披布横过肩背，在画面中部收束，下面露出带纹衣片。下身出画，页码、场次和颜色待核。",
       "source": "https://www.shinchosha.co.jp/12kokuki/series/7.html",
       "image": "https://www.shinchosha.co.jp/12kokuki/img/common/chara/chara_thumb_18.jpg",
-      "status": "已查看",
-      "date": "2026-12-18"
+      "status": "已核人物栏，非全身",
+      "date": "2026-12-30",
+      "variant": "tonan_portrait"
     },
     {
       "id": "BOOK7P305-C020",

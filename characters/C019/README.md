@@ -4,13 +4,15 @@
 
 朱氏，珠晶的升山旅伴　｜　恭国与升山　｜　检索名 頑丘、がんきゅう
 
-**0 张电视画面**　黄海旅装，小说另查乾城议价动作。画集查页 新潮图南12–14（乾城正文）、169、305。待补 全身出版图与动画出处。
+**0 张电视画面**　黄海旅装，小说另查乾城议价动作，出版局部 P15 查侧脸短须与肩部披布。画集查页 新潮图南12–14（乾城正文）、169、305。待补 全身出版图与动画出处。
 
 [升山时期的服装证据与画集页码](../../docs/tonan.md)
 
 暂无电视截图。候选集号仅作检索线索。
 
 ## 剧情阶段与造型判断（含剧透）
+
+**出版 · 图南之翼人物栏** `tonan_portrait`　右向侧脸，眉头下压，颏下留短须。耳后有垂带，肩上披布向后堆折，画面下缘只露出一部分带方折纹的衣袖。下身出画，页码、场次和颜色待核。　暂无已归类镜头
 
 **乾城舍馆 · 入城后** `inn`　三十出头。此处只据序章正文，黄海插画的头巾与护腕不移用。　暂无已归类镜头
 
@@ -36,9 +38,9 @@
 
 ## 出版图与辅助线索 · 外链可能失效
 
-![図南の翼 头像](https://www.shinchosha.co.jp/12kokuki/img/common/chara/chara_thumb_17.jpg)
+![図南の翼 人物栏黑白局部](https://www.shinchosha.co.jp/12kokuki/img/common/chara/chara_thumb_17.jpg)
 
-[P15 図南の翼 · 头像](https://www.shinchosha.co.jp/12kokuki/series/7.html)　头巾、侧脸 · [已查看](https://www.shinchosha.co.jp/12kokuki/img/common/chara/chara_thumb_17.jpg)
+[P15 図南の翼 · 人物栏黑白局部](https://www.shinchosha.co.jp/12kokuki/series/7.html)　右向侧脸，眉头下压，颏下留短须。耳后有垂带，肩上披布向后堆折，画面下缘只露出一部分带方折纹的衣袖。下身出画，页码、场次和颜色待核。 · [已核人物栏，非全身](https://www.shinchosha.co.jp/12kokuki/img/common/chara/chara_thumb_17.jpg)
 
 ![図南の翼 黑白插画局部](https://www.shinchosha.co.jp/12kokuki/img/log/20131018_2.png)
 

@@ -8,8 +8,14 @@
   ],
   "group": "恭国与升山",
   "role": "朱氏，珠晶的升山旅伴",
-  "focus": "黄海旅装，小说另查乾城议价动作",
+  "focus": "黄海旅装，小说另查乾城议价动作，出版局部 P15 查侧脸短须与肩部披布",
   "variants": [
+    {
+      "id": "tonan_portrait",
+      "title": "出版 · 图南之翼人物栏",
+      "note": "右向侧脸，眉头下压，颏下留短须。耳后有垂带，肩上披布向后堆折，画面下缘只露出一部分带方折纹的衣袖。下身出画，页码、场次和颜色待核。",
+      "frame_ids": []
+    },
     {
       "id": "inn",
       "title": "乾城舍馆 · 入城后",
@@ -29,12 +35,13 @@
     {
       "id": "P15",
       "work": "図南の翼",
-      "type": "头像",
-      "notes": "头巾、侧脸",
+      "type": "人物栏黑白局部",
+      "notes": "右向侧脸，眉头下压，颏下留短须。耳后有垂带，肩上披布向后堆折，画面下缘只露出一部分带方折纹的衣袖。下身出画，页码、场次和颜色待核。",
       "source": "https://www.shinchosha.co.jp/12kokuki/series/7.html",
       "image": "https://www.shinchosha.co.jp/12kokuki/img/common/chara/chara_thumb_17.jpg",
-      "status": "已查看",
-      "date": "2026-12-18"
+      "status": "已核人物栏，非全身",
+      "date": "2026-12-30",
+      "variant": "tonan_portrait"
     },
     {
       "id": "BOOK7P305-C019",
