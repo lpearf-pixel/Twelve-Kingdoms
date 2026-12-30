@@ -1,5 +1,7 @@
 # 十二国记｜原著与动画补完研究
 
+[第 28 集珠晶左袖与供麒袍边](docs/character-assets.md#束髻与领巾及宫装背面) · 17:36 俯拍同框补测，珠晶鞋仍被遮。另补阳子束髻与虎啸领巾，共 6 个取色点，未增截图。
+
 [景麒、乐俊与雁国主从的出版局部](docs/character-assets.md#两卷人物栏复核) · P04、P05、P09、P10 补注。[卷封与插画复核](docs/design-review.md#东之海神卷封与插画) · 暂缓使用卷封赤足和插画横卧等旧注。
 
 [风之海卷封复核](docs/design-review.md#风之海卷封的三处出入) · 三处人物位置或姿态与旧注有出入。另核《魔性之子》美术室的高里要与广濑，查 `art_room`。
@@ -292,7 +294,7 @@
 
 [景麒](characters/C002/) · [乐俊](characters/C003/) · [铃](characters/C004/) · [祥琼](characters/C005/) · [泰麒](characters/C021/) · [骁宗](characters/C022/) · [李斋](characters/C023/) · [尚隆](characters/C030/) · [六太](characters/C031/)
 
-[姓名查询](characters/index.json) · [关系表](characters/relations.json) · [单人数据示例](characters/C001/profile.json)。个人页包含同框补注和新增取色，[66 张正片截图、108 条人物标注](docs/stills.md)与[424 个实测取色点](docs/character-assets.md)分开计数。
+[姓名查询](characters/index.json) · [关系表](characters/relations.json) · [单人数据示例](characters/C001/profile.json)。个人页包含同框补注和新增取色，[66 张正片截图、108 条人物标注](docs/stills.md)与[430 个实测取色点](docs/character-assets.md)分开计数。
 
 |[渡边老师](characters/C053/) · 01 集 10:36|[天犬](characters/C052/)与更夜 · 41 集 09:16|
 |---|---|

@@ -7,7 +7,7 @@
   ],
   "group": "庆国及庆国相关人物",
   "role": "夕晖之兄",
-  "focus": "旅店与起事时期",
+  "focus": "旅店与起事时期，第34集查领巾结与颈侧折影",
   "variants": [
     {
       "id": "box3_outer",
@@ -57,7 +57,7 @@
       "time": "14:56",
       "source": "https://tubitv.com/tv-shows/556898/s01-e34-a-great-distance-in-the-wind-the-sky-at-dawn-pt-11",
       "view": "上身局部",
-      "notes": "后方裸臂、橄榄褐无袖衣、浅黄领巾。脸部和下身出画",
+      "notes": "后方裸臂、橄榄褐无袖衣、浅黄领巾。脸部和下身出画。黄色领巾在颈侧叠成深浅两层，结位于画右，两条巾尾分开，靠画心的一条较长。下缘与夕晖的浅黄领巾分开辨认。",
       "variant": "takuhou",
       "path": "assets/stills/ep34/14-56.jpg",
       "url": "https://raw.githubusercontent.com/lpearf-pixel/Twelve-Kingdoms/main/assets/stills/ep34/14-56.jpg",
@@ -142,6 +142,24 @@
         190
       ],
       "frame": "M34-11"
+    },
+    {
+      "part": "领巾结面",
+      "hex": "#DECB90",
+      "xy": [
+        410,
+        208
+      ],
+      "frame": "M34-10"
+    },
+    {
+      "part": "领巾颈侧折影",
+      "hex": "#B19679",
+      "xy": [
+        299,
+        92
+      ],
+      "frame": "M34-10"
     }
   ],
   "publications": [
