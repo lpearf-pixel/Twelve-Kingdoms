@@ -10,7 +10,7 @@
   ],
   "group": "其他国家与使令",
   "role": "与氾王同列于展目154，区别于峰麟 C043",
-  "focus": "人形发式、衣层与兽形分查",
+  "focus": "人形发式、衣层与兽形分查，白心《黄昏之岸》下卷 RWH142-C093 位置待核",
   "variants": [
     {
       "id": "twilight",
@@ -24,7 +24,7 @@
   "publications": [],
   "relations": [],
   "candidate_episodes": [],
-  "artbook_pages": "《黄昏之岸》白心版下93页、新潮343页（展目154、155），未验原页",
+  "artbook_pages": "《黄昏之岸》白心版下93页、新潮343页（展目154、155），未验原页，白心《黄昏之岸》下卷 RWH142-C093 位置待核",
   "turnaround": "未核齐",
   "missing": "待查单人插画、服色和全身三面",
   "production_ready": false,
@@ -44,6 +44,21 @@
       "episode": null,
       "time": null,
       "image_bottom": "https://www.shinchosha.co.jp/12kokuki/img/log/20140227_2.png"
+    },
+    {
+      "id": "RWH142-C093",
+      "source": "https://www.chil-chil.net/goodsDetail/goods_id/5126/",
+      "image": "https://img.chil-chil.net/goods_img/XL/00005126_XL.jpg",
+      "work": "黄昏之岸 晓之天 白心下卷",
+      "notes": "展目142列名，四位浅金发人物位置待分。服装受遮，脚出画。",
+      "status": "未采纳，位置待核",
+      "date": "2026-12-31",
+      "review_question": "右下侧脸旁可见波状长发，能否确认是氾麟？发丝和灰色纹饰交叠。",
+      "project_approved": false,
+      "evidence": "publisher_cover",
+      "variant": null,
+      "episode": null,
+      "time": null
     }
   ],
   "knowledge_notes": [

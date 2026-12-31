@@ -5,7 +5,7 @@
   "aliases": [],
   "group": "其他国家与使令",
   "role": "涟国麒麟",
-  "focus": "人形、兽形与发饰",
+  "focus": "人形、兽形与发饰，白心《黄昏之岸》下卷 RWH142-C059 位置待核",
   "variants": [],
   "frames": [],
   "colors": [],
@@ -14,7 +14,7 @@
   "candidate_episodes": [
     15
   ],
-  "artbook_pages": "原案99a全身背面、99b表情，冬荣新9旧55，初版《魔性之子》久远之庭5（位置待核）",
+  "artbook_pages": "原案99a全身背面、99b表情，冬荣新9旧55，初版《魔性之子》久远之庭5（位置待核），白心《黄昏之岸》下卷 RWH142-C059 位置待核",
   "turnaround": "未核齐",
   "missing": "第15集首张可辨认正片图",
   "production_ready": false,
@@ -50,6 +50,21 @@
       "episode": null,
       "time": null,
       "image_bottom": "https://www.shinchosha.co.jp/12kokuki/img/log/20140227_2.png"
+    },
+    {
+      "id": "RWH142-C059",
+      "source": "https://www.chil-chil.net/goodsDetail/goods_id/5126/",
+      "image": "https://img.chil-chil.net/goods_img/XL/00005126_XL.jpg",
+      "work": "黄昏之岸 晓之天 白心下卷",
+      "notes": "展目142列名，四位浅金发人物位置待分。服装受遮，脚出画。",
+      "status": "未采纳，位置待核",
+      "date": "2026-12-31",
+      "review_question": "左下靠近泰麒、额前有发绺的人物是否为廉麟？灰色纹饰遮住衣襟。",
+      "project_approved": false,
+      "evidence": "publisher_cover",
+      "variant": null,
+      "episode": null,
+      "time": null
     }
   ]
 }

@@ -1,5 +1,16 @@
 # 造型确认记录
 
+## 黄昏之岸白心版下卷
+
+[<img src="https://img.chil-chil.net/goods_img/XL/00005126_XL.jpg" width="169" alt="黄昏之岸 晓之天 白心版下卷"/>](https://www.chil-chil.net/goodsDetail/goods_id/5126/) · [姬路展目 142](https://yamadakawaraban.ninja-web.net/event2025_12himeji_Episode_Novel_TwelveKingdoms_Illustration.pdf#page=4) · 《久远之庭》第 15 页，讲谈社 2001 年 5 月，ISBN 9784062555500。
+
+四个图号共用一张封面。上方中央为骁宗，下方中央为泰麒。外围四处均为浅金发，展目顺序不能用作站位。以下仅供逐人核对，均不分配阶段。
+
+- **RWH142-C002 · 景麒**　骁宗画右侧向右看的长直发人物是否为景麒？肩部被遮，无法用衣领核对。
+- **RWH142-C031 · 六太**　左上朝画左、露蓝色肩部的人物是否为六太？左缘截断侧脸，无法看到完整束发。
+- **RWH142-C059 · 廉麟**　左下靠近泰麒、额前有发绺的人物是否为廉麟？灰色纹饰遮住衣襟。
+- **RWH142-C093 · 氾麟**　右下侧脸旁可见波状长发，能否确认是氾麟？发丝和灰色纹饰交叠。
+
 ## 第三卷浅野的位置
 
 [<img src="https://cdn.suruga-ya.jp/pics_webp/boxart_m/128013446m.jpg.webp" width="137" alt="DVD023 风之万里篇">](https://www.suruga-ya.jp/kaitori/kaitori_detail/128013446) · [包装放大图](https://www.suruga-ya.jp/database/pics/game/128013446.jpg) · [姬路展目 295](https://yamadakawaraban.ninja-web.net/event2025_12himeji_Extra1_TVanimation_TwelveKingdoms_Illustration.pdf#page=3)

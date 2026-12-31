@@ -1,5 +1,16 @@
 # 人物定装与造型参考
 
+## 黄昏之岸白心版下卷
+
+[<img src="https://img.chil-chil.net/goods_img/XL/00005126_XL.jpg" width="169" alt="黄昏之岸 晓之天 白心版下卷"/>](https://www.chil-chil.net/goodsDetail/goods_id/5126/) · [姬路展目 142](https://yamadakawaraban.ninja-web.net/event2025_12himeji_Episode_Novel_TwelveKingdoms_Illustration.pdf#page=4) · 《久远之庭》第 15 页，讲谈社 2001 年 5 月，ISBN 9784062555500。
+
+2026-12-31 核看书目站彩封缩略图。展目列六人，未给出位置图。画集内页未见，未取色。
+
+- **WH142-C021 · 泰麒**　下方中央近正面，仰头上望，黑发从脸侧垂至颈旁，下颌下方被灰色纹饰遮挡。未见完整衣领、下身或鞋。不能据此指定回戴服装。
+- **WH142-C022 · 骁宗**　上方中央近正面，眉头内收，银灰发向后梳，额前两缕垂到脸侧。下颌以下与黑发人物重叠，无法核定王服或军装，双脚出画。
+
+景麒、六太、廉麟、氾麟的[位置待核](design-review.md#黄昏之岸白心版下卷)。
+
 ## 风之万里白心版上下卷
 
 [姬路展目 74、75](https://yamadakawaraban.ninja-web.net/event2025_12himeji_Episode_Novel_TwelveKingdoms_Illustration.pdf#page=2)分别对应画集第 1 册第 11、12 页。两幅均列阳子、祥琼、铃。2026-12-31 核看的是书目站彩封缩略图，未见画集内页。上卷其余位置不清，暂不为铃定位。
