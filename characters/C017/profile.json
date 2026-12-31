@@ -110,7 +110,7 @@
       "time": "04:40",
       "source": "https://tubitv.com/tv-shows/556891/s01-e27-a-great-distance-in-the-wind-the-sky-at-dawn-pt-5",
       "view": "左向托腮",
-      "notes": "右侧坐姿，闭眼低头，一手托腮。发髻后方有红绳环与垂穗，长鬓发绕至肩前，绿坠下方露出腰结。画左供麒见 K2703。裙摆与鞋出画，侧脸不能作侧身站姿。画右红绳下端的半球形垂饰上缘分瓣，弧形轮廓隔开玫红外面和暗红底面。",
+      "notes": "右侧坐姿，闭眼低头，一手托腮。发髻后方有红绳环与垂穗，长鬓发绕至肩前，绿坠下方露出腰结。画左供麒见 K2703。裙摆与鞋出画，侧脸不能作侧身站姿。画右红绳下端的半球形垂饰上缘分瓣，弧形轮廓隔开玫红外面和暗红底面。托腮一侧，浅绿外袖在腕下向外翻开，白色内袖沿前臂内侧下垂，靠近衣身处有灰色折影。",
       "variant": "court",
       "path": "assets/stills/ep27/04-40.jpg",
       "url": "https://raw.githubusercontent.com/lpearf-pixel/Twelve-Kingdoms/main/assets/stills/ep27/04-40.jpg",
@@ -804,6 +804,24 @@
         420
       ],
       "frame": "Z2808"
+    },
+    {
+      "part": "托腮外袖亮面",
+      "hex": "#DCE5CA",
+      "xy": [
+        401,
+        443
+      ],
+      "frame": "Z2703"
+    },
+    {
+      "part": "托腮白色内袖",
+      "hex": "#E9E9E9",
+      "xy": [
+        465,
+        422
+      ],
+      "frame": "Z2703"
     }
   ],
   "publications": [

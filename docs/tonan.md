@@ -1,5 +1,7 @@
 # 珠晶与供麒｜《图南之翼》服装和视图
 
+[珠晶与供麒的袖色对照](character-assets.md#托腮与站姿的袖色对照) · 第 27 集 04:40 对照 05:23、05:42，新增 3 个在位时期取色点。
+
 ## 白心版封面与升山装
 
 [<img width="169" src="https://img.chil-chil.net/goods_img/XL/00000969_XL.jpg" alt="图南之翼"/>](https://www.chil-chil.net/goodsDetail/goods_id/969/)

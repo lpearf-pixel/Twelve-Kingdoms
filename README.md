@@ -1,5 +1,7 @@
 # 十二国记｜原著与动画补完研究
 
+[珠晶与供麒的袖色对照](docs/character-assets.md#托腮与站姿的袖色对照) · 第 27 集 04:40 对照 05:23、05:42，新增 3 个在位时期取色点。[桂桂的束根与发顶](docs/episode-images.md#桂桂的束根与发顶)另查第 29 集分集图。阳子行旅剑带与初敕袖下垂片见[正片图册](docs/stills.md#中岛阳子)。
+
 [六太的肩衣与串珠](docs/episode-images.md#六太的肩衣与串珠) · 第 10 集新增 1 张分集配图，查 `ep10`。第 4、13、23 集[三张待核图](docs/design-review.md#林间人物与两组宫装候选)暂不归人。图册索引共 633 条，含待核记录。
 
 [蓬山三张分集配图待核](docs/design-review.md#蓬山三张分集配图待核) · 第 18 集持杆者 R084B 与吕迫候选 R084 分查。第 16 集三人及第 17 集抚兽者暂不归人。
@@ -336,7 +338,7 @@
 
 [景麒](characters/C002/) · [乐俊](characters/C003/) · [铃](characters/C004/) · [祥琼](characters/C005/) · [泰麒](characters/C021/) · [骁宗](characters/C022/) · [李斋](characters/C023/) · [尚隆](characters/C030/) · [六太](characters/C031/)
 
-[姓名查询](characters/index.json) · [关系表](characters/relations.json) · [单人数据示例](characters/C001/profile.json)。个人页包含同框补注和新增取色，[66 张正片截图、108 条人物标注](docs/stills.md)与[449 个实测取色点](docs/character-assets.md)分开计数。
+[姓名查询](characters/index.json) · [关系表](characters/relations.json) · [单人数据示例](characters/C001/profile.json)。个人页包含同框补注和新增取色，[66 张正片截图、108 条人物标注](docs/stills.md)与[452 个实测取色点](docs/character-assets.md)分开计数。
 
 |[渡边老师](characters/C053/) · 01 集 10:36|[天犬](characters/C052/)与更夜 · 41 集 09:16|
 |---|---|
