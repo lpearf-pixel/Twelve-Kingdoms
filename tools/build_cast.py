@@ -108,7 +108,7 @@ def panel_html(item):
 pending = {}
 candidate_ids = set()
 for k, who, work, kind, notes, url, image, status, date in refs:
-    if kind not in ('第三方待核', '出版待核'):
+    if kind not in ('第三方待核', '出版待核', '分集待核'):
         continue
     cid = ids[who]
     assert k.startswith('R') and k not in candidate_ids and k not in data['approved_designs']
@@ -117,6 +117,10 @@ for k, who, work, kind, notes, url, image, status, date in refs:
     pending.setdefault(cid, []).append(dict(id=k, source=url, image=image, work=work,
         notes=notes, status=status, date=date, review_question=data['review_designs'][k],
         project_approved=False, evidence='publisher_cover' if kind == '出版待核' else 'third_party', variant=None, episode=None, time=None))
+    if kind == '分集待核':
+        episode = data['review_episodes'][k]
+        assert 1 <= episode <= 45
+        pending[cid][-1].update(evidence='episode_preview', episode=episode)
 assert set(data.get('review_designs', {})) <= seen_designs | candidate_ids
 assert seen_designs == set(design_index)
 assert set(data.get('approved_designs', {})) <= seen_designs

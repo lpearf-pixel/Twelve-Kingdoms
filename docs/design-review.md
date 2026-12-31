@@ -1,5 +1,19 @@
 # 造型确认记录
 
+## 蓬山三张分集配图待核
+
+[Prime Video《Twelve Kingdoms》分集页](https://www.primevideo.com/-/zh_TW/detail/0MA4SZJMYA9Y9HUXZ04KL9W7XU) · 2026-12-31 核看。三图都没有时间码，平台未逐人署名。仅保留外链，不计正片、三视图或色样。
+
+|图号与集数|分集缩略图|可见范围与疑点|
+|---|---|---|
+|R084B · 第 18 集|[<img src="https://m.media-amazon.com/images/S/pv-target-images/35ba3f2b6e284b7bb4c037410000d4278620aff252b793d486cb66e7fae46845._BR-6_AC_SX720_FMjpg_.jpg" width="300" alt="侧身持杆者"/>](https://www.primevideo.com/-/zh_TW/detail/0MA4SZJMYA9Y9HUXZ04KL9W7XU)|右向侧面，闭眼微笑，双手握数根细杆。红棕发后系浅青长带，灰绿衣身配紫领金边、白袖和棕金护腕。下身与鞋出画。与 R084 的发结、领边和腕饰相似。平台未署人名，需核对进香时的称呼，能否认作吕迫？|
+|PV16-G · 第 16 集|[<img src="https://m.media-amazon.com/images/S/pv-target-images/453b9076846ab6cd388f4c254acf1df8c4c63b8ccf0a063efb539a4014ba172d._BR-6_AC_SX720_FMjpg_.jpg" width="300" alt="三人整理白布"/>](https://www.primevideo.com/-/zh_TW/detail/0MA4SZJMYA9Y9HUXZ04KL9W7XU)|画左低发环、红结，中央回头者两侧垂发，右前方双高环。衣领相近，白布挡身，三人均未见鞋。不能按画左发环认定为 [PV15-L](#蓬山画左女仙) 同一人。|
+|PV17-A · 第 17 集|[<img src="https://m.media-amazon.com/images/S/pv-target-images/1a1a8a23bd00a8d0795bbdff0a0fbcab8e3f8286fcb8b1515056d8e6eb8be4db._BR-6_AC_SX720_FMjpg_.jpg" width="300" alt="闭目抚兽近景"/>](https://www.primevideo.com/-/zh_TW/detail/0MA4SZJMYA9Y9HUXZ04KL9W7XU)|青绿发、金色额带嵌蓝饰，闭目低头，手触小兽头顶。裁头顶及胸下。人名、兽名与回忆时点均待核，不能由集号判定为蓬山当下场景。|
+
+[<img src="https://renote.net/files/blobs/proxy/eyJfcmFpbHMiOnsiZGF0YSI6MTEwMTY4LCJwdXIiOiJibG9iX2lkIn19--48a4b8d78466884464c9e58d2846bf079c411cec/Rohaku_of_Tai.png" width="180" alt="R084 既有候选"/>](https://renote.net/articles/9630/page/12)
+
+对照 [R084 既有候选](#吕迫与少春待核) · [RENOTE 吕迫条](https://renote.net/articles/9630/page/12)的俯拍图中人物撑地抬头，露齿，袖缘下可见金色椭圆饰。两图角度与动作不同，第三方署名不能代替第 18 集对白。两图均未采纳。
+
 ## 黄昏之岸白心版下卷
 
 [<img src="https://img.chil-chil.net/goods_img/XL/00005126_XL.jpg" width="169" alt="黄昏之岸 晓之天 白心版下卷"/>](https://www.chil-chil.net/goodsDetail/goods_id/5126/) · [姬路展目 142](https://yamadakawaraban.ninja-web.net/event2025_12himeji_Episode_Novel_TwelveKingdoms_Illustration.pdf#page=4) · 《久远之庭》第 15 页，讲谈社 2001 年 5 月，ISBN 9784062555500。

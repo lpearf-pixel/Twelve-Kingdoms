@@ -20,7 +20,7 @@
   ],
   "artbook_pages": "",
   "turnaround": "未核齐",
-  "missing": "第 18、19 集首张可辨认正片图，R084 仅待核",
+  "missing": "第 18、19 集首张可辨认正片图，R084、R084B 仅待核",
   "production_ready": false,
   "review_candidates": [
     {
@@ -36,6 +36,21 @@
       "evidence": "third_party",
       "variant": null,
       "episode": null,
+      "time": null
+    },
+    {
+      "id": "R084B",
+      "source": "https://www.primevideo.com/-/zh_TW/detail/0MA4SZJMYA9Y9HUXZ04KL9W7XU",
+      "image": "https://m.media-amazon.com/images/S/pv-target-images/35ba3f2b6e284b7bb4c037410000d4278620aff252b793d486cb66e7fae46845._BR-6_AC_SX720_FMjpg_.jpg",
+      "work": "Prime Video 第18集",
+      "notes": "右向侧面，闭眼微笑，双手握数根细杆。红棕发后系浅青长带，灰绿衣身配紫领金边、白袖和棕金护腕。下身与鞋出画。",
+      "status": "未采纳，身份、时期与时间码待核",
+      "date": "2026-12-31",
+      "review_question": "与 R084 的发结、领边和腕饰相似。平台未署人名，需核对进香时的称呼，能否认作吕迫？",
+      "project_approved": false,
+      "evidence": "episode_preview",
+      "variant": null,
+      "episode": 18,
       "time": null
     }
   ],
