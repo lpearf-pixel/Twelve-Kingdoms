@@ -299,6 +299,12 @@
 
 ## 采麟与华胥扉绘
 
+[<img src="https://img.chil-chil.net/goods_img/XL/00005472_XL.jpg" width="167" alt="采麟 白心版华胥幽梦封面"/>](https://www.chil-chil.net/goodsDetail/goods_id/5472/)
+
+**WH122-C046 · 采麒**　[白心版《华胥幽梦》](https://www.chil-chil.net/goodsDetail/goods_id/5472/) · 2001 年 9 月，ISBN 9784062555739。[姬路展目122、123、132、134](https://yamadakawaraban.ninja-web.net/event2025_12himeji_Episode_Novel_TwelveKingdoms_Illustration.pdf#page=3)按采麟列名。2026-12-31 核看封面缩略图。左向侧面，抬眼，手指靠近下颌。金橙色长发沿背部垂至画面下缘，发尾起伏。浅色宽袖上有细碎花纹，肩前有蓝、橙色斜纹。下摆与双脚出画，无法判断站姿。
+
+用 `wh122` 查白心彩封，用 `kasho` 查新潮版闭目枕臂。白心版第 255 页另列采麟，仅核目录。下方新潮黑白扉绘与两张彩封姿势不同，衣色仍待核。
+
 [<img width="280" src="https://www.shinchosha.co.jp/12kokuki/img/log/20140117_1.png" alt="华胥扉绘上段，采麟在右上"><br><img width="280" src="https://www.shinchosha.co.jp/12kokuki/img/log/20140117_2.png" alt="华胥扉绘下段">](https://www.shinchosha.co.jp/12kokuki/log/61.html)
 
 [BOOK8P185-C046 · 采麒](../characters/C046/)　右上方人形，长发垂落，脸朝画右略向下，睁眼垂眸。仅见头颈，衣装与双足未入画。上下两段合计一幅。[新潮社解说](https://www.shinchosha.co.jp/12kokuki/log/61.html)列出采麟、砥尚、荣祝、朱夏与青喜，画中王为砥尚，不能据此给黄姑补图。

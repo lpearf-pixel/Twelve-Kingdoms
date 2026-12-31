@@ -8,7 +8,7 @@
   ],
   "group": "其他国家与使令",
   "role": "才国麒麟，画集索引作采麟",
-  "focus": "人形和兽形",
+  "focus": "人形和兽形，白心版仰头侧面与新潮版闭目枕臂分查",
   "variants": [
     {
       "id": "box3_inner",
@@ -18,8 +18,14 @@
     },
     {
       "id": "kasho",
-      "title": "《华胥幽梦》封面",
+      "title": "《华胥幽梦》新潮版封面",
       "note": "仅据新潮文库封面，未核同场正片。",
+      "frame_ids": []
+    },
+    {
+      "id": "wh122",
+      "title": "出版 · 白心版《华胥幽梦》封面",
+      "note": "2001 年 9 月。仅据封面，不能替代第 27 集或给白心版第 255 页插画定色。",
       "frame_ids": []
     },
     {
@@ -65,6 +71,17 @@
       "date": "2026-12-26",
       "image_bottom": "https://www.shinchosha.co.jp/12kokuki/img/log/20140117_2.png",
       "variant": "kasho185"
+    },
+    {
+      "id": "WH122-C046",
+      "work": "华胥幽梦 白心版",
+      "type": "彩色卷封",
+      "notes": "左向侧面，抬眼，手指靠近下颌。金橙色长发沿背部垂至画面下缘，发尾起伏。浅色宽袖上有细碎花纹，肩前有蓝、橙色斜纹。下摆与双脚出画，无法判断站姿。",
+      "source": "https://www.chil-chil.net/goodsDetail/goods_id/5472/",
+      "image": "https://img.chil-chil.net/goods_img/XL/00005472_XL.jpg",
+      "status": "姬路展目122，已核出版缩略图，未取色",
+      "date": "2026-12-31",
+      "variant": "wh122"
     }
   ],
   "relations": [
@@ -105,7 +122,7 @@
   "candidate_episodes": [
     27
   ],
-  "artbook_pages": "81a 全身与背面、81b 表情4态，華胥の幽夢封面（青阳之曲 24）、华胥扉绘（新潮 185，青阳之曲 83，据展目）",
+  "artbook_pages": "81a 全身与背面、81b 表情4态，華胥の幽夢封面（青阳之曲 24）、华胥扉绘（新潮 185，青阳之曲 83，据展目），白心版卷封 WH122（久远之庭16）及插画255页（久远之庭80，仅目录）",
   "turnaround": "未核齐",
   "missing": "首张可辨认正片图",
   "production_ready": false,

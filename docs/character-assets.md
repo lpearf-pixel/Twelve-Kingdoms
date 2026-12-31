@@ -916,9 +916,9 @@ Tubi 第 18 集 11:45，画左白汕子与画右蓉可低头，泰麒在前景�
 |[**峰麟**](stills.md#峰麟)<br>待截图|人形和兽形<br>优先查第 23 集|页码待核<br>待补首张可辨认正片图|
 |[**梨耀**](stills.md#梨耀)<br>[![梨耀](../assets/stills/ep27/09-41.jpg)](stills.md#梨耀)<br>27 集 09:41|发饰和常服<br>高髻两侧有深粉花饰，双金簪横穿，耳环下垂长坠。高髻上缘出画。画左耳饰为椭圆金环，下接两条窄坠，另一侧环身被下颌遮住。红唇下方偏画右有一小黑点。仅露浅褐领缘，鞋出画。|[98a 翠微君全身与背面（AG31a）、98b 表情3态（AG31b）](https://yamadakawaraban.ninja-web.net/TVanimationTwelveKingdomsCharacterBlueprintList_osaka20240502.pdf#page=2)（仅展目）<br>待补同装全身正侧背核验|
 |[**采王**](stills.md#采王)<br>[![采王](../assets/stills/ep27/10-39.jpg)](stills.md#采王)<br>27 集 10:39|朝服<br>金簪、灰发、垂珠、蓝灰领边和金色滚边。可与低眉表情对照。双唇合拢，嘴角下垂。金边在颈下交叠，画左下缘露出半枚花形饰件。蓝灰领边外侧是米白肩片，胸以下和鞋出画。|[80a 黄姑全身与背面（AG36b）、80b 表情5态（AG36a）](https://yamadakawaraban.ninja-web.net/TVanimationTwelveKingdomsCharacterBlueprintList_osaka20240502.pdf#page=2)（仅展目）<br>待补同装全身正侧背核验|
-|[**采麒**](stills.md#采麒)<br>[包装线索](../characters/C046/) · 待截图|人形和兽形<br>优先查第 27 集|81a、81b · [出版封面](../characters/C046/) · [黑白扉绘](portraits.md#采麟与华胥扉绘)<br>待补首张可辨认正片图|
+|[**采麒**](stills.md#采麒)<br>[包装线索](../characters/C046/) · 待截图|人形和兽形<br>优先查第 27 集|81a、81b · [两版彩封](portraits.md#采麟与华胥扉绘) · [分期查询](../characters/C046/) · [黑白扉绘](portraits.md#采麟与华胥扉绘)<br>待补首张可辨认正片图|
 |[**塙王**](stills.md#塙王)<br>[第 3 集配图](../characters/C047/)，待截图|朝服<br>优先查第 3、4、5 集|[57a](https://yamadakawaraban.ninja-web.net/TVanimationTwelveKingdomsCharacterBlueprintList_osaka20240502.pdf) 全身、表情与鹦鹉共4态，仅见展目<br>待补首张可辨认正片图|
-|[**塙麟**](stills.md#塙麟)<br>[第 3、5 集配图](../characters/C048/)，待截图|人形和兽形<br>优先查第 3、4、5 集|57b 全身、表情与耳饰共5态，《月之影》新潮上257、旧版上249（目录）<br>待补首张可辨认正片图|
+|[**塙麟**](stills.md#塙麟)<br>[第 3、5 集配图](../characters/C048/)，待截图|人形和兽形<br>优先查第 3、4、5 集|[第 5 集眉眼与发束](stills.md#塙麟) · 57b 全身、表情与耳饰共5态，《月之影》新潮上257、旧版上249（目录）<br>待补首张可辨认正片图|
 |[**苍猿**](stills.md#苍猿)<br>[已采纳造型](../characters/C049/) · [DVD 封绘](portraits.md#动画-dvd-封绘) · [包装线索](../characters/C049/) · 待截图|[DA04 持面具与腰结](episode-images.md#苍猿持面具与景麒兽形)，缺下身与足部<br>优先查第 6 集夜谈与第 1、3、4 集|少年39a着彩、39b背面及表情<br>待补首张可辨认正片图|
 |[**班渠**](stills.md#班渠)<br>待截图|兽形<br>优先查第 2、27、33 集|页码待核<br>待补首张可辨认正片图|
 |[**芥瑚**](stills.md#芥瑚)<br>[第 2 集配图](../characters/C051/)，待截图|兽形与面部<br>[第2集展开翼和前臂](episode-images.md#渡海与雁国同行)，仍缺翼端与足部|40 · [出版兽形](portraits.md#三幅出版插画)<br>待补首张可辨认正片图|

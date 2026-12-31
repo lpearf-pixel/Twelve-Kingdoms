@@ -85,7 +85,7 @@
 |配图|原编号与可辨细节|
 |---|---|
 |[![第 4 集](https://images.prod.hjholdings.tv/d3urerHm/uploads/migration/a62f4b6e-df77-479c-b8e3-4d7ed1df74b6.jpg?h=447&q=80&w=331)](https://www.hulu.jp/the-twelve-kingdoms/assets?ht=episode&so=ena)|[中岛阳子](../characters/C001/) · UN04-C001 · 散发盖过肩头，宽腰带上缘比下缘深，粉红上衣在腰带下展开。剑格靠画左，双手相叠。下摆和鞋出画，与灰紫束发行旅装分查。|
-|[![第 5 集](https://images.prod.hjholdings.tv/d3urerHm/uploads/migration/06c27c4a-bdb5-4c12-bb13-abeb82f81ca2.jpg?h=447&q=80&w=331)](https://www.hulu.jp/the-twelve-kingdoms/assets?ht=episode&so=ena)|[塙麟](../characters/C048/) · UN05-C048 · 画右耳廓露出，扇形坠饰下缘分瓣。画左垂饰仅露窄面，其余被发丝遮住，不能据此认定两耳款式不同。白色领缘在颈下相交，肩下及鞋出画。|
+|[![第 5 集](https://images.prod.hjholdings.tv/d3urerHm/uploads/migration/06c27c4a-bdb5-4c12-bb13-abeb82f81ca2.jpg?h=447&q=80&w=331)](https://www.hulu.jp/the-twelve-kingdoms/assets?ht=episode&so=ena)|[塙麟](../characters/C048/) · UN05-C048 · 画右耳廓露出，扇形坠饰下缘分瓣。画左垂饰仅露窄面，其余被发丝遮住，不能据此认定两耳款式不同。白色领缘在颈下相交，肩下及鞋出画。两眉内端靠拢，上眼睑压住虹膜上缘，双唇微分。画右额角的细发束斜向耳后，画左发片盖住部分耳廓。|
 |[![第 18 集](https://images.prod.hjholdings.tv/d3urerHm/uploads/migration/dc4cc2a9-3d1e-42d8-b0da-8b423f5e58b7.jpg?h=447&q=80&w=331)](https://www.hulu.jp/the-twelve-kingdoms/assets?ht=episode&so=ena)|[泰麒](../characters/C021/) · UN18-C021 · 右向回首，发梢压住背部圆纹的右上缘，圆纹内下方的短瓣仍可辨。两袖向外张开，画右指尖入画。腰下与鞋出画，仅核蓬山幼年。|
 |[![第 25 集](https://images.prod.hjholdings.tv/d3urerHm/uploads/migration/dd7fec11-b2b9-425b-a772-3d56bb1e57c2.jpg?h=447&q=80&w=331)](https://www.hulu.jp/the-twelve-kingdoms/assets?ht=episode&so=ena)|[中岛阳子](../characters/C001/) · UN25-C001 · 高冠前方有下垂细饰，红腰带下的白袖口贴近膝部。坐姿未见鞋，与初敕站姿分开。<br><br>[景麒](../characters/C002/) · UN25-C002 · 兽形近侧眼旁垂下数绺浅鬃，胸毛下端分尖。前腿延伸到画面底边，蹄在这幅配图中出画，后躯被右边缘裁切。|
 
