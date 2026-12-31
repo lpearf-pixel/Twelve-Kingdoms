@@ -7,7 +7,7 @@
   ],
   "group": "庆国及庆国相关人物",
   "role": "庆国篇，配音署名凱之",
-  "focus": "头部轮廓、衣领与群像站位",
+  "focus": "头部轮廓、衣领与群像站位，第34集先查桓魋与祥琼谈话末段，身份待核",
   "variants": [],
   "frames": [],
   "colors": [],
@@ -25,6 +25,12 @@
   "missing": "首张可辨认正片图",
   "production_ready": false,
   "knowledge_notes": [
+    {
+      "source": "TV 第34集 · 非官方台词整理，待对原片",
+      "url": "https://blindsummerfish.bufsiz.jp/12kokki34.html",
+      "kind": "TV 台词定位（待核）",
+      "notes": "桓魋与祥琼谈到和州局势后，转录把向祥琼打招呼的人标成凯之。祥琼追问身份，桓魋只说是同伴。下一场转到虎啸旅店。仅用作查片顺序，未核原声与画面，不能据此指认第36集群像或推定祥琼已知其职务。"
+    },
     {
       "source": "第 33、34、36、37、38 集配音表",
       "url": "https://www.mau2.com/anime/juunikokuki/casts?page=3",

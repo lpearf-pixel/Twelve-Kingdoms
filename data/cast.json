@@ -3827,6 +3827,7 @@
     "RWH142-C093": "右下侧脸旁可见波状长发，能否确认是氾麟？发丝和灰色纹饰交叠。"
   },
   "tv_dialogue_sources": {
+    "cue34": ["TV 第34集 · 非官方台词整理，待对原片", "https://blindsummerfish.bufsiz.jp/12kokki34.html"],
     "sub12": ["TV 第12集 · 英文字幕转录，待对日语原声", "https://subtitlecat.com/subs/1691/The%20Twelve%20Kingdoms%20-%2012.html"]
   },
   "tv_sources": {
@@ -3988,6 +3989,7 @@
     ]
   },
   "knowledge_notes": [
+    ["凯之", "cue34", "TV 台词定位（待核）", "桓魋与祥琼谈到和州局势后，转录把向祥琼打招呼的人标成凯之。祥琼追问身份，桓魋只说是同伴。下一场转到虎啸旅店。仅用作查片顺序，未核原声与画面，不能据此指认第36集群像或推定祥琼已知其职务。"],
     [
       "勇前",
       "enNames89",
