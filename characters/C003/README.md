@@ -52,13 +52,13 @@
 
 **出版目录** · [姬路展《风之万里》小说插画目录第3页](https://yamadakawaraban.ninja-web.net/event2025_12himeji_Episode_Novel_TwelveKingdoms_Illustration.pdf#page=3)　《风之万里》展目90（旧版下卷27页／画集54页）。旧版对《久远之庭》，新潮对《青阳之曲》。仅列名，未核画面。
 
+**展目索引** · [姬路展目 40、41](https://yamadakawaraban.ninja-web.net/event2025_12himeji_Episode_Novel_TwelveKingdoms_Illustration.pdf#page=2)　《月之影 影之海》下卷七章玄英宫，阳子、乐俊、尚隆、六太。新潮197页（青阳之曲49），旧版188–189页（久远之庭30–31）。仅核列名，形态、衣饰、角度和足部待核。
+
 **出版目录** · [《月之影》姬路展目38 · 仅目录](https://yamadakawaraban.ninja-web.net/event2025_12himeji_Episode_Novel_TwelveKingdoms_Illustration.pdf#page=2)　新潮下卷第六章115页，《青阳之曲》48页。目录列阳子与乐俊在乌号。BOOK2R 上半图有屋檐和窗格，缺少明确地标，出版社未标页码。仅作候选，勿据此认定地点。
 
 **出版目录** · [姬路展目 · 书简 130–131](https://yamadakawaraban.ninja-web.net/event2025_12himeji_Episode_Novel_TwelveKingdoms_Illustration.pdf#page=3)　《书简》新潮第137页、白心第149页（未验图）。展目130、131均列「楽俊・鳥」。未说明乐俊为鼠形或人形，不能由鸟在列推断送信方向。
 
-## 当时所知与行动
-
-**展目索引** · [姬路展目 40、41](https://yamadakawaraban.ninja-web.net/event2025_12himeji_Episode_Novel_TwelveKingdoms_Illustration.pdf#page=2)　《月之影 影之海》下卷七章玄英宫，阳子、乐俊、尚隆、六太。新潮197页（青阳之曲49），旧版188–189页（久远之庭30–31）。仅核列名，形态、衣饰、角度和足部待核。
+## 检索名与读音
 
 **出版方名单 · 检索名与读音** · [新潮社 · 十二国记30周年角色投票名单](https://www.shinchosha.co.jp/12kokuki/campaign/character30th_result.html)　乐俊 · らくしゅん。仅供检索，服装时期另核。
 

@@ -169,6 +169,17 @@ for key, ep, cid, view, phase, digest, part, x, y, rgb, feet, body, supplement i
             supplemental_view=(supplement == '1'))
 assert seen == set(external)
 table = []
+# These labels identify research evidence, not information known by the character.
+note_groups = {
+    '配音与辨认线索': ('TV 台词定位（待核）', 'TV 配音定位', 'TV 配音署名', 'TV 配音待核',
+                   'TV 身份待核', 'TV 第44集 · 身份待核'),
+    '出版目录线索': ('出版目录', '展目索引', '目录列名'),
+    '检索名与读音': ('出版方名单 · 检索名与读音', '别名索引', '第三方读音'),
+    '二手文献线索': ('小说人名索引（待核）', '小说二手梗概（待核）', '二手索引 · 待核',
+                 '论文转引', '论文概述', '出版书评'),
+}
+note_headings = {kind: title for title, kinds in note_groups.items() for kind in kinds}
+
 for name, group, alt, role, focus, episodes, *_ in people:
     cid = ids[name]
     folder = out / cid
@@ -266,10 +277,7 @@ for name, group, alt, role, focus, episodes, *_ in people:
     # Keep credit and catalogue evidence separate from in-story knowledge.
     sections = {}
     for item in knowledge:
-        heading = {'TV 台词定位（待核）': '配音与辨认线索', 'TV 配音定位': '配音与辨认线索', '出版目录': '出版目录线索',
-                   '小说人名索引（待核）': '二手文献线索', '小说二手梗概（待核）': '二手文献线索',
-                   '论文转引': '二手文献线索', '论文概述': '二手文献线索'}.get(
-            item['kind'], '当时所知与行动')
+        heading = note_headings.get(item['kind'], '当时所知与行动')
         sections.setdefault(heading, []).append(item)
     for heading, items in sections.items():
         md.append('## ' + heading)

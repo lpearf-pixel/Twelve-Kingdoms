@@ -26,9 +26,11 @@
 
 - [利广](../C020/) → [尚隆](../C030/)　展目同列（利広、風漢） · 《归山》两版插图检索，无法据此判断双方是否知道对方身份。　[姬路展目 135、136](https://yamadakawaraban.ninja-web.net/event2025_12himeji_Episode_Novel_TwelveKingdoms_Illustration.pdf#page=3)
 
-## 当时所知与行动
+## 检索名与读音
 
 **出版方名单 · 检索名与读音** · [新潮社 · 十二国记30周年角色投票名单](https://www.shinchosha.co.jp/12kokuki/campaign/character30th_result.html)　利広 りこう、卓朗君 たくろうくん。仅据名单同项收录。
+
+## 出版目录线索
 
 **展目索引** · [姬路展目 135、136](https://yamadakawaraban.ninja-web.net/event2025_12himeji_Episode_Novel_TwelveKingdoms_Illustration.pdf#page=3)　《华胥之幽梦·归山》利広与風漢。新潮扉绘299页（青阳之曲84），旧版插画327页（久远之庭81）。仅核列名，形态、衣饰、角度和足部待核。
 

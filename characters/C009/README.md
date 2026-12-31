@@ -40,7 +40,7 @@
 
 **出版目录** · [姬路展《风之万里》小说插画目录第3页](https://yamadakawaraban.ninja-web.net/event2025_12himeji_Episode_Novel_TwelveKingdoms_Illustration.pdf#page=3)　《风之万里》展目92（旧版下卷123页／画集55页）、93（新潮下卷131页／画集67页）。旧版对《久远之庭》，新潮对《青阳之曲》。仅列名，未核画面。
 
-## 当时所知与行动
+## 检索名与读音
 
 **出版方名单 · 检索名与读音** · [新潮社 · 十二国记30周年角色投票名单](https://www.shinchosha.co.jp/12kokuki/campaign/character30th_result.html)　桓魋 かんたい 青辛 せいしん。仅据名单同项收录，假名去空格。
 

@@ -242,10 +242,6 @@
 
 **TV 改编 · 墓前听述** · [TV《东之海神 西之沧海》· 发行方简介](https://www.nbcuni.co.jp/rondorobe/anime/blu-ray/12kokuki/)　发行方简介记载阳子一行去见延王时来到元斡由墓前。尚隆此时开始讲述即位约二十年后的往事。这个年数限定的是回忆中的事件，不能用来推算阳子到访时的在位年数。
 
-**出版方名单 · 检索名与读音** · [新潮社 · 十二国记30周年角色投票名单](https://www.shinchosha.co.jp/12kokuki/campaign/character30th_result.html)　中嶋陽子 なかじまようこ 景王 けいおう。仅据名单同项收录，假名去空格。
-
-**展目索引** · [姬路展目 40、41](https://yamadakawaraban.ninja-web.net/event2025_12himeji_Episode_Novel_TwelveKingdoms_Illustration.pdf#page=2)　《月之影 影之海》下卷七章玄英宫，阳子、乐俊、尚隆、六太。新潮197页（青阳之曲49），旧版188–189页（久远之庭30–31）。仅核列名，形态、衣饰、角度和足部待核。
-
 **小说正文** · [尖端《风之万里 黎明之空》下卷第十章第1节 · 城邦内文试阅（P20 标记前）](https://www.cite.com.tw/book?id=55752)　听到远甫答复后，阳子说自己没有同意这种征收。她先指认升纮，被追问时改用推测口吻。
 
 **小说正文** · [尖端《风之万里 黎明之空》下卷第十章第1节 · 城邦内文试阅 P20](https://www.cite.com.tw/book?id=55752)　关门后委托班渠回宫传话。阳子随后低头看衣上血迹，不能由兰玉先前的提醒推定她已换上干净衣物。她记起孩子提到铃，尚不清楚两人的关系。
@@ -258,6 +254,8 @@
 
 **出版目录** · [姬路展《风之万里》小说插画目录第3页](https://yamadakawaraban.ninja-web.net/event2025_12himeji_Episode_Novel_TwelveKingdoms_Illustration.pdf#page=3)　《风之万里》展目86（新潮上卷203页／画集63页）、91（新潮下卷61页／画集66页）、95（新潮下卷181页／画集68页）、98（旧版下卷289页／画集58页）、99（旧版下卷339页／画集59页）、100（新潮下卷361页／画集70页）。旧版对《久远之庭》，新潮对《青阳之曲》。仅列名，未核画面。
 
+**展目索引** · [姬路展目 40、41](https://yamadakawaraban.ninja-web.net/event2025_12himeji_Episode_Novel_TwelveKingdoms_Illustration.pdf#page=2)　《月之影 影之海》下卷七章玄英宫，阳子、乐俊、尚隆、六太。新潮197页（青阳之曲49），旧版188–189页（久远之庭30–31）。仅核列名，形态、衣饰、角度和足部待核。
+
 **出版目录** · [《月之影》姬路展目27 · 仅目录](https://yamadakawaraban.ninja-web.net/event2025_12himeji_Episode_Novel_TwelveKingdoms_Illustration.pdf#page=1)　白心版上卷第一章60–61页，《久远之庭》18–19页。目录列阳子、芥瑚、骠骑。与新潮上卷67页的骠骑局部分查，不能由此认定芥瑚也在新版该图中。未见原页，角度与足部待核。
 
 **出版目录** · [《月之影》姬路展目31 · 仅目录](https://yamadakawaraban.ninja-web.net/event2025_12himeji_Episode_Novel_TwelveKingdoms_Illustration.pdf#page=1)　白心版上卷第三章169页，《久远之庭》22页。阳子与达姐走在街道上。查两人衣摆与步姿，不套用 TV 第3集门前装束。未见原页，角度与足部待核。
@@ -265,6 +263,10 @@
 **出版目录** · [《月之影》姬路展目32–33 · 仅目录](https://yamadakawaraban.ninja-web.net/event2025_12himeji_Episode_Novel_TwelveKingdoms_Illustration.pdf#page=1)　第四章阳子与塙麟对峙。新潮上卷257页对应《青阳之曲》45页，白心上卷249页对应《久远之庭》23页。仅白心版条目另列鹦鹉、黑犬，新潮版是否画出两者待核。未见原页，角度与足部待核。
 
 **出版目录** · [《月之影》姬路展目38 · 仅目录](https://yamadakawaraban.ninja-web.net/event2025_12himeji_Episode_Novel_TwelveKingdoms_Illustration.pdf#page=2)　新潮下卷第六章115页，《青阳之曲》48页。目录列阳子与乐俊在乌号。BOOK2R 上半图有屋檐和窗格，缺少明确地标，出版社未标页码。仅作候选，勿据此认定地点。
+
+## 检索名与读音
+
+**出版方名单 · 检索名与读音** · [新潮社 · 十二国记30周年角色投票名单](https://www.shinchosha.co.jp/12kokuki/campaign/character30th_result.html)　中嶋陽子 なかじまようこ 景王 けいおう。仅据名单同项收录，假名去空格。
 
 ## 镜头色样
 

@@ -14,7 +14,7 @@
 
 人物关系待核，空表不代表没有交集。
 
-## 当时所知与行动
+## 检索名与读音
 
 **出版方名单 · 检索名与读音** · [新潮社 · 十二国记30周年角色投票名单](https://www.shinchosha.co.jp/12kokuki/campaign/character30th_result.html)　氾麟 はんりん 梨雪 りせつ。仅据名单同项收录，假名去空格。
 

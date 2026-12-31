@@ -94,17 +94,19 @@
 
 **小说正文** · [新潮文库《东之海神 西之沧海》序章第15页](https://www.shinchosha.co.jp/images_v2/book/browsing/124055/124055_2422.jpg)　父亲消失后，他握拳望着离去的方向，决定不回家。他明白家人难以养活所有孩子，靠手边草根和露水维持，到第三天已无力移动。睡前只听见兽拨草的声音，未见其形。
 
-**展目索引** · [姬路展目 40、41](https://yamadakawaraban.ninja-web.net/event2025_12himeji_Episode_Novel_TwelveKingdoms_Illustration.pdf#page=2)　《月之影 影之海》下卷七章玄英宫，阳子、乐俊、尚隆、六太。新潮197页（青阳之曲49），旧版188–189页（久远之庭30–31）。仅核列名，形态、衣饰、角度和足部待核。
-
 **出版简介** · [东之海神 西之沧海](https://www.shinchosha.co.jp/12kokuki/series/4.html)　初见尚隆时便认定他是王。这个判断属于六太，不能倒推四岁被弃时已知将遇到谁。
-
-**出版方名单 · 检索名与读音** · [新潮社 · 十二国记30周年角色投票名单](https://www.shinchosha.co.jp/12kokuki/campaign/character30th_result.html)　新潮社列延麒、六太（ろくた）。合并检索用「延麒ろくた」，单查「ろくた」仍指天犬 C052。
 
 ## 出版目录线索
 
 **出版目录** · [姬路小说展目 64、65](https://yamadakawaraban.ninja-web.net/event2025_12himeji_Episode_Novel_TwelveKingdoms_Illustration.pdf#page=2)　《东之海神 西之沧海》第一章。新潮文库51页（画集02第56页）和白心版43页（画集01第44页）均列尚隆、帷湍、朱衡、成笙、六太。未见内页，构图、服装与站位分别待核，不能用来判定第41集的时间层。
 
 **出版目录** · [姬路展《风之万里》小说插画目录第2页](https://yamadakawaraban.ninja-web.net/event2025_12himeji_Episode_Novel_TwelveKingdoms_Illustration.pdf#page=2)　《风之万里》展目81（旧版上卷49页／画集49页）、80（新潮上卷53页／画集61页）。旧版对《久远之庭》，新潮对《青阳之曲》。仅列名，未核画面。
+
+**展目索引** · [姬路展目 40、41](https://yamadakawaraban.ninja-web.net/event2025_12himeji_Episode_Novel_TwelveKingdoms_Illustration.pdf#page=2)　《月之影 影之海》下卷七章玄英宫，阳子、乐俊、尚隆、六太。新潮197页（青阳之曲49），旧版188–189页（久远之庭30–31）。仅核列名，形态、衣饰、角度和足部待核。
+
+## 检索名与读音
+
+**出版方名单 · 检索名与读音** · [新潮社 · 十二国记30周年角色投票名单](https://www.shinchosha.co.jp/12kokuki/campaign/character30th_result.html)　新潮社列延麒、六太（ろくた）。合并检索用「延麒ろくた」，单查「ろくた」仍指天犬 C052。
 
 ## 镜头色样
 

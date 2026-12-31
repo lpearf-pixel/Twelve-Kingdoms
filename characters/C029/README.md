@@ -24,11 +24,13 @@
 
 **小说正文** · [尖端《华胥之幽梦》〈冬荣〉开篇 · 庭院至云海石阶（城邦试读，无印页）](https://www.cite.com.tw/book?id=61837)　与岩赵同属庭院中穿皮甲、牵骑兽的一行。此处不指定坐骑姓名，也不以此认定卷封服色。
 
-**出版方名单 · 检索名与读音** · [新潮社 · 十二国记30周年角色投票名单](https://www.shinchosha.co.jp/12kokuki/campaign/character30th_result.html)　阿选 · あせん。仅供检索，服装时期另核。
-
 ## 出版目录线索
 
 **出版目录** · [姬路展目 185 · 《白银之墟》插画目录](https://yamadakawaraban.ninja-web.net/event2025_12himeji_Episode_Novel_TwelveKingdoms_Illustration.pdf#page=4)　卷四221页，《青阳之曲》107页。展目列阿选、乌衡。未见内页，不据列名判断站位、服色或知情范围。
+
+## 检索名与读音
+
+**出版方名单 · 检索名与读音** · [新潮社 · 十二国记30周年角色投票名单](https://www.shinchosha.co.jp/12kokuki/campaign/character30th_result.html)　阿选 · あせん。仅供检索，服装时期另核。
 
 ## 出版图与辅助线索 · 外链可能失效
 

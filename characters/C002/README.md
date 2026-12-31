@@ -84,8 +84,6 @@
 
 **同行范围** · [TV 第33集 · Hulu 日本分集简介](https://www.hulu.jp/watch/60740282)　简介确认随阳子赴明郭，未说明他此时是否听到铃所闻的传言。
 
-**出版方名单 · 检索名与读音** · [新潮社 · 十二国记30周年角色投票名单](https://www.shinchosha.co.jp/12kokuki/campaign/character30th_result.html)　景麒 けいき。仅据名单同项收录，假名去空格。
-
 **小说正文** · [尖端《风之万里 黎明之空》下卷第十章第1节 · 城邦内文试阅 P20](https://www.cite.com.tw/book?id=55752)　阳子要班渠转告景麒。这里只能确定传话对象，不能把阳子发出指示的时刻当作景麒得知消息的时刻。
 
 **小说正文** · [尖端《月之影 影之海》上卷 · 屋顶至防波堤（城邦试读，无印页）](https://www.cite.com.tw/book?id=44315)　屋顶先从芥瑚手中接剑，交给阳子。阳子掷剑后由骠骑取回。在港边回答阳子询问才自报姓名，随后解释冗祐懂剑术。
@@ -93,6 +91,10 @@
 ## 出版目录线索
 
 **出版目录** · [姬路展《风之万里》小说插画目录第3页](https://yamadakawaraban.ninja-web.net/event2025_12himeji_Episode_Novel_TwelveKingdoms_Illustration.pdf#page=3)　《风之万里》展目91（新潮下卷61页／画集66页）、99（旧版下卷339页／画集59页）、100（新潮下卷361页／画集70页）。旧版对《久远之庭》，新潮对《青阳之曲》。仅列名，未核画面。
+
+## 检索名与读音
+
+**出版方名单 · 检索名与读音** · [新潮社 · 十二国记30周年角色投票名单](https://www.shinchosha.co.jp/12kokuki/campaign/character30th_result.html)　景麒 けいき。仅据名单同项收录，假名去空格。
 
 ## 镜头色样
 

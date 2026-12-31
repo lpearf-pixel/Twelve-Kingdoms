@@ -28,9 +28,11 @@
 
 - [供麒](../C018/) → [珠晶](../C017/)　恭国麒麟与供王 · 选定之后　[待逐章复核 · 项目工作表](https://raw.githubusercontent.com/lpearf-pixel/Twelve-Kingdoms/main/data/characters.csv)
 
-## 当时所知与行动
+## 检索名与读音
 
 **出版方名单 · 检索名与读音** · [新潮社 · 十二国记30周年角色投票名单](https://www.shinchosha.co.jp/12kokuki/campaign/character30th_result.html)　供麒 きょうき。仅据名单同项收录，假名去空格。
+
+## 当时所知与行动
 
 **小说正文** · [尖端《图南之翼》序章试读末段 · 乾城客舍（城邦试读）](https://www.cite.com.tw/book?id=59835)　珠晶向顽丘解释升山缘由时提到供麒在蓬山。客舍段没有描写供麒出场，初遇时的形态和衣饰仍待核。
 

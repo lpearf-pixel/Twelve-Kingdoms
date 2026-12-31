@@ -18,9 +18,11 @@
 
 **出版目录** · [姬路展目 162 · 《白银之墟》插画目录](https://yamadakawaraban.ninja-web.net/event2025_12himeji_Episode_Novel_TwelveKingdoms_Illustration.pdf#page=4)　卷一39页，《青阳之曲》90页。展目列园糸、栗、泰麒。未见内页，不据列名判断站位、服色或知情范围。
 
-## 当时所知与行动
+## 检索名与读音
 
 **别名索引** · [《白银之墟》人名索引 · 二手资料](https://12db.main.jp/db/haku_name)　栗，读音 りつ。只作检索。
+
+## 当时所知与行动
 
 **小说正文** · [新潮文库卷一第一章第12页](https://www.shinchosha.co.jp/images_v2/book/browsing/124062/124062_50269.jpg)　正文写女子牵着约三岁的孩子上坡，同行者配合孩子的步幅。女子随后抬头。此页未写姓名，人物对照另据书评和人名索引，不能认定第39页画的就是此刻。
 

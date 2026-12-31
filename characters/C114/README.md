@@ -18,7 +18,7 @@
 
 **出版目录** · [姬路展目154 · 仅目录](https://yamadakawaraban.ninja-web.net/event2025_12himeji_Episode_Novel_TwelveKingdoms_Illustration.pdf#page=4)　展目154列氾王与氾麟。《黄昏之岸》白心版下卷第五章93页，《久远之庭》71页。未见原页，位置、角度及是否裁脚待核。新潮343页的展目155仅列氾麟，不能据此认定氾王入画。
 
-## 当时所知与行动
+## 检索名与读音
 
 **出版方名单 · 检索名与读音** · [新潮社 · 十二国记30周年角色投票名单](https://www.shinchosha.co.jp/12kokuki/campaign/character30th_result.html)　氾王 · はんおう、呉藍滌、吴蓝涤、ごらんじょう、泛王。仅供检索，服装时期另核。
 

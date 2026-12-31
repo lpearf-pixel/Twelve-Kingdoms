@@ -20,7 +20,7 @@
 
 **TV 配音定位** · [第 26 集配音表](https://www.mau2.com/anime/juunikokuki/ep/26)　竹口安芸子。不能据同集署名判断她与月溪同框。
 
-## 当时所知与行动
+## 二手文献线索
 
 **二手索引 · 待核** · [十二国記史書編纂室 · 沍姆（第三方索引）](https://hensan.sakura.ne.jp/db/database/12kokuki/data/jinbutsu/gobo.htm)　《风之万里》上卷按 White Heart／新潮页码查姓名（30／35）、年貌（85／92）和村民欲处刑时向月溪报信（141／150）。报信方向待核，不据此判断最初知情时间。
 

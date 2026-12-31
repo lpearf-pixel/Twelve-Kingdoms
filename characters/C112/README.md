@@ -18,7 +18,7 @@
 
 **出版目录** · [姬路展目 185 · 《白银之墟》插画目录](https://yamadakawaraban.ninja-web.net/event2025_12himeji_Episode_Novel_TwelveKingdoms_Illustration.pdf#page=4)　卷四221页，《青阳之曲》107页。展目列阿选、乌衡。未见内页，不据列名判断站位、服色或知情范围。
 
-## 当时所知与行动
+## 检索名与读音
 
 **别名索引** · [《白银之墟》人名索引 · 二手资料](https://12db.main.jp/db/haku_name)　烏衡，读音 うこう。只作检索。
 

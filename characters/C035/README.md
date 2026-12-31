@@ -40,6 +40,8 @@
 
 **TV 第42集** · [TV 第42集 · Filmarks 分集简介（二手）](https://filmarks.com/animes/324/486)　更夜视给自己安身之处的斡由为恩人。此处只说明受恩经历，不能推定他赞成斡由的全部主张。
 
+## 检索名与读音
+
 **出版方名单 · 检索名与读音** · [新潮社 · 十二国记30周年角色投票名单](https://www.shinchosha.co.jp/12kokuki/campaign/character30th_result.html)　更夜 · こうや、ばくこうや、けんろうしんくん。仅供检索，服装时期另核。
 
 ## 镜头色样

@@ -26,9 +26,11 @@
 
 - [月溪](../C041/) → [仲鞑](../C042/)　起兵讨伐并杀死峯王 · 《乘月》回述芳国政变。事后月溪拒绝推举　[华胥之幽梦](https://www.shinchosha.co.jp/12kokuki/series/8.html)
 
-## 当时所知与行动
+## 二手文献线索
 
 **二手索引 · 待核** · [十二国記史書編纂室 · 祥瓊（第三方索引）](https://hensan.sakura.ne.jp/db/database/12kokuki/data/jinbutsu/syohkei.htm)　祥瓊条将双亲姓名指向《风之万里》上卷 White Heart 第 17 页、新潮第 21 页。待核正文。
+
+## 检索名与读音
 
 **出版方名单 · 检索名与读音** · [新潮社 · 十二国记30周年角色投票名单](https://www.shinchosha.co.jp/12kokuki/campaign/character30th_result.html)　仲韃 ちゅうたつ。仅据名单同项收录，假名去空格。
 

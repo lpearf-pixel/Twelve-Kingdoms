@@ -18,7 +18,7 @@
 
 **出版目录** · [姬路展目184 · 仅目录](https://yamadakawaraban.ninja-web.net/event2025_12himeji_Episode_Novel_TwelveKingdoms_Illustration.pdf#page=4)　展目184列霜元、李斋、骁宗。《白银之墟》卷四第二十章135页，《青阳之曲》106页。原页未见，位置和形态待核。
 
-## 当时所知与行动
+## 检索名与读音
 
 **第三方读音** · [十二国記データベース · 霜元读音](https://12db.main.jp/db/haku_name)　そうげん，仅供检索。
 

@@ -64,8 +64,6 @@
 
 **小说正文** · [尖端《华胥之幽梦》〈冬荣〉开篇 · 庭院至云海石阶（城邦试读，无印页）](https://www.cite.com.tw/book?id=61837)　庭院中站在众人后方，微笑，灰白发、红玉色眼睛。到窗边给泰麒披衣，下阶前拉整衣摆。
 
-**出版方名单 · 检索名与读音** · [新潮社 · 十二国记30周年角色投票名单](https://www.shinchosha.co.jp/12kokuki/campaign/character30th_result.html)　骁宗 · ぎょうそう、泰王、たいおう。仅供检索，服装时期另核。
-
 ## 出版目录线索
 
 **出版目录** · [姬路展目164 · 仅目录](https://yamadakawaraban.ninja-web.net/event2025_12himeji_Episode_Novel_TwelveKingdoms_Illustration.pdf#page=4)　展目164列英章与骁宗。《白银之墟》新潮卷一第三章159页，《青阳之曲》92页。未见原页，位置、角度及是否裁脚待核。
@@ -75,6 +73,10 @@
 **出版目录** · [姬路展目184 · 仅目录](https://yamadakawaraban.ninja-web.net/event2025_12himeji_Episode_Novel_TwelveKingdoms_Illustration.pdf#page=4)　展目184列霜元、李斋、骁宗。《白银之墟》卷四第二十章135页，《青阳之曲》106页。原页未见，位置和形态待核。
 
 **出版目录** · [姬路展目 · 冬荣 125–127](https://yamadakawaraban.ninja-web.net/event2025_12himeji_Episode_Novel_TwelveKingdoms_Illustration.pdf#page=3)　《冬荣》新潮第9页、白心第17页（未验图）。展目125、126均列骁宗与泰麒。白心第55页（127）列的是廉王、廉麟和泰麒，不能据此给骁宗补图。
+
+## 检索名与读音
+
+**出版方名单 · 检索名与读音** · [新潮社 · 十二国记30周年角色投票名单](https://www.shinchosha.co.jp/12kokuki/campaign/character30th_result.html)　骁宗 · ぎょうそう、泰王、たいおう。仅供检索，服装时期另核。
 
 ## 镜头色样
 

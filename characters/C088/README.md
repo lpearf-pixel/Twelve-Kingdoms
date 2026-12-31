@@ -14,8 +14,6 @@
 
 **TV 配音定位** · [第 30 集配音表](https://www.mau2.com/anime/juunikokuki/casts?page=3)　労蕃生 · 斉藤次郎。第35集仅署労且声优相同，待称呼或连续场景确认，暂不合并。
 
-## 当时所知与行动
-
 **TV 身份待核** · [TV 第35集 · Hulu 日本分集简介](https://www.hulu.jp/the-twelve-kingdoms/assets?ht=episode&so=ena)　第35集简介称阳子为追查里家遇袭，前往曾为远甫访客牵线的「労」家。未写全名，也未说明阳子是否见到本人。仅作比对线索，不增加出场集。
 
 候选集号　30

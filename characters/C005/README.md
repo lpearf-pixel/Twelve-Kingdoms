@@ -86,19 +86,23 @@
 
 **出版简介 · 芳国** · [新潮社 · 祥瓊介绍](https://www.shinchosha.co.jp/12kokuki/series/5.html)　芳王之女在叛乱中失去双亲，之后被除去仙籍。简介没有写出双亲姓名。
 
-**二手索引 · 待核** · [十二国記史書編纂室 · 祥瓊（第三方索引）](https://hensan.sakura.ne.jp/db/database/12kokuki/data/jinbutsu/syohkei.htm)　《风之万里》上卷按 White Heart／新潮页码分查入住里家（31／36）和身份暴露（36／40）。不能反推入住时众人已知情。
-
 **听闻** · [TV 第34集 · Apple TV 日本分集简介](https://tv.apple.com/jp/episode/%E9%A2%A8%E3%81%AE%E4%B8%87%E9%87%8C-%E9%BB%8E%E6%98%8E%E3%81%AE%E7%A9%BA--%E5%8D%81%E4%B8%80%E7%AB%A0/umc.cmc.2svm7ozvnx2oocdwyilos4esd?showId=umc.cmc.2dietkwrdddpedk32ar757bd5)　获救后在府邸听桓魋谈到和州的两人。简介未列出两人的姓名，不能把铃听到的内容一并算作祥琼已知。
 
 **TV 第35集 · 运送冬器** · [TV 第35集 · Hulu 日本分集简介](https://www.hulu.jp/the-twelve-kingdoms/assets?ht=episode&so=ena)　加入桓魋一行后，祥琼受托运送冬器以筹集军资。简介没有点名委托人，也没有说明她是否知道铃的任务。
 
-**出版方名单 · 检索名与读音** · [新潮社 · 十二国记30周年角色投票名单](https://www.shinchosha.co.jp/12kokuki/campaign/character30th_result.html)　祥瓊 しょうけい 孫昭 孙昭 そんしょう。仅据名单同项收录，假名去空格。
+## 二手文献线索
+
+**二手索引 · 待核** · [十二国記史書編纂室 · 祥瓊（第三方索引）](https://hensan.sakura.ne.jp/db/database/12kokuki/data/jinbutsu/syohkei.htm)　《风之万里》上卷按 White Heart／新潮页码分查入住里家（31／36）和身份暴露（36／40）。不能反推入住时众人已知情。
 
 ## 出版目录线索
 
 **出版目录** · [姬路展《风之万里》小说插画目录第2页](https://yamadakawaraban.ninja-web.net/event2025_12himeji_Episode_Novel_TwelveKingdoms_Illustration.pdf#page=2)　《风之万里》展目84（旧版上卷129页／画集51页）。旧版对《久远之庭》，新潮对《青阳之曲》。仅列名，未核画面。
 
 **出版目录** · [姬路展《风之万里》小说插画目录第3页](https://yamadakawaraban.ninja-web.net/event2025_12himeji_Episode_Novel_TwelveKingdoms_Illustration.pdf#page=3)　《风之万里》展目87（新潮上卷255页／画集64页）、90（旧版下卷27页／画集54页）、92（旧版下卷123页／画集55页）、93（新潮下卷131页／画集67页）、98（旧版下卷289页／画集58页）。旧版对《久远之庭》，新潮对《青阳之曲》。仅列名，未核画面。
+
+## 检索名与读音
+
+**出版方名单 · 检索名与读音** · [新潮社 · 十二国记30周年角色投票名单](https://www.shinchosha.co.jp/12kokuki/campaign/character30th_result.html)　祥瓊 しょうけい 孫昭 孙昭 そんしょう。仅据名单同项收录，假名去空格。
 
 ## 镜头色样
 

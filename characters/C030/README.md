@@ -82,19 +82,23 @@
 
 **出版目录** · [姬路展《风之万里》小说插画目录第2页](https://yamadakawaraban.ninja-web.net/event2025_12himeji_Episode_Novel_TwelveKingdoms_Illustration.pdf#page=2)　《风之万里》展目81（旧版上卷49页／画集49页）、80（新潮上卷53页／画集61页）。旧版对《久远之庭》，新潮对《青阳之曲》。仅列名，未核画面。
 
-## 当时所知与行动
-
-**别名索引** · [十二国記史書編纂室 · 尚隆（二手索引）](https://hensan.sakura.ne.jp/db/database/12kokuki/data/jinbutsu/syohryu.htm)　蓬莱名小松三郎尚隆（こまつさぶろうなおたか），字尚隆（しょうりゅう），偽字風漢（ふうかん）。《东之海神》蓬莱名旧版138、新潮150，偽字旧版264、新潮282，未核正文。
-
-**TV 配音署名** · [第 43 集配音表](https://www.mau2.com/anime/juunikokuki/casts?page=4)　尚隆（相沢正輝）与風漢の部下（風間勇刀）分别署名。后者指下属，无法据此判断谁已识破化名或定位出镜时间。
-
 **展目索引** · [姬路展目 135、136](https://yamadakawaraban.ninja-web.net/event2025_12himeji_Episode_Novel_TwelveKingdoms_Illustration.pdf#page=3)　《华胥之幽梦·归山》利広与風漢。新潮扉绘299页（青阳之曲84），旧版插画327页（久远之庭81）。仅核列名，形态、衣饰、角度和足部待核。
 
 **展目索引** · [姬路展目 40、41](https://yamadakawaraban.ninja-web.net/event2025_12himeji_Episode_Novel_TwelveKingdoms_Illustration.pdf#page=2)　《月之影 影之海》下卷七章玄英宫，阳子、乐俊、尚隆、六太。新潮197页（青阳之曲49），旧版188–189页（久远之庭30–31）。仅核列名，形态、衣饰、角度和足部待核。
 
-**出版简介** · [东之海神 西之沧海](https://www.shinchosha.co.jp/12kokuki/series/4.html)　出版社以小松尚隆列名。他原为濑户内水军小松家的继承人，战败后失去一切，遇见六太后获选为雁王。简介没有交代他何时理解六太的身份。
+## 检索名与读音
+
+**别名索引** · [十二国記史書編纂室 · 尚隆（二手索引）](https://hensan.sakura.ne.jp/db/database/12kokuki/data/jinbutsu/syohryu.htm)　蓬莱名小松三郎尚隆（こまつさぶろうなおたか），字尚隆（しょうりゅう），偽字風漢（ふうかん）。《东之海神》蓬莱名旧版138、新潮150，偽字旧版264、新潮282，未核正文。
 
 **出版方名单 · 检索名与读音** · [新潮社 · 十二国记30周年角色投票名单](https://www.shinchosha.co.jp/12kokuki/campaign/character30th_result.html)　尚隆 · 延王、えんおう。仅供检索，服装时期另核。
+
+## 配音与辨认线索
+
+**TV 配音署名** · [第 43 集配音表](https://www.mau2.com/anime/juunikokuki/casts?page=4)　尚隆（相沢正輝）与風漢の部下（風間勇刀）分别署名。后者指下属，无法据此判断谁已识破化名或定位出镜时间。
+
+## 当时所知与行动
+
+**出版简介** · [东之海神 西之沧海](https://www.shinchosha.co.jp/12kokuki/series/4.html)　出版社以小松尚隆列名。他原为濑户内水军小松家的继承人，战败后失去一切，遇见六太后获选为雁王。简介没有交代他何时理解六太的身份。
 
 ## 镜头色样
 

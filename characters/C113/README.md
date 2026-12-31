@@ -18,7 +18,7 @@
 
 **出版目录** · [姬路展目164 · 仅目录](https://yamadakawaraban.ninja-web.net/event2025_12himeji_Episode_Novel_TwelveKingdoms_Illustration.pdf#page=4)　展目164列英章与骁宗。《白银之墟》新潮卷一第三章159页，《青阳之曲》92页。未见原页，位置、角度及是否裁脚待核。
 
-## 当时所知与行动
+## 检索名与读音
 
 **出版方名单 · 检索名与读音** · [新潮社 · 十二国记30周年角色投票名单](https://www.shinchosha.co.jp/12kokuki/campaign/character30th_result.html)　英章 · えいしょう。仅供检索，服装时期另核。
 

@@ -32,9 +32,11 @@
 
 **小说正文** · [新潮文库《图南之翼》序章第14页](https://www.shinchosha.co.jp/images_v2/book/browsing/124059/124059_2449.jpg)　给少年零钱，卸下行李，轻拍骑兽腹侧和少年头顶，随后穿过有顶的小院进屋。
 
-**出版方名单 · 检索名与读音** · [新潮社 · 十二国记30周年角色投票名单](https://www.shinchosha.co.jp/12kokuki/campaign/character30th_result.html)　頑丘 がんきゅう。仅据名单同项收录，假名去空格。
-
 **小说正文** · [尖端《图南之翼》序章试读末段 · 乾城客舍（城邦试读）](https://www.cite.com.tw/book?id=59835)　珠晶递来翻面的短皮衣，顽丘看见银币后愣住。这里没有写他穿着这件皮衣。
+
+## 检索名与读音
+
+**出版方名单 · 检索名与读音** · [新潮社 · 十二国记30周年角色投票名单](https://www.shinchosha.co.jp/12kokuki/campaign/character30th_result.html)　頑丘 がんきゅう。仅据名单同项收录，假名去空格。
 
 ## 出版图与辅助线索 · 外链可能失效
 
