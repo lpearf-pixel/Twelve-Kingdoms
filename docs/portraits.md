@@ -455,13 +455,24 @@
 
 TV 第 40 集 04:14 · L4001 · 左起第二，身体斜向前，脸转向画面右侧，闭口平视。深灰短发向两侧分开，耳侧发梢外翘，灰绿交领露出白边，外袍蓝灰。桌沿遮腰，脚出画。 同图另见阳子 Y4001、朱衡 H4001、六太 R4002。[分集简介](https://www.myvideo.net.tw/details/amp/0/330245)仅佐证同行场景。四处取色只用于[乐俊](../characters/C003/)人形这一镜，鼠形毛色另列。
 
+## 月之影两版插画查页
+
+|展目|出版插画线索与核验范围|
+|---|---|
+|[27](https://yamadakawaraban.ninja-web.net/event2025_12himeji_Episode_Novel_TwelveKingdoms_Illustration.pdf#page=1)|白心版上卷第一章60–61页，《久远之庭》18–19页。目录列阳子、芥瑚、骠骑。与新潮上卷67页的骠骑局部分查，不能由此认定芥瑚也在新版该图中。未见原页，角度与足部待核。|
+|[31](https://yamadakawaraban.ninja-web.net/event2025_12himeji_Episode_Novel_TwelveKingdoms_Illustration.pdf#page=1)|白心版上卷第三章169页，《久远之庭》22页。阳子与达姐走在街道上。查两人衣摆与步姿，不套用 TV 第3集门前装束。未见原页，角度与足部待核。|
+|[32–33](https://yamadakawaraban.ninja-web.net/event2025_12himeji_Episode_Novel_TwelveKingdoms_Illustration.pdf#page=1)|第四章阳子与塙麟对峙。新潮上卷257页对应《青阳之曲》45页，白心上卷249页对应《久远之庭》23页。仅白心版条目另列鹦鹉、黑犬，新潮版是否画出两者待核。未见原页，角度与足部待核。|
+|[38](https://yamadakawaraban.ninja-web.net/event2025_12himeji_Episode_Novel_TwelveKingdoms_Illustration.pdf#page=2)|新潮下卷第六章115页，《青阳之曲》48页。目录列阳子与乐俊在乌号。BOOK2R 上半图有屋檐和窗格，缺少明确地标，出版社未标页码。仅作候选，勿据此认定地点。|
+
 ## 乐俊鼠形仰视
+
+2026-12-31 复核新潮社公开上半图。乐俊的鼻尖朝画左上方，阳子在他右侧，撤去对注视对象的判断。两人共用下图，画面下半部未核，黑白图不取色。
 
 [![乐俊鼠形](https://www.shinchosha.co.jp/12kokuki/img/log/20120803_1.png)](https://www.shinchosha.co.jp/12kokuki/log/24.html)
 
-BOOK2R-C001 · 画面中央，脸略转向画右，目光上扬，短额发分束，长发落在肩侧。可见浅色衣肩与袖褶，下身和双脚出画。与下列乐俊共用新潮社 2012-08-03 公开上半图，页码待核，不归入 TV 行旅装。
+BOOK2R-C001 · 画面中央，脸略转向画右，目光上扬，短额发分束，长发落在肩侧。浅色交领内外有深色细线，画右肩头可见一片深色纹样，袖面有斜褶。下身和双脚出画。与下列乐俊共用新潮社 2012-08-03 公开上半图，页码待核，不归入 TV 行旅装。
 
-BOOK2R-C003 · 鼠形仰望阳子，圆耳、眼周深浅毛色分界、口鼻及长须可见。仅核公开上半图，未见完整足爪。书页和颜色待核，不与 TV 色样混用。
+BOOK2R-C003 · 鼠形在阳子左侧，鼻尖朝画左上方，圆耳、眼周深浅毛色分界、口鼻及长须可见。仅核公开上半图，未见完整足爪。书页和颜色待核，不与 TV 色样混用。
 
 ## 泰麒年龄对照
 

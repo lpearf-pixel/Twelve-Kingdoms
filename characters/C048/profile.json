@@ -5,7 +5,7 @@
   "aliases": [],
   "group": "其他国家与使令",
   "role": "巧国麒麟",
-  "focus": "人形和兽形，第5集查扇形耳坠与领缘，第3集查发侧亮面，第5集查眉眼与额角发束",
+  "focus": "人形和兽形，第5集查扇形耳坠与领缘，第3集查发侧亮面，第5集查眉眼与额角发束，出版另查两版第四章",
   "variants": [
     {
       "id": "human",
@@ -91,7 +91,7 @@
     13,
     14
   ],
-  "artbook_pages": "57b 全身、表情与耳饰共5态，《月之影》新潮上257、旧版上249（目录）",
+  "artbook_pages": "57b 全身、表情与耳饰共5态，《月之影》新潮上257（青阳之曲45）、白心上249（久远之庭23，展目32、33，仅目录）",
   "turnaround": "未核齐",
   "missing": "已有斜面与正面配图，缺带时间码正片、全身与兽形",
   "production_ready": false,
@@ -175,6 +175,14 @@
         146
       ],
       "supplemental_view": false
+    }
+  ],
+  "knowledge_notes": [
+    {
+      "source": "《月之影》姬路展目32–33 · 仅目录",
+      "url": "https://yamadakawaraban.ninja-web.net/event2025_12himeji_Episode_Novel_TwelveKingdoms_Illustration.pdf#page=1",
+      "kind": "出版目录",
+      "notes": "第四章阳子与塙麟对峙。新潮上卷257页对应《青阳之曲》45页，白心上卷249页对应《久远之庭》23页。仅白心版条目另列鹦鹉、黑犬，新潮版是否画出两者待核。未见原页，角度与足部待核。"
     }
   ]
 }
