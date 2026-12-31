@@ -1,5 +1,7 @@
 # 十二国记｜原著与动画补完研究
 
+[六太的肩衣与串珠](docs/episode-images.md#六太的肩衣与串珠) · 第 10 集新增 1 张分集配图，查 `ep10`。第 4、13、23 集[三张待核图](docs/design-review.md#林间人物与两组宫装候选)暂不归人。图册索引共 633 条，含待核记录。
+
 [蓬山三张分集配图待核](docs/design-review.md#蓬山三张分集配图待核) · 第 18 集持杆者 R084B 与吕迫候选 R084 分查。第 16 集三人及第 17 集抚兽者暂不归人。
 
 [冬荣、乘月与书简的分版查页](docs/portraits.md#冬荣、乘月与书简的分版查页) · 泰麒与骁宗分查两版，月溪同页的“青”身份待核，乐俊形态待核。仅核目录。
@@ -14,7 +16,7 @@
 
 [兰玉和阳子侧脸、虎啸与夕晖同框](docs/character-assets.md#兰玉与阳子夕照侧脸及虎啸兵器) · 更正刃尖裁切，补查两张旧配图。[凯之](docs/stills.md#凯之)新增第 34 集台词定位，仍缺首张正片图。
 
-[阳子持剑双鞋与幼年泰麒襟扣](docs/portraits.md#阳子持剑双鞋与幼年泰麒襟扣) · 脚本集三册与《东之海神》白心版共 4 幅封面外链，新增 7 条人物记录。图册索引共 632 条，含待核记录。
+[阳子持剑双鞋与幼年泰麒襟扣](docs/portraits.md#阳子持剑双鞋与幼年泰麒襟扣) · 脚本集三册与《东之海神》白心版共 4 幅封面外链，新增 7 条人物记录。
 
 [黄昏之岸白心版下卷](docs/portraits.md#黄昏之岸白心版下卷) · 1 幅出版外链，泰麒与骁宗各记一处头部。[另 4 人位置待核](docs/design-review.md#黄昏之岸白心版下卷)。
 
@@ -298,7 +300,7 @@
 |---|---|
 |[![第 17 集](https://is1-ssl.mzstatic.com/image/thumb/Q3dpNC2kSZvbMBAdMrsQkw/340x261KF.TVALC02.webp?color=969085&style=l)](https://tv.apple.com/jp/episode/%E9%A2%A8%E3%81%AE%E6%B5%B7-%E8%BF%B7%E5%AE%AE%E3%81%AE%E5%B2%B8--%E4%B8%89%E7%AB%A0/umc.cmc.4anx44yz8pwp8nf2jbanzoq4o?showId=umc.cmc.2dietkwrdddpedk32ar757bd5)|[![第 18 集](https://is1-ssl.mzstatic.com/image/thumb/jninUW9UaKRoaRLxAgwcIA/340x261KF.TVALC02.webp?color=356B52&style=l)](https://tv.apple.com/jp/episode/%E9%A2%A8%E3%81%AE%E6%B5%B7-%E8%BF%B7%E5%AE%AE%E3%81%AE%E5%B2%B8--%E5%9B%9B%E7%AB%A0/umc.cmc.5khuhsnm2tvtc7fkvay8asqjp?showId=umc.cmc.2dietkwrdddpedk32ar757bd5)|
 
-[芥瑚展开翼与阳子渡海校服](docs/episode-images.md#渡海与雁国同行) · [白汕子露齿、泰麒雪庭、清秀侧脸与阳子远甫同框](docs/episode-images.md#雪庭与室内同框) · [阳子与景麒赴明郭](docs/episode-images.md#赴明郭) · [蓬山衣领与腰带](docs/episode-images.md#蓬山衣领与腰带) · [六太在蓬莱的幼年人形](docs/episode-images.md#六太在蓬莱的幼年人形) · [元州额链与翻领](docs/episode-images.md#元州额链与翻领) · [更夜与天犬的回述配图](docs/episode-images.md#更夜与天犬的回述配图) · [虎啸与夕晖同框](docs/episode-images.md#虎啸与夕晖同框) · [祥琼的鬓发与披巾](docs/episode-images.md#祥琼的鬓发与披巾) · [风之万里两版插画查页](docs/character-assets.md#风之万里两版插画查页) · [按阶段查找局部画面](docs/episode-images.md#按阶段查找局部画面) · [教室内的鞋与发梢](docs/episode-images.md#教室内的鞋与发梢) · [137 张独立分集配图，涉及 33 人、230 条人物标注（含 29 张补充视野的 47 条标注）](docs/episode-images.md)。外链配图单列，不计作带时间码截图或三视图验收。
+[芥瑚展开翼与阳子渡海校服](docs/episode-images.md#渡海与雁国同行) · [白汕子露齿、泰麒雪庭、清秀侧脸与阳子远甫同框](docs/episode-images.md#雪庭与室内同框) · [阳子与景麒赴明郭](docs/episode-images.md#赴明郭) · [蓬山衣领与腰带](docs/episode-images.md#蓬山衣领与腰带) · [六太在蓬莱的幼年人形](docs/episode-images.md#六太在蓬莱的幼年人形) · [元州额链与翻领](docs/episode-images.md#元州额链与翻领) · [更夜与天犬的回述配图](docs/episode-images.md#更夜与天犬的回述配图) · [虎啸与夕晖同框](docs/episode-images.md#虎啸与夕晖同框) · [祥琼的鬓发与披巾](docs/episode-images.md#祥琼的鬓发与披巾) · [风之万里两版插画查页](docs/character-assets.md#风之万里两版插画查页) · [按阶段查找局部画面](docs/episode-images.md#按阶段查找局部画面) · [教室内的鞋与发梢](docs/episode-images.md#教室内的鞋与发梢) · [138 张独立分集配图，涉及 33 人、231 条人物标注（含 29 张补充视野的 47 条标注）](docs/episode-images.md)。外链配图单列，不计作带时间码截图或三视图验收。
 
 |芥瑚与阳子 · 第 2 集|塙麟 · 第 5 集|阳子武装站姿 · 第 36 集|
 |---|---|---|

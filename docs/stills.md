@@ -104,7 +104,7 @@
 
 第 6 集 · 阳子行旅装与鼠形乐俊。侧面局部，腿脚未入画。
 
-[白汕子露齿、泰麒雪庭、清秀侧脸与阳子远甫同框](episode-images.md#雪庭与室内同框) · [阳子与景麒赴明郭](episode-images.md#赴明郭) · [蓬山衣领与腰带](episode-images.md#蓬山衣领与腰带) · [六太在蓬莱的幼年人形](episode-images.md#六太在蓬莱的幼年人形) · [元州额链与翻领](episode-images.md#元州额链与翻领) · [更夜与天犬的回述配图](episode-images.md#更夜与天犬的回述配图) · [虎啸与夕晖同框](episode-images.md#虎啸与夕晖同框) · [祥琼的鬓发与披巾](episode-images.md#祥琼的鬓发与披巾) · [风之万里两版插画查页](character-assets.md#风之万里两版插画查页) · [按阶段查找局部画面](episode-images.md#按阶段查找局部画面) · [教室内的鞋与发梢](episode-images.md#教室内的鞋与发梢) · [137 张独立分集配图，涉及 33 人、230 条人物标注（含 29 张补充视野的 47 条标注）](episode-images.md)。外链配图单列，不计作带时间码截图或三视图验收。
+[白汕子露齿、泰麒雪庭、清秀侧脸与阳子远甫同框](episode-images.md#雪庭与室内同框) · [阳子与景麒赴明郭](episode-images.md#赴明郭) · [蓬山衣领与腰带](episode-images.md#蓬山衣领与腰带) · [六太在蓬莱的幼年人形](episode-images.md#六太在蓬莱的幼年人形) · [元州额链与翻领](episode-images.md#元州额链与翻领) · [更夜与天犬的回述配图](episode-images.md#更夜与天犬的回述配图) · [虎啸与夕晖同框](episode-images.md#虎啸与夕晖同框) · [祥琼的鬓发与披巾](episode-images.md#祥琼的鬓发与披巾) · [风之万里两版插画查页](character-assets.md#风之万里两版插画查页) · [按阶段查找局部画面](episode-images.md#按阶段查找局部画面) · [教室内的鞋与发梢](episode-images.md#教室内的鞋与发梢) · [138 张独立分集配图，涉及 33 人、231 条人物标注（含 29 张补充视野的 47 条标注）](episode-images.md)。外链配图单列，不计作带时间码截图或三视图验收。
 
 [人物模型资产总览](character-assets.md) · [实测取色](../data/character-colors.csv)
 
@@ -1234,6 +1234,10 @@ BOOK10V4-C029 · 白銀の墟 玄の月（四） · [旧注待复核](design-rev
 |[![尚隆 斜背上身](../assets/stills/ep41/21-48.jpg)](../assets/stills/ep41/21-48.jpg)|[第 41 集](https://tubitv.com/tv-shows/556905/s01-e41-sea-god-of-the-east-azure-sea-of-the-west-pt-1) **21:48** · TV41-31<br>**斜背上身**<br>后脑红色系绳与金色回纹领边，发尾出画。白色高领高出金边，马尾垂在画左，遮住部分后领纹样。红绳在发束根部向画右绕出一圈，马尾上端有折角状亮带。白领沿后颈向画右翻出灰色尖角，金色回纹位于白领下方。腰脚出画。|
 
 ### 六太
+
+[![第 10 集](https://m.media-amazon.com/images/S/pv-target-images/1f901142e7b81d2fe52ba1b2de668199f8560191110571e64097fdb6e74f737c._BR-6_AC_SX720_FMjpg_.jpg)](https://www.primevideo.com/-/zh_TW/detail/0MA4SZJMYA9Y9HUXZ04KL9W7XU)
+
+[PV10-C031](episode-images.md#六太的肩衣与串珠) · Prime Video 第 10 集，时间码待核，`ep10`。近正面低头，眉头下压，双唇紧闭。两束金发垂到胸前。蓝灰肩衣在颈下与外缘各有一道白边，细绳两侧各见两颗橙红小珠和一枚绿色长珠。头顶、胸下和鞋出画，站坐不明。仅为分集配图。
 
 [出版封绘 WH061-C031](portraits.md#阳子持剑双鞋与幼年泰麒襟扣) 查浅金发与衣褶，未计入正片。
 

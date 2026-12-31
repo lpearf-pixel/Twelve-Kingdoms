@@ -1,5 +1,15 @@
 # 造型确认记录
 
+## 林间人物与两组宫装候选
+
+[Prime Video 分集页](https://www.primevideo.com/-/zh_TW/detail/0MA4SZJMYA9Y9HUXZ04KL9W7XU) · 2026-12-31 核看。下列图均无时间码、未逐人署名。仅供逐图确认，不计人物覆盖、截图或取色。
+
+|图号|缩略图|待确认事项|
+|---|---|---|
+|PV04-A|[![第 4 集](https://m.media-amazon.com/images/S/pv-target-images/87b5bc43f2874d3871843217bafbdc0851e4ded4e5492f83213c49f5a9c93c52._BR-6_AC_SX720_FMjpg_.jpg)](https://www.primevideo.com/-/zh_TW/detail/0MA4SZJMYA9Y9HUXZ04KL9W7XU)|林间短发者一眼眯起，颊有擦痕，褐色短衣配绿腰带，腿部与鞋出画。是否为浅野郁也？缺从校服换装的连续画面。|
+|PV13-G|[![第 13 集](https://m.media-amazon.com/images/S/pv-target-images/2f8df20690923254cc40c6e0b38c2da3faf27c497fa33763ecfb9dc177fe8eec._BR-6_AC_SX720_FMjpg_.jpg)](https://www.primevideo.com/-/zh_TW/detail/0MA4SZJMYA9Y9HUXZ04KL9W7XU)|前方粉红发者穿青色立领、浅黄交领衣，后方灰发者双手搭肩。两人胸下出画。前方是否为阳子，后方是谁？尚不能判定现实或想象场景，暂不归入朝服。|
+|PV23-A|[![第 23 集](https://m.media-amazon.com/images/S/pv-target-images/1ae786c6a1f4b0ee6454ccd52cb7ec138e44e04c9b992ea047b517083a910882._BR-6_AC_SX720_FMjpg_.jpg)](https://www.primevideo.com/-/zh_TW/detail/0MA4SZJMYA9Y9HUXZ04KL9W7XU)|双环髻、垂坠耳饰、红衣金纹，双臂展开，手、下身与鞋出画。是否为祥琼的公主时期？发色与 DA23 近景不同，需核对回忆段。|
+
 ## 蓬山三张分集配图待核
 
 [Prime Video《Twelve Kingdoms》分集页](https://www.primevideo.com/-/zh_TW/detail/0MA4SZJMYA9Y9HUXZ04KL9W7XU) · 2026-12-31 核看。三图都没有时间码，平台未逐人署名。仅保留外链，不计正片、三视图或色样。

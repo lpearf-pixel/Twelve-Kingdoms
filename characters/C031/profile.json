@@ -10,8 +10,14 @@
   ],
   "group": "雁国",
   "role": "延麒",
-  "focus": "蓬莱四岁（小说与第11集分查）、常服和麒麟形态，第20集查肩衣双边和颈绳串珠，第40集桌边白袖仅局部，封绘查宽袖束脚裤，P10 查出版局部，DVD022 分查出版局部，DVD009 查蓝衣白边，白心《黄昏之岸》下卷 RWH142-C031 位置待核，出版封绘 WH061-C031 查浅金发与衣褶",
+  "focus": "蓬莱四岁（小说与第11集分查）、常服和麒麟形态，第10集查双侧串珠与肩衣白边，第20集查交臂与颈绳串珠，第40集桌边白袖仅局部，封绘查宽袖束脚裤，P10 查出版局部，DVD022 分查出版局部，DVD009 查蓝衣白边，白心《黄昏之岸》下卷 RWH142-C031 位置待核，出版封绘 WH061-C031 查浅金发与衣褶",
   "variants": [
+    {
+      "id": "ep10",
+      "title": "月之影 · 第10集人形",
+      "note": "PV10-C031 可见双侧串珠与肩衣白边。第20集交臂另查 ep20，不能由上身推定下装相同。",
+      "frame_ids": []
+    },
     {
       "id": "dvd022",
       "title": "出版 · DVD 十二国记的世界 · 风之海 迷宫之岸篇",
@@ -769,6 +775,35 @@
         563
       ],
       "supplemental_view": true
+    },
+    {
+      "id": "PV10-C031",
+      "episode": 10,
+      "time": null,
+      "source": "https://www.primevideo.com/-/zh_TW/detail/0MA4SZJMYA9Y9HUXZ04KL9W7XU",
+      "image": "https://m.media-amazon.com/images/S/pv-target-images/1f901142e7b81d2fe52ba1b2de668199f8560191110571e64097fdb6e74f737c._BR-6_AC_SX720_FMjpg_.jpg",
+      "sha256": "a639d9439479879c2033a447a1fffda72eedff7b508227bde54d04fbd909fc10",
+      "view": "近正面低头",
+      "variant": "ep10",
+      "notes": "近正面低头，眉头下压，双唇紧闭。两束金发垂到胸前。蓝灰肩衣在颈下与外缘各有一道白边，细绳两侧各见两颗橙红小珠和一枚绿色长珠。头顶、胸下和鞋出画，站坐不明。",
+      "status": "已验图，时间码待核",
+      "date": "2026-12-31",
+      "feet_visible": false,
+      "full_body": false,
+      "preview_sample": {
+        "part": "画右肩衣",
+        "xy": [
+          480,
+          259
+        ],
+        "hex": "#42475A"
+      },
+      "provider": "Prime Video",
+      "size": [
+        720,
+        405
+      ],
+      "supplemental_view": false
     }
   ],
   "design_references": [
