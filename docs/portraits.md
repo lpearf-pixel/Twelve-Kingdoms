@@ -1,5 +1,20 @@
 # 人物定装与造型参考
 
+## 风之万里白心版上下卷
+
+[姬路展目 74、75](https://yamadakawaraban.ninja-web.net/event2025_12himeji_Episode_Novel_TwelveKingdoms_Illustration.pdf#page=2)分别对应画集第 1 册第 11、12 页。两幅均列阳子、祥琼、铃。2026-12-31 核看的是书目站彩封缩略图，未见画集内页。上卷其余位置不清，暂不为铃定位。
+
+[<img src="https://img.chil-chil.net/goods_img/XL/00000441_XL.jpg" width="126" alt="风之万里 黎明之空 上卷白心版"/>](https://www.chil-chil.net/goodsDetail/goods_id/441/)
+
+- **WH074-C001 · 中岛阳子**　上方红发，头部向画左上仰，手抬近脸侧。深色衣面与浅色下装相接，题字遮住左侧，鞋不可辨。
+- **WH074-C005 · 祥琼**　画右浅蓝卷发，低头偏向画左，粉褐衣面外缘有浅色滚边，宽袖横在身前。下摆被截，双脚出画。
+
+[<img src="https://img.chil-chil.net/goods_img/XL/00000463_XL.jpg" width="126" alt="风之万里 黎明之空 下卷白心版"/>](https://www.chil-chil.net/goodsDetail/goods_id/463/)
+
+- **WH075-C001 · 中岛阳子**　中央近正面，红发垂至肩前，抬臂越过头顶，黄袖配深褐衣身，腰前有蓝绿色圆饰。下身被前景两人遮挡，未见鞋。
+- **WH075-C005 · 祥琼**　左前景向画左低头，浅蓝长发披背，粉色长袖在肘部堆褶，腰后有浅色束带。下身裁切，未见鞋。
+- **WH075-C004 · 大木铃**　右前景背身回望，深发向后收束，淡紫色肩袖与深色背部衣片相接。腰下出画，不能作完整背面。
+
 ## 白心版四幅彩封
 
 2026-12-31 核看书目页缩略图，按[姬路展目14、15](https://yamadakawaraban.ninja-web.net/event2025_12himeji_Episode_Novel_TwelveKingdoms_Illustration.pdf#page=1)、[44](https://yamadakawaraban.ninja-web.net/event2025_12himeji_Episode_Novel_TwelveKingdoms_Illustration.pdf#page=2)及[108](https://yamadakawaraban.ninja-web.net/event2025_12himeji_Episode_Novel_TwelveKingdoms_Illustration.pdf#page=3)对照人物。四幅图共五条人物记录，仅作出版参考。未核画集原页，未采样为动画色。
