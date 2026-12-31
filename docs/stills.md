@@ -639,6 +639,8 @@ BOOK2R-C003 · 鼠形在阳子左侧，鼻尖朝画左上方，圆耳、眼周�
 
 ### 升纮
 
+[第 30 集原案线索](model-sheets.md#原案分项与展品编号对照) · 87a、87b 为修改稿。核对官服时另查 86a、86b 初稿，不能凭 R014 指定版本。
+
 [姬路展目 89](https://yamadakawaraban.ninja-web.net/event2025_12himeji_Episode_Novel_TwelveKingdoms_Illustration.pdf#page=3) · 新潮文库《风之万里 黎明之空》上卷第九章 363 页（《青阳之曲》65 页）列清秀和升纮的马车。未核插图，不能据此认定升纮本人入画或由他驾车。
 
 [第37集简介](https://tv.apple.com/jp/episode/%E9%A2%A8%E3%81%AE%E4%B8%87%E9%87%8C-%E9%BB%8E%E6%98%8E%E3%81%AE%E7%A9%BA--%E5%8D%81%E5%9B%9B%E7%AB%A0/umc.cmc.1wwc8r03osjy1uae9mjfusabj?showId=umc.cmc.2dietkwrdddpedk32ar757bd5)定位到阳子找到升纮、升纮凭红发认出她的场景。未核时间码。

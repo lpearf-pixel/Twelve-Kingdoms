@@ -119,13 +119,13 @@ HU43 · [Hulu 日本分集页](https://www.hulu.jp/the-twelve-kingdoms/assets?ht
 
 [![R015 呀峰候选](https://renote.net/files/blobs/proxy/eyJfcmFpbHMiOnsiZGF0YSI6MTA4MjA5LCJwdXIiOiJibG9iX2lkIn19--3211de4b68ff211e1edd40334457425141ea585e/01_gahou.png)](https://renote.net/articles/9630/page/4)
 
-近正面，黑发向上收束，眉头紧锁，眼下有折线，上唇短须与下巴尖须分开。发顶、肩下及鞋出画。条目标为呀峰，画面缺少完整官服和发髻，人物身份及第24、33集归属待核。
+脸稍偏画右，眉头下压，唇微启。深色发束上方露出浅色髻饰和横簪，画左垂下浅色长带。青蓝交领内露白边，外层近黑。未见明确胡须，髻顶及胸下出画，未见鞋。条目标为呀峰，画面裁去髻顶和大部分官服，人物身份及第24、33集归属待核。
 
 ### R014 升纮
 
 [![R014 升纮候选](https://renote.net/files/blobs/proxy/eyJfcmFpbHMiOnsiZGF0YSI6MTA4MjEwLCJwdXIiOiJibG9iX2lkIn19--cf4415cf76be34c2c184eb041557d95774c4247a/Shoko.png)](https://renote.net/articles/9630/page/4)
 
-脸偏向画面右侧，张口露齿，双眉上挑，黑色冠帽两边伸出横饰，红色衣领外叠深色衣层。冠顶和胸下出画，鞋不可见。条目标为升纮，缺相邻镜头。身份和服装场次待核，不能凭表情指定为第37集认出阳子。
+向画左转的斜侧脸，眉间收紧，嘴微启。黑发上露金色冠饰，细棕带沿耳前垂下，耳垂有红色小点。白色高领外是红褐肩衣。冠顶及胸下出画，未见鞋。条目标为升纮，缺相邻镜头。身份和服装场次待核，不能凭表情指定为第37集认出阳子。
 
 ## 雁国近景待核
 
@@ -254,8 +254,8 @@ R056B · [RENOTE 图注](https://renote.net/articles/9630/page/2) · 暗红背�
 [R050 班渠](../characters/C050/) | [<img src="https://renote.net/files/blobs/proxy/eyJfcmFpbHMiOnsiZGF0YSI6MTA4OTYxLCJwdXIiOiJibG9iX2lkIn19--c4e2fed92b069d45bd18a4c7432d194ded8f0b9c/Hankyo_Shirei.png" width="135" alt="班渠候选图">](https://renote.net/articles/9630/page/2) [RENOTE](https://renote.net/articles/9630/page/2) | 兽形朝左侧立，长耳、白鬃、灰背、分叉状长尾，四足可见，耳尖和尾端贴边。 | 去背景图缺少景麒同框，能否只作班渠兽形轮廓参考？
 [R068 冗祐](../characters/C068/) | [<img src="https://renote.net/files/blobs/proxy/eyJfcmFpbHMiOnsiZGF0YSI6MTA3Nzk2LCJwdXIiOiJibG9iX2lkIn19--c15f99e1b90dd5a360be18e297c24b5fa05064e7/Hinman_Youma.png" width="135" alt="冗祐候选图">](https://renote.net/articles/9630/page/2) [RENOTE](https://renote.net/articles/9630/page/2) | 正面脸部，红眼、额中蓝紫圆形与水状轮廓，边缘裁切，身体下部不可见。 | 来源写作冗佑，文件名仅指宾满，能否确认具体个体为冗祐？不推定附身表现。
 [R058 佳花](../characters/C058/) | [<img src="https://renote.net/files/blobs/proxy/eyJfcmFpbHMiOnsiZGF0YSI6MTA3Nzk4LCJwdXIiOiJibG9iX2lkIn19--614b9eccd5d6a6e3d6db2ed884aacdb33cf23ed9/Kaka.jpg" width="135" alt="佳花候选图">](https://renote.net/articles/9630/page/10) [RENOTE](https://renote.net/articles/9630/page/10) | 近正面垂眼，深色高髻上部被裁，浅色圆耳饰、白立领与黄色垂饰可见。 | 缺乏王宫同框证据，能否仅作佳花头饰和衣领参考？不指认第23集右侧人物。
-[R008 浩瀚](../characters/C008/) | [<img src="https://renote.net/files/blobs/proxy/eyJfcmFpbHMiOnsiZGF0YSI6MTA1NzE3LCJwdXIiOiJibG9iX2lkIn19--35d83706668c51e2fbc3e909bf347596692f020b/Koukan.jpg" width="135" alt="浩瀚候选图">](https://renote.net/articles/9630/page/4) [RENOTE](https://renote.net/articles/9630/page/4) | 近正面，眉心微蹙，紫黑高冠顶端裁切，浅色内领、黑色交领可见。 | 缺少任职场景，能否仅作浩瀚脸部与冠沿参考，不指定官职时期？
-[R016 靖共](../characters/C016/) | [<img src="https://renote.net/files/blobs/proxy/eyJfcmFpbHMiOnsiZGF0YSI6MTE3OTI3LCJwdXIiOiJibG9iX2lkIn19--ff854201391271ebf7d03bd8c3a691ff4424bd77/Seikyou01.jpg" width="135" alt="靖共候选图">](https://renote.net/articles/9630/page/4) [RENOTE](https://renote.net/articles/9630/page/4) | 斜正面，冠顶被裁，短须、白领、颏下交叠的手指可见。 | 缺少朝议上下镜头，能否确认此人为靖共，仅参考表情和手势？
+[R008 浩瀚](../characters/C008/) | [<img src="https://renote.net/files/blobs/proxy/eyJfcmFpbHMiOnsiZGF0YSI6MTA1NzE3LCJwdXIiOiJibG9iX2lkIn19--35d83706668c51e2fbc3e909bf347596692f020b/Koukan.jpg" width="135" alt="浩瀚候选图">](https://renote.net/articles/9630/page/4) [RENOTE](https://renote.net/articles/9630/page/4) | 近正面，眉心微蹙，鼻侧至下巴有明暗分界。紫冠下沿为黑色宽带，浅内领、黑交领外露紫色肩衣。冠顶和胸下出画，未见鞋。 | 缺少任职场景，能否仅作浩瀚脸部与冠沿参考，不指定官职时期？
+[R016 靖共](../characters/C016/) | [<img src="https://renote.net/files/blobs/proxy/eyJfcmFpbHMiOnsiZGF0YSI6MTE3OTI3LCJwdXIiOiJibG9iX2lkIn19--ff854201391271ebf7d03bd8c3a691ff4424bd77/Seikyou01.jpg" width="135" alt="靖共候选图">](https://renote.net/articles/9630/page/4) [RENOTE](https://renote.net/articles/9630/page/4) | 斜正面，目光偏画右。黄绿色高冠带纵纹，侧边暗红细带垂至颊旁。白领上翻，颏下短须紧邻交叠的手指。冠顶和胸下出画，未见鞋。 | 缺少朝议上下镜头，能否确认此人为靖共，仅参考表情和手势？
 [R070 柴望](../characters/C070/) | [<img src="https://renote.net/files/blobs/proxy/eyJfcmFpbHMiOnsiZGF0YSI6MTIwMDI0LCJwdXIiOiJibG9iX2lkIn19--00f3b5ae70e29aed5f0ffe46bdb4a34616633843/b56e9646891d73b553ae5b77b77bef25.png" width="135" alt="柴望候选图">](https://renote.net/articles/9630/page/5) [RENOTE](https://renote.net/articles/9630/page/5) | 正面托腮，灰发高髻、浅黄髻饰、灰蓝袖口和白交领可见。 | 画面没有官职标记，是否仅参考柴望发髻与领口，不归入州宰官服？
 [R071 迅雷](../characters/C071/) | [<img src="https://renote.net/files/blobs/proxy/eyJfcmFpbHMiOnsiZGF0YSI6MTIwMTE5LCJwdXIiOiJibG9iX2lkIn19--0911d21c158e2c9bf991f60ed6f2ca6c49c5dc63/Jinrai.PNG.png" width="135" alt="迅雷候选图">](https://renote.net/articles/9630/page/5) [RENOTE](https://renote.net/articles/9630/page/5) | 斜正面回望，发髻上缘被裁，黑须、紫色披布和绿领可见。 | 背景另有戴盔者，能否确认前景留须者为迅雷？不将后方头盔归给他。
 

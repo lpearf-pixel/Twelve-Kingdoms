@@ -31,6 +31,21 @@
 |夕晖|人物设定|76a|76a|76b 共5态|核对发束|
 |虎啸|人物设定|77a|77a|77b 共5态|核对外衣轮廓|
 
+## 原案分项与展品编号对照
+
+[大阪展清单第 1 页](https://yamadakawaraban.ninja-web.net/TVanimationTwelveKingdomsCharacterBlueprintList_osaka20240502.pdf#page=1)及[第 2 页](https://yamadakawaraban.ninja-web.net/TVanimationTwelveKingdomsCharacterBlueprintList_osaka20240502.pdf#page=2)与[姬路展清单](https://yamadakawaraban.ninja-web.net/event2025_12himeji_Extra1_TVanimation_TwelveKingdoms_Illustration.pdf#page=2)来自同一整理站。以下按纸本页码对齐，展号仅供查找。未见原页，表中集号沿用大阪展备注，不当作截图或定装结论。
+
+|人物与版本|画集分项|大阪展号|姬路展号|旧指南与辨别要点|
+|---|---|---|---|---|
+|阳子 · 袍姿|31 全身一态|5|225|第 6 集着彩线索。未分清散发粉衣与束发行旅装，不填侧背|
+|珠晶 · 供王|78a 全身与背面 / 78b 表情三态|94 / 93|270 / 261|AG34a / AG34b，另查第 26 集|
+|供麒|79a 全身与背面 / 79b 表情六态|92 / 91|271 / 262|AG35b / AG35a，指南字母顺序与画集相反|
+|浩瀚 · 2002-09-10|85a 全身与背面 / 85b 表情六态|76 / 75|276 / 267|AG33c / AG33d，第 39 集|
+|升纮 · 2002-10-22 初稿|86a 全身与背面 / 86b 表情五态|66 / 64|289 / 287|复印纸，未列 AG 号|
+|升纮 · 2002-10-23 修改稿|87a 全身与背面 / 87b 表情四态|63 / 65|290 / 288|方格纸，AG33f / AG33e，第 30 集|
+
+大阪展 63 另指向《脚本集》4 第 297 页，尚未核读该页。两稿表情数量分别保留，不合计为九种不同表情。第 121 页见[姬路展 335](https://yamadakawaraban.ninja-web.net/event2025_12himeji_Extra1_TVanimation_TwelveKingdoms_Illustration.pdf#page=3)，属于蓝光第三盒内包装，不能补作升山原案。
+
 ### 优先补查
 
 1. [珠晶与供麒专项](tonan.md)优先查第 27、28 集，第 26 集作补查。角色署名不代表镜头角度已确认。
