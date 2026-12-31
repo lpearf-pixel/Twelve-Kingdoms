@@ -1192,6 +1192,8 @@ BOOK10V4-C029 · 白銀の墟 玄の月（四） · [旧注待复核](design-rev
 
 ### 少春
 
+[R086B · 第 11 集待核](design-review.md#微真与少春分集图待核) · 与 R086 的珠饰和领色相似，未见六太，能否认作回忆中的少春？
+
 [R086 · 第三方局部图待核](../characters/C086/#待核图片) · 不计正片。
 
 [しょうしゅん · C086](../characters/C086/) · [第 11 集配音表](https://www.mau2.com/anime/juunikokuki/casts)列釘宮理恵。与泰麒同声优，不能把声音相似当作同一人物。待查女仙发式、衣袖与六太同框。
@@ -1815,6 +1817,8 @@ DVD007-C049 · DVD 封绘，出版色。动画设定画集 7 页，姬路展目 
 [旅艺人中的卖糖少女](../characters/C065/) · 金田朋子，候选第 3、5、7、8、27、28 集。发饰、衣袖与糖艺道具。[大阪展目第 59 页](https://yamadakawaraban.ninja-web.net/TVanimationTwelveKingdomsCharacterBlueprintList_osaka20240502.pdf#page=1) 为母女合列，未验内页。[第三方候选图](design-review.md#旅艺人母女待核)未采纳。
 
 ### 微真
+
+[R066B · 第 7 集待核](design-review.md#微真与少春分集图待核) · 与 R066 的头巾及发髻相似，未见卖糖少女，能否认作微真？
 
 [卖糖玉叶的母亲](../characters/C066/) · 紗ゆり，候选第 5、7、8、27、28 集。发髻、衣领与母女同框。[大阪展目第 59 页](https://yamadakawaraban.ninja-web.net/TVanimationTwelveKingdomsCharacterBlueprintList_osaka20240502.pdf#page=1) 为母女合列，未验内页。[第三方候选图](design-review.md#旅艺人母女待核)未采纳。
 

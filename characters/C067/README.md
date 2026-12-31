@@ -16,6 +16,6 @@
 
 [![R067 黄铁](https://renote.net/files/blobs/proxy/eyJfcmFpbHMiOnsiZGF0YSI6MTIwMDI1LCJwdXIiOiJibG9iX2lkIn19--ffa3ed806337b798f99f852ec77aecc98be461f0/7171d58d6dc7a0a6d83412af4a2e1b5d.png)](https://renote.net/articles/9630/page/3)
 
-R067 · RENOTE 第3页，标注来自 NeoApo · 未采纳，集号、时间码与时期待核。朝画左的斜侧脸，深色头巾沿额头缠绕，耳侧有浅色长带，灰蓝肩衣。胸以下及脚出画。 戴深色头巾的侧脸是否为黄铁？只有头肩，缺同框称呼。
+R067 · RENOTE 第3页，标注来自 NeoApo · 未采纳，集号、时间码与时期待核。正面皱眉露齿，红头巾、黑短发和两侧长鬓发，绿色交领内露白衣，外披灰衣。胸下及脚出画。 红头巾男性是否为黄铁？缺旅艺人同框和称呼。
 
 候选集号　7 8 28

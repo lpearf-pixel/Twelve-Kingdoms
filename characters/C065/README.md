@@ -30,6 +30,6 @@
 
 [![R065 卖糖玉叶](https://renote.net/files/blobs/proxy/eyJfcmFpbHMiOnsiZGF0YSI6MTAxMzcwLCJwdXIiOiJibG9iX2lkIn19--596a2010aee6dac8b46246c66fb36d8066eea62e/5ed2dc77846c2d9fd699f9c5e66efbbe.png)](https://renote.net/articles/9630/page/3)
 
-R065 · RENOTE 第3页，标注来自 NeoApo · 未采纳，集号、时间码与时期待核。近正面，双髻垂红绳，额前金色饰物，红衣浅领。胸以下及脚出画，未见糖艺道具。 双髻、额饰及红衣是否对应卖糖少女？需排除同名的碧霞玄君。
+R065 · RENOTE 第3页，标注来自 NeoApo · 未采纳，集号、时间码与时期待核。俯视，仰脸微笑，棕色碎刘海，两侧粉色发饰，淡紫交领内露灰绿衣层。腰脚出画。 未见糖艺道具，能否认作卖糖玉叶？需排除同名的碧霞玄君。
 
 候选集号　3 5 7 8 27 28

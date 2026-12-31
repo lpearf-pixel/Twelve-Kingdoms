@@ -34,7 +34,7 @@
   ],
   "artbook_pages": "59（AG21a，姬路208）母女合计四态，全身及表情，原图未核",
   "turnaround": "未核齐",
-  "missing": "首张可辨认正片图",
+  "missing": "首张可辨认正片图，R066、R066B 仅待核",
   "production_ready": false,
   "review_candidates": [
     {
@@ -42,14 +42,29 @@
       "source": "https://renote.net/articles/9630/page/3",
       "image": "https://renote.net/files/blobs/proxy/eyJfcmFpbHMiOnsiZGF0YSI6MTIwMDI2LCJwdXIiOiJibG9iX2lkIn19--09907630080446cd610ad533ba843f2784d83b5f/3431167ddf627ee36e6f970ec9d31baf.png",
       "work": "RENOTE 第3页，标注来自 NeoApo",
-      "notes": "斜面微笑，盘髻上插细簪，浅绿交领，身前可见手指。腰脚出画，缺母女同框。",
+      "notes": "近正面，绿头巾横额，深色双环髻，蓝眼，灰粉叠领配深色外衣。画左下露出一小片棕发，胸下及脚出画。",
       "status": "未采纳，集号、时间码与时期待核",
-      "date": "2026-12-21",
-      "review_question": "盘髻、浅色衣领的女性是否为微真？缺母女同框或场景标记。",
+      "date": "2027-01-01",
+      "review_question": "绿头巾女性是否为微真？仅凭左下角棕发无法确认母女同框。",
       "project_approved": false,
       "evidence": "third_party",
       "variant": null,
       "episode": null,
+      "time": null
+    },
+    {
+      "id": "R066B",
+      "source": "https://tubitv.com/tv-shows/556871/s01-e07-shadow-of-the-moon-sea-of-the-shadow-pt-7",
+      "image": "https://canvas-lb.tubitv.com/opts/xBT1vh_rPeAxtQ==/3620d294-6c82-44ee-8d55-4c9071fd67c6/CJgDEMcEOgUxLjEuOQ==",
+      "work": "Tubi 第7集",
+      "notes": "正面平视，绿头巾下露黑色鬓发，头顶双环髻，蓝眼、粉色立领，背景有树叶和彩色横条。胸下与鞋出画。",
+      "status": "未采纳，身份、时期与时间码待核",
+      "date": "2027-01-01",
+      "review_question": "与 R066 的头巾及发髻相似，未见卖糖少女，能否认作微真？",
+      "project_approved": false,
+      "evidence": "episode_preview",
+      "variant": null,
+      "episode": 7,
       "time": null
     }
   ],

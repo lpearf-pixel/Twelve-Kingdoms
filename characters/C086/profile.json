@@ -18,7 +18,7 @@
   ],
   "artbook_pages": "",
   "turnaround": "未核齐",
-  "missing": "第 11 集首张可辨认正片图，R086 仅待核",
+  "missing": "第 11 集首张可辨认正片图，R086、R086B 仅待核",
   "production_ready": false,
   "review_candidates": [
     {
@@ -34,6 +34,21 @@
       "evidence": "third_party",
       "variant": null,
       "episode": null,
+      "time": null
+    },
+    {
+      "id": "R086B",
+      "source": "https://tubitv.com/tv-shows/556875/s01-e11-shadow-of-the-moon-sea-of-the-shadow-pt-11",
+      "image": "https://canvas-lb.tubitv.com/opts/8dXLbeNjxM5JUw==/b64cf263-67ef-4237-a93c-517262320ee9/CJgDEMcEOgUxLjEuOQ==",
+      "work": "Tubi 第11集",
+      "notes": "背向回头，左侧画缘裁去部分面部。齐刘海，黑髻绕白珠，浅青肩衣、深蓝领，腰脚出画。",
+      "status": "未采纳，身份、时期与时间码待核",
+      "date": "2027-01-01",
+      "review_question": "与 R086 的珠饰和领色相似，未见六太，能否认作回忆中的少春？",
+      "project_approved": false,
+      "evidence": "episode_preview",
+      "variant": null,
+      "episode": 11,
       "time": null
     }
   ],

@@ -1,12 +1,14 @@
 # 十二国记｜原著与动画补完研究
 
+[微真与少春分集图待核](docs/design-review.md#微真与少春分集图待核) · 第 7、11 集新增 2 张待核缩略图。更正 R065–R067 的可见细节，仍缺可辨认的正片截图。
+
 [计都的毛色与岩赵的同行时期](docs/character-assets.md#计都的毛色与岩赵的同行时期) · 小说正文分查初猎、捕获计都和戴宫任职。另补[泰麒第 18 集颌下颈影](docs/character-assets.md#泰麒的颌下颈影)。
 
 [雁国三臣的冠沿与衣领](docs/character-assets.md#雁国三臣的冠沿与衣领) · 第 41 集 06:16 同框补注，新增 4 个取色点。第 6 集 22:16 [阳子](docs/stills.md#中岛阳子)与[乐俊](docs/stills.md#乐俊)的斜背取样说明已同步到图册。
 
 [珠晶与供麒的袖色对照](docs/character-assets.md#托腮与站姿的袖色对照) · 第 27 集 04:40 对照 05:23、05:42，新增 3 个在位时期取色点。[桂桂的束根与发顶](docs/episode-images.md#桂桂的束根与发顶)另查第 29 集分集图。阳子行旅剑带与初敕袖下垂片见[正片图册](docs/stills.md#中岛阳子)。
 
-[六太的肩衣与串珠](docs/episode-images.md#六太的肩衣与串珠) · 第 10 集新增 1 张分集配图，查 `ep10`。第 4、13、23 集[三张待核图](docs/design-review.md#林间人物与两组宫装候选)暂不归人。图册索引共 633 条，含待核记录。
+[六太的肩衣与串珠](docs/episode-images.md#六太的肩衣与串珠) · 第 10 集新增 1 张分集配图，查 `ep10`。第 4、13、23 集[三张待核图](docs/design-review.md#林间人物与两组宫装候选)暂不归人。图册索引共 635 条，含待核记录。
 
 [蓬山三张分集配图待核](docs/design-review.md#蓬山三张分集配图待核) · 第 18 集持杆者 R084B 与吕迫候选 R084 分查。第 16 集三人及第 17 集抚兽者暂不归人。
 
@@ -380,10 +382,10 @@
 |---|---|---|
 |庆国及庆国相关人物|[中岛阳子](docs/stills.md#中岛阳子) · [景麒](docs/stills.md#景麒) · [乐俊](docs/stills.md#乐俊) · [大木铃](docs/stills.md#大木铃) · [祥琼](docs/stills.md#祥琼) · [清秀](docs/stills.md#清秀) · [桓魋](docs/stills.md#桓魋) · [虎啸](docs/stills.md#虎啸) · [夕晖](docs/stills.md#夕晖) · [远甫](docs/stills.md#远甫)|浩瀚、[兰玉](characters/C012/)、[桂桂](characters/C013/)、[升纮](characters/C014/)、[呀峰](characters/C015/)、靖共、[舒觉](characters/C062/)、[舒荣](characters/C063/)（出版群像）、[柴望](characters/C070/)、[迅雷](characters/C071/)、[劳蕃生](characters/C088/)、[革牛](characters/C089/)、[凯之](characters/C090/)、[女官玉叶](characters/C094/)、[丕绪](characters/C104/)（卷封）、[遂良](characters/C105/)（正文）、[莲花](characters/C107/)（扉绘）|
 |恭国与升山|[珠晶](docs/stills.md#珠晶) · [供麒](docs/stills.md#供麒)|[小明](characters/C106/)（正文）、[顽丘](characters/C019/)、[利广](characters/C020/)、[星彩](characters/C099/)（仅目录）|
-|戴国与蓬山|[泰麒](docs/stills.md#泰麒) · [骁宗](docs/stills.md#骁宗) · [李斋](docs/stills.md#李斋) · [白汕子](docs/stills.md#白汕子) · [蓉可](docs/stills.md#蓉可) · [傲滥](docs/stills.md#傲滥)|祯卫、[玉叶（碧霞玄君）](characters/C027/)（有配图）、[阿选（卷四封面）](characters/C029/)、[醐孙](characters/C069/)、[吕迫（R084 待核）](characters/C084/)、[岩赵](characters/C085/)、[少春（R086 待核）](characters/C086/) · [飞燕](docs/stills.md#飞燕) · [计都](characters/C095/) · [项梁](characters/C096/) · [耶利](characters/C097/) · [园糸](characters/C108/) · [栗](characters/C109/) · [琅灿](characters/C110/) · [惠栋](characters/C111/) · [乌衡](characters/C112/) · [英章](characters/C113/) · [霜元](characters/C116/) · [罗睺](characters/C115/) · [花影](characters/C117/)|
+|戴国与蓬山|[泰麒](docs/stills.md#泰麒) · [骁宗](docs/stills.md#骁宗) · [李斋](docs/stills.md#李斋) · [白汕子](docs/stills.md#白汕子) · [蓉可](docs/stills.md#蓉可) · [傲滥](docs/stills.md#傲滥)|祯卫、[玉叶（碧霞玄君）](characters/C027/)（有配图）、[阿选（卷四封面）](characters/C029/)、[醐孙](characters/C069/)、[吕迫（R084 待核）](characters/C084/)、[岩赵](characters/C085/)、[少春（R086、R086B 待核）](characters/C086/) · [飞燕](docs/stills.md#飞燕) · [计都](characters/C095/) · [项梁](characters/C096/) · [耶利](characters/C097/) · [园糸](characters/C108/) · [栗](characters/C109/) · [琅灿](characters/C110/) · [惠栋](characters/C111/) · [乌衡](characters/C112/) · [英章](characters/C113/) · [霜元](characters/C116/) · [罗睺](characters/C115/) · [花影](characters/C117/)|
 |雁国|[尚隆](docs/stills.md#尚隆) · [六太](docs/stills.md#六太) · [朱衡](docs/stills.md#朱衡) · [帷湍](docs/stills.md#帷湍) · [成笙](docs/stills.md#成笙) · [更夜](docs/stills.md#更夜) · [天犬](docs/stills.md#天犬)|[斡由](characters/C036/)、[骊媚](characters/C037/)、[铭心](characters/C060/)、[元魁](characters/C061/)、[壁落人](characters/C064/)、[沃飞](characters/C072/)、[悧角](characters/C073/)、[鸣贤](characters/C074/)、[蛛枕](characters/C075/)、[亦信](characters/C076/)、[白泽](characters/C077/)、[毛旋](characters/C078/)、[勇前](characters/C079/)、[丰老师](characters/C081/)|
 |蓬莱|[杉本优香](docs/stills.md#杉本优香) · [浅野郁也](docs/stills.md#浅野郁也) · [渡边老师](docs/stills.md#渡边老师)|[广濑](characters/C040/)、[中岛正志](characters/C054/)、[中岛律子](characters/C055/)、[高里卓](characters/C082/)、[生田老师](characters/C087/)|
-|其他国家与使令|[月溪](docs/stills.md#月溪) · [仲鞑](docs/stills.md#仲鞑) · [梨耀](docs/stills.md#梨耀) · [采王](docs/stills.md#采王)|峰麟、[采麒](characters/C046/)（两版彩封）、[塙王](characters/C047/)（有配图）、[塙麟](characters/C048/)（有配图）、[苍猿](characters/C049/)（有配图）、班渠、[芥瑚](characters/C051/)（有配图）、[重朔](characters/C098/)（仅展目）、骠骑、[达姐](characters/C057/)（有配图）、[佳花](characters/C058/)、[廉麟](characters/C059/)、[卖糖玉叶](characters/C065/)、[微真](characters/C066/)、[黄铁](characters/C067/)、[冗祐](characters/C068/)（有配图）、[尹洒](characters/C080/)、[沍姆](characters/C083/)、[小庸](characters/C091/) · [氾麟](docs/stills.md#氾麟)、[砥尚](characters/C100/)、[荣祝](characters/C101/)、[朱夏](characters/C102/)、[青喜](characters/C103/) · [氾王](characters/C114/) · [廉王](characters/C118/)|
+|其他国家与使令|[月溪](docs/stills.md#月溪) · [仲鞑](docs/stills.md#仲鞑) · [梨耀](docs/stills.md#梨耀) · [采王](docs/stills.md#采王)|峰麟、[采麒](characters/C046/)（两版彩封）、[塙王](characters/C047/)（有配图）、[塙麟](characters/C048/)（有配图）、[苍猿](characters/C049/)（有配图）、班渠、[芥瑚](characters/C051/)（有配图）、[重朔](characters/C098/)（仅展目）、骠骑、[达姐](characters/C057/)（有配图）、[佳花](characters/C058/)、[廉麟](characters/C059/)、[卖糖玉叶](characters/C065/)、[微真（R066、R066B 待核）](characters/C066/)、[黄铁](characters/C067/)、[冗祐](characters/C068/)（有配图）、[尹洒](characters/C080/)、[沍姆](characters/C083/)、[小庸](characters/C091/) · [氾麟](docs/stills.md#氾麟)、[砥尚](characters/C100/)、[荣祝](characters/C101/)、[朱夏](characters/C102/)、[青喜](characters/C103/) · [氾王](characters/C114/) · [廉王](characters/C118/)|
 
 |景麒 · 01 集 11:52|李斋 · 18 集 20:05|雁国朝臣 · 41 集 03:49|
 |---|---|---|

@@ -924,7 +924,7 @@ Tubi 第 18 集 11:45，画左白汕子与画右蓉可低头，泰麒在前景�
 |[**醐孙**](stills.md#醐孙)<br>待截图|锁链与同行者分辨|第 16 至 18 集待核<br>[讲谈社白心版《风之海 迷宫之岸》上卷103页，展目51与泰麒、白汕子同图](https://yamadakawaraban.ninja-web.net/event2025_12himeji_Episode_Novel_TwelveKingdoms_Illustration.pdf#page=2)，仅目录|
 |[**吕迫**](stills.md#吕迫)<br>[R084 与 R084B 待核](design-review.md#蓬山三张分集配图待核)|进香时服装、发式和鞋履|[第 18、19 集](https://www.mau2.com/anime/juunikokuki/casts?page=2)，仅配音定位|
 |[**岩赵**](stills.md#岩赵)<br>待截图|发须、领缘和全身站姿|[第 19 集](https://www.mau2.com/anime/juunikokuki/casts?page=2)，仅配音定位|
-|[**少春**](stills.md#少春)<br>[R086 待核](../characters/C086/#待核图片)|女仙发式、衣袖与六太同框|[第 11 集](https://www.mau2.com/anime/juunikokuki/casts)，仅配音定位|
+|[**少春**](stills.md#少春)<br>[R086、R086B 待核](../characters/C086/#待核图片)|女仙发式、衣袖与六太同框|[第 11 集](https://www.mau2.com/anime/juunikokuki/casts)，仅配音定位|
 
 ## 雁国
 
@@ -989,7 +989,7 @@ Tubi 第 18 集 11:45，画左白汕子与画右蓉可低头，泰麒在前景�
 |[**廉麟**](stills.md#廉麟)<br>待截图 · [初版待核](design-review.md#初版封面位置待核)|人形、兽形与发饰|原案 99a 全身与背面、99b 表情（仅目录）<br>第 15 集待核|
 |[**廉王**](stills.md#廉王)|与廉麟分辨，查发式、衣领及鞋履|[《冬荣》新潮扉绘9页及白心插画55页](portraits.md#黄昏之岸与冬荣的分版查图)，人物待核|
 |[**卖糖玉叶**](stills.md#卖糖玉叶)<br>[R065 待核](../characters/C065/#待核图片)|发饰、衣袖与糖艺道具<br>第 3、5、7、8、27、28 集|59（AG21a，姬路208），母女共四态，未验图|
-|[**微真**](stills.md#微真)<br>[R066 待核](../characters/C066/#待核图片)|发髻、衣领与母女同框<br>第 5、7、8、27、28 集|59（AG21a，姬路208），母女共四态，未验图|
+|[**微真**](stills.md#微真)<br>[R066、R066B 待核](../characters/C066/#待核图片)|发髻、衣领与母女同框<br>第 5、7、8、27、28 集|59（AG21a，姬路208），母女共四态，未验图|
 |[**黄铁**](stills.md#黄铁)<br>[R067 待核](../characters/C067/#待核图片)|头巾、侧脸与旅装|第 7、8、28 集待核|
 |[**冗祐**](stills.md#冗祐)<br>待截图<br>[PV12-C068 分集图](episode-images.md#冗祐的水状轮廓与玉叶的侧面)|单体与附身分开|第 12、13 集待核|
 |[**尹洒**](stills.md#尹洒)<br>待截图|翼端、尾部、四肢与足爪<br>第 10、12 集|首张可辨认正片图待补|

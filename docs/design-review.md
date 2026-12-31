@@ -1,5 +1,14 @@
 # 造型确认记录
 
+## 微真与少春分集图待核
+
+2027-01-01 核看 Tubi 分集图。点图可回到分集页。两图均无角色署名和时间码，逐张确认前不计截图、造型或取色。
+
+|图号|分集图|可见细节与疑点|
+|---|---|---|
+|[R066B · 第 7 集](../characters/C066/)|[<img src="https://canvas-lb.tubitv.com/opts/xBT1vh_rPeAxtQ==/3620d294-6c82-44ee-8d55-4c9071fd67c6/CJgDEMcEOgUxLjEuOQ==" width="136" alt="R066B">](https://tubitv.com/tv-shows/556871/s01-e07-shadow-of-the-moon-sea-of-the-shadow-pt-7)|正面平视，绿头巾下露黑色鬓发，头顶双环髻，蓝眼、粉色立领，背景有树叶和彩色横条。胸下与鞋出画。与 R066 的头巾及发髻相似，未见卖糖少女，能否认作微真？|
+|[R086B · 第 11 集](../characters/C086/)|[<img src="https://canvas-lb.tubitv.com/opts/8dXLbeNjxM5JUw==/b64cf263-67ef-4237-a93c-517262320ee9/CJgDEMcEOgUxLjEuOQ==" width="136" alt="R086B">](https://tubitv.com/tv-shows/556875/s01-e11-shadow-of-the-moon-sea-of-the-shadow-pt-11)|背向回头，左侧画缘裁去部分面部。齐刘海，黑髻绕白珠，浅青肩衣、深蓝领，腰脚出画。与 R086 的珠饰和领色相似，未见六太，能否认作回忆中的少春？|
+
 ## 林间人物与两组宫装候选
 
 [Prime Video 分集页](https://www.primevideo.com/-/zh_TW/detail/0MA4SZJMYA9Y9HUXZ04KL9W7XU) · 2026-12-31 核看。下列图均无时间码、未逐人署名。仅供逐图确认，不计人物覆盖、截图或取色。
@@ -268,20 +277,20 @@ R056B · [RENOTE 图注](https://renote.net/articles/9630/page/2) · 暗红背�
 
 ## 旅艺人母女待核
 
-R065、R066、R067 已同步到[卖糖玉叶](../characters/C065/)、[微真](../characters/C066/)和[黄铁](../characters/C067/)的待核栏。外链本轮未能重新加载，均保持未采纳。
+R065、R066、R067 已同步到[卖糖玉叶](../characters/C065/)、[微真](../characters/C066/)和[黄铁](../characters/C067/)的待核栏。2027-01-01 重新查看三张外链，更正发饰、衣领和角度，身份仍待核。
 
 [RENOTE 人物条目](https://renote.net/articles/9630/page/3) 标注图片来自 NeoApo。以下两图没有正片时间码，仅供辨认，不进已采纳造型、配色或截图统计。
 
 |候选编号|来源缩略图|待核内容|
 |---|---|---|
-|R065 · 卖糖玉叶|![候选少女](https://renote.net/files/blobs/proxy/eyJfcmFpbHMiOnsiZGF0YSI6MTAxMzcwLCJwdXIiOiJibG9iX2lkIn19--596a2010aee6dac8b46246c66fb36d8066eea62e/5ed2dc77846c2d9fd699f9c5e66efbbe.png)|双髻、额饰及红衣是否对应金田朋子配音的卖糖少女？署名「玉葉」另有同名角色。|
-|R066 · 微真|![候选微真](https://renote.net/files/blobs/proxy/eyJfcmFpbHMiOnsiZGF0YSI6MTIwMDI2LCJwdXIiOiJibG9iX2lkIn19--09907630080446cd610ad533ba843f2784d83b5f/3431167ddf627ee36e6f970ec9d31baf.png)|盘髻、浅色衣领的女性是否为微真？图中没有母女同框或场景标记。|
+|R065 · 卖糖玉叶|![候选少女](https://renote.net/files/blobs/proxy/eyJfcmFpbHMiOnsiZGF0YSI6MTAxMzcwLCJwdXIiOiJibG9iX2lkIn19--596a2010aee6dac8b46246c66fb36d8066eea62e/5ed2dc77846c2d9fd699f9c5e66efbbe.png)|俯视，仰脸微笑，棕色碎刘海，两侧粉色发饰，淡紫交领内露灰绿衣层。腰脚出画。未见糖艺道具，能否认作卖糖玉叶？需排除同名的碧霞玄君。|
+|R066 · 微真|![候选微真](https://renote.net/files/blobs/proxy/eyJfcmFpbHMiOnsiZGF0YSI6MTIwMDI2LCJwdXIiOiJibG9iX2lkIn19--09907630080446cd610ad533ba843f2784d83b5f/3431167ddf627ee36e6f970ec9d31baf.png)|近正面，绿头巾横额，深色双环髻，蓝眼，灰粉叠领配深色外衣。画左下露出一小片棕发，胸下及脚出画。绿头巾女性是否为微真？仅凭左下角棕发无法确认母女同框。|
 
 ## 旅艺人黄铁待核
 
 [![R067 黄铁候选图](https://renote.net/files/blobs/proxy/eyJfcmFpbHMiOnsiZGF0YSI6MTIwMDI1LCJwdXIiOiJibG9iX2lkIn19--ffa3ed806337b798f99f852ec77aecc98be461f0/7171d58d6dc7a0a6d83412af4a2e1b5d.png)](https://renote.net/articles/9630/page/3)
 
-R067 · [RENOTE 黄鉄条目](https://renote.net/articles/9630/page/3) 标注来自 NeoApo。戴深色头巾的男性侧脸，仅见头肩，无原集时间码。尚不能凭此图核实是黄铁本人，暂不纳入 [C067](../characters/C067/) 可用造型。
+R067 · [RENOTE 黄鉄条目](https://renote.net/articles/9630/page/3) 标注来自 NeoApo。正面皱眉露齿，红头巾、黑短发和两侧长鬓发，绿色交领内露白衣，外披灰衣。胸下及脚出画。无原集时间码。尚不能凭此图核实是黄铁本人，暂不纳入 [C067](../characters/C067/) 可用造型。
 
 ## 第27集骑兽待核
 
