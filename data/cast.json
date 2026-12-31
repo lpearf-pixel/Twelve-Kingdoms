@@ -5697,6 +5697,30 @@
       "读音与国别据人物索引，不能据此定位封面。"
     ],
     [
+      "泰麒",
+      "winterWall11",
+      "出版目录",
+      "《冬荣》新潮第9页、白心第17及55页（未验图）。展目125、126均列骁宗与泰麒。125另列廉麟、鸭世卓。127列泰麒、廉麟、廉王。不能据此把第17页的场景定为庭院，或套用蓬山时期服装。"
+    ],
+    [
+      "骁宗",
+      "winterWall11",
+      "出版目录",
+      "《冬荣》新潮第9页、白心第17页（未验图）。展目125、126均列骁宗与泰麒。白心第55页（127）列的是廉王、廉麟和泰麒，不能据此给骁宗补图。"
+    ],
+    [
+      "月溪",
+      "moonWall11",
+      "出版目录",
+      "《乘月》新潮第73页、白心第105页（未验图）。展目128列月渓，129列「月渓・青」。第二人只记作「青」，暂不归入桓魋档案，也不能确定是交信场面。"
+    ],
+    [
+      "乐俊",
+      "letterWall11",
+      "出版目录",
+      "《书简》新潮第137页、白心第149页（未验图）。展目130、131均列「楽俊・鳥」。未说明乐俊为鼠形或人形，不能由鸟在列推断送信方向。"
+    ],
+    [
       "廉王",
       "catC118",
       "出版目录",
@@ -6413,6 +6437,18 @@
     "kaeiName": [
       "十二国记史书编纂室 · 花影（二手）",
       "https://hensan.sakura.ne.jp/db/database/12kokuki/data/jinbutsu/kaei.htm"
+    ],
+    "winterWall11": [
+      "姬路展目 · 冬荣 125–127",
+      "https://yamadakawaraban.ninja-web.net/event2025_12himeji_Episode_Novel_TwelveKingdoms_Illustration.pdf#page=3"
+    ],
+    "moonWall11": [
+      "姬路展目 · 乘月 128–129",
+      "https://yamadakawaraban.ninja-web.net/event2025_12himeji_Episode_Novel_TwelveKingdoms_Illustration.pdf#page=3"
+    ],
+    "letterWall11": [
+      "姬路展目 · 书简 130–131",
+      "https://yamadakawaraban.ninja-web.net/event2025_12himeji_Episode_Novel_TwelveKingdoms_Illustration.pdf#page=3"
     ],
     "catC118": [
       "姬路展小说插画目录 · 冬荣两版插画",

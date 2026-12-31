@@ -193,7 +193,7 @@
     26,
     40
   ],
-  "artbook_pages": "84a全身与背面 AG30a，84b表情5态 AG30b（仅展目）",
+  "artbook_pages": "84a全身与背面 AG30a，84b表情5态 AG30b（仅展目），《乘月》新潮第73页、白心第105页（仅目录）",
   "turnaround": "未核齐",
   "missing": "正面与背面站姿",
   "production_ready": false,
@@ -256,6 +256,12 @@
       "url": "https://www.shinchosha.co.jp/12kokuki/campaign/character30th_result.html",
       "kind": "出版方名单 · 检索名与读音",
       "notes": "月渓 げっけい。仅据名单同项收录，假名去空格。"
+    },
+    {
+      "source": "姬路展目 · 乘月 128–129",
+      "url": "https://yamadakawaraban.ninja-web.net/event2025_12himeji_Episode_Novel_TwelveKingdoms_Illustration.pdf#page=3",
+      "kind": "出版目录",
+      "notes": "《乘月》新潮第73页、白心第105页（未验图）。展目128列月渓，129列「月渓・青」。第二人只记作「青」，暂不归入桓魋档案，也不能确定是交信场面。"
     }
   ]
 }
