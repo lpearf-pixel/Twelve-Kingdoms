@@ -1,5 +1,13 @@
 # 人物定装与造型参考
 
+## 戴国卷四与海边插画查页
+
+[姬路小说展目](https://yamadakawaraban.ninja-web.net/event2025_12himeji_Episode_Novel_TwelveKingdoms_Illustration.pdf#page=4)与[新潮社第四卷](https://www.shinchosha.co.jp/book/124065/)。仅有目录，人物排列、姿势、裁脚和颜色均待核。同页列名不能证明人物关系或当时知情范围。
+
+- [展目183](https://yamadakawaraban.ninja-web.net/event2025_12himeji_Episode_Novel_TwelveKingdoms_Illustration.pdf#page=4) · 展目183列罗睺、骁宗。《白银之墟》卷四第十九章31页，《青阳之曲》105页。原页未见，位置和形态待核。
+- [展目184](https://yamadakawaraban.ninja-web.net/event2025_12himeji_Episode_Novel_TwelveKingdoms_Illustration.pdf#page=4) · 展目184列霜元、李斋、骁宗。《白银之墟》卷四第二十章135页，《青阳之曲》106页。原页未见，位置和形态待核。
+- [展目13](https://yamadakawaraban.ninja-web.net/event2025_12himeji_Episode_Novel_TwelveKingdoms_Illustration.pdf#page=1) · 展目13列傲滥、白汕子、泰麒。新潮《魔性之子》第十一章海边479页，《青阳之曲》40页。原页未见，位置和形态待核。分别查海边的兽形与第19集眼部，不能互相核色。
+
 [阳子、珠晶、供麒与夕晖的取色对照](character-assets.md#同一镜头的明暗与遮挡) · 4 张已有截图补注，新增 10 个取色点。
 
 [第 28 集珠晶左袖与供麒袍边](character-assets.md#束髻与领巾及宫装背面) · 17:36 俯拍同框补测，珠晶鞋仍被遮。另补阳子束髻与虎啸领巾，共 6 个取色点，未增截图。
@@ -435,7 +443,7 @@ BOOK2R-C003 · 鼠形仰望阳子，圆耳、眼周深浅毛色分界、口鼻�
 
 [蓬山衣饰与转章对谈](character-assets.md#蓬山衣饰与转章对谈) · 泰麒背徽、蓉可披帛和阳子分期查询。第 20 集六太双臂交叠，已更正手势。
 
-[正片取色覆盖](character-assets.md#正片取色覆盖) · 32 名有截图的角色均有镜头色样。全库 114 人中尚有 82 人缺首张正片图，同装三视图另行核验。
+[正片取色覆盖](character-assets.md#正片取色覆盖) · 32 名有截图的角色均有镜头色样。全库 116 人中尚有 84 人缺首张正片图，同装三视图另行核验。
 
 [雁国官服与李斋升山装](character-assets.md#雁国官服与李斋升山装) · 帷湍、成笙和李斋首次有镜头色卡。第 28 集 18:13 的珠晶与供麒仅用于在位期，阳子第 6 集行旅装和第 39 集初敕分开取色。
 
