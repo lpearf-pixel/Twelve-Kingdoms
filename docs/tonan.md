@@ -1,5 +1,11 @@
 # 珠晶与供麒｜《图南之翼》服装和视图
 
+## 白心版封面与升山装
+
+[<img width="169" src="https://img.chil-chil.net/goods_img/XL/00000969_XL.jpg" alt="图南之翼"/>](https://www.chil-chil.net/goodsDetail/goods_id/969/)
+
+[WH108-C017](https://www.chil-chil.net/goodsDetail/goods_id/969/) · [姬路展目108](https://yamadakawaraban.ninja-web.net/event2025_12himeji_Episode_Novel_TwelveKingdoms_Illustration.pdf#page=3)　斜身倚着虎首，面向画面微笑，手托脸颊。头饰向画右伸出，末端垂坠。浅黄色宽袖、深红肩穗、浅色领边可见。书腰遮住下部，双脚不可辨。封面未标场次，不能认作升山装或供麒初遇。图中的虎首不作为供麒形态证据。
+
 [第 28 集 18:13 的珠晶上背与供麒膝部](character-assets.md#行旅袖褶与初敕束发、恭国宫装和天犬耳形)仅供在位宫装参考。两人均未见鞋，升山服装仍待核。
 
 [第 27 集 05:42 宫装取色](character-assets.md#同一镜头的明暗与遮挡) · 珠晶坐姿腰饰与供麒背发，仅用于在位阶段。

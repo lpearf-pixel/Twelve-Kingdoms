@@ -1,5 +1,16 @@
 # 人物定装与造型参考
 
+## 白心版四幅彩封
+
+2026-12-31 核看书目页缩略图，按[姬路展目14、15](https://yamadakawaraban.ninja-web.net/event2025_12himeji_Episode_Novel_TwelveKingdoms_Illustration.pdf#page=1)、[44](https://yamadakawaraban.ninja-web.net/event2025_12himeji_Episode_Novel_TwelveKingdoms_Illustration.pdf#page=2)及[108](https://yamadakawaraban.ninja-web.net/event2025_12himeji_Episode_Novel_TwelveKingdoms_Illustration.pdf#page=3)对照人物。四幅图共五条人物记录，仅作出版参考。未核画集原页，未采样为动画色。
+
+|封面与出处|版本及编号|可见范围|
+|---|---|---|
+|[<img width="169" src="https://img.chil-chil.net/goods_img/XL/00000969_XL.jpg" alt="图南之翼"/>](https://www.chil-chil.net/goodsDetail/goods_id/969/)<br>[图南之翼](https://www.chil-chil.net/goodsDetail/goods_id/969/)|1996 年 2 月<br>`wh108`|**珠晶 · WH108-C017**　斜身倚着虎首，面向画面微笑，手托脸颊。头饰向画右伸出，末端垂坠。浅黄色宽袖、深红肩穗、浅色领边可见。书腰遮住下部，双脚不可辨。封面未标场次，不能认作升山装或供麒初遇。|
+|[<img width="120" src="https://img.chil-chil.net/goods_img/XL/00000196_XL.jpg" alt="风之海 迷宫之岸 下卷"/>](https://www.chil-chil.net/goodsDetail/goods_id/196/)<br>[风之海 迷宫之岸 下卷](https://www.chil-chil.net/goodsDetail/goods_id/196/)|1993 年 4 月<br>`wh044`|**泰麒 · WH044-C021**　画面下半部可辨深色兽身与浅色长鬃，身体横向伸展，腿向画左下伸出。缩略图较小，四蹄和角的细节不清。仅供兽形轮廓参考，不推断人形衣色或回戴时期造型。|
+|[<img width="169" src="https://img.chil-chil.net/goods_img/XL/00000099_XL.jpg" alt="月之影 影之海 上卷"/>](https://www.chil-chil.net/goodsDetail/goods_id/99/)<br>[月之影 影之海 上卷](https://www.chil-chil.net/goodsDetail/goods_id/99/)|1992 年 6 月<br>`wh014`|**中岛阳子 · WH014-C001**　躯干斜背，头转向画右上方。红发低束，灰蓝短上衣露出后腰，宽松下装在膝边堆褶。屈腿坐姿，一只棕鞋可辨，另一脚不可辨。不能据此补电视行旅装平视背面。|
+|[<img width="169" src="https://img.chil-chil.net/goods_img/XL/00000101_XL.jpg" alt="月之影 影之海 下卷"/>](https://www.chil-chil.net/goodsDetail/goods_id/101/)<br>[月之影 影之海 下卷](https://www.chil-chil.net/goodsDetail/goods_id/101/)|1992 年 7 月<br>`wh015`|**中岛阳子 · WH015-C001**　前景近正面，眉头内收，红发垂向画右。浅绿衣外有浅蓝宽袖，抬臂横过胸前，剑刃斜向画右下。腰下裁切，未见鞋。与上卷灰蓝衣分查。<br>**景麒 · WH015-C002**　后景向画左侧望，浅金长发落到胸前，黑色衣面外缘有浅色条带。前景阳子遮住胸腹，双脚出画。与阳子共用一张封面。|
+
 ## 黄昏之岸与冬荣的分版查图
 
 [<img src="https://img.chil-chil.net/goods_img/XL/00005124_XL.jpg" width="169" alt="白心版黄昏之岸上卷封面"/>](https://www.chil-chil.net/goodsDetail/goods_id/5124/)
