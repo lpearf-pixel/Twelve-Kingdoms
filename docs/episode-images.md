@@ -1,5 +1,18 @@
 # 分集彩色参考
 
+## 渡海校服与芥瑚翼羽
+
+[Hulu 日本第 2 集](https://www.hulu.jp/the-twelve-kingdoms/assets?ht=episode&so=ena) · 2026-12-31。按 UN02 已收构图分人补注，时间码待核。骑坐姿势无法核站姿，坐骑头部不全，暂不归人。
+
+[![渡海同框](https://images.prod.hjholdings.tv/d3urerHm/uploads/migration/4ca2627b-426d-4071-8cf9-36092908af1c.jpg?h=447&q=80&w=331)](https://www.hulu.jp/the-twelve-kingdoms/assets?ht=episode&so=ena)
+
+|人物与图号|画面所见|缩图取色|
+|---|---|---|
+|[中岛阳子](../characters/C001/) · UN02-C001|画左，额前短发分束，长发沿肩背落到腰后，盖住后领。胸前浅色结带露在发束之间，深色长袖伸至手腕，手指张开搭在坐骑背上。鞋出画。|肩后发束 (163, 85) `#3B291E`|
+|[芥瑚](../characters/C051/) · UN02-C051|画右，靠阳子一侧的翼尖向内下弯，另一翼外缘出画，长羽斜向右下。浅色躯干侧面有紫色弧纹，前臂挡住部分纹路，足部出画。|画右翼亮面 (292, 54) `#CACACA`|
+
+两处样本均取自本次返回的 331×186 PNG，左上角为零点，取 5×5 像素逐通道中位数。仅供渡海段 `crossing02` 夜景对照，未并入正片色卡。缩图 SHA-256 为 `33c023b622b2128b1c0b7972f87c7f714bfcbfd3db898d5ecb78789cd1a10501`。
+
 ## 阳子暮色特写与六太及杉本的面部细节
 
 2026-12-30 查阅 [Hulu 日本分集页](https://www.hulu.jp/the-twelve-kingdoms/assets?ht=episode&so=ena)。按既有图号补注，不另计新图。三张均未见鞋，时间码待核。取色基于本次返回的 331 × 186 PNG，从左上角零起算，取 5 × 5 像素各通道中位数。仅代表该平台画面的光照，不替换正片色卡。
