@@ -1,5 +1,32 @@
 # 人物定装与造型参考
 
+## 阳子持剑双鞋与幼年泰麒襟扣
+
+2026-12-31 核看讲谈社《十二国记》动画脚本集第 1 至 3 册的书目缩略图。取色以各自原缩图左上角为零点，取 5×5 像素逐通道中位数。只记录出版图像，不能用来确定动画原色或时间码。
+
+[<img src="https://img.chil-chil.net/goods_img/XL/00006440_XL.jpg" alt="十二国记 动画脚本集 第1册" width="169"/>](https://www.chil-chil.net/goodsDetail/goods_id/6440/) · 十二国记 动画脚本集 第1册 · ISBN 9784062556255
+
+- **SC01-C001 · 中岛阳子**　画左朝右跨步，头、躯干和两脚入画。高束红发向后飘，后手握鞘，前手持剑斜指右下。深色长袖，灰蓝腰布向后展开，裤脚收窄，露踝。前脚深色低帮鞋横向可见，后跟抬起的一脚仅见鞋端和侧缘。躯干有转角，不能作严格侧视。与 DVD006 持剑构图相近，仅补查鞋和腰布，不计独立动作。 出版缩图 170×240，上衣 (51，70) #1A1B21、腰布 (43，115) #59667E。
+- **SC01-C002 · 景麒**　右下朝画右侧脸，浅金长发披至下缘，额顶被书名遮住，肩下出画，未见鞋。 出版缩图 170×240，垂发暗面 (130，197) #A09689。
+
+[<img src="https://img.chil-chil.net/goods_img/XL/00006527_XL.jpg" alt="十二国记 动画脚本集 第2册" width="169"/>](https://www.chil-chil.net/goodsDetail/goods_id/6527/) · 十二国记 动画脚本集 第2册 · ISBN 9784062556293
+
+- **SC02-C001 · 中岛阳子**　后景正面，平顶冠两侧有垂饰，红发散在黄袖外侧，深色立领外叠浅色交领和珠串。前景人物遮住躯干下部，双脚不见。不能作初敕朝服的含鞋站姿。 出版缩图 168×240，画右黄袖 (85，85) #FBF868。
+
+[<img src="https://img.chil-chil.net/goods_img/XL/00007679_XL.jpg" alt="十二国记 动画脚本集 第3册" width="169"/>](https://www.chil-chil.net/goodsDetail/goods_id/7679/) · 十二国记 动画脚本集 第3册 · ISBN 9784062556941
+
+- **SC03-C021 · 泰麒**　幼年人形在左前方，头略转向画右，嘴角上扬。黑发贴颊，浅灰交领外有白边，金色双圆扣之间连短横件，袖口有白边，手边见粉花。腰下及鞋出画。 出版缩图 169×240，深色袖面 (13，206) #4D435B、浅灰领 (34，176) #AEACBE。
+- **SC03-C022 · 骁宗**　后景朝画左，银白发后束，两绺长发垂至胸前，深色披肩有横向褶层。画右露灰绿衣袖和金色护臂，书名遮住肩侧，下身出画。 出版缩图 169×240，画右衣袖 (146，155) #677F7C。
+
+### 东之海神白心版坐姿
+
+[姬路展目 61](https://yamadakawaraban.ninja-web.net/event2025_12himeji_Episode_Novel_TwelveKingdoms_Illustration.pdf#page=2)列尚隆与六太，对应《久远之庭》10 页。仅核小说封面缩略图，未核画集内页。
+
+[<img src="https://img.chil-chil.net/goods_img/XL/00000407_XL.jpg" alt="东之海神 西之沧海 白心版" width="124"/>](https://www.chil-chil.net/goodsDetail/goods_id/407/) · 东之海神 西之沧海 白心版 · ISBN 9784062551687
+
+- **WH061-C030 · 尚隆**　坐姿，脸偏向画左，手靠近颊侧，红色长衣搭在膝旁。前伸的靴面和另一侧下垂的靴尖都在画内，浅色裤腿与靴筒交界处的纹样不清。
+- **WH061-C031 · 六太**　画左浅金发，头部靠近尚隆手臂，深色衣面与青色衣褶交叠。身形较小，足部归属不清，不能判断鞋式。
+
 ## 黄昏之岸白心版下卷
 
 [<img src="https://img.chil-chil.net/goods_img/XL/00005126_XL.jpg" width="169" alt="黄昏之岸 晓之天 白心版下卷"/>](https://www.chil-chil.net/goodsDetail/goods_id/5126/) · [姬路展目 142](https://yamadakawaraban.ninja-web.net/event2025_12himeji_Episode_Novel_TwelveKingdoms_Illustration.pdf#page=4) · 《久远之庭》第 15 页，讲谈社 2001 年 5 月，ISBN 9784062555500。
