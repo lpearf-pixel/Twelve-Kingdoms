@@ -61,7 +61,7 @@ sources.update(data.get('credit_sources', {}))
 # Chapter excerpts are primary narrative text even when hosted on a book page.
 novel_text_sources = {
     'windLower12', 'windLower16', 'tonan13', 'bird13',
-    'citeWind10', 'citeWind20', 'tonanInnTW', 'windSpringTW', 'winterTW',
+    'citeWind10', 'citeWind20', 'tonanInnTW', 'windSpringTW', 'winterTW', 'silver19TW',
     'twilightGardenTW', 'birdTW', 'moonRoofTW', 'sea14Root', 'sea25Root', 'sea25Snow',
 }
 edges = []

@@ -9,12 +9,30 @@
   ],
   "group": "戴国与蓬山",
   "role": "驺虞，姬路展目47、57列名",
-  "focus": "头部、斑纹、四足与尾部",
-  "variants": [],
+  "focus": "头部、斑纹、四足与尾部，小说白毛黑纹，纹样位置待核",
+  "variants": [
+    {
+      "id": "keito",
+      "title": "小说 · 骁宗重返朝廷后",
+      "note": "白毛黑纹。纹路形状、分布及足部待验图。",
+      "frame_ids": []
+    }
+  ],
   "frames": [],
   "colors": [],
   "publications": [],
   "relations": [
+    {
+      "subject": "C022",
+      "object": "C095",
+      "subject_name": "骁宗",
+      "object_name": "计都",
+      "relation": "重返朝廷后又赴黄海，最终捕获",
+      "period": "小说《白银之墟》卷四第十九章回忆。与早年两人参加的狩猎分开。",
+      "source": "尖端《白银之墟 玄之月》卷四第十九章（承前）第1节 · 函养山设陷阱时的回忆（城邦试读，无印页）",
+      "url": "https://www.cite.com.tw/book?id=85410",
+      "evidence": "novel_text"
+    },
     {
       "subject": "C095",
       "object": "C022",
@@ -33,6 +51,13 @@
   "missing": "封底单兽图、同场识别与全身三面",
   "production_ready": false,
   "knowledge_notes": [
+    {
+      "source": "尖端《白银之墟 玄之月》卷四第十九章（承前）第1节 · 函养山设陷阱时的回忆（城邦试读，无印页）",
+      "url": "https://www.cite.com.tw/book?id=85410",
+      "kind": "小说正文",
+      "notes": "骁宗回忆中捕获的白毛黑纹驺虞。函养山眼前那头黑毛白纹，毛色相反。白毛本身不足以认定第18集白兽的身份。",
+      "variant": "keito"
+    },
     {
       "source": "姬路展目47、57 · 仅目录",
       "url": "https://yamadakawaraban.ninja-web.net/event2025_12himeji_Episode_Novel_TwelveKingdoms_Illustration.pdf#page=2",
