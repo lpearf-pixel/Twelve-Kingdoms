@@ -1,5 +1,7 @@
 # 人物定装与造型参考
 
+[第 28 集 18:13 的珠晶上背与供麒膝部](character-assets.md#行旅袖褶与初敕束发、恭国宫装和天犬耳形)仅供在位宫装参考。两人均未见鞋，升山服装仍待核。
+
 ## 戴国卷四与海边插画查页
 
 [姬路小说展目](https://yamadakawaraban.ninja-web.net/event2025_12himeji_Episode_Novel_TwelveKingdoms_Illustration.pdf#page=4)与[新潮社第四卷](https://www.shinchosha.co.jp/book/124065/)。仅有目录，人物排列、姿势、裁脚和颜色均待核。同页列名不能证明人物关系或当时知情范围。

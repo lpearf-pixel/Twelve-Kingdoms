@@ -1,5 +1,7 @@
 # 十二国记｜原著与动画补完研究
 
+[第 28 集 18:13 的珠晶上背与供麒膝部](docs/character-assets.md#行旅袖褶与初敕束发、恭国宫装和天犬耳形)仅供在位宫装参考。两人均未见鞋，升山服装仍待核。
+
 [罗睺、霜元与傲滥的查页依据](docs/portraits.md#戴国卷四与海边插画查页) · 新增两份出版待查档案。第 18 集[泰麒背面](assets/stills/ep18/18-45.jpg)和[李斋升山装](assets/stills/ep18/20-05.jpg)补录四处镜头色，均未见鞋。
 
 [阳子、珠晶、供麒与夕晖的取色对照](docs/character-assets.md#同一镜头的明暗与遮挡) · 4 张已有截图补注，新增 10 个取色点。
@@ -306,7 +308,7 @@
 
 [景麒](characters/C002/) · [乐俊](characters/C003/) · [铃](characters/C004/) · [祥琼](characters/C005/) · [泰麒](characters/C021/) · [骁宗](characters/C022/) · [李斋](characters/C023/) · [尚隆](characters/C030/) · [六太](characters/C031/)
 
-[姓名查询](characters/index.json) · [关系表](characters/relations.json) · [单人数据示例](characters/C001/profile.json)。个人页包含同框补注和新增取色，[66 张正片截图、108 条人物标注](docs/stills.md)与[444 个实测取色点](docs/character-assets.md)分开计数。
+[姓名查询](characters/index.json) · [关系表](characters/relations.json) · [单人数据示例](characters/C001/profile.json)。个人页包含同框补注和新增取色，[66 张正片截图、108 条人物标注](docs/stills.md)与[449 个实测取色点](docs/character-assets.md)分开计数。
 
 |[渡边老师](characters/C053/) · 01 集 10:36|[天犬](characters/C052/)与更夜 · 41 集 09:16|
 |---|---|
