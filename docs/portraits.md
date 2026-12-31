@@ -1,5 +1,14 @@
 # 人物定装与造型参考
 
+## 黄昏之岸与冬荣的分版查图
+
+[<img src="https://img.chil-chil.net/goods_img/XL/00005124_XL.jpg" width="169" alt="白心版黄昏之岸上卷封面"/>](https://www.chil-chil.net/goodsDetail/goods_id/5124/)
+
+**WH141-C001 · 中岛阳子**　[讲谈社书目](https://www.kodansha.co.jp/book/products/0000192520) · [封面缩略图出处](https://www.chil-chil.net/goodsDetail/goods_id/5124/) · [展目141、148](https://yamadakawaraban.ninja-web.net/event2025_12himeji_Episode_Novel_TwelveKingdoms_Illustration.pdf#page=4)。画面上方红发人物向画右侧转，露出一只蓝绿色眼睛，额前短发向两侧散开。仅见头部，无法判断衣装和鞋履。左侧与下方人物位置待核。仅作出版色参考，不并入 TV 行旅装、初敕或冠服。
+
+- [花影](../characters/C117/)与李斋也列在展目141，但目录未标位置。白心上卷第123页可另查戴国重臣群像。未核内页，不据同列推定人物关系或当时知情范围。
+- [廉王](../characters/C118/)与[廉麟](../characters/C059/)分查。[展目125、127](https://yamadakawaraban.ninja-web.net/event2025_12himeji_Episode_Novel_TwelveKingdoms_Illustration.pdf#page=3)分别对应《冬荣》新潮第9页和白心第55页。前者列鴨世卓，后者列廉王，[名号对照](https://renote.net/articles/9630/page/13)仅用于检索。均未核原图。
+
 [第 28 集 18:13 的珠晶上背与供麒膝部](character-assets.md#行旅袖褶与初敕束发、恭国宫装和天犬耳形)仅供在位宫装参考。两人均未见鞋，升山服装仍待核。
 
 ## 戴国卷四与海边插画查页
@@ -445,7 +454,7 @@ BOOK2R-C003 · 鼠形仰望阳子，圆耳、眼周深浅毛色分界、口鼻�
 
 [蓬山衣饰与转章对谈](character-assets.md#蓬山衣饰与转章对谈) · 泰麒背徽、蓉可披帛和阳子分期查询。第 20 集六太双臂交叠，已更正手势。
 
-[正片取色覆盖](character-assets.md#正片取色覆盖) · 32 名有截图的角色均有镜头色样。全库 116 人中尚有 84 人缺首张正片图，同装三视图另行核验。
+[正片取色覆盖](character-assets.md#正片取色覆盖) · 32 名有截图的角色均有镜头色样。全库 118 人中尚有 86 人缺首张正片图，同装三视图另行核验。
 
 [雁国官服与李斋升山装](character-assets.md#雁国官服与李斋升山装) · 帷湍、成笙和李斋首次有镜头色卡。第 28 集 18:13 的珠晶与供麒仅用于在位期，阳子第 6 集行旅装和第 39 集初敕分开取色。
 

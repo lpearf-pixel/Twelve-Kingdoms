@@ -138,6 +138,8 @@
 
 **小说 · 屋顶至防波堤** `roof_port`　港边制服与随身物。仅正文，不指认 TV 镜头。　暂无已归类镜头
 
+**出版 · 黄昏之岸白心上卷封面** `wh141`　仅看发型和眼部。与新潮版及电视各套服装分开。　暂无已归类镜头
+
 ## 人物关系与发生时点
 
 - [冗祐](../C068/) → [中岛阳子](../C001/)　在阳子自疑时劝她接受王位 · TV 第12集，阳子听到冗祐开口后，尚未据此作出答复　[TV 第12集 · 英文字幕转录，待对日语原声](https://subtitlecat.com/subs/1691/The%20Twelve%20Kingdoms%20-%2012.html)
@@ -655,6 +657,8 @@ AC14552 · 正面 · 见鞋 · 项目已采纳（school）　蓬莱校服，深�
 ![十二国记的世界 · 风之万里 黎明之空篇 DVD 封绘](https://cdn.suruga-ya.jp/pics_webp/boxart_m/128013446m.jpg.webp)
 
 [DVD023-C001 十二国记的世界 · 风之万里 黎明之空篇 · DVD 封绘](https://www.suruga-ya.jp/kaitori/kaitori_detail/128013446)　动画设定画集 23 页，姬路展目 295。中部近正面，红紫长发高束，额发偏分，红色披巾横过胸前并向画右垂下，露灰蓝甲片。前景遮住腰腿，不能核鞋。 · [出版色，已核包装放大图，未核画集内页](https://cdn.suruga-ya.jp/pics_webp/boxart_m/128013446m.jpg.webp)
+
+[WH141-C001 黄昏之岸 晓之天 白心上卷 · 彩色卷封](https://www.chil-chil.net/goodsDetail/goods_id/5124/)　画面上方红发人物向画右侧转，露出一只蓝绿色眼睛，额前短发向两侧散开。仅见头部，无法判断衣装和鞋履。左侧与下方人物位置待核。 · [已核出版缩略图，展目141，未取色](https://img.chil-chil.net/goods_img/XL/00005124_XL.jpg)
 
 ![月之影 影之海 卷封](https://www.shinchosha.co.jp/12kokuki/img/common/book/124052/pc_book.png)
 

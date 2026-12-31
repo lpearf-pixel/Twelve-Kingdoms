@@ -1,0 +1,44 @@
+{
+  "schema": 1,
+  "id": "C117",
+  "name": "花影",
+  "aliases": [
+    "かえい"
+  ],
+  "group": "戴国与蓬山",
+  "role": "戴国人物",
+  "focus": "分辨封面人物，核对群像中的朝服与冠帽",
+  "variants": [
+    {
+      "id": "twilight_wh",
+      "title": "出版 · 黄昏之岸白心上卷",
+      "note": "仅供查页，人物位置与服色待核。",
+      "frame_ids": []
+    }
+  ],
+  "frames": [],
+  "colors": [],
+  "publications": [],
+  "relations": [],
+  "candidate_episodes": [],
+  "artbook_pages": "《黄昏之岸》白心上卷封面及第二章123页，人物待核",
+  "turnaround": "未核齐",
+  "missing": "可辨认出版图及同装全身正侧背",
+  "production_ready": false,
+  "knowledge_notes": [
+    {
+      "source": "姬路展小说插画目录 · 黄昏之岸白心上卷",
+      "url": "https://yamadakawaraban.ninja-web.net/event2025_12himeji_Episode_Novel_TwelveKingdoms_Illustration.pdf#page=4",
+      "kind": "出版目录",
+      "notes": "《黄昏之岸》白心上卷封面及第二章123页。展目141列阳子、李斋与花影。已见封面缩略图，花影位置待核。展目148另列骁宗、李斋、花影与戴国重臣，未见插画原页。",
+      "variant": "twilight_wh"
+    },
+    {
+      "source": "十二国记史书编纂室 · 花影（二手）",
+      "url": "https://hensan.sakura.ne.jp/db/database/12kokuki/data/jinbutsu/kaei.htm",
+      "kind": "小说人名索引（待核）",
+      "notes": "读音与国别据人物索引，不能据此定位封面。",
+      "variant": "twilight_wh"
+    }
+  ]
+}

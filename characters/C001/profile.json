@@ -412,6 +412,12 @@
       "title": "小说 · 屋顶至防波堤",
       "note": "港边制服与随身物。仅正文，不指认 TV 镜头。",
       "frame_ids": []
+    },
+    {
+      "id": "wh141",
+      "title": "出版 · 黄昏之岸白心上卷封面",
+      "note": "仅看发型和眼部。与新潮版及电视各套服装分开。",
+      "frame_ids": []
     }
   ],
   "frames": [
@@ -1621,6 +1627,17 @@
       "status": "出版色，已核包装放大图，未核画集内页",
       "date": "2026-12-31",
       "variant": "dvd023"
+    },
+    {
+      "id": "WH141-C001",
+      "work": "黄昏之岸 晓之天 白心上卷",
+      "type": "彩色卷封",
+      "notes": "画面上方红发人物向画右侧转，露出一只蓝绿色眼睛，额前短发向两侧散开。仅见头部，无法判断衣装和鞋履。左侧与下方人物位置待核。",
+      "source": "https://www.chil-chil.net/goodsDetail/goods_id/5124/",
+      "image": "https://img.chil-chil.net/goods_img/XL/00005124_XL.jpg",
+      "status": "已核出版缩略图，展目141，未取色",
+      "date": "2026-12-31",
+      "variant": "wh141"
     },
     {
       "id": "BOOK2",

@@ -115,7 +115,9 @@
     "英章": "C113",
     "氾王": "C114",
     "罗睺": "C115",
-    "霜元": "C116"
+    "霜元": "C116",
+    "花影": "C117",
+    "廉王": "C118"
   },
   "extra_colors": [],
   "aliases": {
@@ -524,6 +526,12 @@
         "小说 · 屋顶至防波堤",
         "",
         "港边制服与随身物。仅正文，不指认 TV 镜头。"
+      ],
+      [
+        "wh141",
+        "出版 · 黄昏之岸白心上卷封面",
+        "",
+        "仅看发型和眼部。与新潮版及电视各套服装分开。"
       ]
     ],
     "景麒": [
@@ -2500,6 +2508,22 @@
         "出版 · 白银之墟 · 展目184",
         "",
         "仅查页，未核原图。"
+      ]
+    ],
+    "花影": [
+      [
+        "twilight_wh",
+        "出版 · 黄昏之岸白心上卷",
+        "",
+        "仅供查页，人物位置与服色待核。"
+      ]
+    ],
+    "廉王": [
+      [
+        "winter_print",
+        "出版 · 冬荣两版插画",
+        "",
+        "仅供查页，人物位置与服色待核。"
       ]
     ]
   },
@@ -5459,6 +5483,30 @@
       "catalog13",
       "出版目录",
       "展目13列傲滥、白汕子、泰麒。新潮《魔性之子》第十一章海边479页，《青阳之曲》40页。原页未见，位置和形态待核。"
+    ],
+    [
+      "花影",
+      "catC117",
+      "出版目录",
+      "《黄昏之岸》白心上卷封面及第二章123页。展目141列阳子、李斋与花影。已见封面缩略图，花影位置待核。展目148另列骁宗、李斋、花影与戴国重臣，未见插画原页。"
+    ],
+    [
+      "花影",
+      "kaeiName",
+      "小说人名索引（待核）",
+      "读音与国别据人物索引，不能据此定位封面。"
+    ],
+    [
+      "廉王",
+      "catC118",
+      "出版目录",
+      "《冬荣》新潮扉绘9页及白心插画55页。展目125以鴨世卓列名，另列泰麒、骁宗、廉麟。展目127以廉王列名，另列泰麒、廉麟。两版均未见原图，不推定同一场景或同装。"
+    ],
+    [
+      "廉王",
+      "kingName",
+      "小说人名索引（待核）",
+      "名号对照用于检索。鴨世卓与高里卓分档。"
     ]
   ],
   "publication_variants": {
@@ -5548,7 +5596,8 @@
       "DVD014-C001": "dvd014",
       "DVD021-C001": "dvd021",
       "BOOK2R-C001": "moon_rat",
-      "BOOKKUON-C001": "kuon_cover"
+      "BOOKKUON-C001": "kuon_cover",
+      "WH141-C001": "wh141"
     },
     "乐俊": {
       "DVD023-C003": "dvd023",
@@ -6120,6 +6169,22 @@
     "catalog13": [
       "姬路展目13 · 仅目录",
       "https://yamadakawaraban.ninja-web.net/event2025_12himeji_Episode_Novel_TwelveKingdoms_Illustration.pdf#page=1"
+    ],
+    "catC117": [
+      "姬路展小说插画目录 · 黄昏之岸白心上卷",
+      "https://yamadakawaraban.ninja-web.net/event2025_12himeji_Episode_Novel_TwelveKingdoms_Illustration.pdf#page=4"
+    ],
+    "kaeiName": [
+      "十二国记史书编纂室 · 花影（二手）",
+      "https://hensan.sakura.ne.jp/db/database/12kokuki/data/jinbutsu/kaei.htm"
+    ],
+    "catC118": [
+      "姬路展小说插画目录 · 冬荣两版插画",
+      "https://yamadakawaraban.ninja-web.net/event2025_12himeji_Episode_Novel_TwelveKingdoms_Illustration.pdf#page=3"
+    ],
+    "kingName": [
+      "RENOTE · 廉王名号（二手）",
+      "https://renote.net/articles/9630/page/13"
     ]
   },
   "publication_panels": {
@@ -6372,6 +6437,14 @@
     },
     "霜元": {
       "catalog184": "silver"
+    },
+    "花影": {
+      "catC117": "twilight_wh",
+      "kaeiName": "twilight_wh"
+    },
+    "廉王": {
+      "catC118": "winter_print",
+      "kingName": "winter_print"
     }
   },
   "cast_namesakes": {
