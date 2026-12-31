@@ -7,7 +7,7 @@
   ],
   "group": "雁国",
   "role": "雁国官员",
-  "focus": "低冠、垂绳和胡须，第41集查当下衣摆绿边",
+  "focus": "低冠、垂绳和胡须，第41集查当下衣摆绿边，06:16 查后颈双层领",
   "variants": [
     {
       "id": "present",
@@ -46,7 +46,7 @@
       "time": "06:16",
       "source": "https://tubitv.com/tv-shows/556905/s01-e41-sea-god-of-the-east-azure-sea-of-the-west-pt-1",
       "view": "右向侧脸",
-      "notes": "中间短须，低冠两侧垂红绳。眉压低，眼向右，耳前绳垂至下颌。胸以下出画。",
+      "notes": "中间短须，低冠两侧垂红绳。眉压低，眼向右，耳前绳垂至下颌。胸以下出画。耳后发际呈短锯齿状。后颈下方的浅灰窄领斜向下颌，外侧紧贴一层深色宽领，和耳前垂绳分开。",
       "variant": "present",
       "path": "assets/stills/ep41/06-16.jpg",
       "url": "https://raw.githubusercontent.com/lpearf-pixel/Twelve-Kingdoms/main/assets/stills/ep41/06-16.jpg",
@@ -128,6 +128,15 @@
         347
       ],
       "frame": "TV41-18"
+    },
+    {
+      "part": "后颈深色外领",
+      "hex": "#292929",
+      "xy": [
+        293,
+        296
+      ],
+      "frame": "TV41-21"
     }
   ],
   "publications": [],
