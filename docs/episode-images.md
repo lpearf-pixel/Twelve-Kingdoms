@@ -1,5 +1,13 @@
 # 分集彩色参考
 
+## 幼年泰麒的表情与翻领
+
+[泰麒 C021](../characters/C021/) · 第 15 集 · `child` · [Hulu 日本 HU15-C021](#蓬山衣领与腰带) · 2026-12-31 复核。近正面，画右眼下有细亮痕，双唇微分。画左发尾向外翘，另一侧发束顺肩落下。浅蓝翻领两边各有折角，颈下可见两道短线。头顶与胸以下出画，未见鞋。时间码待核。
+
+画右可见手指拢住手腕，画面没有显示手臂与泰麒肩部相连。撤去 AT15-C021 将手部列入泰麒参考的旧注。两条记录按同一构图查阅，不推断手部所属或人物关系。
+
+Hulu 横图与表内 SHA-256 一致。以左上角为原点取 5×5 像素逐通道中位数，画左发束 (102, 93) `#212121`，画右领面 (182, 160) `#B2D2E1`。原领面样点 (133, 163) `#B5D0E0` 复核一致。仅作分集配图对照，不计入正片色卡。
+
 ## 更夜腰侧与天犬面部遮挡
 
 [Hulu 日本第 44 集](https://www.hulu.jp/the-twelve-kingdoms/assets?ht=episode&so=ena) · 2026-12-31。与下方 [U-NEXT 隔栏配图](#泰麒背纹与更夜隔栏同框)按同一构图处理。未取得原配图复核，以下只描述本次可见的横图，正片时间码待核。
@@ -431,7 +439,7 @@ Hulu 日本 · 2026-12-26 · 第 15、16 集与 Apple TV 同构图，仅补下�
 
 |分集配图|人物与可见范围|
 |---|---|
-|[![第 15 集](https://images.prod.hjholdings.tv/d3urerHm/uploads/migration/b0e20ed7-6ee7-40ec-b841-05a332bac339.jpg?h=447&q=80&w=331)](https://www.hulu.jp/the-twelve-kingdoms/assets?ht=episode&so=ena)|[泰麒](../characters/C021/) · HU15-C021 · 近正面。黑发垂至肩头，浅蓝翻领在胸前交成 V 形，头顶、胸以下与双脚出画。补 AT15-C021 下缘，画右手臂归属待核。 浅蓝衣领 (133, 163) #B5D0E0|
+|[![第 15 集](https://images.prod.hjholdings.tv/d3urerHm/uploads/migration/b0e20ed7-6ee7-40ec-b841-05a332bac339.jpg?h=447&q=80&w=331)](https://www.hulu.jp/the-twelve-kingdoms/assets?ht=episode&so=ena)|[泰麒](../characters/C021/) · HU15-C021 · 近正面。黑发垂至肩头，浅蓝翻领在胸前交成 V 形，头顶、胸以下与双脚出画。画右眼下有一条细亮痕，嘴微张。画左发尾向外翘，画右发束贴近肩线。补 AT15-C021 下缘。画右可见手指拢住手腕，未见手臂连到泰麒肩部，手部归属待核。 浅蓝衣领 (133, 163) #B5D0E0|
 |[![第 16 集](https://images.prod.hjholdings.tv/d3urerHm/uploads/migration/e6318cbd-f5e1-4e6d-a257-882ba511603c.jpg?h=447&q=80&w=331)](https://www.hulu.jp/the-twelve-kingdoms/assets?ht=episode&so=ena)|[更夜](../characters/C035/) · HU16-C035 · 右向侧面。画左手握木杖，灰蓝袖旁可见浅色腰带与结，头顶、腿脚出画。补 AT16-C035 腰部。 腰带结 (112, 179) #C3C3B9<br>[泰麒](../characters/C021/) · HU16-C021 · 左向低头。画右黑发披肩，暗色肩衣与胸前细绳露出，胸下及脚出画。补 AT16-C021，同框不足以判断他已知对方身份。 肩衣 (273, 174) #46474C|
 
 ## 赴明郭
@@ -501,7 +509,7 @@ U-NEXT · 2026-12-21 · 6 张配图，7 条标注。第 25 集同框按人分列
 |[![第 6 集](https://is1-ssl.mzstatic.com/image/thumb/ORj_GmMSAFdeRwyCcSkivA/340x261KF.TVALC02.webp?color=574B43&style=l)](https://tv.apple.com/jp/episode/%E6%9C%88%E3%81%AE%E5%BD%B1-%E5%BD%B1%E3%81%AE%E6%B5%B7--%E5%85%AD%E7%AB%A0/umc.cmc.4f1yx28ogydxmrh8kqf74ew1x?showId=umc.cmc.2dietkwrdddpedk32ar757bd5)|[中岛阳子](../characters/C001/) · AT06-C001 · 斜正面持剑。左侧散发、粉衣深缘、宽腰带，剑身斜向右上。<br>[乐俊](../characters/C003/) · AT06-C003 · 右向斜面。右下圆耳、浅色口鼻与胡须，前肢不清。|
 |[![第 10 集](https://is1-ssl.mzstatic.com/image/thumb/hUZ5eCE6oVUQIHf8geLdIg/340x261KF.TVALC02.webp?color=8E5C00&style=l)](https://tv.apple.com/jp/episode/%E6%9C%88%E3%81%AE%E5%BD%B1-%E5%BD%B1%E3%81%AE%E6%B5%B7--%E5%8D%81%E7%AB%A0/umc.cmc.333th5fzyrbg1q2o22kqrxn6z?showId=umc.cmc.2dietkwrdddpedk32ar757bd5)|[中岛阳子](../characters/C001/) · AT10-C001 · 仰视斜正面。中间灰紫高领，深色细带斜过胸前，包布剑柄露出，腰以下不清。<br>[乐俊](../characters/C003/) · AT10-C003 · 仰头局部。左下只见鼠形头部，鼻尖朝上，耳、胡须可辨。|
 |[![第 13 集](https://is1-ssl.mzstatic.com/image/thumb/qCjtYHayngUZQN2K-0u22w/340x261KF.TVALC02.webp?color=1E2025&style=l)](https://tv.apple.com/jp/episode/%E6%9C%88%E3%81%AE%E5%BD%B1-%E5%BD%B1%E3%81%AE%E6%B5%B7--%E7%B5%82%E7%AB%A0/umc.cmc.6zcin3fqqzp8stdx129yh0dwz?showId=umc.cmc.2dietkwrdddpedk32ar757bd5)|[景麒](../characters/C002/) · AT13-C002 · 受缚近正面。浅色长发，额面有交叉束带，深色织物包裹肩部。|
-|[![第 15 集](https://is1-ssl.mzstatic.com/image/thumb/_84BUTE1nlCHdZ4NT1LM1g/340x261KF.TVALC02.webp?color=495C90&style=l)](https://tv.apple.com/jp/episode/%E9%A2%A8%E3%81%AE%E6%B5%B7-%E8%BF%B7%E5%AE%AE%E3%81%AE%E5%B2%B8--%E4%B8%80%E7%AB%A0/umc.cmc.2qphjurjahltdqei68sell06t?showId=umc.cmc.2dietkwrdddpedk32ar757bd5)|[泰麒](../characters/C021/) · AT15-C021 · 近正面。黑发中分，眉头抬起，嘴微张。只取头部和右侧可见的手。|
+|[![第 15 集](https://is1-ssl.mzstatic.com/image/thumb/_84BUTE1nlCHdZ4NT1LM1g/340x261KF.TVALC02.webp?color=495C90&style=l)](https://tv.apple.com/jp/episode/%E9%A2%A8%E3%81%AE%E6%B5%B7-%E8%BF%B7%E5%AE%AE%E3%81%AE%E5%B2%B8--%E4%B8%80%E7%AB%A0/umc.cmc.2qphjurjahltdqei68sell06t?showId=umc.cmc.2dietkwrdddpedk32ar757bd5)|[泰麒](../characters/C021/) · AT15-C021 · 近正面。黑发中分，眉头抬起，嘴微张。只取头部。画右手部归属待核，见 HU15-C021。|
 |[![第 16 集](https://is1-ssl.mzstatic.com/image/thumb/ssxQJKb4NmRfrBXz-pb8Ww/340x261KF.TVALC02.webp?color=000000&style=l)](https://tv.apple.com/jp/episode/%E9%A2%A8%E3%81%AE%E6%B5%B7-%E8%BF%B7%E5%AE%AE%E3%81%AE%E5%B2%B8--%E4%BA%8C%E7%AB%A0/umc.cmc.4165dpf209up8zpptt6xlxfcw?showId=umc.cmc.2dietkwrdddpedk32ar757bd5)|[更夜](../characters/C035/) · AT16-C035 · 右向侧面。左侧浅褐兜帽连披肩，灰蓝袖，手握长条物。<br>[泰麒](../characters/C021/) · AT16-C021 · 左向低头。右下黑发与侧脸，身体被模糊区遮住。|
 |[![第 17 集](https://is1-ssl.mzstatic.com/image/thumb/Q3dpNC2kSZvbMBAdMrsQkw/340x261KF.TVALC02.webp?color=969085&style=l)](https://tv.apple.com/jp/episode/%E9%A2%A8%E3%81%AE%E6%B5%B7-%E8%BF%B7%E5%AE%AE%E3%81%AE%E5%B2%B8--%E4%B8%89%E7%AB%A0/umc.cmc.4anx44yz8pwp8nf2jbanzoq4o?showId=umc.cmc.2dietkwrdddpedk32ar757bd5)|[更夜](../characters/C035/) · AT17-C035 · 正面。左侧浅色兜帽与层叠围布，颊侧有短发，肩下宽披布。<br>[天犬](../characters/C052/) · AT17-C052 · 正面头部。右侧尖耳，红紫毛、浅斑、黄眼及深色喙。仅记天犬形貌，个体待核。|
 |[![第 18 集](https://is1-ssl.mzstatic.com/image/thumb/jninUW9UaKRoaRLxAgwcIA/340x261KF.TVALC02.webp?color=356B52&style=l)](https://tv.apple.com/jp/episode/%E9%A2%A8%E3%81%AE%E6%B5%B7-%E8%BF%B7%E5%AE%AE%E3%81%AE%E5%B2%B8--%E5%9B%9B%E7%AB%A0/umc.cmc.5khuhsnm2tvtc7fkvay8asqjp?showId=umc.cmc.2dietkwrdddpedk32ar757bd5)|[泰麒](../characters/C021/) · AT18-C021 · 左向侧身。中间伸手，黑发垂肩，深色宽袖、浅色褶边。足部不清。<br>[白汕子](../characters/C024/) · AT18-C024 · 左向侧身。右侧白发俯身，手搭泰麒肩部，浅褐兽身有深色斑纹。左侧白兽另计，未认定身份。|

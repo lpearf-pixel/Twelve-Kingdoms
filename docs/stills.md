@@ -914,7 +914,7 @@ BOOK2R-C003 · 鼠形仰望阳子，圆耳、眼周深浅毛色分界、口鼻�
 
 [第 16 集](episode-images.md#蓬山衣领与腰带) · HU16-C021 · 左向低头。画右黑发披肩，暗色肩衣与胸前细绳露出，胸下及脚出画。补 AT16-C021，同框不足以判断他已知对方身份。时间码待核。
 
-[第 15 集](episode-images.md#蓬山衣领与腰带) · HU15-C021 · 近正面。黑发垂至肩头，浅蓝翻领在胸前交成 V 形，头顶、胸以下与双脚出画。补 AT15-C021 下缘，画右手臂归属待核。时间码待核。
+[第 15 集](episode-images.md#蓬山衣领与腰带) · HU15-C021 · 近正面。黑发垂至肩头，浅蓝翻领在胸前交成 V 形，头顶、胸以下与双脚出画。画右眼下有一条细亮痕，嘴微张。画左发尾向外翘，画右发束贴近肩线。补 AT15-C021 下缘。画右可见手指拢住手腕，未见手臂连到泰麒肩部，手部归属待核。时间码待核。
 
 [Hulu 日本第 21 集](episode-images.md#雪庭与室内同框) · HU21-C021 · 正面站立远景。高里要短黑发，双手收在胸前。浅色长袖，长裤遮膝，裤脚近踝处有褶。双足下方留有地面，鞋袜分界不清。勿用小说露膝描写补画。
 
@@ -952,7 +952,7 @@ DVD022-C021 · DVD 封绘，出版色。动画设定画集 22 页，姬路展目
 
 [![第 15 集](https://is1-ssl.mzstatic.com/image/thumb/_84BUTE1nlCHdZ4NT1LM1g/340x261KF.TVALC02.webp?color=495C90&style=l)](https://tv.apple.com/jp/episode/%E9%A2%A8%E3%81%AE%E6%B5%B7-%E8%BF%B7%E5%AE%AE%E3%81%AE%E5%B2%B8--%E4%B8%80%E7%AB%A0/umc.cmc.2qphjurjahltdqei68sell06t?showId=umc.cmc.2dietkwrdddpedk32ar757bd5)
 
-[AT15-C021](../characters/C021/) · 近正面。黑发中分，眉头抬起，嘴微张。只取头部和右侧可见的手。 配图下缘模糊，未见完整足部。时间码待核。
+[AT15-C021](../characters/C021/) · 近正面。黑发中分，眉头抬起，嘴微张。只取头部。画右手部归属待核，见 HU15-C021。 配图下缘模糊，未见完整足部。时间码待核。
 
 [![泰麒](https://www.shinchosha.co.jp/12kokuki/img/common/book/124062/pc_book.png)](https://www.shinchosha.co.jp/12kokuki/series/10.html)
 
