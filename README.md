@@ -1,5 +1,7 @@
 # 十二国记｜原著与动画补完研究
 
+[第 28 集珠晶髻顶饰边与供麒手背](docs/character-assets.md#腰片与双颊及恭国同框取色) · 18:13 同框分采，限在位期。另核阳子行旅腰片和初敕双颊。
+
 [微真与少春分集图待核](docs/design-review.md#微真与少春分集图待核) · 第 7、11 集新增 2 张待核缩略图。更正 R065–R067 的可见细节，仍缺可辨认的正片截图。
 
 [计都的毛色与岩赵的同行时期](docs/character-assets.md#计都的毛色与岩赵的同行时期) · 小说正文分查初猎、捕获计都和戴宫任职。另补[泰麒第 18 集颌下颈影](docs/character-assets.md#泰麒的颌下颈影)。
@@ -344,7 +346,7 @@
 
 [景麒](characters/C002/) · [乐俊](characters/C003/) · [铃](characters/C004/) · [祥琼](characters/C005/) · [泰麒](characters/C021/) · [骁宗](characters/C022/) · [李斋](characters/C023/) · [尚隆](characters/C030/) · [六太](characters/C031/)
 
-[姓名查询](characters/index.json) · [关系表](characters/relations.json) · [单人数据示例](characters/C001/profile.json)。个人页包含同框补注和新增取色，[66 张正片截图、108 条人物标注](docs/stills.md)与[457 个实测取色点](docs/character-assets.md)分开计数。
+[姓名查询](characters/index.json) · [关系表](characters/relations.json) · [单人数据示例](characters/C001/profile.json)。个人页包含同框补注和新增取色，[66 张正片截图、108 条人物标注](docs/stills.md)与[462 个实测取色点](docs/character-assets.md)分开计数。
 
 |[渡边老师](characters/C053/) · 01 集 10:36|[天犬](characters/C052/)与更夜 · 41 集 09:16|
 |---|---|
