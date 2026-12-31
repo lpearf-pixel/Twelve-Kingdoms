@@ -1,5 +1,18 @@
 # 分集彩色参考
 
+## 更夜腰侧与天犬面部遮挡
+
+[Hulu 日本第 44 集](https://www.hulu.jp/the-twelve-kingdoms/assets?ht=episode&so=ena) · 2026-12-31。与下方 [U-NEXT 隔栏配图](#泰麒背纹与更夜隔栏同框)按同一构图处理。未取得原配图复核，以下只描述本次可见的横图，正片时间码待核。
+
+[![更夜与天犬隔栏同框](https://images.prod.hjholdings.tv/d3urerHm/uploads/migration/9026a344-4c32-4e3f-ad1c-3dc1fa5ce92e.jpg?h=447&q=80&w=331)](https://images.prod.hjholdings.tv/d3urerHm/uploads/migration/9026a344-4c32-4e3f-ad1c-3dc1fa5ce92e.jpg?h=447&q=80&w=331)
+
+|原图号与阶段|本次复核|Hulu 横图局部色|
+|---|---|---|
+|[更夜](../characters/C035/) · UN44-C035 · `youth`|画右近正面，白翻领内叠浅色交襟，褐色外衣的领缘呈深色 V 形。画左宽袖向腰侧弯折，下缘仅露部分手指，未见手指环扣栏杆。腿脚出画。|袖面 (152, 132) `#B2A78B`，外衣 (218, 132) `#574B35`|
+|[天犬](../characters/C052/) · UN44-C052 · `yuan`|画左隔栏，双耳之间可见两块浅色额斑。竖栏遮住部分脸面，画右眼区有亮点，不能据此定虹膜色。躯干隐入暗处，四足不可辨。|额部暗面 (91, 71) `#4D2826`|
+
+撤去旧注中无法核实的握栏动作。U-NEXT 取样保持原值。上表仅记录 Hulu 返回的 331×186 PNG 暗场配色，坐标从左上角零起算，取 5×5 像素逐通道中位数，未计入正片色卡。SHA-256 为 `12949cbb55a4fce4cb86538a2b7e7a356e669e304cc312e7a3168fdeb65b4875`。
+
 ## 渡海校服与芥瑚翼羽
 
 [Hulu 日本第 2 集](https://www.hulu.jp/the-twelve-kingdoms/assets?ht=episode&so=ena) · 2026-12-31。按 UN02 已收构图分人补注，时间码待核。骑坐姿势无法核站姿，坐骑头部不全，暂不归人。
@@ -460,7 +473,7 @@ U-NEXT · 2026-12-21 · 4 张配图，5 条标注。均缺完整足部，时间�
 |点图看来源|人物与裁切|
 |---|---|
 |[![U-NEXT 第18集](https://imgc.nxtv.jp/img/info/eps/00004/ED00004754.png?f=jpg&q=H&p=W320)](https://video.unext.jp/episode/SID0002220/ED00004754)|UN18-C021 泰麒 · 俯视斜背。幼年人形，黑发散在肩背，深紫宽袖向两侧展开。背部金色圆纹内有花瓣状图案，腰以下出画。 背部圆纹底色 93,123 取样 #947A2E。|
-|[![U-NEXT 第44集](https://imgc.nxtv.jp/img/info/eps/00004/ED00004780.png?f=jpg&q=H&p=W320)](https://video.unext.jp/episode/SID0002220/ED00004780)|UN44-C035 更夜 · 近正面。画右，束发、白翻领、浅色宽袖、褐色外层和深色腰结可辨。手握栏杆，腿脚出画。 外衣 198,108 取样 #564B35。<br>UN44-C052 天犬 · 隔栏斜面。画左，红色长耳与浅色斑点可辨，面部被栏杆分割，躯干隐在暗处，四足不清。 耳部 106,66 取样 #502723。|
+|[![U-NEXT 第44集](https://imgc.nxtv.jp/img/info/eps/00004/ED00004780.png?f=jpg&q=H&p=W320)](https://video.unext.jp/episode/SID0002220/ED00004780)|UN44-C035 更夜 · 近正面。画右，束发、白翻领、浅色宽袖、褐色外层和深色腰结可辨。腿脚出画。 [横图复核](#更夜腰侧与天犬面部遮挡)见宽袖与腰侧手指，握栏动作待核。 外衣 198,108 取样 #564B35。<br>UN44-C052 天犬 · 隔栏斜面。画左，红色长耳与浅色斑点可辨，面部被栏杆分割，躯干隐在暗处，四足不清。 [横图复核](#更夜腰侧与天犬面部遮挡)见额斑与眼区反光，不定瞳色。 耳部 106,66 取样 #502723。|
 |[![U-NEXT 第14集](https://imgc.nxtv.jp/img/info/eps/00004/ED00004750.png?f=jpg&q=H&p=W320)](https://video.unext.jp/episode/SID0002220/ED00004750)|UN14-C001 中岛阳子 · 正面头肩。红发向上束起，眉间收紧，嘴微张，深色内领外叠浅衣。头顶和胸以下出画，未见鞋，暂不归入行旅或朝服。 额发亮部 142,27 取样 #BA879E。|
 |[![U-NEXT 第12集](https://imgc.nxtv.jp/img/info/eps/00004/ED00004748.png?f=jpg&q=H&p=W320)](https://video.unext.jp/episode/SID0002220/ED00004748)|UN12-C038 杉本优香 · 左向侧脸。短黑发贴颊，侧目，唇微张，褐色高领只露一角，肩以下及脚出画。 耳前短发 233,108 取样 #14100F。|
 

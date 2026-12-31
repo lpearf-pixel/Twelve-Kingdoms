@@ -1321,7 +1321,7 @@ BOOK10V4-C029 · 白銀の墟 玄の月（四） · [旧注待复核](design-rev
 
 [![U-NEXT 第44集](https://imgc.nxtv.jp/img/info/eps/00004/ED00004780.png?f=jpg&q=H&p=W320)](https://video.unext.jp/episode/SID0002220/ED00004780)
 
-分集配图 · 时间码待核 · UN44-C035 更夜 · 近正面。画右，束发、白翻领、浅色宽袖、褐色外层和深色腰结可辨。手握栏杆，腿脚出画。 外衣 198,108 取样 #564B35。
+分集配图 · 时间码待核 · UN44-C035 更夜 · 近正面。画右，束发、白翻领、浅色宽袖、褐色外层和深色腰结可辨。腿脚出画。 [横图复核](episode-images.md#更夜腰侧与天犬面部遮挡)见宽袖与腰侧手指，握栏动作待核。 外衣 198,108 取样 #564B35。
 
 [![第 17 集](https://is1-ssl.mzstatic.com/image/thumb/Q3dpNC2kSZvbMBAdMrsQkw/340x261KF.TVALC02.webp?color=969085&style=l)](https://tv.apple.com/jp/episode/%E9%A2%A8%E3%81%AE%E6%B5%B7-%E8%BF%B7%E5%AE%AE%E3%81%AE%E5%B2%B8--%E4%B8%89%E7%AB%A0/umc.cmc.4anx44yz8pwp8nf2jbanzoq4o?showId=umc.cmc.2dietkwrdddpedk32ar757bd5)
 
@@ -1373,7 +1373,7 @@ DVD020-C036 · DVD 封绘，出版色。动画设定画集 20 页，姬路展目
 
 [![U-NEXT 第44集](https://imgc.nxtv.jp/img/info/eps/00004/ED00004780.png?f=jpg&q=H&p=W320)](https://video.unext.jp/episode/SID0002220/ED00004780)
 
-分集配图 · 时间码待核 · UN44-C052 天犬 · 隔栏斜面。画左，红色长耳与浅色斑点可辨，面部被栏杆分割，躯干隐在暗处，四足不清。 耳部 106,66 取样 #502723。
+分集配图 · 时间码待核 · UN44-C052 天犬 · 隔栏斜面。画左，红色长耳与浅色斑点可辨，面部被栏杆分割，躯干隐在暗处，四足不清。 [横图复核](episode-images.md#更夜腰侧与天犬面部遮挡)见额斑与眼区反光，不定瞳色。 耳部 106,66 取样 #502723。
 
 [![第 17 集](https://is1-ssl.mzstatic.com/image/thumb/Q3dpNC2kSZvbMBAdMrsQkw/340x261KF.TVALC02.webp?color=969085&style=l)](https://tv.apple.com/jp/episode/%E9%A2%A8%E3%81%AE%E6%B5%B7-%E8%BF%B7%E5%AE%AE%E3%81%AE%E5%B2%B8--%E4%B8%89%E7%AB%A0/umc.cmc.4anx44yz8pwp8nf2jbanzoq4o?showId=umc.cmc.2dietkwrdddpedk32ar757bd5)
 
