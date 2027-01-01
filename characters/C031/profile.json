@@ -10,8 +10,14 @@
   ],
   "group": "雁国",
   "role": "延麒",
-  "focus": "蓬莱四岁（小说与第11集分查）、常服和麒麟形态，第10集查双侧串珠与肩衣白边，第20集查交臂与颈绳串珠，第40集桌边白袖仅局部，封绘查宽袖束脚裤，P10 查出版局部，DVD022 分查出版局部，DVD009 查蓝衣白边，白心《黄昏之岸》下卷 RWH142-C031 位置待核，出版封绘 WH061-C031 查浅金发与衣褶，AGC1 单查画集封绘",
+  "focus": "蓬莱四岁（小说与第11集分查）、常服和麒麟形态，第10集查双侧串珠与肩衣白边，第20集查交臂与颈绳串珠，第40集桌边白袖仅局部，封绘查宽袖束脚裤，P10 查出版局部，DVD022 分查出版局部，DVD009 查蓝衣白边，白心《黄昏之岸》下卷 RWH142-C031 位置待核，出版封绘 WH061-C031 查浅金发与衣褶，AGC1 单查画集封绘，第12集长廊查坐姿叠袖",
   "variants": [
+    {
+      "id": "gallery12",
+      "title": "第12集 · 坐姿叠袖",
+      "note": "LE12-C031 · 中景坐在栏上，金发，串珠垂在蓝灰短袖前，白色长袖向身前弯折。下肢被前景遮挡，鞋不可辨。",
+      "frame_ids": []
+    },
     {
       "id": "ep10",
       "title": "月之影 · 第10集人形",
@@ -819,6 +825,35 @@
       "size": [
         720,
         405
+      ],
+      "supplemental_view": false
+    },
+    {
+      "id": "LE12-C031",
+      "episode": 12,
+      "time": null,
+      "source": "https://lemino.docomo.ne.jp/contents/Y3JpZDovL3BsYWxhLmlwdHZmLmpwL3ZvZC8wMDAwMDAwMDAwXzAwbGtpOXlwcHE%3D",
+      "image": "https://img.lemino.docomo.ne.jp/cms/a113a7f/a113a7f_w1.jpg?auto=webp&quality=75&width=3840",
+      "sha256": "36e667cf55b98eb97d74b614f690e90237893e6fd3c49bc2a3098bcf640ea29f",
+      "view": "斜正面坐姿",
+      "variant": "gallery12",
+      "notes": "中景坐在栏上，金发，串珠垂在蓝灰短袖前，白色长袖向身前弯折。下肢被前景遮挡，鞋不可辨。",
+      "status": "已验图，时间码待核",
+      "date": "2027-01-02",
+      "feet_visible": false,
+      "full_body": false,
+      "preview_sample": {
+        "part": "画右白袖",
+        "xy": [
+          1800,
+          1051
+        ],
+        "hex": "#EDF2EE"
+      },
+      "provider": "Lemino",
+      "size": [
+        3840,
+        2160
       ],
       "supplemental_view": false
     }

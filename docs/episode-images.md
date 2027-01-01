@@ -1,5 +1,20 @@
 # 分集彩色参考
 
+## 长廊上的四人
+
+[<img src="https://img.lemino.docomo.ne.jp/cms/a113a7f/a113a7f_w1.jpg?auto=webp&quality=75&width=3840" width="560" alt="阳子与乐俊在左，六太坐在栏上，尚隆站在右侧">](https://lemino.docomo.ne.jp/contents/Y3JpZDovL3BsYWxhLmlwdHZmLmpwL3ZvZC8wMDAwMDAwMDAwXzAwbGtpOXlwcHE%3D)
+
+[Lemino 第12集](https://lemino.docomo.ne.jp/contents/Y3JpZDovL3BsYWxhLmlwdHZmLmpwL3ZvZC8wMDAwMDAwMDAwXzAwbGtpOXlwcHE%3D) · 一张配图，时间码待核。阳子、六太、尚隆查 `gallery12`，乐俊查 `rat`。阳子的金边袖与第 6 集行旅装分开，未确认与第 14 集同套。同框不能说明谁已知阳子的身份。
+
+|人物与图号|视角及遮挡|配图取色|
+|---|---|---|
+|[中岛阳子](../characters/C001/) LE12-C001|右向侧脸、斜背。画左红发高束，发尾盖住背部，紫褐袖的金边下露白褶。乐俊遮挡腰背，脚出画。|袖面 (1373, 893) `#8C6D73`|
+|[乐俊](../characters/C003/) LE12-C003|鼠形右向斜背。左前景仰头，耳后深灰斑与浅颊分界可见，黄褐颈巾后角垂向画左。后足与尾端出画。|颈巾背面 (1060, 1530) `#DBA46E`|
+|[六太](../characters/C031/) LE12-C031|斜正面坐姿。中景坐在栏上，金发，串珠垂在蓝灰短袖前，白色长袖向身前弯折。下肢被前景遮挡，鞋不可辨。|画右白袖 (1800, 1051) `#EDF2EE`|
+|[尚隆](../characters/C030/) LE12-C030|近正面站姿。画右束髻，双手收在宽袖内。白带在青袍前打结，垂至金色下缘，白褶摆铺开。衣摆完整，双鞋被遮。|青袍前片 (2400, 1512) `#4F787E`|
+
+坐标从 3840×2160 图片左上角起算，保留两侧黑边，取 5×5 像素逐通道中位数。仅记录平台配图色，不计入正片色卡。
+
 ## 红栏旁的景麒
 
 [<img src="https://img.myvideo.net.tw/images/MUS030/0001/6177/202105140949460508_2016.jpg" width="400" alt="第18集红栏旁三人">](https://www.myvideo.net.tw/details/0/329162)
