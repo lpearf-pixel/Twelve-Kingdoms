@@ -1,5 +1,7 @@
 # 按角色查动画画面
 
+[初敕与旅艺人同框待核](design-review.md#初敕与旅艺人同框待核) · 4 张第三方外链，9 条分人待核记录。两张殿前图均无法辨清阳子双鞋。浩瀚与桓魋分查，树下三人未按同名配音归档。
+
 [供麒横扣上下与珠晶肩穗外缘](character-assets.md#供麒横扣上下与珠晶肩穗外缘) · 第 28 集 18:13 在位宫装，同框补注两人，新增三个取色点。
 
 [幼年泰麒眼部与李斋交领](character-assets.md#幼年泰麒眼部与李斋交领) · 第 18 集存图补注两处，新增三个取色点。
@@ -162,6 +164,8 @@
 
 ### 中岛阳子
 
+[R001A、R001B 同框待核](design-review.md#初敕与旅艺人同框待核) · 未计截图。
+
 [出版封绘 SC01-C001、SC02-C001](portraits.md#阳子持剑双鞋与幼年泰麒襟扣) 查持剑跨步与冠服，未计入正片。
 
 [白心版彩封 WH074-C001、WH075-C001](portraits.md#风之万里白心版上下卷) 单列出版参考，未见鞋。
@@ -321,6 +325,8 @@ DVD021-C001 · DVD 封绘，出版色。动画设定画集 21 页，姬路展目
 |[![中岛阳子 右向侧坐](../assets/stills/ep40/04-14.jpg)](../assets/stills/ep40/04-14.jpg)|[第 40 集](https://tubitv.com/tv-shows/556904/s01-e40-ally-of-the-moon) **04:14** · Y4001<br>**右向侧坐**<br>画面最左，黑金冠、红发、垂饰和白袖可见。画边截去后脑部分。冠缘金带下有细垂饰经过耳侧。画左白袖垂过桌沿，靠外袍一侧投影较深，中间有窄亮褶。坐姿，足部出画。|
 
 ### 景麒
+
+[R002A、R002B 同框待核](design-review.md#初敕与旅艺人同框待核) · 未计截图。
 
 [出版封绘 SC01-C002](portraits.md#阳子持剑双鞋与幼年泰麒襟扣) 查侧脸与垂发，未计入正片。
 
@@ -578,6 +584,8 @@ BOOK2R-C003 · 鼠形在阳子左侧，鼻尖朝画左上方，圆耳、眼周�
 
 ### 浩瀚
 
+[R008B 同框待核](design-review.md#初敕与旅艺人同框待核) · 未计截图。
+
 浩瀚 · こうかん。仅供检索，服装时期另核。
 
 [R008 第三方候选图，待核](../characters/C008/#待核图片)
@@ -586,6 +594,8 @@ BOOK2R-C003 · 鼠形在阳子左侧，鼻尖朝画左上方，圆耳、眼周�
 待截图，先查第 39、40 集。
 
 ### 桓魋
+
+[R009 同框待核](design-review.md#初敕与旅艺人同框待核) · 未计截图。
 
 [第 40 集配图 · HU40-C009](episode-images.md#桓魋与月溪夜景及三人侧面) · 左向侧面。左后方额发分束，冠顶完整，冠下横带有圆饰。浅色高领外露蓝灰领边，胸以下出画。时间码待核。
 
@@ -1838,15 +1848,21 @@ DVD007-C049 · DVD 封绘，出版色。动画设定画集 7 页，姬路展目 
 
 ### 卖糖玉叶
 
+[R065B 同框待核](design-review.md#初敕与旅艺人同框待核) · 未计截图。
+
 [旅艺人中的卖糖少女](../characters/C065/) · 金田朋子，候选第 3、5、7、8、27、28 集。发饰、衣袖与糖艺道具。[大阪展目第 59 页](https://yamadakawaraban.ninja-web.net/TVanimationTwelveKingdomsCharacterBlueprintList_osaka20240502.pdf#page=1) 为母女合列，未验内页。[第三方候选图](design-review.md#旅艺人母女待核)未采纳。
 
 ### 微真
+
+[R066C 同框待核](design-review.md#初敕与旅艺人同框待核) · 未计截图。
 
 [R066B · 第 7 集待核](design-review.md#微真与少春分集图待核) · 与 R066 的头巾及发髻相似，未见卖糖少女，能否认作微真？
 
 [卖糖玉叶的母亲](../characters/C066/) · 紗ゆり，候选第 5、7、8、27、28 集。发髻、衣领与母女同框。[大阪展目第 59 页](https://yamadakawaraban.ninja-web.net/TVanimationTwelveKingdomsCharacterBlueprintList_osaka20240502.pdf#page=1) 为母女合列，未验内页。[第三方候选图](design-review.md#旅艺人母女待核)未采纳。
 
 ### 黄铁
+
+[R067B 同框待核](design-review.md#初敕与旅艺人同框待核) · 未计截图。
 
 [黄鉄 · C067](../characters/C067/) · [第 7、8 集](https://www.mau2.com/anime/juunikokuki/casts)及[第 28 集](https://www.mau2.com/anime/juunikokuki/casts?page=3)列中田譲治。先核旅艺人一行的同框和声音，回顾片段另记。[R067 待核](design-review.md#旅艺人黄铁待核)，不计入正片。
 

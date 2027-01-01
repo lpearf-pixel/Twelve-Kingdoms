@@ -34,7 +34,7 @@
   ],
   "artbook_pages": "59（AG21a，姬路208）母女合计四态，全身及表情，原图未核",
   "turnaround": "未核齐",
-  "missing": "首张可辨认正片图，R066、R066B 仅待核",
+  "missing": "首张可辨认正片图，R066、R066B 仅待核，R066C 同框待核",
   "production_ready": false,
   "review_candidates": [
     {
@@ -65,6 +65,21 @@
       "evidence": "episode_preview",
       "variant": null,
       "episode": 7,
+      "time": null
+    },
+    {
+      "id": "R066C",
+      "source": "https://ameblo.jp/walkman0122/entry-12608973380.html",
+      "image": "https://stat.ameba.jp/user_images/20200705/22/walkman0122/77/e2/p/o1080075114784746485.png?caw=800",
+      "work": "Ameba 初敕图文 · 树下人群",
+      "notes": "中央绿头巾、双环髻，粉色内领外叠深褐衣缘，黄褐外衣束深腰带。下身被挡，鞋不可见。",
+      "status": "未采纳，身份、集号、时期和时间码待核",
+      "date": "2027-01-01",
+      "review_question": "与 R066、R066B 的头巾相似。能否确认是微真？不能从站位认定亲属。",
+      "project_approved": false,
+      "evidence": "third_party",
+      "variant": null,
+      "episode": null,
       "time": null
     }
   ],

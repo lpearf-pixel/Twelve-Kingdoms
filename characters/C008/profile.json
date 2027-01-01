@@ -19,7 +19,7 @@
   ],
   "artbook_pages": "85a全身与背面 AG33c，85b表情6态 AG33d（姬路276、267），《黄昏之岸》旧版上83（李斋、阳子、景麒、浩瀚），新潮219（尚隆、阳子、景麒、浩瀚）。仅据展目，未验原页",
   "turnaround": "未核齐",
-  "missing": "首张可辨认正片图，R008 仅待核",
+  "missing": "首张可辨认正片图，R008 仅待核，R008B 同框待核",
   "production_ready": false,
   "review_candidates": [
     {
@@ -31,6 +31,21 @@
       "status": "未采纳，时期、集号与时间码待核",
       "date": "2027-01-01",
       "review_question": "缺少任职场景，能否仅作浩瀚脸部与冠沿参考，不指定官职时期？",
+      "project_approved": false,
+      "evidence": "third_party",
+      "variant": null,
+      "episode": null,
+      "time": null
+    },
+    {
+      "id": "R008B",
+      "source": "https://ameblo.jp/walkman0122/entry-12608973380.html",
+      "image": "https://stat.ameba.jp/user_images/20200705/20/walkman0122/76/d2/p/o1080081014784685257.png?caw=800",
+      "work": "Ameba 初敕图文 · 两名朝臣",
+      "notes": "画左近正面，紫冠黑沿，浅色内领叠深色交领，外衣灰紫。冠顶、胸下及鞋出画。",
+      "status": "未采纳，身份、集号、时期和时间码待核",
+      "date": "2027-01-01",
+      "review_question": "原帖指左为浩瀚，与 R008 背景和面部阴影不同。是否为同人？画面不能确认任职时点。",
       "project_approved": false,
       "evidence": "third_party",
       "variant": null,

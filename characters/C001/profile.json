@@ -2262,8 +2262,40 @@
   ],
   "artbook_pages": "校服29（全身与背面两态着彩），蚀前30a与蚀后30b表情各8态（30b有2态着彩），袍姿31（着彩全身，第6集线索），破损校服41，登校、睡衣与常服42，着物与围巾44，武装45（以上仅据展目），DVD 封绘 7，DVD 封绘 8（蓝衣单鞋），DVD 封绘 2，DVD 封绘 14（坐姿单鞋），DVD 封绘 18（骑姿待核），青阳之曲16、69（据展目，已核出版社缩图），黄昏卷封（青阳之曲26，已核出版社图），《青阳之曲》8页（月之影上卷封画已核，内页未验），总集篇封绘21（已核包装），总集篇封绘23（仅列名，位置未核），DVD 封绘 13（仅列名），月之影白心上60–61、169、249及新潮上257（展目27、31–33，仅目录），BOOK2R-C001 黑白上半图（额发、肩袖，候选新潮下115），玄英宫新潮197、旧版188–189（展目40、41，未验图），《久远之庭》花间持剑封绘（出版色），附海报背面（展目340，仅核全集外封正面），CD 封绘 24、26（核发行方图），白心彩封 WH014、WH015 仅核缩略图，风之万里白心版 WH074-C001、WH075-C001，出版封绘 SC01-C001、SC02-C001 查持剑跨步与冠服，PROTO1-C001 持剑全身原案（双鞋可见，页码未核），动画设定画集封绘 AGC1-C001（出版色）",
   "turnaround": "未核齐",
-  "missing": "行旅装平视正侧与正背全身（UN06 仅侧面局部）、初敕朝服含鞋站姿与侧背",
+  "missing": "行旅装平视正侧与正背全身（UN06 仅侧面局部）、初敕朝服含鞋站姿与侧背，R001A、R001B 同框待核",
   "production_ready": false,
+  "review_candidates": [
+    {
+      "id": "R001A",
+      "source": "https://ameblo.jp/walkman0122/entry-12608973380.html",
+      "image": "https://stat.ameba.jp/user_images/20200612/23/walkman0122/de/c9/p/o1080081314773236909.png?caw=800",
+      "work": "Ameba 初敕图文 · 殿前站姿",
+      "notes": "画左近正面站立，黑袍金边斜襟，腰带前段较亮。画右浅色袖口下方露出折叠布片，浅紫褶层下缘贴画底，鞋出画。",
+      "status": "未采纳，身份、集号、时期和时间码待核",
+      "date": "2027-01-01",
+      "review_question": "与 Y3901 同场候选，机位不同。能否仅作初敕袖口对照？",
+      "project_approved": false,
+      "evidence": "third_party",
+      "variant": null,
+      "episode": null,
+      "time": null
+    },
+    {
+      "id": "R001B",
+      "source": "https://ameblo.jp/walkman0122/entry-12608973380.html",
+      "image": "https://stat.ameba.jp/user_images/20200625/23/walkman0122/5e/39/p/o1080081414779729687.png?caw=800",
+      "work": "Ameba 初敕图文 · 阶下远望",
+      "notes": "王座前偏左，近正面远景。浅色下层与台阶亮面相接，无法辨出独立鞋尖。右上有台标。",
+      "status": "未采纳，身份、集号、时期和时间码待核",
+      "date": "2027-01-01",
+      "review_question": "裙下亮部与台阶无法分开，是否只保留站位参考？",
+      "project_approved": false,
+      "evidence": "third_party",
+      "variant": null,
+      "episode": null,
+      "time": null
+    }
+  ],
   "episode_images": [
     {
       "id": "EP01-C001",

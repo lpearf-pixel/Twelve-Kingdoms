@@ -200,8 +200,25 @@
   ],
   "artbook_pages": "75a 青辛全身与背面（AG33b）、75b 表情6态（AG33a）（仅展目），青阳之曲18（据展目，已核出版社缩图），DVD 封绘 15",
   "turnaround": "未核齐",
-  "missing": "同装全身正侧背核验",
+  "missing": "同装全身正侧背核验，R009 同框待核",
   "production_ready": false,
+  "review_candidates": [
+    {
+      "id": "R009",
+      "source": "https://ameblo.jp/walkman0122/entry-12608973380.html",
+      "image": "https://stat.ameba.jp/user_images/20200705/20/walkman0122/76/d2/p/o1080081014784685257.png?caw=800",
+      "work": "Ameba 初敕图文 · 两名朝臣",
+      "notes": "画右近正面，眉头压低，额侧垂黑发，头后露浅灰圆形轮廓。深色交领内露白领，胸下及鞋出画。",
+      "status": "未采纳，身份、集号、时期和时间码待核",
+      "date": "2027-01-01",
+      "review_question": "原帖指右为桓魋，缺直接称呼。是否为桓魋的人形朝服？",
+      "project_approved": false,
+      "evidence": "third_party",
+      "variant": null,
+      "episode": null,
+      "time": null
+    }
+  ],
   "episode_images": [
     {
       "id": "DA40-C009",

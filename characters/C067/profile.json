@@ -21,7 +21,7 @@
   ],
   "artbook_pages": "",
   "turnaround": "未核齐",
-  "missing": "首张可辨认正片图",
+  "missing": "首张可辨认正片图，R067B 同框待核",
   "production_ready": false,
   "review_candidates": [
     {
@@ -33,6 +33,21 @@
       "status": "未采纳，集号、时间码与时期待核",
       "date": "2027-01-01",
       "review_question": "红头巾男性是否为黄铁？缺旅艺人同框和称呼。",
+      "project_approved": false,
+      "evidence": "third_party",
+      "variant": null,
+      "episode": null,
+      "time": null
+    },
+    {
+      "id": "R067B",
+      "source": "https://ameblo.jp/walkman0122/entry-12608973380.html",
+      "image": "https://stat.ameba.jp/user_images/20200705/22/walkman0122/77/e2/p/o1080075114784746485.png?caw=800",
+      "work": "Ameba 初敕图文 · 树下人群",
+      "notes": "右上红头巾男性向左下看，深绿交领、浅色内衫、深腰带。下身被前排遮住，未见鞋。",
+      "status": "未采纳，身份、集号、时期和时间码待核",
+      "date": "2027-01-01",
+      "review_question": "与 R067 有相似的头巾与鬓发，外衣不同。能否确认是黄铁？",
       "project_approved": false,
       "evidence": "third_party",
       "variant": null,

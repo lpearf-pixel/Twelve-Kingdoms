@@ -717,7 +717,7 @@
   ],
   "artbook_pages": "常服46、32、33，兽形47，DVD 封绘 2，DVD 封绘 12，DVD 封绘 14，DVD 封绘 18，《風の海 迷宮の岸》147页（已核上下图，页码据展目），总集篇封绘21（已核包装），总集篇封绘23（已核包装），CD 封绘 24（核发行方图），白心彩封 WH015 仅核缩略图，白心《黄昏之岸》下卷 RWH142-C002 位置待核，出版封绘 SC01-C002 查侧脸与垂发，动画设定画集封绘 AGC1-C002（出版色）",
   "turnaround": "未核齐",
-  "missing": "同装全身正侧背核验",
+  "missing": "同装全身正侧背核验，R002A、R002B 同框待核",
   "production_ready": false,
   "review_candidates": [
     {
@@ -731,6 +731,36 @@
       "review_question": "骁宗画右侧向右看的长直发人物是否为景麒？肩部被遮，无法用衣领核对。",
       "project_approved": false,
       "evidence": "publisher_cover",
+      "variant": null,
+      "episode": null,
+      "time": null
+    },
+    {
+      "id": "R002A",
+      "source": "https://ameblo.jp/walkman0122/entry-12608973380.html",
+      "image": "https://stat.ameba.jp/user_images/20200612/23/walkman0122/de/c9/p/o1080081314773236909.png?caw=800",
+      "work": "Ameba 初敕图文 · 殿前站姿",
+      "notes": "画右朝左站立，浅色长发分两束垂到胸前，白领内收，腰侧两道斜褶。右缘截袖，下摆及鞋出画。",
+      "status": "未采纳，身份、集号、时期和时间码待核",
+      "date": "2027-01-01",
+      "review_question": "能否对照 J3901 确认初敕时直立的人形衣装？",
+      "project_approved": false,
+      "evidence": "third_party",
+      "variant": null,
+      "episode": null,
+      "time": null
+    },
+    {
+      "id": "R002B",
+      "source": "https://ameblo.jp/walkman0122/entry-12608973380.html",
+      "image": "https://stat.ameba.jp/user_images/20200625/23/walkman0122/5e/39/p/o1080081414779729687.png?caw=800",
+      "work": "Ameba 初敕图文 · 阶下远望",
+      "notes": "画右直立，黑色长袍下露两段深色轮廓，中间有窄缝。分辨率不足以分开裤脚与鞋。右上有台标。",
+      "status": "未采纳，身份、集号、时期和时间码待核",
+      "date": "2027-01-01",
+      "review_question": "能否仅作与阳子的站位对照？不推算身高。",
+      "project_approved": false,
+      "evidence": "third_party",
       "variant": null,
       "episode": null,
       "time": null
