@@ -7,7 +7,7 @@
   ],
   "group": "雁国",
   "role": "照料六太的女官",
-  "focus": "建议六太走地下通道时的发饰与衣领",
+  "focus": "建议六太走地下通道时的发饰与衣领，与第44集地下道搜寻者分开",
   "variants": [],
   "frames": [],
   "colors": [],
@@ -33,6 +33,12 @@
   "missing": "首张可辨认正片图",
   "production_ready": false,
   "knowledge_notes": [
+    {
+      "source": "d 动画商城 · 第44集简介",
+      "url": "https://animestore.docomo.ne.jp/animestore/ci_pc?partId=11296044&workId=11296",
+      "kind": "TV 第44集 · 地下道",
+      "notes": "六太获女官帮助脱身，随后在地下道迷路，元州大仆等人前来寻找。简介未点名女官，不能将后续搜寻段计为铭心出镜。"
+    },
     {
       "source": "第 43 集配音表",
       "url": "https://www.mau2.com/anime/juunikokuki/ep/43",

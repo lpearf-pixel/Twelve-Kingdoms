@@ -1,5 +1,7 @@
 # 十二国记｜原著与动画补完研究
 
+[黄海的更夜与天犬](docs/tonan.md#黄海的更夜与天犬) · 两人新增 `tonan` 查询，代际与发色均待核原页。第44集分查[铭心](docs/stills.md#铭心)与[勇前](docs/stills.md#勇前)的场景线索。
+
 [幼年泰麒交领与白汕子后发](docs/character-assets.md#幼年泰麒交领与白汕子后发) · 第 18 集 04:04 原图补注两人，新增两个取色点。
 
 [初敕肩片与发尾](docs/character-assets.md#初敕肩片与发尾) · 第 39 集 22:56 补注阳子与景麒，未新增截图。[佳花读音](docs/stills.md#佳花)与[革牛署名异文](docs/stills.md#革牛)分查。

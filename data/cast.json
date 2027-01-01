@@ -1139,6 +1139,7 @@
       ]
     ],
     "更夜": [
+      ["tonan", "图南之翼 · 黄海", "", "犬狼真君。小说发色线索不作动画核色，勿套用元州射士服装。"],
       [
         "child",
         "幼年",
@@ -1567,6 +1568,7 @@
       ]
     ],
     "天犬": [
+      ["tonan", "图南之翼 · 黄海", "", "代际待核。雁国与蓬山的画面均不移作升山参考。"],
       [
         "child_companion",
         "雁国 · 更夜幼年",
@@ -4062,6 +4064,10 @@
     ]
   },
   "knowledge_notes": [
+    ["天犬", "koyaIndex", "脚本转引 · 代际待核", "更夜条引「脚本(3)80」，称《图南之翼》时初代ろくた已死，现同行者为第二代。脚本原页未核，代际说法待证。不能据此给 TV 第17集或第41、44集的天犬标代次。"],
+    ["更夜", "koyaIndex", "小说索引 · 图南之翼", "犬狼真君称号查白心103、396页和新潮101、385页。索引将带青调的黑发指向白心397页、新潮386页，协助珠晶的线索另见白心406页、新潮395页。未核原页，不推定双方初见时已互知身份。"],
+    ["勇前", "plot44d", "TV 第44集 · 破堤现场", "先查漉水上游新易北围。简介以二百骑州师抵达、开始破堤为定位点，没有指名勇前。需听称呼并与同伴反打镜头对照。"],
+    ["铭心", "plot44d", "TV 第44集 · 地下道", "六太获女官帮助脱身，随后在地下道迷路，元州大仆等人前来寻找。简介未点名女官，不能将后续搜寻段计为铭心出镜。"],
     ["生田老师", "windNames", "小说师生关系索引 · 待核", "生田（いくた）条指向《魔性之子》187页，版本待核。索引列英语教师、足球部顾问，曾任高里要一年级时的班主任。未核正文，不推断他知道要的麒麟身份，也不据此确定 TV 第20集任教年级。"],
     ["塙王", "sakuKing", "小说外貌索引 · 待核", "前塙王（こうおう）的面貌显老、皱纹深、体格大，索引指向《月之影》下卷白心226页、新潮232页。未见原页，不据此认定 R047 的服装。"],
     ["塙王", "kouHistory", "谥号与在位称呼", "巧州国表把錯王列在谥号栏。表引脚本第3册243页，人物条目引245页并注さくおう。两页待分别核对，错王仅作简体检索，不回填到在位对白。"],
@@ -6121,6 +6127,8 @@
     }
   },
   "credit_sources": {
+    "koyaIndex": ["十二国記史書編纂室 · 更夜（二手索引）", "https://hensan.sakura.ne.jp/db/database/12kokuki/data/jinbutsu/kohya.htm"],
+    "plot44d": ["d 动画商城 · 第44集简介", "https://animestore.docomo.ne.jp/animestore/ci_pc?partId=11296044&workId=11296"],
     "sakuKing": ["十二国記史書編纂室 · 錯王", "https://hensan.sakura.ne.jp/db/database/12kokuki/data/jinbutsu/sakuoh.htm"],
     "kouHistory": ["十二国記史書編纂室 · 巧州国", "https://hensan.sakura.ne.jp/db/database/12kokuki/data/countries/kohsyukoku.htm"],
     "kouwa": ["Bangumi · 塙和", "https://bgm.tv/character/60146"],
@@ -6641,6 +6649,8 @@
     "BOOK9FLOWER-C023": "https://www.shinchosha.co.jp/12kokuki/img/log/20140415_2.png"
   },
   "knowledge_variants": {
+    "天犬": {"koyaIndex": "tonan"},
+    "更夜": {"koyaIndex": "tonan"},
     "醐孙": {"seaList51": "sea_catalog"},
     "计都": {
       "seaList57": "sea_catalog","silver19TW": "keito"},

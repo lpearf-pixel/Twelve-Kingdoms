@@ -7,7 +7,7 @@
   ],
   "group": "雁国",
   "role": "元州篇人物",
-  "focus": "查护堤人群中的称呼与衣着，分开第44集勇前の仲間",
+  "focus": "查护堤人群中的称呼与衣着，分开第44集勇前の仲間，第44集从新易北围二百骑抵达处查起",
   "variants": [],
   "frames": [],
   "colors": [],
@@ -22,6 +22,12 @@
   "missing": "首张可辨认正片图",
   "production_ready": false,
   "knowledge_notes": [
+    {
+      "source": "d 动画商城 · 第44集简介",
+      "url": "https://animestore.docomo.ne.jp/animestore/ci_pc?partId=11296044&workId=11296",
+      "kind": "TV 第44集 · 破堤现场",
+      "notes": "先查漉水上游新易北围。简介以二百骑州师抵达、开始破堤为定位点，没有指名勇前。需听称呼并与同伴反打镜头对照。"
+    },
     {
       "source": "十二国記データベース · 人名録（雁国）",
       "url": "https://12db.main.jp/db/08.html",

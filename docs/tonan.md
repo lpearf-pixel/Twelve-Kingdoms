@@ -74,6 +74,13 @@
 
 [姬路展目114](https://yamadakawaraban.ninja-web.net/event2025_12himeji_Episode_Novel_TwelveKingdoms_Illustration.pdf#page=3)把[利广](../characters/C020/)与[星彩](../characters/C099/)列在 White Heart 第二章第123页，对应《久远之庭》第61页。此条仅定位驺虞个体，不能据此确定供麒初遇时的形态或珠晶服装。
 
+## 黄海的更夜与天犬
+
+[更夜](../characters/C035/)与[天犬](../characters/C052/)各用 `--variant tonan` 查询。以下均为[更夜条目](https://hensan.sakura.ne.jp/db/database/12kokuki/data/jinbutsu/kohya.htm)转引，未见书页或新画面。
+
+- **更夜**　犬狼真君称号查白心103、396页和新潮101、385页。索引将带青调的黑发指向白心397页、新潮386页，协助珠晶的线索另见白心406页、新潮395页。未核原页，不推定双方初见时已互知身份。
+- **天犬**　更夜条引「脚本(3)80」，称《图南之翼》时初代ろくた已死，现同行者为第二代。脚本原页未核，代际说法待证。不能据此给 TV 第17集或第41、44集的天犬标代次。 [讲谈社书目](https://www.kodansha.co.jp/book/products/0000192668)仅作查找《十二国記 アニメ脚本集》第三册的入口。
+
 ## 在位宫装镜头
 
 [珠晶后领与供麒画右袖](character-assets.md#垂带与后领的局部取色) · 同一帧中珠晶后领窄边混有褶影，供麒袖底比袖中明显偏暗。只用于在位宫装。

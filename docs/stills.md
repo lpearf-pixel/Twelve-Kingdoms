@@ -1369,6 +1369,8 @@ BOOK10V4-C029 · 白銀の墟 玄の月（四） · [旧注待复核](design-rev
 
 ### 更夜
 
+[小说索引 · 图南之翼](https://hensan.sakura.ne.jp/db/database/12kokuki/data/jinbutsu/kohya.htm) · 犬狼真君称号查白心103、396页和新潮101、385页。索引将带青调的黑发指向白心397页、新潮386页，协助珠晶的线索另见白心406页、新潮395页。未核原页，不推定双方初见时已互知身份。
+
 [FD42-C035 · 第 42 集分集配图](episode-images.md#幼年更夜的披布结与泰麒的裤脚) · 正面仰望。短黑发贴颊，额前一绺垂到眉间，额头、鼻梁、两颊和下巴可见擦痕。眼睛上抬，嘴微张。灰褐披布在本人右肩（画左）打结，结上方布环外翻，内层深灰领横过胸前。胸下与鞋出画。
 
 [EP19-C035 · 第 19 集分集配图](episode-images.md#蓉可的交领与更夜的兜帽) · 正面。犬狼真君眉头内收，闭口平视，黑发分垂两颊。灰褐兜帽在额前形成尖角，围布斜叠至胸前。帽顶、右肩及胸以下出画，未见鞋。仅补人形，天犬未入此构图。时间码待核。
@@ -1429,6 +1431,8 @@ DVD020-C036 · DVD 封绘，出版色。动画设定画集 20 页，姬路展目
 
 ### 天犬
 
+[脚本转引 · 代际待核](https://hensan.sakura.ne.jp/db/database/12kokuki/data/jinbutsu/kohya.htm) · 更夜条引「脚本(3)80」，称《图南之翼》时初代ろくた已死，现同行者为第二代。脚本原页未核，代际说法待证。不能据此给 TV 第17集或第41、44集的天犬标代次。
+
 [第 45 集回述配图](episode-images.md#更夜与天犬的回述配图) · HU45-C052 · 头部斜向下。画左，手掌覆在头顶，指下露出数块不规则浅斑。耳内暗紫，黄眼半睁，喙端和四足出画。不能凭斑纹确认跨期个体。仅补视野，时间码待核。
 
 [![U-NEXT 第44集](https://imgc.nxtv.jp/img/info/eps/00004/ED00004780.png?f=jpg&q=H&p=W320)](https://video.unext.jp/episode/SID0002220/ED00004780)
@@ -1447,6 +1451,8 @@ DVD020-C036 · DVD 封绘，出版色。动画设定画集 20 页，姬路展目
 |[![天犬 右向头部侧面](../assets/stills/ep41/09-16.jpg)](../assets/stills/ep41/09-16.jpg)|[第 41 集](https://tubitv.com/tv-shows/556905/s01-e41-sea-god-of-the-east-azure-sea-of-the-west-pt-1) **09:16** · D4101<br>**右向头部侧面**<br>月光下画左的尖耳、浅色眼、斑点和深色长喙。颈后与四足出画，体色受夜景影响。浅色眼内有竖向深色瞳孔，眼后可见一块浅斑。耳下有数块带深色轮廓的灰紫浅斑，画左下方的斑纹被边框截断。近侧耳内有深色折线，远侧耳尖从后方露出，两耳尖都朝画左上方。耳缘偏紫，耳内较暗，限月下场景。|
 
 ### 铭心
+
+[TV 第44集 · 地下道](https://animestore.docomo.ne.jp/animestore/ci_pc?partId=11296044&workId=11296) · 六太获女官帮助脱身，随后在地下道迷路，元州大仆等人前来寻找。简介未点名女官，不能将后续搜寻段计为铭心出镜。
 
 [第44集梗概](https://filmarks.com/animes/324/486)只称女官，不能仅凭地下通道情节给铭心追加出镜集数。
 
@@ -1511,6 +1517,8 @@ DVD020-C036 · DVD 封绘，出版色。动画设定画集 20 页，姬路展目
 [C078 · 毛旋](../characters/C078/) · 肥後誠，候选第 [42](https://www.mau2.com/anime/juunikokuki/ep/42) 集。先辨人形与衣饰，不按同声优合并悧角。 [大阪展目](https://yamadakawaraban.ninja-web.net/TVanimationTwelveKingdomsCharacterBlueprintList_osaka20240502.pdf)列 97a 全身及背面、97b 表情5态，[姬路展目](https://yamadakawaraban.ninja-web.net/event2025_12himeji_Extra1_TVanimation_TwelveKingdoms_Illustration.pdf#page=3)第 303、308 项可对照。未验原页。
 
 ### 勇前
+
+[TV 第44集 · 破堤现场](https://animestore.docomo.ne.jp/animestore/ci_pc?partId=11296044&workId=11296) · 先查漉水上游新易北围。简介以二百骑州师抵达、开始破堤为定位点，没有指名勇前。需听称呼并与同伴反打镜头对照。
 
 [小说人名索引](https://12db.main.jp/db/08.html)（版本与原页待核）· 勇前（ゆうぜん），索引列《东之海神 西之沧海》299 页，记为元州北围的农民，参与阻止元州师决堤。不能据护堤动作将同伴认作勇前。
 
