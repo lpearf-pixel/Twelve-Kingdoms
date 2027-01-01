@@ -1,5 +1,7 @@
 # 人物定装与造型参考
 
+[行旅叠鞋与宫装发式](character-assets.md#行旅叠鞋与宫装发式) · 3 张存图分人取色。复核[斡由和骊媚](design-review.md#雁国近景待核)及[沃飞和悧角](design-review.md#雁国四张待核外链)，四张均保留待审。
+
 ## 风之海两版插画列名对照
 
 [姬路展目第 2 页](https://yamadakawaraban.ninja-web.net/event2025_12himeji_Episode_Novel_TwelveKingdoms_Illustration.pdf#page=2)列出下列书页和画集页。人物档案用 `sea_catalog` 单独查询。未见这些内页，角度、裁脚、服色和具体站位均待核。列名不证明人物彼此认识。第五章另见下文展目52。

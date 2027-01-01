@@ -129,19 +129,21 @@ HU43 · [Hulu 日本分集页](https://www.hulu.jp/the-twelve-kingdoms/assets?ht
 
 ## 雁国近景待核
 
+2027-01-01 回读原站，更正 R036 的帽饰、发色与肩片，修正 R037 的朝向和髻饰。另核 [R072、R073](#雁国四张待核外链) 的爪足与尾尖。
+
 [RENOTE 第8页](https://renote.net/articles/9630/page/8) 标注图片来自 12kingdoms.fandom.com。以下两图仅供逐张确认，不改变 AC14537 和 AC14524 的采纳状态。均无时间码，不计入正片、三视图或核色。
 
 ### R037 骊媚
 
 [![R037 骊媚候选](https://renote.net/files/blobs/proxy/eyJfcmFpbHMiOnsiZGF0YSI6MTA5NzA4LCJwdXIiOiJibG9iX2lkIn19--1278cdc654e2a1c1d00ff7cb0fd3ed95aae91c4c/Ribi.jpg)](https://renote.net/articles/9630/page/8)
 
-向画面右侧的侧面近景，黑发后收，金色额饰、耳坠和紫粉色衣领可见，眉头微蹙。发髻顶部和肩下出画，未见鞋。来源未标集数。能否确认是骊媚？升山与元州被囚时期尚无法区分。
+朝画右低头，双眼可见，眉心上提。棕发向两侧梳起，髻边有蓝紫圆珠与细带，画左耳下有垂饰。粉色交领外叠灰紫衣层。髻顶及胸下出画，未见鞋。原站未标集数。蓝紫髻珠与耳坠不足以区分升山和元州被囚时期，人物及场次待核。
 
 ### R036 斡由
 
 [![R036 斡由候选](https://renote.net/files/blobs/proxy/eyJfcmFpbHMiOnsiZGF0YSI6MTE5NTc0LCJwdXIiOiJibG9iX2lkIn19--3234fa370dbfe4c7cf6945743edb7f38919e74e7/Atsuyu.jpg)](https://renote.net/articles/9630/page/8)
 
-近正面略向画面左侧，黑发中分，头顶有金色饰件，白色内领外叠浅紫衣领，肩下及鞋出画。来源未标场次。能否确认是斡由？仅凭浅紫领无法确认与 AC14524 赤褐外袍同装。
+朝画左的斜面胸像。深色帽下沿有黄褐横带，红褐发在耳上夹有白色鬓发。浅灰蓝领外可见赭金肩片和红色网格状边饰。肩下出画，未见鞋。原站未标场次。肩片以下的袖、前幅和下摆均不可见，无法确认与 AC14524 同装。人物及场次待核。
 
 ## 女官玉叶待核
 
@@ -240,8 +242,8 @@ R056B · [RENOTE 图注](https://renote.net/articles/9630/page/2) · 暗红背�
 
 图号与档案 | 原站配图 | 可见范围 | 疑点
 ---|---|---|---
-[R072 沃飞](../characters/C072/) | [<img src="https://renote.net/files/blobs/proxy/eyJfcmFpbHMiOnsiZGF0YSI6MTA5MTg2LCJwdXIiOiJibG9iX2lkIn19--96295b0177683753b72bb84787d4442698c097ed/11615c6e3751c398fbd12ee435bd11df.png" width="150" alt="沃飞候选图">](https://renote.net/articles/9630/page/7) [RENOTE](https://renote.net/articles/9630/page/7) | 近正面低头坐姿，浅色双翼上缘局部裁切，一侧爪足可见。右侧金鬃兽形卧伏，身体出右框。 | 图中是兽形同伴，原站说明却提蓬莱濒危时段。仅待核翼者是不是沃飞，不绑定集号或六太时期。
-[R073 悧角](../characters/C073/) | [<img src="https://renote.net/files/blobs/proxy/eyJfcmFpbHMiOnsiZGF0YSI6MTYzMzk2LCJwdXIiOiJibG9iX2lkIn19--4a2c1c94cc62acb3ba93a002d031f0eb70be9f4e/CXT9hDGUoAE_NmR.jpg" width="150" alt="悧角候选图">](https://renote.net/articles/9630/page/7) [RENOTE](https://renote.net/articles/9630/page/7) | 夜空中灰色兽身斜向腾跃，白额纹、足端和分叉尾影入画，背上金发人物局部遮挡。底部有外语字幕。 | 尾部重叠，骑乘者身份与场次待核。是否仅供比对悧角动态轮廓？不计标准侧身。
+[R072 沃飞](../characters/C072/) | [<img src="https://renote.net/files/blobs/proxy/eyJfcmFpbHMiOnsiZGF0YSI6MTA5MTg2LCJwdXIiOiJibG9iX2lkIn19--96295b0177683753b72bb84787d4442698c097ed/11615c6e3751c398fbd12ee435bd11df.png" width="150" alt="沃飞候选图">](https://renote.net/articles/9630/page/7) [RENOTE](https://renote.net/articles/9630/page/7) | 画中翼者低头屈腿，双臂有菱形鳞片，画右手搭在卧兽金鬃上。画左翼尖与一侧爪足入画，画右翼上缘被截。右侧卧兽有长耳和角，躯干及一条腿出框。 | 图中是兽形同伴，原站说明却提蓬莱濒危时段。仅待核翼者是不是沃飞，不绑定集号或六太时期。
+[R073 悧角](../characters/C073/) | [<img src="https://renote.net/files/blobs/proxy/eyJfcmFpbHMiOnsiZGF0YSI6MTYzMzk2LCJwdXIiOiJibG9iX2lkIn19--4a2c1c94cc62acb3ba93a002d031f0eb70be9f4e/CXT9hDGUoAE_NmR.jpg" width="150" alt="悧角候选图">](https://renote.net/articles/9630/page/7) [RENOTE](https://renote.net/articles/9630/page/7) | 灰兽向画右腾跃，头转向画左。额至鼻梁有白纹，四足均入画，远侧两足在腹下缩短。画左可分出三个浅色尾尖，尾根重叠。金发骑乘者双腿受遮，底部有外语字幕。 | 尾部重叠，骑乘者身份与场次待核。是否仅供比对悧角动态轮廓？不计标准侧身。
 [R074 鸣贤](../characters/C074/) | [<img src="https://renote.net/files/blobs/proxy/eyJfcmFpbHMiOnsiZGF0YSI6MTA3ODAxLCJwdXIiOiJibG9iX2lkIn19--94a535fbf16bc9e4f0db5039c42818fe34c61306/Meiken.PNG.png" width="150" alt="鸣贤候选图">](https://renote.net/articles/9630/page/7) [RENOTE](https://renote.net/articles/9630/page/7) | 前景近正面张口，棕发、浅色束带、蓝黑交领与浅青衣缘。发顶与肩以下裁切，脚不可见。 | 多人同框，能否确认前景人物为鸣贤？不据后排人物推断大学场次。
 [R075 蛛枕](../characters/C075/) | [<img src="https://renote.net/files/blobs/proxy/eyJfcmFpbHMiOnsiZGF0YSI6MTA3ODAyLCJwdXIiOiJibG9iX2lkIn19--501d3c595d6e4e26481829f994cd7d0501d3e52d/Chuchin.PNG.png" width="150" alt="蛛枕候选图">](https://renote.net/articles/9630/page/7) [RENOTE](https://renote.net/articles/9630/page/7) | 偏向画左低头，青灰额发、深色交领和棕色外衣。髻顶及胸以下裁切，脚不可见。 | 画面缺少乐俊同框，能否仅作蛛枕额发与交领参考？
 
