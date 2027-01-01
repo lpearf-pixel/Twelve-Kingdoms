@@ -1111,6 +1111,17 @@
     "evidence": "tv_synopsis"
   },
   {
+    "subject": "C003",
+    "object": "C001",
+    "subject_name": "乐俊",
+    "object_name": "中岛阳子",
+    "relation": "先到雁国联络各方，重逢后陪阳子前往官署办理户籍",
+    "period": "TV 第9集。重逢前阳子以为乐俊已回家。简介未指明联络对象，也未确认户籍办成。",
+    "source": "TV 第9集 · Hulu 日本分集简介",
+    "url": "https://www.hulu.jp/watch/60740284",
+    "evidence": "tv_synopsis"
+  },
+  {
     "subject": "C001",
     "object": "C003",
     "subject_name": "中岛阳子",

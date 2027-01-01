@@ -428,6 +428,17 @@
       "evidence": "tv_synopsis"
     },
     {
+      "subject": "C003",
+      "object": "C001",
+      "subject_name": "乐俊",
+      "object_name": "中岛阳子",
+      "relation": "先到雁国联络各方，重逢后陪阳子前往官署办理户籍",
+      "period": "TV 第9集。重逢前阳子以为乐俊已回家。简介未指明联络对象，也未确认户籍办成。",
+      "source": "TV 第9集 · Hulu 日本分集简介",
+      "url": "https://www.hulu.jp/watch/60740284",
+      "evidence": "tv_synopsis"
+    },
+    {
       "subject": "C001",
       "object": "C003",
       "subject_name": "中岛阳子",
@@ -463,8 +474,70 @@
   ],
   "artbook_pages": "鼠形50、51，人形52，BOOK2R-C003 候选新潮下115（展目38，页码待核），DVD 封绘 8，总集篇封绘21（仅列名，位置未核），总集篇封绘23（仅列名，位置未核），玄英宫新潮197、旧版188–189（展目40、41，未验图），《书简》新潮第137页、白心第149页（仅目录）",
   "turnaround": "未核齐",
-  "missing": "人形含鞋站姿、同装正侧背，鼠形严格侧背",
+  "missing": "人形含鞋站姿、同装正侧背，鼠形严格侧背，R003A、R003B、R003C、R003D 同框待核",
   "production_ready": false,
+  "review_candidates": [
+    {
+      "id": "R003A",
+      "source": "https://ameblo.jp/walkman0122/entry-12603771585.html",
+      "image": "https://stat.ameba.jp/user_images/20200620/00/walkman0122/ea/8d/p/o1080073314776688498.png?caw=800",
+      "work": "Ameba 雁国港口图文 · 码头相望",
+      "notes": "右侧向左，黄巾、灰背、浅腹和后足可见，尾巴伸向右缘。",
+      "status": "未采纳，身份、集号、时期和时间码待核",
+      "date": "2027-01-01",
+      "review_question": "尾尖是否完整？前爪贴在胸前，不能据此判断行走动作。",
+      "project_approved": false,
+      "evidence": "third_party",
+      "variant": null,
+      "episode": null,
+      "time": null
+    },
+    {
+      "id": "R003B",
+      "source": "https://ameblo.jp/walkman0122/entry-12603771585.html",
+      "image": "https://stat.ameba.jp/user_images/20200612/22/walkman0122/4e/34/p/o1080081414773216358.png?caw=800",
+      "work": "Ameba 雁国港口图文 · 转头回望",
+      "notes": "右前景虚焦，仅见灰白毛色局部，足尾出画。",
+      "status": "未采纳，身份、集号、时期和时间码待核",
+      "date": "2027-01-01",
+      "review_question": "能否用连续镜头确认前景身份？不作毛色依据。",
+      "project_approved": false,
+      "evidence": "third_party",
+      "variant": null,
+      "episode": null,
+      "time": null
+    },
+    {
+      "id": "R003C",
+      "source": "https://ameblo.jp/walkman0122/entry-12603771585.html",
+      "image": "https://stat.ameba.jp/user_images/20200620/00/walkman0122/23/39/p/o1080073814776688504.png?caw=800",
+      "work": "Ameba 雁国港口图文 · 侧身对话",
+      "notes": "右侧抬爪至额前，黄巾结在颈前，下身出画。",
+      "status": "未采纳，身份、集号、时期和时间码待核",
+      "date": "2027-01-01",
+      "review_question": "手爪遮住眼部，待查相邻帧的表情。",
+      "project_approved": false,
+      "evidence": "third_party",
+      "variant": null,
+      "episode": null,
+      "time": null
+    },
+    {
+      "id": "R003D",
+      "source": "https://ameblo.jp/walkman0122/entry-12603771585.html",
+      "image": "https://stat.ameba.jp/user_images/20200618/21/walkman0122/8d/76/p/o1080072114776159182.png?caw=800",
+      "work": "Ameba 雁国港口图文 · 并肩背影",
+      "notes": "画左背向，双耳、颈后黄巾的尖角与灰背入画，足尾出画。",
+      "status": "未采纳，身份、集号、时期和时间码待核",
+      "date": "2027-01-01",
+      "review_question": "背巾下缘与右侧长发重叠，需核对完整轮廓。",
+      "project_approved": false,
+      "evidence": "third_party",
+      "variant": null,
+      "episode": null,
+      "time": null
+    }
+  ],
   "episode_images": [
     {
       "id": "EP09-C003",
