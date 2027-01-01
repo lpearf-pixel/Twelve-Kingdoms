@@ -8,7 +8,7 @@
 
 ![第 1 集 18:13 · 俯身全身](../../assets/stills/ep01/18-13.jpg)
 
-[第 1 集 18:13 · 俯身全身](https://tubitv.com/tv-shows/556865/s01-e01-shadow-of-the-moon-sea-of-the-shadow-pt-1) · TV01-03 · ep01_rain　左侧双手撑膝，深色百褶裙、白袜和黑鞋。雨夜远景，不能作直立比例
+[第 1 集 18:13 · 俯身全身](https://tubitv.com/tv-shows/556865/s01-e01-shadow-of-the-moon-sea-of-the-shadow-pt-1) · TV01-03 · ep01_rain　左侧双手撑膝，深色百褶裙、白袜和黑鞋。雨夜远景，不能作直立比例。画左袜口低于膝盖，向画左下方斜接鞋口。画右小腿和袜子较暗，分采两侧对照，雨夜亮度差不能用来判断袜子异色。
 
 ## 剧情阶段与造型判断（含剧透）
 

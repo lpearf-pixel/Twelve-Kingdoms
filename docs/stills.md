@@ -1,5 +1,7 @@
 # 按角色查动画画面
 
+[教室衣褶与雨夜袜色](character-assets.md#教室衣褶与雨夜袜色) · 第 1 集两张存图补注三人。[蓬莱人物候选图复核](design-review.md#蓬莱人物候选图复核) · 四图仍待核，未计作首图。
+
 [祥琼眼部与芳国送信同框](character-assets.md#祥琼眼部与芳国送信同框) · 2 张存图补注。[芳国与巧国候选图复核](design-review.md#芳国与巧国候选图复核) · R083 未见旧注所述长柄，四图仍待核。
 
 [行旅叠鞋与宫装发式](character-assets.md#行旅叠鞋与宫装发式) · 3 张存图分人取色。复核[斡由和骊媚](design-review.md#雁国近景待核)及[沃飞和悧角](design-review.md#雁国四张待核外链)，四张均保留待审。
@@ -302,7 +304,7 @@ DVD021-C001 · DVD 封绘，出版色。动画设定画集 21 页，姬路展目
 |[![中岛阳子 斜背回头](../assets/stills/ep01/11-28.jpg)](../assets/stills/ep01/11-28.jpg)|[第 1 集](https://tubitv.com/tv-shows/556865/s01-e01-shadow-of-the-moon-sea-of-the-shadow-pt-1) **11:28** · Y0103<br>**斜背回头**<br>右下低头向左，近侧耳廓露出，红发半束，淡蓝发圈下的长发沿肩向画右铺开。仅见后领一角，胸前领结与鞋均不可见。|
 |[![中岛阳子 仰视近景](../assets/stills/ep01/12-00.jpg)](../assets/stills/ep01/12-00.jpg)|[第 1 集](https://tubitv.com/tv-shows/556865/s01-e01-shadow-of-the-moon-sea-of-the-shadow-pt-1) **12:00** · Y0104<br>**仰视近景**<br>眉头抬起，眼向画面左上，嘴微张露齿，面颊有汗。明暗分界穿过鼻梁。画右眼下有两点汗珠，位于颊部暗面。画左鼻翼旁的亮面延伸至嘴角，头顶及肩下出画。|
 |[![中岛阳子 正面上身](../assets/stills/ep01/12-15.jpg)](../assets/stills/ep01/12-15.jpg)|[第 1 集](https://tubitv.com/tv-shows/556865/s01-e01-shadow-of-the-moon-sea-of-the-shadow-pt-1) **12:15** · Y0105<br>**正面上身**<br>画面右侧，深灰水手服白边领、灰色胸结与胸袋清晰。下摆和裙鞋不在画内。胸结下垂两条短带，画右一条压在胸袋左上角。两侧领白边在胸前向内收拢。眉内端上抬，嘴微张，画右颊有一粒亮汗珠。|
-|[![中岛阳子 转头站姿](../assets/stills/ep01/12-49.jpg)](../assets/stills/ep01/12-49.jpg)|[第 1 集](https://tubitv.com/tv-shows/556865/s01-e01-shadow-of-the-moon-sea-of-the-shadow-pt-1) **12:49** · Y0106<br>**转头站姿**<br>中间双手合在胸前，脸转向右侧老师，腰下被桌椅遮挡。画左肩为灰色受光面，画右肩较暗，胸前浅色领片被手部分遮住。|
+|[![中岛阳子 转头站姿](../assets/stills/ep01/12-49.jpg)](../assets/stills/ep01/12-49.jpg)|[第 1 集](https://tubitv.com/tv-shows/556865/s01-e01-shadow-of-the-moon-sea-of-the-shadow-pt-1) **12:49** · Y0106<br>**转头站姿**<br>中间双手合在胸前，脸转向右侧老师，腰下被桌椅遮挡。画左肩为灰色受光面，画右肩较暗，胸前浅色领片被手部分遮住。校服两侧袖子向胸前收拢，画左前臂有一段斜向亮面，画右前臂几乎全在暗处。与同帧左肩分采。|
 |[![阳子 雨夜俯身局部](../assets/stills/ep01/18-13.jpg)](../assets/stills/ep01/18-13.jpg)|[第 1 集](https://tubitv.com/tv-shows/556865/s01-e01-shadow-of-the-moon-sea-of-the-shadow-pt-1) **18:13** · Y0107<br>**雨夜俯身局部**<br>画面最右，棕红长发向前垂，脸朝左下，一手撑地。身体被右边缘截断，鞋未见。不可据此定站姿比例或日光发色。|
 |[![中岛阳子 仰视右侧](../assets/stills/ep01/19-02.jpg)](../assets/stills/ep01/19-02.jpg)|[第 1 集](https://tubitv.com/tv-shows/556865/s01-e01-shadow-of-the-moon-sea-of-the-shadow-pt-1) **19:02** · Y0101<br>**仰视右侧**<br>中央棕红长发，侧脸及额发可辨，雨夜偏色。左侧短发是杉本，右侧为景麒。衣装不可判。|
 |[![中岛阳子 束发近景](../assets/stills/ep30/19-04.jpg)](../assets/stills/ep30/19-04.jpg)|[第 30 集](https://tubitv.com/tv-shows/556894/s01-e30-a-great-distance-in-the-wind-the-sky-at-dawn-pt-8) **19:04** · M30-06<br>**束发近景**<br>红发挽髻，深绿束带，额发分束，前景手部遮挡。近正面望向画右，双唇微张。额发中央的粉红亮带呈连续折线，止于两鬓之前。右前景手指有灰环，归属未核，不列作阳子配饰。肩以下出画。|
@@ -1511,7 +1513,7 @@ DVD020-C036 · DVD 封绘，出版色。动画设定画集 20 页，姬路展目
 
 |画面|出处与可见范围|
 |---|---|
-|[![杉本优香 俯身全身](../assets/stills/ep01/18-13.jpg)](../assets/stills/ep01/18-13.jpg)|[第 1 集](https://tubitv.com/tv-shows/556865/s01-e01-shadow-of-the-moon-sea-of-the-shadow-pt-1) **18:13** · TV01-03<br>**俯身全身**<br>左侧双手撑膝，深色百褶裙、白袜和黑鞋。雨夜远景，不能作直立比例|
+|[![杉本优香 俯身全身](../assets/stills/ep01/18-13.jpg)](../assets/stills/ep01/18-13.jpg)|[第 1 集](https://tubitv.com/tv-shows/556865/s01-e01-shadow-of-the-moon-sea-of-the-shadow-pt-1) **18:13** · TV01-03<br>**俯身全身**<br>左侧双手撑膝，深色百褶裙、白袜和黑鞋。雨夜远景，不能作直立比例。画左袜口低于膝盖，向画左下方斜接鞋口。画右小腿和袜子较暗，分采两侧对照，雨夜亮度差不能用来判断袜子异色。|
 |[![杉本优香 斜背上身](../assets/stills/ep01/19-02.jpg)](../assets/stills/ep01/19-02.jpg)|[第 1 集](https://tubitv.com/tv-shows/556865/s01-e01-shadow-of-the-moon-sea-of-the-shadow-pt-1) **19:02** · TV01-05<br>**斜背上身**<br>左侧齐颈短发，水手服后领有白线。后领白线在画右沿肩折向上，发尾露出后颈，腰以下出画。|
 
 ### 浅野郁也
@@ -1557,7 +1559,7 @@ DVD020-C036 · DVD 封绘，出版色。动画设定画集 20 页，姬路展目
 
 |画面|出处与可见范围|
 |---|---|
-|[![渡边老师 左向侧身](../assets/stills/ep01/12-49.jpg)](../assets/stills/ep01/12-49.jpg)|[第 1 集](https://tubitv.com/tv-shows/556865/s01-e01-shadow-of-the-moon-sea-of-the-shadow-pt-1) **12:49** · W0102<br>**左向侧身**<br>右侧前倾，镜腿、翻领、口袋及袖口清楚。桌椅挡腿，脚出画。|
+|[![渡边老师 左向侧身](../assets/stills/ep01/12-49.jpg)](../assets/stills/ep01/12-49.jpg)|[第 1 集](https://tubitv.com/tv-shows/556865/s01-e01-shadow-of-the-moon-sea-of-the-shadow-pt-1) **12:49** · W0102<br>**左向侧身**<br>右侧前倾，镜腿、翻领、口袋及袖口清楚。桌椅挡腿，脚出画。画右手垂在外套下摆旁，袖口下露出窄白边。裤腿仅在前景椅背右侧露出上段，取色点在裤褶亮面。|
 |[![渡边老师 左向斜正面](../assets/stills/ep01/10-36.jpg)](../assets/stills/ep01/10-36.jpg)|[第 1 集](https://tubitv.com/tv-shows/556865/s01-e01-shadow-of-the-moon-sea-of-the-shadow-pt-1) **10:36** · W0101<br>**左向斜正面**<br>右侧眼镜男教师，黑色短发，白衬衫配暗红领带、深色西装。学生挡住下身。|
 
 ### 中岛正志

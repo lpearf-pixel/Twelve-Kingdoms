@@ -28,6 +28,6 @@
 
 ![第 1 集 12:49 · 左向侧身](../../assets/stills/ep01/12-49.jpg)
 
-[第 1 集 12:49 · 左向侧身](https://tubitv.com/tv-shows/556865/s01-e01-shadow-of-the-moon-sea-of-the-shadow-pt-1) · W0102 · school　右侧前倾，镜腿、翻领、口袋及袖口清楚。桌椅挡腿，脚出画。
+[第 1 集 12:49 · 左向侧身](https://tubitv.com/tv-shows/556865/s01-e01-shadow-of-the-moon-sea-of-the-shadow-pt-1) · W0102 · school　右侧前倾，镜腿、翻领、口袋及袖口清楚。桌椅挡腿，脚出画。画右手垂在外套下摆旁，袖口下露出窄白边。裤腿仅在前景椅背右侧露出上段，取色点在裤褶亮面。
 
 候选集号　1 5

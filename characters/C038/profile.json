@@ -74,7 +74,7 @@
       "time": "18:13",
       "source": "https://tubitv.com/tv-shows/556865/s01-e01-shadow-of-the-moon-sea-of-the-shadow-pt-1",
       "view": "俯身全身",
-      "notes": "左侧双手撑膝，深色百褶裙、白袜和黑鞋。雨夜远景，不能作直立比例",
+      "notes": "左侧双手撑膝，深色百褶裙、白袜和黑鞋。雨夜远景，不能作直立比例。画左袜口低于膝盖，向画左下方斜接鞋口。画右小腿和袜子较暗，分采两侧对照，雨夜亮度差不能用来判断袜子异色。",
       "variant": "ep01_rain",
       "path": "assets/stills/ep01/18-13.jpg",
       "url": "https://raw.githubusercontent.com/lpearf-pixel/Twelve-Kingdoms/main/assets/stills/ep01/18-13.jpg",
@@ -136,6 +136,24 @@
       "xy": [
         162,
         140
+      ],
+      "frame": "TV01-03"
+    },
+    {
+      "part": "雨夜画左袜",
+      "hex": "#BCBEB7",
+      "xy": [
+        146,
+        225
+      ],
+      "frame": "TV01-03"
+    },
+    {
+      "part": "雨夜画右袜",
+      "hex": "#70706B",
+      "xy": [
+        193,
+        225
       ],
       "frame": "TV01-03"
     }

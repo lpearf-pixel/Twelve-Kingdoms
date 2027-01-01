@@ -294,7 +294,7 @@
 
 ![第 1 集 12:49 · 转头站姿](../../assets/stills/ep01/12-49.jpg)
 
-[第 1 集 12:49 · 转头站姿](https://tubitv.com/tv-shows/556865/s01-e01-shadow-of-the-moon-sea-of-the-shadow-pt-1) · Y0106 · school　中间双手合在胸前，脸转向右侧老师，腰下被桌椅遮挡。画左肩为灰色受光面，画右肩较暗，胸前浅色领片被手部分遮住。
+[第 1 集 12:49 · 转头站姿](https://tubitv.com/tv-shows/556865/s01-e01-shadow-of-the-moon-sea-of-the-shadow-pt-1) · Y0106 · school　中间双手合在胸前，脸转向右侧老师，腰下被桌椅遮挡。画左肩为灰色受光面，画右肩较暗，胸前浅色领片被手部分遮住。校服两侧袖子向胸前收拢，画左前臂有一段斜向亮面，画右前臂几乎全在暗处。与同帧左肩分采。
 
 ![第 1 集 18:13 · 雨夜俯身局部](../../assets/stills/ep01/18-13.jpg)
 

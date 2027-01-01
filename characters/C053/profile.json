@@ -40,7 +40,7 @@
       "time": "12:49",
       "source": "https://tubitv.com/tv-shows/556865/s01-e01-shadow-of-the-moon-sea-of-the-shadow-pt-1",
       "view": "左向侧身",
-      "notes": "右侧前倾，镜腿、翻领、口袋及袖口清楚。桌椅挡腿，脚出画。",
+      "notes": "右侧前倾，镜腿、翻领、口袋及袖口清楚。桌椅挡腿，脚出画。画右手垂在外套下摆旁，袖口下露出窄白边。裤腿仅在前景椅背右侧露出上段，取色点在裤褶亮面。",
       "variant": "school",
       "path": "assets/stills/ep01/12-49.jpg",
       "url": "https://raw.githubusercontent.com/lpearf-pixel/Twelve-Kingdoms/main/assets/stills/ep01/12-49.jpg",
@@ -63,6 +63,15 @@
       "xy": [
         585,
         304
+      ],
+      "frame": "W0102"
+    },
+    {
+      "part": "教室裤褶",
+      "hex": "#484650",
+      "xy": [
+        602,
+        432
       ],
       "frame": "W0102"
     }
