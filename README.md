@@ -1,5 +1,7 @@
 # 十二国记｜原著与动画补完研究
 
+[幼年泰麒眼部与李斋交领](docs/character-assets.md#幼年泰麒眼部与李斋交领) · 第 18 集存图补注两处，新增三个取色点。
+
 [动画设定画集封绘](docs/portraits.md#动画设定画集封绘分人对照) · 1 张，阳子、景麒、泰麒、六太、杉本和浅野分查 `agcover`。另有 [2 处站位待核](docs/design-review.md#画集封绘左侧两人)，不计正片。
 
 [阳子持剑原案](docs/portraits.md#阳子持剑原案与行旅装对照) · 新潮社公开图 1 张，查 `prototype`。双鞋入画，侧脸仅见头部，未补齐 TV 行旅装平视侧背。
@@ -362,7 +364,7 @@
 
 [景麒](characters/C002/) · [乐俊](characters/C003/) · [铃](characters/C004/) · [祥琼](characters/C005/) · [泰麒](characters/C021/) · [骁宗](characters/C022/) · [李斋](characters/C023/) · [尚隆](characters/C030/) · [六太](characters/C031/)
 
-[姓名查询](characters/index.json) · [关系表](characters/relations.json) · [单人数据示例](characters/C001/profile.json)。个人页包含同框补注和新增取色，[66 张正片截图、108 条人物标注](docs/stills.md)与[480 个实测取色点](docs/character-assets.md)分开计数。
+[姓名查询](characters/index.json) · [关系表](characters/relations.json) · [单人数据示例](characters/C001/profile.json)。个人页包含同框补注和新增取色，[66 张正片截图、108 条人物标注](docs/stills.md)与[483 个实测取色点](docs/character-assets.md)分开计数。
 
 |[渡边老师](characters/C053/) · 01 集 10:36|[天犬](characters/C052/)与更夜 · 41 集 09:16|
 |---|---|

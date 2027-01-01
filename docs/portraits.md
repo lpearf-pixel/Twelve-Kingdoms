@@ -1,5 +1,7 @@
 # 人物定装与造型参考
 
+[幼年泰麒眼部与李斋交领](character-assets.md#幼年泰麒眼部与李斋交领) · 第 18 集存图补注两处，新增三个取色点。
+
 ## 动画设定画集封绘分人对照
 
 [新潮社 2024 年 2 月 8 日公开页](https://www.shinchosha.co.jp/12kokuki/log/158.html) · [查看完整封绘](https://www.shinchosha.co.jp/12kokuki/img/log/20230205.jpg) · [大阪展目 15](https://yamadakawaraban.ninja-web.net/TVanimationTwelveKingdomsIllustrationList_osaka20240502.pdf) · [姬路展目 188](https://yamadakawaraban.ninja-web.net/event2025_12himeji_Extra1_TVanimation_TwelveKingdoms_Illustration.pdf)
