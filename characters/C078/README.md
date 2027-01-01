@@ -26,6 +26,6 @@
 
 [![R078 毛旋](https://renote.net/files/blobs/proxy/eyJfcmFpbHMiOnsiZGF0YSI6MTIwMDI3LCJwdXIiOiJibG9iX2lkIn19--b717aa5defb43a9a72376f2df140314da642cac9/a04f882b4dbc7adfedbdc0e7da04514c.png)](https://renote.net/articles/9630/page/8)
 
-R078 · RENOTE 第8页 · 未采纳，时期、集号与时间码待核。朝画右低头看手中深色长物，眉峰上挑，耳前有汗珠。棕发束起，髻外露浅黄绿饰物，淡紫衣在颈前打结，胸下和脚出画。 缺第42集同场身份依据，不能凭配音演员与悧角互认。
+R078 · RENOTE 第8页 · 未采纳，时期、集号与时间码待核。朝画右低头看手中深色长物，眉峰上挑，画左耳前有一滴汗。棕发束起，髻外露带波形线的浅黄绿饰物，淡紫衣在颈前打结，胸下和脚出画。手指横搭在长物前，长物下端出画，用途待核。 缺第42集同场身份依据，不能凭配音演员与悧角互认。
 
 候选集号　42

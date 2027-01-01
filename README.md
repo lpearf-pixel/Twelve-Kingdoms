@@ -1,5 +1,7 @@
 # 十二国记｜原著与动画补完研究
 
+[供麒横扣上下与珠晶肩穗外缘](docs/character-assets.md#供麒横扣上下与珠晶肩穗外缘) · 第 28 集 18:13 在位宫装，同框补注两人，新增三个取色点。
+
 [巧国篇分集配图取色复核](docs/episode-images.md#巧国篇分集配图取色复核) · 按当前画幅重采 4 点，补注阳子腰片、乐俊背绳等细节。[第 5 集人群](docs/design-review.md#巧国篇人群待核)暂不归人。
 
 [幼年泰麒眼部与李斋交领](docs/character-assets.md#幼年泰麒眼部与李斋交领) · 第 18 集存图补注两处，新增三个取色点。
@@ -366,7 +368,7 @@
 
 [景麒](characters/C002/) · [乐俊](characters/C003/) · [铃](characters/C004/) · [祥琼](characters/C005/) · [泰麒](characters/C021/) · [骁宗](characters/C022/) · [李斋](characters/C023/) · [尚隆](characters/C030/) · [六太](characters/C031/)
 
-[姓名查询](characters/index.json) · [关系表](characters/relations.json) · [单人数据示例](characters/C001/profile.json)。个人页包含同框补注和新增取色，[66 张正片截图、108 条人物标注](docs/stills.md)与[483 个实测取色点](docs/character-assets.md)分开计数。
+[姓名查询](characters/index.json) · [关系表](characters/relations.json) · [单人数据示例](characters/C001/profile.json)。个人页包含同框补注和新增取色，[66 张正片截图、108 条人物标注](docs/stills.md)与[486 个实测取色点](docs/character-assets.md)分开计数。
 
 |[渡边老师](characters/C053/) · 01 集 10:36|[天犬](characters/C052/)与更夜 · 41 集 09:16|
 |---|---|
