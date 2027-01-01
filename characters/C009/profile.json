@@ -64,7 +64,7 @@
       "time": "11:57",
       "source": "https://tubitv.com/tv-shows/556904/s01-e40-ally-of-the-moon",
       "view": "左向站姿局部",
-      "notes": "右缘人物朝左，束发、深色外层、浅色下摆和鞋尖可见。右半身被画框截断，远景不能量比例。",
+      "notes": "右缘人物朝左，束发、深色外层、浅色下摆和鞋尖可见。右半身被画框截断，远景不能量比例。深色外层下露出浅灰下摆，画左下缘有两道缺口状折线，右端延伸出框。下摆以下可见一段深色裤腿，取色避开腿部。",
       "variant": "envoy40",
       "path": "assets/stills/ep40/11-57.jpg",
       "url": "https://raw.githubusercontent.com/lpearf-pixel/Twelve-Kingdoms/main/assets/stills/ep40/11-57.jpg",
@@ -107,6 +107,15 @@
         29
       ],
       "frame": "M40-12"
+    },
+    {
+      "part": "送信浅灰下摆",
+      "hex": "#A4A4A4",
+      "xy": [
+        429,
+        372
+      ],
+      "frame": "M40-17"
     }
   ],
   "publications": [

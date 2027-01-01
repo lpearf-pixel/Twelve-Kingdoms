@@ -161,7 +161,7 @@
       "time": "03:00",
       "source": "https://tubitv.com/tv-shows/556891/s01-e27-a-great-distance-in-the-wind-the-sky-at-dawn-pt-5",
       "view": "右向低头",
-      "notes": "侧脸近特写。眉眼下压、露齿，适合核对表情。蓝灰额发斜压眉梢，紫色虹膜只露一小段，衣领未入画。",
+      "notes": "侧脸近特写。眉眼下压、露齿，适合核对表情。蓝灰额发斜压眉梢，紫色虹膜只露一小段，衣领未入画。细发斜过眼白上方，紫色虹膜在下眼缘露出一小段弧形。取同眼的眼白作亮度对照。虹膜窄，采样含边线，不据此推定整眼颜色。",
       "variant": "kyou",
       "path": "assets/stills/ep27/03-00.jpg",
       "url": "https://raw.githubusercontent.com/lpearf-pixel/Twelve-Kingdoms/main/assets/stills/ep27/03-00.jpg",
@@ -193,6 +193,24 @@
       "xy": [
         392,
         360
+      ],
+      "frame": "X2701"
+    },
+    {
+      "part": "恭国虹膜窄弧",
+      "hex": "#8E7AA7",
+      "xy": [
+        451,
+        280
+      ],
+      "frame": "X2701"
+    },
+    {
+      "part": "恭国眼白",
+      "hex": "#E8E8E8",
+      "xy": [
+        443,
+        252
       ],
       "frame": "X2701"
     }

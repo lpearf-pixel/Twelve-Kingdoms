@@ -1,5 +1,16 @@
 # 造型确认记录
 
+## 芳国与巧国候选图复核
+
+2027-01-01 回读原站缩图。下列链接可查看图片、出处与疑点，均未采纳，不作核色依据。
+
+|图号|可见细节与限制|
+|---|---|
+|[R083 沍姆](#芳国等八张待核图)|雪中正面近景。撤去原注中画右侧向、灰发高髻和手持长柄的描述。|
+|[R058 佳花](#七张待核外链)|耳珠与头侧长带分开。不能凭此认定第 23 集分集图右侧人物。|
+|[R047 塙王](#巧国与雁国待核图)|仅见面部与兜帽，有文字遮挡，不能确定朝服。|
+|[R080 尹洒](#巧国与雁国待核图)|翼端贴边，尾遮小腿。单体图来源与版本待核。|
+
 ## 微真与少春分集图待核
 
 2027-01-01 核看 Tubi 分集图。点图可回到分集页。两图均无角色署名和时间码，逐张确认前不计截图、造型或取色。
@@ -204,7 +215,7 @@ R056B · [RENOTE 图注](https://renote.net/articles/9630/page/2) · 暗红背�
 图号与档案 | 原站配图 | 可见范围 | 疑点
 ---|---|---|---
 [R043 峰麟](../characters/C043/) | [<img src="https://renote.net/files/blobs/proxy/eyJfcmFpbHMiOnsiZGF0YSI6ODExMzEsInB1ciI6ImJsb2JfaWQifX0=--d35d3f7390a4e6aaa55b374160fc22fb33319df7/Hourin.png" width="150" alt="峰麟候选图">](https://renote.net/articles/9630/page/11) [RENOTE](https://renote.net/articles/9630/page/11) | 近正面低头，金发散落遮面，浅绿交领，裁脚。 | 条目署峯麟，需对照第23集失道场面。面部暗斑不能当常态肤色。
-[R083 沍姆](../characters/C083/) | [<img src="https://renote.net/files/blobs/proxy/eyJfcmFpbHMiOnsiZGF0YSI6MTA3Nzk3LCJwdXIiOiJibG9iX2lkIn19--e553ee2e3bea18ec38f7c62b97fa11d58c7c0e93/Gobo.PNG.png" width="150" alt="沍姆候选图">](https://renote.net/articles/9630/page/11) [RENOTE](https://renote.net/articles/9630/page/11) | 面向画右，灰发高髻、蓝色头巾、褐衣、手持长柄。下身与足部出画。 | 缺同框称呼，待在第24至26集里家段核认身份及手持物。
+[R083 沍姆](../characters/C083/) | [<img src="https://renote.net/files/blobs/proxy/eyJfcmFpbHMiOnsiZGF0YSI6MTA3Nzk3LCJwdXIiOiJibG9iX2lkIn19--e553ee2e3bea18ec38f7c62b97fa11d58c7c0e93/Gobo.PNG.png" width="150" alt="沍姆候选图">](https://renote.net/articles/9630/page/11) [RENOTE](https://renote.net/articles/9630/page/11) | 雪中正面近景，双眉内压，蓝紫色头巾分层缠绕，顶部裁断。两耳各有绿色小圆饰，浅色厚围领交叠，肩部蓝灰衣料有黄褐边。未见发髻、手或长柄，胸下与鞋出画。 | 雪景与头巾不足以确定身份。须核第24至26集里家段的称呼与前后镜头，手持物无画面依据。
 [R028 傲滥](../characters/C028/) | [<img src="https://renote.net/files/blobs/proxy/eyJfcmFpbHMiOnsiZGF0YSI6NzI0NjEsInB1ciI6ImJsb2JfaWQifX0=--cf6b102bd408c6538687253493f3995f902c1277/main-qimg-ec62bcbe80ee90f0912d9a51660190fb.png" width="150" alt="傲滥候选图">](https://renote.net/articles/9630/page/11) [RENOTE](https://renote.net/articles/9630/page/11) | 侧卧转头近正面，暗红褐毛、竖耳、红眼、浅爪。近侧后足及尾部截断，前肢重叠。 | 原站转引 Quora。第19集眼部不足以确认同一兽形，待核第19、21集。卧姿不能推断站立比例。
 [R062 舒觉](../characters/C062/) | [<img src="https://renote.net/files/blobs/proxy/eyJfcmFpbHMiOnsiZGF0YSI6MTAxMzY4LCJwdXIiOiJibG9iX2lkIn19--692b9718e69d9072d544473f1cccf7d17d22d073/Jokaku.PNG.png" width="150" alt="舒觉候选图">](https://renote.net/articles/9630/page/3) [RENOTE](https://renote.net/articles/9630/page/3) | 近正面低头，棕发后收，流苏发饰、浅蓝交领，裁脚。 | 待查予王回忆场次，头饰不足以区分登基前后。
 [R063 舒荣](../characters/C063/) | [<img src="https://renote.net/files/blobs/proxy/eyJfcmFpbHMiOnsiZGF0YSI6MTAxMzY5LCJwdXIiOiJibG9iX2lkIn19--2cc16fa7cc3e9aad58f92d1d1ca02e8469b7c019/4abac4172fc69d43239edccb30fc1da7.png" width="150" alt="舒荣候选图">](https://renote.net/articles/9630/page/3) [RENOTE](https://renote.net/articles/9630/page/3) | 近正面张口，紫色高髻、金饰、垂珠耳饰、绿领，下身出画。 | 需与第13集伪王及原案56b耳饰对照，不能套给舒觉。
@@ -230,8 +241,8 @@ R056B · [RENOTE 图注](https://renote.net/articles/9630/page/2) · 暗红背�
 
 图号与档案 | 原站配图 | 可见范围 | 疑点
 ---|---|---|---
-[R047 塙王](../characters/C047/) | [<img src="https://renote.net/files/blobs/proxy/eyJfcmFpbHMiOnsiZGF0YSI6ODExMzQsInB1ciI6ImJsb2JfaWQifX0=--45e95de4fd3d30536c316a1c07dda413b1ada376/f_11902568_1.png" width="150" alt="塙王候选图">](https://renote.net/articles/9630/page/9) [RENOTE](https://renote.net/articles/9630/page/9) | 近正面脸部特写，深色兜帽、灰须，单眼受光。裁脚，有片中文字及角标。 | 画内标有塙王，具体集号未核，不能由兜帽推定朝服。
-[R080 尹洒](../characters/C080/) | [<img src="https://renote.net/files/blobs/proxy/eyJfcmFpbHMiOnsiZGF0YSI6MTIwMTIzLCJwdXIiOiJibG9iX2lkIn19--71f39d72c6eff2d1dd3c5563487e56fdd4417c96/Isai_Nyokai.png" width="150" alt="尹洒候选图">](https://renote.net/articles/9630/page/9) [RENOTE](https://renote.net/articles/9630/page/9) | 近正面偏向画左，浅色翼身、粉褐翼尖、斑尾，双足入画，尾巴遮小腿。 | 条目标为白尹灑，单体图的原始绘制者及版本未核。
+[R047 塙王](../characters/C047/) | [<img src="https://renote.net/files/blobs/proxy/eyJfcmFpbHMiOnsiZGF0YSI6ODExMzQsInB1ciI6ImJsb2JfaWQifX0=--45e95de4fd3d30536c316a1c07dda413b1ada376/f_11902568_1.png" width="150" alt="塙王候选图">](https://renote.net/articles/9630/page/9) [RENOTE](https://renote.net/articles/9630/page/9) | 兜帽下的脸部近正面特写，画右眼和颊侧受光，另一眼隐在阴影里。鼻下灰须分向两侧。帽顶和下颌出画，衣身与鞋不可见。下方有塙王字样、角标和姓名水印。 | 画内标有塙王，具体集号未核，不能由兜帽推定朝服。
+[R080 尹洒](../characters/C080/) | [<img src="https://renote.net/files/blobs/proxy/eyJfcmFpbHMiOnsiZGF0YSI6MTIwMTIzLCJwdXIiOiJibG9iX2lkIn19--71f39d72c6eff2d1dd3c5563487e56fdd4417c96/Isai_Nyokai.png" width="150" alt="尹洒候选图">](https://renote.net/articles/9630/page/9) [RENOTE](https://renote.net/articles/9630/page/9) | 近正面略向画左，画右翼向外平展，画左翼下垂贴身，长羽末段呈粉褐色。前臂、小腿与尾端有深色斑点，长尾横过小腿前方，双足及趾爪入画。翼尖贴边。 | 条目标为白尹灑，单体图的原始绘制者及版本未核。
 [R077 白泽](../characters/C077/) | [<img src="https://renote.net/files/blobs/proxy/eyJfcmFpbHMiOnsiZGF0YSI6MTIwMDIzLCJwdXIiOiJibG9iX2lkIn19--27225b615c01fb2953c58275abba04907459039f/0d387a52c7dcc16871198ae04befdc43.png" width="150" alt="白泽候选图">](https://renote.net/articles/9630/page/8) [RENOTE](https://renote.net/articles/9630/page/8) | 斜正面，眉间有横纹，黑冠上部向后卷，灰须末端分束。灰外衣内叠黑色交领，胸下和脚出画。 | 条目署院白沢，缺同场称呼，冠服与原案95a尚未对照。
 [R078 毛旋](../characters/C078/) | [<img src="https://renote.net/files/blobs/proxy/eyJfcmFpbHMiOnsiZGF0YSI6MTIwMDI3LCJwdXIiOiJibG9iX2lkIn19--b717aa5defb43a9a72376f2df140314da642cac9/a04f882b4dbc7adfedbdc0e7da04514c.png" width="150" alt="毛旋候选图">](https://renote.net/articles/9630/page/8) [RENOTE](https://renote.net/articles/9630/page/8) | 朝画右低头看手中深色长物，眉峰上挑，耳前有汗珠。棕发束起，髻外露浅黄绿饰物，淡紫衣在颈前打结，胸下和脚出画。 | 缺第42集同场身份依据，不能凭配音演员与悧角互认。
 [R081 丰老师](../characters/C081/) | [<img src="https://renote.net/files/blobs/proxy/eyJfcmFpbHMiOnsiZGF0YSI6MTA3ODI1LCJwdXIiOiJibG9iX2lkIn19--c5478a14f4612fd84f17eab4296d94b59c091d8e/Hou_roushi.png" width="150" alt="丰老师候选图">](https://renote.net/articles/9630/page/8) [RENOTE](https://renote.net/articles/9630/page/8) | 近正面胸像，灰白长发、分叉髭及尖长须，深色立领，头顶及脚裁切。 | 条目署豊老師，尚未在第22集核对与乐俊的对话及同框。
@@ -255,7 +266,7 @@ R056B · [RENOTE 图注](https://renote.net/articles/9630/page/2) · 暗红背�
 ---|---|---|---
 [R050 班渠](../characters/C050/) | [<img src="https://renote.net/files/blobs/proxy/eyJfcmFpbHMiOnsiZGF0YSI6MTA4OTYxLCJwdXIiOiJibG9iX2lkIn19--c4e2fed92b069d45bd18a4c7432d194ded8f0b9c/Hankyo_Shirei.png" width="135" alt="班渠候选图">](https://renote.net/articles/9630/page/2) [RENOTE](https://renote.net/articles/9630/page/2) | 兽形朝左侧立，长耳、白鬃、灰背、分叉状长尾，四足可见，耳尖和尾端贴边。 | 去背景图缺少景麒同框，能否只作班渠兽形轮廓参考？
 [R068 冗祐](../characters/C068/) | [<img src="https://renote.net/files/blobs/proxy/eyJfcmFpbHMiOnsiZGF0YSI6MTA3Nzk2LCJwdXIiOiJibG9iX2lkIn19--c15f99e1b90dd5a360be18e297c24b5fa05064e7/Hinman_Youma.png" width="135" alt="冗祐候选图">](https://renote.net/articles/9630/page/2) [RENOTE](https://renote.net/articles/9630/page/2) | 正面脸部，红眼、额中蓝紫圆形与水状轮廓，边缘裁切，身体下部不可见。 | 来源写作冗佑，文件名仅指宾满，能否确认具体个体为冗祐？不推定附身表现。
-[R058 佳花](../characters/C058/) | [<img src="https://renote.net/files/blobs/proxy/eyJfcmFpbHMiOnsiZGF0YSI6MTA3Nzk4LCJwdXIiOiJibG9iX2lkIn19--614b9eccd5d6a6e3d6db2ed884aacdb33cf23ed9/Kaka.jpg" width="135" alt="佳花候选图">](https://renote.net/articles/9630/page/10) [RENOTE](https://renote.net/articles/9630/page/10) | 近正面垂眼，深色高髻上部被裁，浅色圆耳饰、白立领与黄色垂饰可见。 | 缺乏王宫同框证据，能否仅作佳花头饰和衣领参考？不指认第23集右侧人物。
+[R058 佳花](../characters/C058/) | [<img src="https://renote.net/files/blobs/proxy/eyJfcmFpbHMiOnsiZGF0YSI6MTA3Nzk4LCJwdXIiOiJibG9iX2lkIn19--614b9eccd5d6a6e3d6db2ed884aacdb33cf23ed9/Kaka.jpg" width="135" alt="佳花候选图">](https://renote.net/articles/9630/page/10) [RENOTE](https://renote.net/articles/9630/page/10) | 近正面垂眼，额前中央发际下尖，两侧各垂短发。双耳有浅色圆珠，白色高领向两侧翻开，黄色长带从头侧垂至画框下缘。头顶与胸下出画。 | 缺乏王宫同框证据，能否仅作佳花头饰和衣领参考？不指认第23集右侧人物。
 [R008 浩瀚](../characters/C008/) | [<img src="https://renote.net/files/blobs/proxy/eyJfcmFpbHMiOnsiZGF0YSI6MTA1NzE3LCJwdXIiOiJibG9iX2lkIn19--35d83706668c51e2fbc3e909bf347596692f020b/Koukan.jpg" width="135" alt="浩瀚候选图">](https://renote.net/articles/9630/page/4) [RENOTE](https://renote.net/articles/9630/page/4) | 近正面，眉心微蹙，鼻侧至下巴有明暗分界。紫冠下沿为黑色宽带，浅内领、黑交领外露紫色肩衣。冠顶和胸下出画，未见鞋。 | 缺少任职场景，能否仅作浩瀚脸部与冠沿参考，不指定官职时期？
 [R016 靖共](../characters/C016/) | [<img src="https://renote.net/files/blobs/proxy/eyJfcmFpbHMiOnsiZGF0YSI6MTE3OTI3LCJwdXIiOiJibG9iX2lkIn19--ff854201391271ebf7d03bd8c3a691ff4424bd77/Seikyou01.jpg" width="135" alt="靖共候选图">](https://renote.net/articles/9630/page/4) [RENOTE](https://renote.net/articles/9630/page/4) | 斜正面，目光偏画右。黄绿色高冠带纵纹，侧边暗红细带垂至颊旁。白领上翻，颏下短须紧邻交叠的手指。冠顶和胸下出画，未见鞋。 | 缺少朝议上下镜头，能否确认此人为靖共，仅参考表情和手势？
 [R070 柴望](../characters/C070/) | [<img src="https://renote.net/files/blobs/proxy/eyJfcmFpbHMiOnsiZGF0YSI6MTIwMDI0LCJwdXIiOiJibG9iX2lkIn19--00f3b5ae70e29aed5f0ffe46bdb4a34616633843/b56e9646891d73b553ae5b77b77bef25.png" width="135" alt="柴望候选图">](https://renote.net/articles/9630/page/5) [RENOTE](https://renote.net/articles/9630/page/5) | 正面托腮，灰发高髻、浅黄髻饰、灰蓝袖口和白交领可见。 | 画面没有官职标记，是否仅参考柴望发髻与领口，不归入州宰官服？

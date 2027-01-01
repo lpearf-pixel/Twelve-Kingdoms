@@ -8,7 +8,7 @@
 
 ![第 27 集 03:00 · 右向低头](../../assets/stills/ep27/03-00.jpg)
 
-[第 27 集 03:00 · 右向低头](https://tubitv.com/tv-shows/556891/s01-e27-a-great-distance-in-the-wind-the-sky-at-dawn-pt-5) · X2701 · kyou　侧脸近特写。眉眼下压、露齿，适合核对表情。蓝灰额发斜压眉梢，紫色虹膜只露一小段，衣领未入画。
+[第 27 集 03:00 · 右向低头](https://tubitv.com/tv-shows/556891/s01-e27-a-great-distance-in-the-wind-the-sky-at-dawn-pt-5) · X2701 · kyou　侧脸近特写。眉眼下压、露齿，适合核对表情。蓝灰额发斜压眉梢，紫色虹膜只露一小段，衣领未入画。细发斜过眼白上方，紫色虹膜在下眼缘露出一小段弧形。取同眼的眼白作亮度对照。虹膜窄，采样含边线，不据此推定整眼颜色。
 
 ## 剧情阶段与造型判断（含剧透）
 
