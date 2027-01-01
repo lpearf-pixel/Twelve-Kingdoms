@@ -1,5 +1,7 @@
 # 十二国记｜原著与动画补完研究
 
+[幼年泰麒交领与白汕子后发](docs/character-assets.md#幼年泰麒交领与白汕子后发) · 第 18 集 04:04 原图补注两人，新增两个取色点。
+
 [初敕肩片与发尾](docs/character-assets.md#初敕肩片与发尾) · 第 39 集 22:56 补注阳子与景麒，未新增截图。[佳花读音](docs/stills.md#佳花)与[革牛署名异文](docs/stills.md#革牛)分查。
 
 [阳子鞋口与乐俊胸前斜带](docs/character-assets.md#阳子鞋口与乐俊胸前斜带) · 第 6 集 21:34 原图补注两人。另见[六太被扣留](characters/C031/)与[成笙驻军](characters/C034/)的分集简介，未计新图。
@@ -378,7 +380,7 @@
 
 [景麒](characters/C002/) · [乐俊](characters/C003/) · [铃](characters/C004/) · [祥琼](characters/C005/) · [泰麒](characters/C021/) · [骁宗](characters/C022/) · [李斋](characters/C023/) · [尚隆](characters/C030/) · [六太](characters/C031/)
 
-[姓名查询](characters/index.json) · [关系表](characters/relations.json) · [单人数据示例](characters/C001/profile.json)。个人页包含同框补注和新增取色，[66 张正片截图、108 条人物标注](docs/stills.md)与[490 个实测取色点](docs/character-assets.md)分开计数。
+[姓名查询](characters/index.json) · [关系表](characters/relations.json) · [单人数据示例](characters/C001/profile.json)。个人页包含同框补注和新增取色，[66 张正片截图、108 条人物标注](docs/stills.md)与[492 个实测取色点](docs/character-assets.md)分开计数。
 
 |[渡边老师](characters/C053/) · 01 集 10:36|[天犬](characters/C052/)与更夜 · 41 集 09:16|
 |---|---|

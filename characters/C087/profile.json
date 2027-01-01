@@ -4,11 +4,13 @@
   "name": "生田老师",
   "aliases": [
     "生田先生",
-    "生田老師"
+    "生田老師",
+    "生田",
+    "いくた"
   ],
   "group": "蓬莱",
   "role": "蓬莱教师，配音署名生田先生",
-  "focus": "校内场景、领口和人物站位",
+  "focus": "校内场景、领口和人物站位，分查小说任教时间与 TV 校内镜头",
   "variants": [],
   "frames": [],
   "colors": [],
@@ -22,6 +24,12 @@
   "missing": "首张可辨认正片图",
   "production_ready": false,
   "knowledge_notes": [
+    {
+      "source": "十二国記データベース · 人名録（小说二手索引）",
+      "url": "https://12db.main.jp/db/08.html",
+      "kind": "小说师生关系索引 · 待核",
+      "notes": "生田（いくた）条指向《魔性之子》187页，版本待核。索引列英语教师、足球部顾问，曾任高里要一年级时的班主任。未核正文，不推断他知道要的麒麟身份，也不据此确定 TV 第20集任教年级。"
+    },
     {
       "source": "第 20 集配音表",
       "url": "https://www.mau2.com/anime/juunikokuki/casts?page=2",
