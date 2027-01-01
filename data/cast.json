@@ -4062,6 +4062,11 @@
     ]
   },
   "knowledge_notes": [
+    ["革牛", "murozono", "TV 署名异文", "室園丈裕的事务所履历记作「革午」，未列集数。与配音数据库的「革牛」相差一字。待核第32、37、38集片尾原字，暂不改名，不与第39集州师将军合并。"],
+    ["革牛", "windNames", "小说近形字 · 待核", "索引另列「革午」（かくご），拓峰居民，指向《风之万里》下卷348页。版本待核，读音仅属索引条目，暂不作 C089 查询别名。"],
+    ["佳花", "windNames", "小说人名索引 · 待核", "佳花读作かか。索引列王后，指向《风之万里》21页和《乘月》102页，版本待核。夫妻与母女称谓仍须核正文，不据此指认 EP23 右侧人物。"],
+    ["峰麟", "windNames", "小说人名索引 · 待核", "峯麟条列《风之万里》上卷21、24页，涉及先后侍奉两王。另条峯麒指向上卷193页，涉及仲鞑死后的卵果推测。版次与正文待核，后者不归作峰麟兽形。"],
+    ["沍姆", "windNames", "小说人名索引 · 待核", "索引列新道闾胥，指向《风之万里》上卷36页，版次未明。条目称她察觉祥琼身份，但未给出知情时点，不能倒推到 TV 第24集初见。"],
     ["六太", "HU42plot", "TV 第42集 · 被扣留之初", "六太理解斡由所说的目的，同意让元州扣留自己。得知上帝位的设想后，他担心双方交战，请更夜阻止斡由。不能倒推他事先同意设立上帝位。"],
     ["斡由", "HU42plot", "TV 第42集 · 元州", "斡由设想在王之上另设上帝位，由人代王行权。六太先前同意被扣留，不能据此认定他赞同这项安排。"],
     ["成笙", "HU43plot", "TV 第43集 · 漉水对岸", "成笙率王师驻扎在顽朴对岸，招募志愿兵，暂时观望。分集配音表未单列成笙，简介可定位事件，尚不能确认他在本集出镜。"],
@@ -6109,6 +6114,8 @@
     }
   },
   "credit_sources": {
+    "murozono": ["室園丈裕 · 所属事务所作品履历", "https://office-kaoru.movie.coocan.jp/murozono_t/profile.htm"],
+    "windNames": ["十二国記データベース · 人名録（小说二手索引）", "https://12db.main.jp/db/08.html"],
     "seaList59": ["姬路展目59 · 仅目录", "https://yamadakawaraban.ninja-web.net/event2025_12himeji_Episode_Novel_TwelveKingdoms_Illustration.pdf#page=2"],
     "seaList58": ["姬路展目58 · 仅目录", "https://yamadakawaraban.ninja-web.net/event2025_12himeji_Episode_Novel_TwelveKingdoms_Illustration.pdf#page=2"],
     "seaList57": ["姬路展目57 · 仅目录", "https://yamadakawaraban.ninja-web.net/event2025_12himeji_Episode_Novel_TwelveKingdoms_Illustration.pdf#page=2"],

@@ -2,10 +2,12 @@
   "schema": 1,
   "id": "C058",
   "name": "佳花",
-  "aliases": [],
+  "aliases": [
+    "かか"
+  ],
   "group": "其他国家与使令",
   "role": "芳国王室人物，亲属关系待核原文",
-  "focus": "芳国王宫，分查耳珠、翻领与头侧垂带",
+  "focus": "芳国王宫，分查耳珠、翻领与头侧垂带，按かか回查称呼，不据此认人",
   "variants": [],
   "frames": [],
   "colors": [],
@@ -59,6 +61,12 @@
     }
   ],
   "knowledge_notes": [
+    {
+      "source": "十二国記データベース · 人名録（小说二手索引）",
+      "url": "https://12db.main.jp/db/08.html",
+      "kind": "小说人名索引 · 待核",
+      "notes": "佳花读作かか。索引列王后，指向《风之万里》21页和《乘月》102页，版本待核。夫妻与母女称谓仍须核正文，不据此指认 EP23 右侧人物。"
+    },
     {
       "source": "第 23 集配音表",
       "url": "https://www.mau2.com/anime/juunikokuki/ep/23",

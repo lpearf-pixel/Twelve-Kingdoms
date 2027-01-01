@@ -5,7 +5,7 @@
   "aliases": [],
   "group": "庆国及庆国相关人物",
   "role": "庆国篇，配音署名革牛",
-  "focus": "体态、服饰与同框位置",
+  "focus": "体态、服饰与同框位置，分查配音资料的革牛与革午，待看片尾署名",
   "variants": [],
   "frames": [],
   "colors": [],
@@ -21,6 +21,18 @@
   "missing": "首张可辨认正片图",
   "production_ready": false,
   "knowledge_notes": [
+    {
+      "source": "室園丈裕 · 所属事务所作品履历",
+      "url": "https://office-kaoru.movie.coocan.jp/murozono_t/profile.htm",
+      "kind": "TV 署名异文",
+      "notes": "室園丈裕的事务所履历记作「革午」，未列集数。与配音数据库的「革牛」相差一字。待核第32、37、38集片尾原字，暂不改名，不与第39集州师将军合并。"
+    },
+    {
+      "source": "十二国記データベース · 人名録（小说二手索引）",
+      "url": "https://12db.main.jp/db/08.html",
+      "kind": "小说近形字 · 待核",
+      "notes": "索引另列「革午」（かくご），拓峰居民，指向《风之万里》下卷348页。版本待核，读音仅属索引条目，暂不作 C089 查询别名。"
+    },
     {
       "source": "第 32、37、38 集配音表",
       "url": "https://www.mau2.com/anime/juunikokuki/casts?page=3",
