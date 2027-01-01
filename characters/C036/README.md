@@ -34,6 +34,8 @@
 
 ## 当时所知与行动
 
+**TV 第42集 · 元州** · [TV 第42集 · Hulu 日本分集简介](https://www.hulu.jp/watch/60740248)　斡由设想在王之上另设上帝位，由人代王行权。六太先前同意被扣留，不能据此认定他赞同这项安排。
+
 **TV 转述** · [TV 第45集 · Apple TV 日本分集简介](https://tv.apple.com/jp/episode/%E6%9D%B1%E3%81%AE%E6%B5%B7%E7%A5%9E-%E8%A5%BF%E3%81%AE%E6%BB%84%E6%B5%B7--%E8%BB%A2%E7%AB%A0/umc.cmc.2z50uifhf34c13qcv7xzf9053?showId=umc.cmc.2dietkwrdddpedk32ar757bd5)　尚隆以斡由比照自己，这是尚隆的评价。不能据此推定斡由本人抱有相同看法。
 
 **TV 第44集 · 堤防** · [TV 第44集 · U-NEXT 分集简介](https://video.unext.jp/title/SID0002220)　奉命赴现场的州师部队动手破堤。简介未交代命令原话，不能据此断定斡由明确下令破堤。

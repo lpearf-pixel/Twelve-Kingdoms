@@ -76,6 +76,12 @@
 
 - [利广](../C020/) → [尚隆](../C030/)　展目同列（利広、風漢） · 《归山》两版插图检索，无法据此判断双方是否知道对方身份。　[姬路展目 135、136](https://yamadakawaraban.ninja-web.net/event2025_12himeji_Episode_Novel_TwelveKingdoms_Illustration.pdf#page=3)
 
+## 当时所知与行动
+
+**TV 第43集 · 州兵中** · [TV 第43集 · Hulu 日本分集简介](https://www.hulu.jp/watch/60740278)　尚隆隐去真名，混入在顽朴山腰监视王师的州兵中。简介没有给出假名，也未说明成笙或身边州兵是否知情。勿用配音署名识别同框部下。
+
+**出版简介** · [东之海神 西之沧海](https://www.shinchosha.co.jp/12kokuki/series/4.html)　出版社以小松尚隆列名。他原为濑户内水军小松家的继承人，战败后失去一切，遇见六太后获选为雁王。简介没有交代他何时理解六太的身份。
+
 ## 出版目录线索
 
 **出版目录** · [姬路小说展目 64、65](https://yamadakawaraban.ninja-web.net/event2025_12himeji_Episode_Novel_TwelveKingdoms_Illustration.pdf#page=2)　《东之海神 西之沧海》第一章。新潮文库51页（画集02第56页）和白心版43页（画集01第44页）均列尚隆、帷湍、朱衡、成笙、六太。未见内页，构图、服装与站位分别待核，不能用来判定第41集的时间层。
@@ -95,10 +101,6 @@
 ## 配音与辨认线索
 
 **TV 配音署名** · [第 43 集配音表](https://www.mau2.com/anime/juunikokuki/casts?page=4)　尚隆（相沢正輝）与風漢の部下（風間勇刀）分别署名。后者指下属，无法据此判断谁已识破化名或定位出镜时间。
-
-## 当时所知与行动
-
-**出版简介** · [东之海神 西之沧海](https://www.shinchosha.co.jp/12kokuki/series/4.html)　出版社以小松尚隆列名。他原为濑户内水军小松家的继承人，战败后失去一切，遇见六太后获选为雁王。简介没有交代他何时理解六太的身份。
 
 ## 镜头色样
 

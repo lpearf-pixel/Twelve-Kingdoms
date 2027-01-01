@@ -211,6 +211,13 @@
   "production_ready": false,
   "knowledge_notes": [
     {
+      "source": "TV 第43集 · Hulu 日本分集简介",
+      "url": "https://www.hulu.jp/watch/60740278",
+      "kind": "TV 第43集 · 漉水对岸",
+      "notes": "成笙率王师驻扎在顽朴对岸，招募志愿兵，暂时观望。分集配音表未单列成笙，简介可定位事件，尚不能确认他在本集出镜。",
+      "variant": "past"
+    },
+    {
       "source": "姬路小说展目 64、65",
       "url": "https://yamadakawaraban.ninja-web.net/event2025_12himeji_Episode_Novel_TwelveKingdoms_Illustration.pdf#page=2",
       "kind": "出版目录",

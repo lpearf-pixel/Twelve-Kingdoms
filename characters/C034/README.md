@@ -20,6 +20,12 @@
 
 - [成笙](../C034/) → [尚隆](../C030/)　武官 · 雁国　[待逐章复核 · 项目工作表](https://raw.githubusercontent.com/lpearf-pixel/Twelve-Kingdoms/main/data/characters.csv)
 
+## 当时所知与行动
+
+**TV 第43集 · 漉水对岸** · [TV 第43集 · Hulu 日本分集简介](https://www.hulu.jp/watch/60740278)　成笙率王师驻扎在顽朴对岸，招募志愿兵，暂时观望。分集配音表未单列成笙，简介可定位事件，尚不能确认他在本集出镜。
+
+**TV 第44集 · 决堤后** · [TV 第44集 · U-NEXT 分集简介](https://video.unext.jp/title/SID0002220)　部下报告民众与州师发生冲突后，成笙率先赶往现场救民。简介未说明他此时是否知道斡由下令。
+
 ## 出版目录线索
 
 **出版目录** · [姬路小说展目 64、65](https://yamadakawaraban.ninja-web.net/event2025_12himeji_Episode_Novel_TwelveKingdoms_Illustration.pdf#page=2)　《东之海神 西之沧海》第一章。新潮文库51页（画集02第56页）和白心版43页（画集01第44页）均列尚隆、帷湍、朱衡、成笙、六太。未见内页，构图、服装与站位分别待核，不能用来判定第41集的时间层。
@@ -27,10 +33,6 @@
 **出版目录** · [大阪动画原案目录 92–97 页](https://yamadakawaraban.ninja-web.net/TVanimationTwelveKingdomsCharacterBlueprintList_osaka20240502.pdf#page=2)　94a 全身、背面，94b 表情4态。未验原画，侧身与鞋履待核。
 
 **出版目录** · [姬路动画展目 298–315](https://yamadakawaraban.ninja-web.net/event2025_12himeji_Extra1_TVanimation_TwelveKingdoms_Illustration.pdf#page=3)　成笙，展号306对应94a，300对应94b。两份目录指向同一组设定，不重复计图。
-
-## 当时所知与行动
-
-**TV 第44集 · 决堤后** · [TV 第44集 · U-NEXT 分集简介](https://video.unext.jp/title/SID0002220)　部下报告民众与州师发生冲突后，成笙率先赶往现场救民。简介未说明他此时是否知道斡由下令。
 
 ## 镜头色样
 
