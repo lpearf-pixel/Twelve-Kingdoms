@@ -1,5 +1,7 @@
 # 人物设定查页表与绘画工具
 
+[阳子持剑原案](portraits.md#阳子持剑原案与行旅装对照) · 新潮社公开图 1 张，查 `prototype`。双鞋入画，侧脸仅见头部，未补齐 TV 行旅装平视侧背。
+
 2026-12-18 · [筛选 18 个版本](../data/view-coverage.csv) · [模型文件表](../data/model-files.csv)
 
 [人物模型资产总览](character-assets.md) · [实测取色](../data/character-colors.csv)

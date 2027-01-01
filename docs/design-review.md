@@ -1,5 +1,11 @@
 # 造型确认记录
 
+## 庆国与使令候选图复核
+
+2027-01-01 回看[四张候选缩图及出处](#七张待核外链)。R070 柴望候选图可见拳背靠近下巴，无法判断是否托腮。R071 迅雷候选图中画左的盔属于旁人。[第 38 集只署左将軍，第 39 集署左将軍迅雷](https://www.mau2.com/anime/juunikokuki/casts?page=3)，不能由此确认图片场次。
+
+R050 班渠候选图尾端有两束尖毛，尾数未核。R068 冗祐候选图有面部，不能与[第 12 集无五官的水状轮廓](../characters/C068/)拼作连续镜头。四图均保留待核。
+
 ## 雁国大学三张候选图
 
 2027-01-01 核对 [第 22 集署名](https://www.mau2.com/anime/juunikokuki/casts?page=2)和 RENOTE 缩略图。署名仅用于找片。三图缺少可核对的时间码，均未采纳。点图号查看缩略图与出处。
@@ -285,13 +291,13 @@ R056B · [RENOTE 图注](https://renote.net/articles/9630/page/2) · 暗红背�
 
 图号与档案 | 缩略图与出处 | 可见范围 | 待确认
 ---|---|---|---
-[R050 班渠](../characters/C050/) | [<img src="https://renote.net/files/blobs/proxy/eyJfcmFpbHMiOnsiZGF0YSI6MTA4OTYxLCJwdXIiOiJibG9iX2lkIn19--c4e2fed92b069d45bd18a4c7432d194ded8f0b9c/Hankyo_Shirei.png" width="135" alt="班渠候选图">](https://renote.net/articles/9630/page/2) [RENOTE](https://renote.net/articles/9630/page/2) | 兽形朝左侧立，长耳、白鬃、灰背、分叉状长尾，四足可见，耳尖和尾端贴边。 | 去背景图缺少景麒同框，能否只作班渠兽形轮廓参考？
-[R068 冗祐](../characters/C068/) | [<img src="https://renote.net/files/blobs/proxy/eyJfcmFpbHMiOnsiZGF0YSI6MTA3Nzk2LCJwdXIiOiJibG9iX2lkIn19--c15f99e1b90dd5a360be18e297c24b5fa05064e7/Hinman_Youma.png" width="135" alt="冗祐候选图">](https://renote.net/articles/9630/page/2) [RENOTE](https://renote.net/articles/9630/page/2) | 正面脸部，红眼、额中蓝紫圆形与水状轮廓，边缘裁切，身体下部不可见。 | 来源写作冗佑，文件名仅指宾满，能否确认具体个体为冗祐？不推定附身表现。
+[R050 班渠](../characters/C050/) | [<img src="https://renote.net/files/blobs/proxy/eyJfcmFpbHMiOnsiZGF0YSI6MTA4OTYxLCJwdXIiOiJibG9iX2lkIn19--c4e2fed92b069d45bd18a4c7432d194ded8f0b9c/Hankyo_Shirei.png" width="135" alt="班渠候选图">](https://renote.net/articles/9630/page/2) [RENOTE](https://renote.net/articles/9630/page/2) | 去背景侧立图，头朝画左，黄眼、尖耳、白鬃和灰紫背毛可见。四足均入画，小腿下段浅褐，脚趾朝左。长尾向右伸出，末端可见上下两束细尖，不能仅据此断定尾数。 | 去背景图缺少景麒同框，能否只作班渠兽形轮廓参考？
+[R068 冗祐](../characters/C068/) | [<img src="https://renote.net/files/blobs/proxy/eyJfcmFpbHMiOnsiZGF0YSI6MTA3Nzk2LCJwdXIiOiJibG9iX2lkIn19--c15f99e1b90dd5a360be18e297c24b5fa05064e7/Hinman_Youma.png" width="135" alt="冗祐候选图">](https://renote.net/articles/9630/page/2) [RENOTE](https://renote.net/articles/9630/page/2) | 近正面水状脸，红眼狭长，额中蓝紫圆形有两处浅色反光。两颊下收，口闭合。周围浅色水状轮廓形成空隙，画右上有离散水滴。外围被截，颈下形态无法判定。 | 来源写作冗佑，文件名仅指宾满，能否确认具体个体为冗祐？不推定附身表现。
 [R058 佳花](../characters/C058/) | [<img src="https://renote.net/files/blobs/proxy/eyJfcmFpbHMiOnsiZGF0YSI6MTA3Nzk4LCJwdXIiOiJibG9iX2lkIn19--614b9eccd5d6a6e3d6db2ed884aacdb33cf23ed9/Kaka.jpg" width="135" alt="佳花候选图">](https://renote.net/articles/9630/page/10) [RENOTE](https://renote.net/articles/9630/page/10) | 近正面垂眼，额前中央发际下尖，两侧各垂短发。双耳有浅色圆珠，白色高领向两侧翻开，黄色长带从头侧垂至画框下缘。头顶与胸下出画。 | 缺乏王宫同框证据，能否仅作佳花头饰和衣领参考？不指认第23集右侧人物。
 [R008 浩瀚](../characters/C008/) | [<img src="https://renote.net/files/blobs/proxy/eyJfcmFpbHMiOnsiZGF0YSI6MTA1NzE3LCJwdXIiOiJibG9iX2lkIn19--35d83706668c51e2fbc3e909bf347596692f020b/Koukan.jpg" width="135" alt="浩瀚候选图">](https://renote.net/articles/9630/page/4) [RENOTE](https://renote.net/articles/9630/page/4) | 近正面，眉心微蹙，鼻侧至下巴有明暗分界。紫冠下沿为黑色宽带，浅内领、黑交领外露紫色肩衣。冠顶和胸下出画，未见鞋。 | 缺少任职场景，能否仅作浩瀚脸部与冠沿参考，不指定官职时期？
 [R016 靖共](../characters/C016/) | [<img src="https://renote.net/files/blobs/proxy/eyJfcmFpbHMiOnsiZGF0YSI6MTE3OTI3LCJwdXIiOiJibG9iX2lkIn19--ff854201391271ebf7d03bd8c3a691ff4424bd77/Seikyou01.jpg" width="135" alt="靖共候选图">](https://renote.net/articles/9630/page/4) [RENOTE](https://renote.net/articles/9630/page/4) | 斜正面，目光偏画右。黄绿色高冠带纵纹，侧边暗红细带垂至颊旁。白领上翻，颏下短须紧邻交叠的手指。冠顶和胸下出画，未见鞋。 | 缺少朝议上下镜头，能否确认此人为靖共，仅参考表情和手势？
-[R070 柴望](../characters/C070/) | [<img src="https://renote.net/files/blobs/proxy/eyJfcmFpbHMiOnsiZGF0YSI6MTIwMDI0LCJwdXIiOiJibG9iX2lkIn19--00f3b5ae70e29aed5f0ffe46bdb4a34616633843/b56e9646891d73b553ae5b77b77bef25.png" width="135" alt="柴望候选图">](https://renote.net/articles/9630/page/5) [RENOTE](https://renote.net/articles/9630/page/5) | 正面托腮，灰发高髻、浅黄髻饰、灰蓝袖口和白交领可见。 | 画面没有官职标记，是否仅参考柴望发髻与领口，不归入州宰官服？
-[R071 迅雷](../characters/C071/) | [<img src="https://renote.net/files/blobs/proxy/eyJfcmFpbHMiOnsiZGF0YSI6MTIwMTE5LCJwdXIiOiJibG9iX2lkIn19--0911d21c158e2c9bf991f60ed6f2ca6c49c5dc63/Jinrai.PNG.png" width="135" alt="迅雷候选图">](https://renote.net/articles/9630/page/5) [RENOTE](https://renote.net/articles/9630/page/5) | 斜正面回望，发髻上缘被裁，黑须、紫色披布和绿领可见。 | 背景另有戴盔者，能否确认前景留须者为迅雷？不将后方头盔归给他。
+[R070 柴望](../characters/C070/) | [<img src="https://renote.net/files/blobs/proxy/eyJfcmFpbHMiOnsiZGF0YSI6MTIwMDI0LCJwdXIiOiJibG9iX2lkIn19--00f3b5ae70e29aed5f0ffe46bdb4a34616633843/b56e9646891d73b553ae5b77b77bef25.png" width="135" alt="柴望候选图">](https://renote.net/articles/9630/page/5) [RENOTE](https://renote.net/articles/9630/page/5) | 近正面蹙眉，画左手握成松拳停在下巴旁。灰发上束，浅黄半圆髻饰下沿有细齿状轮廓。蓝灰袖口与白色交领相接，深色宽布横过胸前。髻饰完整，胸下及鞋出画。 | 画面没有官职标记，是否仅参考柴望发髻与领口，不归入州宰官服？
+[R071 迅雷](../characters/C071/) | [<img src="https://renote.net/files/blobs/proxy/eyJfcmFpbHMiOnsiZGF0YSI6MTIwMTE5LCJwdXIiOiJibG9iX2lkIn19--0911d21c158e2c9bf991f60ed6f2ca6c49c5dc63/Jinrai.PNG.png" width="135" alt="迅雷候选图">](https://renote.net/articles/9630/page/5) [RENOTE](https://renote.net/articles/9630/page/5) | 前景斜正面回头，眉间挤出竖纹，画左颊有汗珠。唇上两撇细须与颌下方形黑须分开，深紫披布交叠在绿色领口外。头顶饰物被截，胸下及鞋出画。画左带黄边的盔属于后方人物。 | 背景另有戴盔者，能否确认前景留须者为迅雷？不将后方头盔归给他。
 
 ## 第二批造型确认记录
 
