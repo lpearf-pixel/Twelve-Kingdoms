@@ -20,7 +20,7 @@
 
 ## 人物关系与发生时点
 
-- [利广](../C020/) → [珠晶](../C017/)　旅途相助 · 黄海重逢　[图南之翼](https://www.shinchosha.co.jp/12kokuki/series/7.html)
+- [利广](../C020/) → [珠晶](../C017/)　帮助珠晶，与顽丘一同见证她的旅程 · 黄海重逢。新潮社人物栏未说明珠晶此时是否知道利广的王子身份　[图南之翼](https://www.shinchosha.co.jp/12kokuki/series/7.html)
 
 - [利广](../C020/) → [星彩](../C099/)　插画目录同列 · 旧版《图南之翼》第二章。未见原页，不据目录判断骑乘姿势、装备或知情范围。　[姬路展目114 · White Heart《图南之翼》第二章第123页](https://yamadakawaraban.ninja-web.net/event2025_12himeji_Episode_Novel_TwelveKingdoms_Illustration.pdf#page=3)
 

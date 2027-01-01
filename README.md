@@ -428,7 +428,7 @@
 | <a href="https://www.shinchosha.co.jp/12kokuki/log/53.html"><img src="https://www.shinchosha.co.jp/12kokuki/img/log/20130905_1.png" width="235" alt="珠晶封面画（上）"><br><img src="https://www.shinchosha.co.jp/12kokuki/img/log/20130905_2.png" width="235" alt="珠晶封面画（下）"></a> | <a href="https://www.shinchosha.co.jp/12kokuki/img/common/book/124059/pc_book.png"><img src="https://www.shinchosha.co.jp/12kokuki/img/common/book/124059/pc_book.png" width="168" alt="图南之翼书装"></a> |
 | [新潮社发布页](https://www.shinchosha.co.jp/12kokuki/log/53.html) | [书籍页](https://www.shinchosha.co.jp/12kokuki/series/7.html) |
 
-[出版封面复核](docs/design-review.md#出版封面复核) · 发布页分上下两图，书装 Z01-B 为同版对照。旧注的抬腿、红带及靴待复核，不作升山定装依据。
+[出版封面复核](docs/design-review.md#出版封面复核) · Z01 上图可见珠晶面向前方，双手叠于颏下。下图中蓝绿衣摆铺至地毯，双脚被衣摆遮住，画面保留地毯下缘。Z01-B 为同图书装。旧注的抬腿、红带及靴仍待确认，不计入升山装或宫装三视图。
 
 [按编号查图](data/portrait-index.csv) · [角色头像](docs/portraits.md#人物头像) · [待核对的原画](docs/portraits.md#待验图清单)
 

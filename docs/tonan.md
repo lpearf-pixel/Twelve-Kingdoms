@@ -103,7 +103,7 @@
 
 ## 珠晶的服装
 
-- [C 新潮社封面发布页](https://www.shinchosha.co.jp/12kokuki/log/53.html) · [上图](https://www.shinchosha.co.jp/12kokuki/img/log/20130905_1.png) · [下图](https://www.shinchosha.co.jp/12kokuki/img/log/20130905_2.png)。发布页分上下两图，书装 Z01-B 为同版对照。旧注的抬腿、红带及靴待复核，不作升山定装依据。
+- [C 新潮社封面发布页](https://www.shinchosha.co.jp/12kokuki/log/53.html) · [上图](https://www.shinchosha.co.jp/12kokuki/img/log/20130905_1.png) · [下图](https://www.shinchosha.co.jp/12kokuki/img/log/20130905_2.png)。Z01 上图可见珠晶面向前方，双手叠于颏下。下图中蓝绿衣摆铺至地毯，双脚被衣摆遮住，画面保留地毯下缘。Z01-B 为同图书装。旧注的抬腿、红带及靴仍待确认，不计入升山装或宫装三视图。
 - [I 新潮社插图发布页](https://www.shinchosha.co.jp/12kokuki/log/56.html) · 发布页点名顽丘和利广。直链在不同读取中分别显示面部和驮兽旁人物局部，无法稳定对应珠晶。撤回发饰、领口判断，保留旧编号待核。 [双人分注](portraits.md#三幅出版插画)
 - [N 姬路小说展目](https://yamadakawaraban.ninja-web.net/event2025_12himeji_Episode_Novel_TwelveKingdoms_Illustration.pdf) 第 108–121 项。依次核对新潮文库 51、169、241 页，分别对应[《青阳之曲》](https://www.shinchosha.co.jp/12kokuki/series/seiyounokyoku.html) 75、76、77 页。旧版 White Heart 51、175、325 页对应《久远之庭》60、62、63 页。前两组同题可对照，旧版 325 页与新版 241 页是不同场面。以上是印刷页码。展目将新版 305 页列为顽丘与利广，365 页列为犬狼真君，不用来补供麒。
 

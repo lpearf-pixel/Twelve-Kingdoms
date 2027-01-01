@@ -715,7 +715,7 @@ U-NEXT · 2026-12-26 · 第 2 集补展开翼与校服侧坐。第 10 集和 AT1
 | <a href="https://www.shinchosha.co.jp/12kokuki/log/53.html"><img src="https://www.shinchosha.co.jp/12kokuki/img/log/20130905_1.png" width="235" alt="珠晶封面画（上）"><br><img src="https://www.shinchosha.co.jp/12kokuki/img/log/20130905_2.png" width="235" alt="珠晶封面画（下）"></a> | <a href="https://www.shinchosha.co.jp/12kokuki/img/common/book/124059/pc_book.png"><img src="https://www.shinchosha.co.jp/12kokuki/img/common/book/124059/pc_book.png" width="168" alt="图南之翼书装"></a> |
 | [新潮社发布页](https://www.shinchosha.co.jp/12kokuki/log/53.html) | [书籍页](https://www.shinchosha.co.jp/12kokuki/series/7.html) |
 
-[出版封面复核](design-review.md#出版封面复核) · 发布页分上下两图，书装 Z01-B 为同版对照。旧注的抬腿、红带及靴待复核，不作升山定装依据。
+[出版封面复核](design-review.md#出版封面复核) · Z01 上图可见珠晶面向前方，双手叠于颏下。下图中蓝绿衣摆铺至地毯，双脚被衣摆遮住，画面保留地毯下缘。Z01-B 为同图书装。旧注的抬腿、红带及靴仍待确认，不计入升山装或宫装三视图。
 
 [Z10 · 《图南之翼》单品照片](https://cdn.suruga-ya.jp/database/pics_webp/game/560430396.jpg.webp) · [商品出处](https://www.suruga-ya.jp/product/detail/560430396)。仅核对出版图案的展示方式，不计新视角。
 
@@ -727,7 +727,7 @@ U-NEXT · 2026-12-26 · 第 2 集补展开翼与校服侧坐。第 10 集和 AT1
 
 |编号|人物及版本|可辨认的造型信息|尚需确认|
 |---|---|---|---|
-|Z01|珠晶 · 小说封面|出版上下分图，见同版书装|姿态、红带、鞋履及升山场次|
+|Z01|珠晶 · 小说封面|出版上下分图，见同版书装|抬腿旧注、红带、鞋履及升山场次|
 |Z02|[原发布页](https://www.shinchosha.co.jp/12kokuki/log/56.html) · [旧直链](https://www.shinchosha.co.jp/12kokuki/img/log/20131018_2.png)|发布页点名顽丘和利广。直链在不同读取中分别显示面部和驮兽旁人物局部，无法稳定对应珠晶。撤回发饰、领口判断，保留旧编号待核。|身份、页码、服色|
 |B02-Z|珠晶 · 立牌|发饰、浅色袖、深色下摆、手持扇形物|不能从周边推定升山服装|
 |B02-K|供麒 · 立牌|浅金色长发、宽袖长袍、腰部束带|衣背、袖缘纹样、初遇时服装|

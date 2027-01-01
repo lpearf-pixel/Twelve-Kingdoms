@@ -10,7 +10,7 @@
   ],
   "group": "恭国与升山",
   "role": "供王",
-  "focus": "在位宫装追平视正背、严格侧身与鞋履，升山另核，第27集开闭口分查，第27集外袖褶影与白袖口分查，第27集托腮垂饰外面与底面，小说另查客舍棉袍与短皮衣，第27集坐姿裙层和垂带，第28集查宫装前裙褶影，出版局部 P14 查交领方折纹与双线袖边，第28集查后背画左袖折面，Z2709 核宫装腰饰与垂带，Z2808 核宫装后背深色衣片与髻顶饰边，白心彩封 WH108 单列",
+  "focus": "在位宫装追平视正背、严格侧身与鞋履，升山另核，新潮卷封 Z01 遮足且场次待核，第27集开闭口分查，第27集外袖褶影与白袖口分查，第27集托腮垂饰外面与底面，小说另查客舍棉袍与短皮衣，第27集坐姿裙层和垂带，第28集查宫装前裙褶影，出版局部 P14 查交领方折纹与双线袖边，第28集查后背画左袖折面，Z2709 核宫装腰饰与垂带，Z2808 核宫装后背深色衣片与髻顶饰边，白心彩封 WH108 单列",
   "variants": [
     {
       "id": "tonan_portrait",
@@ -27,7 +27,7 @@
     {
       "id": "ascent",
       "title": "升山 · 十二岁",
-      "note": "恭国久无王，主动雇请顽丘。此时只知自己的目标，不能预知选王结果。Z01 为卷封，红带、鞋履与升山场次均待核。乾城客舍的两层衣物另查 inn，沿途是否同装待核。",
+      "note": "恭国久无王，主动雇请顽丘。此时只知自己的目标，不能预知选王结果。新潮卷封另查 tonan_cover，未确定升山场次。乾城客舍的两层衣物另查 inn，沿途是否同装待核。",
       "frame_ids": []
     },
     {
@@ -58,6 +58,12 @@
       "id": "inn",
       "title": "小说 · 乾城客舍议价",
       "note": "外穿脏棉袍，内穿短皮衣。脱下皮衣翻面，露出下摆的十字缝线与银币。未见衣色、鞋样或全身图。",
+      "frame_ids": []
+    },
+    {
+      "id": "tonan_cover",
+      "title": "出版 · 新潮文库《图南之翼》卷封（待核）",
+      "note": "Z01 上下分图与 Z01-B 书装共一幅。暂不据此认定升山装或在位宫装，不作取色依据。",
       "frame_ids": []
     },
     {
@@ -858,13 +864,13 @@
       "id": "Z01",
       "work": "图南之翼",
       "type": "封面",
-      "notes": "发布页分上下两图，书装 Z01-B 为同版对照。旧注的抬腿、红带及靴待复核，不作升山定装依据。",
+      "notes": "Z01 上图可见珠晶面向前方，双手叠于颏下。下图中蓝绿衣摆铺至地毯，双脚被衣摆遮住，画面保留地毯下缘。Z01-B 为同图书装。旧注的抬腿、红带及靴仍待确认，不计入升山装或宫装三视图。",
       "source": "https://www.shinchosha.co.jp/12kokuki/log/53.html",
       "image": "https://www.shinchosha.co.jp/12kokuki/img/log/20130905_1.png",
-      "status": "已核上下图链接，服饰待核",
-      "date": "2026-12-27",
+      "status": "上下图与书装已对照，场次待核",
+      "date": "2027-01-01",
       "image_bottom": "https://www.shinchosha.co.jp/12kokuki/img/log/20130905_2.png",
-      "variant": "ascent"
+      "variant": "tonan_cover"
     },
     {
       "id": "Z02",
@@ -894,7 +900,8 @@
       "source": "https://www.shinchosha.co.jp/12kokuki/series/7.html",
       "image": "https://www.shinchosha.co.jp/12kokuki/img/common/book/124059/pc_book.png",
       "status": "出版参考",
-      "date": "2026-12-18"
+      "date": "2026-12-18",
+      "variant": "tonan_cover"
     },
     {
       "id": "Z10",
@@ -935,8 +942,8 @@
       "object": "C019",
       "subject_name": "珠晶",
       "object_name": "顽丘",
-      "relation": "雇请护送",
-      "period": "出发升山",
+      "relation": "雇请顽丘担任护卫",
+      "period": "客舍相遇后。新潮社人物栏概述受雇结果，小说试读只写到珠晶开价，答允时点待核",
       "source": "图南之翼",
       "url": "https://www.shinchosha.co.jp/12kokuki/series/7.html",
       "evidence": "publisher_synopsis"
@@ -946,8 +953,8 @@
       "object": "C017",
       "subject_name": "利广",
       "object_name": "珠晶",
-      "relation": "旅途相助",
-      "period": "黄海重逢",
+      "relation": "帮助珠晶，与顽丘一同见证她的旅程",
+      "period": "黄海重逢。新潮社人物栏未说明珠晶此时是否知道利广的王子身份",
       "source": "图南之翼",
       "url": "https://www.shinchosha.co.jp/12kokuki/series/7.html",
       "evidence": "publisher_synopsis"
