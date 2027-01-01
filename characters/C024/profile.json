@@ -12,6 +12,12 @@
   "focus": "白发、露齿表情、兽身、四足与尾部，颈部、后肢与尾部分查，第16集查四爪与尾尖，第18集查前腿斑纹，第15集查守卵手势，第19集握发与眉眼，小说另查奉命离宫与折返，小说另查鱼颈与鱼头译文分歧，P08 查人物栏近景，BOOK1 查垂发与手指",
   "variants": [
     {
+      "id": "sea_catalog",
+      "title": "出版目录 · 风之海 迷宫之岸",
+      "note": "按版本和章节分查。未验原页，角度、鞋履、形态和颜色待核，不计正片。",
+      "frame_ids": []
+    },
+    {
       "id": "sea_portrait",
       "title": "出版 · 风之海人物栏",
       "note": "近正面，浅色长发覆肩，嘴角上扬，胸前手握花茎，粉花在画左。未见兽身全貌。胸下出画。仅据人物栏，不据此认定卷封场次。",
@@ -321,7 +327,7 @@
     19,
     21
   ],
-  "artbook_pages": "DVD 封绘 10，魔性の子封面（青阳之曲 6），初版《魔性之子》久远之庭5（位置待核），白心《风之海》上103页（51）与新潮55页（49），仅展目，风之海新潮卷封（青阳之曲12，展目46），新潮《魔性之子》第十一章海边479页，《青阳之曲》40页（展目13，仅目录）",
+  "artbook_pages": "DVD 封绘 10，魔性の子封面（青阳之曲 6），初版《魔性之子》久远之庭5（位置待核），白心《风之海》上103页（51）与新潮55页（49），仅展目，风之海新潮卷封（青阳之曲12，展目46），新潮《魔性之子》第十一章海边479页，《青阳之曲》40页（展目13，仅目录），《风之海》白心上69页（50），仅目录",
   "turnaround": "未核齐",
   "missing": "前景白兽另计，第16集配图见四爪与尾尖，仍缺无遮挡四肢与完整正侧背",
   "production_ready": false,
@@ -564,6 +570,27 @@
     }
   ],
   "knowledge_notes": [
+    {
+      "source": "姬路展目51 · 仅目录",
+      "url": "https://yamadakawaraban.ninja-web.net/event2025_12himeji_Episode_Novel_TwelveKingdoms_Illustration.pdf#page=2",
+      "kind": "出版目录",
+      "notes": "《风之海》白心版上103页（第四章），《久远之庭》35页。展目51列泰麒、白汕子、醐孙。醐孙与两人对峙。目录未说明谁持锁链。原页未见。",
+      "variant": "sea_catalog"
+    },
+    {
+      "source": "姬路展目50 · 仅目录",
+      "url": "https://yamadakawaraban.ninja-web.net/event2025_12himeji_Episode_Novel_TwelveKingdoms_Illustration.pdf#page=2",
+      "kind": "出版目录",
+      "notes": "《风之海》白心版上69页（第三章），《久远之庭》34页。展目50列泰麒、白汕子、蓉可。查蓉可发髻和袖口，不沿用第18集配色。原页未见。",
+      "variant": "sea_catalog"
+    },
+    {
+      "source": "姬路展目49 · 仅目录",
+      "url": "https://yamadakawaraban.ninja-web.net/event2025_12himeji_Episode_Novel_TwelveKingdoms_Illustration.pdf#page=2",
+      "kind": "出版目录",
+      "notes": "《风之海》新潮版55页（第二章），《青阳之曲》51页。展目49列泰麒、白汕子、玉叶。玉叶指碧霞玄君。与第三章蓉可分查。原页未见。",
+      "variant": "sea_catalog"
+    },
     {
       "source": "TV 第17集 · MyVideo 分集简介",
       "url": "https://www.myvideo.net.tw/details/0/329158",

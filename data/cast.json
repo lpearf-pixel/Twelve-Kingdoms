@@ -145,7 +145,9 @@
   },
   "extra_frames": [],
   "variants": {
-    "计都": [["keito", "小说 · 骁宗重返朝廷后", "", "白毛黑纹。纹路形状、分布及足部待验图。"]],
+    "醐孙": [["sea_catalog", "出版目录 · 风之海 迷宫之岸", "", "按版本和章节分查。未验原页，角度、鞋履、形态和颜色待核，不计正片。"]],
+    "计都": [
+      ["sea_catalog", "出版目录 · 风之海 迷宫之岸", "", "按版本和章节分查。未验原页，角度、鞋履、形态和颜色待核，不计正片。"],["keito", "小说 · 骁宗重返朝廷后", "", "白毛黑纹。纹路形状、分布及足部待验图。"]],
     "冗祐": [
       ["water12", "TV 第12集 · 水状外显", "", "只见水状轮廓与阳子相连。面部、稳定单体及附身后的宿主另查。"],
       [
@@ -156,6 +158,7 @@
       ]
     ],
     "玉叶": [
+      ["sea_catalog", "出版目录 · 风之海 迷宫之岸", "", "按版本和章节分查。未验原页，角度、鞋履、形态和颜色待核，不计正片。"],
       ["hou15", "TV 第15集 · 碧霞玄君", "", "仅按蓬山场景检索，未判定回忆时点。与卖糖玉叶、庆国女官分开。"],
       [
         "spring",
@@ -829,6 +832,7 @@
       ]
     ],
     "泰麒": [
+      ["sea_catalog", "出版目录 · 风之海 迷宫之岸", "", "按版本和章节分查。未验原页，角度、鞋履、形态和颜色待核，不计正片。"],
       [
         "silver_portrait",
         "出版 · 白银之墟人物栏",
@@ -975,6 +979,7 @@
       ]
     ],
     "骁宗": [
+      ["sea_catalog", "出版目录 · 风之海 迷宫之岸", "", "按版本和章节分查。未验原页，角度、鞋履、形态和颜色待核，不计正片。"],
       ["yellow_sea", "小说 · 辞官后初入黄海", "", "骁宗回忆中的同行与狩猎。衣装未核，不沿用升山装或戴宫皮甲。"],
       [
         "dvd022",
@@ -1068,6 +1073,7 @@
       ]
     ],
     "李斋": [
+      ["sea_catalog", "出版目录 · 风之海 迷宫之岸", "", "按版本和章节分查。未验原页，角度、鞋履、形态和颜色待核，不计正片。"],
       [
         "silver_portrait",
         "出版 · 白银之墟人物栏",
@@ -1843,6 +1849,7 @@
       ]
     ],
     "白汕子": [
+      ["sea_catalog", "出版目录 · 风之海 迷宫之岸", "", "按版本和章节分查。未验原页，角度、鞋履、形态和颜色待核，不计正片。"],
       [
         "sea_portrait",
         "出版 · 风之海人物栏",
@@ -2035,6 +2042,7 @@
       ]
     ],
     "傲滥": [
+      ["sea_catalog", "出版目录 · 风之海 迷宫之岸", "", "按版本和章节分查。未验原页，角度、鞋履、形态和颜色待核，不计正片。"],
       [
         "horai",
         "蓬莱 · 魔性之子",
@@ -2285,6 +2293,7 @@
       ]
     ],
     "蓉可": [
+      ["sea_catalog", "出版目录 · 风之海 迷宫之岸", "", "按版本和章节分查。未验原页，角度、鞋履、形态和颜色待核，不计正片。"],
       [
         "preview15",
         "蓬山 · 第15集配图",
@@ -2535,6 +2544,7 @@
       ]
     ],
     "飞燕": [
+      ["sea_catalog", "出版目录 · 风之海 迷宫之岸", "", "按版本和章节分查。未验原页，角度、鞋履、形态和颜色待核，不计正片。"],
       [
         "winter",
         "小说 · 冬荣 · 戴宫冬日",
@@ -4005,6 +4015,33 @@
     ]
   },
   "knowledge_notes": [
+    ["泰麒", "seaList59", "出版目录", "《风之海》新潮版377页（尾声），《青阳之曲》55页。展目59列骁宗、泰麒。目录标注玉座，未指明谁坐谁立。原页未见。"],
+    ["骁宗", "seaList59", "出版目录", "《风之海》新潮版377页（尾声），《青阳之曲》55页。展目59列骁宗、泰麒。目录标注玉座，未指明谁坐谁立。原页未见。"],
+    ["骁宗", "seaList58", "出版目录", "《风之海》白心版下127页（第十章），《久远之庭》42页。展目58列泰麒、骁宗。只列两人，泰麒形态不能从新版倒推。原页未见。"],
+    ["泰麒", "seaList58", "出版目录", "《风之海》白心版下127页（第十章），《久远之庭》42页。展目58列泰麒、骁宗。只列两人，泰麒形态不能从新版倒推。原页未见。"],
+    ["计都", "seaList57", "出版目录", "《风之海》新潮版307页（第十章），《青阳之曲》54页。展目57列泰麒、骁宗、计都。目录写黑麒和驺虞（计都）。骑乘动作待核。原页未见。"],
+    ["骁宗", "seaList57", "出版目录", "《风之海》新潮版307页（第十章），《青阳之曲》54页。展目57列泰麒、骁宗、计都。目录写黑麒和驺虞（计都）。骑乘动作待核。原页未见。"],
+    ["泰麒", "seaList57", "出版目录", "《风之海》新潮版307页（第十章），《青阳之曲》54页。展目57列泰麒、骁宗、计都。目录写黑麒和驺虞（计都）。骑乘动作待核。原页未见。"],
+    ["傲滥", "seaList56", "出版目录", "《风之海》白心版下80–81页（第九章），《久远之庭》40–41页。展目56列泰麒、李斋、骁宗、傲滥。跨页另列李斋。傲滥的形态与第19集眼部特写分查。原页未见。"],
+    ["骁宗", "seaList56", "出版目录", "《风之海》白心版下80–81页（第九章），《久远之庭》40–41页。展目56列泰麒、李斋、骁宗、傲滥。跨页另列李斋。傲滥的形态与第19集眼部特写分查。原页未见。"],
+    ["李斋", "seaList56", "出版目录", "《风之海》白心版下80–81页（第九章），《久远之庭》40–41页。展目56列泰麒、李斋、骁宗、傲滥。跨页另列李斋。傲滥的形态与第19集眼部特写分查。原页未见。"],
+    ["泰麒", "seaList56", "出版目录", "《风之海》白心版下80–81页（第九章），《久远之庭》40–41页。展目56列泰麒、李斋、骁宗、傲滥。跨页另列李斋。傲滥的形态与第19集眼部特写分查。原页未见。"],
+    ["傲滥", "seaList55", "出版目录", "《风之海》新潮版265页（第九章），《青阳之曲》53页。展目55列泰麒、骁宗、傲滥。饕餮标作傲滥。目录未列李斋，不能断定她不在场。原页未见。"],
+    ["骁宗", "seaList55", "出版目录", "《风之海》新潮版265页（第九章），《青阳之曲》53页。展目55列泰麒、骁宗、傲滥。饕餮标作傲滥。目录未列李斋，不能断定她不在场。原页未见。"],
+    ["泰麒", "seaList55", "出版目录", "《风之海》新潮版265页（第九章），《青阳之曲》53页。展目55列泰麒、骁宗、傲滥。饕餮标作傲滥。目录未列李斋，不能断定她不在场。原页未见。"],
+    ["蓉可", "seaList54", "出版目录", "《风之海》白心版下25页（第七章），《久远之庭》38页。展目54列泰麒、李斋、飞燕、蓉可。飞燕有列名，翼和四肢是否入画待核。原页未见。"],
+    ["飞燕", "seaList54", "出版目录", "《风之海》白心版下25页（第七章），《久远之庭》38页。展目54列泰麒、李斋、飞燕、蓉可。飞燕有列名，翼和四肢是否入画待核。原页未见。"],
+    ["李斋", "seaList54", "出版目录", "《风之海》白心版下25页（第七章），《久远之庭》38页。展目54列泰麒、李斋、飞燕、蓉可。飞燕有列名，翼和四肢是否入画待核。原页未见。"],
+    ["泰麒", "seaList54", "出版目录", "《风之海》白心版下25页（第七章），《久远之庭》38页。展目54列泰麒、李斋、飞燕、蓉可。飞燕有列名，翼和四肢是否入画待核。原页未见。"],
+    ["醐孙", "seaList51", "出版目录", "《风之海》白心版上103页（第四章），《久远之庭》35页。展目51列泰麒、白汕子、醐孙。醐孙与两人对峙。目录未说明谁持锁链。原页未见。"],
+    ["白汕子", "seaList51", "出版目录", "《风之海》白心版上103页（第四章），《久远之庭》35页。展目51列泰麒、白汕子、醐孙。醐孙与两人对峙。目录未说明谁持锁链。原页未见。"],
+    ["泰麒", "seaList51", "出版目录", "《风之海》白心版上103页（第四章），《久远之庭》35页。展目51列泰麒、白汕子、醐孙。醐孙与两人对峙。目录未说明谁持锁链。原页未见。"],
+    ["蓉可", "seaList50", "出版目录", "《风之海》白心版上69页（第三章），《久远之庭》34页。展目50列泰麒、白汕子、蓉可。查蓉可发髻和袖口，不沿用第18集配色。原页未见。"],
+    ["白汕子", "seaList50", "出版目录", "《风之海》白心版上69页（第三章），《久远之庭》34页。展目50列泰麒、白汕子、蓉可。查蓉可发髻和袖口，不沿用第18集配色。原页未见。"],
+    ["泰麒", "seaList50", "出版目录", "《风之海》白心版上69页（第三章），《久远之庭》34页。展目50列泰麒、白汕子、蓉可。查蓉可发髻和袖口，不沿用第18集配色。原页未见。"],
+    ["玉叶", "seaList49", "出版目录", "《风之海》新潮版55页（第二章），《青阳之曲》51页。展目49列泰麒、白汕子、玉叶。玉叶指碧霞玄君。与第三章蓉可分查。原页未见。"],
+    ["白汕子", "seaList49", "出版目录", "《风之海》新潮版55页（第二章），《青阳之曲》51页。展目49列泰麒、白汕子、玉叶。玉叶指碧霞玄君。与第三章蓉可分查。原页未见。"],
+    ["泰麒", "seaList49", "出版目录", "《风之海》新潮版55页（第二章），《青阳之曲》51页。展目49列泰麒、白汕子、玉叶。玉叶指碧霞玄君。与第三章蓉可分查。原页未见。"],
     ["岩赵", "silver19TW", "小说正文", "随辞官的骁宗出行，二人最初猎得形似犬的妖兽。此处没有说明岩赵参加了后来捕获计都的那次狩猎。"],
     ["骁宗", "silver19TW", "小说正文", "在函养山设陷阱时回想与岩赵初猎。同行发生在辞官之后，捕获计都则在复职后。回忆没有说明岩赵知道他抗命时对阿选目光的想法。"],
     ["计都", "silver19TW", "小说正文", "骁宗回忆中捕获的白毛黑纹驺虞。函养山眼前那头黑毛白纹，毛色相反。白毛本身不足以认定第18集白兽的身份。"],
@@ -6013,6 +6050,15 @@
     }
   },
   "credit_sources": {
+    "seaList59": ["姬路展目59 · 仅目录", "https://yamadakawaraban.ninja-web.net/event2025_12himeji_Episode_Novel_TwelveKingdoms_Illustration.pdf#page=2"],
+    "seaList58": ["姬路展目58 · 仅目录", "https://yamadakawaraban.ninja-web.net/event2025_12himeji_Episode_Novel_TwelveKingdoms_Illustration.pdf#page=2"],
+    "seaList57": ["姬路展目57 · 仅目录", "https://yamadakawaraban.ninja-web.net/event2025_12himeji_Episode_Novel_TwelveKingdoms_Illustration.pdf#page=2"],
+    "seaList56": ["姬路展目56 · 仅目录", "https://yamadakawaraban.ninja-web.net/event2025_12himeji_Episode_Novel_TwelveKingdoms_Illustration.pdf#page=2"],
+    "seaList55": ["姬路展目55 · 仅目录", "https://yamadakawaraban.ninja-web.net/event2025_12himeji_Episode_Novel_TwelveKingdoms_Illustration.pdf#page=2"],
+    "seaList54": ["姬路展目54 · 仅目录", "https://yamadakawaraban.ninja-web.net/event2025_12himeji_Episode_Novel_TwelveKingdoms_Illustration.pdf#page=2"],
+    "seaList51": ["姬路展目51 · 仅目录", "https://yamadakawaraban.ninja-web.net/event2025_12himeji_Episode_Novel_TwelveKingdoms_Illustration.pdf#page=2"],
+    "seaList50": ["姬路展目50 · 仅目录", "https://yamadakawaraban.ninja-web.net/event2025_12himeji_Episode_Novel_TwelveKingdoms_Illustration.pdf#page=2"],
+    "seaList49": ["姬路展目49 · 仅目录", "https://yamadakawaraban.ninja-web.net/event2025_12himeji_Episode_Novel_TwelveKingdoms_Illustration.pdf#page=2"],
     "silver19TW": ["尖端《白银之墟 玄之月》卷四第十九章（承前）第1节 · 函养山设陷阱时的回忆（城邦试读，无印页）", "https://www.cite.com.tw/book?id=85410"],
     "creditsC084": [
       "第 18、19 集配音表",
@@ -6518,12 +6564,15 @@
     "BOOK9FLOWER-C023": "https://www.shinchosha.co.jp/12kokuki/img/log/20140415_2.png"
   },
   "knowledge_variants": {
-    "计都": {"silver19TW": "keito"},
+    "醐孙": {"seaList51": "sea_catalog"},
+    "计都": {
+      "seaList57": "sea_catalog","silver19TW": "keito"},
     "冗祐": {
       "sub12": "water12",
       "moonRoofTW": "roof_port"
     },
     "泰麒": {
+      "seaList49": "sea_catalog", "seaList50": "sea_catalog", "seaList51": "sea_catalog", "seaList54": "sea_catalog", "seaList55": "sea_catalog", "seaList56": "sea_catalog", "seaList57": "sea_catalog", "seaList58": "sea_catalog", "seaList59": "sea_catalog",
       "seaP12": "snow_novel",
       "seaP13": "snow_novel",
       "seaP14": "snow_novel",
@@ -6603,6 +6652,7 @@
       "citeWind10": "shisui10"
     },
     "傲滥": {
+      "seaList55": "sea_catalog", "seaList56": "sea_catalog",
       "nhu80": "submission",
       "twilightGardenTW": "pavilion"
     },
@@ -6611,6 +6661,7 @@
       "moonRoofTW": "roof_port"
     },
     "白汕子": {
+      "seaList49": "sea_catalog", "seaList50": "sea_catalog", "seaList51": "sea_catalog",
       "nhu77": "seaText",
       "twilightGardenTW": "pavilion",
       "sea14Root": "seaText",
@@ -6644,6 +6695,7 @@
       "moon40": "genEi"
     },
     "李斋": {
+      "seaList54": "sea_catalog", "seaList56": "sea_catalog",
       "flowers65": "tai_before",
       "winterTW": "winter",
       "catalog184": "silver"
@@ -6663,15 +6715,18 @@
       "windSpringTW": "spring"
     },
     "蓉可": {
+      "seaList50": "sea_catalog", "seaList54": "sea_catalog",
       "windSpringTW": "spring"
     },
     "玉叶": {
+      "seaList49": "sea_catalog",
       "windSpringTW": "spring"
     },
     "供麒": {
       "tonanInnTW": "ascent"
     },
     "骁宗": {
+      "seaList55": "sea_catalog", "seaList56": "sea_catalog", "seaList57": "sea_catalog", "seaList58": "sea_catalog", "seaList59": "sea_catalog",
       "silver19TW": "yellow_sea",
       "winterTW": "winter",
       "catalog164": "silver",
@@ -6679,6 +6734,7 @@
       "catalog184": "silver"
     },
     "飞燕": {
+      "seaList54": "sea_catalog",
       "winterTW": "winter"
     },
     "阿选": {

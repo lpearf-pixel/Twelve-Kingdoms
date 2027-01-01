@@ -10,6 +10,8 @@
 
 ## 剧情阶段与造型判断（含剧透）
 
+**出版目录 · 风之海 迷宫之岸** `sea_catalog`　按版本和章节分查。未验原页，角度、鞋履、形态和颜色待核，不计正片。　暂无已归类镜头
+
 **小说 · 骁宗重返朝廷后** `keito`　白毛黑纹。纹路形状、分布及足部待验图。　暂无已归类镜头
 
 ## 人物关系与发生时点
@@ -18,12 +20,14 @@
 
 - [计都](../C095/) → [骁宗](../C022/)　与骁宗、黑麒同列于插画目录 · 《风之海》第十章，新潮307页。仅作同图检索，未核骑乘动作或知情范围。　[姬路展目47、57 · 仅目录](https://yamadakawaraban.ninja-web.net/event2025_12himeji_Episode_Novel_TwelveKingdoms_Illustration.pdf#page=2)
 
+## 出版目录线索
+
+**出版目录** · [姬路展目57 · 仅目录](https://yamadakawaraban.ninja-web.net/event2025_12himeji_Episode_Novel_TwelveKingdoms_Illustration.pdf#page=2)　《风之海》新潮版307页（第十章），《青阳之曲》54页。展目57列泰麒、骁宗、计都。目录写黑麒和驺虞（计都）。骑乘动作待核。原页未见。
+
+**出版目录** · [姬路展目47、57 · 仅目录](https://yamadakawaraban.ninja-web.net/event2025_12himeji_Episode_Novel_TwelveKingdoms_Illustration.pdf#page=2)　封底单列计都，第十章307页另列黑麒、骁宗与计都。均未验原页，不能依白色兽身将第18集配图归入本档。
+
 ## 当时所知与行动
 
 **小说正文** · [尖端《白银之墟 玄之月》卷四第十九章（承前）第1节 · 函养山设陷阱时的回忆（城邦试读，无印页）](https://www.cite.com.tw/book?id=85410)　骁宗回忆中捕获的白毛黑纹驺虞。函养山眼前那头黑毛白纹，毛色相反。白毛本身不足以认定第18集白兽的身份。
-
-## 出版目录线索
-
-**出版目录** · [姬路展目47、57 · 仅目录](https://yamadakawaraban.ninja-web.net/event2025_12himeji_Episode_Novel_TwelveKingdoms_Illustration.pdf#page=2)　封底单列计都，第十章307页另列黑麒、骁宗与计都。均未验原页，不能依白色兽身将第18集配图归入本档。
 
 候选集号　待查

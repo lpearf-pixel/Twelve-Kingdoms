@@ -14,6 +14,12 @@
   "focus": "冠饰与礼服，第15集查耳后发环、圆坠与领扣，小说另查海桐泉首饰与笑容，小说另查风中站立仰望",
   "variants": [
     {
+      "id": "sea_catalog",
+      "title": "出版目录 · 风之海 迷宫之岸",
+      "note": "按版本和章节分查。未验原页，角度、鞋履、形态和颜色待核，不计正片。",
+      "frame_ids": []
+    },
+    {
       "id": "hou15",
       "title": "TV 第15集 · 碧霞玄君",
       "note": "仅按蓬山场景检索，未判定回忆时点。与卖糖玉叶、庆国女官分开。",
@@ -140,6 +146,13 @@
     }
   ],
   "knowledge_notes": [
+    {
+      "source": "姬路展目49 · 仅目录",
+      "url": "https://yamadakawaraban.ninja-web.net/event2025_12himeji_Episode_Novel_TwelveKingdoms_Illustration.pdf#page=2",
+      "kind": "出版目录",
+      "notes": "《风之海》新潮版55页（第二章），《青阳之曲》51页。展目49列泰麒、白汕子、玉叶。玉叶指碧霞玄君。与第三章蓉可分查。原页未见。",
+      "variant": "sea_catalog"
+    },
     {
       "source": "分集配音表 · 第2页",
       "url": "https://www.mau2.com/anime/juunikokuki/casts?page=2",

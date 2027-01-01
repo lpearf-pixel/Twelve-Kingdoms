@@ -1,5 +1,7 @@
 # 十二国记｜原著与动画补完研究
 
+[风之海两版插画列名对照](docs/portraits.md#风之海两版插画列名对照) · 白心上卷 69 页列蓉可，103 页列醐孙。仅作查页依据。
+
 [升纮两版原案与展号](docs/model-sheets.md#原案分项与展品编号对照) · 分查初稿与修改稿。[和州近景](docs/design-review.md#和州近景待核)更正升纮的朝向与领色、呀峰的髻饰和胡须描述。两图仍待核。
 
 [第 28 集珠晶髻顶饰边与供麒手背](docs/character-assets.md#腰片与双颊及恭国同框取色) · 18:13 同框分采，限在位期。另核阳子行旅腰片和初敕双颊。
@@ -348,7 +350,7 @@
 
 [景麒](characters/C002/) · [乐俊](characters/C003/) · [铃](characters/C004/) · [祥琼](characters/C005/) · [泰麒](characters/C021/) · [骁宗](characters/C022/) · [李斋](characters/C023/) · [尚隆](characters/C030/) · [六太](characters/C031/)
 
-[姓名查询](characters/index.json) · [关系表](characters/relations.json) · [单人数据示例](characters/C001/profile.json)。个人页包含同框补注和新增取色，[66 张正片截图、108 条人物标注](docs/stills.md)与[462 个实测取色点](docs/character-assets.md)分开计数。
+[姓名查询](characters/index.json) · [关系表](characters/relations.json) · [单人数据示例](characters/C001/profile.json)。个人页包含同框补注和新增取色，[66 张正片截图、108 条人物标注](docs/stills.md)与[464 个实测取色点](docs/character-assets.md)分开计数。
 
 |[渡边老师](characters/C053/) · 01 集 10:36|[天犬](characters/C052/)与更夜 · 41 集 09:16|
 |---|---|
