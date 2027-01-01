@@ -2,10 +2,14 @@
   "schema": 1,
   "id": "C048",
   "name": "塙麟",
-  "aliases": [],
+  "aliases": [
+    "塙和",
+    "こうわ",
+    "こうりん"
+  ],
   "group": "其他国家与使令",
   "role": "巧国麒麟",
-  "focus": "人形和兽形，第5集查扇形耳坠与领缘，第3集查发侧亮面，第5集查眉眼与额角发束，出版另查两版第四章",
+  "focus": "人形和兽形，第5集查扇形耳坠与领缘，第3集查发侧亮面，第5集查眉眼与额角发束，出版另查两版第四章，第13集另查病中人形",
   "variants": [
     {
       "id": "human",
@@ -178,6 +182,24 @@
     }
   ],
   "knowledge_notes": [
+    {
+      "source": "十二国記史書編纂室 · 巧州国",
+      "url": "https://hensan.sakura.ne.jp/db/database/12kokuki/data/countries/kohsyukoku.htm",
+      "kind": "小说称谓索引 · 待核",
+      "notes": "先代麒麟栏并列塙麟与塙和。喜州侯条下的塙和指向《月之影》下卷白心230页、新潮233页。未见正文，不能据此判断阳子在对峙时是否知道这个称呼。"
+    },
+    {
+      "source": "Bangumi · 塙和",
+      "url": "https://bgm.tv/character/60146",
+      "kind": "第三方读音",
+      "notes": "塙和读作こうわ，条目另列先の塙麟。只作同一人物检索。"
+    },
+    {
+      "source": "RENOTE · 巧州国",
+      "url": "https://renote.net/articles/9630/page/9",
+      "kind": "第三方读音",
+      "notes": "塙麟读作こうりん。两种称呼不区分人形与兽形。"
+    },
     {
       "source": "《月之影》姬路展目32–33 · 仅目录",
       "url": "https://yamadakawaraban.ninja-web.net/event2025_12himeji_Episode_Novel_TwelveKingdoms_Illustration.pdf#page=1",

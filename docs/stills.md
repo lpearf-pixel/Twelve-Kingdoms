@@ -1734,6 +1734,10 @@ DVD020-C036 · DVD 封绘，出版色。动画设定画集 20 页，姬路展目
 
 ### 塙王
 
+[小说外貌索引 · 待核](https://hensan.sakura.ne.jp/db/database/12kokuki/data/jinbutsu/sakuoh.htm) · 前塙王（こうおう）的面貌显老、皱纹深、体格大，索引指向《月之影》下卷白心226页、新潮232页。未见原页，不据此认定 R047 的服装。
+
+[谥号与在位称呼](https://hensan.sakura.ne.jp/db/database/12kokuki/data/countries/kohsyukoku.htm) · 巧州国表把錯王列在谥号栏。表引脚本第3册243页，人物条目引245页并注さくおう。两页待分别核对，错王仅作简体检索，不回填到在位对白。
+
 [AB03b-C047 · 第 3 集配图](episode-images.md#巧国君臣与林间校服) · 左向侧脸。右前景，眉峰上挑，露齿，灰白长须沿口角下垂。长发直落遮住部分耳廓。头顶、须尾及肩下出画，不能确认朝服。 时间码待核。
 
 [R047 第三方候选图，待核](../characters/C047/#待核图片) · 画内标有塙王，具体集号未核，不能由兜帽推定朝服。
@@ -1742,6 +1746,12 @@ DVD020-C036 · DVD 封绘，出版色。动画设定画集 20 页，姬路展目
 待截图，先查第 3、4、5、6、8、12、13、14 集。
 
 ### 塙麟
+
+[小说称谓索引 · 待核](https://hensan.sakura.ne.jp/db/database/12kokuki/data/countries/kohsyukoku.htm) · 先代麒麟栏并列塙麟与塙和。喜州侯条下的塙和指向《月之影》下卷白心230页、新潮233页。未见正文，不能据此判断阳子在对峙时是否知道这个称呼。
+
+[第三方读音](https://bgm.tv/character/60146) · 塙和读作こうわ，条目另列先の塙麟。只作同一人物检索。
+
+[第三方读音](https://renote.net/articles/9630/page/9) · 塙麟读作こうりん。两种称呼不区分人形与兽形。
 
 [AB03b-C048 · 第 3 集配图](episode-images.md#巧国君臣与林间校服) · 左向斜面。左后方，垂眼蹙眉，浅色长发沿面侧直垂，深色高领外露灰紫衣缘。耳侧被发丝遮住，胸下及鞋出画。 时间码待核。
 
@@ -1895,6 +1905,8 @@ DVD007-C049 · DVD 封绘，出版色。动画设定画集 7 页，姬路展目 
 [冗祐 · C068](../characters/C068/) · [第 12、13 集配音表](https://www.mau2.com/anime/juunikokuki/casts)列堀川仁。[人物索引](https://hensan.sakura.ne.jp/db/database/12kokuki/data/jinbutsu/johyu.htm)记作景麒的使令、宾满。小说试读已核景麒借出宾满时呼其名，印页待查。待核单体出镜，附身时宿主的外观不能作为冗祐造型。[第 8 集简介](https://www.video.unext.jp/title/SID0002220)只提宾满，不能锁定个体。
 
 ### 尹洒
+
+[TV 配音定位](https://www.mau2.com/anime/juunikokuki/casts) · 第10、12集列尹灑（川崎恵理子）和塙麟（佐々木優子）。第12集另列塙王（土師孝也）。第13集仍列塙王与塙麟，未列尹灑。同集署名无法证明同框或女怪归属。
 
 [论文第 78 页的核对线索](portraits.md#饕餮变形与女怪形态) · 翼、兽足与尾的描述出处待核。未计入正片。
 

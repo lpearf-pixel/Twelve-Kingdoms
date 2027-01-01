@@ -2,10 +2,15 @@
   "schema": 1,
   "id": "C047",
   "name": "塙王",
-  "aliases": [],
+  "aliases": [
+    "錯王",
+    "错王",
+    "さくおう",
+    "こうおう"
+  ],
   "group": "其他国家与使令",
   "role": "巧国之王",
-  "focus": "朝服，第3集查鬓发，另查兜帽下的眉眼与须形",
+  "focus": "朝服，第3集查鬓发，另查兜帽下的眉眼与须形，小说另查面部皱纹与体格",
   "variants": [
     {
       "id": "profile03",
@@ -134,6 +139,20 @@
         146
       ],
       "supplemental_view": false
+    }
+  ],
+  "knowledge_notes": [
+    {
+      "source": "十二国記史書編纂室 · 錯王",
+      "url": "https://hensan.sakura.ne.jp/db/database/12kokuki/data/jinbutsu/sakuoh.htm",
+      "kind": "小说外貌索引 · 待核",
+      "notes": "前塙王（こうおう）的面貌显老、皱纹深、体格大，索引指向《月之影》下卷白心226页、新潮232页。未见原页，不据此认定 R047 的服装。"
+    },
+    {
+      "source": "十二国記史書編纂室 · 巧州国",
+      "url": "https://hensan.sakura.ne.jp/db/database/12kokuki/data/countries/kohsyukoku.htm",
+      "kind": "谥号与在位称呼",
+      "notes": "巧州国表把錯王列在谥号栏。表引脚本第3册243页，人物条目引245页并注さくおう。两页待分别核对，错王仅作简体检索，不回填到在位对白。"
     }
   ]
 }

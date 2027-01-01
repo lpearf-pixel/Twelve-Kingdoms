@@ -4062,6 +4062,12 @@
     ]
   },
   "knowledge_notes": [
+    ["塙王", "sakuKing", "小说外貌索引 · 待核", "前塙王（こうおう）的面貌显老、皱纹深、体格大，索引指向《月之影》下卷白心226页、新潮232页。未见原页，不据此认定 R047 的服装。"],
+    ["塙王", "kouHistory", "谥号与在位称呼", "巧州国表把錯王列在谥号栏。表引脚本第3册243页，人物条目引245页并注さくおう。两页待分别核对，错王仅作简体检索，不回填到在位对白。"],
+    ["塙麟", "kouHistory", "小说称谓索引 · 待核", "先代麒麟栏并列塙麟与塙和。喜州侯条下的塙和指向《月之影》下卷白心230页、新潮233页。未见正文，不能据此判断阳子在对峙时是否知道这个称呼。"],
+    ["塙麟", "kouwa", "第三方读音", "塙和读作こうわ，条目另列先の塙麟。只作同一人物检索。"],
+    ["塙麟", "kouReading", "第三方读音", "塙麟读作こうりん。两种称呼不区分人形与兽形。"],
+    ["尹洒", "gyoku1", "TV 配音定位", "第10、12集列尹灑（川崎恵理子）和塙麟（佐々木優子）。第12集另列塙王（土師孝也）。第13集仍列塙王与塙麟，未列尹灑。同集署名无法证明同框或女怪归属。"],
     ["革牛", "murozono", "TV 署名异文", "室園丈裕的事务所履历记作「革午」，未列集数。与配音数据库的「革牛」相差一字。待核第32、37、38集片尾原字，暂不改名，不与第39集州师将军合并。"],
     ["革牛", "windNames", "小说近形字 · 待核", "索引另列「革午」（かくご），拓峰居民，指向《风之万里》下卷348页。版本待核，读音仅属索引条目，暂不作 C089 查询别名。"],
     ["佳花", "windNames", "小说人名索引 · 待核", "佳花读作かか。索引列王后，指向《风之万里》21页和《乘月》102页，版本待核。夫妻与母女称谓仍须核正文，不据此指认 EP23 右侧人物。"],
@@ -6114,6 +6120,10 @@
     }
   },
   "credit_sources": {
+    "sakuKing": ["十二国記史書編纂室 · 錯王", "https://hensan.sakura.ne.jp/db/database/12kokuki/data/jinbutsu/sakuoh.htm"],
+    "kouHistory": ["十二国記史書編纂室 · 巧州国", "https://hensan.sakura.ne.jp/db/database/12kokuki/data/countries/kohsyukoku.htm"],
+    "kouwa": ["Bangumi · 塙和", "https://bgm.tv/character/60146"],
+    "kouReading": ["RENOTE · 巧州国", "https://renote.net/articles/9630/page/9"],
     "murozono": ["室園丈裕 · 所属事务所作品履历", "https://office-kaoru.movie.coocan.jp/murozono_t/profile.htm"],
     "windNames": ["十二国記データベース · 人名録（小说二手索引）", "https://12db.main.jp/db/08.html"],
     "seaList59": ["姬路展目59 · 仅目录", "https://yamadakawaraban.ninja-web.net/event2025_12himeji_Episode_Novel_TwelveKingdoms_Illustration.pdf#page=2"],
