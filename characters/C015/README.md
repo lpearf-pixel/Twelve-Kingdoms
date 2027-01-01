@@ -18,6 +18,8 @@
 
 - [靖共](../C016/) → [呀峰](../C015/)　在幕后支持呀峰 · TV 第39集，禁军出现后阳子才察觉。支持始于何时未明　[TV 第39集 · Apple TV 日本分集简介](https://tv.apple.com/jp/episode/%E9%A2%A8%E3%81%AE%E4%B8%87%E9%87%8C-%E9%BB%8E%E6%98%8E%E3%81%AE%E7%A9%BA--%E7%B5%82%E7%AB%A0/umc.cmc.1vsvnnqc0ds93s42dm3wcgf58?showId=umc.cmc.2dietkwrdddpedk32ar757bd5)
 
+- [呀峰](../C015/) → [中岛阳子](../C001/)　最先上奏对浩瀚的怀疑（据阳子回忆） · TV 第34集，待核原声。阳子回顾当初听信的说法，指出没有证据证明浩瀚参与弑逆。未见奏章，呀峰的动机待核。　[TV 第34集 · 非官方台词整理，待对原片](https://blindsummerfish.bufsiz.jp/12kokki34.html)
+
 ## [第三方造型参考](../../docs/design-references.md) · 原稿及官方颜色待核
 
 [![AC14526 · 近正面 · 遮足 · 项目已采纳（official）](https://ami.animecharactersdatabase.com/images/TwelveKingdoms/Gahou_thumb.jpg)](https://www.animecharactersdatabase.com/characters.php?id=14526)

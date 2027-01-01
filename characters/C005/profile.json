@@ -426,6 +426,17 @@
       "source": "TV 第34集 · Apple TV 日本分集简介",
       "url": "https://tv.apple.com/jp/episode/%E9%A2%A8%E3%81%AE%E4%B8%87%E9%87%8C-%E9%BB%8E%E6%98%8E%E3%81%AE%E7%A9%BA--%E5%8D%81%E4%B8%80%E7%AB%A0/umc.cmc.2svm7ozvnx2oocdwyilos4esd?showId=umc.cmc.2dietkwrdddpedk32ar757bd5",
       "evidence": "tv_synopsis"
+    },
+    {
+      "subject": "C090",
+      "object": "C005",
+      "subject_name": "凯之",
+      "object_name": "祥琼",
+      "relation": "向她打招呼（转录署名）",
+      "period": "TV 第34集，待核原声。桓魋仅称来人是同伴，不能推定祥琼此时知道其姓名或职务。",
+      "source": "TV 第34集 · 非官方台词整理，待对原片",
+      "url": "https://blindsummerfish.bufsiz.jp/12kokki34.html",
+      "evidence": "tv_dialogue_secondary"
     }
   ],
   "candidate_episodes": [

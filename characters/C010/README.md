@@ -30,6 +30,8 @@
 
 - [虎啸](../C010/) → [大木铃](../C004/)　托铃采购并运送冬器 · TV 第35集。与祥琼受托运货分开，不能据此认定两人已约好交接。　[TV 第35集 · Hulu 日本分集简介](https://www.hulu.jp/the-twelve-kingdoms/assets?ht=episode&so=ena)
 
+- [虎啸](../C010/) → [大木铃](../C004/)　请她次日再去労处查货 · TV 第34集，待核原声。虎啸预计货已到，打算收到后撤离。未确认交货，也未说出労的全名。　[TV 第34集 · 非官方台词整理，待对原片](https://blindsummerfish.bufsiz.jp/12kokki34.html)
+
 ## 出版目录线索
 
 **出版目录** · [姬路展《风之万里》小说插画目录第3页](https://yamadakawaraban.ninja-web.net/event2025_12himeji_Episode_Novel_TwelveKingdoms_Illustration.pdf#page=3)　《风之万里》展目96（旧版下卷249页／画集57页）。旧版对《久远之庭》，新潮对《青阳之曲》。仅列名，未核画面。

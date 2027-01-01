@@ -4,11 +4,12 @@
   "name": "劳蕃生",
   "aliases": [
     "労蕃生",
-    "勞蕃生"
+    "勞蕃生",
+    "ろうはんせい"
   ],
   "group": "庆国及庆国相关人物",
   "role": "庆国篇，配音署名労蕃生",
-  "focus": "发型、外衣及携带物",
+  "focus": "发型、外衣及携带物（分查全名署音与候货场景）",
   "variants": [],
   "frames": [],
   "colors": [],
@@ -22,6 +23,18 @@
   "missing": "首张可辨认正片图",
   "production_ready": false,
   "knowledge_notes": [
+    {
+      "source": "TV 第34集 · 非官方台词整理，待对原片",
+      "url": "https://blindsummerfish.bufsiz.jp/12kokki34.html",
+      "kind": "TV 第34集 · 姓氏线索待核",
+      "notes": "虎啸让铃次日再去労处查货。此处只有姓，须核第30集全名署音与第35集労的连续场景。"
+    },
+    {
+      "source": "RENOTE · 労蕃生（二手人物条目）",
+      "url": "https://renote.net/articles/9630/page/5",
+      "kind": "二手读音索引",
+      "notes": "条目列读音ろうはんせい，并记铃与祥琼等货时受提醒。资料混述小说与动画，只作检索线索。"
+    },
     {
       "source": "第 30 集配音表",
       "url": "https://www.mau2.com/anime/juunikokuki/casts?page=3",

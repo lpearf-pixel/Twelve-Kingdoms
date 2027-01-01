@@ -1681,5 +1681,49 @@
     "source": "尖端新译《风之海 迷宫之岸》第一章第2节 · 海桐泉（城邦试读）",
     "url": "https://www.cite.com.tw/book?id=103739",
     "evidence": "novel_text"
+  },
+  {
+    "subject": "C090",
+    "object": "C005",
+    "subject_name": "凯之",
+    "object_name": "祥琼",
+    "relation": "向她打招呼（转录署名）",
+    "period": "TV 第34集，待核原声。桓魋仅称来人是同伴，不能推定祥琼此时知道其姓名或职务。",
+    "source": "TV 第34集 · 非官方台词整理，待对原片",
+    "url": "https://blindsummerfish.bufsiz.jp/12kokki34.html",
+    "evidence": "tv_dialogue_secondary"
+  },
+  {
+    "subject": "C010",
+    "object": "C004",
+    "subject_name": "虎啸",
+    "object_name": "大木铃",
+    "relation": "请她次日再去労处查货",
+    "period": "TV 第34集，待核原声。虎啸预计货已到，打算收到后撤离。未确认交货，也未说出労的全名。",
+    "source": "TV 第34集 · 非官方台词整理，待对原片",
+    "url": "https://blindsummerfish.bufsiz.jp/12kokki34.html",
+    "evidence": "tv_dialogue_secondary"
+  },
+  {
+    "subject": "C002",
+    "object": "C001",
+    "subject_name": "景麒",
+    "object_name": "中岛阳子",
+    "relation": "回述自己曾为浩瀚辩护",
+    "period": "TV 第34集，待核原声。景麒说自己只与浩瀚交谈过约两次，对其品行的评价不能证明案情。",
+    "source": "TV 第34集 · 非官方台词整理，待对原片",
+    "url": "https://blindsummerfish.bufsiz.jp/12kokki34.html",
+    "evidence": "tv_dialogue_secondary"
+  },
+  {
+    "subject": "C015",
+    "object": "C001",
+    "subject_name": "呀峰",
+    "object_name": "中岛阳子",
+    "relation": "最先上奏对浩瀚的怀疑（据阳子回忆）",
+    "period": "TV 第34集，待核原声。阳子回顾当初听信的说法，指出没有证据证明浩瀚参与弑逆。未见奏章，呀峰的动机待核。",
+    "source": "TV 第34集 · 非官方台词整理，待对原片",
+    "url": "https://blindsummerfish.bufsiz.jp/12kokki34.html",
+    "evidence": "tv_dialogue_secondary"
   }
 ]

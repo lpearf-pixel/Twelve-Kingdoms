@@ -496,6 +496,17 @@
       "source": "TV 第24集 · Hulu 日本分集简介",
       "url": "https://www.hulu.jp/watch/60740262",
       "evidence": "tv_synopsis"
+    },
+    {
+      "subject": "C010",
+      "object": "C004",
+      "subject_name": "虎啸",
+      "object_name": "大木铃",
+      "relation": "请她次日再去労处查货",
+      "period": "TV 第34集，待核原声。虎啸预计货已到，打算收到后撤离。未确认交货，也未说出労的全名。",
+      "source": "TV 第34集 · 非官方台词整理，待对原片",
+      "url": "https://blindsummerfish.bufsiz.jp/12kokki34.html",
+      "evidence": "tv_dialogue_secondary"
     }
   ],
   "candidate_episodes": [

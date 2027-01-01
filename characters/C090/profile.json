@@ -12,7 +12,19 @@
   "frames": [],
   "colors": [],
   "publications": [],
-  "relations": [],
+  "relations": [
+    {
+      "subject": "C090",
+      "object": "C005",
+      "subject_name": "凯之",
+      "object_name": "祥琼",
+      "relation": "向她打招呼（转录署名）",
+      "period": "TV 第34集，待核原声。桓魋仅称来人是同伴，不能推定祥琼此时知道其姓名或职务。",
+      "source": "TV 第34集 · 非官方台词整理，待对原片",
+      "url": "https://blindsummerfish.bufsiz.jp/12kokki34.html",
+      "evidence": "tv_dialogue_secondary"
+    }
+  ],
   "candidate_episodes": [
     33,
     34,

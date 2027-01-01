@@ -7,7 +7,7 @@
   ],
   "group": "庆国及庆国相关人物",
   "role": "庆国官员",
-  "focus": "官服冠帽",
+  "focus": "官服冠帽（第34集问答不作出镜依据）",
   "variants": [],
   "frames": [],
   "colors": [],
@@ -54,6 +54,12 @@
     }
   ],
   "knowledge_notes": [
+    {
+      "source": "TV 第34集 · 非官方台词整理，待对原片",
+      "url": "https://blindsummerfish.bufsiz.jp/12kokki34.html",
+      "kind": "TV 第34集 · 转录待核",
+      "notes": "阳子先复述对麦州侯的指控，再问景麒如何看他。随后阳子回想起呀峰的奏报，指出缺少浩瀚参与弑逆的证据。无法据此判断浩瀚本人是否知情或入画。"
+    },
     {
       "source": "新潮社 · 十二国记30周年角色投票名单",
       "url": "https://www.shinchosha.co.jp/12kokuki/campaign/character30th_result.html",

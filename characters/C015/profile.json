@@ -39,6 +39,17 @@
       "source": "TV 第39集 · Apple TV 日本分集简介",
       "url": "https://tv.apple.com/jp/episode/%E9%A2%A8%E3%81%AE%E4%B8%87%E9%87%8C-%E9%BB%8E%E6%98%8E%E3%81%AE%E7%A9%BA--%E7%B5%82%E7%AB%A0/umc.cmc.1vsvnnqc0ds93s42dm3wcgf58?showId=umc.cmc.2dietkwrdddpedk32ar757bd5",
       "evidence": "tv_synopsis"
+    },
+    {
+      "subject": "C015",
+      "object": "C001",
+      "subject_name": "呀峰",
+      "object_name": "中岛阳子",
+      "relation": "最先上奏对浩瀚的怀疑（据阳子回忆）",
+      "period": "TV 第34集，待核原声。阳子回顾当初听信的说法，指出没有证据证明浩瀚参与弑逆。未见奏章，呀峰的动机待核。",
+      "source": "TV 第34集 · 非官方台词整理，待对原片",
+      "url": "https://blindsummerfish.bufsiz.jp/12kokki34.html",
+      "evidence": "tv_dialogue_secondary"
     }
   ],
   "candidate_episodes": [

@@ -80,6 +80,8 @@
 
 - [桓魋](../C009/) → [祥琼](../C005/)　在明郭救下被士兵追赶的祥琼 · TV 第34集，在府邸谈话之前　[TV 第34集 · Apple TV 日本分集简介](https://tv.apple.com/jp/episode/%E9%A2%A8%E3%81%AE%E4%B8%87%E9%87%8C-%E9%BB%8E%E6%98%8E%E3%81%AE%E7%A9%BA--%E5%8D%81%E4%B8%80%E7%AB%A0/umc.cmc.2svm7ozvnx2oocdwyilos4esd?showId=umc.cmc.2dietkwrdddpedk32ar757bd5)
 
+- [凯之](../C090/) → [祥琼](../C005/)　向她打招呼（转录署名） · TV 第34集，待核原声。桓魋仅称来人是同伴，不能推定祥琼此时知道其姓名或职务。　[TV 第34集 · 非官方台词整理，待对原片](https://blindsummerfish.bufsiz.jp/12kokki34.html)
+
 ## 当时所知与行动
 
 **TV 分集简介** · [TV 第26集 · Hulu 日本分集简介](https://www.hulu.jp/watch/60740254?sc=1)　第26集里人已知她的身份，州师制止私刑。不能据此将知情时点提前到她刚到里家时。

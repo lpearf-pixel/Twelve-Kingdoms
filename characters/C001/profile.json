@@ -2242,6 +2242,28 @@
       "source": "尖端《月之影 影之海》上卷 · 屋顶至防波堤（城邦试读，无印页）",
       "url": "https://www.cite.com.tw/book?id=44315",
       "evidence": "novel_text"
+    },
+    {
+      "subject": "C002",
+      "object": "C001",
+      "subject_name": "景麒",
+      "object_name": "中岛阳子",
+      "relation": "回述自己曾为浩瀚辩护",
+      "period": "TV 第34集，待核原声。景麒说自己只与浩瀚交谈过约两次，对其品行的评价不能证明案情。",
+      "source": "TV 第34集 · 非官方台词整理，待对原片",
+      "url": "https://blindsummerfish.bufsiz.jp/12kokki34.html",
+      "evidence": "tv_dialogue_secondary"
+    },
+    {
+      "subject": "C015",
+      "object": "C001",
+      "subject_name": "呀峰",
+      "object_name": "中岛阳子",
+      "relation": "最先上奏对浩瀚的怀疑（据阳子回忆）",
+      "period": "TV 第34集，待核原声。阳子回顾当初听信的说法，指出没有证据证明浩瀚参与弑逆。未见奏章，呀峰的动机待核。",
+      "source": "TV 第34集 · 非官方台词整理，待对原片",
+      "url": "https://blindsummerfish.bufsiz.jp/12kokki34.html",
+      "evidence": "tv_dialogue_secondary"
     }
   ],
   "candidate_episodes": [
