@@ -60,7 +60,7 @@
       "time": "06:16",
       "source": "https://tubitv.com/tv-shows/556905/s01-e41-sea-god-of-the-east-azure-sea-of-the-west-pt-1",
       "view": "右向侧脸",
-      "notes": "左侧高黑冠配白色垂巾，与帷湍的低冠对照。闭眼、唇合，白巾在耳侧折向肩后，胸以下出画。高冠右侧有一条自上而下渐宽的暗面，止于横向冠沿。冠顶贴画框上缘，不能据此量完整冠高。",
+      "notes": "左侧高黑冠配白色垂巾，与帷湍的低冠对照。闭眼、唇合，白巾在耳侧折向肩后，胸以下出画。高冠右侧有一条自上而下渐宽的暗面，止于横向冠沿。冠顶贴画框上缘，不能据此量完整冠高。高冠下缘有两道弧线，其间夹一道窄带。画左较低，向额前抬高。窄带在白巾上方，和冠身分采。",
       "variant": "present",
       "path": "assets/stills/ep41/06-16.jpg",
       "url": "https://raw.githubusercontent.com/lpearf-pixel/Twelve-Kingdoms/main/assets/stills/ep41/06-16.jpg",
@@ -194,6 +194,15 @@
       "xy": [
         213,
         69
+      ],
+      "frame": "TV41-20"
+    },
+    {
+      "part": "当下高冠下缘",
+      "hex": "#424242",
+      "xy": [
+        150,
+        114
       ],
       "frame": "TV41-20"
     }

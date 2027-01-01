@@ -1,5 +1,7 @@
 # 按角色查动画画面
 
+[雁国大学三张候选图](design-review.md#雁国大学三张候选图)仍待核。[第 41 集三臣冠饰对照](character-assets.md#雁国三臣冠饰对照)补注同一张存图。
+
 [教室衣褶与雨夜袜色](character-assets.md#教室衣褶与雨夜袜色) · 第 1 集两张存图补注三人。[蓬莱人物候选图复核](design-review.md#蓬莱人物候选图复核) · 四图仍待核，未计作首图。
 
 [祥琼眼部与芳国送信同框](character-assets.md#祥琼眼部与芳国送信同框) · 2 张存图补注。[芳国与巧国候选图复核](design-review.md#芳国与巧国候选图复核) · R083 未见旧注所述长柄，四图仍待核。
@@ -1303,7 +1305,7 @@ BOOK10V4-C029 · 白銀の墟 玄の月（四） · [旧注待复核](design-rev
 |---|---|
 |[![朱衡 近正面站姿](../assets/stills/ep40/04-14.jpg)](../assets/stills/ep40/04-14.jpg)|[第 40 集](https://tubitv.com/tv-shows/556904/s01-e40-ally-of-the-moon) **04:14** · H4001<br>**近正面站姿**<br>右侧高冠白巾，紫灰宽袍配青色斜襟、黄色菱纹前片。桌沿横过下身，鞋不完整。青色斜襟在黄色弧边处收住，下接灰绿宽带。前片中央菱形内为土黄色，和外圈黄纹分开取色。|
 |[![朱衡 侧后站姿](../assets/stills/ep41/03-49.jpg)](../assets/stills/ep41/03-49.jpg)|[第 41 集](https://tubitv.com/tv-shows/556905/s01-e41-sea-god-of-the-east-azure-sea-of-the-west-pt-1) **03:49** · TV41-17<br>**侧后站姿**<br>最左侧后站姿，高冠下白巾垂至肩。紫灰宽袖下露深色衣片，近下摆处有浅绿横边和白褶。椅背遮住部分下摆，鞋形不清。近椅背的深色衣片上有一条向下弯的浅线，线尾在椅背后消失。|
-|[![朱衡 右向侧脸](../assets/stills/ep41/06-16.jpg)](../assets/stills/ep41/06-16.jpg)|[第 41 集](https://tubitv.com/tv-shows/556905/s01-e41-sea-god-of-the-east-azure-sea-of-the-west-pt-1) **06:16** · TV41-20<br>**右向侧脸**<br>左侧高黑冠配白色垂巾，与帷湍的低冠对照。闭眼、唇合，白巾在耳侧折向肩后，胸以下出画。高冠右侧有一条自上而下渐宽的暗面，止于横向冠沿。冠顶贴画框上缘，不能据此量完整冠高。|
+|[![朱衡 右向侧脸](../assets/stills/ep41/06-16.jpg)](../assets/stills/ep41/06-16.jpg)|[第 41 集](https://tubitv.com/tv-shows/556905/s01-e41-sea-god-of-the-east-azure-sea-of-the-west-pt-1) **06:16** · TV41-20<br>**右向侧脸**<br>左侧高黑冠配白色垂巾，与帷湍的低冠对照。闭眼、唇合，白巾在耳侧折向肩后，胸以下出画。高冠右侧有一条自上而下渐宽的暗面，止于横向冠沿。冠顶贴画框上缘，不能据此量完整冠高。高冠下缘有两道弧线，其间夹一道窄带。画左较低，向额前抬高。窄带在白巾上方，和冠身分采。|
 |[![朱衡 近正面](../assets/stills/ep41/21-16.jpg)](../assets/stills/ep41/21-16.jpg)|[第 41 集](https://tubitv.com/tv-shows/556905/s01-e41-sea-god-of-the-east-azure-sea-of-the-west-pt-1) **21:16** · TV41-29<br>**近正面**<br>右起第二，高冠下两条白巾沿脸侧垂至肩。往事中紫灰上衣下有深色腰封，棕带横过腰间，深灰前片近画底处有青绿横边。帷湍挡住画右衣袖，脚出画。|
 
 ### 帷湍
@@ -1314,7 +1316,7 @@ BOOK10V4-C029 · 白銀の墟 玄の月（四） · [旧注待复核](design-rev
 |画面|出处与可见范围|
 |---|---|
 |[![帷湍 右向站姿](../assets/stills/ep41/03-49.jpg)](../assets/stills/ep41/03-49.jpg)|[第 41 集](https://tubitv.com/tv-shows/556905/s01-e41-sea-god-of-the-east-azure-sea-of-the-west-pt-1) **03:49** · TV41-18<br>**右向站姿**<br>中间向右站立，灰紫袖下露深色衣片，浅绿层沿前缘下垂，在白褶上方形成横边。衣摆遮足，右下深色小块不足以确定鞋型。绿边在画右侧向上折，白褶下缘向外展开，靠画右的一褶较短。|
-|[![帷湍 右向侧脸](../assets/stills/ep41/06-16.jpg)](../assets/stills/ep41/06-16.jpg)|[第 41 集](https://tubitv.com/tv-shows/556905/s01-e41-sea-god-of-the-east-azure-sea-of-the-west-pt-1) **06:16** · TV41-21<br>**右向侧脸**<br>中间短须，低冠两侧垂红绳。眉压低，眼向右，耳前绳垂至下颌。胸以下出画。耳后发际呈短锯齿状。后颈下方的浅灰窄领斜向下颌，外侧紧贴一层深色宽领，和耳前垂绳分开。|
+|[![帷湍 右向侧脸](../assets/stills/ep41/06-16.jpg)](../assets/stills/ep41/06-16.jpg)|[第 41 集](https://tubitv.com/tv-shows/556905/s01-e41-sea-god-of-the-east-azure-sea-of-the-west-pt-1) **06:16** · TV41-21<br>**右向侧脸**<br>中间短须，低冠两侧垂红绳。眉压低，眼向右，耳前绳垂至下颌。胸以下出画。耳后发际呈短锯齿状。后颈下方的浅灰窄领斜向下颌，外侧紧贴一层深色宽领，和耳前垂绳分开。低冠顶面可辨两条近乎平行的暗脊，额前端面有内凹折角。近侧红绳从冠沿下方垂过鬓角，冠顶未见红绳。|
 |[![帷湍 左向侧身](../assets/stills/ep41/21-16.jpg)](../assets/stills/ep41/21-16.jpg)|[第 41 集](https://tubitv.com/tv-shows/556905/s01-e41-sea-god-of-the-east-azure-sea-of-the-west-pt-1) **21:16** · TV41-30<br>**左向侧身**<br>最右，灰紫外袍和白袖缘。腕下可见数段白色垂片，浅绿衣层沿腰下垂，脚出画。|
 
 ### 成笙
@@ -1325,7 +1327,7 @@ BOOK10V4-C029 · 白銀の墟 玄の月（四） · [旧注待复核](design-rev
 |画面|出处与可见范围|
 |---|---|
 |[![成笙 偏正面全身](../assets/stills/ep41/03-49.jpg)](../assets/stills/ep41/03-49.jpg)|[第 41 集](https://tubitv.com/tv-shows/556905/s01-e41-sea-god-of-the-east-azure-sea-of-the-west-pt-1) **03:49** · TV41-19<br>**偏正面全身**<br>右侧抱臂，头转向画左。赭黄披肩下是深蓝灰护甲，腰下深色衣片呈梯形，下接灰绿分片与浅色横带。双腿分立，护腿与靴均在画内。远景只能核轮廓。灰绿分片下的浅色横带在正中向下折，两侧高于中央。浅带取色避开分片及靴面。画右护腿中段比靴面亮，靴尖略向画右伸出。画左腿与帷湍的衣摆相邻，不能从这张远景判断两靴的纹样。|
-|[![成笙 正面低头](../assets/stills/ep41/06-16.jpg)](../assets/stills/ep41/06-16.jpg)|[第 41 集](https://tubitv.com/tv-shows/556905/s01-e41-sea-god-of-the-east-azure-sea-of-the-west-pt-1) **06:16** · TV41-22<br>**正面低头**<br>右侧黑金小冠，赭黄披肩。双眼闭合，冠身上宽下窄，颈侧露青灰领，胸以下出画。青灰交领在下颌下方合拢。画右披肩的棕色暗面一直延伸到领外缘，下方才露出赭黄亮面。|
+|[![成笙 正面低头](../assets/stills/ep41/06-16.jpg)](../assets/stills/ep41/06-16.jpg)|[第 41 集](https://tubitv.com/tv-shows/556905/s01-e41-sea-god-of-the-east-azure-sea-of-the-west-pt-1) **06:16** · TV41-22<br>**正面低头**<br>右侧黑金小冠，赭黄披肩。双眼闭合，冠身上宽下窄，颈侧露青灰领，胸以下出画。青灰交领在下颌下方合拢。画右披肩的棕色暗面一直延伸到领外缘，下方才露出赭黄亮面。冠顶两角外张，金色弧边从两侧向内收，下接金色横带。冠心与底部横带分别取样，横带较窄，边缘混色。|
 |[![成笙 背面头部](../assets/stills/ep41/21-06.jpg)](../assets/stills/ep41/21-06.jpg)|[第 41 集](https://tubitv.com/tv-shows/556905/s01-e41-sea-god-of-the-east-azure-sea-of-the-west-pt-1) **21:06** · TV41-26<br>**背面头部**<br>左侧后脑、耳缘和黑金小冠，冠底有金带与圆饰。后颈及衣领未入画，不能据此判为绿领。|
 |[![成笙 背面至腰](../assets/stills/ep41/21-16.jpg)](../assets/stills/ep41/21-16.jpg)|[第 41 集](https://tubitv.com/tv-shows/556905/s01-e41-sea-god-of-the-east-azure-sea-of-the-west-pt-1) **21:16** · TV41-28<br>**背面至腰**<br>左侧赭黄披肩后缘呈尖角，下身不全。暗腰带横穿背部，腰下蓝灰衣片向外展开，腿脚出画。|
 
@@ -1440,11 +1442,11 @@ DVD020-C036 · DVD 封绘，出版色。动画设定画集 20 页，姬路展目
 
 ### 鸣贤
 
-[C074 · 鸣贤](../characters/C074/) · 風間勇刀，候选第 [22](https://www.mau2.com/anime/juunikokuki/casts?page=2)、[28](https://www.mau2.com/anime/juunikokuki/casts?page=3)、[39](https://www.mau2.com/anime/juunikokuki/casts?page=3) 集。发带、领口与乐俊同框。 [R074 候选外链](../characters/C074/#待核图片)，暂未采纳。
+[C074 · 鸣贤](../characters/C074/) · 風間勇刀，候选第 [22](https://www.mau2.com/anime/juunikokuki/casts?page=2)、[28](https://www.mau2.com/anime/juunikokuki/casts?page=3)、[39](https://www.mau2.com/anime/juunikokuki/casts?page=3) 集。发带、深浅两层领缘及与乐俊同框，另核浅青宽边归属。 [R074 候选外链](../characters/C074/#待核图片)，暂未采纳。
 
 ### 蛛枕
 
-[C075 · 蛛枕](../characters/C075/) · 中井和哉，候选第 [22](https://www.mau2.com/anime/juunikokuki/casts?page=2) 集。额发、束发及衣襟。 [R075 候选外链](../characters/C075/#待核图片)，暂未采纳。
+[C075 · 蛛枕](../characters/C075/) · 中井和哉，候选第 [22](https://www.mau2.com/anime/juunikokuki/casts?page=2) 集。两侧额发、耳后垂带与高领，另查束发全貌。 [R075 候选外链](../characters/C075/#待核图片)，暂未采纳。
 
 ### 亦信
 
@@ -1478,7 +1480,7 @@ DVD020-C036 · DVD 封绘，出版色。动画设定画集 20 页，姬路展目
 
 [R081 第三方候选图，待核](../characters/C081/#待核图片) · 条目署豊老師，尚未在第22集核对与乐俊的对话及同框。
 
-[丰老师 · C081](../characters/C081/) · [第 22 集配音表](https://www.mau2.com/anime/juunikokuki/casts?page=2)列豊老師（たてかべ和也）。待核发须、领口及站姿。配音集数只用于找片。
+[丰老师 · C081](../characters/C081/) · [第 22 集配音表](https://www.mau2.com/anime/juunikokuki/casts?page=2)列豊老師（たてかべ和也）。待核分查唇上髭、唇下短须、颌下长须与站姿。配音集数只用于找片。
 
 ## 蓬莱
 

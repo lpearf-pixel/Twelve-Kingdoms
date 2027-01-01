@@ -1,5 +1,15 @@
 # 造型确认记录
 
+## 雁国大学三张候选图
+
+2027-01-01 核对 [第 22 集署名](https://www.mau2.com/anime/juunikokuki/casts?page=2)和 RENOTE 缩略图。署名仅用于找片。三图缺少可核对的时间码，均未采纳。点图号查看缩略图与出处。
+
+|候选图|回查正片时需要确认的细节|
+|---|---|
+|[R074 鸣贤](../characters/C074/#待核图片)|浅青宽边横过胸前。先查相邻帧中它是否随中央人物一起移动，暂不归入领缘。|
+|[R075 蛛枕](../characters/C075/#待核图片)|画右耳后垂带与发束的连接处在框外，须查转头或背面。|
+|[R081 丰老师](../characters/C081/#待核图片)|唇下短须与颌下长须分开。须核对话镜头，不能凭两侧旁人判定场次。|
+
 ## 蓬莱人物候选图复核
 
 2027-01-01 对照 RENOTE 原站缩略图。点图号查看原图链接和身份疑点。以下仅更正可见内容，不采作定装或色样。
@@ -256,7 +266,7 @@ R056B · [RENOTE 图注](https://renote.net/articles/9630/page/2) · 暗红背�
 [R080 尹洒](../characters/C080/) | [<img src="https://renote.net/files/blobs/proxy/eyJfcmFpbHMiOnsiZGF0YSI6MTIwMTIzLCJwdXIiOiJibG9iX2lkIn19--71f39d72c6eff2d1dd3c5563487e56fdd4417c96/Isai_Nyokai.png" width="150" alt="尹洒候选图">](https://renote.net/articles/9630/page/9) [RENOTE](https://renote.net/articles/9630/page/9) | 近正面略向画左，画右翼向外平展，画左翼下垂贴身，长羽末段呈粉褐色。前臂、小腿与尾端有深色斑点，长尾横过小腿前方，双足及趾爪入画。翼尖贴边。 | 条目标为白尹灑，单体图的原始绘制者及版本未核。
 [R077 白泽](../characters/C077/) | [<img src="https://renote.net/files/blobs/proxy/eyJfcmFpbHMiOnsiZGF0YSI6MTIwMDIzLCJwdXIiOiJibG9iX2lkIn19--27225b615c01fb2953c58275abba04907459039f/0d387a52c7dcc16871198ae04befdc43.png" width="150" alt="白泽候选图">](https://renote.net/articles/9630/page/8) [RENOTE](https://renote.net/articles/9630/page/8) | 斜正面，眉间有横纹，黑冠上部向后卷，灰须末端分束。灰外衣内叠黑色交领，胸下和脚出画。 | 条目署院白沢，缺同场称呼，冠服与原案95a尚未对照。
 [R078 毛旋](../characters/C078/) | [<img src="https://renote.net/files/blobs/proxy/eyJfcmFpbHMiOnsiZGF0YSI6MTIwMDI3LCJwdXIiOiJibG9iX2lkIn19--b717aa5defb43a9a72376f2df140314da642cac9/a04f882b4dbc7adfedbdc0e7da04514c.png" width="150" alt="毛旋候选图">](https://renote.net/articles/9630/page/8) [RENOTE](https://renote.net/articles/9630/page/8) | 朝画右低头看手中深色长物，眉峰上挑，耳前有汗珠。棕发束起，髻外露浅黄绿饰物，淡紫衣在颈前打结，胸下和脚出画。 | 缺第42集同场身份依据，不能凭配音演员与悧角互认。
-[R081 丰老师](../characters/C081/) | [<img src="https://renote.net/files/blobs/proxy/eyJfcmFpbHMiOnsiZGF0YSI6MTA3ODI1LCJwdXIiOiJibG9iX2lkIn19--c5478a14f4612fd84f17eab4296d94b59c091d8e/Hou_roushi.png" width="150" alt="丰老师候选图">](https://renote.net/articles/9630/page/8) [RENOTE](https://renote.net/articles/9630/page/8) | 近正面胸像，灰白长发、分叉髭及尖长须，深色立领，头顶及脚裁切。 | 条目署豊老師，尚未在第22集核对与乐俊的对话及同框。
+[R081 丰老师](../characters/C081/) | [<img src="https://renote.net/files/blobs/proxy/eyJfcmFpbHMiOnsiZGF0YSI6MTA3ODI1LCJwdXIiOiJibG9iX2lkIn19--c5478a14f4612fd84f17eab4296d94b59c091d8e/Hou_roushi.png" width="150" alt="丰老师候选图">](https://renote.net/articles/9630/page/8) [RENOTE](https://renote.net/articles/9630/page/8) | 近正面垂眼，灰白长发从额心分开，沿两肩垂出画框。唇上髭向两侧翘起，下唇有一小撮短须，下颌长须收尖至画面下缘。深灰衣领高及颊侧。两旁有人，头顶、胸下和鞋出画。 | 条目署豊老師，尚未在第22集核对与乐俊的对话及同框。
 
 ## 雁国四张待核外链
 
@@ -266,8 +276,8 @@ R056B · [RENOTE 图注](https://renote.net/articles/9630/page/2) · 暗红背�
 ---|---|---|---
 [R072 沃飞](../characters/C072/) | [<img src="https://renote.net/files/blobs/proxy/eyJfcmFpbHMiOnsiZGF0YSI6MTA5MTg2LCJwdXIiOiJibG9iX2lkIn19--96295b0177683753b72bb84787d4442698c097ed/11615c6e3751c398fbd12ee435bd11df.png" width="150" alt="沃飞候选图">](https://renote.net/articles/9630/page/7) [RENOTE](https://renote.net/articles/9630/page/7) | 画中翼者低头屈腿，双臂有菱形鳞片，画右手搭在卧兽金鬃上。画左翼尖与一侧爪足入画，画右翼上缘被截。右侧卧兽有长耳和角，躯干及一条腿出框。 | 图中是兽形同伴，原站说明却提蓬莱濒危时段。仅待核翼者是不是沃飞，不绑定集号或六太时期。
 [R073 悧角](../characters/C073/) | [<img src="https://renote.net/files/blobs/proxy/eyJfcmFpbHMiOnsiZGF0YSI6MTYzMzk2LCJwdXIiOiJibG9iX2lkIn19--4a2c1c94cc62acb3ba93a002d031f0eb70be9f4e/CXT9hDGUoAE_NmR.jpg" width="150" alt="悧角候选图">](https://renote.net/articles/9630/page/7) [RENOTE](https://renote.net/articles/9630/page/7) | 灰兽向画右腾跃，头转向画左。额至鼻梁有白纹，四足均入画，远侧两足在腹下缩短。画左可分出三个浅色尾尖，尾根重叠。金发骑乘者双腿受遮，底部有外语字幕。 | 尾部重叠，骑乘者身份与场次待核。是否仅供比对悧角动态轮廓？不计标准侧身。
-[R074 鸣贤](../characters/C074/) | [<img src="https://renote.net/files/blobs/proxy/eyJfcmFpbHMiOnsiZGF0YSI6MTA3ODAxLCJwdXIiOiJibG9iX2lkIn19--94a535fbf16bc9e4f0db5039c42818fe34c61306/Meiken.PNG.png" width="150" alt="鸣贤候选图">](https://renote.net/articles/9630/page/7) [RENOTE](https://renote.net/articles/9630/page/7) | 前景近正面张口，棕发、浅色束带、蓝黑交领与浅青衣缘。发顶与肩以下裁切，脚不可见。 | 多人同框，能否确认前景人物为鸣贤？不据后排人物推断大学场次。
-[R075 蛛枕](../characters/C075/) | [<img src="https://renote.net/files/blobs/proxy/eyJfcmFpbHMiOnsiZGF0YSI6MTA3ODAyLCJwdXIiOiJibG9iX2lkIn19--501d3c595d6e4e26481829f994cd7d0501d3e52d/Chuchin.PNG.png" width="150" alt="蛛枕候选图">](https://renote.net/articles/9630/page/7) [RENOTE](https://renote.net/articles/9630/page/7) | 偏向画左低头，青灰额发、深色交领和棕色外衣。髻顶及胸以下裁切，脚不可见。 | 画面缺少乐俊同框，能否仅作蛛枕额发与交领参考？
+[R074 鸣贤](../characters/C074/) | [<img src="https://renote.net/files/blobs/proxy/eyJfcmFpbHMiOnsiZGF0YSI6MTA3ODAxLCJwdXIiOiJibG9iX2lkIn19--94a535fbf16bc9e4f0db5039c42818fe34c61306/Meiken.PNG.png" width="150" alt="鸣贤候选图">](https://renote.net/articles/9630/page/7) [RENOTE](https://renote.net/articles/9630/page/7) | 中央人物近正面张口，眉峰抬起。棕色额发两侧有折线形亮带，画左上露白色束带。深蓝交领有灰白窄边。画面下方浅青色宽边横过胸前，衣物归属待核。两侧另有旁人。发顶、胸下和鞋出画。 | 多人同框，中央人物身份待核。浅青宽边与深蓝交领之间未见明确接缝，需用相邻帧确认归属。
+[R075 蛛枕](../characters/C075/) | [<img src="https://renote.net/files/blobs/proxy/eyJfcmFpbHMiOnsiZGF0YSI6MTA3ODAyLCJwdXIiOiJibG9iX2lkIn19--501d3c595d6e4e26481829f994cd7d0501d3e52d/Chuchin.PNG.png" width="150" alt="蛛枕候选图">](https://renote.net/articles/9630/page/7) [RENOTE](https://renote.net/articles/9630/page/7) | 低头朝画左，眉心上提，唇闭合。青灰发向后束，长额发分垂两侧，画右耳后露浅色垂带。黑色高领在颈前收成尖角，外叠深色宽边和棕黄衣料。髻顶被截，胸下和鞋出画。 | 画面缺少乐俊同框，能否仅作蛛枕额发与交领参考？
 
 ## 七张待核外链
 
