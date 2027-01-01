@@ -130,7 +130,7 @@ seen = set()
 for key, ep, cid, view, phase, digest, part, x, y, rgb, feet, body, supplement in read('episode-images'):
     _, who, _, _, notes, source, image, status, date = external[key]
     prefix = key[:2]
-    assert prefix in ('EP', 'DA', 'UN', 'AT', 'HU', 'BC', 'FD', 'PV', 'AB')
+    assert prefix in ('EP', 'DA', 'UN', 'AT', 'HU', 'BC', 'FD', 'PV', 'AB', 'MY')
     # ABEMA lists several different thumbnails per episode.
     stem = f'{prefix}{int(ep):02}'
     if prefix == 'AB':
@@ -145,6 +145,9 @@ for key, ep, cid, view, phase, digest, part, x, y, rgb, feet, body, supplement i
         date=date, feet_visible=feet=='1', full_body=body=='1', preview_sample=sample))
     if prefix == 'EP' and key.split('-')[0] in {'EP15', 'EP19'}:
         previews[cid][-1].update(provider='Tubi', size=[408,583],
+            supplemental_view=(supplement == '1'))
+    elif prefix == 'MY':
+        previews[cid][-1].update(provider='MyVideo', size=[1000,628],
             supplemental_view=(supplement == '1'))
     elif prefix == 'DA':
         previews[cid][-1].update(provider='dアニメストア', size=[208,117],

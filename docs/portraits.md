@@ -1,5 +1,7 @@
 # 人物定装与造型参考
 
+[红栏旁的景麒](episode-images.md#红栏旁的景麒) · 第18集新增一张平台配图，另有[两项同框待核](design-review.md#红栏旁的两人)。未新增带时间码截图。
+
 [幼年泰麒交领与白汕子后发](character-assets.md#幼年泰麒交领与白汕子后发) · 第 18 集 04:04 原图补注两人，新增两个取色点。
 
 [初敕肩片与发尾](character-assets.md#初敕肩片与发尾) · 第 39 集 22:56 补注阳子与景麒，未新增截图。[佳花读音](stills.md#佳花)与[革牛署名异文](stills.md#革牛)分查。
@@ -685,7 +687,7 @@ BOOK2R-C003 · 鼠形在阳子左侧，鼻尖朝画左上方，圆耳、眼周�
 |---|---|
 |[![第 17 集](https://is1-ssl.mzstatic.com/image/thumb/Q3dpNC2kSZvbMBAdMrsQkw/340x261KF.TVALC02.webp?color=969085&style=l)](https://tv.apple.com/jp/episode/%E9%A2%A8%E3%81%AE%E6%B5%B7-%E8%BF%B7%E5%AE%AE%E3%81%AE%E5%B2%B8--%E4%B8%89%E7%AB%A0/umc.cmc.4anx44yz8pwp8nf2jbanzoq4o?showId=umc.cmc.2dietkwrdddpedk32ar757bd5)|[![第 18 集](https://is1-ssl.mzstatic.com/image/thumb/jninUW9UaKRoaRLxAgwcIA/340x261KF.TVALC02.webp?color=356B52&style=l)](https://tv.apple.com/jp/episode/%E9%A2%A8%E3%81%AE%E6%B5%B7-%E8%BF%B7%E5%AE%AE%E3%81%AE%E5%B2%B8--%E5%9B%9B%E7%AB%A0/umc.cmc.5khuhsnm2tvtc7fkvay8asqjp?showId=umc.cmc.2dietkwrdddpedk32ar757bd5)|
 
-[白汕子露齿、泰麒雪庭、清秀侧脸与阳子远甫同框](episode-images.md#雪庭与室内同框) · [阳子与景麒赴明郭](episode-images.md#赴明郭) · [蓬山衣领与腰带](episode-images.md#蓬山衣领与腰带) · [六太在蓬莱的幼年人形](episode-images.md#六太在蓬莱的幼年人形) · [元州额链与翻领](episode-images.md#元州额链与翻领) · [更夜与天犬的回述配图](episode-images.md#更夜与天犬的回述配图) · [虎啸与夕晖同框](episode-images.md#虎啸与夕晖同框) · [祥琼的鬓发与披巾](episode-images.md#祥琼的鬓发与披巾) · [风之万里两版插画查页](character-assets.md#风之万里两版插画查页) · [按阶段查找局部画面](episode-images.md#按阶段查找局部画面) · [教室内的鞋与发梢](episode-images.md#教室内的鞋与发梢) · [138 张独立分集配图，涉及 33 人、231 条人物标注（含 29 张补充视野的 47 条标注）](episode-images.md)。外链配图单列，不计作带时间码截图或三视图验收。
+[白汕子露齿、泰麒雪庭、清秀侧脸与阳子远甫同框](episode-images.md#雪庭与室内同框) · [阳子与景麒赴明郭](episode-images.md#赴明郭) · [蓬山衣领与腰带](episode-images.md#蓬山衣领与腰带) · [六太在蓬莱的幼年人形](episode-images.md#六太在蓬莱的幼年人形) · [元州额链与翻领](episode-images.md#元州额链与翻领) · [更夜与天犬的回述配图](episode-images.md#更夜与天犬的回述配图) · [虎啸与夕晖同框](episode-images.md#虎啸与夕晖同框) · [祥琼的鬓发与披巾](episode-images.md#祥琼的鬓发与披巾) · [风之万里两版插画查页](character-assets.md#风之万里两版插画查页) · [按阶段查找局部画面](episode-images.md#按阶段查找局部画面) · [教室内的鞋与发梢](episode-images.md#教室内的鞋与发梢) · [168 张分集配图、33 人、232 条人物标注（139 张主图，另有 29 张补充视野图含 47 条标注）](episode-images.md)。外链配图单列，不计作带时间码截图或三视图验收。
 
 **渡海与雁国同行**
 

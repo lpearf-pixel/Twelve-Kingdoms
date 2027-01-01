@@ -236,8 +236,25 @@
   ],
   "artbook_pages": "《风之海》白心下25页（展目54），与泰麒、李斋、飞燕同列，仅目录，《风之海》白心上69页（50），仅目录",
   "turnaround": "未核齐",
-  "missing": "同装全身正侧背核验",
+  "missing": "同装全身正侧背核验，R025 同框待核",
   "production_ready": false,
+  "review_candidates": [
+    {
+      "id": "R025",
+      "source": "https://www.myvideo.net.tw/details/0/329162",
+      "image": "https://img.myvideo.net.tw/images/MUS030/0001/6177/202105140949460508_2016.jpg",
+      "work": "MyVideo 第18集",
+      "notes": "画左斜正面，黑发环髻，浅衣蓝领，白披帛绕臂，腰前可见双圆饰。脚出画。",
+      "status": "未采纳，身份、时期与时间码待核",
+      "date": "2027-01-02",
+      "review_question": "双环髻近似蓉可，但未见 TV18-12 的双侧粉花，交领偏蓝。需排除其他女仙。",
+      "project_approved": false,
+      "evidence": "episode_preview",
+      "variant": null,
+      "episode": 18,
+      "time": null
+    }
+  ],
   "episode_images": [
     {
       "id": "AT20-C025",
