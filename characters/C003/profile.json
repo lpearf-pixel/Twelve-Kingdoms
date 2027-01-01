@@ -576,10 +576,10 @@
       "time": null,
       "source": "https://www.video.unext.jp/title/SID0002220",
       "image": "https://imgc.nxtv.jp/img/info/eps/00004/ED00004742.png?p=W700&q=L&f=webp",
-      "sha256": "5baabd1ac351c4d060e9df6785a31cae4e9bf04c5315931a6fda7b3902f1268f",
+      "sha256": "b74b6102772b5256f769caba35e262132b3768f19c93b4839f8ec808f9273a43",
       "view": "右向仰头",
       "variant": "rat",
-      "notes": "右向仰头。左侧鼠形，口衔草叶，圆耳与背负绳结可辨，下身及脚出画。Hulu 同构图补注：草叶从嘴边弯向画面下方，颈后绳索交叉压在土黄布面上。",
+      "notes": "右向仰头。左侧鼠形，口衔草叶，圆耳与背负绳结可辨，下身及脚出画。Hulu 同构图补注：草叶从嘴边弯向画面下方，颈后绳索交叉压在土黄布面上。 U-NEXT 700×393 补注。画左耳内有回折的深色轮廓线。背绳在耳下扭成粗股，靠画左一端下垂打结。",
       "status": "已验图，时间码待核",
       "date": "2026-12-20",
       "feet_visible": false,
@@ -587,15 +587,15 @@
       "preview_sample": {
         "part": "耳内",
         "xy": [
-          337,
-          453
+          197,
+          261
         ],
-        "hex": "#816F6C"
+        "hex": "#82716D"
       },
       "provider": "U-NEXT",
       "size": [
-        1200,
-        675
+        700,
+        393
       ],
       "supplemental_view": false
     },

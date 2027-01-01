@@ -1,5 +1,13 @@
 # 造型确认记录
 
+## 巧国篇人群待核
+
+PV05-G · [Prime Video 第 5 集](https://www.primevideo.com/detail/0MA4SZJMYA9Y9HUXZ04KL9W7XU?tr=im)
+
+![第 5 集人群](https://m.media-amazon.com/images/S/pv-target-images/9e8dd87aa7b52c9eb78baa24b496f19134e7114a411cb3347ec3d0f2301c2933._BR-6_AC_SX720_FMjpg_.jpg)
+
+画左前排人物近正面，灰紫布包头，灰绿披巾绕肩，腰脚出画。头发和耳侧均被遮住，无法用发饰区分身份。是否能从相邻镜头确认此人？不凭同集配音归给卖糖玉叶或微真。时间码、身份与时期均待核，暂不归档或采色。
+
 ## 画集封绘左侧两人
 
 [新潮社出处](https://www.shinchosha.co.jp/12kokuki/log/158.html) · [同一张封绘](https://www.shinchosha.co.jp/12kokuki/img/log/20230205.jpg) · [展目及六人对照](portraits.md#动画设定画集封绘分人对照)。两项独立待核，不采色，不作时期依据。

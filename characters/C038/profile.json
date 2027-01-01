@@ -372,10 +372,10 @@
       "time": null,
       "source": "https://www.video.unext.jp/title/SID0002220",
       "image": "https://imgc.nxtv.jp/img/info/eps/00004/ED00004745.png?p=W700&q=L&f=webp",
-      "sha256": "11f231470450dce68109723780abacf70abf97d047267ba79016536bca840b92",
+      "sha256": "772c446b4dd9b4b8bf8b0d0d63da99198711cb62da0b6ec48e47993a0dc53857",
       "view": "左向斜面",
       "variant": "collar09",
-      "notes": "左向斜面。右侧短黑发，眉头收紧，回首露红褐高领和肩带。左缘另有人物，腰脚出画。 2026-12-30 Bandai Channel 同构图补注（见分集彩色参考）：画右发尾在耳下分成尖束，后颈露出一小段皮肤。高领外沿压在肩部衣褶上方，黄褐肩带从画右下缘弯向肩后。胸下出画。",
+      "notes": "左向斜面。右侧短黑发，眉头收紧，回首露红褐高领和肩带。左缘另有人物，腰脚出画。 2026-12-30 Bandai Channel 同构图补注（见分集彩色参考）：画右发尾在耳下分成尖束，后颈露出一小段皮肤。高领外沿压在肩部衣褶上方，黄褐肩带从画右下缘弯向肩后。胸下出画。 U-NEXT 700×393 补注。高领画右侧有一块三角形暗面，下边缘与肩带间隔着一条深色衣褶。",
       "status": "已验图，时间码待核",
       "date": "2026-12-20",
       "feet_visible": false,
@@ -383,15 +383,15 @@
       "preview_sample": {
         "part": "衣领",
         "xy": [
-          735,
-          600
+          439,
+          337
         ],
-        "hex": "#5B413A"
+        "hex": "#57433A"
       },
       "provider": "U-NEXT",
       "size": [
-        1200,
-        675
+        700,
+        393
       ],
       "supplemental_view": false
     },

@@ -106,7 +106,7 @@ dアニメストア 第 31 集 · DA31-C003　斜正面，足部未完整显示�
 
 [![U-NEXT 第 6 集 · UN06-C003](https://imgc.nxtv.jp/img/info/eps/00004/ED00004742.png?p=W700&q=L&f=webp)](https://www.video.unext.jp/title/SID0002220)
 
-U-NEXT 第 6 集 · UN06-C003　右向仰头。左侧鼠形，口衔草叶，圆耳与背负绳结可辨，下身及脚出画。Hulu 同构图补注：草叶从嘴边弯向画面下方，颈后绳索交叉压在土黄布面上。 配图取色 耳内 `#816F6C` [337, 453]
+U-NEXT 第 6 集 · UN06-C003　右向仰头。左侧鼠形，口衔草叶，圆耳与背负绳结可辨，下身及脚出画。Hulu 同构图补注：草叶从嘴边弯向画面下方，颈后绳索交叉压在土黄布面上。 U-NEXT 700×393 补注。画左耳内有回折的深色轮廓线。背绳在耳下扭成粗股，靠画左一端下垂打结。 配图取色 耳内 `#82716D` [197, 261]
 
 [![Apple TV 日本 第 6 集 · AT06-C003](https://is1-ssl.mzstatic.com/image/thumb/ORj_GmMSAFdeRwyCcSkivA/340x261KF.TVALC02.webp?color=574B43&style=l)](https://tv.apple.com/jp/episode/%E6%9C%88%E3%81%AE%E5%BD%B1-%E5%BD%B1%E3%81%AE%E6%B5%B7--%E5%85%AD%E7%AB%A0/umc.cmc.4f1yx28ogydxmrh8kqf74ew1x?showId=umc.cmc.2dietkwrdddpedk32ar757bd5)
 
