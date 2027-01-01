@@ -1,5 +1,20 @@
 # 人物定装与造型参考
 
+## 动画设定画集封绘分人对照
+
+[新潮社 2024 年 2 月 8 日公开页](https://www.shinchosha.co.jp/12kokuki/log/158.html) · [查看完整封绘](https://www.shinchosha.co.jp/12kokuki/img/log/20230205.jpg) · [大阪展目 15](https://yamadakawaraban.ninja-web.net/TVanimationTwelveKingdomsIllustrationList_osaka20240502.pdf) · [姬路展目 188](https://yamadakawaraban.ninja-web.net/event2025_12himeji_Extra1_TVanimation_TwelveKingdoms_Illustration.pdf)
+
+同一幅画，展目列作附海报正面。六人按 `agcover` 查询。[另两处站位待核](design-review.md#画集封绘左侧两人)，不计入六人。与第 121 页包装及持剑原案分开。出版社图上有浅色图形覆盖，取色仅代表这张 960×686 图的局部，左上角为原点，取 5×5 像素各通道中位数。源文件 SHA-256 为 `b6f5ed541551d4df5464997ee7987a9c8599d4a165744e7b8093a146ab3bfadd`。
+
+|人物|姿态与遮挡|出版色|
+|---|---|---|
+|[AGC1-C001 · 中岛阳子](../characters/C001/)|中央近正面，画左红色卷发与黑底金纹衣，画右棕发、灰色校服和紫结。剑柄跨过两种装束的交界。脚出画。两半不能拼成一套衣服。|红发 (371，267) #B43B25、校服袖 (575，477) #95969A|
+|[AGC1-C002 · 景麒](../characters/C002/)|阳子画左肩上方，左向侧脸，金色长发披向肩后，深灰衣肩露出一角。躯干下部被遮，未见脚。|长发 (356，160) #F8E3C8|
+|[AGC1-C021 · 泰麒](../characters/C021/)|画左后排黑色长发，近正面略向画左，白色高领外叠深灰宽衣。下身与前景衣袖重叠，无法单独确认鞋履。不据此判定回戴时期。|外衣 (270，273) #828280|
+|[AGC1-C031 · 六太](../characters/C031/)|画左中段金发，歪头前倾，浅色宽袖下露手，身前有灰色衣褶。相邻人物与前景纹样遮挡下身，未见完整双足。|金发 (170，287) #C59C5E|
+|[AGC1-C038 · 杉本优香](../characters/C038/)|右侧短发回头，手握蓝色书包的浅色肩带，深色水手服、百褶裙和白袜入画，鞋出画。脸部受浅色图形遮盖。|裙褶 (690，504) #7F8287|
+|[AGC1-C039 · 浅野郁也](../characters/C039/)|最右侧低头朝画右，短发，灰色外套内露浅色连帽，腰侧可见手和袖扣。裤腿下段及鞋出画。|外套 (767，364) #8C8784|
+
 ## 阳子持剑原案与行旅装对照
 
 [<img src="https://ebook.shinchosha.co.jp/images/nami/2024/04/01/335934.jpg" width="355" alt="中岛阳子持剑全身及头部设定，山田章博绘">](https://www.shinchosha.co.jp/book/335934/)

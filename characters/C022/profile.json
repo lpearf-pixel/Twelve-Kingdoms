@@ -11,7 +11,7 @@
   ],
   "group": "戴国与蓬山",
   "role": "戴国升山者，后为泰王",
-  "focus": "升山服、军装和王服，第19集查低束与披肩叠褶，第19集查方片红边与灰绿袖褶，小说〈冬荣〉另查灰白发、红玉色眼睛，全集外封查宽袖与前幅，封绘查蓝袍金纹领，白银之墟人物栏 P22，P07 / P17 查人物栏近景，DVD022 分查出版局部，白心《黄昏之岸》下卷 WH142-C022 仅头部，出版封绘 SC03-C022 查披肩与护臂",
+  "focus": "升山服、军装和王服，第19集查低束与披肩叠褶，第19集查方片红边与灰绿袖褶，小说〈冬荣〉另查灰白发、红玉色眼睛，全集外封查宽袖与前幅，封绘查蓝袍金纹领，白银之墟人物栏 P22，P07 / P17 查人物栏近景，DVD022 分查出版局部，白心《黄昏之岸》下卷 WH142-C022 仅头部，出版封绘 SC03-C022 查披肩与护臂，R022C 封绘站位待核",
   "variants": [
     {
       "id": "sea_catalog",
@@ -483,6 +483,23 @@
   "turnaround": "未核齐",
   "missing": "同装全身正侧背核验",
   "production_ready": false,
+  "review_candidates": [
+    {
+      "id": "R022C",
+      "source": "https://www.shinchosha.co.jp/12kokuki/log/158.html",
+      "image": "https://www.shinchosha.co.jp/12kokuki/img/log/20230205.jpg",
+      "work": "「十二国記」アニメ設定画集 · 封绘",
+      "notes": "大阪展目15、姬路展目188均列名。左侧两人位置待核，不取色。",
+      "status": "未采纳，位置待核",
+      "date": "2027-01-01",
+      "review_question": "画左上银发、红围巾与甲片的站立者是否为骁宗？展目未标站位，另一名坐者头发也偏浅。",
+      "project_approved": false,
+      "evidence": "publisher_cover",
+      "variant": null,
+      "episode": null,
+      "time": null
+    }
+  ],
   "episode_images": [
     {
       "id": "DA19-C022",

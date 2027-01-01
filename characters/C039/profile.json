@@ -5,7 +5,7 @@
   "aliases": [],
   "group": "蓬莱",
   "role": "阳子的同学",
-  "focus": "校服和旅装，第28集查额带折面与围巾弧褶，第36集查室内额带与交领，第3集查领带",
+  "focus": "校服和旅装，第28集查额带折面与围巾弧褶，第36集查室内额带与交领，第3集查领带，AGC1 单查画集封绘",
   "variants": [
     {
       "id": "box1_outer",
@@ -49,6 +49,12 @@
       "id": "dvd007",
       "title": "出版 · DVD 月之影 影之海 2",
       "note": "仅封绘，出版色。左侧棕发，侧脸朝左，灰褐外套、白领与紫色领带可见。下身被前景遮住。",
+      "frame_ids": []
+    },
+    {
+      "id": "agcover",
+      "title": "出版 · 动画设定画集封绘",
+      "note": "仅查封绘，不能推定正片场次或时期。",
       "frame_ids": []
     }
   ],
@@ -137,6 +143,17 @@
       "status": "已看平台宣传图，非分集画面",
       "date": "2026-12-26",
       "variant": "promo_da"
+    },
+    {
+      "id": "AGC1-C039",
+      "work": "「十二国記」アニメ設定画集 · 封绘",
+      "type": "彩色封绘",
+      "notes": "最右侧低头朝画右，短发，灰色外套内露浅色连帽，腰侧可见手和袖扣。裤腿下段及鞋出画。 960×686 出版色，5×5 中位数。外套 (767，364) #8C8784。",
+      "source": "https://www.shinchosha.co.jp/12kokuki/log/158.html",
+      "image": "https://www.shinchosha.co.jp/12kokuki/img/log/20230205.jpg",
+      "status": "新潮社公开封绘，仅限出版参考",
+      "date": "2027-01-01",
+      "variant": "agcover"
     }
   ],
   "relations": [
@@ -172,7 +189,7 @@
     37,
     38
   ],
-  "artbook_pages": "48、49，DVD 封绘 7，总集篇封绘23（仅列名，位置未核）",
+  "artbook_pages": "48、49，DVD 封绘 7，总集篇封绘23（仅列名，位置未核），动画设定画集封绘 AGC1-C039（出版色）",
   "turnaround": "未核齐",
   "missing": "同装全身正侧背核验",
   "production_ready": false,

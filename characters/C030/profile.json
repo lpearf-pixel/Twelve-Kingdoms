@@ -17,7 +17,7 @@
   ],
   "group": "雁国",
   "role": "延王，小松尚隆",
-  "focus": "雁国往事追含鞋侧身与正背全身，第10集宽翻领和蓬莱时期分查，第41集同行装另查，第11集蓬莱甲片与扣带，第41集斜背查绳环与翻领，第10集查内侧圆饰，全集外封查竹纹肩背，封绘查橙袍侧身、青袍束带，P09 查出版局部，DVD022 分查出版局部，DVD009 查宽袍襟边，DVD020 查腰带与鞋底，出版封绘 WH061-C030 查坐姿双靴",
+  "focus": "雁国往事追含鞋侧身与正背全身，第10集宽翻领和蓬莱时期分查，第41集同行装另查，第11集蓬莱甲片与扣带，第41集斜背查绳环与翻领，第10集查内侧圆饰，全集外封查竹纹肩背，封绘查橙袍侧身、青袍束带，P09 查出版局部，DVD022 分查出版局部，DVD009 查宽袍襟边，DVD020 查腰带与鞋底，出版封绘 WH061-C030 查坐姿双靴，R030C 封绘站位待核",
   "variants": [
     {
       "id": "dvd022",
@@ -610,6 +610,23 @@
   "turnaround": "未核齐",
   "missing": "同装全身正侧背核验",
   "production_ready": false,
+  "review_candidates": [
+    {
+      "id": "R030C",
+      "source": "https://www.shinchosha.co.jp/12kokuki/log/158.html",
+      "image": "https://www.shinchosha.co.jp/12kokuki/img/log/20230205.jpg",
+      "work": "「十二国記」アニメ設定画集 · 封绘",
+      "notes": "大阪展目15、姬路展目188均列名。左侧两人位置待核，不取色。",
+      "status": "未采纳，位置待核",
+      "date": "2027-01-01",
+      "review_question": "左下绿衣、双腿分开的坐者是否为尚隆？头发受浅色图形遮盖，无法仅凭两份名单确定位置。",
+      "project_approved": false,
+      "evidence": "publisher_cover",
+      "variant": null,
+      "episode": null,
+      "time": null
+    }
+  ],
   "episode_images": [
     {
       "id": "EP12-C030",
