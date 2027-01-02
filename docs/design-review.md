@@ -1,5 +1,14 @@
 # 造型确认记录
 
+## 街巷与人群中的两组同行图
+
+两张第三方外链均待核。两图都看不到鞋足，不计入正片截图、平视侧背全身或取色。
+
+|来源与缩略图|候选人及可见范围|待核依据|
+|---|---|---|
+|[<img src="https://k.sinaimg.cn/n/sinacn12/191/w600h391/20180411/a87b-fyzeyqa4330947.jpg/w700d1q75cms.jpg?by=cms_fixed_width" width="300" alt="新浪图文 · 街巷仰视">](https://k.sina.com.cn/article_6440087870_17fdbf13e0010060lj.html)<br>[新浪图文 · 街巷仰视](https://k.sina.com.cn/article_6440087870_17fdbf13e0010060lj.html)|[R001K · 中岛阳子](../characters/C001/#待核图片)　画右近正面，红发高束，视线朝画左下方。细带从画左肩斜过灰紫上衣，两袖有灰色翻边，腰前浅色结下垂两片。腿脚出画。<br><br>[R003F · 乐俊](../characters/C003/#待核图片)　画左鼠形仰头，黄巾在颌下打结，褐色斜带经过胸前，靠画右前肢处另露布结。后足与尾出画。|R001K　与 Y0602 对照肩后包布和腰结。转载图缺集号与时间码，需核行旅时期及原始画幅。<br><br>R003F　R0601 的斜带被前臂挡住，需查相邻镜头确认第二处布结连到哪里，不能据此补画背负物。|
+|[<img src="https://i.pinimg.com/originals/3f/16/f1/3f16f1e8a328f97ad5b4b59554313b1c.jpg" width="300" alt="Pinterest · 人群前站立">](https://www.pinterest.com/pin/rakushun-and-youko-the-twelve-kingdoms--330944272591289243/)<br>[Pinterest · 人群前站立](https://www.pinterest.com/pin/rakushun-and-youko-the-twelve-kingdoms--330944272591289243/)|[R001L · 中岛阳子](../characters/C001/#待核图片)　偏右近正面，低眉，肩后长条包裹两端可见，画右手握在下端旁。浅灰腰片有纵褶，裤腿下段和鞋出画。<br><br>[R003G · 乐俊](../characters/C003/#待核图片)　画面中间偏左，鼠形正面低头，耳廓向两侧展开，黄巾两端分开，褐带在浅色胸毛前斜垂。足尾出画。|R001L　需核原片集号及携剑方式。与 R001K 背景和手势不同，不能仅凭腰结认定为连续镜头。<br><br>R003G　与 R003F 比较颈巾结下的斜带。转载页缺片源定位，需核是否同一时期及下缘裁切范围。|
+
 ## 红头巾男子与座前近景等四图
 
 四张平台配图均未采纳，不计入分集配图、截图或色卡。Lemino 仅核到图片直链，未核到对应分集页。下列集号只用于查找前后镜头。
