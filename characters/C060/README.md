@@ -14,6 +14,8 @@
 
 ## 当时所知与行动
 
+**TV 第43集 · 女官身份待核** · [TV 第43集 · 非官方英文字幕转录，待核原声与说话人](https://www.subtitlecat.com/subs/1716/The%20Twelve%20Kingdoms%20-%2043.html)　先听到太保昏睡七日的说法，再查交物劝逃、说明底层出口和提及骊媚牺牲的对白。转录没有逐句署名，不把全部台词归给铭心，也不前推六太获知骊媚遭遇的时间。
+
 **TV 第44集 · 地下道** · [d 动画商城 · 第44集简介](https://animestore.docomo.ne.jp/animestore/ci_pc?partId=11296044&workId=11296)　六太获女官帮助脱身，随后在地下道迷路，元州大仆等人前来寻找。简介未点名女官，不能将后续搜寻段计为铭心出镜。
 
 **TV 分集简介** · [TV 第43集 · d动画商城剧情简介](https://animestore.docomo.ne.jp/animestore/ci_pc?workId=11296&partId=11296043)　六太被扣留时，照料他的女官建议走地下通道。优先查建议逃走的对话，不能将同囚的骊媚认作铭心。

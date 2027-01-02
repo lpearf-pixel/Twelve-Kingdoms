@@ -324,8 +324,25 @@
   ],
   "artbook_pages": "幼年91a全身及背面、91b表情4态，犬狼神君68全身、背面及皮甲、69表情6态，DVD 封绘19（束发单鞋，年龄待核）。《东之海神》新潮81页与六太同列、白心79页与天犬ろくた同列（仅展目），实拍 91页幼年、68–69页犬狼真君，画集另查19页前摆与鞋",
   "turnaround": "未核齐",
-  "missing": "犬狼真君已有兜帽正侧局部，HU16 补腰带结，EP19 补额前帽缘与围布层次，HU45 另见青年侧脸和白翻领，缺露足站姿与背面，第42集同装下身与鞋履待核",
+  "missing": "犬狼真君已有兜帽正侧局部，HU16 补腰带结，EP19 补额前帽缘与围布层次，HU45 另见青年侧脸和白翻领，缺露足站姿与背面，第42集同装下身与鞋履待核，R035A 待核",
   "production_ready": false,
+  "review_candidates": [
+    {
+      "id": "R035A",
+      "source": "https://matome.eternalcollegest.com/post-2141147453085903401",
+      "image": "https://2.bp.blogspot.com/-s5857xin0P0/UxTWWtaFfuI/AAAAAAAACIk/k79RjRNc4Bc/s1600/at.png",
+      "work": "雁国年表转载图",
+      "notes": "画右立姿，近正面向左看，深发高束，白立领外有蓝灰圆领，浅蓝衣肩分层，袖口加宽，黑腰带，双手垂下。下摆和鞋出画。",
+      "status": "未采纳，身份或时期及时间码待核",
+      "date": "2027-01-02",
+      "review_question": "需与第42集青年更夜的领口及束发对照，核是否为斡由身旁的更夜。不能据站位认作接令场面或归入犬狼真君时期。",
+      "project_approved": false,
+      "evidence": "third_party",
+      "variant": null,
+      "episode": null,
+      "time": null
+    }
+  ],
   "episode_images": [
     {
       "id": "DA41-C035",
@@ -647,6 +664,12 @@
     }
   ],
   "knowledge_notes": [
+    {
+      "source": "TV 第43集 · 非官方英文字幕转录，待核原声与说话人",
+      "url": "https://www.subtitlecat.com/subs/1716/The%20Twelve%20Kingdoms%20-%2043.html",
+      "kind": "TV 第43集 · 被点名",
+      "notes": "听到点名后，同段有人复问水淹新易的计划并答应调派州师精兵。未核说话口型，不能据此认定更夜亲自到场破堤。"
+    },
     {
       "source": "十二国記史書編纂室 · 更夜（二手索引）",
       "url": "https://hensan.sakura.ne.jp/db/database/12kokuki/data/jinbutsu/kohya.htm",

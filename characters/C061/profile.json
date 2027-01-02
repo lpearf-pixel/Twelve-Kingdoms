@@ -7,7 +7,7 @@
   ],
   "group": "雁国",
   "role": "元州侯，斡由之父",
-  "focus": "尚隆即位前回述中的冠服",
+  "focus": "尚隆即位前回述中的冠服，另查第43集地牢两次问名与替身疑点",
   "variants": [],
   "frames": [],
   "colors": [],
@@ -44,6 +44,12 @@
   "missing": "首张可辨认正片图",
   "production_ready": false,
   "knowledge_notes": [
+    {
+      "source": "TV 第43集 · 非官方英文字幕转录，待核原声与说话人",
+      "url": "https://www.subtitlecat.com/subs/1716/The%20Twelve%20Kingdoms%20-%2043.html",
+      "kind": "TV 第43集 · 地牢身份待核",
+      "notes": "先在提到栅栏与锁的术法后询问元州侯身份，后来迷路又听到有人要求认出自己的声音。第二段有人自述多年被囚并指向斡由，之后另有替身猜测。两处问名分查，不凭字幕给囚者定名。"
+    },
     {
       "source": "第 43 集配音表",
       "url": "https://www.mau2.com/anime/juunikokuki/ep/43",

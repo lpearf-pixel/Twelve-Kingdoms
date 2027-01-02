@@ -150,7 +150,7 @@
   ],
   "artbook_pages": "92a 全身、背面，92b 表情6态（姬路313、298，仅目录），东之海神，白心121、295页，新潮317页（68、71、72），仅展目。DVD 封绘 20（坐姿单鞋）",
   "turnaround": "未核齐",
-  "missing": "首张可辨认正片图，R036 仅待核",
+  "missing": "首张可辨认正片图，R036 仅待核，R036A 待核",
   "production_ready": false,
   "review_candidates": [
     {
@@ -162,6 +162,21 @@
       "status": "未采纳，集号、时间码与时期待核",
       "date": "2027-01-01",
       "review_question": "原站未标场次。肩片以下的袖、前幅和下摆均不可见，无法确认与 AC14524 同装。人物及场次待核。",
+      "project_approved": false,
+      "evidence": "third_party",
+      "variant": null,
+      "episode": null,
+      "time": null
+    },
+    {
+      "id": "R036A",
+      "source": "https://matome.eternalcollegest.com/post-2141147453085903401",
+      "image": "https://2.bp.blogspot.com/-s5857xin0P0/UxTWWtaFfuI/AAAAAAAACIk/k79RjRNc4Bc/s1600/at.png",
+      "work": "雁国年表转载图",
+      "notes": "画左坐姿，身体朝前，头转画右，蹙眉微张口。黑帽下沿金褐，肩片赭黄镶红边，宽袖赤褐，深紫腰封下有双圆钉。前臂、下摆与鞋不全。",
+      "status": "未采纳，身份或时期及时间码待核",
+      "date": "2027-01-02",
+      "review_question": "肩片可与 AC14524 对照。年表未标集数，需核第41至44集座上人物的称呼及官服时期。",
       "project_approved": false,
       "evidence": "third_party",
       "variant": null,
@@ -193,6 +208,12 @@
     }
   ],
   "knowledge_notes": [
+    {
+      "source": "TV 第43集 · 非官方英文字幕转录，待核原声与说话人",
+      "url": "https://www.subtitlecat.com/subs/1716/The%20Twelve%20Kingdoms%20-%2043.html",
+      "kind": "TV 第43集 · 破堤命令待核",
+      "notes": "英文转录中有人叫更夜，交代雨起时破坏上游对岸堤防，随后再索二十人。说话人未署名，斡由是否为发令者待核原声及反打。不能由第44集结果倒推。"
+    },
     {
       "source": "TV 第42集 · Hulu 日本分集简介",
       "url": "https://www.hulu.jp/watch/60740248",
