@@ -1,5 +1,7 @@
 # 十二国记｜原著与动画补完研究
 
+[雨夜发色与梨耀双簪及恭国宫装近景](docs/character-assets.md#雨夜发色与梨耀双簪及恭国宫装近景) · 3 张存图补注 5 条，新增 8 个镜头取色点。第 28 集 17:49 仅见珠晶颈圈与供麒侧脸等局部。
+
 [阳子与乐俊同行图待核](docs/design-review.md#街巷与人群中的两组同行图) · 2 张外链，按人列出 4 条候选。未计入已核画面。
 
 [阳子第 45 集暮色近景](docs/episode-images.md#阳子暮色中的包布剑柄) · AB45c-C001 可查剑柄缠绳与立领。胸下出画，不计行旅全身。
@@ -408,7 +410,7 @@
 
 [景麒](characters/C002/) · [乐俊](characters/C003/) · [铃](characters/C004/) · [祥琼](characters/C005/) · [泰麒](characters/C021/) · [骁宗](characters/C022/) · [李斋](characters/C023/) · [尚隆](characters/C030/) · [六太](characters/C031/)
 
-[姓名查询](characters/index.json) · [关系表](characters/relations.json) · [单人数据示例](characters/C001/profile.json)。个人页包含同框补注和新增取色，[66 张正片截图、108 条人物标注](docs/stills.md)与[496 个实测取色点](docs/character-assets.md)分开计数。
+[姓名查询](characters/index.json) · [关系表](characters/relations.json) · [单人数据示例](characters/C001/profile.json)。个人页包含同框补注和新增取色，[66 张正片截图、108 条人物标注](docs/stills.md)与[504 个实测取色点](docs/character-assets.md)分开计数。
 
 |[渡边老师](characters/C053/) · 01 集 10:36|[天犬](characters/C052/)与更夜 · 41 集 09:16|
 |---|---|

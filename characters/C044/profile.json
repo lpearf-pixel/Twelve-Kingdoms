@@ -7,7 +7,7 @@
   ],
   "group": "其他国家与使令",
   "role": "翠微君",
-  "focus": "发饰和常服，第24集查三根耳坠与指环，第24集颈圈、长链与臂环",
+  "focus": "发饰和常服，第24集查三根耳坠与指环，第24集颈圈、长链与臂环，分查低头上簪",
   "variants": [
     {
       "id": "court27",
@@ -44,7 +44,7 @@
       "time": "08:51",
       "source": "https://tubitv.com/tv-shows/556891/s01-e27-a-great-distance-in-the-wind-the-sky-at-dawn-pt-5",
       "view": "低眉俯视",
-      "notes": "细眉与眼尾上挑，低头时耳饰靠近颈侧",
+      "notes": "细眉与眼尾上挑，低头时耳饰靠近颈侧。画左耳垂下依次可见圆珠、长空环与并排垂条。两支长簪在画左的圆端均有小暗点，下簪倾角较大。髻顶和肩下出画。",
       "variant": "court27",
       "path": "assets/stills/ep27/08-51.jpg",
       "url": "https://raw.githubusercontent.com/lpearf-pixel/Twelve-Kingdoms/main/assets/stills/ep27/08-51.jpg",
@@ -96,6 +96,24 @@
         323
       ],
       "frame": "M27-03"
+    },
+    {
+      "part": "低头上簪",
+      "hex": "#D7D375",
+      "xy": [
+        130,
+        150
+      ],
+      "frame": "M27-04"
+    },
+    {
+      "part": "低头下簪",
+      "hex": "#D9D479",
+      "xy": [
+        139,
+        188
+      ],
+      "frame": "M27-04"
     }
   ],
   "publications": [],
