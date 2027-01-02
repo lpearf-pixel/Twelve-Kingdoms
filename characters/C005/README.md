@@ -70,9 +70,9 @@
 
 - [祥琼](../C005/) → [中岛阳子](../C001/)　视对方为自己失去地位的对照 · 失位后，单向看法　[风之万里 黎明之空](https://www.shinchosha.co.jp/12kokuki/series/5.html)
 
-- [仲鞑](../C042/) → [祥琼](../C005/)　父亲（具名待核） · 芳国王宫，祥琼失去仙籍前　[待逐章复核 · 项目工作表](https://raw.githubusercontent.com/lpearf-pixel/Twelve-Kingdoms/main/data/characters.csv)
+- [仲鞑](../C042/) → [祥琼](../C005/)　父亲 · 芳国政变前。开篇叙述明确双亲及女儿姓名　[《风之万里》上卷开篇 · 学习网日文转录「十二国記301」，版次待核](https://xyz.tingroom.com/wap/index.php?itemid=61183&moduleid=21)
 
-- [佳花](../C058/) → [祥琼](../C005/)　母亲（待核原文） · 芳国王宫，未核知情范围　[二手人物资料，待核原文](https://renote.net/articles/9630/page/10)
+- [佳花](../C058/) → [祥琼](../C005/)　母亲 · 后宫听见喊声时抱住祥琼，随后兵士将两人分开　[《风之万里》上卷开篇 · 学习网日文转录「十二国記301」，版次待核](https://xyz.tingroom.com/wap/index.php?itemid=61183&moduleid=21)
 
 - [月溪](../C041/) → [祥琼](../C005/)　安排其前往恭国 · TV 第27集，芳国政变后　[TV 第27集 · Hulu 日本分集简介](https://www.hulu.jp/watch/60740271)
 
@@ -91,6 +91,8 @@
 - [凯之](../C090/) → [祥琼](../C005/)　向她打招呼（转录署名） · TV 第34集，待核原声。桓魋仅称来人是同伴，不能推定祥琼此时知道其姓名或职务。　[TV 第34集 · 非官方台词整理，待对原片](https://blindsummerfish.bufsiz.jp/12kokki34.html)
 
 ## 当时所知与行动
+
+**小说转录 · 芳国政变** · [《风之万里》上卷开篇 · 学习网日文转录「十二国記301」，版次待核](https://xyz.tingroom.com/wap/index.php?itemid=61183&moduleid=21)　开篇称祥琼十三岁。她先担心父亲遇害，听到峰麟报告王气断绝后才见来人带来的首级。此处不外推到里家时的表观年龄。
 
 **TV 分集简介** · [TV 第26集 · Hulu 日本分集简介](https://www.hulu.jp/watch/60740254?sc=1)　第26集里人已知她的身份，州师制止私刑。不能据此将知情时点提前到她刚到里家时。
 

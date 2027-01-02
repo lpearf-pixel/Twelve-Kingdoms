@@ -400,22 +400,22 @@
     "object": "C005",
     "subject_name": "仲鞑",
     "object_name": "祥琼",
-    "relation": "父亲（具名待核）",
-    "period": "芳国王宫，祥琼失去仙籍前",
-    "source": "待逐章复核 · 项目工作表",
-    "url": "https://raw.githubusercontent.com/lpearf-pixel/Twelve-Kingdoms/main/data/characters.csv",
-    "evidence": "provisional"
+    "relation": "父亲",
+    "period": "芳国政变前。开篇叙述明确双亲及女儿姓名",
+    "source": "《风之万里》上卷开篇 · 学习网日文转录「十二国記301」，版次待核",
+    "url": "https://xyz.tingroom.com/wap/index.php?itemid=61183&moduleid=21",
+    "evidence": "novel_excerpt_secondary"
   },
   {
     "subject": "C043",
     "object": "C042",
     "subject_name": "峰麟",
     "object_name": "仲鞑",
-    "relation": "麒麟与王",
-    "period": "芳国",
-    "source": "待逐章复核 · 项目工作表",
-    "url": "https://raw.githubusercontent.com/lpearf-pixel/Twelve-Kingdoms/main/data/characters.csv",
-    "evidence": "provisional"
+    "relation": "选定为峯王",
+    "period": "先王死后，仲鞑由夏官受选。与后宫内王气断绝分属两个时点",
+    "source": "《风之万里》上卷开篇 · 学习网日文转录「十二国記301」，版次待核",
+    "url": "https://xyz.tingroom.com/wap/index.php?itemid=61183&moduleid=21",
+    "evidence": "novel_excerpt_secondary"
   },
   {
     "subject": "C046",
@@ -521,22 +521,22 @@
     "object": "C005",
     "subject_name": "佳花",
     "object_name": "祥琼",
-    "relation": "母亲（待核原文）",
-    "period": "芳国王宫，未核知情范围",
-    "source": "二手人物资料，待核原文",
-    "url": "https://renote.net/articles/9630/page/10",
-    "evidence": "provisional"
+    "relation": "母亲",
+    "period": "后宫听见喊声时抱住祥琼，随后兵士将两人分开",
+    "source": "《风之万里》上卷开篇 · 学习网日文转录「十二国記301」，版次待核",
+    "url": "https://xyz.tingroom.com/wap/index.php?itemid=61183&moduleid=21",
+    "evidence": "novel_excerpt_secondary"
   },
   {
     "subject": "C058",
     "object": "C042",
     "subject_name": "佳花",
     "object_name": "仲鞑",
-    "relation": "妻子（待核原文）",
-    "period": "芳国在位期",
-    "source": "二手人物资料，待核原文",
-    "url": "https://renote.net/articles/9630/page/10",
-    "evidence": "provisional"
+    "relation": "王后",
+    "period": "仲鞑在位期。开篇直接列名，未据此推定她知悉全部政务",
+    "source": "《风之万里》上卷开篇 · 学习网日文转录「十二国記301」，版次待核",
+    "url": "https://xyz.tingroom.com/wap/index.php?itemid=61183&moduleid=21",
+    "evidence": "novel_excerpt_secondary"
   },
   {
     "subject": "C038",

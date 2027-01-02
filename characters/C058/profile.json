@@ -6,8 +6,8 @@
     "かか"
   ],
   "group": "其他国家与使令",
-  "role": "芳国王室人物，亲属关系待核原文",
-  "focus": "芳国王宫，分查耳珠、翻领与头侧垂带，按かか回查称呼，不据此认人",
+  "role": "芳国王后、祥琼之母（小说转录，版次待核）",
+  "focus": "芳国王宫，分查耳珠、翻领与头侧垂带，按かか回查称呼，不据此认人，第23集查呼母与呼唤祥琼的反打",
   "variants": [],
   "frames": [],
   "colors": [],
@@ -18,22 +18,22 @@
       "object": "C005",
       "subject_name": "佳花",
       "object_name": "祥琼",
-      "relation": "母亲（待核原文）",
-      "period": "芳国王宫，未核知情范围",
-      "source": "二手人物资料，待核原文",
-      "url": "https://renote.net/articles/9630/page/10",
-      "evidence": "provisional"
+      "relation": "母亲",
+      "period": "后宫听见喊声时抱住祥琼，随后兵士将两人分开",
+      "source": "《风之万里》上卷开篇 · 学习网日文转录「十二国記301」，版次待核",
+      "url": "https://xyz.tingroom.com/wap/index.php?itemid=61183&moduleid=21",
+      "evidence": "novel_excerpt_secondary"
     },
     {
       "subject": "C058",
       "object": "C042",
       "subject_name": "佳花",
       "object_name": "仲鞑",
-      "relation": "妻子（待核原文）",
-      "period": "芳国在位期",
-      "source": "二手人物资料，待核原文",
-      "url": "https://renote.net/articles/9630/page/10",
-      "evidence": "provisional"
+      "relation": "王后",
+      "period": "仲鞑在位期。开篇直接列名，未据此推定她知悉全部政务",
+      "source": "《风之万里》上卷开篇 · 学习网日文转录「十二国記301」，版次待核",
+      "url": "https://xyz.tingroom.com/wap/index.php?itemid=61183&moduleid=21",
+      "evidence": "novel_excerpt_secondary"
     }
   ],
   "candidate_episodes": [
@@ -62,10 +62,22 @@
   ],
   "knowledge_notes": [
     {
+      "source": "《风之万里》上卷开篇 · 学习网日文转录「十二国記301」，版次待核",
+      "url": "https://xyz.tingroom.com/wap/index.php?itemid=61183&moduleid=21",
+      "kind": "小说转录 · 芳国后宫",
+      "notes": "叙述者列明仲鞑的王后佳花及两人之女祥琼。听到喊声时佳花抱住女儿，之后峰麟才说王气已断。不能前推佳花已确认王死。"
+    },
+    {
+      "source": "TV 第23集 · 非官方英文字幕转录，待核日语原声",
+      "url": "https://www.subtitlecat.com/subs/1693/The%20Twelve%20Kingdoms%20-%2023.html",
+      "kind": "TV 第23集 · 称谓定位",
+      "notes": "英文转录先并称王后与公主，提及峰麟失道及刑罚后才出现呼母和呼唤祥琼的对白。需核反打与说话者，不能据此指认 EP23 右侧。"
+    },
+    {
       "source": "十二国記データベース · 人名録（小说二手索引）",
       "url": "https://12db.main.jp/db/08.html",
       "kind": "小说人名索引 · 待核",
-      "notes": "佳花读作かか。索引列王后，指向《风之万里》21页和《乘月》102页，版本待核。夫妻与母女称谓仍须核正文，不据此指认 EP23 右侧人物。"
+      "notes": "佳花读作かか。索引列王后，指向《风之万里》21页和《乘月》102页，版本待核。开篇转录另列，两版原页仍待核，不据此指认 EP23 右侧人物。"
     },
     {
       "source": "第 23 集配音表",

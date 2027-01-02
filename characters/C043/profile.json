@@ -7,7 +7,7 @@
   ],
   "group": "其他国家与使令",
   "role": "芳国麒麟",
-  "focus": "人形和兽形，失道前后分查，勿混入后继卵果",
+  "focus": "人形和兽形，失道前后分查，勿混入后继卵果，第23集失道对白与小说卧榻段分查",
   "variants": [],
   "frames": [],
   "colors": [],
@@ -18,11 +18,11 @@
       "object": "C042",
       "subject_name": "峰麟",
       "object_name": "仲鞑",
-      "relation": "麒麟与王",
-      "period": "芳国",
-      "source": "待逐章复核 · 项目工作表",
-      "url": "https://raw.githubusercontent.com/lpearf-pixel/Twelve-Kingdoms/main/data/characters.csv",
-      "evidence": "provisional"
+      "relation": "选定为峯王",
+      "period": "先王死后，仲鞑由夏官受选。与后宫内王气断绝分属两个时点",
+      "source": "《风之万里》上卷开篇 · 学习网日文转录「十二国記301」，版次待核",
+      "url": "https://xyz.tingroom.com/wap/index.php?itemid=61183&moduleid=21",
+      "evidence": "novel_excerpt_secondary"
     }
   ],
   "candidate_episodes": [
@@ -50,6 +50,18 @@
     }
   ],
   "knowledge_notes": [
+    {
+      "source": "《风之万里》上卷开篇 · 学习网日文转录「十二国記301」，版次待核",
+      "url": "https://xyz.tingroom.com/wap/index.php?itemid=61183&moduleid=21",
+      "kind": "小说转录 · 选王与王气",
+      "notes": "先王身故后选定仲鞑。政变时因不适卧于后宫，面色苍白，在房门打开前已察觉王气断绝。未据卧姿判定动画形态或常态肤色。"
+    },
+    {
+      "source": "TV 第23集 · 非官方英文字幕转录，待核日语原声",
+      "url": "https://www.subtitlecat.com/subs/1693/The%20Twelve%20Kingdoms%20-%2023.html",
+      "kind": "TV 第23集 · 失道定位",
+      "notes": "对王后和公主说话时提及峰麟患病，随后谈到刑罚加重。被提及不证明此刻入镜，也不能代替小说中王气断绝的场次。"
+    },
     {
       "source": "十二国記データベース · 人名録（小说二手索引）",
       "url": "https://12db.main.jp/db/08.html",
