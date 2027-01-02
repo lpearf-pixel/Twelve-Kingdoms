@@ -7027,6 +7027,19 @@
       "kingName": "winter_print"
     }
   },
+  "non_cast_candidates": {
+    "C052": [
+      {"episode": 17, "kind": "episode_image", "ref": "AT17-C052", "note": "Apple TV 分集配图，头部正面。时间码及跨期个体待核。"},
+      {"episode": 41, "kind": "tv_frame", "ref": "D4101", "note": "09:16 同框可见右向头部，未据此判断代次。"},
+      {"episode": 44, "kind": "episode_image", "ref": "DA44-C052", "note": "d 动画分集配图，头部侧面。另见 UN44-C052，不能据此确认第 45 集回述的出镜时间。"}
+    ],
+    "C071": [
+      {"episode": 38, "kind": "role_only", "source": "https://www.mau2.com/anime/juunikokuki/ep/38", "note": "仅署左将軍。大滝進矢在第 39 集署左将軍迅雷，同声优和官职只能用于找图。"}
+    ],
+    "C098": [
+      {"episode": 1, "kind": "page_only", "source": "https://yamadakawaraban.ninja-web.net/TVanimationTwelveKingdomsCharacterBlueprintList_osaka20240502.pdf#page=1", "note": "大阪展目第 52 项，动画原案第 40 页。集号对应整页，重朔是否出镜待核。"}
+    ]
+  },
   "cast_namesakes": {
     "玉叶": {
       "names": ["玉叶", "玉葉"],

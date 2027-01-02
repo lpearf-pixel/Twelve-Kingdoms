@@ -25,3 +25,7 @@
 **小说正文** · [尖端《月之影 影之海》上卷 · 屋顶至防波堤（城邦试读，无印页）](https://www.cite.com.tw/book?id=44315)　景麒点名令重朔保护阳子。随后狒狒状兽将阳子夹在腋下，越过围栏，辗转屋顶和电线杆，把她放在港边。由行动推断该兽是重朔，不能据此指认动画原案。
 
 候选集号　1
+
+### 未匹配个人署名的候选集
+
+第 1 集 · [来源](https://yamadakawaraban.ninja-web.net/TVanimationTwelveKingdomsCharacterBlueprintList_osaka20240502.pdf#page=1)　大阪展目第 52 项，动画原案第 40 页。集号对应整页，重朔是否出镜待核。

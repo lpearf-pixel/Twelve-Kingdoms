@@ -242,6 +242,18 @@ for name, group, alt, role, focus, episodes, *_ in people:
                    variants=versions, frames=shots, colors=palette, publications=pub, relations=links,
                    candidate_episodes=list(map(int,episodes.split())), artbook_pages=pages,
                    turnaround=views, missing=gap, production_ready=False)
+    exceptions = data['non_cast_candidates'].get(cid, [])
+    if exceptions:
+        seen = set()
+        for entry in exceptions:
+            ep = entry['episode']
+            assert ep in profile['candidate_episodes'] and ep not in seen
+            seen.add(ep)
+            if 'ref' in entry:
+                pool = shots if entry['kind'] == 'tv_frame' else previews[cid]
+                assert any(x['id'] == entry['ref'] and x['episode'] == ep for x in pool)
+                entry['source'] = next(r[5] for r in refs if r[0] == entry['ref'] and r[1] == name)
+        profile['non_cast_candidates'] = exceptions
     if cid in pending:
         profile['review_candidates'] = pending[cid]
     if cid in previews:
@@ -344,5 +356,10 @@ for name, group, alt, role, focus, episodes, *_ in people:
                 md.append(f"![{p['work']} {p['type']}]({p['image']})")
             md.append(f"[{p['id']} {p['work']} · {p['type']}]({p['source']})　{p['notes']} · [{p['status']}]({p['image']})")
     md.append('候选集号　' + (episodes or '待查'))
+    if exceptions:
+        md.append('### 未匹配个人署名的候选集')
+        for entry in exceptions:
+            label = entry.get('ref', '来源')
+            md.append(f"第 {entry['episode']} 集 · [{label}]({entry['source']})　{entry['note']}")
     (folder/'README.md').write_text('\n\n'.join(md)+'\n')
 (out/'README.md').write_text(Path('tools/cast-guide.md').read_text()+'\n'+'\n'.join(table)+'\n')

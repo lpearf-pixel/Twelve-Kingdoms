@@ -17,7 +17,10 @@ if args.cast_episode is not None:
     candidates = [p]
     if 'cast_namesakes' in p and args.name in p['cast_namesakes']['names']:
         candidates = [json.loads((root/k/'profile.json').read_text()) for k in p['cast_namesakes']['ids']]
-    matches = [q for q in candidates if args.cast_episode in q['candidate_episodes']]
+    matches = [q for q in candidates if args.cast_episode in q['candidate_episodes']
+               and all(e['episode'] != args.cast_episode for e in q.get('non_cast_candidates', []))]
+    if not matches and any(args.cast_episode in q['candidate_episodes'] for q in candidates):
+        parser.error('该集只有找图线索，未匹配个人署名。去掉 --cast-episode 查看 non_cast_candidates。')
     if len(matches) != 1:
         parser.error('该集未能唯一匹配配音候选，请核对集数和署名')
     p = matches[0]

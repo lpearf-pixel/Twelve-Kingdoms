@@ -22,6 +22,14 @@
   "turnaround": "未核齐",
   "missing": "首张可辨认正片图",
   "production_ready": false,
+  "non_cast_candidates": [
+    {
+      "episode": 38,
+      "kind": "role_only",
+      "source": "https://www.mau2.com/anime/juunikokuki/ep/38",
+      "note": "仅署左将軍。大滝進矢在第 39 集署左将軍迅雷，同声优和官职只能用于找图。"
+    }
+  ],
   "review_candidates": [
     {
       "id": "R071",

@@ -132,6 +132,8 @@
 
 分阶段查询会独立返回有时期依据的出版参考。仅有出版图时状态为 `publication_only`，不计入电视画面或动画核色。例：`python3 tools/lookup.py 泰麒 --variant return`。
 
+配音筛选只匹配个人署名。查找画面时直接按姓名或编号读取 `candidate_episodes`。其中 [5 条非具名线索](../docs/stills.md#配音与零截图人物对照)另列在 `non_cast_candidates`，包含来源和限制。迅雷第 38 集可用来找图，`--cast-episode` 仅匹配第 39 集。
+
 用 `python3 tools/lookup.py 玉葉 --cast-episode 28` 查卖糖玉叶，换成 39 查女官玉叶，换成 18 查碧霞玄君。[同名配音分集对照](../docs/stills.md#同名配音分集对照)按署名分人。集数只选择档案，返回范围仍由 `--variant` 决定。指定编号或完整别名时不切换人物，候选集不匹配会报错。不传集数时“玉叶”和“玉葉”沿用 C027。
 
 从仓库根目录执行 `python3 tools/lookup.py 高里要` 获取泰麒全部档案。也可用 index.json 将姓名映射为稳定编号，再取该目录的 profile.json。王号可能换人，查询历史人物优先用编号。检索词兼容旧表的译名和异写，不保证都是正式称谓。

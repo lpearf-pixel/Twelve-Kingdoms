@@ -146,6 +146,29 @@
   "turnaround": "未核齐",
   "missing": "蓬山正面喙部可见，HU45 补额斑和耳内，缺完整四足、侧背和跨期个体依据",
   "production_ready": false,
+  "non_cast_candidates": [
+    {
+      "episode": 17,
+      "kind": "episode_image",
+      "ref": "AT17-C052",
+      "note": "Apple TV 分集配图，头部正面。时间码及跨期个体待核。",
+      "source": "https://tv.apple.com/jp/episode/%E9%A2%A8%E3%81%AE%E6%B5%B7-%E8%BF%B7%E5%AE%AE%E3%81%AE%E5%B2%B8--%E4%B8%89%E7%AB%A0/umc.cmc.4anx44yz8pwp8nf2jbanzoq4o?showId=umc.cmc.2dietkwrdddpedk32ar757bd5"
+    },
+    {
+      "episode": 41,
+      "kind": "tv_frame",
+      "ref": "D4101",
+      "note": "09:16 同框可见右向头部，未据此判断代次。",
+      "source": "https://tubitv.com/tv-shows/556905/s01-e41-sea-god-of-the-east-azure-sea-of-the-west-pt-1"
+    },
+    {
+      "episode": 44,
+      "kind": "episode_image",
+      "ref": "DA44-C052",
+      "note": "d 动画分集配图，头部侧面。另见 UN44-C052，不能据此确认第 45 集回述的出镜时间。",
+      "source": "https://animestore.docomo.ne.jp/animestore/cd_pc?partId=11296044"
+    }
+  ],
   "episode_images": [
     {
       "id": "DA44-C052",

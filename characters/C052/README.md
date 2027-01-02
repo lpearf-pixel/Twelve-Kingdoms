@@ -63,3 +63,11 @@ Hulu 日本 第 45 集 · HU45-C052　头部斜向下。画左，手掌覆在头
 [DVD019-C052 东之海神 西之沧海 1 · DVD 封绘](https://www.suruga-ya.jp/kaitori/kaitori_detail/128010747)　动画设定画集 19 页，姬路展目 291。画右红褐色兽身，低头伏在更夜脚旁，后足不全。[低头伏姿](https://i0.wp.com/halcyonrealms.com/blogpics/twekingab02.jpg?resize=750%2C500&ssl=1)。画集实拍 02 补注：头在更夜长衣下摆右侧，朝左下。黄色眼睛、深色钩喙和喙下交叠的蓝黑前爪可辨。后足不全，不能据此判断升山同行天犬的代次。 · [出版色，已核包装与画集实拍，非正片](https://cdn.suruga-ya.jp/pics_webp/boxart_m/128010747m.jpg.webp)
 
 候选集号　17 41 44
+
+### 未匹配个人署名的候选集
+
+第 17 集 · [AT17-C052](https://tv.apple.com/jp/episode/%E9%A2%A8%E3%81%AE%E6%B5%B7-%E8%BF%B7%E5%AE%AE%E3%81%AE%E5%B2%B8--%E4%B8%89%E7%AB%A0/umc.cmc.4anx44yz8pwp8nf2jbanzoq4o?showId=umc.cmc.2dietkwrdddpedk32ar757bd5)　Apple TV 分集配图，头部正面。时间码及跨期个体待核。
+
+第 41 集 · [D4101](https://tubitv.com/tv-shows/556905/s01-e41-sea-god-of-the-east-azure-sea-of-the-west-pt-1)　09:16 同框可见右向头部，未据此判断代次。
+
+第 44 集 · [DA44-C052](https://animestore.docomo.ne.jp/animestore/cd_pc?partId=11296044)　d 动画分集配图，头部侧面。另见 UN44-C052，不能据此确认第 45 集回述的出镜时间。

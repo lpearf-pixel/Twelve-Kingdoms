@@ -37,6 +37,14 @@
   "turnaround": "未核齐",
   "missing": "首张可辨正片图与全身正侧背",
   "production_ready": false,
+  "non_cast_candidates": [
+    {
+      "episode": 1,
+      "kind": "page_only",
+      "source": "https://yamadakawaraban.ninja-web.net/TVanimationTwelveKingdomsCharacterBlueprintList_osaka20240502.pdf#page=1",
+      "note": "大阪展目第 52 项，动画原案第 40 页。集号对应整页，重朔是否出镜待核。"
+    }
+  ],
   "knowledge_notes": [
     {
       "source": "大阪展目录第52项 · 动画原案 P040",
