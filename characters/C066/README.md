@@ -16,6 +16,10 @@
 
 - [微真](../C066/) → [卖糖玉叶](../C065/)　母亲 · TV 旅艺人一行，展目列母女，非蓬山碧霞玄君　[动画原案大阪展目 59 页](https://yamadakawaraban.ninja-web.net/TVanimationTwelveKingdomsCharacterBlueprintList_osaka20240502.pdf#page=1)
 
+## 当时所知与行动
+
+**TV 第7集 · 称呼** · [TV 第7集 · 非官方英文字幕转录，待核原声](https://www.subtitlecat.com/subs/1739/The%20Twelve%20Kingdoms%20-%2007%20-%20Shadow%20of%20the%20Moon%2C%20The%20Sea%20of%20Shadow%20-%20Chapter%207%20%5B3BD1C200%5D.html)　听到乐俊名字、有人提出进城后，出现对微真的敬称。随后才谈面具和黄铁，不能把持面具的人直接认作微真。
+
 ## 出版目录线索
 
 **出版目录** · [姬路动画展目 208 · 第59页](https://yamadakawaraban.ninja-web.net/event2025_12himeji_Extra1_TVanimation_TwelveKingdoms_Illustration.pdf#page=1)　旅艺人母女共列一页，全身与表情合计四态。姬路条目附注写作「徴真」，大阪 AG21a 与第8集配音表写作「微真」。异文仅供查页，不增加角色或别名，不据此确认待审图片。

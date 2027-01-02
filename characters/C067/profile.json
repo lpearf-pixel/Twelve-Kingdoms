@@ -8,7 +8,7 @@
   ],
   "group": "其他国家与使令",
   "role": "旅艺人一行的成员",
-  "focus": "头巾、侧脸与旅装",
+  "focus": "头巾、侧脸与旅装，第7集查模仿表演后点名的反打",
   "variants": [],
   "frames": [],
   "colors": [],
@@ -68,6 +68,14 @@
       "variant": null,
       "episode": null,
       "time": null
+    }
+  ],
+  "knowledge_notes": [
+    {
+      "source": "TV 第7集 · 非官方英文字幕转录，待核原声",
+      "url": "https://www.subtitlecat.com/subs/1739/The%20Twelve%20Kingdoms%20-%2007%20-%20Shadow%20of%20the%20Moon%2C%20The%20Sea%20of%20Shadow%20-%20Chapter%207%20%5B3BD1C200%5D.html",
+      "kind": "TV 第7集 · 面具与模仿",
+      "notes": "先有对黄铁戴面具跳舞讲创世故事的介绍。街头表演后，有人直呼黄铁，称自己模仿了他的表演。优先看称呼后的反打，不凭面具认人。"
     }
   ]
 }

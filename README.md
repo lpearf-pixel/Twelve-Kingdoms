@@ -1,5 +1,7 @@
 # 十二国记｜原著与动画补完研究
 
+[教室逆光与恭国发饰](docs/character-assets.md#教室逆光与恭国发饰) · 2 张存图补注 4 条，新增 6 个镜头取色点。第 27 集 04:40 珠晶坐姿、供麒站姿，双鞋均不可见。
+
 [斡由与更夜同框待核](docs/design-review.md#雁国雕椅旁的两人) · 1 张外链，2 条候选。[第 43 集地牢与堤防](docs/stills.md#元州地牢与堤防)仅定位对白，截图数不变。
 
 [飞燕第 18 集线索](docs/stills.md#飞燕) · [翼兽与两人](docs/design-review.md#飞燕与李斋和幼年泰麒)仅列待核。新增 1 张外链、3 条人物候选，不计入正片截图。
@@ -420,7 +422,7 @@
 
 [景麒](characters/C002/) · [乐俊](characters/C003/) · [铃](characters/C004/) · [祥琼](characters/C005/) · [泰麒](characters/C021/) · [骁宗](characters/C022/) · [李斋](characters/C023/) · [尚隆](characters/C030/) · [六太](characters/C031/)
 
-[姓名查询](characters/index.json) · [关系表](characters/relations.json) · [单人数据示例](characters/C001/profile.json)。个人页包含同框补注和新增取色，[66 张正片截图、108 条人物标注](docs/stills.md)与[504 个实测取色点](docs/character-assets.md)分开计数。
+[姓名查询](characters/index.json) · [关系表](characters/relations.json) · [单人数据示例](characters/C001/profile.json)。个人页包含同框补注和新增取色，[66 张正片截图、108 条人物标注](docs/stills.md)与[510 个实测取色点](docs/character-assets.md)分开计数。
 
 |[渡边老师](characters/C053/) · 01 集 10:36|[天犬](characters/C052/)与更夜 · 41 集 09:16|
 |---|---|

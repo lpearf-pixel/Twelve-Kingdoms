@@ -18,6 +18,10 @@
 
 - [微真](../C066/) → [卖糖玉叶](../C065/)　母亲 · TV 旅艺人一行，展目列母女，非蓬山碧霞玄君　[动画原案大阪展目 59 页](https://yamadakawaraban.ninja-web.net/TVanimationTwelveKingdomsCharacterBlueprintList_osaka20240502.pdf#page=1)
 
+## 当时所知与行动
+
+**TV 第7集 · 旅艺人** · [TV 第7集 · 非官方英文字幕转录，待核原声](https://www.subtitlecat.com/subs/1739/The%20Twelve%20Kingdoms%20-%2007%20-%20Shadow%20of%20the%20Moon%2C%20The%20Sea%20of%20Shadow%20-%20Chapter%207%20%5B3BD1C200%5D.html)　模仿黄铁的对话之后才有人提到玉叶从脸色看出困境。按旅艺人语境查反应镜头，不与蓬山玉叶合并，也不把被谈论当作在场。
+
 ## 配音与辨认线索
 
 **TV 配音定位** · [分集配音表 · 第1页](https://www.mau2.com/anime/juunikokuki/casts)　第3、5、7、8集玉葉署名金田朋子。
