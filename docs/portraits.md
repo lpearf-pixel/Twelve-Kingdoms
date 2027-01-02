@@ -1,5 +1,15 @@
 # 人物定装与造型参考
 
+## 封绘去标题对照
+
+[画集书评实拍](https://halcyonrealms.com/books/twelve-kingdoms-anime-settei-art-book-review/)可见包装标题下的衣摆与足部。页码按下方姬路展目对应。3 张照片对照 5 幅已有封绘，补注 9 条。出版色受拍摄影响，不作动画取色。
+
+|画集实拍|分人复核|
+|---|---|
+|[<img src="https://i0.wp.com/halcyonrealms.com/blogpics/twekingab01.jpg?resize=750%2C500&ssl=1" width="360" alt="实拍 01">](https://halcyonrealms.com/books/twelve-kingdoms-anime-settei-art-book-review/)|[泰麒 DVD010-C021](../characters/C021/)　两手扶住额前粉紫花环，仰脸微笑。领下有一对金褐色扣饰，白边沿中线下行再沿两侧衣摆分开。画集照片下缘切到鞋底，双鞋全貌仍查包装。<br><br>[白汕子 DVD010-C024](../characters/C024/)　画右黄底深斑兽身上方，青灰色尾部拱起，鳞纹沿弧线延伸。白发末梢束成一绺垂在斑纹前。四足仍不全。<br><br>[泰麒 DVD011-C021](../characters/C021/)　身朝画右，头回转，近侧手握拳举至胸前。深蓝紫短袖下露浅色袖缘，黑白纹布绕过肘下向后展开。下缘切过深色下装，未见鞋。|
+|[<img src="https://i0.wp.com/halcyonrealms.com/blogpics/twekingab02.jpg?resize=750%2C500&ssl=1" width="360" alt="实拍 02">](https://halcyonrealms.com/books/twelve-kingdoms-anime-settei-art-book-review/)|[中岛阳子 DVD018-C001](../characters/C001/)　黄褐肩部边缘有细长浅色弧形饰物，蓝绿布在兽首下方分层外翻。画集照片上缘裁发，脚部仍无法辨认。与行旅装和初敕朝服分查。<br><br>[六太 DVD019-C031](../characters/C031/)　画左一腿盘起，鞋底斜朝前，另一腿垂下，露出脚背和深色鞋面。两鞋入画，盘腿侧鞋缘与岩石相接。不能作站姿。<br><br>[更夜 DVD019-C035](../characters/C035/)　长衣下半部有密集纵褶，浅色腰结长带垂至膝部附近。画左深褐低口鞋完整，画右仅露一部分，余部被天犬前爪遮住。<br><br>[天犬 DVD019-C052](../characters/C052/)　头在更夜长衣下摆右侧，朝左下。黄色眼睛、深色钩喙和喙下交叠的蓝黑前爪可辨。后足不全，不能据此判断升山同行天犬的代次。|
+|[<img src="https://i0.wp.com/halcyonrealms.com/blogpics/twekingab03.jpg?resize=750%2C500&ssl=1" width="360" alt="实拍 03">](https://halcyonrealms.com/books/twelve-kingdoms-anime-settei-art-book-review/)|[中岛阳子 DVD021-C001](../characters/C001/)　正面站立，画右上臂外露，灰色褶裙两侧撕短，中部碎布垂至膝间。画左白袜堆在踝部，画右白袜较高。双脚外撇，棕色低帮鞋均入画。仅供破损校服封绘对照。<br><br>[乐俊 DVD021-C003](../characters/C003/)　橙巾下两只前爪分别垂在腹前和握住扇柄。两只后足向外分开，趾端入画，画左后足紧邻阳子的鞋跟。尾巴部分被阳子双腿挡住。|
+
 [阵前同框 R001I、R002C](design-review.md#阵前相对) · 一图两条待核，未采纳。
 
 ## 动画设定画集跨页核对
@@ -1080,7 +1090,7 @@ U-NEXT · 2026-12-26 · 第 2 集补展开翼与校服侧坐。第 10 集和 AT1
 
 ## 动画 DVD 封绘
 
-19 张包装缩图，涉及 19 人、52 条分人标注。按[姬路展目录](https://yamadakawaraban.ninja-web.net/event2025_12himeji_Extra1_TVanimation_TwelveKingdoms_Illustration.pdf)的动画设定画集页码编号。已看商品页封面，未核画集内页。均为出版色，片名或前景常遮挡下身，无正片时间码，不计入三视图。点图查看来源。
+19 张包装缩图，涉及 19 人、52 条分人标注。按[姬路展目录](https://yamadakawaraban.ninja-web.net/event2025_12himeji_Extra1_TVanimation_TwelveKingdoms_Illustration.pdf)的动画设定画集页码编号。已看商品页封面。第 10、11、18、19、21 页另见[画集实拍补注](#封绘去标题对照)，下表保留包装遮挡记录。均为出版色，片名或前景常遮挡下身，无正片时间码，不计入三视图。点图查看来源。
 
 |缩略图与出处|可见部位与限制|
 |---|---|
@@ -1102,7 +1112,7 @@ U-NEXT · 2026-12-26 · 第 2 集补展开翼与校服侧坐。第 10 集和 AT1
 |[![风之万里 黎明之空 4](https://cdn.suruga-ya.jp/pics_webp/boxart_m/128009849m.jpg.webp)](https://www.suruga-ya.jp/kaitori/kaitori_detail/128009849)<br>风之万里 黎明之空 4 · [展目 256](https://yamadakawaraban.ninja-web.net/event2025_12himeji_Extra1_TVanimation_TwelveKingdoms_Illustration.pdf#page=2)|[大木铃](../characters/C004/) · DVD016-C004　右后方低束发、深蓝衣与橙黄领巾，侧脸朝右，前景遮挡下身。<br>[虎啸](../characters/C010/) · DVD016-C010　左后方露臂，橙黄领巾覆肩，棕色衣身，手扶腰侧。下身有遮挡。<br>[夕晖](../characters/C011/) · DVD016-C011　前景浅紫衣、深色交领，双手横持长柄。片名截断腿部，底缘可见鞋。展目写作夕喗。|
 |[![风之万里 黎明之空 5](https://cdn.suruga-ya.jp/pics_webp/boxart_m/128010006m.jpg.webp)](https://www.suruga-ya.jp/kaitori/kaitori_detail/128010006)<br>风之万里 黎明之空 5 · [展目 257](https://yamadakawaraban.ninja-web.net/event2025_12himeji_Extra1_TVanimation_TwelveKingdoms_Illustration.pdf#page=2)|[大木铃](../characters/C004/) · DVD017-C004　画左向左侧身，低束发，黄褐披肩压在浅蓝衣外，手扶剑柄，脚穿深色鞋。片名挡腿。<br>[祥琼](../characters/C005/) · DVD017-C005　画右向右转头，浅色长发外散，粉衣配浅色宽袖，右下可见鞋尖。箱体及片名遮腿，站坐待核。|
 |[![风之万里 黎明之空 6](https://cdn.suruga-ya.jp/database/pics_webp/game/128010221.jpg.webp)](https://www.suruga-ya.jp/product/detail/128010221)<br>风之万里 黎明之空 6 · [展目 258](https://yamadakawaraban.ninja-web.net/event2025_12himeji_Extra1_TVanimation_TwelveKingdoms_Illustration.pdf#page=2)|[中岛阳子](../characters/C001/) · DVD018-C001　右上红发向后飘，脸向右，肩旁有黄褐色衣层，蓝灰布褶向右展开。与景麒重叠，腿脚不可辨，无法核定甲片和骑姿。<br>[景麒](../characters/C002/) · DVD018-C002　浅色兽形斜向右下，长鬃向左上散开，躯干和向后伸的腿可见，左缘截蹄。与阳子衣褶重叠，不能作四足站姿。|
-|[![东之海神 西之沧海 1](https://cdn.suruga-ya.jp/pics_webp/boxart_m/128010747m.jpg.webp)](https://www.suruga-ya.jp/kaitori/kaitori_detail/128010747)<br>东之海神 西之沧海 1 · [展目 291](https://yamadakawaraban.ninja-web.net/event2025_12himeji_Extra1_TVanimation_TwelveKingdoms_Illustration.pdf#page=2)|[六太](../characters/C031/) · DVD019-C031　画左金发，黑色外层配浅色长袖，屈腿坐在高处，脚部与岩石重叠，双鞋不清。<br>[更夜](../characters/C035/) · DVD019-C035　中间束发，头略向左转，灰蓝交领长衣配深色腰带，一手置于腰侧。片名横过小腿，底缘露一只鞋。未据封绘判为幼年。<br>[天犬](../characters/C052/) · DVD019-C052　画右红褐色兽身坐姿，头部在更夜身后，尖耳突出，深色前爪在下缘。喙和四足不全，不能核定与幼年同行的时期。|
+|[![东之海神 西之沧海 1](https://cdn.suruga-ya.jp/pics_webp/boxart_m/128010747m.jpg.webp)](https://www.suruga-ya.jp/kaitori/kaitori_detail/128010747)<br>东之海神 西之沧海 1 · [展目 291](https://yamadakawaraban.ninja-web.net/event2025_12himeji_Extra1_TVanimation_TwelveKingdoms_Illustration.pdf#page=2)|[六太](../characters/C031/) · DVD019-C031　画左金发，黑色外层配浅色长袖，屈腿坐在高处，脚部与岩石重叠，双鞋不清。<br>[更夜](../characters/C035/) · DVD019-C035　中间束发，头略向左转，灰蓝交领长衣配深色腰带，一手置于腰侧。片名横过小腿，底缘露一只鞋。未据封绘判为幼年。<br>[天犬](../characters/C052/) · DVD019-C052　画右红褐色兽身，低头伏在更夜脚旁，后足不全。|
 
 ## 系列宣传图
 
