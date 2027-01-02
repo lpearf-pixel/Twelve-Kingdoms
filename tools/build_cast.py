@@ -174,6 +174,9 @@ for key, ep, cid, view, phase, digest, part, x, y, rgb, feet, body, supplement i
     elif prefix == 'AB':
         previews[cid][-1].update(provider='ABEMA', size=[768,432] if stem == 'AB03c' else [189,146],
             supplemental_view=(supplement == '1'))
+    elif stem == 'AT36':
+        previews[cid][-1].update(provider='Apple TV 美国', size=[1200,675],
+            supplemental_view=(supplement == '1'))
     elif prefix == 'AT':
         previews[cid][-1].update(provider='Apple TV 日本', size=[340,261],
             supplemental_view=(supplement == '1'))

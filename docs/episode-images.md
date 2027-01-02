@@ -1,5 +1,14 @@
 # 分集彩色参考
 
+## 祥琼回首与阳子横剑
+
+时间码待核。按平台图左上角起算，取 5×5 像素逐通道中位数。两张均不计入含鞋全身与正片色卡。
+
+|平台图|人物、角度与遮挡|配图取色|
+|---|---|---|
+|[<img src="https://img.lemino.docomo.ne.jp/cms/a113a92/a113a92_w1.jpg?auto=webp&quality=75&width=3840" width="310" alt="祥琼 · 肉摊前回首">](https://lemino.docomo.ne.jp/contents/Y3JpZDovL3BsYWxhLmlwdHZmLmpwL3ZvZC8wMDAwMDAwMDAwXzAwbGtpOXozeW4%3D)|[Lemino 第 31 集](https://lemino.docomo.ne.jp/contents/Y3JpZDovL3BsYWxhLmlwdHZmLmpwL3ZvZC8wMDAwMDAwMDAwXzAwbGtpOXozeW4%3D) · [祥琼](../characters/C005/) · LE31-C005 · `market31`。斜背回首。肉摊前向画左回望，唇微张。蓝灰卷发分束绕过肩头，浅粉披巾在胸前系结，背侧露灰绿衣面。头顶略裁，腰以下出画。|3840×2160 · 外衣肩部 (2112, 1560) `#647674`|
+|[<img src="https://is1-ssl.mzstatic.com/image/thumb/5q0iGwWY76dA-o17qD8QsA/1200x675.jpg" width="310" alt="中岛阳子 · 肩甲绑扣与护臂">](https://tv.apple.com/us/episode/episode-36/umc.cmc.1il0mmxx0m4sag6tdl6b2zr4i?showId=umc.cmc.2dietkwrdddpedk32ar757bd5)|[Apple TV 美国 第 36 集](https://tv.apple.com/us/episode/episode-36/umc.cmc.1il0mmxx0m4sag6tdl6b2zr4i?showId=umc.cmc.2dietkwrdddpedk32ar757bd5) · [中岛阳子](../characters/C001/) · AT36-C001 · `armor`。转身横剑。面向镜头，双手横剑向画左，发尾向上扬起。画右黑色肩甲有白色放射纹与红色绑扣，褐色护臂分段，腰结双尾朝画右。小腿及双鞋出画。|1200×675 · 画左护臂 (489, 374) `#886954`|
+
 ## 祥琼的花饰与阳子和尚隆的佩剑
 
 Lemino 分集配图，时间码待核。保留黑边，从左上角起算，取 5×5 像素逐通道中位数。三张均不计入含鞋全身与正片色卡。

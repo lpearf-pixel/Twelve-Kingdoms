@@ -1,5 +1,17 @@
 # 造型确认记录
 
+## 石铺地面的三人
+
+[<img src="https://images.sr.roku.com/idType/roku/context/trc/id/6e170435c8945883b94e1bf5f255af37/images/gracenote/assets/p16707276_e_h10_aa.jpg" width="480" alt="石铺地面俯拍三人">](https://therokuchannel.roku.com/details/1e73eb15400954eda7b9093c32b3e979/the-twelve-kingdoms/season-1)
+
+[The Roku Channel 第一季](https://therokuchannel.roku.com/details/1e73eb15400954eda7b9093c32b3e979/the-twelve-kingdoms/season-1) · 仅有季页，三项分别待核。未采纳，不取色。
+
+|图号|可见范围|疑点|
+|---|---|---|
+|[R001H · 中岛阳子](../characters/C001/#待核图片)|画右俯拍斜正面，红发高束，灰紫上衣、浅色腰结、短裤与剑穗可辨，双鞋未完整入画。|与 Y0601 对照腰片和袖口。未核集号，不能归入第6集行旅装或算平视侧背。|
+|[R003E · 乐俊](../characters/C003/#待核图片)|居中鼠形，颈巾在颌下打结，一侧后足可见，另一侧受遮。|需核对颈巾和尾部轮廓，不能仅由同行位置判定与 FD41 同场。|
+|[R030D · 尚隆](../characters/C030/#待核图片)|左下仰头，黑发低束，紫红色发带，白翻领和蓝灰衣肩可辨，胸下出画。|与 FD41 的领形相似，佩剑未见。暂不指定集号或同行时期。|
+
 ## 红栏旁的两人
 
 [<img src="https://img.myvideo.net.tw/images/MUS030/0001/6177/202105140949460508_2016.jpg" width="400" alt="第18集红栏旁三人">](https://www.myvideo.net.tw/details/0/329162)

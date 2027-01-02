@@ -11,7 +11,7 @@
   ],
   "group": "庆国及庆国相关人物",
   "role": "芳国公主，后失去身份",
-  "focus": "公主装、恭国服役装和旅装分开，第35集包头与露发近景分查，第33集查脑后发环，第40集查持杯手势与肩衣，第23集查颊侧卷发，第31集查头巾下卷发与袖口，第24集查雪中发束与领缘，第31集查眼内亮点与肩衣，上卷封绘局部 P13，DVD023 分查出版局部，DVD013 查包头与卷发，风之万里白心版 WH074-C005、WH075-C005，第23集查花饰与高领",
+  "focus": "公主装、恭国服役装和旅装分开，第35集包头与露发近景分查，第33集查脑后发环，第40集查持杯手势与肩衣，第23集查颊侧卷发，第31集查头巾下卷发与袖口，第24集查雪中发束与领缘，第31集查眼内亮点与肩衣，上卷封绘局部 P13，DVD023 分查出版局部，DVD013 查包头与卷发，风之万里白心版 WH074-C005、WH075-C005，第23集查花饰与高领，第31集查肉摊前回首",
   "variants": [
     {
       "id": "dvd023",
@@ -127,6 +127,12 @@
       "id": "wrap31",
       "title": "第31集 · 握披巾边缘",
       "note": "DA31-C005 · 侧视，包头巾可见，不能据此补出鞋履。",
+      "frame_ids": []
+    },
+    {
+      "id": "market31",
+      "title": "第31集 · 肉摊前回首",
+      "note": "LE31-C005 · 露发与披巾系结，分查包头巾和与乐俊同框的镜头。",
       "frame_ids": []
     },
     {
@@ -943,6 +949,35 @@
           1975
         ],
         "hex": "#A5CEB0"
+      },
+      "provider": "Lemino",
+      "size": [
+        3840,
+        2160
+      ],
+      "supplemental_view": false
+    },
+    {
+      "id": "LE31-C005",
+      "episode": 31,
+      "time": null,
+      "source": "https://lemino.docomo.ne.jp/contents/Y3JpZDovL3BsYWxhLmlwdHZmLmpwL3ZvZC8wMDAwMDAwMDAwXzAwbGtpOXozeW4%3D",
+      "image": "https://img.lemino.docomo.ne.jp/cms/a113a92/a113a92_w1.jpg?auto=webp&quality=75&width=3840",
+      "sha256": "f9ec17c246adf14a42e57334f112d825709ddbef7efe422b1a51c549d99985c5",
+      "view": "斜背回首",
+      "variant": "market31",
+      "notes": "肉摊前向画左回望，唇微张。蓝灰卷发分束绕过肩头，浅粉披巾在胸前系结，背侧露灰绿衣面。头顶略裁，腰以下出画。",
+      "status": "已验图，时间码待核",
+      "date": "2027-01-02",
+      "feet_visible": false,
+      "full_body": false,
+      "preview_sample": {
+        "part": "外衣肩部",
+        "xy": [
+          2112,
+          1560
+        ],
+        "hex": "#647674"
       },
       "provider": "Lemino",
       "size": [
