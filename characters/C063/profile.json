@@ -72,7 +72,7 @@
   ],
   "artbook_pages": "56a 全身及衣结共2态，56b 表情及耳饰共4态（已核实拍），实拍 56页礼服",
   "turnaround": "未核齐",
-  "missing": "首张可辨认正片图",
+  "missing": "首张可辨认正片图，R063B 待核",
   "production_ready": false,
   "review_candidates": [
     {
@@ -88,6 +88,21 @@
       "evidence": "third_party",
       "variant": null,
       "episode": null,
+      "time": null
+    },
+    {
+      "id": "R063B",
+      "source": "https://www.myvideo.net.tw/details/0/328617",
+      "image": "https://img.myvideo.net.tw/images/MUS030/0001/6165/202105140939476886_2016.jpg",
+      "work": "MyVideo 第6集 · 座前近景",
+      "notes": "正面坐姿，头顶金色长钗向两侧伸出，暗红披肩压住黑衣，前景灰色轮廓上可见缠带，腿脚受挡。",
+      "status": "未采纳，身份或时期及时间码待核",
+      "date": "2027-01-02",
+      "review_question": "与 PAG056-C063 对照发钗及衣结。第 6 集配图没有逐人署名，舒荣配音列于第 13 集。需查是否同一人，前景局部另核。",
+      "project_approved": false,
+      "evidence": "episode_preview",
+      "variant": null,
+      "episode": 6,
       "time": null
     }
   ]

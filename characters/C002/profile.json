@@ -760,7 +760,7 @@
   ],
   "artbook_pages": "常服46、32、33，兽形47，DVD 封绘 2，DVD 封绘 12，DVD 封绘 14，DVD 封绘 18，《風の海 迷宮の岸》147页（已核上下图，页码据展目），总集篇封绘21（已核包装），总集篇封绘23（已核包装），CD 封绘 24（核发行方图），白心彩封 WH015 仅核缩略图，白心《黄昏之岸》下卷 RWH142-C002 位置待核，出版封绘 SC01-C002 查侧脸与垂发，动画设定画集封绘 AGC1-C002（出版色），实拍 116页兽形卧姿",
   "turnaround": "未核齐",
-  "missing": "同装全身正侧背核验，R002A、R002B 同框待核，R002C 阵前待核",
+  "missing": "同装全身正侧背核验，R002A、R002B 同框待核，R002C 阵前待核，R002D 待核",
   "production_ready": false,
   "review_candidates": [
     {
@@ -817,6 +817,21 @@
       "status": "未采纳，原片与时期待核",
       "date": "2027-01-02",
       "review_question": "帖文称景麒。需与同场转变及独角轮廓对照，待确认是否可作兽形前半身参考。",
+      "project_approved": false,
+      "evidence": "third_party",
+      "variant": null,
+      "episode": null,
+      "time": null
+    },
+    {
+      "id": "R002D",
+      "source": "https://img.lemino.docomo.ne.jp/cms/a113a87/a113a87_w1.jpg?auto=webp&quality=75&width=3840",
+      "image": "https://img.lemino.docomo.ne.jp/cms/a113a87/a113a87_w1.jpg?auto=webp&quality=75&width=3840",
+      "work": "Lemino · 花前侧脸",
+      "notes": "画右侧脸向左，浅金发沿面侧垂下，白色高领下露深色衣缘。画左为绿发戴额饰者。胸以下出画。",
+      "status": "未采纳，身份或时期及时间码待核",
+      "date": "2027-01-02",
+      "review_question": "与 DA20-C002 对照立领。需分辨蓬山对谈与予王回忆，不凭花木判定时期，也不指认左侧人物。",
       "project_approved": false,
       "evidence": "third_party",
       "variant": null,

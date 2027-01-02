@@ -1,5 +1,16 @@
 # 造型确认记录
 
+## 红头巾男子与座前近景等四图
+
+四张平台配图均未采纳，不计入分集配图、截图或色卡。Lemino 仅核到图片直链，未核到对应分集页。下列集号只用于查找前后镜头。
+
+|来源与缩略图|候选人及可见范围|待核依据|
+|---|---|---|
+|[<img src="https://img.lemino.docomo.ne.jp/cms/a113a7b/a113a7b_w1.jpg?auto=webp&quality=75&width=3840" width="300" alt="Lemino · 林间侧脸">](https://img.lemino.docomo.ne.jp/cms/a113a7b/a113a7b_w1.jpg?auto=webp&quality=75&width=3840)<br>[Lemino · 林间侧脸](https://img.lemino.docomo.ne.jp/cms/a113a7b/a113a7b_w1.jpg?auto=webp&quality=75&width=3840)|[R067C · 黄铁](../characters/C067/#待核图片)　画左向左侧立，红头巾下露黑发与长鬓，一手叉腰。灰绿外层内露白袖，深腰带下垂布结。腿脚出画。<br><br>[R001J · 中岛阳子](../characters/C001/#待核图片)　画右低头向左，眉心收紧，眼下有亮点。红发垂在耳前，仅见一小段灰领，头顶与肩下出画。|R067C　与 R067 的红头巾、鬓角和交领相似。需在第 7、8 集旅艺人同行镜头核实称呼与衣层。<br><br>R001J　与 DA08-C001 对照眼下亮点和发束。尚未核实是否同一镜头，不计作行旅装新角度。|
+|[<img src="https://img.myvideo.net.tw/images/MUS030/0001/6165/202105140939476886_2016.jpg" width="300" alt="MyVideo 第6集 · 座前近景">](https://www.myvideo.net.tw/details/0/328617)<br>[MyVideo 第6集 · 座前近景](https://www.myvideo.net.tw/details/0/328617)|[R063B · 舒荣](../characters/C063/#待核图片)　正面坐姿，头顶金色长钗向两侧伸出，暗红披肩压住黑衣，前景灰色轮廓上可见缠带，腿脚受挡。|R063B　与 PAG056-C063 对照发钗及衣结。第 6 集配图没有逐人署名，舒荣配音列于第 13 集。需查是否同一人，前景局部另核。|
+|[<img src="https://img.lemino.docomo.ne.jp/cms/a113a7d/a113a7d_w1.jpg?auto=webp&quality=75&width=3840" width="300" alt="Lemino · 蓝天下回望">](https://img.lemino.docomo.ne.jp/cms/a113a7d/a113a7d_w1.jpg?auto=webp&quality=75&width=3840)<br>[Lemino · 蓝天下回望](https://img.lemino.docomo.ne.jp/cms/a113a7d/a113a7d_w1.jpg?auto=webp&quality=75&width=3840)|[R030E · 尚隆](../characters/C030/#待核图片)　微仰拍，黑发低束，粉色发带垂在画左，白翻领敞开，浅蓝灰外衣镶深边，腰下出画。|R030E　与 UN10-C030 的领形相近，表情为睁眼微笑。需核实与阳子、乐俊相遇的前后镜头及集号。|
+|[<img src="https://img.lemino.docomo.ne.jp/cms/a113a87/a113a87_w1.jpg?auto=webp&quality=75&width=3840" width="300" alt="Lemino · 花前侧脸">](https://img.lemino.docomo.ne.jp/cms/a113a87/a113a87_w1.jpg?auto=webp&quality=75&width=3840)<br>[Lemino · 花前侧脸](https://img.lemino.docomo.ne.jp/cms/a113a87/a113a87_w1.jpg?auto=webp&quality=75&width=3840)|[R002D · 景麒](../characters/C002/#待核图片)　画右侧脸向左，浅金发沿面侧垂下，白色高领下露深色衣缘。画左为绿发戴额饰者。胸以下出画。|R002D　与 DA20-C002 对照立领。需分辨蓬山对谈与予王回忆，不凭花木判定时期，也不指认左侧人物。|
+
 ## 阵前相对
 
 [<img src="https://stat.ameba.jp/user_images/20200626/23/walkman0122/bb/80/p/o1080081314780230207.png" width="480" alt="阵前相对">](https://ameblo.jp/walkman0122/entry-12608973380.html)
