@@ -150,7 +150,7 @@ for key, ep, cid, view, phase, digest, part, x, y, rgb, feet, body, supplement i
         previews[cid][-1].update(provider='Lemino', size=[1920,1080] if stem == 'LE44' else [3840,2160],
             supplemental_view=(supplement == '1'))
     elif prefix == 'MY':
-        previews[cid][-1].update(provider='MyVideo', size=[1000,628],
+        previews[cid][-1].update(provider='MyVideo', size=[1000,726] if stem == 'MY17' else [1000,628],
             supplemental_view=(supplement == '1'))
     elif prefix == 'DA':
         previews[cid][-1].update(provider='dアニメストア', size=[208,117],
