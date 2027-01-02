@@ -59,8 +59,25 @@
   ],
   "artbook_pages": "40，月之影白心上60–61（久远之庭18–19，展目27，仅目录），风之万里下封底，青阳之曲19（仅展目）",
   "turnaround": "未核齐",
-  "missing": "渡海配图已见展开翼和前臂，缺完整翼端、足部与带时间码正片",
+  "missing": "渡海配图已见展开翼和前臂，缺完整翼端、足部与带时间码正片，R051A 待核",
   "production_ready": false,
+  "review_candidates": [
+    {
+      "id": "R051A",
+      "source": "https://www.pinterest.com/pin/youko-hyouki-kaiko-juuni-kokkitwelve-kingdoms-anime--393502086167481864/",
+      "image": "https://i.pinimg.com/736x/bd/95/90/bd9590f49b6863f15da0580e44990469.jpg",
+      "work": "Pinterest · 云间侧向骑乘",
+      "notes": "后方白翼高举，画右翼长羽下垂。一臂垂至兽身侧，指端分开。下肢与兽背交叠。",
+      "status": "未采纳，身份或时期及时间码待核",
+      "date": "2027-01-02",
+      "review_question": "与 UN02-C051 对照翼尖与前臂，需核实是否仅扩展原构图。无法判断足爪。",
+      "project_approved": false,
+      "evidence": "third_party",
+      "variant": null,
+      "episode": null,
+      "time": null
+    }
+  ],
   "episode_images": [
     {
       "id": "DA02-C051",
@@ -122,9 +139,9 @@
       "sha256": "c818a83c9d6ae705a26601a0e479314aaaabe0c3a7587fc3e0ef7562b8d1b27b",
       "view": "左向斜面",
       "variant": "crossing02",
-      "notes": "左向斜面。额心有纵向紫纹，画右颊纹上宽下尖，眼尾向外拉长。颈侧羽片向胸前翻，翼端与下身出画。仅补 DA02 细节。",
+      "notes": "左向斜面。额心有纵向紫纹，画右颊纹上宽下尖，眼尾向外拉长。颈侧羽片向胸前翻，翼端与下身出画。仅补 DA02 细节。Lemino 同构图中，芥瑚额前翎羽向画左上弯出，眉上两片紫纹与额心纵纹分开。画右颊纹末端内弯，颈前长羽盖住阳子背部。",
       "status": "已验图，时间码待核",
-      "date": "2026-12-28",
+      "date": "2027-01-02",
       "feet_visible": false,
       "full_body": false,
       "preview_sample": {

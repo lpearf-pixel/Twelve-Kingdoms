@@ -1,5 +1,14 @@
 # 造型确认记录
 
+## 渡海骑乘与蓝夜兽形
+
+第一张为新外链，第二张为已有 R056B 的图注更正与骑乘者补注。两图均未采纳。各自的背景、同行者和取景范围分开核对，不从小说插图推定 TV 身份。
+
+|来源与缩略图|候选人及可见范围|待核依据|
+|---|---|---|
+|[<img src="https://i.pinimg.com/736x/bd/95/90/bd9590f49b6863f15da0580e44990469.jpg" width="300" alt="Pinterest · 云间侧向骑乘">](https://www.pinterest.com/pin/youko-hyouki-kaiko-juuni-kokkitwelve-kingdoms-anime--393502086167481864/)<br>[Pinterest · 云间侧向骑乘](https://www.pinterest.com/pin/youko-hyouki-kaiko-juuni-kokkitwelve-kingdoms-anime--393502086167481864/)|[R056C · 骠骑](../characters/C056/#待核图片)　兽首向左，黑鬃后掠，肩有浅色环状纹，喉腹与四肢内侧偏红棕。前爪一伸一屈，后腿重叠，尾尖浅色分节。头尾均在画内。<br><br>[R001P · 中岛阳子](../characters/C001/#待核图片)　前方侧坐，棕红长发散在背后，深色长袖与短褶裙，浅色袜段贴着兽身，鞋与暗纹难分。<br><br>[R051A · 芥瑚](../characters/C051/#待核图片)　后方白翼高举，画右翼长羽下垂。一臂垂至兽身侧，指端分开。下肢与兽背交叠。|R056C　转载标题标作驃騎。与 UN02-C001 的坐骑局部及 R056B 核对肩纹。未核是否同一镜头的宽幅版本，不能作为独立正片或四足齐全侧视。<br><br>R001P　与 UN02-C001 对照坐姿及发束。原片时间码待核，不能由转载标题确认集数或鞋形。<br><br>R051A　与 UN02-C051 对照翼尖与前臂，需核实是否仅扩展原构图。无法判断足爪。|
+|[<img src="https://renote.net/files/blobs/proxy/eyJfcmFpbHMiOnsiZGF0YSI6MTA4OTYyLCJwdXIiOiJibG9iX2lkIn19--07d865432ee15934f078bdbc60e6b622966f8888/20180912232811cb9.jpg" width="300" alt="RENOTE · 蓝夜骑乘">](https://renote.net/articles/9630/page/2)<br>[RENOTE · 蓝夜骑乘](https://renote.net/articles/9630/page/2)|[R001Q · 中岛阳子](../characters/C001/#待核图片)　画右上向左前倾，长发向后飘，深色上衣与褶裙，近腿可见白袜及深鞋，远腿受遮。|R001Q　与 R056B 共用一图。需核实骑乘者身份及校服时期，不从坐骑反推身份，也不归入第27集。|
+
 ## 回廊站姿与水边跪坐及草地同行
 
 三张第三方外链均待核。草地图还需核实是否为衍生绘图。各人分开确认，不计入正片截图、平视侧背全身或取色。
@@ -400,7 +409,7 @@ UN20 · U-NEXT 第 20 集。白短袖、灰裤，腿脚被裁。门牌只能确�
 
 [![R056B](https://renote.net/files/blobs/proxy/eyJfcmFpbHMiOnsiZGF0YSI6MTA4OTYyLCJwdXIiOiJibG9iX2lkIn19--07d865432ee15934f078bdbc60e6b622966f8888/20180912232811cb9.jpg)](https://renote.net/articles/9630/page/2)
 
-R056B · [RENOTE 图注](https://renote.net/articles/9630/page/2) · 暗红背景，前景兽首斜向画左，黄眼、露齿、肩部浅纹，足爪和尾部不全。后方可见红发校服人物。红光偏色，禁作标准色。 图注称驃騎，缺少连续镜头与原始出处。是否仅采纳作兽形头肩参考？ 未采纳。与下方第 27 集的 R056 分开，不能据此给另一只骑兽定名。
+R056B · [RENOTE 图注](https://renote.net/articles/9630/page/2) · 本次外链显示蓝色夜空。兽首朝左，耳尖后倾，露齿，肩部有浅色弯纹，肋侧有数道浅色长纹。近侧前爪、后腿及尾端出画。背上有散发骑乘者。撤回旧注的暗红背景、黄眼及红光判断。 图注称驃騎，缺少连续镜头与原始出处。是否仅采纳作兽形头肩参考？ 未采纳。与下方第 27 集的 R056 分开，不能据此给另一只骑兽定名。
 
 ## 芳国等八张待核图
 

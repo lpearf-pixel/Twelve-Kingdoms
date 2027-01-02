@@ -1,5 +1,15 @@
 # 分集彩色参考
 
+## 渡海回望同构图
+
+[<img src="https://img.lemino.docomo.ne.jp/cms/a113a75/a113a75_w1.jpg?auto=webp&quality=75&width=3840" width="340" alt="阳子回望与芥瑚额纹">](https://lemino.docomo.ne.jp/contents/Y3JpZDovL3BsYWxhLmlwdHZmLmpwL3ZvZC8wMDAwMDAwMDAwXzAwbGtpOXlpYTg%3D)
+
+[Lemino 第 2 集](https://lemino.docomo.ne.jp/contents/Y3JpZDovL3BsYWxhLmlwdHZmLmpwL3ZvZC8wMDAwMDAwMDAwXzAwbGtpOXlpYTg%3D)与 DA02、FD02 对照，仅补可见细节，时间码待核。左缘鬃毛不足以认定坐骑。
+
+FD02-C001 · Lemino 同构图中，阳子回望时口微张，视线偏向画左，额发分束盖住部分眉线。肩后浅色领线被垂发截断，下颌下方可见手指搭在深色鬃毛边缘。
+
+FD02-C051 · Lemino 同构图中，芥瑚额前翎羽向画左上弯出，眉上两片紫纹与额心纵纹分开。画右颊纹末端内弯，颈前长羽盖住阳子背部。
+
 ## 阳子暮色中的包布剑柄
 
 ABEMA 第 45 集配图（节目编号 142-2_s1_p45，thumb001）。播出页有地区限制，已看图片直链，未核正片时间码。与 DA45-C001 瀑布侧身分列。可与 [Y0602](../assets/stills/ep06/16-00.jpg) 比较肩后包布，缺少腰片和下装，无法判定同装。暖光下按直链回读尺寸从左上角取 5×5 像素逐通道中位数，单列配图色。
@@ -295,7 +305,7 @@ Hulu 横图与表内 SHA-256 一致。以左上角为原点取 5×5 像素逐通
 |分集配图与出处|人物与可见范围|
 |---|---|
 |[![第 40 集](https://i.fod.fujitv.co.jp/img/program/5550/episode/5550110040_a2d03684caec74056b11643d5bed4cc2f.jpg?lt=Thu%2C+10+Aug+2023+09%3A25%3A03+GMT)](https://bangumi.org/seasons/37904)|[祥琼](../characters/C005/) · FD40-C005 · 近正面持杯。左后方蓝紫长发分垂，额前两绺向内弯。砖红肩衣内露粉色交领和金色颈饰，一手扶白杯、一手托底。腰以下及鞋出画，站坐待核。 外层肩衣 (420,435) `#AA5C52`|
-|[![第 2 集](https://i.fod.fujitv.co.jp/img/program/5550/episode/5550110002_a2d037cfe1e8bbf201b0f4e858126a1e3.jpg?lt=Thu%2C+10+Aug+2023+09%3A25%3A02+GMT)](https://bangumi.org/seasons/37904?order=DESC&page=2)|[芥瑚](../characters/C051/) · FD02-C051 · 左向斜面。额心有纵向紫纹，画右颊纹上宽下尖，眼尾向外拉长。颈侧羽片向胸前翻，翼端与下身出画。仅补 DA02 细节。 颊纹 (674,249) `#8E808D`<br>[中岛阳子](../characters/C001/) · FD02-C001 · 左向回首。画左张口回望，耳前一绺头发向外弯。水手领浅线沿肩背下折，长发盖住后领，羽片遮身，鞋出画。仅补 DA02 细节。 发束暗面 (458,348) `#544133`|
+|[![第 2 集](https://i.fod.fujitv.co.jp/img/program/5550/episode/5550110002_a2d037cfe1e8bbf201b0f4e858126a1e3.jpg?lt=Thu%2C+10+Aug+2023+09%3A25%3A02+GMT)](https://bangumi.org/seasons/37904?order=DESC&page=2)|[芥瑚](../characters/C051/) · FD02-C051 · 左向斜面。额心有纵向紫纹，画右颊纹上宽下尖，眼尾向外拉长。颈侧羽片向胸前翻，翼端与下身出画。仅补 DA02 细节。Lemino 同构图中，芥瑚额前翎羽向画左上弯出，眉上两片紫纹与额心纵纹分开。画右颊纹末端内弯，颈前长羽盖住阳子背部。 颊纹 (674,249) `#8E808D`<br>[中岛阳子](../characters/C001/) · FD02-C001 · 左向回首。画左张口回望，耳前一绺头发向外弯。水手领浅线沿肩背下折，长发盖住后领，羽片遮身，鞋出画。仅补 DA02 细节。Lemino 同构图中，阳子回望时口微张，视线偏向画左，额发分束盖住部分眉线。肩后浅色领线被垂发截断，下颌下方可见手指搭在深色鬃毛边缘。 发束暗面 (458,348) `#544133`|
 |[![第 4 集](https://i.fod.fujitv.co.jp/img/program/5550/episode/5550110004_a2d03f3da3bdb440268b752ba5a8d9bb6.jpg?lt=Thu%2C+10+Aug+2023+09%3A25%3A02+GMT)](https://bangumi.org/seasons/37904?order=DESC&page=2)|[苍猿](../characters/C049/) · FD04-C049 · 近正面托面具。画左手从下方托住斜置面具，画右手扣住另一面具的侧缘。两腕浅色袖口外翻，腰结下端和脚出画。绿光偏色。仅补 DA04 细节。 外衣受光面 (452,363) `#6FA26A`|
 |[![第 15 集](https://i.fod.fujitv.co.jp/img/program/5550/episode/5550110015_a2d03bf1a067c9db7dca412dd487aa9ef.jpg?lt=Thu%2C+10+Aug+2023+09%3A25%3A02+GMT)](https://bangumi.org/seasons/37904?order=DESC&page=2)|[白汕子](../characters/C024/) · FD15-C024 · 闭眼俯首偏左。双眼闭合，白发从额中分向两侧。双手在金色卵果旁相叠，细长指尖朝上，近侧肩头可见，兽身和足部出画。仅补 DA15 细节。 手背亮面 (365,392) `#E5E2D9`|
 |[![第 24 集](https://i.fod.fujitv.co.jp/img/program/5550/episode/5550110024_a2d03c7974864f166a3d761aa4e31e7d2.jpg?lt=Thu%2C+10+Aug+2023+09%3A25%3A02+GMT)](https://bangumi.org/seasons/37904)|[梨耀](../characters/C044/) · FD24-C044 · 右向斜面。画左金色耳环下悬三根细坠，中间稍长。鬓花后斜伸两支金色长饰，手指戴多道金环，指甲深红。肩以下及鞋出画。仅补 DA24 细节。 鬓花 (376,67) `#B86C86`|
