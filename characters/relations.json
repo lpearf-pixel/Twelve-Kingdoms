@@ -33,6 +33,39 @@
     "evidence": "novel_text"
   },
   {
+    "subject": "C084",
+    "object": "C021",
+    "subject_name": "吕迫",
+    "object_name": "泰麒",
+    "relation": "进香时自报姓名并讲述从商经历",
+    "period": "TV 第18集英文转录，接在泰麒提出外出之后。泰麒随后解释没有机会打断他，谈话较长不能证明获选。待核原声。",
+    "source": "TV 第18集 · 非官方英文字幕转录，待对日语原声",
+    "url": "https://www.subtitlecat.com/subs/1692/The%20Twelve%20Kingdoms%20-%2018..html",
+    "evidence": "tv_dialogue_secondary"
+  },
+  {
+    "subject": "C023",
+    "object": "C021",
+    "subject_name": "李斋",
+    "object_name": "泰麒",
+    "relation": "介绍天马飞燕，随后自报姓名与将军身份",
+    "period": "TV 第18集英文转录，泰麒询问天马会不会咬人之后才听到李斋自我介绍。待核原声，不能前推知情时间。",
+    "source": "TV 第18集 · 非官方英文字幕转录，待对日语原声",
+    "url": "https://www.subtitlecat.com/subs/1692/The%20Twelve%20Kingdoms%20-%2018..html",
+    "evidence": "tv_dialogue_secondary"
+  },
+  {
+    "subject": "C021",
+    "object": "C092",
+    "subject_name": "泰麒",
+    "object_name": "飞燕",
+    "relation": "询问能否再来看飞燕",
+    "period": "TV 第18集英文转录，听过李斋自我介绍后、蓉可被叫走前。只记探望意愿，未据此认定已经重访。",
+    "source": "TV 第18集 · 非官方英文字幕转录，待对日语原声",
+    "url": "https://www.subtitlecat.com/subs/1692/The%20Twelve%20Kingdoms%20-%2018..html",
+    "evidence": "tv_dialogue_secondary"
+  },
+  {
     "subject": "C068",
     "object": "C001",
     "subject_name": "冗祐",

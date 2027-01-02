@@ -1,5 +1,7 @@
 # 人物模型资产总览
 
+[飞燕第 18 集线索](stills.md#飞燕) · [翼兽与两人](design-review.md#飞燕与李斋和幼年泰麒)仅列待核。新增 1 张外链、3 条人物候选，不计入正片截图。
+
 [骠骑与同乘者待核](design-review.md#渡海骑乘与蓝夜兽形) · 新增一张外链，旧图 R056B 更正背景并补列骑乘者。第 2 集[阳子与芥瑚](episode-images.md#渡海回望同构图)补注，不增截图。
 
 [回廊、水边与草地同框图待核](design-review.md#回廊站姿与水边跪坐及草地同行) · 3 张外链，按人列出 10 条候选。未计入已核画面。
@@ -922,7 +924,7 @@ Tubi 第 18 集 11:45，画左白汕子与画右蓉可低头，泰麒在前景�
 
 [珠晶宫装与景麒兽形](episode-images.md#珠晶宫装与景麒兽形) · 第 27 集仰视可对照珠晶腰结、垂带与袖口，鞋未入画，限在位期。第 25 集阳子戴冠坐姿与初敕站姿分查。
 
-[黄昏之岸卷封](portraits.md#黄昏之岸卷封) · 用 `twilight_cover` 查询阳子、李斋、泰麒。飞燕和氾麟先查出版资料。
+[黄昏之岸卷封](portraits.md#黄昏之岸卷封) · 用 `twilight_cover` 查询阳子、李斋、泰麒。飞燕另查 TV 第18集对白，氾麟先查出版资料。
 
 [吕迫与少春待核](design-review.md#吕迫与少春待核) · R084、R086 只列入待审区，仍缺带时间码的正片图。
 
@@ -958,7 +960,7 @@ Tubi 第 18 集 11:45，画左白汕子与画右蓉可低头，泰麒在前景�
 
 [逐镜看图](stills.md) · [按人物筛选](../data/character-assets.csv) · [取色坐标](../data/character-colors.csv) · [画集查页](model-sheets.md)
 
-首批 51 人中 30 人已有正片截图。扩展后共 118 个角色，其中 32 个有截图，29 个先查出版资料，57 个有候选集待核正片。包装群像不计入个人截图。每行的图片链接通往该角色的全部镜头。画集页码据[大阪展清单](https://yamadakawaraban.ninja-web.net/TVanimationTwelveKingdomsCharacterBlueprintList_osaka20240502.pdf)对照，供查阅纸本使用。未取得的页图不计入可用视角。
+首批 51 人中 30 人已有正片截图。扩展后共 118 个角色，其中 32 个有截图，28 个先查出版资料，58 个有候选集待核正片。包装群像不计入个人截图。每行的图片链接通往该角色的全部镜头。画集页码据[大阪展清单](https://yamadakawaraban.ninja-web.net/TVanimationTwelveKingdomsCharacterBlueprintList_osaka20240502.pdf)对照，供查阅纸本使用。未取得的页图不计入可用视角。
 
 ## 更夜与元州往事
 

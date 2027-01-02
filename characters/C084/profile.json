@@ -13,7 +13,19 @@
   "frames": [],
   "colors": [],
   "publications": [],
-  "relations": [],
+  "relations": [
+    {
+      "subject": "C084",
+      "object": "C021",
+      "subject_name": "吕迫",
+      "object_name": "泰麒",
+      "relation": "进香时自报姓名并讲述从商经历",
+      "period": "TV 第18集英文转录，接在泰麒提出外出之后。泰麒随后解释没有机会打断他，谈话较长不能证明获选。待核原声。",
+      "source": "TV 第18集 · 非官方英文字幕转录，待对日语原声",
+      "url": "https://www.subtitlecat.com/subs/1692/The%20Twelve%20Kingdoms%20-%2018..html",
+      "evidence": "tv_dialogue_secondary"
+    }
+  ],
   "candidate_episodes": [
     18,
     19

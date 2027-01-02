@@ -7,7 +7,7 @@
   ],
   "group": "戴国与蓬山",
   "role": "天马，姬路展目144列名",
-  "focus": "头部、翼与四肢轮廓，小说〈冬荣〉另查颈部与被毛",
+  "focus": "头部、翼与四肢轮廓，小说〈冬荣〉另查颈部与被毛，第18集查李斋自报姓名前的天马与笼头",
   "variants": [
     {
       "id": "sea_catalog",
@@ -26,6 +26,17 @@
   "colors": [],
   "publications": [],
   "relations": [
+    {
+      "subject": "C021",
+      "object": "C092",
+      "subject_name": "泰麒",
+      "object_name": "飞燕",
+      "relation": "询问能否再来看飞燕",
+      "period": "TV 第18集英文转录，听过李斋自我介绍后、蓉可被叫走前。只记探望意愿，未据此认定已经重访。",
+      "source": "TV 第18集 · 非官方英文字幕转录，待对日语原声",
+      "url": "https://www.subtitlecat.com/subs/1692/The%20Twelve%20Kingdoms%20-%2018..html",
+      "evidence": "tv_dialogue_secondary"
+    },
     {
       "subject": "C092",
       "object": "C023",
@@ -60,11 +71,21 @@
       "evidence": "novel_text"
     }
   ],
-  "candidate_episodes": [],
+  "candidate_episodes": [
+    18
+  ],
   "artbook_pages": "《青阳之曲》26、27页（展目143、144），未验原页，风之海，白心下25页（54），与泰麒、李斋、蓉可同列，仅展目，白银卷三125页（青阳之曲101，展目177，仅目录）",
   "turnaround": "未核齐",
-  "missing": "待查封底单独构图和全身三面",
+  "missing": "缺首张可辨正片图，待查封底单独构图和全身三面，R092C 待核",
   "production_ready": false,
+  "non_cast_candidates": [
+    {
+      "episode": 18,
+      "kind": "dialogue_only",
+      "source": "https://www.subtitlecat.com/subs/1692/The%20Twelve%20Kingdoms%20-%2018..html",
+      "note": "英文转录称天马为 Hien。仅定位对白，不是个人配音署名，未据此认定画面。"
+    }
+  ],
   "review_candidates": [
     {
       "id": "R092B",
@@ -81,9 +102,30 @@
       "episode": null,
       "time": null,
       "image_bottom": "https://www.shinchosha.co.jp/12kokuki/img/log/20140227_2.png"
+    },
+    {
+      "id": "R092C",
+      "source": "https://tenor.com/view/twelve-kingdoms-anime-beast-anime-creature-anime-fantasy-gif-24354564",
+      "image": "https://media.tenor.com/DRR9OmihTy0AAAAe/twelve-kingdoms-anime-beast.png",
+      "work": "Tenor · 翼兽与两人",
+      "notes": "居中偏正面，灰黑尖耳与长吻，头向画右下方低垂。红棕笼头绕过鼻梁，双翼在肩后隆起，白色胸毛可见。翼下缘、四足及尾部不全。",
+      "status": "未采纳，身份或时期及时间码待核",
+      "date": "2027-01-02",
+      "review_question": "转载页未标集数和兽名。需对照第18集天马被叫作 Hien 的连续画面，不能凭白翼认定为飞燕或把 AT18 左侧白兽一并归档。",
+      "project_approved": false,
+      "evidence": "third_party",
+      "variant": null,
+      "episode": null,
+      "time": null
     }
   ],
   "knowledge_notes": [
+    {
+      "source": "TV 第18集 · 非官方英文字幕转录，待对日语原声",
+      "url": "https://www.subtitlecat.com/subs/1692/The%20Twelve%20Kingdoms%20-%2018..html",
+      "kind": "TV 台词定位（待核）",
+      "notes": "英文转录先提到有翼的犬形动物，再称其为天马并说出 Hien。按泰麒请求触摸、询问是否会咬人、李斋报姓名的顺序找镜头。未核原声，AT18 的白兽和 R092C 均未据此认定。"
+    },
     {
       "source": "姬路展目54 · 仅目录",
       "url": "https://yamadakawaraban.ninja-web.net/event2025_12himeji_Episode_Novel_TwelveKingdoms_Illustration.pdf#page=2",

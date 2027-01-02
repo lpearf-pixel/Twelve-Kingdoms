@@ -279,6 +279,17 @@
   "relations": [
     {
       "subject": "C023",
+      "object": "C021",
+      "subject_name": "李斋",
+      "object_name": "泰麒",
+      "relation": "介绍天马飞燕，随后自报姓名与将军身份",
+      "period": "TV 第18集英文转录，泰麒询问天马会不会咬人之后才听到李斋自我介绍。待核原声，不能前推知情时间。",
+      "source": "TV 第18集 · 非官方英文字幕转录，待对日语原声",
+      "url": "https://www.subtitlecat.com/subs/1692/The%20Twelve%20Kingdoms%20-%2018..html",
+      "evidence": "tv_dialogue_secondary"
+    },
+    {
+      "subject": "C023",
       "object": "C001",
       "subject_name": "李斋",
       "object_name": "中岛阳子",
@@ -372,8 +383,25 @@
   ],
   "artbook_pages": "66全身与背面 AG25b，67表情7态 AG25a（已核实拍），白银卷3封面（青阳之曲 32），《黄昏之岸》赠花图（页码待核），43页仅展目，黄昏卷封（青阳之曲26，已核出版社图），白心《风之海》下25页（54）、《黄昏之岸》下177页（157），仅展目，白银卷三125页（青阳之曲101，展目177，仅目录），白银卷一215页（展目165，仅目录），《白银之墟》卷四第二十章135页，《青阳之曲》106页（展目184，仅目录），《风之海》白心下80–81页（56），仅目录，实拍 66–67页佩剑长衣",
   "turnaround": "未核齐",
-  "missing": "同装全身正侧背核验",
+  "missing": "同装全身正侧背核验，R023A 待核",
   "production_ready": false,
+  "review_candidates": [
+    {
+      "id": "R023A",
+      "source": "https://tenor.com/view/twelve-kingdoms-anime-beast-anime-creature-anime-fantasy-gif-24354564",
+      "image": "https://media.tenor.com/DRR9OmihTy0AAAAe/twelve-kingdoms-anime-beast.png",
+      "work": "Tenor · 翼兽与两人",
+      "notes": "画左向右侧立，棕红长发，紫衣配双圆扣和深红腰带。腰前白结露出，翼缘遮住部分衣身，下摆与鞋出画。",
+      "status": "未采纳，身份或时期及时间码待核",
+      "date": "2027-01-02",
+      "review_question": "对照 TV18-16 的双扣、腰带与领缘。近侧衣领偏灰，需核是否同一场及同一套衣装，不移用小说〈冬荣〉皮甲。",
+      "project_approved": false,
+      "evidence": "third_party",
+      "variant": null,
+      "episode": null,
+      "time": null
+    }
+  ],
   "design_references": [
     {
       "id": "AC14538",

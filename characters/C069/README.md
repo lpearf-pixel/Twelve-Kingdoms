@@ -20,14 +20,16 @@
 
 - [祯卫](../C026/) → [醐孙](../C069/)　喝退醐孙（分集梗概） · TV 第17集，白汕子与醐孙交手后。醐孙自称为王，不能据此推断泰麒认可。具体对白待核。　[TV 第17集 · Bangumi 分集梗概（二手）](https://bgm.tv/ep/8870)
 
-## 出版目录线索
-
-**出版目录** · [姬路展目51 · 仅目录](https://yamadakawaraban.ninja-web.net/event2025_12himeji_Episode_Novel_TwelveKingdoms_Illustration.pdf#page=2)　《风之海》白心版上103页（第四章），《久远之庭》35页。展目51列泰麒、白汕子、醐孙。醐孙与两人对峙。目录未说明谁持锁链。原页未见。
-
 ## 配音与辨认线索
+
+**TV 台词定位（待核）** · [TV 第18集 · 非官方英文字幕转录，待对日语原声](https://www.subtitlecat.com/subs/1692/The%20Twelve%20Kingdoms%20-%2018..html)　蓉可被叫走后，英文转录中有人直呼醐孙，指出他被禁止升山。随后才出现要求带泰麒来和自称为王的对白。与此前吕迫自报姓名、李斋介绍天马两段分查，不能凭前景头巾或发色认人。
 
 **TV 配音定位** · [第17集配音表](https://www.mau2.com/anime/juunikokuki/ep/17)　醐孫署江川央生，另有三条醐孫の仲間。持链动作本身不足以确认是醐孙。
 
 **TV 配音定位** · [第18集配音表](https://www.mau2.com/anime/juunikokuki/ep/18)　醐孫仍署江川央生，醐孫の手下署小西克幸，呂迫署島香裕。随从与吕迫分查。
+
+## 出版目录线索
+
+**出版目录** · [姬路展目51 · 仅目录](https://yamadakawaraban.ninja-web.net/event2025_12himeji_Episode_Novel_TwelveKingdoms_Illustration.pdf#page=2)　《风之海》白心版上103页（第四章），《久远之庭》35页。展目51列泰麒、白汕子、醐孙。醐孙与两人对峙。目录未说明谁持锁链。原页未见。
 
 候选集号　16 17 18

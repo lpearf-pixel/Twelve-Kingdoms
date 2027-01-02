@@ -1,5 +1,13 @@
 # 造型确认记录
 
+## 飞燕与李斋和幼年泰麒
+
+[英文字幕转录](https://www.subtitlecat.com/subs/1692/The%20Twelve%20Kingdoms%20-%2018..html)中先出现天马名 Hien，后有李斋自报姓名。下图为第三方动图的静态预览，未见原片时间码，三项分别待核。与 R092B 卷封分开。
+
+|来源与缩略图|候选人及可见范围|待核依据|
+|---|---|---|
+|[<img src="https://media.tenor.com/DRR9OmihTy0AAAAe/twelve-kingdoms-anime-beast.png" width="300" alt="Tenor · 翼兽与两人">](https://tenor.com/view/twelve-kingdoms-anime-beast-anime-creature-anime-fantasy-gif-24354564)<br>[Tenor · 翼兽与两人](https://tenor.com/view/twelve-kingdoms-anime-beast-anime-creature-anime-fantasy-gif-24354564)|[R092C · 飞燕](../characters/C092/#待核图片)　居中偏正面，灰黑尖耳与长吻，头向画右下方低垂。红棕笼头绕过鼻梁，双翼在肩后隆起，白色胸毛可见。翼下缘、四足及尾部不全。<br><br>[R023A · 李斋](../characters/C023/#待核图片)　画左向右侧立，棕红长发，紫衣配双圆扣和深红腰带。腰前白结露出，翼缘遮住部分衣身，下摆与鞋出画。<br><br>[R021A · 泰麒](../characters/C021/#待核图片)　画右朝左仰头，黑发齐肩，发亮带在耳侧分段，深色衣肩有窄金边。胸下出画，双鞋不可见。|R092C　转载页未标集数和兽名。需对照第18集天马被叫作 Hien 的连续画面，不能凭白翼认定为飞燕或把 AT18 左侧白兽一并归档。<br><br>R023A　对照 TV18-16 的双扣、腰带与领缘。近侧衣领偏灰，需核是否同一场及同一套衣装，不移用小说〈冬荣〉皮甲。<br><br>R021A　需核是否为第18集幼年泰麒靠近天马的镜头。不能按黑发指认为蓬莱学生或回戴时期。|
+
 ## 渡海骑乘与蓝夜兽形
 
 第一张为新外链，第二张为已有 R056B 的图注更正与骑乘者补注。两图均未采纳。各自的背景、同行者和取景范围分开核对，不从小说插图推定 TV 身份。

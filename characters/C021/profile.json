@@ -800,6 +800,39 @@
   ],
   "relations": [
     {
+      "subject": "C084",
+      "object": "C021",
+      "subject_name": "吕迫",
+      "object_name": "泰麒",
+      "relation": "进香时自报姓名并讲述从商经历",
+      "period": "TV 第18集英文转录，接在泰麒提出外出之后。泰麒随后解释没有机会打断他，谈话较长不能证明获选。待核原声。",
+      "source": "TV 第18集 · 非官方英文字幕转录，待对日语原声",
+      "url": "https://www.subtitlecat.com/subs/1692/The%20Twelve%20Kingdoms%20-%2018..html",
+      "evidence": "tv_dialogue_secondary"
+    },
+    {
+      "subject": "C023",
+      "object": "C021",
+      "subject_name": "李斋",
+      "object_name": "泰麒",
+      "relation": "介绍天马飞燕，随后自报姓名与将军身份",
+      "period": "TV 第18集英文转录，泰麒询问天马会不会咬人之后才听到李斋自我介绍。待核原声，不能前推知情时间。",
+      "source": "TV 第18集 · 非官方英文字幕转录，待对日语原声",
+      "url": "https://www.subtitlecat.com/subs/1692/The%20Twelve%20Kingdoms%20-%2018..html",
+      "evidence": "tv_dialogue_secondary"
+    },
+    {
+      "subject": "C021",
+      "object": "C092",
+      "subject_name": "泰麒",
+      "object_name": "飞燕",
+      "relation": "询问能否再来看飞燕",
+      "period": "TV 第18集英文转录，听过李斋自我介绍后、蓉可被叫走前。只记探望意愿，未据此认定已经重访。",
+      "source": "TV 第18集 · 非官方英文字幕转录，待对日语原声",
+      "url": "https://www.subtitlecat.com/subs/1692/The%20Twelve%20Kingdoms%20-%2018..html",
+      "evidence": "tv_dialogue_secondary"
+    },
+    {
       "subject": "C024",
       "object": "C021",
       "subject_name": "白汕子",
@@ -1087,8 +1120,25 @@
   ],
   "artbook_pages": "高里要60校服全身、背面及西装外套，61表情7态。幼年人形62全身、背面及胸扣，63表情7态（已核实拍），白银卷1封面（青阳之曲 28），DVD 封绘 10（坐姿双鞋底），DVD 封绘 11，DVD 封绘 12，魔性の子封面（青阳之曲 6），《風の海 迷宮の岸》147页（已核上下图，页码据展目），《黄昏之岸》赠花图（页码待核），43页仅展目，初版《魔性之子》久远之庭5（已核封面），黄昏卷封（青阳之曲26，已核出版社图），白心《风之海》上103页（51）、下25页（54），仅展目，风之海新潮卷封（青阳之曲12，展目46），新潮社年龄专题两图（书页待核），白银卷一215、卷二31与307、卷三205与267、卷四381页（仅目录），总集篇封绘22（已核包装），蓝光内封120（已看内容物缩图），《魔性之子》55页美术室（青阳之曲36，已核出版社黑白图），白银卷一39页（展目162，仅目录），CD 封绘 25（核发行方图），新潮《魔性之子》第十一章海边479页，《青阳之曲》40页（展目13，仅目录），白心彩封 WH044 仅核缩略图，白心《黄昏之岸》下卷 WH142-C021 仅头部，出版封绘 SC03-C021 查幼年双扣和袖缘，《冬荣》新潮第9页、白心第17及55页（仅目录），《风之海》新潮55页（49）、白心上69页（50）、新潮265页（55）、白心下80–81页（56）、新潮307页（57）、白心下127页（58）、新潮377页（59），仅目录，动画设定画集封绘 AGC1-C021（出版色），实拍 120页幼年坐姿、62–63页幼年人形，画集另查10页幼年花冠、11页幼年侧身",
   "turnaround": "未核齐",
-  "missing": "蓬山左侧衣层可见，HU15 与 HU16 分别补翻领与肩衣，缺同装平视含鞋三面及回戴独立依据",
+  "missing": "蓬山左侧衣层可见，HU15 与 HU16 分别补翻领与肩衣，缺同装平视含鞋三面及回戴独立依据，R021A 待核",
   "production_ready": false,
+  "review_candidates": [
+    {
+      "id": "R021A",
+      "source": "https://tenor.com/view/twelve-kingdoms-anime-beast-anime-creature-anime-fantasy-gif-24354564",
+      "image": "https://media.tenor.com/DRR9OmihTy0AAAAe/twelve-kingdoms-anime-beast.png",
+      "work": "Tenor · 翼兽与两人",
+      "notes": "画右朝左仰头，黑发齐肩，发亮带在耳侧分段，深色衣肩有窄金边。胸下出画，双鞋不可见。",
+      "status": "未采纳，身份或时期及时间码待核",
+      "date": "2027-01-02",
+      "review_question": "需核是否为第18集幼年泰麒靠近天马的镜头。不能按黑发指认为蓬莱学生或回戴时期。",
+      "project_approved": false,
+      "evidence": "third_party",
+      "variant": null,
+      "episode": null,
+      "time": null
+    }
+  ],
   "episode_images": [
     {
       "id": "EP16-C021",

@@ -1,5 +1,7 @@
 # 人物档案库
 
+[飞燕第 18 集线索](../docs/stills.md#飞燕) · [翼兽与两人](../docs/design-review.md#飞燕与李斋和幼年泰麒)仅列待核。新增 1 张外链、3 条人物候选，不计入正片截图。
+
 [骠骑与同乘者待核](../docs/design-review.md#渡海骑乘与蓝夜兽形) · 新增一张外链，旧图 R056B 更正背景并补列骑乘者。第 2 集[阳子与芥瑚](../docs/episode-images.md#渡海回望同构图)补注，不增截图。
 
 [回廊、水边与草地同框图待核](../docs/design-review.md#回廊站姿与水边跪坐及草地同行) · 3 张外链，按人列出 10 条候选。未计入已核画面。
@@ -100,7 +102,7 @@
 |[卖糖玉叶](../characters/C065/)|金田朋子|3、5、7、8、27、28|
 |[碧霞玄君](../characters/C027/)|津田匠子|15、17、18、20、21|
 
-[黄昏之岸卷封](../docs/portraits.md#黄昏之岸卷封) · 用 `twilight_cover` 查询阳子、李斋、泰麒。飞燕和氾麟先查出版资料。
+[黄昏之岸卷封](../docs/portraits.md#黄昏之岸卷封) · 用 `twilight_cover` 查询阳子、李斋、泰麒。飞燕另查 TV 第18集对白，氾麟先查出版资料。
 
 [吕迫与少春待核](../docs/design-review.md#吕迫与少春待核) · R084、R086 只列入待审区，仍缺带时间码的正片图。
 
@@ -136,7 +138,7 @@
 
 分阶段查询会独立返回有时期依据的出版参考。仅有出版图时状态为 `publication_only`，不计入电视画面或动画核色。例：`python3 tools/lookup.py 泰麒 --variant return`。
 
-配音筛选只匹配个人署名。查找画面时直接按姓名或编号读取 `candidate_episodes`。其中 [5 条非具名线索](../docs/stills.md#配音与零截图人物对照)另列在 `non_cast_candidates`，包含来源和限制。迅雷第 38 集可用来找图，`--cast-episode` 仅匹配第 39 集。
+配音筛选只匹配个人署名。查找画面时直接按姓名或编号读取 `candidate_episodes`。其中 [6 条非具名线索](../docs/stills.md#配音与零截图人物对照)另列在 `non_cast_candidates`，包含来源和限制。迅雷第 38 集可用来找图，`--cast-episode` 仅匹配第 39 集。
 
 用 `python3 tools/lookup.py 玉葉 --cast-episode 28` 查卖糖玉叶，换成 39 查女官玉叶，换成 18 查碧霞玄君。[同名配音分集对照](../docs/stills.md#同名配音分集对照)按署名分人。集数只选择档案，返回范围仍由 `--variant` 决定。指定编号或完整别名时不切换人物，候选集不匹配会报错。不传集数时“玉叶”和“玉葉”沿用 C027。
 
