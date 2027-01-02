@@ -1,5 +1,7 @@
 # 十二国记｜原著与动画补完研究
 
+[行旅肩后与初敕襟边及恭国宫装下缘](docs/character-assets.md#行旅肩后与初敕襟边及恭国宫装下缘) · 3 张存图补注 4 条，新增 4 个取色点。第 27 集 05:42 供麒背立、珠晶坐姿，不计升山装。
+
 [祥琼回首与阳子横剑](docs/episode-images.md#祥琼回首与阳子横剑) · 第 31、36 集各一张配图。另有[石铺地面俯拍图](docs/design-review.md#石铺地面的三人)待核，未计入。
 
 [祥琼的花饰与阳子和尚隆的佩剑](docs/episode-images.md#祥琼的花饰与阳子和尚隆的佩剑) · 第 23、38、44 集各一张平台配图，均缺脚。
@@ -392,7 +394,7 @@
 
 [景麒](characters/C002/) · [乐俊](characters/C003/) · [铃](characters/C004/) · [祥琼](characters/C005/) · [泰麒](characters/C021/) · [骁宗](characters/C022/) · [李斋](characters/C023/) · [尚隆](characters/C030/) · [六太](characters/C031/)
 
-[姓名查询](characters/index.json) · [关系表](characters/relations.json) · [单人数据示例](characters/C001/profile.json)。个人页包含同框补注和新增取色，[66 张正片截图、108 条人物标注](docs/stills.md)与[492 个实测取色点](docs/character-assets.md)分开计数。
+[姓名查询](characters/index.json) · [关系表](characters/relations.json) · [单人数据示例](characters/C001/profile.json)。个人页包含同框补注和新增取色，[66 张正片截图、108 条人物标注](docs/stills.md)与[496 个实测取色点](docs/character-assets.md)分开计数。
 
 |[渡边老师](characters/C053/) · 01 集 10:36|[天犬](characters/C052/)与更夜 · 41 集 09:16|
 |---|---|
