@@ -1,5 +1,15 @@
 # 分集彩色参考
 
+## 祥琼的花饰与阳子和尚隆的佩剑
+
+Lemino 分集配图，时间码待核。保留黑边，从左上角起算，取 5×5 像素逐通道中位数。三张均不计入含鞋全身与正片色卡。
+
+|平台图|人物、角度与遮挡|配图取色|
+|---|---|---|
+|[<img src="https://img.lemino.docomo.ne.jp/cms/a113a8a/a113a8a_w1.jpg?auto=webp&quality=75&width=3840" width="310" alt="祥琼 · 花饰与高领">](https://lemino.docomo.ne.jp/contents/Y3JpZDovL3BsYWxhLmlwdHZmLmpwL3ZvZC8wMDAwMDAwMDAwXzAwbGtpOXl4d3k%3D)|[第 23 集](https://lemino.docomo.ne.jp/contents/Y3JpZDovL3BsYWxhLmlwdHZmLmpwL3ZvZC8wMDAwMDAwMDAwXzAwbGtpOXl4d3k%3D) · [祥琼](../characters/C005/) · LE23-C005 · `flowers23`。斜正面。蓝紫发向后梳起，两侧粉花下垂红穗。金黄耳坠垂至高领两旁，手指贴近胸前粉带。冠顶和腰以下出画，鞋不可见。与双手遮脸的 shock23 分查。|3840×2160 · 画左衣袖 (940, 1975) `#A5CEB0`|
+|[<img src="https://img.lemino.docomo.ne.jp/cms/a113a99/a113a99_w1.jpg?auto=webp&quality=75&width=3840" width="310" alt="中岛阳子 · 立领与剑柄">](https://lemino.docomo.ne.jp/contents/Y3JpZDovL3BsYWxhLmlwdHZmLmpwL3ZvZC8wMDAwMDAwMDAwXzAwbGtpOXo5MzU%3D)|[第 38 集](https://lemino.docomo.ne.jp/contents/Y3JpZDovL3BsYWxhLmlwdHZmLmpwL3ZvZC8wMDAwMDAwMDAwXzAwbGtpOXo5MzU%3D) · [中岛阳子](../characters/C001/) · LE38-C001 · `sword38`。左向斜面。红发束起，眉头下压，嘴唇闭合。画左剑柄斜出肩后，金色护手邻近浅青灰立领，画右露深色斜带。胸下及鞋出画。不能据此归入行旅装、初敕朝服或冠服。|3840×2160 · 浅色立领 (2330, 1629) `#839893`|
+|[<img src="https://img.lemino.docomo.ne.jp/cms/a113a9f/a113a9f_w1.jpg" width="310" alt="尚隆 · 持剑与宽翻领">](https://lemino.docomo.ne.jp/contents/Y3JpZDovL3BsYWxhLmlwdHZmLmpwL3ZvZC8wMDAwMDAwMDAwXzAwbGtpOXpkZzQ%3D)|[第 44 集](https://lemino.docomo.ne.jp/contents/Y3JpZDovL3BsYWxhLmlwdHZmLmpwL3ZvZC8wMDAwMDAwMDAwXzAwbGtpOXpkZzQ%3D) · [尚隆](../characters/C030/) · LE44-C030 · `blade44`。斜正面持剑。黑发中分，眉间收紧，嘴微张。画左握剑，另一手张开，宽白翻领叠在蓝灰衣面上，护手呈金色。腰下和鞋出画。画左红色局部不指认，不能从剑势推定交手对象。|1920×1080 · 画右肩衣 (1506, 771) `#4B6063`|
+
 ## 长廊上的四人
 
 [<img src="https://img.lemino.docomo.ne.jp/cms/a113a7f/a113a7f_w1.jpg?auto=webp&quality=75&width=3840" width="560" alt="阳子与乐俊在左，六太坐在栏上，尚隆站在右侧">](https://lemino.docomo.ne.jp/contents/Y3JpZDovL3BsYWxhLmlwdHZmLmpwL3ZvZC8wMDAwMDAwMDAwXzAwbGtpOXlwcHE%3D)
