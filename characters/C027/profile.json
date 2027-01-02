@@ -14,6 +14,12 @@
   "focus": "冠饰与礼服，第15集查耳后发环、圆坠与领扣，小说另查海桐泉首饰与笑容，小说另查风中站立仰望，分查耳下发环与圆坠",
   "variants": [
     {
+      "id": "art71",
+      "title": "出版 · 碧霞玄君（71 页）",
+      "note": "左页正面持圆扇，双侧发环、长耳坠和胸饰可辨。背视小图可见发饰及垂带，裙摆曳地遮鞋。与卖糖玉叶分档。",
+      "frame_ids": []
+    },
+    {
       "id": "sea_catalog",
       "title": "出版目录 · 风之海 迷宫之岸",
       "note": "按版本和章节分查。未验原页，角度、鞋履、形态和颜色待核，不计正片。",
@@ -34,7 +40,19 @@
   ],
   "frames": [],
   "colors": [],
-  "publications": [],
+  "publications": [
+    {
+      "id": "PAG071-C027",
+      "work": "动画设定画集 71 页",
+      "type": "原案线稿",
+      "notes": "碧霞玄君。左页正面持圆扇，双侧发环、长耳坠和胸饰可辨。背视小图可见发饰及垂带，裙摆曳地遮鞋。与卖糖玉叶分档。",
+      "source": "https://halcyonrealms.com/books/twelve-kingdoms-anime-settei-art-book-review/",
+      "image": "https://i0.wp.com/halcyonrealms.com/blogpics/twekingab20.jpg?resize=750%2C500&ssl=1",
+      "status": "实拍已看，页码据展目，颜色待定",
+      "date": "2027-01-02",
+      "variant": "art71"
+    }
+  ],
   "relations": [
     {
       "subject": "C027",
@@ -77,7 +95,7 @@
     20,
     21
   ],
-  "artbook_pages": "71a全身与背面 AG25c，71b表情4态 AG25d（姬路252、247，仅展目），新潮文库《风之海 迷宫之岸》55页，展目49与泰麒、白汕子同图（仅目录），白心《黄昏之岸》下177页（展目157），与李斋同列，仅目录",
+  "artbook_pages": "71a全身与背面 AG25c，71b表情4态 AG25d（姬路252、247，已核实拍），新潮文库《风之海 迷宫之岸》55页，展目49与泰麒、白汕子同图（仅目录），白心《黄昏之岸》下177页（展目157），与李斋同列，仅目录，实拍 71页碧霞玄君",
   "turnaround": "未核齐",
   "missing": "首张带时间码正片图、同装含鞋正侧背与发饰背面",
   "production_ready": false,

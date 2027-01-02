@@ -7,8 +7,14 @@
   ],
   "group": "蓬莱",
   "role": "阳子的同学",
-  "focus": "水手服和异世界装束，第1集树荫下校服胸结，第3集查胸结，第9集查肩带，DVD021 分查出版局部，AGC1 单查画集封绘",
+  "focus": "水手服和异世界装束，第1集树荫下校服胸结，第3集查胸结，第9集查肩带，DVD021 分查出版局部，AGC1 单查画集封绘，出版另查38页校服",
   "variants": [
+    {
+      "id": "art38",
+      "title": "出版 · 校服（38 页）",
+      "note": "右页近正面站立，灰色水手领、胸结、百褶裙、深色长袜与双鞋可辨。发顶贴照片上缘。",
+      "frame_ids": []
+    },
     {
       "id": "dvd021",
       "title": "出版 · DVD 十二国记的世界 · 月之影 影之海篇",
@@ -219,6 +225,17 @@
       "status": "新潮社公开封绘，仅限出版参考",
       "date": "2027-01-01",
       "variant": "agcover"
+    },
+    {
+      "id": "PAG038-C038",
+      "work": "动画设定画集 38 页",
+      "type": "原案线稿",
+      "notes": "校服。右页近正面站立，灰色水手领、胸结、百褶裙、深色长袜与双鞋可辨。发顶贴照片上缘。",
+      "source": "https://halcyonrealms.com/books/twelve-kingdoms-anime-settei-art-book-review/",
+      "image": "https://i0.wp.com/halcyonrealms.com/blogpics/twekingab09.jpg?resize=750%2C500&ssl=1",
+      "status": "实拍已看，页码据展目，颜色待定",
+      "date": "2027-01-02",
+      "variant": "art38"
     }
   ],
   "relations": [
@@ -285,7 +302,7 @@
     20,
     21
   ],
-  "artbook_pages": "38，DVD 封绘 7，总集篇封绘21（仅列名，位置未核），动画设定画集封绘 AGC1-C038（出版色）",
+  "artbook_pages": "38，DVD 封绘 7，总集篇封绘21（仅列名，位置未核），动画设定画集封绘 AGC1-C038（出版色），实拍 38页校服",
   "turnaround": "未核齐",
   "missing": "第2至3集水手服、第9集红褐领及第12集持剑装各缺含鞋正侧背",
   "production_ready": false,

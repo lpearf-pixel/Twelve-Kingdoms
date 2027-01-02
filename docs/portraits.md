@@ -1,5 +1,34 @@
 # 人物定装与造型参考
 
+[阵前同框 R001I、R002C](design-review.md#阵前相对) · 一图两条待核，未采纳。
+
+## 动画设定画集跨页核对
+
+[Halcyon Realms 书评](https://halcyonrealms.com/books/twelve-kingdoms-anime-settei-art-book-review/)由 yonghow 于 2024 年 4 月 22 日发布。[山田章博画集](https://www.shinchosha.co.jp/book/335934/)的实拍只引外链。以下 16 张跨页照片涉及 23 人、31 条分人记录，含同一人不同服装。按照片计数，不把每个表情、左右页或包装再版分别算作新图。
+
+**证据范围**　实拍可核构图与遮挡。页码依据题签、相邻画面及[姬路展目](https://yamadakawaraban.ninja-web.net/event2025_12himeji_Extra1_TVanimation_TwelveKingdoms_Illustration.pdf)对应，非逐页读出印刷页码。原案中侧脸只作表情参考。线稿纸面偏蓝，不据此上色。彩页为出版色，实拍有光照、色偏及页缝变形，不并入正片色卡。照片序号按来源文件名末两位。
+
+**第 120、121 页**　[大阪展目](https://yamadakawaraban.ninja-web.net/TVanimationTwelveKingdomsIllustrationList_osaka20240502.pdf)第 26、25 项与姬路 330、335 对应。照片 26 左页是供王与供麒，右页是骁宗与泰麒。原有 BX3I、BX2I 继续指向发行方总览。此处补内封细节，不增加独立服装版本。
+
+|跨页实拍|页码、人物与可见范围|
+|---|---|
+|[<img src="https://i0.wp.com/halcyonrealms.com/blogpics/twekingab26.jpg?resize=750%2C500&ssl=1" width="365" alt="画集实拍 26">](https://halcyonrealms.com/books/twelve-kingdoms-anime-settei-art-book-review/)|[珠晶](../characters/C017/) · 121 页 · PAG121-C017 · `box3_inner`　在位坐姿。左页前景近正面，冠饰下两侧垂紫红穗，肩穗下接浅黄绿宽袖。右手持扇置膝前，紫结与浅蓝垂带压在裙上。裙底出画，鞋不可见。<br><br>[供麒](../characters/C018/) · 121 页 · PAG121-C018 · `box3_inner`　在位人形。左页后方近正面站立，长金发沿肩垂下，蓝紫外袍配宽白领和白袖缘，双手合在胸前。头顶被裁，下身受椅背及珠晶遮挡，未见鞋。<br><br>[泰麒](../characters/C021/) · 120 页 · PAG120-C021 · `box2_inner`　幼年坐姿。右页下方近正面，黑色长发披肩，深蓝上衣配双圆扣，白裤屈膝。足部未完整展示，不能套作回戴服。<br><br>[骁宗](../characters/C022/) · 120 页 · PAG120-C022 · `box2_inner`　披甲坐姿。右页后方近正面，白发后收，紫红披风罩深甲，右手扶剑。画左可见一只带橙色饰片的靴，另一侧受前景遮挡。|
+|[<img src="https://i0.wp.com/halcyonrealms.com/blogpics/twekingab16.jpg?resize=750%2C500&ssl=1" width="365" alt="画集实拍 16">](https://halcyonrealms.com/books/twelve-kingdoms-anime-settei-art-book-review/)|[泰麒](../characters/C021/) · 62–63 页 · PAG062-C021 · `art62`　幼年人形。右页正立，长袖垂至手背，领下双扣放大另绘。背向迈步时衣摆分层，双鞋及抬起的鞋底可见。左页有侧脸、闭眼笑和张口等表情。|
+|[<img src="https://i0.wp.com/halcyonrealms.com/blogpics/twekingab12.jpg?resize=750%2C500&ssl=1" width="365" alt="画集实拍 12">](https://halcyonrealms.com/books/twelve-kingdoms-anime-settei-art-book-review/)|[中岛阳子](../characters/C001/) · 44 页 · PAG044-C001 · `art44`　着物。右页正面站立，头巾包发，翻袖、交领与条纹围腰清楚，长褶裙下露双脚和交叉鞋带。侧面仅画头巾。<br><br>[中岛阳子](../characters/C001/) · 45 页 · PAG045-C001 · `art45`　景王武装。左页面向画右斜立，双手按剑，披风向画左展开，腰下有鳞片和宽裤。画右靴完整，画左脚与剑尖未画全。与初敕、冠服及行旅装分开。|
+|[<img src="https://i0.wp.com/halcyonrealms.com/blogpics/twekingab20.jpg?resize=750%2C500&ssl=1" width="365" alt="画集实拍 20">](https://halcyonrealms.com/books/twelve-kingdoms-anime-settei-art-book-review/)|[祯卫](../characters/C026/) · 70 页 · PAG070-C026 · `art70`　蓬山女仙。右页斜正面和斜背，头顶一对长耳，背后披带下接长裙，宽袖内沿有连续花纹。裙裾遮脚，另有垂耳和竖耳表情。<br><br>[玉叶](../characters/C027/) · 71 页 · PAG071-C027 · `art71`　碧霞玄君。左页正面持圆扇，双侧发环、长耳坠和胸饰可辨。背视小图可见发饰及垂带，裙摆曳地遮鞋。与卖糖玉叶分档。|
+|[<img src="https://i0.wp.com/halcyonrealms.com/blogpics/twekingab15.jpg?resize=750%2C500&ssl=1" width="365" alt="画集实拍 15">](https://halcyonrealms.com/books/twelve-kingdoms-anime-settei-art-book-review/)|[壁落人](../characters/C064/) · 58 页 · PAG058-C064 · `art58`　长袍。右页交领宽袖，肩有圆纹及独立纹样放大图。正面露双鞋，斜背可见两肩圆纹，脚部在照片下沿，另有侧脸和俯首。<br><br>[卖糖玉叶](../characters/C065/) · 59 页 · PAG059-C065 · `art59`　母女同行。左页前方双髻女孩，正面交领、束腰、宽裤和双鞋可辨，另有笑脸与皱眉。身后是母亲，不能据此认定 TV 同框人物。<br><br>[微真](../characters/C066/) · 59 页 · PAG059-C066 · `art59`　母女同行。左页后方题作玉叶之母，头巾束髻，宽袖，肩扛长杆。裙下双鞋局部被女儿挡住。母女称谓据题签，姓名沿用人物表。|
+|[<img src="https://i0.wp.com/halcyonrealms.com/blogpics/twekingab22.jpg?resize=750%2C500&ssl=1" width="365" alt="画集实拍 22">](https://halcyonrealms.com/books/twelve-kingdoms-anime-settei-art-book-review/)|[沃飞](../characters/C072/) · 90 页 · PAG090-C072 · `art90`　翼与尾。右页近正面张翼，手臂覆鳞，羽腿下露双爪，长尾在腿间盘绕。背视可辨翼根、脊线及尾尖，足部靠近照片底边。<br><br>[更夜](../characters/C035/) · 91 页 · PAG091-C035 · `art91`　幼年。左页正背赤足全身，短发盖耳，交领上衣与裤脚有破口。另有低头和回望，和执杖形态分开。|
+|[<img src="https://i0.wp.com/halcyonrealms.com/blogpics/twekingab19.jpg?resize=750%2C500&ssl=1" width="365" alt="画集实拍 19">](https://halcyonrealms.com/books/twelve-kingdoms-anime-settei-art-book-review/)|[更夜](../characters/C035/) · 68–69 页 · PAG068-C035 · `art68`　犬狼真君。右页戴兜帽执杖，胸甲卷纹有放大图，背向可见披巾尖角、腰结与护腿，前后双鞋均入画。左页有掀帽侧脸与束发后视。|
+|[<img src="https://i0.wp.com/halcyonrealms.com/blogpics/twekingab14.jpg?resize=750%2C500&ssl=1" width="365" alt="画集实拍 14">](https://halcyonrealms.com/books/twelve-kingdoms-anime-settei-art-book-review/)|[舒荣](../characters/C063/) · 56 页 · PAG056-C063 · `art56`　礼服。右页近正面，发钗横伸，外层垂至胸口，宽袖和衣摆有对称纹饰。另绘结饰、耳坠与表情，未见鞋。<br><br>[塙王](../characters/C047/) · 57 页 · PAG057-C047 · `art57`　王服。左页上方侧转，长须、冠带和肩鸟可辨，另画兜帽下的脸。披袍垂地，鞋未辨清。<br><br>[塙麟](../characters/C048/) · 57 页 · PAG057-C048 · `art57`　人形。左页下方斜侧回首，长直发披背，双臂收于花纹宽袖内。裙下仅见一侧鞋尖，旁有垂饰与侧脸。|
+|[<img src="https://i0.wp.com/halcyonrealms.com/blogpics/twekingab13.jpg?resize=750%2C500&ssl=1" width="365" alt="画集实拍 13">](https://halcyonrealms.com/books/twelve-kingdoms-anime-settei-art-book-review/)|[乐俊](../characters/C003/) · 52 页 · PAG052-C003 · `art52`　人形。右页斜正面，交叠衣襟与绳结腰带，下穿宽裤，双脚穿鞋入画。另见笑、惊、低眉等神态，不作鼠形取色。|
+|[<img src="https://i0.wp.com/halcyonrealms.com/blogpics/twekingab17.jpg?resize=750%2C500&ssl=1" width="365" alt="画集实拍 17">](https://halcyonrealms.com/books/twelve-kingdoms-anime-settei-art-book-review/)|[骁宗](../characters/C022/) · 64–65 页 · PAG064-C022 · `art64`　甲胄。右页正背全身，方格甲、护胫与双靴齐。正面披风斜覆一肩，背图露出甲片和剑鞘，不推断披风背面。左页另绘束发与侧脸。|
+|[<img src="https://i0.wp.com/halcyonrealms.com/blogpics/twekingab18.jpg?resize=750%2C500&ssl=1" width="365" alt="画集实拍 18">](https://halcyonrealms.com/books/twelve-kingdoms-anime-settei-art-book-review/)|[李斋](../characters/C023/) · 66–67 页 · PAG066-C023 · `art66`　佩剑长衣。右页斜正面双手按剑，宽腰带、护胫和双鞋入画。背面长发低束，未画同角度剑鞘。左页可比较开口与侧脸。|
+|[<img src="https://i0.wp.com/halcyonrealms.com/blogpics/twekingab21.jpg?resize=750%2C500&ssl=1" width="365" alt="画集实拍 21">](https://halcyonrealms.com/books/twelve-kingdoms-anime-settei-art-book-review/)|[祥琼](../characters/C005/) · 72 页 · PAG072-C005 · `art72`　十六岁。右页斜正面抱壶，布巾包头，短袖外层下露长袖，脚踝和双鞋入画。背向小图辫发下垂。<br><br>[祥琼](../characters/C005/) · 73 页 · PAG073-C005 · `art73`　王宫时期。左页正面持扇，高冠顶端靠近画边，斜襟花边接长摆，鞋被遮。另有背向小图与发饰侧视。|
+|[<img src="https://i0.wp.com/halcyonrealms.com/blogpics/twekingab09.jpg?resize=750%2C500&ssl=1" width="365" alt="画集实拍 09">](https://halcyonrealms.com/books/twelve-kingdoms-anime-settei-art-book-review/)|[苍猿](../characters/C049/) · 39 页 · PAG039-C049 · `art39`　少年形态。左页彩色屈腿姿势，黄绿短发，蓝衣裤、浅色袖口和两只裸足可辨。小图有背面与张口表情，不作直立三视图。<br><br>[杉本优香](../characters/C038/) · 38 页 · PAG038-C038 · `art38`　校服。右页近正面站立，灰色水手领、胸结、百褶裙、深色长袜与双鞋可辨。发顶贴照片上缘。|
+|[<img src="https://i0.wp.com/halcyonrealms.com/blogpics/twekingab08.jpg?resize=750%2C500&ssl=1" width="365" alt="画集实拍 08">](https://halcyonrealms.com/books/twelve-kingdoms-anime-settei-art-book-review/)|[尚隆](../characters/C030/) · 34–35 页 · PAG034-C030 · `art34`　宫内常服。右页前伸手，青绿外袖、红褐袖里、绿腰围和白飘带可辨。束发顶部和足部未完整入镜。左页有彩色斜侧脸与张口表情。|
+|[<img src="https://i0.wp.com/halcyonrealms.com/blogpics/twekingab10.jpg?resize=750%2C500&ssl=1" width="365" alt="画集实拍 10">](https://halcyonrealms.com/books/twelve-kingdoms-anime-settei-art-book-review/)|[中岛阳子](../characters/C001/) · 41 页 · PAG041-C001 · `art41`　破损校服。左页近正面站立，短袖及裙摆破损，画左手臂有缠带，两侧袜长不同，双鞋完整。与完好校服分查。|
+|[<img src="https://i0.wp.com/halcyonrealms.com/blogpics/twekingab24.jpg?resize=750%2C500&ssl=1" width="365" alt="画集实拍 24">](https://halcyonrealms.com/books/twelve-kingdoms-anime-settei-art-book-review/)|[中岛阳子](../characters/C001/) · 116 页 · PAG116-C001 · `art116`　披风武装坐姿。右页后方斜正面持剑，红披风覆盖胸甲，膝下被白兽遮挡，画右仅见一靴。不可据此补初敕鞋。<br><br>[景麒](../characters/C002/) · 116 页 · PAG116-C002 · `art116`　兽形卧姿。右页前景侧卧向右，独角斜伸，长鬃垂地，四肢屈伸相叠，蹄尖可见，尾毛近下边缘。<br><br>[尚隆](../characters/C030/) · 117 页 · PAG117-C030 · `art117`　坐姿。左页斜正面，头向画左，蓝绿披风、橄榄色衣层和花纹护腿可辨，双靴入画。<br><br>[六太](../characters/C031/) · 117 页 · PAG117-C031 · `art117`　屈膝坐姿。左页左上方低头抱膝，金发顶端被裁，深色外衣内露白色长袖，赤足相叠。|
+
 [行旅肩后与初敕襟边及恭国宫装下缘](character-assets.md#行旅肩后与初敕襟边及恭国宫装下缘) · 3 张存图补注 4 条，新增 4 个取色点。第 27 集 05:42 供麒背立、珠晶坐姿，不计升山装。
 
 [祥琼回首与阳子横剑](episode-images.md#祥琼回首与阳子横剑) · 第 31、36 集各一张配图。另有[石铺地面俯拍图](design-review.md#石铺地面的三人)待核，未计入。
@@ -45,7 +74,7 @@
 
 [<img src="https://ebook.shinchosha.co.jp/images/nami/2024/04/01/335934.jpg" width="355" alt="中岛阳子持剑全身及头部设定，山田章博绘">](https://www.shinchosha.co.jp/book/335934/)
 
-**PROTO1-C001** · [新潮社《「十二国記」アニメ設定画集》](https://www.shinchosha.co.jp/book/335934/)，山田章博绘，见[《波》2024 年 4 月号刊行寄语配图](https://ebook.shinchosha.co.jp/nami/202404_01/)。只引用外链。原图未标页码，暂不对应展目第 31 页。
+**PROTO1-C001** · [新潮社《「十二国記」アニメ設定画集》](https://www.shinchosha.co.jp/book/335934/)，山田章博绘，见[《波》2024 年 4 月号刊行寄语配图](https://ebook.shinchosha.co.jp/nami/202404_01/)。只引用外链。新潮社将头像放在全身图左侧。[书评照片 07](https://i0.wp.com/halcyonrealms.com/blogpics/twekingab07.jpg?resize=750%2C500&ssl=1) 的左页是相同的持剑全身，右页下半是相同的彩色正侧脸。按题签与姬路 225、211 分别对应第 31 页袍姿和第 30b 页蚀后表情。两处排版不同，沿用同一图号。
 
 右图近正面分腿站立，发顶、双踝、两只低口鞋及剑尖均入画。红发束顶，长卷发垂过双肩。蓝灰立领长袖配浅翻边，褐色褶片前系浅带，紫红裤脚收窄，鞋面有白色高光。画左持剑，剑尖斜向左下。左侧有彩色正侧脸和多幅线稿，未见全身侧背。
 

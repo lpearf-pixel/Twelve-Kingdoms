@@ -8,10 +8,29 @@
   "group": "其他国家与使令",
   "role": "卖糖玉叶的母亲",
   "focus": "发髻、衣领与母女同框",
-  "variants": [],
+  "variants": [
+    {
+      "id": "art59",
+      "title": "出版 · 母女同行（59 页）",
+      "note": "左页后方题作玉叶之母，头巾束髻，宽袖，肩扛长杆。裙下双鞋局部被女儿挡住。母女称谓据题签，姓名沿用人物表。",
+      "frame_ids": []
+    }
+  ],
   "frames": [],
   "colors": [],
-  "publications": [],
+  "publications": [
+    {
+      "id": "PAG059-C066",
+      "work": "动画设定画集 59 页",
+      "type": "原案线稿",
+      "notes": "母女同行。左页后方题作玉叶之母，头巾束髻，宽袖，肩扛长杆。裙下双鞋局部被女儿挡住。母女称谓据题签，姓名沿用人物表。",
+      "source": "https://halcyonrealms.com/books/twelve-kingdoms-anime-settei-art-book-review/",
+      "image": "https://i0.wp.com/halcyonrealms.com/blogpics/twekingab15.jpg?resize=750%2C500&ssl=1",
+      "status": "实拍已看，页码据展目，颜色待定",
+      "date": "2027-01-02",
+      "variant": "art59"
+    }
+  ],
   "relations": [
     {
       "subject": "C066",
@@ -32,7 +51,7 @@
     27,
     28
   ],
-  "artbook_pages": "59（AG21a，姬路208）母女合计四态，全身及表情，原图未核",
+  "artbook_pages": "59（AG21a，姬路208）母女合计四态，全身及表情，已核跨页实拍，实拍 59页母女同行",
   "turnaround": "未核齐",
   "missing": "首张可辨认正片图，R066、R066B 仅待核，R066C 同框待核",
   "production_ready": false,

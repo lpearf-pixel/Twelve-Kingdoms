@@ -12,6 +12,12 @@
   "focus": "翼根、羽层、爪足及尾部，护持六太时的臂鳞、翼与尾，查翼尖与卧兽长耳的分界",
   "variants": [
     {
+      "id": "art90",
+      "title": "出版 · 翼与尾（90 页）",
+      "note": "右页近正面张翼，手臂覆鳞，羽腿下露双爪，长尾在腿间盘绕。背视可辨翼根、脊线及尾尖，足部靠近照片底边。",
+      "frame_ids": []
+    },
+    {
       "id": "protection",
       "title": "《东之海神》护住六太",
       "note": "二手文献线索，未核译本原页。护持六太时的臂鳞、翼与尾。",
@@ -20,7 +26,19 @@
   ],
   "frames": [],
   "colors": [],
-  "publications": [],
+  "publications": [
+    {
+      "id": "PAG090-C072",
+      "work": "动画设定画集 90 页",
+      "type": "原案线稿",
+      "notes": "翼与尾。右页近正面张翼，手臂覆鳞，羽腿下露双爪，长尾在腿间盘绕。背视可辨翼根、脊线及尾尖，足部靠近照片底边。",
+      "source": "https://halcyonrealms.com/books/twelve-kingdoms-anime-settei-art-book-review/",
+      "image": "https://i0.wp.com/halcyonrealms.com/blogpics/twekingab22.jpg?resize=750%2C500&ssl=1",
+      "status": "实拍已看，页码据展目，颜色待定",
+      "date": "2027-01-02",
+      "variant": "art90"
+    }
+  ],
   "relations": [
     {
       "subject": "C072",
@@ -38,7 +56,7 @@
     11,
     43
   ],
-  "artbook_pages": "90（AG09c）全身、背面及表情共3态",
+  "artbook_pages": "90（AG09c）全身、背面及表情共3态，实拍 90页翼与尾",
   "turnaround": "未核齐",
   "missing": "首张可辨认正片图",
   "production_ready": false,

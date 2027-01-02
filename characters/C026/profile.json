@@ -11,6 +11,12 @@
   "focus": "发髻、衣领与袖型，小说另查海桐泉俯身与跪拜，小说另查风中撑地抬头，查发环根部花饰",
   "variants": [
     {
+      "id": "art70",
+      "title": "出版 · 蓬山女仙（70 页）",
+      "note": "右页斜正面和斜背，头顶一对长耳，背后披带下接长裙，宽袖内沿有连续花纹。裙裾遮脚，另有垂耳和竖耳表情。",
+      "frame_ids": []
+    },
+    {
       "id": "spring",
       "title": "小说 · 海桐泉相遇",
       "note": "外貌约十八九岁，实际年龄不明，在蓬山居住最久。弯身捞花瓣，听见玉叶问话后转身跪拜。",
@@ -19,7 +25,19 @@
   ],
   "frames": [],
   "colors": [],
-  "publications": [],
+  "publications": [
+    {
+      "id": "PAG070-C026",
+      "work": "动画设定画集 70 页",
+      "type": "原案线稿",
+      "notes": "蓬山女仙。右页斜正面和斜背，头顶一对长耳，背后披带下接长裙，宽袖内沿有连续花纹。裙裾遮脚，另有垂耳和竖耳表情。",
+      "source": "https://halcyonrealms.com/books/twelve-kingdoms-anime-settei-art-book-review/",
+      "image": "https://i0.wp.com/halcyonrealms.com/blogpics/twekingab20.jpg?resize=750%2C500&ssl=1",
+      "status": "实拍已看，页码据展目，颜色待定",
+      "date": "2027-01-02",
+      "variant": "art70"
+    }
+  ],
   "relations": [
     {
       "subject": "C026",
@@ -64,7 +82,7 @@
     19,
     21
   ],
-  "artbook_pages": "70a 全身与背面（AG26e）、70b 表情6态（AG26d），姬路242、243，仅展目",
+  "artbook_pages": "70a 全身与背面（AG26e）、70b 表情6态（AG26d），姬路242、243，已核实拍，实拍 70页蓬山女仙",
   "turnaround": "未核齐",
   "missing": "首张可辨认正片图",
   "production_ready": false,

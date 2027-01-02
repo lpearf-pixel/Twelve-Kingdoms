@@ -13,6 +13,12 @@
   "focus": "朝服，第3集查鬓发，另查兜帽下的眉眼与须形，小说另查面部皱纹与体格",
   "variants": [
     {
+      "id": "art57",
+      "title": "出版 · 王服（57 页）",
+      "note": "左页上方侧转，长须、冠带和肩鸟可辨，另画兜帽下的脸。披袍垂地，鞋未辨清。",
+      "frame_ids": []
+    },
+    {
       "id": "profile03",
       "title": "第3集 · 巧国侧脸",
       "note": "衣装未明，不能据此确定朝服。",
@@ -21,7 +27,19 @@
   ],
   "frames": [],
   "colors": [],
-  "publications": [],
+  "publications": [
+    {
+      "id": "PAG057-C047",
+      "work": "动画设定画集 57 页",
+      "type": "原案线稿",
+      "notes": "王服。左页上方侧转，长须、冠带和肩鸟可辨，另画兜帽下的脸。披袍垂地，鞋未辨清。",
+      "source": "https://halcyonrealms.com/books/twelve-kingdoms-anime-settei-art-book-review/",
+      "image": "https://i0.wp.com/halcyonrealms.com/blogpics/twekingab14.jpg?resize=750%2C500&ssl=1",
+      "status": "实拍已看，页码据展目，颜色待定",
+      "date": "2027-01-02",
+      "variant": "art57"
+    }
+  ],
   "relations": [
     {
       "subject": "C048",
@@ -89,7 +107,7 @@
     13,
     14
   ],
-  "artbook_pages": "57a 全身、表情与鹦鹉共4态（目录）",
+  "artbook_pages": "57a 全身、表情与鹦鹉共4态（已核实拍），实拍 57页王服",
   "turnaround": "未核齐",
   "missing": "仅侧脸配图，缺带时间码正片与朝服全身",
   "production_ready": false,

@@ -4,9 +4,13 @@
 
 阳子到雁国后登场的角色　｜　雁国　｜　检索名 壁落人
 
-**0 张电视画面**　正背轮廓与表情，核鬓发、肩边与交领层次。画集查页 58a 全身及背面（AG21c），58b 六种表情（AG21b，仅展目）。待补 首张可辨认正片图。
+**0 张电视画面**　正背轮廓与表情，核鬓发、肩边与交领层次。画集查页 58a 全身及背面（AG21c），58b 六种表情（AG21b，已核实拍），实拍 58页长袍。待补 首张可辨认正片图。
 
 暂无电视截图。候选集号仅作检索线索。
+
+## 剧情阶段与造型判断（含剧透）
+
+**出版 · 长袍（58 页）** `art58`　右页交领宽袖，肩有圆纹及独立纹样放大图。正面露双鞋，斜背可见两肩圆纹，脚部在照片下沿，另有侧脸和俯首。　暂无已归类镜头
 
 ## 人物关系与发生时点
 
@@ -19,5 +23,11 @@
 [![R064 壁落人](https://renote.net/files/blobs/proxy/eyJfcmFpbHMiOnsiZGF0YSI6MTA3ODAwLCJwdXIiOiJibG9iX2lkIn19--cac26bcd773d113eefec8c1b6dc8a4d523422a2b/Heki_Rakujin.png)](https://renote.net/articles/9630/page/16)
 
 R064 · RENOTE 第16页 · 未采纳，时期、集号与时间码待核。近正面略仰脸，灰发向后梳，两鬓沿颊下垂，眉上有汗滴，未见圆眼镜。绿色外层肩部有黄边，灰色宽领内露米色交襟。头顶与胸下出画，未见鞋。 第12集简介可定位与杉本谈话，未证实此图来自该场。
+
+## 出版图与辅助线索 · 外链可能失效
+
+![动画设定画集 58 页 原案线稿](https://i0.wp.com/halcyonrealms.com/blogpics/twekingab15.jpg?resize=750%2C500&ssl=1)
+
+[PAG058-C064 动画设定画集 58 页 · 原案线稿](https://halcyonrealms.com/books/twelve-kingdoms-anime-settei-art-book-review/)　长袍。右页交领宽袖，肩有圆纹及独立纹样放大图。正面露双鞋，斜背可见两肩圆纹，脚部在照片下沿，另有侧脸和俯首。 · [实拍已看，页码据展目，颜色待定](https://i0.wp.com/halcyonrealms.com/blogpics/twekingab15.jpg?resize=750%2C500&ssl=1)
 
 候选集号　9 10 12 14

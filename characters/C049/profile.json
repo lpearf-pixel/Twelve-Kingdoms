@@ -10,6 +10,12 @@
   "focus": "持面具手势与腰结，另查自然光全身，第4集查双手托面具的差别，DVD021 分查出版局部",
   "variants": [
     {
+      "id": "art39",
+      "title": "出版 · 少年形态（39 页）",
+      "note": "左页彩色屈腿姿势，黄绿短发，蓝衣裤、浅色袖口和两只裸足可辨。小图有背面与张口表情，不作直立三视图。",
+      "frame_ids": []
+    },
+    {
       "id": "dvd021",
       "title": "出版 · DVD 十二国记的世界 · 月之影 影之海篇",
       "note": "仅封绘，出版色。右上少年侧脸转向画右，浅黄卷发，额前一绺弯卷，嘴角上扬。蓝色衣肩可见，下身被遮。",
@@ -85,6 +91,17 @@
       "status": "出版色，已核包装放大图，未核画集内页",
       "date": "2026-12-31",
       "variant": "dvd021"
+    },
+    {
+      "id": "PAG039-C049",
+      "work": "动画设定画集 39 页",
+      "type": "彩稿与线稿",
+      "notes": "少年形态。左页彩色屈腿姿势，黄绿短发，蓝衣裤、浅色袖口和两只裸足可辨。小图有背面与张口表情，不作直立三视图。",
+      "source": "https://halcyonrealms.com/books/twelve-kingdoms-anime-settei-art-book-review/",
+      "image": "https://i0.wp.com/halcyonrealms.com/blogpics/twekingab09.jpg?resize=750%2C500&ssl=1",
+      "status": "实拍已看，页码据展目，出版色受拍摄影响",
+      "date": "2027-01-02",
+      "variant": "art39"
     }
   ],
   "relations": [
@@ -112,7 +129,7 @@
     23,
     30
   ],
-  "artbook_pages": "少年39a着彩、39b背面及表情，DVD 封绘 7（屈膝撑地），新潮《月之影》上131页（展目28，《青阳之曲》43页，仅目录），总集篇封绘21（仅列名，位置未核）",
+  "artbook_pages": "少年39a着彩、39b背面及表情，DVD 封绘 7（屈膝撑地），新潮《月之影》上131页（展目28，《青阳之曲》43页，仅目录），总集篇封绘21（仅列名，位置未核），实拍 39页少年形态",
   "turnaround": "未核齐",
   "missing": "首张可辨认正片图",
   "production_ready": false,

@@ -11,10 +11,29 @@
   "group": "其他国家与使令",
   "role": "旅艺人中的卖糖少女",
   "focus": "发饰、衣袖与糖艺道具",
-  "variants": [],
+  "variants": [
+    {
+      "id": "art59",
+      "title": "出版 · 母女同行（59 页）",
+      "note": "左页前方双髻女孩，正面交领、束腰、宽裤和双鞋可辨，另有笑脸与皱眉。身后是母亲，不能据此认定 TV 同框人物。",
+      "frame_ids": []
+    }
+  ],
   "frames": [],
   "colors": [],
-  "publications": [],
+  "publications": [
+    {
+      "id": "PAG059-C065",
+      "work": "动画设定画集 59 页",
+      "type": "原案线稿",
+      "notes": "母女同行。左页前方双髻女孩，正面交领、束腰、宽裤和双鞋可辨，另有笑脸与皱眉。身后是母亲，不能据此认定 TV 同框人物。",
+      "source": "https://halcyonrealms.com/books/twelve-kingdoms-anime-settei-art-book-review/",
+      "image": "https://i0.wp.com/halcyonrealms.com/blogpics/twekingab15.jpg?resize=750%2C500&ssl=1",
+      "status": "实拍已看，页码据展目，颜色待定",
+      "date": "2027-01-02",
+      "variant": "art59"
+    }
+  ],
   "relations": [
     {
       "subject": "C066",
@@ -36,7 +55,7 @@
     27,
     28
   ],
-  "artbook_pages": "59（AG21a，姬路208）母女合计四态，全身及表情，原图未核",
+  "artbook_pages": "59（AG21a，姬路208）母女合计四态，全身及表情，已核跨页实拍，实拍 59页母女同行",
   "turnaround": "未核齐",
   "missing": "首张可辨认正片图，R065B 同框待核",
   "production_ready": false,

@@ -12,6 +12,12 @@
   "focus": "人形和兽形，第5集查扇形耳坠与领缘，第3集查发侧亮面，第5集查眉眼与额角发束，出版另查两版第四章，第13集另查病中人形",
   "variants": [
     {
+      "id": "art57",
+      "title": "出版 · 人形（57 页）",
+      "note": "左页下方斜侧回首，长直发披背，双臂收于花纹宽袖内。裙下仅见一侧鞋尖，旁有垂饰与侧脸。",
+      "frame_ids": []
+    },
+    {
       "id": "human",
       "title": "巧国 · 人形",
       "note": "第5集逆光和夜色分别记录。",
@@ -26,7 +32,19 @@
   ],
   "frames": [],
   "colors": [],
-  "publications": [],
+  "publications": [
+    {
+      "id": "PAG057-C048",
+      "work": "动画设定画集 57 页",
+      "type": "原案线稿",
+      "notes": "人形。左页下方斜侧回首，长直发披背，双臂收于花纹宽袖内。裙下仅见一侧鞋尖，旁有垂饰与侧脸。",
+      "source": "https://halcyonrealms.com/books/twelve-kingdoms-anime-settei-art-book-review/",
+      "image": "https://i0.wp.com/halcyonrealms.com/blogpics/twekingab14.jpg?resize=750%2C500&ssl=1",
+      "status": "实拍已看，页码据展目，颜色待定",
+      "date": "2027-01-02",
+      "variant": "art57"
+    }
+  ],
   "relations": [
     {
       "subject": "C048",
@@ -95,7 +113,7 @@
     13,
     14
   ],
-  "artbook_pages": "57b 全身、表情与耳饰共5态，《月之影》新潮上257（青阳之曲45）、白心上249（久远之庭23，展目32、33，仅目录）",
+  "artbook_pages": "57b 全身、表情与耳饰共5态，《月之影》新潮上257（青阳之曲45）、白心上249（久远之庭23，展目32、33，仅目录），实拍 57页人形",
   "turnaround": "未核齐",
   "missing": "已有斜面与正面配图，缺带时间码正片、全身与兽形",
   "production_ready": false,

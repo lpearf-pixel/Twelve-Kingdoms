@@ -10,7 +10,14 @@
   "group": "庆国及庆国相关人物",
   "role": "庆国伪王",
   "focus": "衣结、耳饰与全身站姿",
-  "variants": [],
+  "variants": [
+    {
+      "id": "art56",
+      "title": "出版 · 礼服（56 页）",
+      "note": "右页近正面，发钗横伸，外层垂至胸口，宽袖和衣摆有对称纹饰。另绘结饰、耳坠与表情，未见鞋。",
+      "frame_ids": []
+    }
+  ],
   "frames": [],
   "colors": [],
   "publications": [
@@ -23,6 +30,17 @@
       "image": "https://www.shinchosha.co.jp/12kokuki/img/common/book/124053/pc_book.png",
       "status": "出版群像，已看缩略图",
       "date": "2026-12-19"
+    },
+    {
+      "id": "PAG056-C063",
+      "work": "动画设定画集 56 页",
+      "type": "原案线稿",
+      "notes": "礼服。右页近正面，发钗横伸，外层垂至胸口，宽袖和衣摆有对称纹饰。另绘结饰、耳坠与表情，未见鞋。",
+      "source": "https://halcyonrealms.com/books/twelve-kingdoms-anime-settei-art-book-review/",
+      "image": "https://i0.wp.com/halcyonrealms.com/blogpics/twekingab14.jpg?resize=750%2C500&ssl=1",
+      "status": "实拍已看，页码据展目，颜色待定",
+      "date": "2027-01-02",
+      "variant": "art56"
     }
   ],
   "relations": [
@@ -52,7 +70,7 @@
   "candidate_episodes": [
     13
   ],
-  "artbook_pages": "56a 全身及衣结共2态，56b 表情及耳饰共4态（仅展目）",
+  "artbook_pages": "56a 全身及衣结共2态，56b 表情及耳饰共4态（已核实拍），实拍 56页礼服",
   "turnaround": "未核齐",
   "missing": "首张可辨认正片图",
   "production_ready": false,

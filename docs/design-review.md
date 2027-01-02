@@ -1,5 +1,16 @@
 # 造型确认记录
 
+## 阵前相对
+
+[<img src="https://stat.ameba.jp/user_images/20200626/23/walkman0122/bb/80/p/o1080081314780230207.png" width="480" alt="阵前相对">](https://ameblo.jp/walkman0122/entry-12608973380.html)
+
+[Ameba 图文](https://ameblo.jp/walkman0122/entry-12608973380.html) · 作者说明截自 YouTube，原片与时间码未核。仅留候选外链，不采色，不计入正片。
+
+|图号|可见范围|疑点|
+|---|---|---|
+|[R001I · 中岛阳子](../characters/C001/#待核图片)|画右向左站立，红发高束，黑肩甲、护臂、浅色腰结和两鞋都入画。|原帖指第39集，未核原片时间码和透视。与行旅装、初敕朝服、冠服均分开，待确认是否仅作武装侧视。|
+|[R002C · 景麒](../characters/C002/#待核图片)|画左白兽向右，独角、垂鬃与前蹄可辨，后躯和后足被画左边界裁切。|帖文称景麒。需与同场转变及独角轮廓对照，待确认是否可作兽形前半身参考。|
+
 ## 石铺地面的三人
 
 [<img src="https://images.sr.roku.com/idType/roku/context/trc/id/6e170435c8945883b94e1bf5f255af37/images/gracenote/assets/p16707276_e_h10_aa.jpg" width="480" alt="石铺地面俯拍三人">](https://therokuchannel.roku.com/details/1e73eb15400954eda7b9093c32b3e979/the-twelve-kingdoms/season-1)

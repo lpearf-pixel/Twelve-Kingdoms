@@ -6,10 +6,29 @@
   "group": "雁国",
   "role": "阳子到雁国后登场的角色",
   "focus": "正背轮廓与表情，核鬓发、肩边与交领层次",
-  "variants": [],
+  "variants": [
+    {
+      "id": "art58",
+      "title": "出版 · 长袍（58 页）",
+      "note": "右页交领宽袖，肩有圆纹及独立纹样放大图。正面露双鞋，斜背可见两肩圆纹，脚部在照片下沿，另有侧脸和俯首。",
+      "frame_ids": []
+    }
+  ],
   "frames": [],
   "colors": [],
-  "publications": [],
+  "publications": [
+    {
+      "id": "PAG058-C064",
+      "work": "动画设定画集 58 页",
+      "type": "原案线稿",
+      "notes": "长袍。右页交领宽袖，肩有圆纹及独立纹样放大图。正面露双鞋，斜背可见两肩圆纹，脚部在照片下沿，另有侧脸和俯首。",
+      "source": "https://halcyonrealms.com/books/twelve-kingdoms-anime-settei-art-book-review/",
+      "image": "https://i0.wp.com/halcyonrealms.com/blogpics/twekingab15.jpg?resize=750%2C500&ssl=1",
+      "status": "实拍已看，页码据展目，颜色待定",
+      "date": "2027-01-02",
+      "variant": "art58"
+    }
+  ],
   "relations": [
     {
       "subject": "C064",
@@ -29,7 +48,7 @@
     12,
     14
   ],
-  "artbook_pages": "58a 全身及背面（AG21c），58b 六种表情（AG21b，仅展目）",
+  "artbook_pages": "58a 全身及背面（AG21c），58b 六种表情（AG21b，已核实拍），实拍 58页长袍",
   "turnaround": "未核齐",
   "missing": "首张可辨认正片图",
   "production_ready": false,
