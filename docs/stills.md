@@ -198,6 +198,12 @@
 
 ### 中岛阳子
 
+[R001O · Pinterest · 木墙前草地](design-review.md#回廊站姿与水边跪坐及草地同行) 仅列待核，不计截图。
+
+[R001N · Pinterest · 水边跪坐](design-review.md#回廊站姿与水边跪坐及草地同行) 仅列待核，不计截图。
+
+[R001M · ANIME Impulse · 回廊四人](design-review.md#回廊站姿与水边跪坐及草地同行) 仅列待核，不计截图。
+
 [R001L · Pinterest · 人群前站立](design-review.md#街巷与人群中的两组同行图) 仅列待核，不计截图。
 
 [R001K · 新浪图文 · 街巷仰视](design-review.md#街巷与人群中的两组同行图) 仅列待核，不计截图。
@@ -449,6 +455,12 @@ DVD021-C002 · DVD 封绘，出版色。动画设定画集 21 页，姬路展目
 
 ### 乐俊
 
+[R003J · Pinterest · 木墙前草地](design-review.md#回廊站姿与水边跪坐及草地同行) 仅列待核，不计截图。
+
+[R003I · Pinterest · 水边跪坐](design-review.md#回廊站姿与水边跪坐及草地同行) 仅列待核，不计截图。
+
+[R003H · ANIME Impulse · 回廊四人](design-review.md#回廊站姿与水边跪坐及草地同行) 仅列待核，不计截图。
+
 [R003G · Pinterest · 人群前站立](design-review.md#街巷与人群中的两组同行图) 仅列待核，不计截图。
 
 [R003F · 新浪图文 · 街巷仰视](design-review.md#街巷与人群中的两组同行图) 仅列待核，不计截图。
@@ -525,6 +537,8 @@ BOOK2R-C003 · 鼠形在阳子左侧，鼻尖朝画左上方，圆耳、眼周�
 
 ### 大木铃
 
+[R004A · Pinterest · 木墙前草地](design-review.md#回廊站姿与水边跪坐及草地同行) 仅列待核，不计截图。
+
 [白心版彩封 WH075-C004](portraits.md#风之万里白心版上下卷) 单列出版参考，未见鞋。
 
 [DVD013-C004 · DVD 封绘](portraits.md#动画-dvd-封绘) · 姬路展目 253 对应画集第 13 页。左前屈膝朝画右，棕发以蓝带低束，浅蓝长袖外叠粉色衣层，胸前抱棕色篮筐。片名横遮下摆，无法核对双鞋。出版色，无正片时间码。
@@ -569,6 +583,8 @@ BOOK2R-C003 · 鼠形在阳子左侧，鼻尖朝画左上方，圆耳、眼周�
 |[![大木铃 后景局部](../assets/stills/ep28/06-18.jpg)](../assets/stills/ep28/06-18.jpg)|[第 28 集](https://tubitv.com/tv-shows/556892/s01-e28-a-great-distance-in-the-wind-the-sky-at-dawn-pt-6) **06:18** · S2802<br>**后景局部**<br>清秀身后可见中分深发、灰紫肩部和白袖，脸被清秀的马尾遮住，画左白袖在灰紫肩布下露出，下身及鞋出画。与 S2801 对看，不据此定表情或鞋履。|
 
 ### 祥琼
+
+[R005A · Pinterest · 木墙前草地](design-review.md#回廊站姿与水边跪坐及草地同行) 仅列待核，不计截图。
 
 [画集实拍](portraits.md#动画设定画集跨页核对) · PAG072-C005 72 页十六岁、PAG073-C005 73 页王宫时期。单列出版记录，不计 TV 截图。
 
@@ -1318,6 +1334,8 @@ BOOK10V4-C029 · 白銀の墟 玄の月（四） · [旧注待复核](design-rev
 
 ### 尚隆
 
+[R030F · ANIME Impulse · 回廊四人](design-review.md#回廊站姿与水边跪坐及草地同行) 仅列待核，不计截图。
+
 [R030E · Lemino · 蓝天下回望](design-review.md#红头巾男子与座前近景等四图) 仅列待核，不计截图。
 
 [画集实拍](portraits.md#动画设定画集跨页核对) · PAG034-C030 34–35 页宫内常服、PAG117-C030 117 页坐姿。单列出版记录，不计 TV 截图。
@@ -1358,6 +1376,8 @@ BOOK10V4-C029 · 白銀の墟 玄の月（四） · [旧注待复核](design-rev
 |[![尚隆 斜背上身](../assets/stills/ep41/21-48.jpg)](../assets/stills/ep41/21-48.jpg)|[第 41 集](https://tubitv.com/tv-shows/556905/s01-e41-sea-god-of-the-east-azure-sea-of-the-west-pt-1) **21:48** · TV41-31<br>**斜背上身**<br>后脑红色系绳与金色回纹领边，发尾出画。白色高领高出金边，马尾垂在画左，遮住部分后领纹样。红绳在发束根部向画右绕出一圈，马尾上端有折角状亮带。白领沿后颈向画右翻出灰色尖角，金色回纹位于白领下方。腰脚出画。|
 
 ### 六太
+
+[R031A · ANIME Impulse · 回廊四人](design-review.md#回廊站姿与水边跪坐及草地同行) 仅列待核，不计截图。
 
 [画集实拍](portraits.md#动画设定画集跨页核对) · PAG117-C031 117 页屈膝坐姿。单列出版记录，不计 TV 截图。
 

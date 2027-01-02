@@ -532,8 +532,25 @@
   ],
   "artbook_pages": "74a全身与背面、74b表情（木鈴），青阳之曲16、62（据展目，已核出版社缩图），总集篇封绘23（仅列名，位置未核），DVD 封绘 13（仅列名），DVD 封绘 16，DVD 封绘 17，风之万里白心版 WH075-C004",
   "turnaround": "未核齐",
-  "missing": "同装全身正侧背核验",
+  "missing": "同装全身正侧背核验，R004A 待核",
   "production_ready": false,
+  "review_candidates": [
+    {
+      "id": "R004A",
+      "source": "https://za.pinterest.com/pin/the-twelve-kingdoms-suzu-and-shokei-have-youkos-back-as-she-approaches-rakushun-d-i-love-this--310537336792287253/",
+      "image": "https://i.pinimg.com/736x/c6/5a/e6/c65ae65bcf3339ecd6d8ff1cfc73143e.jpg",
+      "work": "Pinterest · 木墙前草地",
+      "notes": "画左向右前倾，深色长辫，浅色长袖，深色腰带，双臂前伸，鞋附近有草叶遮挡。",
+      "status": "未采纳，身份或时期及时间码待核",
+      "date": "2027-01-02",
+      "review_question": "原帖未标集号，需确认是否为衍生绘图及左侧人物身份。",
+      "project_approved": false,
+      "evidence": "third_party",
+      "variant": null,
+      "episode": null,
+      "time": null
+    }
+  ],
   "episode_images": [
     {
       "id": "EP27-C004",

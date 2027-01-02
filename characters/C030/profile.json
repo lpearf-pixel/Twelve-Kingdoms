@@ -654,7 +654,7 @@
   ],
   "artbook_pages": "宫中34、35，蓬莱88，DVD 封绘 20（站姿单鞋），《青阳之曲》14页（卷封已核，内页未验），总集篇封绘22（仅列名，位置未核）。《东之海神》第一章，新潮51页、白心43页（仅展目），DVD 封绘 9，蓝光内封125（已看内容物缩图），归山新潮299、旧版327（展目135、136，未验图），玄英宫新潮197、旧版188–189（展目40、41，未验图），附海报背面（展目340，仅核全集外封正面），CD 封绘 26、27（核发行方图），出版封绘 WH061-C030 查坐姿双靴，实拍 34–35页宫内常服、117页坐姿",
   "turnaround": "未核齐",
-  "missing": "同装全身正侧背核验，R030D 石铺地面同框待核，R030E 待核",
+  "missing": "同装全身正侧背核验，R030D 石铺地面同框待核，R030E 待核，R030F 待核",
   "production_ready": false,
   "review_candidates": [
     {
@@ -696,6 +696,21 @@
       "status": "未采纳，身份或时期及时间码待核",
       "date": "2027-01-02",
       "review_question": "与 UN10-C030 的领形相近，表情为睁眼微笑。需核实与阳子、乐俊相遇的前后镜头及集号。",
+      "project_approved": false,
+      "evidence": "third_party",
+      "variant": null,
+      "episode": null,
+      "time": null
+    },
+    {
+      "id": "R030F",
+      "source": "https://www.animeimpulse.com/blog/2018/11/2/the-25-best-medieval-anime",
+      "image": "https://images.squarespace-cdn.com/content/v1/596001c2579fb355caec7aac/1541202464888-AO0RAIMRFWJJI4VPVQG1/10%2Bthe%2Btwelve%2Bkingdoms.jpg?format=750w",
+      "work": "ANIME Impulse · 回廊四人",
+      "notes": "画右向左侧立，束发，深青宽袍镶金边，浅蓝前幅下露白褶，近侧鞋尖露出，远侧鞋不清。",
+      "status": "未采纳，身份或时期及时间码待核",
+      "date": "2027-01-02",
+      "review_question": "与 LE12-C030 的青袍正面核对。需核是否同一场次及鞋尖遮挡，不算双鞋齐全。",
       "project_approved": false,
       "evidence": "third_party",
       "variant": null,

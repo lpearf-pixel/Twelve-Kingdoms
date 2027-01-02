@@ -1,5 +1,15 @@
 # 造型确认记录
 
+## 回廊站姿与水边跪坐及草地同行
+
+三张第三方外链均待核。草地图还需核实是否为衍生绘图。各人分开确认，不计入正片截图、平视侧背全身或取色。
+
+|来源与缩略图|候选人及可见范围|待核依据|
+|---|---|---|
+|[<img src="https://images.squarespace-cdn.com/content/v1/596001c2579fb355caec7aac/1541202464888-AO0RAIMRFWJJI4VPVQG1/10%2Bthe%2Btwelve%2Bkingdoms.jpg?format=750w" width="300" alt="ANIME Impulse · 回廊四人">](https://www.animeimpulse.com/blog/2018/11/2/the-25-best-medieval-anime)<br>[ANIME Impulse · 回廊四人](https://www.animeimpulse.com/blog/2018/11/2/the-25-best-medieval-anime)|[R001M · 中岛阳子](../characters/C001/#待核图片)　中左近正面低头，红发高束，额发遮眼。紫褐宽袖与下摆镶黄边，白褶层垂地，鞋被遮住。<br><br>[R003H · 乐俊](../characters/C003/#待核图片)　画左鼠形朝右仰头，黄巾后角向左伸，腹部浅色，后足触地，尾端从左边出画。<br><br>[R031A · 六太](../characters/C031/#待核图片)　右侧栏上坐姿，金发低垂，白袖收在膝前，深色裤腿斜下，足部与横栏重叠。<br><br>[R030F · 尚隆](../characters/C030/#待核图片)　画右向左侧立，束发，深青宽袍镶金边，浅蓝前幅下露白褶，近侧鞋尖露出，远侧鞋不清。|R001M　对照 LE12-C001 的斜背袖边。此图可见正面与下摆，但需核实是否同场同装。勿并入行旅装、初敕或冠服。<br><br>R003H　与 LE12-C003 对比颈巾折角。需核实尾根、后足轮廓及原片集号。<br><br>R031A　对照 LE12-C031 的白袖及栏杆。需核脚尖与栏杆分界，不作站姿。<br><br>R030F　与 LE12-C030 的青袍正面核对。需核是否同一场次及鞋尖遮挡，不算双鞋齐全。|
+|[<img src="https://i.pinimg.com/736x/fe/de/20/fede20582b4bd048677dbb3b12491683--the-twelve-kingdoms.jpg" width="300" alt="Pinterest · 水边跪坐">](https://www.pinterest.com/pin/rakushun-and-youko-the-twelve-kingdoms--330944272591289218/)<br>[Pinterest · 水边跪坐](https://www.pinterest.com/pin/rakushun-and-youko-the-twelve-kingdoms--330944272591289218/)|[R001N · 中岛阳子](../characters/C001/#待核图片)　画左跪坐，背部朝向镜头偏右，转头朝画左。长发散下，红上衣束深色腰带，灰裤屈膝，身后可见两处深色鞋形。<br><br>[R003I · 乐俊](../characters/C003/#待核图片)　画右鼠形斜正面，胸腹浅色，前爪垂下，身侧有深色提物，双后足及上翘的尾端入画。|R001N　对照 EP06-C001 与 DA06-C001。核实是否为换装前的红衣及鞋底朝向，不计灰紫行旅装背面。<br><br>R003I　未见回廊图的黄色颈巾。需核实提物与前爪的连接及对应集号，不认作同装。|
+|[<img src="https://i.pinimg.com/736x/c6/5a/e6/c65ae65bcf3339ecd6d8ff1cfc73143e.jpg" width="300" alt="Pinterest · 木墙前草地">](https://za.pinterest.com/pin/the-twelve-kingdoms-suzu-and-shokei-have-youkos-back-as-she-approaches-rakushun-d-i-love-this--310537336792287253/)<br>[Pinterest · 木墙前草地](https://za.pinterest.com/pin/the-twelve-kingdoms-suzu-and-shokei-have-youkos-back-as-she-approaches-rakushun-d-i-love-this--310537336792287253/)|[R004A · 大木铃](../characters/C004/#待核图片)　画左向右前倾，深色长辫，浅色长袖，深色腰带，双臂前伸，鞋附近有草叶遮挡。<br><br>[R001O · 中岛阳子](../characters/C001/#待核图片)　左二侧身回头，红发高束，灰紫上衣，腰下浅色褶片，深色裤腿交叠，脚边有草。<br><br>[R005A · 祥琼](../characters/C005/#待核图片)　右二蓝发，灰蓝上衣配浅色裙，双手伸向红发人物背后，裙脚被前景和草叶遮挡。<br><br>[R003J · 乐俊](../characters/C003/#待核图片)　画右鼠形朝左，浅色腹毛与黄色颈巾可见，前爪举在胸前，后足隐入草丛。|R004A　原帖未标集号，需确认是否为衍生绘图及左侧人物身份。<br><br>R001O　核实是否为正片或衍生图。头和躯干朝向不同，手臂受遮，不能补行旅装严格侧面。<br><br>R005A　需核来源、蓝发人物身份和服装时期。不能由并列构图确定四人同场。<br><br>R003J　需核是否为衍生图。不能从黄色颈巾推定与回廊图连续。|
+
 ## 街巷与人群中的两组同行图
 
 两张第三方外链均待核。两图都看不到鞋足，不计入正片截图、平视侧背全身或取色。
