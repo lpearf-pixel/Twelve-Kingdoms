@@ -1,5 +1,13 @@
 # 分集彩色参考
 
+## 阳子暮色中的包布剑柄
+
+ABEMA 第 45 集配图（节目编号 142-2_s1_p45，thumb001）。播出页有地区限制，已看图片直链，未核正片时间码。与 DA45-C001 瀑布侧身分列。可与 [Y0602](../assets/stills/ep06/16-00.jpg) 比较肩后包布，缺少腰片和下装，无法判定同装。暖光下按直链回读尺寸从左上角取 5×5 像素逐通道中位数，单列配图色。
+
+|平台图|人物、角度与遮挡|配图取色|
+|---|---|---|
+|[<img src="https://image.p-c2-x.abema-tv.com/image/programs/142-2_s1_p45/thumb001.png?height=720&quality=75&version=1627619478&width=1280" width="310" alt="中岛阳子 · 包布剑柄与交领">](https://abema.tv/channels/everybody-anime/slots/91jQ1Z96FL8dtT)|[ABEMA 第 45 集](https://abema.tv/channels/everybody-anime/slots/91jQ1Z96FL8dtT) · [中岛阳子](../characters/C001/) · AB45c-C001 · `sunset45`。近正面垂眼。红发高束，眉心收紧，视线向画左下方，闭口。画左肩后包布剑柄向外斜伸，顶端露浅色折边，下端数道深绳并排缠绕。浅灰立领在颈前交叠，外层深色衣缘斜向画右肩。发束顶端、胸下及双鞋出画。|960×720 · 剑柄包布暗面 (337, 333) `#494542`|
+
 ## 蓉可正面与双环髻
 
 按平台集号归档，未核时间码。与 [TV18-12](../assets/stills/ep18/16-45.jpg) 对照双环髻、刘海和交领。配图暖光明显，按下列尺寸从左上角取 5×5 像素逐通道中位数，不并入正片色卡。

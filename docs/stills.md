@@ -154,7 +154,7 @@
 
 第 6 集 · 阳子行旅装与鼠形乐俊。侧面局部，腿脚未入画。
 
-[白汕子露齿、泰麒雪庭、清秀侧脸与阳子远甫同框](episode-images.md#雪庭与室内同框) · [阳子与景麒赴明郭](episode-images.md#赴明郭) · [蓬山衣领与腰带](episode-images.md#蓬山衣领与腰带) · [六太在蓬莱的幼年人形](episode-images.md#六太在蓬莱的幼年人形) · [元州额链与翻领](episode-images.md#元州额链与翻领) · [更夜与天犬的回述配图](episode-images.md#更夜与天犬的回述配图) · [虎啸与夕晖同框](episode-images.md#虎啸与夕晖同框) · [祥琼的鬓发与披巾](episode-images.md#祥琼的鬓发与披巾) · [风之万里两版插画查页](character-assets.md#风之万里两版插画查页) · [按阶段查找局部画面](episode-images.md#按阶段查找局部画面) · [教室内的鞋与发梢](episode-images.md#教室内的鞋与发梢) · [175 张分集配图、33 人、242 条人物标注（146 张主图，另有 29 张补充视野图含 47 条标注）](episode-images.md)。外链配图单列，不计作带时间码截图或三视图验收。
+[白汕子露齿、泰麒雪庭、清秀侧脸与阳子远甫同框](episode-images.md#雪庭与室内同框) · [阳子与景麒赴明郭](episode-images.md#赴明郭) · [蓬山衣领与腰带](episode-images.md#蓬山衣领与腰带) · [六太在蓬莱的幼年人形](episode-images.md#六太在蓬莱的幼年人形) · [元州额链与翻领](episode-images.md#元州额链与翻领) · [更夜与天犬的回述配图](episode-images.md#更夜与天犬的回述配图) · [虎啸与夕晖同框](episode-images.md#虎啸与夕晖同框) · [祥琼的鬓发与披巾](episode-images.md#祥琼的鬓发与披巾) · [风之万里两版插画查页](character-assets.md#风之万里两版插画查页) · [按阶段查找局部画面](episode-images.md#按阶段查找局部画面) · [教室内的鞋与发梢](episode-images.md#教室内的鞋与发梢) · [176 张分集配图、33 人、243 条人物标注（147 张主图，另有 29 张补充视野图含 47 条标注）](episode-images.md)。外链配图单列，不计作带时间码截图或三视图验收。
 
 [人物模型资产总览](character-assets.md) · [实测取色](../data/character-colors.csv)
 
@@ -195,6 +195,8 @@
 [女官玉叶 · C094](../characters/C094/) · [第 22、24 集](https://www.mau2.com/anime/juunikokuki/casts?page=2)与[第 33、39 集](https://www.mau2.com/anime/juunikokuki/casts?page=3)署名寺内よりえ。[角色条目](https://renote.net/articles/9630/page/2)将其列为阳子即位初期的侍奉者。待查金波宫同框与称呼，尚无正片截图。[R094 待核](design-review.md#女官玉叶待核)。
 
 ### 中岛阳子
+
+[阳子第 45 集暮色近景](episode-images.md#阳子暮色中的包布剑柄) · AB45c-C001 可查剑柄缠绳与立领。胸下出画，不计行旅全身。
 
 [R001J · Lemino · 林间侧脸](design-review.md#红头巾男子与座前近景等四图) 仅列待核，不计截图。
 
